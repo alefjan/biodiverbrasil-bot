@@ -1,0 +1,618 @@
+{
+  "id": "acaizeiro",
+  "nome": "açaizeiro",
+  "artigo": "o",
+  "cientifico": "Euterpe oleracea",
+  "grupo": "arvore",
+  "emoji": "🌴",
+  "tipo": "conhecida",
+  "outros_nomes": [
+    "açaí",
+    "açaí-do-pará",
+    "açaí-de-touceira",
+    "uaçaí"
+  ],
+  "biomas": [
+    "Amazônia",
+    "Cerrado"
+  ],
+  "endemica_brasil": false,
+  "status_brasil": {
+    "sigla": "NE",
+    "fonte": {
+      "titulo": "Portaria GM/MMA 1.783/2026",
+      "url": "https://dados.mma.gov.br/dataset/41a79b71-445f-4a6a-8c70-d46af991292a/resource/c724ad59-cf6d-4cf8-a513-997e927260e2/download/portaria_gm_mma_1783_2026_dou.pdf"
+    },
+    "nota": "Não consta da lista nacional de ameaçadas (Portaria GM/MMA 1.783/2026 (lista nacional da flora ameaçada vigente, de 26/10/2026, que revogou a 148/2022)). Sem avaliação nacional LC aberta (a ficha do CNCFlora exige JavaScript), por isso NE. Na lista consta outra palmeira do gênero, o palmito-juçara (Euterpe edulis), como VU."
+  },
+  "inaturalist_taxon_id": 365244,
+  "fotos": [
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/431490792/large.jpeg",
+      "autor": "Christoph Moning",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/242057611",
+      "largura": 1536,
+      "altura": 2048,
+      "descricao": "Açaizeiros vistos de cima à beira de um rio calmo, com folhas compridas e cachos de flores claras sob a copa. Ao fundo, floresta e morros sob um céu lilás de entardecer."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/348257222/large.jpeg",
+      "autor": "Cajá-manga",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/197694022",
+      "largura": 1441,
+      "altura": 2048,
+      "descricao": "Touceira de açaizeiros num gramado, com vários troncos finos saindo da mesma base e copas de folhas longas e pendentes, com uma cerca colorida ao fundo."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/325772564/large.jpeg",
+      "autor": "Lucas Kaminski",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/186415829",
+      "largura": 1536,
+      "altura": 2048,
+      "descricao": "Margem de rio de água barrenta com um paredão de açaizeiros de troncos finos e folhas verdes no meio da mata, acima de uma faixa de vegetação baixa."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/638122468/large.jpg",
+      "autor": "liriodobrejoufscar",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/349784270",
+      "largura": 1536,
+      "altura": 2048,
+      "descricao": "Açaizeiros de troncos finos e muito altos, com folhas compridas contra o céu azul com nuvens, no meio de outras árvores da mata."
+    }
+  ],
+  "fatos": [
+    {
+      "id": "acaizeiro-01",
+      "categoria": "papel-ecologico",
+      "curto": "Mais de 90% da polinização do açaí é feita por abelhas nativas da Amazônia.",
+      "longo": "Um estudo da Embrapa com a UFPA e a UFRA, publicado em 2021, mostrou que abelhas nativas fazem mais de 90% da polinização do açaizeiro: as sem ferrão respondem por cerca de 60% e as solitárias, por 35%. Elas carregam pelo menos oito vezes mais pólen que outros insetos.",
+      "fontes": [
+        {
+          "titulo": "Portal Amazônia (estudo Embrapa)",
+          "url": "https://portalamazonia.com/educacao/abelhas-da-amazonia-polinizam-mais-de-90-da-producao-de-acai-revela-estudo-da-embrapa/"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Portal Amazônia sobre Bezerra et al. 2021 (Neotropical Entomology; Embrapa Amazônia Oriental, UFPA, UFRA): >90% da polinização por abelhas nativas (sem ferrão 60%, solitárias 35%); 8 vezes mais pólen. Fonte de imprensa regional citando o estudo; conferir no artigo original se possível."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/431490792/large.jpeg",
+          "alt": "Açaizeiros vistos de cima à beira de um rio calmo, com folhas compridas e cachos de flores claras sob a copa. Ao fundo, floresta e morros sob um céu lilás de entardecer.\n\nFoto: Christoph Moning (CC BY), via iNaturalist: https://www.inaturalist.org/observations/242057611"
+        },
+        "bluesky": {
+          "principal": "🌴 Açaizeiro\n🔬 Euterpe oleracea\n🌳 Amazônia · Cerrado\n\n💡 Mais de 90% da polinização do açaí é feita por abelhas nativas da Amazônia.",
+          "resposta": "📚 Fonte: Portal Amazônia (estudo Embrapa)\nhttps://portalamazonia.com/educacao/abelhas-da-amazonia-polinizam-mais-de-90-da-producao-de-acai-revela-estudo-da-embrapa/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/365244\n📷 Christoph Moning (CC BY)"
+        },
+        "x": "🌴 Açaizeiro (Euterpe oleracea)\n\n💡 Mais de 90% da polinização do açaí é feita por abelhas nativas da Amazônia.",
+        "threads": "🌴 Açaizeiro\n🔬 Euterpe oleracea\n🌳 Amazônia · Cerrado\n\n💡 Um estudo da Embrapa com a UFPA e a UFRA, publicado em 2021, mostrou que abelhas nativas fazem mais de 90% da polinização do açaizeiro: as sem ferrão respondem por cerca de 60% e as solitárias, por 35%. Elas carregam pelo menos oito vezes mais pólen que outros insetos.",
+        "mastodon": "🌴 Açaizeiro\n🔬 Euterpe oleracea\n🌳 Amazônia · Cerrado\n\n💡 Um estudo da Embrapa com a UFPA e a UFRA, publicado em 2021, mostrou que abelhas nativas fazem mais de 90% da polinização do açaizeiro: as sem ferrão respondem por cerca de 60% e as solitárias, por 35%. Elas carregam pelo menos oito vezes mais pólen que outros insetos.\n\n#BiodiversidadeBrasileira #Árvores #Amazônia",
+        "instagram": "🌴 Açaizeiro\n🔬 Euterpe oleracea\n🌳 Amazônia · Cerrado\n\n💡 Um estudo da Embrapa com a UFPA e a UFRA, publicado em 2021, mostrou que abelhas nativas fazem mais de 90% da polinização do açaizeiro: as sem ferrão respondem por cerca de 60% e as solitárias, por 35%. Elas carregam pelo menos oito vezes mais pólen que outros insetos.\n\n📚 Fontes:\nPortal Amazônia (estudo Embrapa): https://portalamazonia.com/educacao/abelhas-da-amazonia-polinizam-mais-de-90-da-producao-de-acai-revela-estudo-da-embrapa/\n📷 Christoph Moning (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Amazônia"
+      }
+    },
+    {
+      "id": "acaizeiro-02",
+      "categoria": "aparencia",
+      "curto": "Cresce em touceiras: vários troncos finos brotam juntos da mesma base, em média 13 por touceira.",
+      "longo": "A principal marca do açaizeiro é a abundância de perfilhos, os brotos que formam touceiras de vários estipes (troncos). Num açaizal adulto, cada touceira tem em média 13 plantas. Por isso ele também é chamado de açaí-de-touceira.",
+      "fontes": [
+        {
+          "titulo": "Embrapa Amazônia Ocidental",
+          "url": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/676163/1/Folderacai.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Folder Embrapa Amazônia Ocidental (2005): abundância de perfilhos; touceiras com média de 13 plantas; nome açaí-de-touceira."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/348257222/large.jpeg",
+          "alt": "Touceira de açaizeiros num gramado, com vários troncos finos saindo da mesma base e copas de folhas longas e pendentes, com uma cerca colorida ao fundo.\n\nFoto: Cajá-manga (CC BY), via iNaturalist: https://www.inaturalist.org/observations/197694022"
+        },
+        "bluesky": {
+          "principal": "🌴 Açaizeiro\n🔬 Euterpe oleracea\n🌳 Amazônia · Cerrado\n\n💡 Cresce em touceiras: vários troncos finos brotam juntos da mesma base, em média 13 por touceira.",
+          "resposta": "📚 Fonte: Embrapa Amazônia Ocidental\nhttps://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/676163/1/Folderacai.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/365244\n📷 Cajá-manga (CC BY)"
+        },
+        "x": "🌴 Açaizeiro (Euterpe oleracea)\n\n💡 Cresce em touceiras: vários troncos finos brotam juntos da mesma base, em média 13 por touceira.",
+        "threads": "🌴 Açaizeiro\n🔬 Euterpe oleracea\n🌳 Amazônia · Cerrado\n\n💡 A principal marca do açaizeiro é a abundância de perfilhos, os brotos que formam touceiras de vários estipes (troncos). Num açaizal adulto, cada touceira tem em média 13 plantas. Por isso ele também é chamado de açaí-de-touceira.",
+        "mastodon": "🌴 Açaizeiro\n🔬 Euterpe oleracea\n🌳 Amazônia · Cerrado\n\n💡 A principal marca do açaizeiro é a abundância de perfilhos, os brotos que formam touceiras de vários estipes (troncos). Num açaizal adulto, cada touceira tem em média 13 plantas. Por isso ele também é chamado de açaí-de-touceira.\n\n#BiodiversidadeBrasileira #Árvores #Amazônia",
+        "instagram": "🌴 Açaizeiro\n🔬 Euterpe oleracea\n🌳 Amazônia · Cerrado\n\n💡 A principal marca do açaizeiro é a abundância de perfilhos, os brotos que formam touceiras de vários estipes (troncos). Num açaizal adulto, cada touceira tem em média 13 plantas. Por isso ele também é chamado de açaí-de-touceira.\n\n📚 Fontes:\nEmbrapa Amazônia Ocidental: https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/676163/1/Folderacai.pdf\n📷 Cajá-manga (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Amazônia"
+      }
+    },
+    {
+      "id": "acaizeiro-03",
+      "categoria": "cultura",
+      "curto": "No Pará, a cadeia do açaí emprega direta ou indiretamente mais de 150 mil pessoas.",
+      "longo": "Colheita, transporte, venda, beneficiamento e indústria do açaí empregam, direta e indiretamente, mais de 150 mil pessoas no Pará. Além de renda, o fruto é um alimento essencial na mesa dos paraenses.",
+      "fontes": [
+        {
+          "titulo": "Embrapa",
+          "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1174949/1/CPAC-2025-Fruticultura-tropical-Acai.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Embrapa, livro Fruticultura tropical (2025), cap. 19 Açaí: mais de 150 mil pessoas empregadas; alimento essencial para os paraenses."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/325772564/large.jpeg",
+          "alt": "Margem de rio de água barrenta com um paredão de açaizeiros de troncos finos e folhas verdes no meio da mata, acima de uma faixa de vegetação baixa.\n\nFoto: Lucas Kaminski (CC BY), via iNaturalist: https://www.inaturalist.org/observations/186415829"
+        },
+        "bluesky": {
+          "principal": "🌴 Açaizeiro\n🔬 Euterpe oleracea\n🌳 Amazônia · Cerrado\n\n💡 No Pará, a cadeia do açaí emprega direta ou indiretamente mais de 150 mil pessoas.",
+          "resposta": "📚 Fonte: Embrapa\nhttps://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1174949/1/CPAC-2025-Fruticultura-tropical-Acai.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/365244\n📷 Lucas Kaminski (CC BY)"
+        },
+        "x": "🌴 Açaizeiro (Euterpe oleracea)\n\n💡 No Pará, a cadeia do açaí emprega direta ou indiretamente mais de 150 mil pessoas.",
+        "threads": "🌴 Açaizeiro\n🔬 Euterpe oleracea\n🌳 Amazônia · Cerrado\n\n💡 Colheita, transporte, venda, beneficiamento e indústria do açaí empregam, direta e indiretamente, mais de 150 mil pessoas no Pará. Além de renda, o fruto é um alimento essencial na mesa dos paraenses.",
+        "mastodon": "🌴 Açaizeiro\n🔬 Euterpe oleracea\n🌳 Amazônia · Cerrado\n\n💡 Colheita, transporte, venda, beneficiamento e indústria do açaí empregam, direta e indiretamente, mais de 150 mil pessoas no Pará. Além de renda, o fruto é um alimento essencial na mesa dos paraenses.\n\n#BiodiversidadeBrasileira #Árvores #Amazônia",
+        "instagram": "🌴 Açaizeiro\n🔬 Euterpe oleracea\n🌳 Amazônia · Cerrado\n\n💡 Colheita, transporte, venda, beneficiamento e indústria do açaí empregam, direta e indiretamente, mais de 150 mil pessoas no Pará. Além de renda, o fruto é um alimento essencial na mesa dos paraenses.\n\n📚 Fontes:\nEmbrapa: https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1174949/1/CPAC-2025-Fruticultura-tropical-Acai.pdf\n📷 Lucas Kaminski (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Amazônia"
+      }
+    },
+    {
+      "id": "acaizeiro-04",
+      "categoria": "habitat",
+      "curto": "É uma palmeira nativa das matas de várzea e de igapó do estuário do rio Amazonas.",
+      "longo": "O açaizeiro é nativo do estuário amazônico, nas matas de várzea e de igapó do baixo Amazonas, do Tocantins e do Maranhão, chegando ao Amapá, às Guianas e à Venezuela. No Brasil ocorre no Pará, Amapá, Maranhão e Tocantins.",
+      "fontes": [
+        {
+          "titulo": "Embrapa Amazônia Ocidental",
+          "url": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/676163/1/Folderacai.pdf"
+        },
+        {
+          "titulo": "Flora e Funga do Brasil",
+          "url": "https://floradobrasil.jbrj.gov.br/FB15713"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Folder Embrapa Amazônia Ocidental: autóctone do estuário amazônico, matas de várzea e igapó. API Flora e Funga do Brasil FB15713: PA, TO, AP, MA; Floresta de Várzea e de Terra Firme."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/638122468/large.jpg",
+          "alt": "Açaizeiros de troncos finos e muito altos, com folhas compridas contra o céu azul com nuvens, no meio de outras árvores da mata.\n\nFoto: liriodobrejoufscar (CC BY), via iNaturalist: https://www.inaturalist.org/observations/349784270"
+        },
+        "bluesky": {
+          "principal": "🌴 Açaizeiro\n🔬 Euterpe oleracea\n🌳 Amazônia · Cerrado\n\n💡 É uma palmeira nativa das matas de várzea e de igapó do estuário do rio Amazonas.",
+          "resposta": "📚 Fonte: Embrapa Amazônia Ocidental\nhttps://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/676163/1/Folderacai.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/365244\n📷 liriodobrejoufscar (CC BY)"
+        },
+        "x": "🌴 Açaizeiro (Euterpe oleracea)\n\n💡 É uma palmeira nativa das matas de várzea e de igapó do estuário do rio Amazonas.",
+        "threads": "🌴 Açaizeiro\n🔬 Euterpe oleracea\n🌳 Amazônia · Cerrado\n\n💡 O açaizeiro é nativo do estuário amazônico, nas matas de várzea e de igapó do baixo Amazonas, do Tocantins e do Maranhão, chegando ao Amapá, às Guianas e à Venezuela. No Brasil ocorre no Pará, Amapá, Maranhão e Tocantins.",
+        "mastodon": "🌴 Açaizeiro\n🔬 Euterpe oleracea\n🌳 Amazônia · Cerrado\n\n💡 O açaizeiro é nativo do estuário amazônico, nas matas de várzea e de igapó do baixo Amazonas, do Tocantins e do Maranhão, chegando ao Amapá, às Guianas e à Venezuela. No Brasil ocorre no Pará, Amapá, Maranhão e Tocantins.\n\n#BiodiversidadeBrasileira #Árvores #Amazônia",
+        "instagram": "🌴 Açaizeiro\n🔬 Euterpe oleracea\n🌳 Amazônia · Cerrado\n\n💡 O açaizeiro é nativo do estuário amazônico, nas matas de várzea e de igapó do baixo Amazonas, do Tocantins e do Maranhão, chegando ao Amapá, às Guianas e à Venezuela. No Brasil ocorre no Pará, Amapá, Maranhão e Tocantins.\n\n📚 Fontes:\nEmbrapa Amazônia Ocidental: https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/676163/1/Folderacai.pdf\nFlora e Funga do Brasil: https://floradobrasil.jbrj.gov.br/FB15713\n📷 liriodobrejoufscar (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Amazônia"
+      }
+    },
+    {
+      "id": "acaizeiro-05",
+      "categoria": "curiosidade",
+      "curto": "Cerca de 95% do açaí do Pará ainda vem de açaizais nativos ou do extrativismo, não de plantações.",
+      "longo": "Aproximadamente 95% da produção paraense vem da colheita em áreas nativas de várzea. Por isso a oferta acompanha o ritmo da natureza: de 70% a 80% dos frutos aparecem entre julho e dezembro, e o preço sobe na entressafra.",
+      "fontes": [
+        {
+          "titulo": "Embrapa",
+          "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1174949/1/CPAC-2025-Fruticultura-tropical-Acai.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Embrapa, Fruticultura tropical (2025), cap. 19: ~95% da produção de áreas nativas ou extrativistas; 70–80% da produção de julho a dezembro; aumento de preço na entressafra."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/431490792/large.jpeg",
+          "alt": "Açaizeiros vistos de cima à beira de um rio calmo, com folhas compridas e cachos de flores claras sob a copa. Ao fundo, floresta e morros sob um céu lilás de entardecer.\n\nFoto: Christoph Moning (CC BY), via iNaturalist: https://www.inaturalist.org/observations/242057611"
+        },
+        "bluesky": {
+          "principal": "🌴 Açaizeiro\n🔬 Euterpe oleracea\n🌳 Amazônia · Cerrado\n\n💡 Cerca de 95% do açaí do Pará ainda vem de açaizais nativos ou do extrativismo, não de plantações.",
+          "resposta": "📚 Fonte: Embrapa\nhttps://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1174949/1/CPAC-2025-Fruticultura-tropical-Acai.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/365244\n📷 Christoph Moning (CC BY)"
+        },
+        "x": "🌴 Açaizeiro (Euterpe oleracea)\n\n💡 Cerca de 95% do açaí do Pará ainda vem de açaizais nativos ou do extrativismo, não de plantações.",
+        "threads": "🌴 Açaizeiro\n🔬 Euterpe oleracea\n🌳 Amazônia · Cerrado\n\n💡 Aproximadamente 95% da produção paraense vem da colheita em áreas nativas de várzea. Por isso a oferta acompanha o ritmo da natureza: de 70% a 80% dos frutos aparecem entre julho e dezembro, e o preço sobe na entressafra.",
+        "mastodon": "🌴 Açaizeiro\n🔬 Euterpe oleracea\n🌳 Amazônia · Cerrado\n\n💡 Aproximadamente 95% da produção paraense vem da colheita em áreas nativas de várzea. Por isso a oferta acompanha o ritmo da natureza: de 70% a 80% dos frutos aparecem entre julho e dezembro, e o preço sobe na entressafra.\n\n#BiodiversidadeBrasileira #Árvores #Amazônia",
+        "instagram": "🌴 Açaizeiro\n🔬 Euterpe oleracea\n🌳 Amazônia · Cerrado\n\n💡 Aproximadamente 95% da produção paraense vem da colheita em áreas nativas de várzea. Por isso a oferta acompanha o ritmo da natureza: de 70% a 80% dos frutos aparecem entre julho e dezembro, e o preço sobe na entressafra.\n\n📚 Fontes:\nEmbrapa: https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1174949/1/CPAC-2025-Fruticultura-tropical-Acai.pdf\n📷 Christoph Moning (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Amazônia"
+      }
+    },
+    {
+      "id": "acaizeiro-06",
+      "categoria": "reproducao",
+      "curto": "O açaizeiro precisa de polinização cruzada: o pólen tem de ir das flores masculinas de uma palmeira para as femininas de outra.",
+      "longo": "Nas flores do açaizeiro, a fase feminina dura de 4 a 8 dias, e o pico de floração vai de março a junho. Só os insetos que levam pólen de outra palmeira até as flores femininas fazem a polinização de fato.",
+      "fontes": [
+        {
+          "titulo": "Portal Amazônia (estudo Embrapa)",
+          "url": "https://portalamazonia.com/educacao/abelhas-da-amazonia-polinizam-mais-de-90-da-producao-de-acai-revela-estudo-da-embrapa/"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Portal Amazônia sobre estudo Embrapa/UFPA/UFRA: polinização cruzada; fase feminina de 4 a 8 dias; pico de floração de março a junho."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/348257222/large.jpeg",
+          "alt": "Touceira de açaizeiros num gramado, com vários troncos finos saindo da mesma base e copas de folhas longas e pendentes, com uma cerca colorida ao fundo.\n\nFoto: Cajá-manga (CC BY), via iNaturalist: https://www.inaturalist.org/observations/197694022"
+        },
+        "bluesky": {
+          "principal": "🌴 Açaizeiro\n🔬 Euterpe oleracea\n🌳 Amazônia · Cerrado\n\n💡 O açaizeiro precisa de polinização cruzada: o pólen tem de ir das flores masculinas de uma palmeira para as femininas de outra.",
+          "resposta": "📚 Fonte: Portal Amazônia (estudo Embrapa)\nhttps://portalamazonia.com/educacao/abelhas-da-amazonia-polinizam-mais-de-90-da-producao-de-acai-revela-estudo-da-embrapa/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/365244\n📷 Cajá-manga (CC BY)"
+        },
+        "x": "🌴 Açaizeiro (Euterpe oleracea)\n\n💡 O açaizeiro precisa de polinização cruzada: o pólen tem de ir das flores masculinas de uma palmeira para as femininas de outra.",
+        "threads": "🌴 Açaizeiro\n🔬 Euterpe oleracea\n🌳 Amazônia · Cerrado\n\n💡 Nas flores do açaizeiro, a fase feminina dura de 4 a 8 dias, e o pico de floração vai de março a junho. Só os insetos que levam pólen de outra palmeira até as flores femininas fazem a polinização de fato.",
+        "mastodon": "🌴 Açaizeiro\n🔬 Euterpe oleracea\n🌳 Amazônia · Cerrado\n\n💡 Nas flores do açaizeiro, a fase feminina dura de 4 a 8 dias, e o pico de floração vai de março a junho. Só os insetos que levam pólen de outra palmeira até as flores femininas fazem a polinização de fato.\n\n#BiodiversidadeBrasileira #Árvores #Amazônia",
+        "instagram": "🌴 Açaizeiro\n🔬 Euterpe oleracea\n🌳 Amazônia · Cerrado\n\n💡 Nas flores do açaizeiro, a fase feminina dura de 4 a 8 dias, e o pico de floração vai de março a junho. Só os insetos que levam pólen de outra palmeira até as flores femininas fazem a polinização de fato.\n\n📚 Fontes:\nPortal Amazônia (estudo Embrapa): https://portalamazonia.com/educacao/abelhas-da-amazonia-polinizam-mais-de-90-da-producao-de-acai-revela-estudo-da-embrapa/\n📷 Cajá-manga (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Amazônia"
+      }
+    },
+    {
+      "id": "acaizeiro-07",
+      "categoria": "aparencia",
+      "curto": "Os troncos são finos e lisos, sem espinhos, e chegam a 15 ou 20 m de altura.",
+      "longo": "O estipe do açaizeiro é delgado e sem espinhos, com 12 a 18 cm de diâmetro e, em média, 15 a 20 m de altura. Os frutos ficam em cachos no alto, junto à copa.",
+      "fontes": [
+        {
+          "titulo": "Embrapa Amazônia Ocidental",
+          "url": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/676163/1/Folderacai.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Folder Embrapa Amazônia Ocidental (2005): estipe delgado, sem espinho, 15 a 20 m de altura e 12 a 18 cm de diâmetro."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/325772564/large.jpeg",
+          "alt": "Margem de rio de água barrenta com um paredão de açaizeiros de troncos finos e folhas verdes no meio da mata, acima de uma faixa de vegetação baixa.\n\nFoto: Lucas Kaminski (CC BY), via iNaturalist: https://www.inaturalist.org/observations/186415829"
+        },
+        "bluesky": {
+          "principal": "🌴 Açaizeiro\n🔬 Euterpe oleracea\n🌳 Amazônia · Cerrado\n\n💡 Os troncos são finos e lisos, sem espinhos, e chegam a 15 ou 20 m de altura.",
+          "resposta": "📚 Fonte: Embrapa Amazônia Ocidental\nhttps://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/676163/1/Folderacai.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/365244\n📷 Lucas Kaminski (CC BY)"
+        },
+        "x": "🌴 Açaizeiro (Euterpe oleracea)\n\n💡 Os troncos são finos e lisos, sem espinhos, e chegam a 15 ou 20 m de altura.",
+        "threads": "🌴 Açaizeiro\n🔬 Euterpe oleracea\n🌳 Amazônia · Cerrado\n\n💡 O estipe do açaizeiro é delgado e sem espinhos, com 12 a 18 cm de diâmetro e, em média, 15 a 20 m de altura. Os frutos ficam em cachos no alto, junto à copa.",
+        "mastodon": "🌴 Açaizeiro\n🔬 Euterpe oleracea\n🌳 Amazônia · Cerrado\n\n💡 O estipe do açaizeiro é delgado e sem espinhos, com 12 a 18 cm de diâmetro e, em média, 15 a 20 m de altura. Os frutos ficam em cachos no alto, junto à copa.\n\n#BiodiversidadeBrasileira #Árvores #Amazônia",
+        "instagram": "🌴 Açaizeiro\n🔬 Euterpe oleracea\n🌳 Amazônia · Cerrado\n\n💡 O estipe do açaizeiro é delgado e sem espinhos, com 12 a 18 cm de diâmetro e, em média, 15 a 20 m de altura. Os frutos ficam em cachos no alto, junto à copa.\n\n📚 Fontes:\nEmbrapa Amazônia Ocidental: https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/676163/1/Folderacai.pdf\n📷 Lucas Kaminski (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Amazônia"
+      }
+    },
+    {
+      "id": "acaizeiro-08",
+      "categoria": "conservacao",
+      "curto": "Um manejo de mínimo impacto dos açaizais nativos pode dobrar a colheita por hectare.",
+      "longo": "Segundo a Embrapa, o chamado manejo de mínimo impacto de açaizal nativo aumenta a produtividade de cerca de 2 para 4 a 5 toneladas por hectare, aproveitando açaizais que já existem na várzea.",
+      "fontes": [
+        {
+          "titulo": "Embrapa",
+          "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1174949/1/CPAC-2025-Fruticultura-tropical-Acai.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Embrapa, Fruticultura tropical (2025), cap. 19: manejo de mínimo impacto de açaizal nativo, de 2 para 4–5 t/ha, com expansão da área de colheita."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/638122468/large.jpg",
+          "alt": "Açaizeiros de troncos finos e muito altos, com folhas compridas contra o céu azul com nuvens, no meio de outras árvores da mata.\n\nFoto: liriodobrejoufscar (CC BY), via iNaturalist: https://www.inaturalist.org/observations/349784270"
+        },
+        "bluesky": {
+          "principal": "🌴 Açaizeiro\n🔬 Euterpe oleracea\n🌳 Amazônia · Cerrado\n\n💡 Um manejo de mínimo impacto dos açaizais nativos pode dobrar a colheita por hectare.",
+          "resposta": "📚 Fonte: Embrapa\nhttps://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1174949/1/CPAC-2025-Fruticultura-tropical-Acai.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/365244\n📷 liriodobrejoufscar (CC BY)"
+        },
+        "x": "🌴 Açaizeiro (Euterpe oleracea)\n\n💡 Um manejo de mínimo impacto dos açaizais nativos pode dobrar a colheita por hectare.",
+        "threads": "🌴 Açaizeiro\n🔬 Euterpe oleracea\n🌳 Amazônia · Cerrado\n\n💡 Segundo a Embrapa, o chamado manejo de mínimo impacto de açaizal nativo aumenta a produtividade de cerca de 2 para 4 a 5 toneladas por hectare, aproveitando açaizais que já existem na várzea.",
+        "mastodon": "🌴 Açaizeiro\n🔬 Euterpe oleracea\n🌳 Amazônia · Cerrado\n\n💡 Segundo a Embrapa, o chamado manejo de mínimo impacto de açaizal nativo aumenta a produtividade de cerca de 2 para 4 a 5 toneladas por hectare, aproveitando açaizais que já existem na várzea.\n\n#BiodiversidadeBrasileira #Árvores #Amazônia",
+        "instagram": "🌴 Açaizeiro\n🔬 Euterpe oleracea\n🌳 Amazônia · Cerrado\n\n💡 Segundo a Embrapa, o chamado manejo de mínimo impacto de açaizal nativo aumenta a produtividade de cerca de 2 para 4 a 5 toneladas por hectare, aproveitando açaizais que já existem na várzea.\n\n📚 Fontes:\nEmbrapa: https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1174949/1/CPAC-2025-Fruticultura-tropical-Acai.pdf\n📷 liriodobrejoufscar (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Amazônia"
+      }
+    },
+    {
+      "id": "acaizeiro-09",
+      "categoria": "alimentacao",
+      "curto": "A polpa é rica em antocianinas, pigmentos roxos, em teores acima dos de acerola, morango e uva.",
+      "longo": "As antocianinas são o principal pigmento do açaí. Na cultivar BRS Pai d'Égua, da Embrapa, passaram de 600 mg por 100 g de polpa, valor superior ao de frutas vermelhas como acerola, morango, pitanga, framboesa e uva.",
+      "fontes": [
+        {
+          "titulo": "Embrapa",
+          "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1174949/1/CPAC-2025-Fruticultura-tropical-Acai.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Embrapa, Fruticultura tropical (2025), cap. 19: antocianinas acima de 600 mg/100 g na cultivar Pai d'Égua; superiores a acerola, morango, pitanga, framboesa e uva."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/431490792/large.jpeg",
+          "alt": "Açaizeiros vistos de cima à beira de um rio calmo, com folhas compridas e cachos de flores claras sob a copa. Ao fundo, floresta e morros sob um céu lilás de entardecer.\n\nFoto: Christoph Moning (CC BY), via iNaturalist: https://www.inaturalist.org/observations/242057611"
+        },
+        "bluesky": {
+          "principal": "🌴 Açaizeiro\n🔬 Euterpe oleracea\n🌳 Amazônia · Cerrado\n\n💡 A polpa é rica em antocianinas, pigmentos roxos, em teores acima dos de acerola, morango e uva.",
+          "resposta": "📚 Fonte: Embrapa\nhttps://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1174949/1/CPAC-2025-Fruticultura-tropical-Acai.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/365244\n📷 Christoph Moning (CC BY)"
+        },
+        "x": "🌴 Açaizeiro (Euterpe oleracea)\n\n💡 A polpa é rica em antocianinas, pigmentos roxos, em teores acima dos de acerola, morango e uva.",
+        "threads": "🌴 Açaizeiro\n🔬 Euterpe oleracea\n🌳 Amazônia · Cerrado\n\n💡 As antocianinas são o principal pigmento do açaí. Na cultivar BRS Pai d'Égua, da Embrapa, passaram de 600 mg por 100 g de polpa, valor superior ao de frutas vermelhas como acerola, morango, pitanga, framboesa e uva.",
+        "mastodon": "🌴 Açaizeiro\n🔬 Euterpe oleracea\n🌳 Amazônia · Cerrado\n\n💡 As antocianinas são o principal pigmento do açaí. Na cultivar BRS Pai d'Égua, da Embrapa, passaram de 600 mg por 100 g de polpa, valor superior ao de frutas vermelhas como acerola, morango, pitanga, framboesa e uva.\n\n#BiodiversidadeBrasileira #Árvores #Amazônia",
+        "instagram": "🌴 Açaizeiro\n🔬 Euterpe oleracea\n🌳 Amazônia · Cerrado\n\n💡 As antocianinas são o principal pigmento do açaí. Na cultivar BRS Pai d'Égua, da Embrapa, passaram de 600 mg por 100 g de polpa, valor superior ao de frutas vermelhas como acerola, morango, pitanga, framboesa e uva.\n\n📚 Fontes:\nEmbrapa: https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1174949/1/CPAC-2025-Fruticultura-tropical-Acai.pdf\n📷 Christoph Moning (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Amazônia"
+      }
+    },
+    {
+      "id": "acaizeiro-10",
+      "categoria": "como-ajudar",
+      "curto": "Açaizais cercados de mata nativa recebem mais abelhas e produzem melhor: floresta em pé também é safra.",
+      "longo": "Segundo os pesquisadores, manter floresta nativa ao redor dos plantios é a melhor opção para o produtor de açaí, porque abriga as abelhas polinizadoras. Plantios menores cercados por mata tendem a render mais que plantios grandes sem vegetação.",
+      "fontes": [
+        {
+          "titulo": "Portal Amazônia (estudo Embrapa)",
+          "url": "https://portalamazonia.com/educacao/abelhas-da-amazonia-polinizam-mais-de-90-da-producao-de-acai-revela-estudo-da-embrapa/"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Portal Amazônia sobre estudo Embrapa: manter floresta nativa ao redor é a melhor opção; plantios menores cercados por floresta tendem a render mais."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/348257222/large.jpeg",
+          "alt": "Touceira de açaizeiros num gramado, com vários troncos finos saindo da mesma base e copas de folhas longas e pendentes, com uma cerca colorida ao fundo.\n\nFoto: Cajá-manga (CC BY), via iNaturalist: https://www.inaturalist.org/observations/197694022"
+        },
+        "bluesky": {
+          "principal": "🌴 Açaizeiro\n🔬 Euterpe oleracea\n🌳 Amazônia · Cerrado\n\n💡 Açaizais cercados de mata nativa recebem mais abelhas e produzem melhor: floresta em pé também é safra.",
+          "resposta": "📚 Fonte: Portal Amazônia (estudo Embrapa)\nhttps://portalamazonia.com/educacao/abelhas-da-amazonia-polinizam-mais-de-90-da-producao-de-acai-revela-estudo-da-embrapa/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/365244\n📷 Cajá-manga (CC BY)"
+        },
+        "x": "🌴 Açaizeiro (Euterpe oleracea)\n\n💡 Açaizais cercados de mata nativa recebem mais abelhas e produzem melhor: floresta em pé também é safra.",
+        "threads": "🌴 Açaizeiro\n🔬 Euterpe oleracea\n🌳 Amazônia · Cerrado\n\n💡 Segundo os pesquisadores, manter floresta nativa ao redor dos plantios é a melhor opção para o produtor de açaí, porque abriga as abelhas polinizadoras. Plantios menores cercados por mata tendem a render mais que plantios grandes sem vegetação.",
+        "mastodon": "🌴 Açaizeiro\n🔬 Euterpe oleracea\n🌳 Amazônia · Cerrado\n\n💡 Segundo os pesquisadores, manter floresta nativa ao redor dos plantios é a melhor opção para o produtor de açaí, porque abriga as abelhas polinizadoras. Plantios menores cercados por mata tendem a render mais que plantios grandes sem vegetação.\n\n#BiodiversidadeBrasileira #Árvores #Amazônia",
+        "instagram": "🌴 Açaizeiro\n🔬 Euterpe oleracea\n🌳 Amazônia · Cerrado\n\n💡 Segundo os pesquisadores, manter floresta nativa ao redor dos plantios é a melhor opção para o produtor de açaí, porque abriga as abelhas polinizadoras. Plantios menores cercados por mata tendem a render mais que plantios grandes sem vegetação.\n\n📚 Fontes:\nPortal Amazônia (estudo Embrapa): https://portalamazonia.com/educacao/abelhas-da-amazonia-polinizam-mais-de-90-da-producao-de-acai-revela-estudo-da-embrapa/\n📷 Cajá-manga (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Amazônia"
+      }
+    },
+    {
+      "id": "acaizeiro-11",
+      "categoria": "reproducao",
+      "curto": "O fruto fica no ponto cerca de seis meses depois da flor, quando a casca escurece e ganha um pó acinzentado.",
+      "longo": "O ponto certo de colheita é quando a casca do açaí fica escura e coberta por uma camada acinzentada que parece pó, cerca de seis meses após o florescimento. Os cachos são colhidos sem deixar os frutos tocarem o chão.",
+      "fontes": [
+        {
+          "titulo": "Embrapa Amazônia Ocidental",
+          "url": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/676163/1/Folderacai.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Folder Embrapa Amazônia Ocidental (2005), Colheita: casca escura com camada acinzentada, seis meses após o florescimento; frutos sem contato com o solo."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/325772564/large.jpeg",
+          "alt": "Margem de rio de água barrenta com um paredão de açaizeiros de troncos finos e folhas verdes no meio da mata, acima de uma faixa de vegetação baixa.\n\nFoto: Lucas Kaminski (CC BY), via iNaturalist: https://www.inaturalist.org/observations/186415829"
+        },
+        "bluesky": {
+          "principal": "🌴 Açaizeiro\n🔬 Euterpe oleracea\n🌳 Amazônia · Cerrado\n\n💡 O fruto fica no ponto cerca de seis meses depois da flor, quando a casca escurece e ganha um pó acinzentado.",
+          "resposta": "📚 Fonte: Embrapa Amazônia Ocidental\nhttps://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/676163/1/Folderacai.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/365244\n📷 Lucas Kaminski (CC BY)"
+        },
+        "x": "🌴 Açaizeiro (Euterpe oleracea)\n\n💡 O fruto fica no ponto cerca de seis meses depois da flor, quando a casca escurece e ganha um pó acinzentado.",
+        "threads": "🌴 Açaizeiro\n🔬 Euterpe oleracea\n🌳 Amazônia · Cerrado\n\n💡 O ponto certo de colheita é quando a casca do açaí fica escura e coberta por uma camada acinzentada que parece pó, cerca de seis meses após o florescimento. Os cachos são colhidos sem deixar os frutos tocarem o chão.",
+        "mastodon": "🌴 Açaizeiro\n🔬 Euterpe oleracea\n🌳 Amazônia · Cerrado\n\n💡 O ponto certo de colheita é quando a casca do açaí fica escura e coberta por uma camada acinzentada que parece pó, cerca de seis meses após o florescimento. Os cachos são colhidos sem deixar os frutos tocarem o chão.\n\n#BiodiversidadeBrasileira #Árvores #Amazônia",
+        "instagram": "🌴 Açaizeiro\n🔬 Euterpe oleracea\n🌳 Amazônia · Cerrado\n\n💡 O ponto certo de colheita é quando a casca do açaí fica escura e coberta por uma camada acinzentada que parece pó, cerca de seis meses após o florescimento. Os cachos são colhidos sem deixar os frutos tocarem o chão.\n\n📚 Fontes:\nEmbrapa Amazônia Ocidental: https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/676163/1/Folderacai.pdf\n📷 Lucas Kaminski (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Amazônia"
+      }
+    },
+    {
+      "id": "acaizeiro-12",
+      "categoria": "papel-ecologico",
+      "curto": "A arapuá e a olho-de-vidro, abelhas sem ferrão, estão entre as campeãs da polinização do açaí.",
+      "longo": "Entre as polinizadoras mais importantes do açaizeiro estão abelhas sem ferrão do gênero Trigona, como a arapuá (Trigona branneri) e a olho-de-vidro (Trigona pallens), e abelhas solitárias da família Halictidae. Mais de 70 espécies de insetos transportam pólen da palmeira.",
+      "fontes": [
+        {
+          "titulo": "Portal Amazônia (estudo Embrapa)",
+          "url": "https://portalamazonia.com/educacao/abelhas-da-amazonia-polinizam-mais-de-90-da-producao-de-acai-revela-estudo-da-embrapa/"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Portal Amazônia sobre estudo Embrapa: arapuá (Trigona branneri), olho-de-vidro (T. pallens), Halictidae (Augochloropsis, Dialictus); mais de 70 espécies de insetos com pólen."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/638122468/large.jpg",
+          "alt": "Açaizeiros de troncos finos e muito altos, com folhas compridas contra o céu azul com nuvens, no meio de outras árvores da mata.\n\nFoto: liriodobrejoufscar (CC BY), via iNaturalist: https://www.inaturalist.org/observations/349784270"
+        },
+        "bluesky": {
+          "principal": "🌴 Açaizeiro\n🔬 Euterpe oleracea\n🌳 Amazônia · Cerrado\n\n💡 A arapuá e a olho-de-vidro, abelhas sem ferrão, estão entre as campeãs da polinização do açaí.",
+          "resposta": "📚 Fonte: Portal Amazônia (estudo Embrapa)\nhttps://portalamazonia.com/educacao/abelhas-da-amazonia-polinizam-mais-de-90-da-producao-de-acai-revela-estudo-da-embrapa/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/365244\n📷 liriodobrejoufscar (CC BY)"
+        },
+        "x": "🌴 Açaizeiro (Euterpe oleracea)\n\n💡 A arapuá e a olho-de-vidro, abelhas sem ferrão, estão entre as campeãs da polinização do açaí.",
+        "threads": "🌴 Açaizeiro\n🔬 Euterpe oleracea\n🌳 Amazônia · Cerrado\n\n💡 Entre as polinizadoras mais importantes do açaizeiro estão abelhas sem ferrão do gênero Trigona, como a arapuá (Trigona branneri) e a olho-de-vidro (Trigona pallens), e abelhas solitárias da família Halictidae. Mais de 70 espécies de insetos transportam pólen da palmeira.",
+        "mastodon": "🌴 Açaizeiro\n🔬 Euterpe oleracea\n🌳 Amazônia · Cerrado\n\n💡 Entre as polinizadoras mais importantes do açaizeiro estão abelhas sem ferrão do gênero Trigona, como a arapuá (Trigona branneri) e a olho-de-vidro (Trigona pallens), e abelhas solitárias da família Halictidae. Mais de 70 espécies de insetos transportam pólen da palmeira.\n\n#BiodiversidadeBrasileira #Árvores #Amazônia",
+        "instagram": "🌴 Açaizeiro\n🔬 Euterpe oleracea\n🌳 Amazônia · Cerrado\n\n💡 Entre as polinizadoras mais importantes do açaizeiro estão abelhas sem ferrão do gênero Trigona, como a arapuá (Trigona branneri) e a olho-de-vidro (Trigona pallens), e abelhas solitárias da família Halictidae. Mais de 70 espécies de insetos transportam pólen da palmeira.\n\n📚 Fontes:\nPortal Amazônia (estudo Embrapa): https://portalamazonia.com/educacao/abelhas-da-amazonia-polinizam-mais-de-90-da-producao-de-acai-revela-estudo-da-embrapa/\n📷 liriodobrejoufscar (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Amazônia"
+      }
+    },
+    {
+      "id": "acaizeiro-13",
+      "categoria": "ciencia",
+      "curto": "A Embrapa já lançou duas variedades de açaí melhoradas: BRS Pará, em 2005, e BRS Pai d'Égua, em 2019.",
+      "longo": "O programa de melhoramento genético da Embrapa Amazônia Oriental, em Belém, lançou as cultivares BRS Pará (2005) e BRS Pai d'Égua (2019), selecionadas a partir de açaizeiros nativos coletados no arquipélago do Marajó. Uma das metas é produzir fruto também na entressafra.",
+      "fontes": [
+        {
+          "titulo": "Embrapa",
+          "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1174949/1/CPAC-2025-Fruticultura-tropical-Acai.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Embrapa, Fruticultura tropical (2025), cap. 19: BRS Pará (2005) e BRS Pai D'Égua (2019); progênies coletadas em Afuá e Chaves (PA), municípios do Marajó; estratégia contra a entressafra."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/431490792/large.jpeg",
+          "alt": "Açaizeiros vistos de cima à beira de um rio calmo, com folhas compridas e cachos de flores claras sob a copa. Ao fundo, floresta e morros sob um céu lilás de entardecer.\n\nFoto: Christoph Moning (CC BY), via iNaturalist: https://www.inaturalist.org/observations/242057611"
+        },
+        "bluesky": {
+          "principal": "🌴 Açaizeiro\n🔬 Euterpe oleracea\n🌳 Amazônia · Cerrado\n\n💡 A Embrapa já lançou duas variedades de açaí melhoradas: BRS Pará, em 2005, e BRS Pai d'Égua, em 2019.",
+          "resposta": "📚 Fonte: Embrapa\nhttps://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1174949/1/CPAC-2025-Fruticultura-tropical-Acai.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/365244\n📷 Christoph Moning (CC BY)"
+        },
+        "x": "🌴 Açaizeiro (Euterpe oleracea)\n\n💡 A Embrapa já lançou duas variedades de açaí melhoradas: BRS Pará, em 2005, e BRS Pai d'Égua, em 2019.",
+        "threads": "🌴 Açaizeiro\n🔬 Euterpe oleracea\n🌳 Amazônia · Cerrado\n\n💡 O programa de melhoramento genético da Embrapa Amazônia Oriental, em Belém, lançou as cultivares BRS Pará (2005) e BRS Pai d'Égua (2019), selecionadas a partir de açaizeiros nativos coletados no arquipélago do Marajó. Uma das metas é produzir fruto também na entressafra.",
+        "mastodon": "🌴 Açaizeiro\n🔬 Euterpe oleracea\n🌳 Amazônia · Cerrado\n\n💡 O programa de melhoramento genético da Embrapa Amazônia Oriental, em Belém, lançou as cultivares BRS Pará (2005) e BRS Pai d'Égua (2019), selecionadas a partir de açaizeiros nativos coletados no arquipélago do Marajó. Uma das metas é produzir fruto também na entressafra.\n\n#BiodiversidadeBrasileira #Árvores #Amazônia",
+        "instagram": "🌴 Açaizeiro\n🔬 Euterpe oleracea\n🌳 Amazônia · Cerrado\n\n💡 O programa de melhoramento genético da Embrapa Amazônia Oriental, em Belém, lançou as cultivares BRS Pará (2005) e BRS Pai d'Égua (2019), selecionadas a partir de açaizeiros nativos coletados no arquipélago do Marajó. Uma das metas é produzir fruto também na entressafra.\n\n📚 Fontes:\nEmbrapa: https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1174949/1/CPAC-2025-Fruticultura-tropical-Acai.pdf\n📷 Christoph Moning (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Amazônia"
+      }
+    },
+    {
+      "id": "acaizeiro-14",
+      "categoria": "recorde",
+      "curto": "Em 2018, o Pará colheu cerca de 1,4 milhão de toneladas de açaí, em quase 200 mil hectares.",
+      "longo": "Dados do IBGE citados pela Embrapa mostram que o Pará produziu cerca de 1,4 milhão de toneladas de açaí em 2018, em quase 200 mil hectares. A produção nacional movimentou quase R$ 5 bilhões em 2020.",
+      "fontes": [
+        {
+          "titulo": "Portal Amazônia (estudo Embrapa)",
+          "url": "https://portalamazonia.com/educacao/abelhas-da-amazonia-polinizam-mais-de-90-da-producao-de-acai-revela-estudo-da-embrapa/"
+        },
+        {
+          "titulo": "Embrapa",
+          "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1174949/1/CPAC-2025-Fruticultura-tropical-Acai.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Portal Amazônia: 1,4 milhão de t em quase 200 mil ha em 2018 (IBGE). Embrapa, Fruticultura tropical (2025): quase R$ 5 bilhões em 2020."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/348257222/large.jpeg",
+          "alt": "Touceira de açaizeiros num gramado, com vários troncos finos saindo da mesma base e copas de folhas longas e pendentes, com uma cerca colorida ao fundo.\n\nFoto: Cajá-manga (CC BY), via iNaturalist: https://www.inaturalist.org/observations/197694022"
+        },
+        "bluesky": {
+          "principal": "🌴 Açaizeiro\n🔬 Euterpe oleracea\n🌳 Amazônia · Cerrado\n\n💡 Em 2018, o Pará colheu cerca de 1,4 milhão de toneladas de açaí, em quase 200 mil hectares.",
+          "resposta": "📚 Fonte: Portal Amazônia (estudo Embrapa)\nhttps://portalamazonia.com/educacao/abelhas-da-amazonia-polinizam-mais-de-90-da-producao-de-acai-revela-estudo-da-embrapa/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/365244\n📷 Cajá-manga (CC BY)"
+        },
+        "x": "🌴 Açaizeiro (Euterpe oleracea)\n\n💡 Em 2018, o Pará colheu cerca de 1,4 milhão de toneladas de açaí, em quase 200 mil hectares.",
+        "threads": "🌴 Açaizeiro\n🔬 Euterpe oleracea\n🌳 Amazônia · Cerrado\n\n💡 Dados do IBGE citados pela Embrapa mostram que o Pará produziu cerca de 1,4 milhão de toneladas de açaí em 2018, em quase 200 mil hectares. A produção nacional movimentou quase R$ 5 bilhões em 2020.",
+        "mastodon": "🌴 Açaizeiro\n🔬 Euterpe oleracea\n🌳 Amazônia · Cerrado\n\n💡 Dados do IBGE citados pela Embrapa mostram que o Pará produziu cerca de 1,4 milhão de toneladas de açaí em 2018, em quase 200 mil hectares. A produção nacional movimentou quase R$ 5 bilhões em 2020.\n\n#BiodiversidadeBrasileira #Árvores #Amazônia",
+        "instagram": "🌴 Açaizeiro\n🔬 Euterpe oleracea\n🌳 Amazônia · Cerrado\n\n💡 Dados do IBGE citados pela Embrapa mostram que o Pará produziu cerca de 1,4 milhão de toneladas de açaí em 2018, em quase 200 mil hectares. A produção nacional movimentou quase R$ 5 bilhões em 2020.\n\n📚 Fontes:\nPortal Amazônia (estudo Embrapa): https://portalamazonia.com/educacao/abelhas-da-amazonia-polinizam-mais-de-90-da-producao-de-acai-revela-estudo-da-embrapa/\nEmbrapa: https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1174949/1/CPAC-2025-Fruticultura-tropical-Acai.pdf\n📷 Cajá-manga (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Amazônia"
+      }
+    },
+    {
+      "id": "acaizeiro-15",
+      "categoria": "curiosidade",
+      "curto": "Existe outro açaí, o açaí-do-amazonas, que cresce sozinho, com um tronco só, e pode chegar a 35 m.",
+      "longo": "Além do açaí-do-pará (Euterpe oleracea), de touceira, há o açaí-do-amazonas ou açaí-solteiro (Euterpe precatoria), sem perfilhos, com um único tronco que atinge em média 20 m e pode chegar a 35 m. Ele ocorre no alto Amazonas, Acre e Mato Grosso.",
+      "fontes": [
+        {
+          "titulo": "Embrapa Amazônia Ocidental",
+          "url": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/676163/1/Folderacai.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Folder Embrapa Amazônia Ocidental (2005): E. precatoria sem perfilhos, monocaule, média 20 m, até 35 m; distribuição."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/325772564/large.jpeg",
+          "alt": "Margem de rio de água barrenta com um paredão de açaizeiros de troncos finos e folhas verdes no meio da mata, acima de uma faixa de vegetação baixa.\n\nFoto: Lucas Kaminski (CC BY), via iNaturalist: https://www.inaturalist.org/observations/186415829"
+        },
+        "bluesky": {
+          "principal": "🌴 Açaizeiro\n🔬 Euterpe oleracea\n🌳 Amazônia · Cerrado\n\n💡 Existe outro açaí, o açaí-do-amazonas, que cresce sozinho, com um tronco só, e pode chegar a 35 m.",
+          "resposta": "📚 Fonte: Embrapa Amazônia Ocidental\nhttps://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/676163/1/Folderacai.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/365244\n📷 Lucas Kaminski (CC BY)"
+        },
+        "x": "🌴 Açaizeiro (Euterpe oleracea)\n\n💡 Existe outro açaí, o açaí-do-amazonas, que cresce sozinho, com um tronco só, e pode chegar a 35 m.",
+        "threads": "🌴 Açaizeiro\n🔬 Euterpe oleracea\n🌳 Amazônia · Cerrado\n\n💡 Além do açaí-do-pará (Euterpe oleracea), de touceira, há o açaí-do-amazonas ou açaí-solteiro (Euterpe precatoria), sem perfilhos, com um único tronco que atinge em média 20 m e pode chegar a 35 m. Ele ocorre no alto Amazonas, Acre e Mato Grosso.",
+        "mastodon": "🌴 Açaizeiro\n🔬 Euterpe oleracea\n🌳 Amazônia · Cerrado\n\n💡 Além do açaí-do-pará (Euterpe oleracea), de touceira, há o açaí-do-amazonas ou açaí-solteiro (Euterpe precatoria), sem perfilhos, com um único tronco que atinge em média 20 m e pode chegar a 35 m. Ele ocorre no alto Amazonas, Acre e Mato Grosso.\n\n#BiodiversidadeBrasileira #Árvores #Amazônia",
+        "instagram": "🌴 Açaizeiro\n🔬 Euterpe oleracea\n🌳 Amazônia · Cerrado\n\n💡 Além do açaí-do-pará (Euterpe oleracea), de touceira, há o açaí-do-amazonas ou açaí-solteiro (Euterpe precatoria), sem perfilhos, com um único tronco que atinge em média 20 m e pode chegar a 35 m. Ele ocorre no alto Amazonas, Acre e Mato Grosso.\n\n📚 Fontes:\nEmbrapa Amazônia Ocidental: https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/676163/1/Folderacai.pdf\n📷 Lucas Kaminski (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Amazônia"
+      }
+    },
+    {
+      "id": "acaizeiro-16",
+      "categoria": "como-ajudar",
+      "curto": "Colônias de abelhas sem ferrão perto do açaizal podem aumentar a produção, segundo pesquisadores.",
+      "longo": "Colocar colmeias de abelhas sem ferrão pode ajudar a produção de açaí, principalmente onde a mata do entorno foi derrubada. Um produtor de Santa Bárbara (PA) relatou cerca de 30% a mais de frutos depois de receber colônias.",
+      "fontes": [
+        {
+          "titulo": "Portal Amazônia (estudo Embrapa)",
+          "url": "https://portalamazonia.com/educacao/abelhas-da-amazonia-polinizam-mais-de-90-da-producao-de-acai-revela-estudo-da-embrapa/"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Portal Amazônia: colmeias de sem ferrão podem aumentar a produção, sobretudo com desmatamento no entorno; relato de produtor (Fernando Miranda) de ~30% de aumento. O relato é de um produtor, não resultado do estudo."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/638122468/large.jpg",
+          "alt": "Açaizeiros de troncos finos e muito altos, com folhas compridas contra o céu azul com nuvens, no meio de outras árvores da mata.\n\nFoto: liriodobrejoufscar (CC BY), via iNaturalist: https://www.inaturalist.org/observations/349784270"
+        },
+        "bluesky": {
+          "principal": "🌴 Açaizeiro\n🔬 Euterpe oleracea\n🌳 Amazônia · Cerrado\n\n💡 Colônias de abelhas sem ferrão perto do açaizal podem aumentar a produção, segundo pesquisadores.",
+          "resposta": "📚 Fonte: Portal Amazônia (estudo Embrapa)\nhttps://portalamazonia.com/educacao/abelhas-da-amazonia-polinizam-mais-de-90-da-producao-de-acai-revela-estudo-da-embrapa/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/365244\n📷 liriodobrejoufscar (CC BY)"
+        },
+        "x": "🌴 Açaizeiro (Euterpe oleracea)\n\n💡 Colônias de abelhas sem ferrão perto do açaizal podem aumentar a produção, segundo pesquisadores.",
+        "threads": "🌴 Açaizeiro\n🔬 Euterpe oleracea\n🌳 Amazônia · Cerrado\n\n💡 Colocar colmeias de abelhas sem ferrão pode ajudar a produção de açaí, principalmente onde a mata do entorno foi derrubada. Um produtor de Santa Bárbara (PA) relatou cerca de 30% a mais de frutos depois de receber colônias.",
+        "mastodon": "🌴 Açaizeiro\n🔬 Euterpe oleracea\n🌳 Amazônia · Cerrado\n\n💡 Colocar colmeias de abelhas sem ferrão pode ajudar a produção de açaí, principalmente onde a mata do entorno foi derrubada. Um produtor de Santa Bárbara (PA) relatou cerca de 30% a mais de frutos depois de receber colônias.\n\n#BiodiversidadeBrasileira #Árvores #Amazônia",
+        "instagram": "🌴 Açaizeiro\n🔬 Euterpe oleracea\n🌳 Amazônia · Cerrado\n\n💡 Colocar colmeias de abelhas sem ferrão pode ajudar a produção de açaí, principalmente onde a mata do entorno foi derrubada. Um produtor de Santa Bárbara (PA) relatou cerca de 30% a mais de frutos depois de receber colônias.\n\n📚 Fontes:\nPortal Amazônia (estudo Embrapa): https://portalamazonia.com/educacao/abelhas-da-amazonia-polinizam-mais-de-90-da-producao-de-acai-revela-estudo-da-embrapa/\n📷 liriodobrejoufscar (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Amazônia"
+      }
+    },
+    {
+      "id": "acaizeiro-17",
+      "categoria": "reproducao",
+      "curto": "As sementes de açaí germinam em cerca de 30 dias, se semeadas logo depois de tirar a polpa.",
+      "longo": "A propagação do açaizeiro é feita principalmente por sementes. Depois de despolpadas e lavadas, elas devem ser semeadas o quanto antes, e o tempo normal de germinação é de cerca de 30 dias.",
+      "fontes": [
+        {
+          "titulo": "Embrapa Amazônia Ocidental",
+          "url": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/676163/1/Folderacai.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Folder Embrapa Amazônia Ocidental (2005), Propagação: semeadura o mais rápido possível; germinação em 30 dias."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/431490792/large.jpeg",
+          "alt": "Açaizeiros vistos de cima à beira de um rio calmo, com folhas compridas e cachos de flores claras sob a copa. Ao fundo, floresta e morros sob um céu lilás de entardecer.\n\nFoto: Christoph Moning (CC BY), via iNaturalist: https://www.inaturalist.org/observations/242057611"
+        },
+        "bluesky": {
+          "principal": "🌴 Açaizeiro\n🔬 Euterpe oleracea\n🌳 Amazônia · Cerrado\n\n💡 As sementes de açaí germinam em cerca de 30 dias, se semeadas logo depois de tirar a polpa.",
+          "resposta": "📚 Fonte: Embrapa Amazônia Ocidental\nhttps://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/676163/1/Folderacai.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/365244\n📷 Christoph Moning (CC BY)"
+        },
+        "x": "🌴 Açaizeiro (Euterpe oleracea)\n\n💡 As sementes de açaí germinam em cerca de 30 dias, se semeadas logo depois de tirar a polpa.",
+        "threads": "🌴 Açaizeiro\n🔬 Euterpe oleracea\n🌳 Amazônia · Cerrado\n\n💡 A propagação do açaizeiro é feita principalmente por sementes. Depois de despolpadas e lavadas, elas devem ser semeadas o quanto antes, e o tempo normal de germinação é de cerca de 30 dias.",
+        "mastodon": "🌴 Açaizeiro\n🔬 Euterpe oleracea\n🌳 Amazônia · Cerrado\n\n💡 A propagação do açaizeiro é feita principalmente por sementes. Depois de despolpadas e lavadas, elas devem ser semeadas o quanto antes, e o tempo normal de germinação é de cerca de 30 dias.\n\n#BiodiversidadeBrasileira #Árvores #Amazônia",
+        "instagram": "🌴 Açaizeiro\n🔬 Euterpe oleracea\n🌳 Amazônia · Cerrado\n\n💡 A propagação do açaizeiro é feita principalmente por sementes. Depois de despolpadas e lavadas, elas devem ser semeadas o quanto antes, e o tempo normal de germinação é de cerca de 30 dias.\n\n📚 Fontes:\nEmbrapa Amazônia Ocidental: https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/676163/1/Folderacai.pdf\n📷 Christoph Moning (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Amazônia"
+      }
+    },
+    {
+      "id": "acaizeiro-18",
+      "categoria": "cultura",
+      "curto": "O açaí é a fruta nativa da Amazônia que mais ganhou área plantada nos últimos anos.",
+      "longo": "Com a procura crescente pela polpa no Brasil e no exterior, o açaí se tornou a fruteira nativa da Amazônia com maior expansão de área cultivada. As exportações se concentram nos Estados Unidos e no Japão.",
+      "fontes": [
+        {
+          "titulo": "Embrapa",
+          "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1174949/1/CPAC-2025-Fruticultura-tropical-Acai.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Embrapa, Fruticultura tropical (2025), cap. 19: fruteira nativa da Amazônia com maior expansão de área cultivada; exportações polarizadas por EUA e Japão."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/348257222/large.jpeg",
+          "alt": "Touceira de açaizeiros num gramado, com vários troncos finos saindo da mesma base e copas de folhas longas e pendentes, com uma cerca colorida ao fundo.\n\nFoto: Cajá-manga (CC BY), via iNaturalist: https://www.inaturalist.org/observations/197694022"
+        },
+        "bluesky": {
+          "principal": "🌴 Açaizeiro\n🔬 Euterpe oleracea\n🌳 Amazônia · Cerrado\n\n💡 O açaí é a fruta nativa da Amazônia que mais ganhou área plantada nos últimos anos.",
+          "resposta": "📚 Fonte: Embrapa\nhttps://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1174949/1/CPAC-2025-Fruticultura-tropical-Acai.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/365244\n📷 Cajá-manga (CC BY)"
+        },
+        "x": "🌴 Açaizeiro (Euterpe oleracea)\n\n💡 O açaí é a fruta nativa da Amazônia que mais ganhou área plantada nos últimos anos.",
+        "threads": "🌴 Açaizeiro\n🔬 Euterpe oleracea\n🌳 Amazônia · Cerrado\n\n💡 Com a procura crescente pela polpa no Brasil e no exterior, o açaí se tornou a fruteira nativa da Amazônia com maior expansão de área cultivada. As exportações se concentram nos Estados Unidos e no Japão.",
+        "mastodon": "🌴 Açaizeiro\n🔬 Euterpe oleracea\n🌳 Amazônia · Cerrado\n\n💡 Com a procura crescente pela polpa no Brasil e no exterior, o açaí se tornou a fruteira nativa da Amazônia com maior expansão de área cultivada. As exportações se concentram nos Estados Unidos e no Japão.\n\n#BiodiversidadeBrasileira #Árvores #Amazônia",
+        "instagram": "🌴 Açaizeiro\n🔬 Euterpe oleracea\n🌳 Amazônia · Cerrado\n\n💡 Com a procura crescente pela polpa no Brasil e no exterior, o açaí se tornou a fruteira nativa da Amazônia com maior expansão de área cultivada. As exportações se concentram nos Estados Unidos e no Japão.\n\n📚 Fontes:\nEmbrapa: https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1174949/1/CPAC-2025-Fruticultura-tropical-Acai.pdf\n📷 Cajá-manga (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Amazônia"
+      }
+    }
+  ],
+  "atualizado_em": "2026-11-27"
+}

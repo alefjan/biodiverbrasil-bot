@@ -1,0 +1,658 @@
+{
+  "id": "cupuacuzeiro",
+  "nome": "cupuaçuzeiro",
+  "artigo": "o",
+  "cientifico": "Theobroma grandiflorum",
+  "grupo": "arvore",
+  "emoji": "🌳",
+  "tipo": "conhecida",
+  "outros_nomes": [
+    "cupuaçu",
+    "cupu",
+    "pupu ou pupuaçu (Maranhão)",
+    "cacau-cupuaçu (Bahia)"
+  ],
+  "biomas": [
+    "Amazônia"
+  ],
+  "endemica_brasil": false,
+  "status_brasil": {
+    "sigla": "NE",
+    "fonte": {
+      "titulo": "Portaria GM/MMA 1.783/2026",
+      "url": "https://dados.mma.gov.br/dataset/41a79b71-445f-4a6a-8c70-d46af991292a/resource/c724ad59-cf6d-4cf8-a513-997e927260e2/download/portaria_gm_mma_1783_2026_dou.pdf"
+    },
+    "nota": "Não consta da lista nacional de ameaçadas (Portaria GM/MMA 1.783/2026 (lista nacional da flora ameaçada vigente, de 26/10/2026, que revogou a 148/2022)). Sem avaliação nacional LC aberta (a ficha do CNCFlora exige JavaScript), por isso NE. A área de origem é brasileira (sul do Pará e noroeste do Maranhão), mas a espécie é cultivada em vários países; por isso endemica_brasil ficou false."
+  },
+  "fotos": [
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/337897293/large.jpeg",
+      "autor": "Márcia Martins",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/192476437",
+      "largura": 1531,
+      "altura": 2048,
+      "descricao": "Um cupuaçu grande e alongado, de casca marrom-alaranjada e aveludada, pendurado sob um galho grosso, entre folhas verdes compridas."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/31152366/large.jpeg",
+      "autor": "Steven Bodzin",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/20185280",
+      "largura": 2048,
+      "altura": 1365,
+      "descricao": "Um cupuaçu oval, de casca marrom e aveludada, pendurado num galho ao lado do tronco acinzentado da árvore, com folhas verdes desfocadas ao fundo."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/429793132/large.jpg",
+      "autor": "NINA WENÓLI",
+      "licenca": "cc0",
+      "link": "https://www.inaturalist.org/observations/241177054",
+      "largura": 1024,
+      "altura": 683,
+      "descricao": "Um cupuaçu marrom-avermelhado, de casca aveludada, preso a um galho fino entre folhas verdes, com fundo escuro de mata."
+    }
+  ],
+  "fatos": [
+    {
+      "id": "cupuacuzeiro-01",
+      "categoria": "cultura",
+      "curto": "\"Cupuaçu\" vem do tupi: kupu, \"parecido com o cacau\", e uasu, \"grande\". Ou seja, um cacauzão.",
+      "longo": "O nome tem origem tupi: kupu significa algo como \"que parece com o cacau\" e uasu, \"grande\". Pelo Brasil e vizinhos, ele também é chamado de cupu, pupuaçu, cacau-cupuaçu, cupuazur (Peru) e cacau blanco (América Central).",
+      "fontes": [
+        {
+          "titulo": "Embrapa – Plantas para o Futuro",
+          "url": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1144579/1/Plantas-para-o-Futuro-Norte-519-542.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Etimologia e nomes regionais conferidos no capítulo da Embrapa (Plantas para o Futuro – Região Norte)."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/337897293/large.jpeg",
+          "alt": "Um cupuaçu grande e alongado, de casca marrom-alaranjada e aveludada, pendurado sob um galho grosso, entre folhas verdes compridas.\n\nFoto: Márcia Martins (CC BY), via iNaturalist: https://www.inaturalist.org/observations/192476437"
+        },
+        "bluesky": {
+          "principal": "🌳 Cupuaçuzeiro\n🔬 Theobroma grandiflorum\n🌳 Amazônia\n\n💡 \"Cupuaçu\" vem do tupi: kupu, \"parecido com o cacau\", e uasu, \"grande\". Ou seja, um cacauzão.",
+          "resposta": "📚 Fonte: Embrapa – Plantas para o Futuro\nhttps://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1144579/1/Plantas-para-o-Futuro-Norte-519-542.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/332439\n📷 Márcia Martins (CC BY)"
+        },
+        "x": "🌳 Cupuaçuzeiro (Theobroma grandiflorum)\n\n💡 \"Cupuaçu\" vem do tupi: kupu, \"parecido com o cacau\", e uasu, \"grande\". Ou seja, um cacauzão.",
+        "threads": "🌳 Cupuaçuzeiro\n🔬 Theobroma grandiflorum\n🌳 Amazônia\n\n💡 O nome tem origem tupi: kupu significa algo como \"que parece com o cacau\" e uasu, \"grande\". Pelo Brasil e vizinhos, ele também é chamado de cupu, pupuaçu, cacau-cupuaçu, cupuazur (Peru) e cacau blanco (América Central).",
+        "mastodon": "🌳 Cupuaçuzeiro\n🔬 Theobroma grandiflorum\n🌳 Amazônia\n\n💡 O nome tem origem tupi: kupu significa algo como \"que parece com o cacau\" e uasu, \"grande\". Pelo Brasil e vizinhos, ele também é chamado de cupu, pupuaçu, cacau-cupuaçu, cupuazur (Peru) e cacau blanco (América Central).\n\n#BiodiversidadeBrasileira #Árvores #Amazônia",
+        "instagram": "🌳 Cupuaçuzeiro\n🔬 Theobroma grandiflorum\n🌳 Amazônia\n\n💡 O nome tem origem tupi: kupu significa algo como \"que parece com o cacau\" e uasu, \"grande\". Pelo Brasil e vizinhos, ele também é chamado de cupu, pupuaçu, cacau-cupuaçu, cupuazur (Peru) e cacau blanco (América Central).\n\n📚 Fontes:\nEmbrapa – Plantas para o Futuro: https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1144579/1/Plantas-para-o-Futuro-Norte-519-542.pdf\n📷 Márcia Martins (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Amazônia"
+      }
+    },
+    {
+      "id": "cupuacuzeiro-02",
+      "categoria": "curiosidade",
+      "curto": "É primo do cacau: os dois são do gênero Theobroma, que quer dizer \"manjar dos deuses\".",
+      "longo": "O cupuaçuzeiro e o cacaueiro pertencem ao mesmo gênero, Theobroma, nome que significa \"manjar dos deuses\". Já grandiflorum quer dizer \"de flores grandes\". O gênero tem 22 espécies, todas das Américas tropicais.",
+      "fontes": [
+        {
+          "titulo": "Embrapa – Plantas para o Futuro",
+          "url": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1144579/1/Plantas-para-o-Futuro-Norte-519-542.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Significado dos nomes e 22 espécies do gênero conferidos na Embrapa."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/31152366/large.jpeg",
+          "alt": "Um cupuaçu oval, de casca marrom e aveludada, pendurado num galho ao lado do tronco acinzentado da árvore, com folhas verdes desfocadas ao fundo.\n\nFoto: Steven Bodzin (CC BY), via iNaturalist: https://www.inaturalist.org/observations/20185280"
+        },
+        "bluesky": {
+          "principal": "🌳 Cupuaçuzeiro\n🔬 Theobroma grandiflorum\n🌳 Amazônia\n\n💡 É primo do cacau: os dois são do gênero Theobroma, que quer dizer \"manjar dos deuses\".",
+          "resposta": "📚 Fonte: Embrapa – Plantas para o Futuro\nhttps://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1144579/1/Plantas-para-o-Futuro-Norte-519-542.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/332439\n📷 Steven Bodzin (CC BY)"
+        },
+        "x": "🌳 Cupuaçuzeiro (Theobroma grandiflorum)\n\n💡 É primo do cacau: os dois são do gênero Theobroma, que quer dizer \"manjar dos deuses\".",
+        "threads": "🌳 Cupuaçuzeiro\n🔬 Theobroma grandiflorum\n🌳 Amazônia\n\n💡 O cupuaçuzeiro e o cacaueiro pertencem ao mesmo gênero, Theobroma, nome que significa \"manjar dos deuses\". Já grandiflorum quer dizer \"de flores grandes\". O gênero tem 22 espécies, todas das Américas tropicais.",
+        "mastodon": "🌳 Cupuaçuzeiro\n🔬 Theobroma grandiflorum\n🌳 Amazônia\n\n💡 O cupuaçuzeiro e o cacaueiro pertencem ao mesmo gênero, Theobroma, nome que significa \"manjar dos deuses\". Já grandiflorum quer dizer \"de flores grandes\". O gênero tem 22 espécies, todas das Américas tropicais.\n\n#BiodiversidadeBrasileira #Árvores #Amazônia",
+        "instagram": "🌳 Cupuaçuzeiro\n🔬 Theobroma grandiflorum\n🌳 Amazônia\n\n💡 O cupuaçuzeiro e o cacaueiro pertencem ao mesmo gênero, Theobroma, nome que significa \"manjar dos deuses\". Já grandiflorum quer dizer \"de flores grandes\". O gênero tem 22 espécies, todas das Américas tropicais.\n\n📚 Fontes:\nEmbrapa – Plantas para o Futuro: https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1144579/1/Plantas-para-o-Futuro-Norte-519-542.pdf\n📷 Steven Bodzin (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Amazônia"
+      }
+    },
+    {
+      "id": "cupuacuzeiro-03",
+      "categoria": "recorde",
+      "curto": "O cupuaçuzeiro produz flores aos montes, mas só cerca de 1 em cada 100 a 600 vira fruto maduro.",
+      "longo": "A árvore investe muito em flores, mas apenas 0,16% a 1,08% delas se transformam em frutos maduros. Um dos motivos é que cada flor precisa receber mais de 400 grãos de pólen compatíveis, e na natureza só cerca de 2% recebem mais de 60.",
+      "fontes": [
+        {
+          "titulo": "Embrapa – Plantas para o Futuro",
+          "url": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1144579/1/Plantas-para-o-Futuro-Norte-519-542.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "0,16% a 1,08%, 400 grãos e 2% com mais de 60 conferidos na Embrapa (Falcão e Lleras, 1983; Venturieri, 1994). A fração '1 em 100 a 600' é conversão dos percentuais."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/429793132/large.jpg",
+          "alt": "Um cupuaçu marrom-avermelhado, de casca aveludada, preso a um galho fino entre folhas verdes, com fundo escuro de mata.\n\nFoto: NINA WENÓLI (CC0), via iNaturalist: https://www.inaturalist.org/observations/241177054"
+        },
+        "bluesky": {
+          "principal": "🌳 Cupuaçuzeiro\n🔬 Theobroma grandiflorum\n🌳 Amazônia\n\n💡 O cupuaçuzeiro produz flores aos montes, mas só cerca de 1 em cada 100 a 600 vira fruto maduro.",
+          "resposta": "📚 Fonte: Embrapa – Plantas para o Futuro\nhttps://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1144579/1/Plantas-para-o-Futuro-Norte-519-542.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/332439\n📷 NINA WENÓLI (CC0)"
+        },
+        "x": "🌳 Cupuaçuzeiro (Theobroma grandiflorum)\n\n💡 O cupuaçuzeiro produz flores aos montes, mas só cerca de 1 em cada 100 a 600 vira fruto maduro.",
+        "threads": "🌳 Cupuaçuzeiro\n🔬 Theobroma grandiflorum\n🌳 Amazônia\n\n💡 A árvore investe muito em flores, mas apenas 0,16% a 1,08% delas se transformam em frutos maduros. Um dos motivos é que cada flor precisa receber mais de 400 grãos de pólen compatíveis, e na natureza só cerca de 2% recebem mais de 60.",
+        "mastodon": "🌳 Cupuaçuzeiro\n🔬 Theobroma grandiflorum\n🌳 Amazônia\n\n💡 A árvore investe muito em flores, mas apenas 0,16% a 1,08% delas se transformam em frutos maduros. Um dos motivos é que cada flor precisa receber mais de 400 grãos de pólen compatíveis, e na natureza só cerca de 2% recebem mais de 60.\n\n#BiodiversidadeBrasileira #Árvores #Amazônia",
+        "instagram": "🌳 Cupuaçuzeiro\n🔬 Theobroma grandiflorum\n🌳 Amazônia\n\n💡 A árvore investe muito em flores, mas apenas 0,16% a 1,08% delas se transformam em frutos maduros. Um dos motivos é que cada flor precisa receber mais de 400 grãos de pólen compatíveis, e na natureza só cerca de 2% recebem mais de 60.\n\n📚 Fontes:\nEmbrapa – Plantas para o Futuro: https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1144579/1/Plantas-para-o-Futuro-Norte-519-542.pdf\n📷 NINA WENÓLI (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Amazônia"
+      }
+    },
+    {
+      "id": "cupuacuzeiro-04",
+      "categoria": "papel-ecologico",
+      "curto": "Quem poliniza o cupuaçu? Pesquisas apontam pequenos besouros e abelhas-sem-ferrão, atraídos pelo pólen e pelo cheiro.",
+      "longo": "As flores não têm néctar; atraem insetos pelo pólen abundante e pelo perfume. Estudos apontam como polinizadores sete espécies de pequenos besouros (família Chrysomelidae) e abelhas-sem-ferrão como Plebeia minima, Trigonisca e Ptilotrigona lurida.",
+      "fontes": [
+        {
+          "titulo": "Embrapa – Plantas para o Futuro",
+          "url": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1144579/1/Plantas-para-o-Futuro-Norte-519-542.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Ausência de nectários, besouros Eumolpinae e abelhas citadas (Venturieri, 1993; Venturieri et al., 1997) conferidos na Embrapa."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/337897293/large.jpeg",
+          "alt": "Um cupuaçu grande e alongado, de casca marrom-alaranjada e aveludada, pendurado sob um galho grosso, entre folhas verdes compridas.\n\nFoto: Márcia Martins (CC BY), via iNaturalist: https://www.inaturalist.org/observations/192476437"
+        },
+        "bluesky": {
+          "principal": "🌳 Cupuaçuzeiro\n🔬 Theobroma grandiflorum\n🌳 Amazônia\n\n💡 Quem poliniza o cupuaçu? Pesquisas apontam pequenos besouros e abelhas-sem-ferrão, atraídos pelo pólen e pelo cheiro.",
+          "resposta": "📚 Fonte: Embrapa – Plantas para o Futuro\nhttps://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1144579/1/Plantas-para-o-Futuro-Norte-519-542.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/332439\n📷 Márcia Martins (CC BY)"
+        },
+        "x": "🌳 Cupuaçuzeiro (Theobroma grandiflorum)\n\n💡 Quem poliniza o cupuaçu? Pesquisas apontam pequenos besouros e abelhas-sem-ferrão, atraídos pelo pólen e pelo cheiro.",
+        "threads": "🌳 Cupuaçuzeiro\n🔬 Theobroma grandiflorum\n🌳 Amazônia\n\n💡 As flores não têm néctar; atraem insetos pelo pólen abundante e pelo perfume. Estudos apontam como polinizadores sete espécies de pequenos besouros (família Chrysomelidae) e abelhas-sem-ferrão como Plebeia minima, Trigonisca e Ptilotrigona lurida.",
+        "mastodon": "🌳 Cupuaçuzeiro\n🔬 Theobroma grandiflorum\n🌳 Amazônia\n\n💡 As flores não têm néctar; atraem insetos pelo pólen abundante e pelo perfume. Estudos apontam como polinizadores sete espécies de pequenos besouros (família Chrysomelidae) e abelhas-sem-ferrão como Plebeia minima, Trigonisca e Ptilotrigona lurida.\n\n#BiodiversidadeBrasileira #Árvores #Amazônia",
+        "instagram": "🌳 Cupuaçuzeiro\n🔬 Theobroma grandiflorum\n🌳 Amazônia\n\n💡 As flores não têm néctar; atraem insetos pelo pólen abundante e pelo perfume. Estudos apontam como polinizadores sete espécies de pequenos besouros (família Chrysomelidae) e abelhas-sem-ferrão como Plebeia minima, Trigonisca e Ptilotrigona lurida.\n\n📚 Fontes:\nEmbrapa – Plantas para o Futuro: https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1144579/1/Plantas-para-o-Futuro-Norte-519-542.pdf\n📷 Márcia Martins (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Amazônia"
+      }
+    },
+    {
+      "id": "cupuacuzeiro-05",
+      "categoria": "reproducao",
+      "curto": "Uma árvore sozinha não dá fruto: o cupuaçuzeiro precisa do pólen de outra planta para frutificar.",
+      "longo": "A flor é hermafrodita, mas tem barreiras físicas entre as partes masculina e feminina e um sistema de autoincompatibilidade. Todas as tentativas de autofecundação forçada falharam. Por isso a Embrapa recomenda plantar clones diferentes juntos.",
+      "fontes": [
+        {
+          "titulo": "Embrapa – Melhoramento do cupuaçuzeiro",
+          "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1176247/1/LV-CupuacueiroAmazonia-58-82.pdf"
+        },
+        {
+          "titulo": "Embrapa – Plantas para o Futuro",
+          "url": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1144579/1/Plantas-para-o-Futuro-Norte-519-542.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Autoincompatibilidade, hercogamia e falha da autofecundação forçada conferidas no capítulo de melhoramento (Embrapa, 2023); plantio de clones juntos no livro."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/31152366/large.jpeg",
+          "alt": "Um cupuaçu oval, de casca marrom e aveludada, pendurado num galho ao lado do tronco acinzentado da árvore, com folhas verdes desfocadas ao fundo.\n\nFoto: Steven Bodzin (CC BY), via iNaturalist: https://www.inaturalist.org/observations/20185280"
+        },
+        "bluesky": {
+          "principal": "🌳 Cupuaçuzeiro\n🔬 Theobroma grandiflorum\n🌳 Amazônia\n\n💡 Uma árvore sozinha não dá fruto: o cupuaçuzeiro precisa do pólen de outra planta para frutificar.",
+          "resposta": "📚 Fonte: Embrapa – Melhoramento do cupuaçuzeiro\nhttps://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1176247/1/LV-CupuacueiroAmazonia-58-82.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/332439\n📷 Steven Bodzin (CC BY)"
+        },
+        "x": "🌳 Cupuaçuzeiro (Theobroma grandiflorum)\n\n💡 Uma árvore sozinha não dá fruto: o cupuaçuzeiro precisa do pólen de outra planta para frutificar.",
+        "threads": "🌳 Cupuaçuzeiro\n🔬 Theobroma grandiflorum\n🌳 Amazônia\n\n💡 A flor é hermafrodita, mas tem barreiras físicas entre as partes masculina e feminina e um sistema de autoincompatibilidade. Todas as tentativas de autofecundação forçada falharam. Por isso a Embrapa recomenda plantar clones diferentes juntos.",
+        "mastodon": "🌳 Cupuaçuzeiro\n🔬 Theobroma grandiflorum\n🌳 Amazônia\n\n💡 A flor é hermafrodita, mas tem barreiras físicas entre as partes masculina e feminina e um sistema de autoincompatibilidade. Todas as tentativas de autofecundação forçada falharam. Por isso a Embrapa recomenda plantar clones diferentes juntos.\n\n#BiodiversidadeBrasileira #Árvores #Amazônia",
+        "instagram": "🌳 Cupuaçuzeiro\n🔬 Theobroma grandiflorum\n🌳 Amazônia\n\n💡 A flor é hermafrodita, mas tem barreiras físicas entre as partes masculina e feminina e um sistema de autoincompatibilidade. Todas as tentativas de autofecundação forçada falharam. Por isso a Embrapa recomenda plantar clones diferentes juntos.\n\n📚 Fontes:\nEmbrapa – Melhoramento do cupuaçuzeiro: https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1176247/1/LV-CupuacueiroAmazonia-58-82.pdf\nEmbrapa – Plantas para o Futuro: https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1144579/1/Plantas-para-o-Futuro-Norte-519-542.pdf\n📷 Steven Bodzin (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Amazônia"
+      }
+    },
+    {
+      "id": "cupuacuzeiro-06",
+      "categoria": "aparencia",
+      "curto": "Na mata, o cupuaçuzeiro pode passar de 30 metros. Plantado, costuma ficar entre 6 e 10 m.",
+      "longo": "Em condições naturais é uma árvore reta, que pode ultrapassar 30 m de altura, com tronco acinzentado e manchas brancas. Nos plantios fica com 6 a 10 m, e a poda ajuda a manter a copa baixa para colher os frutos.",
+      "fontes": [
+        {
+          "titulo": "Embrapa – Plantas para o Futuro",
+          "url": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1144579/1/Plantas-para-o-Futuro-Norte-519-542.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Alturas e descrição do tronco conferidas na Embrapa."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/429793132/large.jpg",
+          "alt": "Um cupuaçu marrom-avermelhado, de casca aveludada, preso a um galho fino entre folhas verdes, com fundo escuro de mata.\n\nFoto: NINA WENÓLI (CC0), via iNaturalist: https://www.inaturalist.org/observations/241177054"
+        },
+        "bluesky": {
+          "principal": "🌳 Cupuaçuzeiro\n🔬 Theobroma grandiflorum\n🌳 Amazônia\n\n💡 Na mata, o cupuaçuzeiro pode passar de 30 metros. Plantado, costuma ficar entre 6 e 10 m.",
+          "resposta": "📚 Fonte: Embrapa – Plantas para o Futuro\nhttps://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1144579/1/Plantas-para-o-Futuro-Norte-519-542.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/332439\n📷 NINA WENÓLI (CC0)"
+        },
+        "x": "🌳 Cupuaçuzeiro (Theobroma grandiflorum)\n\n💡 Na mata, o cupuaçuzeiro pode passar de 30 metros. Plantado, costuma ficar entre 6 e 10 m.",
+        "threads": "🌳 Cupuaçuzeiro\n🔬 Theobroma grandiflorum\n🌳 Amazônia\n\n💡 Em condições naturais é uma árvore reta, que pode ultrapassar 30 m de altura, com tronco acinzentado e manchas brancas. Nos plantios fica com 6 a 10 m, e a poda ajuda a manter a copa baixa para colher os frutos.",
+        "mastodon": "🌳 Cupuaçuzeiro\n🔬 Theobroma grandiflorum\n🌳 Amazônia\n\n💡 Em condições naturais é uma árvore reta, que pode ultrapassar 30 m de altura, com tronco acinzentado e manchas brancas. Nos plantios fica com 6 a 10 m, e a poda ajuda a manter a copa baixa para colher os frutos.\n\n#BiodiversidadeBrasileira #Árvores #Amazônia",
+        "instagram": "🌳 Cupuaçuzeiro\n🔬 Theobroma grandiflorum\n🌳 Amazônia\n\n💡 Em condições naturais é uma árvore reta, que pode ultrapassar 30 m de altura, com tronco acinzentado e manchas brancas. Nos plantios fica com 6 a 10 m, e a poda ajuda a manter a copa baixa para colher os frutos.\n\n📚 Fontes:\nEmbrapa – Plantas para o Futuro: https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1144579/1/Plantas-para-o-Futuro-Norte-519-542.pdf\n📷 NINA WENÓLI (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Amazônia"
+      }
+    },
+    {
+      "id": "cupuacuzeiro-07",
+      "categoria": "aparencia",
+      "curto": "As flores são grandes e roxo-escuras, e a maioria abre no fim da tarde, entre 16h e 18h.",
+      "longo": "As flores têm cinco pétalas, quase sempre roxo-escuras, nascem em grupos de três a cinco e podem abrir a qualquer hora, mas mais de 70% abrem entre 16h e 18h. Se não forem polinizadas, caem de 41 a 60 horas depois.",
+      "fontes": [
+        {
+          "titulo": "Embrapa – Plantas para o Futuro",
+          "url": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1144579/1/Plantas-para-o-Futuro-Norte-519-542.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Cor, horário de abertura (>70% entre 16h e 18h) e queda em 41 a 60 h conferidos na Embrapa."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/337897293/large.jpeg",
+          "alt": "Um cupuaçu grande e alongado, de casca marrom-alaranjada e aveludada, pendurado sob um galho grosso, entre folhas verdes compridas.\n\nFoto: Márcia Martins (CC BY), via iNaturalist: https://www.inaturalist.org/observations/192476437"
+        },
+        "bluesky": {
+          "principal": "🌳 Cupuaçuzeiro\n🔬 Theobroma grandiflorum\n🌳 Amazônia\n\n💡 As flores são grandes e roxo-escuras, e a maioria abre no fim da tarde, entre 16h e 18h.",
+          "resposta": "📚 Fonte: Embrapa – Plantas para o Futuro\nhttps://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1144579/1/Plantas-para-o-Futuro-Norte-519-542.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/332439\n📷 Márcia Martins (CC BY)"
+        },
+        "x": "🌳 Cupuaçuzeiro (Theobroma grandiflorum)\n\n💡 As flores são grandes e roxo-escuras, e a maioria abre no fim da tarde, entre 16h e 18h.",
+        "threads": "🌳 Cupuaçuzeiro\n🔬 Theobroma grandiflorum\n🌳 Amazônia\n\n💡 As flores têm cinco pétalas, quase sempre roxo-escuras, nascem em grupos de três a cinco e podem abrir a qualquer hora, mas mais de 70% abrem entre 16h e 18h. Se não forem polinizadas, caem de 41 a 60 horas depois.",
+        "mastodon": "🌳 Cupuaçuzeiro\n🔬 Theobroma grandiflorum\n🌳 Amazônia\n\n💡 As flores têm cinco pétalas, quase sempre roxo-escuras, nascem em grupos de três a cinco e podem abrir a qualquer hora, mas mais de 70% abrem entre 16h e 18h. Se não forem polinizadas, caem de 41 a 60 horas depois.\n\n#BiodiversidadeBrasileira #Árvores #Amazônia",
+        "instagram": "🌳 Cupuaçuzeiro\n🔬 Theobroma grandiflorum\n🌳 Amazônia\n\n💡 As flores têm cinco pétalas, quase sempre roxo-escuras, nascem em grupos de três a cinco e podem abrir a qualquer hora, mas mais de 70% abrem entre 16h e 18h. Se não forem polinizadas, caem de 41 a 60 horas depois.\n\n📚 Fontes:\nEmbrapa – Plantas para o Futuro: https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1144579/1/Plantas-para-o-Futuro-Norte-519-542.pdf\n📷 Márcia Martins (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Amazônia"
+      }
+    },
+    {
+      "id": "cupuacuzeiro-08",
+      "categoria": "curiosidade",
+      "curto": "O cupuaçu não é colhido no pé: o fruto cai quando está maduro, geralmente à noite, e denuncia-se pelo cheiro.",
+      "longo": "O fruto maduro se solta da árvore, normalmente durante a noite, de quatro a quatro meses e meio depois da polinização. É reconhecido pelo aroma forte e agradável, e deve ser recolhido logo do chão.",
+      "fontes": [
+        {
+          "titulo": "Embrapa – Plantas para o Futuro",
+          "url": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1144579/1/Plantas-para-o-Futuro-Norte-519-542.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Queda do fruto à noite, prazo desde a polinização e aroma conferidos na Embrapa."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/31152366/large.jpeg",
+          "alt": "Um cupuaçu oval, de casca marrom e aveludada, pendurado num galho ao lado do tronco acinzentado da árvore, com folhas verdes desfocadas ao fundo.\n\nFoto: Steven Bodzin (CC BY), via iNaturalist: https://www.inaturalist.org/observations/20185280"
+        },
+        "bluesky": {
+          "principal": "🌳 Cupuaçuzeiro\n🔬 Theobroma grandiflorum\n🌳 Amazônia\n\n💡 O cupuaçu não é colhido no pé: o fruto cai quando está maduro, geralmente à noite, e denuncia-se pelo cheiro.",
+          "resposta": "📚 Fonte: Embrapa – Plantas para o Futuro\nhttps://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1144579/1/Plantas-para-o-Futuro-Norte-519-542.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/332439\n📷 Steven Bodzin (CC BY)"
+        },
+        "x": "🌳 Cupuaçuzeiro (Theobroma grandiflorum)\n\n💡 O cupuaçu não é colhido no pé: o fruto cai quando está maduro, geralmente à noite, e denuncia-se pelo cheiro.",
+        "threads": "🌳 Cupuaçuzeiro\n🔬 Theobroma grandiflorum\n🌳 Amazônia\n\n💡 O fruto maduro se solta da árvore, normalmente durante a noite, de quatro a quatro meses e meio depois da polinização. É reconhecido pelo aroma forte e agradável, e deve ser recolhido logo do chão.",
+        "mastodon": "🌳 Cupuaçuzeiro\n🔬 Theobroma grandiflorum\n🌳 Amazônia\n\n💡 O fruto maduro se solta da árvore, normalmente durante a noite, de quatro a quatro meses e meio depois da polinização. É reconhecido pelo aroma forte e agradável, e deve ser recolhido logo do chão.\n\n#BiodiversidadeBrasileira #Árvores #Amazônia",
+        "instagram": "🌳 Cupuaçuzeiro\n🔬 Theobroma grandiflorum\n🌳 Amazônia\n\n💡 O fruto maduro se solta da árvore, normalmente durante a noite, de quatro a quatro meses e meio depois da polinização. É reconhecido pelo aroma forte e agradável, e deve ser recolhido logo do chão.\n\n📚 Fontes:\nEmbrapa – Plantas para o Futuro: https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1144579/1/Plantas-para-o-Futuro-Norte-519-542.pdf\n📷 Steven Bodzin (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Amazônia"
+      }
+    },
+    {
+      "id": "cupuacuzeiro-09",
+      "categoria": "aparencia",
+      "curto": "Um único cupuaçu pode pesar de 0,7 a 3 kg e guarda, em média, umas 32 sementes.",
+      "longo": "O fruto tem casca dura e lenhosa, coberta de pelos cor de ferrugem. Dentro, a polpa branco-amarelada e ácida envolve de 15 a 50 sementes, em média 32. O peso varia de 0,7 a 3 kg, e a polpa é cerca de 38% do fruto.",
+      "fontes": [
+        {
+          "titulo": "Embrapa – Plantas para o Futuro",
+          "url": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1144579/1/Plantas-para-o-Futuro-Norte-519-542.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Peso, número de sementes e rendimento de polpa conferidos na Embrapa."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/429793132/large.jpg",
+          "alt": "Um cupuaçu marrom-avermelhado, de casca aveludada, preso a um galho fino entre folhas verdes, com fundo escuro de mata.\n\nFoto: NINA WENÓLI (CC0), via iNaturalist: https://www.inaturalist.org/observations/241177054"
+        },
+        "bluesky": {
+          "principal": "🌳 Cupuaçuzeiro\n🔬 Theobroma grandiflorum\n🌳 Amazônia\n\n💡 Um único cupuaçu pode pesar de 0,7 a 3 kg e guarda, em média, umas 32 sementes.",
+          "resposta": "📚 Fonte: Embrapa – Plantas para o Futuro\nhttps://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1144579/1/Plantas-para-o-Futuro-Norte-519-542.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/332439\n📷 NINA WENÓLI (CC0)"
+        },
+        "x": "🌳 Cupuaçuzeiro (Theobroma grandiflorum)\n\n💡 Um único cupuaçu pode pesar de 0,7 a 3 kg e guarda, em média, umas 32 sementes.",
+        "threads": "🌳 Cupuaçuzeiro\n🔬 Theobroma grandiflorum\n🌳 Amazônia\n\n💡 O fruto tem casca dura e lenhosa, coberta de pelos cor de ferrugem. Dentro, a polpa branco-amarelada e ácida envolve de 15 a 50 sementes, em média 32. O peso varia de 0,7 a 3 kg, e a polpa é cerca de 38% do fruto.",
+        "mastodon": "🌳 Cupuaçuzeiro\n🔬 Theobroma grandiflorum\n🌳 Amazônia\n\n💡 O fruto tem casca dura e lenhosa, coberta de pelos cor de ferrugem. Dentro, a polpa branco-amarelada e ácida envolve de 15 a 50 sementes, em média 32. O peso varia de 0,7 a 3 kg, e a polpa é cerca de 38% do fruto.\n\n#BiodiversidadeBrasileira #Árvores #Amazônia",
+        "instagram": "🌳 Cupuaçuzeiro\n🔬 Theobroma grandiflorum\n🌳 Amazônia\n\n💡 O fruto tem casca dura e lenhosa, coberta de pelos cor de ferrugem. Dentro, a polpa branco-amarelada e ácida envolve de 15 a 50 sementes, em média 32. O peso varia de 0,7 a 3 kg, e a polpa é cerca de 38% do fruto.\n\n📚 Fontes:\nEmbrapa – Plantas para o Futuro: https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1144579/1/Plantas-para-o-Futuro-Norte-519-542.pdf\n📷 NINA WENÓLI (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Amazônia"
+      }
+    },
+    {
+      "id": "cupuacuzeiro-10",
+      "categoria": "papel-ecologico",
+      "curto": "Na floresta, macacos derrubam flores e frutos verdes do cupuaçuzeiro e roedores comem os frutos caídos.",
+      "longo": "Em áreas nativas, cerca de 10% dos frutos se perdem por rachaduras na queda e pela ação de animais silvestres: macacos derrubam flores e frutos imaturos, e roedores se alimentam dos frutos no chão.",
+      "fontes": [
+        {
+          "titulo": "Embrapa – Plantas para o Futuro",
+          "url": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1144579/1/Plantas-para-o-Futuro-Norte-519-542.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Perda de 10% e animais citados (Homma et al., 2014) conferidos na Embrapa."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/337897293/large.jpeg",
+          "alt": "Um cupuaçu grande e alongado, de casca marrom-alaranjada e aveludada, pendurado sob um galho grosso, entre folhas verdes compridas.\n\nFoto: Márcia Martins (CC BY), via iNaturalist: https://www.inaturalist.org/observations/192476437"
+        },
+        "bluesky": {
+          "principal": "🌳 Cupuaçuzeiro\n🔬 Theobroma grandiflorum\n🌳 Amazônia\n\n💡 Na floresta, macacos derrubam flores e frutos verdes do cupuaçuzeiro e roedores comem os frutos caídos.",
+          "resposta": "📚 Fonte: Embrapa – Plantas para o Futuro\nhttps://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1144579/1/Plantas-para-o-Futuro-Norte-519-542.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/332439\n📷 Márcia Martins (CC BY)"
+        },
+        "x": "🌳 Cupuaçuzeiro (Theobroma grandiflorum)\n\n💡 Na floresta, macacos derrubam flores e frutos verdes do cupuaçuzeiro e roedores comem os frutos caídos.",
+        "threads": "🌳 Cupuaçuzeiro\n🔬 Theobroma grandiflorum\n🌳 Amazônia\n\n💡 Em áreas nativas, cerca de 10% dos frutos se perdem por rachaduras na queda e pela ação de animais silvestres: macacos derrubam flores e frutos imaturos, e roedores se alimentam dos frutos no chão.",
+        "mastodon": "🌳 Cupuaçuzeiro\n🔬 Theobroma grandiflorum\n🌳 Amazônia\n\n💡 Em áreas nativas, cerca de 10% dos frutos se perdem por rachaduras na queda e pela ação de animais silvestres: macacos derrubam flores e frutos imaturos, e roedores se alimentam dos frutos no chão.\n\n#BiodiversidadeBrasileira #Árvores #Amazônia",
+        "instagram": "🌳 Cupuaçuzeiro\n🔬 Theobroma grandiflorum\n🌳 Amazônia\n\n💡 Em áreas nativas, cerca de 10% dos frutos se perdem por rachaduras na queda e pela ação de animais silvestres: macacos derrubam flores e frutos imaturos, e roedores se alimentam dos frutos no chão.\n\n📚 Fontes:\nEmbrapa – Plantas para o Futuro: https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1144579/1/Plantas-para-o-Futuro-Norte-519-542.pdf\n📷 Márcia Martins (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Amazônia"
+      }
+    },
+    {
+      "id": "cupuacuzeiro-11",
+      "categoria": "ciencia",
+      "curto": "Das sementes do cupuaçu dá para fazer o cupulate, um \"chocolate\" criado pela Embrapa.",
+      "longo": "Cerca de 62% do peso seco das sementes é uma gordura fina, rica em ácidos oleico e esteárico. Dela a Embrapa Amazônia Oriental desenvolveu o cupulate, produto parecido com o chocolate. Hoje as sementes vão sobretudo para a indústria de cosméticos.",
+      "fontes": [
+        {
+          "titulo": "Embrapa – Plantas para o Futuro",
+          "url": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1144579/1/Plantas-para-o-Futuro-Norte-519-542.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "62% de gordura, cupulate (Nazaré et al., 1990) e uso em cosméticos conferidos na Embrapa."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/31152366/large.jpeg",
+          "alt": "Um cupuaçu oval, de casca marrom e aveludada, pendurado num galho ao lado do tronco acinzentado da árvore, com folhas verdes desfocadas ao fundo.\n\nFoto: Steven Bodzin (CC BY), via iNaturalist: https://www.inaturalist.org/observations/20185280"
+        },
+        "bluesky": {
+          "principal": "🌳 Cupuaçuzeiro\n🔬 Theobroma grandiflorum\n🌳 Amazônia\n\n💡 Das sementes do cupuaçu dá para fazer o cupulate, um \"chocolate\" criado pela Embrapa.",
+          "resposta": "📚 Fonte: Embrapa – Plantas para o Futuro\nhttps://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1144579/1/Plantas-para-o-Futuro-Norte-519-542.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/332439\n📷 Steven Bodzin (CC BY)"
+        },
+        "x": "🌳 Cupuaçuzeiro (Theobroma grandiflorum)\n\n💡 Das sementes do cupuaçu dá para fazer o cupulate, um \"chocolate\" criado pela Embrapa.",
+        "threads": "🌳 Cupuaçuzeiro\n🔬 Theobroma grandiflorum\n🌳 Amazônia\n\n💡 Cerca de 62% do peso seco das sementes é uma gordura fina, rica em ácidos oleico e esteárico. Dela a Embrapa Amazônia Oriental desenvolveu o cupulate, produto parecido com o chocolate. Hoje as sementes vão sobretudo para a indústria de cosméticos.",
+        "mastodon": "🌳 Cupuaçuzeiro\n🔬 Theobroma grandiflorum\n🌳 Amazônia\n\n💡 Cerca de 62% do peso seco das sementes é uma gordura fina, rica em ácidos oleico e esteárico. Dela a Embrapa Amazônia Oriental desenvolveu o cupulate, produto parecido com o chocolate. Hoje as sementes vão sobretudo para a indústria de cosméticos.\n\n#BiodiversidadeBrasileira #Árvores #Amazônia",
+        "instagram": "🌳 Cupuaçuzeiro\n🔬 Theobroma grandiflorum\n🌳 Amazônia\n\n💡 Cerca de 62% do peso seco das sementes é uma gordura fina, rica em ácidos oleico e esteárico. Dela a Embrapa Amazônia Oriental desenvolveu o cupulate, produto parecido com o chocolate. Hoje as sementes vão sobretudo para a indústria de cosméticos.\n\n📚 Fontes:\nEmbrapa – Plantas para o Futuro: https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1144579/1/Plantas-para-o-Futuro-Norte-519-542.pdf\n📷 Steven Bodzin (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Amazônia"
+      }
+    },
+    {
+      "id": "cupuacuzeiro-12",
+      "categoria": "cultura",
+      "curto": "Uma empresa japonesa registrou \"cupuaçu\" como marca, e o Brasil conseguiu derrubar o registro em 2004.",
+      "longo": "No início dos anos 2000, a Asahi Foods registrou o nome cupuaçu como marca no Japão, na Europa e nos EUA e patenteou processos com as sementes. O caso virou símbolo de biopirataria. Em março de 2004, o escritório de patentes do Japão cancelou o registro da marca no país.",
+      "fontes": [
+        {
+          "titulo": "Revista Pesquisa FAPESP",
+          "url": "https://revistapesquisa.fapesp.br/fruta-disputada/"
+        },
+        {
+          "titulo": "Migalhas",
+          "url": "https://www.migalhas.com.br/depeso/4143/atras-do-cupuaçu"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Registros da Asahi (Pesquisa FAPESP, 2003) e cancelamento no Japão em 1º/3/2004 (Migalhas, 24/3/2004). O termo biopirataria é o usado no debate público da época."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/429793132/large.jpg",
+          "alt": "Um cupuaçu marrom-avermelhado, de casca aveludada, preso a um galho fino entre folhas verdes, com fundo escuro de mata.\n\nFoto: NINA WENÓLI (CC0), via iNaturalist: https://www.inaturalist.org/observations/241177054"
+        },
+        "bluesky": {
+          "principal": "🌳 Cupuaçuzeiro\n🔬 Theobroma grandiflorum\n🌳 Amazônia\n\n💡 Uma empresa japonesa registrou \"cupuaçu\" como marca, e o Brasil conseguiu derrubar o registro em 2004.",
+          "resposta": "📚 Fonte: Revista Pesquisa FAPESP\nhttps://revistapesquisa.fapesp.br/fruta-disputada/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/332439\n📷 NINA WENÓLI (CC0)"
+        },
+        "x": "🌳 Cupuaçuzeiro (Theobroma grandiflorum)\n\n💡 Uma empresa japonesa registrou \"cupuaçu\" como marca, e o Brasil conseguiu derrubar o registro em 2004.",
+        "threads": "🌳 Cupuaçuzeiro\n🔬 Theobroma grandiflorum\n🌳 Amazônia\n\n💡 No início dos anos 2000, a Asahi Foods registrou o nome cupuaçu como marca no Japão, na Europa e nos EUA e patenteou processos com as sementes. O caso virou símbolo de biopirataria. Em março de 2004, o escritório de patentes do Japão cancelou o registro da marca no país.",
+        "mastodon": "🌳 Cupuaçuzeiro\n🔬 Theobroma grandiflorum\n🌳 Amazônia\n\n💡 No início dos anos 2000, a Asahi Foods registrou o nome cupuaçu como marca no Japão, na Europa e nos EUA e patenteou processos com as sementes. O caso virou símbolo de biopirataria. Em março de 2004, o escritório de patentes do Japão cancelou o registro da marca no país.\n\n#BiodiversidadeBrasileira #Árvores #Amazônia",
+        "instagram": "🌳 Cupuaçuzeiro\n🔬 Theobroma grandiflorum\n🌳 Amazônia\n\n💡 No início dos anos 2000, a Asahi Foods registrou o nome cupuaçu como marca no Japão, na Europa e nos EUA e patenteou processos com as sementes. O caso virou símbolo de biopirataria. Em março de 2004, o escritório de patentes do Japão cancelou o registro da marca no país.\n\n📚 Fontes:\nRevista Pesquisa FAPESP: https://revistapesquisa.fapesp.br/fruta-disputada/\nMigalhas: https://www.migalhas.com.br/depeso/4143/atras-do-cupuaçu\n📷 NINA WENÓLI (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Amazônia"
+      }
+    },
+    {
+      "id": "cupuacuzeiro-13",
+      "categoria": "habitat",
+      "curto": "Nasceu na floresta ao sul do rio Amazonas, no sul do Pará e no noroeste do Maranhão, à sombra das árvores maiores.",
+      "longo": "A área de origem do cupuaçuzeiro fica ao sul do rio Amazonas e a oeste do Tapajós, incluindo o sul e o sudeste do Pará e a pré-Amazônia maranhense. Na mata, vive no andar de baixo da floresta, em terra firme e várzea alta.",
+      "fontes": [
+        {
+          "titulo": "Embrapa – Plantas para o Futuro",
+          "url": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1144579/1/Plantas-para-o-Futuro-Norte-519-542.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Centro de origem e hábitat de sub-dossel conferidos na Embrapa."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/337897293/large.jpeg",
+          "alt": "Um cupuaçu grande e alongado, de casca marrom-alaranjada e aveludada, pendurado sob um galho grosso, entre folhas verdes compridas.\n\nFoto: Márcia Martins (CC BY), via iNaturalist: https://www.inaturalist.org/observations/192476437"
+        },
+        "bluesky": {
+          "principal": "🌳 Cupuaçuzeiro\n🔬 Theobroma grandiflorum\n🌳 Amazônia\n\n💡 Nasceu na floresta ao sul do rio Amazonas, no sul do Pará e no noroeste do Maranhão, à sombra das árvores maiores.",
+          "resposta": "📚 Fonte: Embrapa – Plantas para o Futuro\nhttps://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1144579/1/Plantas-para-o-Futuro-Norte-519-542.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/332439\n📷 Márcia Martins (CC BY)"
+        },
+        "x": "🌳 Cupuaçuzeiro (Theobroma grandiflorum)\n\n💡 Nasceu na floresta ao sul do rio Amazonas, no sul do Pará e no noroeste do Maranhão, à sombra das árvores maiores.",
+        "threads": "🌳 Cupuaçuzeiro\n🔬 Theobroma grandiflorum\n🌳 Amazônia\n\n💡 A área de origem do cupuaçuzeiro fica ao sul do rio Amazonas e a oeste do Tapajós, incluindo o sul e o sudeste do Pará e a pré-Amazônia maranhense. Na mata, vive no andar de baixo da floresta, em terra firme e várzea alta.",
+        "mastodon": "🌳 Cupuaçuzeiro\n🔬 Theobroma grandiflorum\n🌳 Amazônia\n\n💡 A área de origem do cupuaçuzeiro fica ao sul do rio Amazonas e a oeste do Tapajós, incluindo o sul e o sudeste do Pará e a pré-Amazônia maranhense. Na mata, vive no andar de baixo da floresta, em terra firme e várzea alta.\n\n#BiodiversidadeBrasileira #Árvores #Amazônia",
+        "instagram": "🌳 Cupuaçuzeiro\n🔬 Theobroma grandiflorum\n🌳 Amazônia\n\n💡 A área de origem do cupuaçuzeiro fica ao sul do rio Amazonas e a oeste do Tapajós, incluindo o sul e o sudeste do Pará e a pré-Amazônia maranhense. Na mata, vive no andar de baixo da floresta, em terra firme e várzea alta.\n\n📚 Fontes:\nEmbrapa – Plantas para o Futuro: https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1144579/1/Plantas-para-o-Futuro-Norte-519-542.pdf\n📷 Márcia Martins (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Amazônia"
+      }
+    },
+    {
+      "id": "cupuacuzeiro-14",
+      "categoria": "cultura",
+      "curto": "Os primeiros a espalhar e escolher cupuaçus foram povos indígenas, levando sementes de aldeia em aldeia.",
+      "longo": "Pesquisadores acreditam que o cupuaçu se espalhou por toda a região Norte com a movimentação dos povos indígenas, que levavam sementes dos frutos mais saborosos, maiores e mais coloridos. Eles foram, na prática, os primeiros melhoristas da espécie.",
+      "fontes": [
+        {
+          "titulo": "Embrapa – Melhoramento do cupuaçuzeiro",
+          "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1176247/1/LV-CupuacueiroAmazonia-58-82.pdf"
+        },
+        {
+          "titulo": "Embrapa – Plantas para o Futuro",
+          "url": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1144579/1/Plantas-para-o-Futuro-Norte-519-542.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Dispersão por povos indígenas (Clement, 1999) conferida nas duas publicações da Embrapa."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/31152366/large.jpeg",
+          "alt": "Um cupuaçu oval, de casca marrom e aveludada, pendurado num galho ao lado do tronco acinzentado da árvore, com folhas verdes desfocadas ao fundo.\n\nFoto: Steven Bodzin (CC BY), via iNaturalist: https://www.inaturalist.org/observations/20185280"
+        },
+        "bluesky": {
+          "principal": "🌳 Cupuaçuzeiro\n🔬 Theobroma grandiflorum\n🌳 Amazônia\n\n💡 Os primeiros a espalhar e escolher cupuaçus foram povos indígenas, levando sementes de aldeia em aldeia.",
+          "resposta": "📚 Fonte: Embrapa – Melhoramento do cupuaçuzeiro\nhttps://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1176247/1/LV-CupuacueiroAmazonia-58-82.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/332439\n📷 Steven Bodzin (CC BY)"
+        },
+        "x": "🌳 Cupuaçuzeiro (Theobroma grandiflorum)\n\n💡 Os primeiros a espalhar e escolher cupuaçus foram povos indígenas, levando sementes de aldeia em aldeia.",
+        "threads": "🌳 Cupuaçuzeiro\n🔬 Theobroma grandiflorum\n🌳 Amazônia\n\n💡 Pesquisadores acreditam que o cupuaçu se espalhou por toda a região Norte com a movimentação dos povos indígenas, que levavam sementes dos frutos mais saborosos, maiores e mais coloridos. Eles foram, na prática, os primeiros melhoristas da espécie.",
+        "mastodon": "🌳 Cupuaçuzeiro\n🔬 Theobroma grandiflorum\n🌳 Amazônia\n\n💡 Pesquisadores acreditam que o cupuaçu se espalhou por toda a região Norte com a movimentação dos povos indígenas, que levavam sementes dos frutos mais saborosos, maiores e mais coloridos. Eles foram, na prática, os primeiros melhoristas da espécie.\n\n#BiodiversidadeBrasileira #Árvores #Amazônia",
+        "instagram": "🌳 Cupuaçuzeiro\n🔬 Theobroma grandiflorum\n🌳 Amazônia\n\n💡 Pesquisadores acreditam que o cupuaçu se espalhou por toda a região Norte com a movimentação dos povos indígenas, que levavam sementes dos frutos mais saborosos, maiores e mais coloridos. Eles foram, na prática, os primeiros melhoristas da espécie.\n\n📚 Fontes:\nEmbrapa – Melhoramento do cupuaçuzeiro: https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1176247/1/LV-CupuacueiroAmazonia-58-82.pdf\nEmbrapa – Plantas para o Futuro: https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1144579/1/Plantas-para-o-Futuro-Norte-519-542.pdf\n📷 Steven Bodzin (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Amazônia"
+      }
+    },
+    {
+      "id": "cupuacuzeiro-15",
+      "categoria": "conservacao",
+      "curto": "Cupuaçuzeiros nativos hoje sobrevivem quase só em florestas preservadas, parques e terras indígenas.",
+      "longo": "As populações naturais estão restritas a florestas preservadas, parques, reservas indígenas e reservas legais de propriedades no sul e sudeste do Pará. Mesmo na área de origem, a densidade é baixa: cerca de 2 árvores por hectare perto de Marabá.",
+      "fontes": [
+        {
+          "titulo": "Embrapa – Plantas para o Futuro",
+          "url": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1144579/1/Plantas-para-o-Futuro-Norte-519-542.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Restrição a áreas preservadas e densidade de 2 a 3,75 árvores/ha conferidas na Embrapa."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/429793132/large.jpg",
+          "alt": "Um cupuaçu marrom-avermelhado, de casca aveludada, preso a um galho fino entre folhas verdes, com fundo escuro de mata.\n\nFoto: NINA WENÓLI (CC0), via iNaturalist: https://www.inaturalist.org/observations/241177054"
+        },
+        "bluesky": {
+          "principal": "🌳 Cupuaçuzeiro\n🔬 Theobroma grandiflorum\n🌳 Amazônia\n\n💡 Cupuaçuzeiros nativos hoje sobrevivem quase só em florestas preservadas, parques e terras indígenas.",
+          "resposta": "📚 Fonte: Embrapa – Plantas para o Futuro\nhttps://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1144579/1/Plantas-para-o-Futuro-Norte-519-542.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/332439\n📷 NINA WENÓLI (CC0)"
+        },
+        "x": "🌳 Cupuaçuzeiro (Theobroma grandiflorum)\n\n💡 Cupuaçuzeiros nativos hoje sobrevivem quase só em florestas preservadas, parques e terras indígenas.",
+        "threads": "🌳 Cupuaçuzeiro\n🔬 Theobroma grandiflorum\n🌳 Amazônia\n\n💡 As populações naturais estão restritas a florestas preservadas, parques, reservas indígenas e reservas legais de propriedades no sul e sudeste do Pará. Mesmo na área de origem, a densidade é baixa: cerca de 2 árvores por hectare perto de Marabá.",
+        "mastodon": "🌳 Cupuaçuzeiro\n🔬 Theobroma grandiflorum\n🌳 Amazônia\n\n💡 As populações naturais estão restritas a florestas preservadas, parques, reservas indígenas e reservas legais de propriedades no sul e sudeste do Pará. Mesmo na área de origem, a densidade é baixa: cerca de 2 árvores por hectare perto de Marabá.\n\n#BiodiversidadeBrasileira #Árvores #Amazônia",
+        "instagram": "🌳 Cupuaçuzeiro\n🔬 Theobroma grandiflorum\n🌳 Amazônia\n\n💡 As populações naturais estão restritas a florestas preservadas, parques, reservas indígenas e reservas legais de propriedades no sul e sudeste do Pará. Mesmo na área de origem, a densidade é baixa: cerca de 2 árvores por hectare perto de Marabá.\n\n📚 Fontes:\nEmbrapa – Plantas para o Futuro: https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1144579/1/Plantas-para-o-Futuro-Norte-519-542.pdf\n📷 NINA WENÓLI (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Amazônia"
+      }
+    },
+    {
+      "id": "cupuacuzeiro-16",
+      "categoria": "ciencia",
+      "curto": "O maior inimigo do cupuaçu é a vassoura-de-bruxa, o mesmo fungo que derrubou o cacau na Bahia.",
+      "longo": "A vassoura-de-bruxa, causada pelo fungo Moniliophthora perniciosa, é a principal doença do cupuaçuzeiro e pode inviabilizar plantios. Junto com secas longas, responde por mais de 20% das perdas de safra. A Embrapa desenvolve cultivares resistentes.",
+      "fontes": [
+        {
+          "titulo": "Embrapa – Plantas para o Futuro",
+          "url": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1144579/1/Plantas-para-o-Futuro-Norte-519-542.pdf"
+        },
+        {
+          "titulo": "Embrapa – Melhoramento do cupuaçuzeiro",
+          "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1176247/1/LV-CupuacueiroAmazonia-58-82.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Fungo, comparação com o cacau na Bahia e mais de 20% de perdas conferidos nas duas publicações."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/337897293/large.jpeg",
+          "alt": "Um cupuaçu grande e alongado, de casca marrom-alaranjada e aveludada, pendurado sob um galho grosso, entre folhas verdes compridas.\n\nFoto: Márcia Martins (CC BY), via iNaturalist: https://www.inaturalist.org/observations/192476437"
+        },
+        "bluesky": {
+          "principal": "🌳 Cupuaçuzeiro\n🔬 Theobroma grandiflorum\n🌳 Amazônia\n\n💡 O maior inimigo do cupuaçu é a vassoura-de-bruxa, o mesmo fungo que derrubou o cacau na Bahia.",
+          "resposta": "📚 Fonte: Embrapa – Plantas para o Futuro\nhttps://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1144579/1/Plantas-para-o-Futuro-Norte-519-542.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/332439\n📷 Márcia Martins (CC BY)"
+        },
+        "x": "🌳 Cupuaçuzeiro (Theobroma grandiflorum)\n\n💡 O maior inimigo do cupuaçu é a vassoura-de-bruxa, o mesmo fungo que derrubou o cacau na Bahia.",
+        "threads": "🌳 Cupuaçuzeiro\n🔬 Theobroma grandiflorum\n🌳 Amazônia\n\n💡 A vassoura-de-bruxa, causada pelo fungo Moniliophthora perniciosa, é a principal doença do cupuaçuzeiro e pode inviabilizar plantios. Junto com secas longas, responde por mais de 20% das perdas de safra. A Embrapa desenvolve cultivares resistentes.",
+        "mastodon": "🌳 Cupuaçuzeiro\n🔬 Theobroma grandiflorum\n🌳 Amazônia\n\n💡 A vassoura-de-bruxa, causada pelo fungo Moniliophthora perniciosa, é a principal doença do cupuaçuzeiro e pode inviabilizar plantios. Junto com secas longas, responde por mais de 20% das perdas de safra. A Embrapa desenvolve cultivares resistentes.\n\n#BiodiversidadeBrasileira #Árvores #Amazônia",
+        "instagram": "🌳 Cupuaçuzeiro\n🔬 Theobroma grandiflorum\n🌳 Amazônia\n\n💡 A vassoura-de-bruxa, causada pelo fungo Moniliophthora perniciosa, é a principal doença do cupuaçuzeiro e pode inviabilizar plantios. Junto com secas longas, responde por mais de 20% das perdas de safra. A Embrapa desenvolve cultivares resistentes.\n\n📚 Fontes:\nEmbrapa – Plantas para o Futuro: https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1144579/1/Plantas-para-o-Futuro-Norte-519-542.pdf\nEmbrapa – Melhoramento do cupuaçuzeiro: https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1176247/1/LV-CupuacueiroAmazonia-58-82.pdf\n📷 Márcia Martins (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Amazônia"
+      }
+    },
+    {
+      "id": "cupuacuzeiro-17",
+      "categoria": "curiosidade",
+      "curto": "Existe cupuaçu sem sementes: o \"mamau\", achado em Cametá (PA), com mais de 60% de polpa.",
+      "longo": "Uma planta de cupuaçu sem sementes, chamada mamau, foi coletada em Cametá, no Pará. Ela é triploide, com 30 cromossomos em vez de 20, provavelmente por mutação natural. Rende mais de 60% de polpa, mas é sensível à vassoura-de-bruxa e produz pouco.",
+      "fontes": [
+        {
+          "titulo": "Embrapa – Plantas para o Futuro",
+          "url": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1144579/1/Plantas-para-o-Futuro-Norte-519-542.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Mamau triploide de Cametá e rendimento de polpa conferidos na Embrapa."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/31152366/large.jpeg",
+          "alt": "Um cupuaçu oval, de casca marrom e aveludada, pendurado num galho ao lado do tronco acinzentado da árvore, com folhas verdes desfocadas ao fundo.\n\nFoto: Steven Bodzin (CC BY), via iNaturalist: https://www.inaturalist.org/observations/20185280"
+        },
+        "bluesky": {
+          "principal": "🌳 Cupuaçuzeiro\n🔬 Theobroma grandiflorum\n🌳 Amazônia\n\n💡 Existe cupuaçu sem sementes: o \"mamau\", achado em Cametá (PA), com mais de 60% de polpa.",
+          "resposta": "📚 Fonte: Embrapa – Plantas para o Futuro\nhttps://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1144579/1/Plantas-para-o-Futuro-Norte-519-542.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/332439\n📷 Steven Bodzin (CC BY)"
+        },
+        "x": "🌳 Cupuaçuzeiro (Theobroma grandiflorum)\n\n💡 Existe cupuaçu sem sementes: o \"mamau\", achado em Cametá (PA), com mais de 60% de polpa.",
+        "threads": "🌳 Cupuaçuzeiro\n🔬 Theobroma grandiflorum\n🌳 Amazônia\n\n💡 Uma planta de cupuaçu sem sementes, chamada mamau, foi coletada em Cametá, no Pará. Ela é triploide, com 30 cromossomos em vez de 20, provavelmente por mutação natural. Rende mais de 60% de polpa, mas é sensível à vassoura-de-bruxa e produz pouco.",
+        "mastodon": "🌳 Cupuaçuzeiro\n🔬 Theobroma grandiflorum\n🌳 Amazônia\n\n💡 Uma planta de cupuaçu sem sementes, chamada mamau, foi coletada em Cametá, no Pará. Ela é triploide, com 30 cromossomos em vez de 20, provavelmente por mutação natural. Rende mais de 60% de polpa, mas é sensível à vassoura-de-bruxa e produz pouco.\n\n#BiodiversidadeBrasileira #Árvores #Amazônia",
+        "instagram": "🌳 Cupuaçuzeiro\n🔬 Theobroma grandiflorum\n🌳 Amazônia\n\n💡 Uma planta de cupuaçu sem sementes, chamada mamau, foi coletada em Cametá, no Pará. Ela é triploide, com 30 cromossomos em vez de 20, provavelmente por mutação natural. Rende mais de 60% de polpa, mas é sensível à vassoura-de-bruxa e produz pouco.\n\n📚 Fontes:\nEmbrapa – Plantas para o Futuro: https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1144579/1/Plantas-para-o-Futuro-Norte-519-542.pdf\n📷 Steven Bodzin (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Amazônia"
+      }
+    },
+    {
+      "id": "cupuacuzeiro-18",
+      "categoria": "como-ajudar",
+      "curto": "O cupuaçuzeiro vai bem em sistemas agroflorestais: comprar de quem planta assim ajuda a manter a floresta em pé.",
+      "longo": "O cupuaçuzeiro é cultivado em sistemas agroflorestais, pomares e quintais, sobretudo por agricultores familiares da Amazônia, e precisa de sombra parcial no começo. Cooperativas como o Reca, no Acre, reúnem centenas de famílias que vivem do fruto.",
+      "fontes": [
+        {
+          "titulo": "Embrapa Roraima",
+          "url": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1085379/1/CARTILHACUPUACUISBNFINAL2.pdf"
+        },
+        {
+          "titulo": "Revista Pesquisa FAPESP",
+          "url": "https://revistapesquisa.fapesp.br/fruta-disputada/"
+        },
+        {
+          "titulo": "Embrapa – Plantas para o Futuro",
+          "url": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1144579/1/Plantas-para-o-Futuro-Norte-519-542.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Cultivo em SAFs e agricultura familiar (Embrapa Roraima), sombra parcial inicial (Plantas para o Futuro) e Reca com 364 famílias (Pesquisa FAPESP, 2003). A ligação com 'floresta em pé' é a mensagem do convite, não um dado medido."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/429793132/large.jpg",
+          "alt": "Um cupuaçu marrom-avermelhado, de casca aveludada, preso a um galho fino entre folhas verdes, com fundo escuro de mata.\n\nFoto: NINA WENÓLI (CC0), via iNaturalist: https://www.inaturalist.org/observations/241177054"
+        },
+        "bluesky": {
+          "principal": "🌳 Cupuaçuzeiro\n🔬 Theobroma grandiflorum\n🌳 Amazônia\n\n💡 O cupuaçuzeiro vai bem em sistemas agroflorestais: comprar de quem planta assim ajuda a manter a floresta em pé.",
+          "resposta": "📚 Fonte: Embrapa Roraima\nhttps://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1085379/1/CARTILHACUPUACUISBNFINAL2.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/332439\n📷 NINA WENÓLI (CC0)"
+        },
+        "x": "🌳 Cupuaçuzeiro (Theobroma grandiflorum)\n\n💡 O cupuaçuzeiro vai bem em sistemas agroflorestais: comprar de quem planta assim ajuda a manter a floresta em pé.",
+        "threads": "🌳 Cupuaçuzeiro\n🔬 Theobroma grandiflorum\n🌳 Amazônia\n\n💡 O cupuaçuzeiro é cultivado em sistemas agroflorestais, pomares e quintais, sobretudo por agricultores familiares da Amazônia, e precisa de sombra parcial no começo. Cooperativas como o Reca, no Acre, reúnem centenas de famílias que vivem do fruto.",
+        "mastodon": "🌳 Cupuaçuzeiro\n🔬 Theobroma grandiflorum\n🌳 Amazônia\n\n💡 O cupuaçuzeiro é cultivado em sistemas agroflorestais, pomares e quintais, sobretudo por agricultores familiares da Amazônia, e precisa de sombra parcial no começo. Cooperativas como o Reca, no Acre, reúnem centenas de famílias que vivem do fruto.\n\n#BiodiversidadeBrasileira #Árvores #Amazônia",
+        "instagram": "🌳 Cupuaçuzeiro\n🔬 Theobroma grandiflorum\n🌳 Amazônia\n\n💡 O cupuaçuzeiro é cultivado em sistemas agroflorestais, pomares e quintais, sobretudo por agricultores familiares da Amazônia, e precisa de sombra parcial no começo. Cooperativas como o Reca, no Acre, reúnem centenas de famílias que vivem do fruto.\n\n📚 Fontes:\nEmbrapa Roraima: https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1085379/1/CARTILHACUPUACUISBNFINAL2.pdf\nRevista Pesquisa FAPESP: https://revistapesquisa.fapesp.br/fruta-disputada/\nEmbrapa – Plantas para o Futuro: https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1144579/1/Plantas-para-o-Futuro-Norte-519-542.pdf\n📷 NINA WENÓLI (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Amazônia"
+      }
+    },
+    {
+      "id": "cupuacuzeiro-19",
+      "categoria": "reproducao",
+      "curto": "Florada na seca, fruto nas chuvas: o cupuaçuzeiro floresce de julho a dezembro e frutifica até abril.",
+      "longo": "As plantas florescem no período mais seco do ano, de julho a dezembro, e frutificam de agosto a abril, com pico no primeiro trimestre, o mais chuvoso. Plantas cultivadas começam a dar frutos já no terceiro ano.",
+      "fontes": [
+        {
+          "titulo": "Embrapa – Melhoramento do cupuaçuzeiro",
+          "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1176247/1/LV-CupuacueiroAmazonia-58-82.pdf"
+        },
+        {
+          "titulo": "Embrapa – Plantas para o Futuro",
+          "url": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1144579/1/Plantas-para-o-Futuro-Norte-519-542.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Épocas de floração e frutificação (Prance e Silva, 1975) e início da produção no 3º ano conferidos nas duas publicações."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/337897293/large.jpeg",
+          "alt": "Um cupuaçu grande e alongado, de casca marrom-alaranjada e aveludada, pendurado sob um galho grosso, entre folhas verdes compridas.\n\nFoto: Márcia Martins (CC BY), via iNaturalist: https://www.inaturalist.org/observations/192476437"
+        },
+        "bluesky": {
+          "principal": "🌳 Cupuaçuzeiro\n🔬 Theobroma grandiflorum\n🌳 Amazônia\n\n💡 Florada na seca, fruto nas chuvas: o cupuaçuzeiro floresce de julho a dezembro e frutifica até abril.",
+          "resposta": "📚 Fonte: Embrapa – Melhoramento do cupuaçuzeiro\nhttps://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1176247/1/LV-CupuacueiroAmazonia-58-82.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/332439\n📷 Márcia Martins (CC BY)"
+        },
+        "x": "🌳 Cupuaçuzeiro (Theobroma grandiflorum)\n\n💡 Florada na seca, fruto nas chuvas: o cupuaçuzeiro floresce de julho a dezembro e frutifica até abril.",
+        "threads": "🌳 Cupuaçuzeiro\n🔬 Theobroma grandiflorum\n🌳 Amazônia\n\n💡 As plantas florescem no período mais seco do ano, de julho a dezembro, e frutificam de agosto a abril, com pico no primeiro trimestre, o mais chuvoso. Plantas cultivadas começam a dar frutos já no terceiro ano.",
+        "mastodon": "🌳 Cupuaçuzeiro\n🔬 Theobroma grandiflorum\n🌳 Amazônia\n\n💡 As plantas florescem no período mais seco do ano, de julho a dezembro, e frutificam de agosto a abril, com pico no primeiro trimestre, o mais chuvoso. Plantas cultivadas começam a dar frutos já no terceiro ano.\n\n#BiodiversidadeBrasileira #Árvores #Amazônia",
+        "instagram": "🌳 Cupuaçuzeiro\n🔬 Theobroma grandiflorum\n🌳 Amazônia\n\n💡 As plantas florescem no período mais seco do ano, de julho a dezembro, e frutificam de agosto a abril, com pico no primeiro trimestre, o mais chuvoso. Plantas cultivadas começam a dar frutos já no terceiro ano.\n\n📚 Fontes:\nEmbrapa – Melhoramento do cupuaçuzeiro: https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1176247/1/LV-CupuacueiroAmazonia-58-82.pdf\nEmbrapa – Plantas para o Futuro: https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1144579/1/Plantas-para-o-Futuro-Norte-519-542.pdf\n📷 Márcia Martins (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Amazônia"
+      }
+    }
+  ],
+  "atualizado_em": "2026-11-28",
+  "inaturalist_taxon_id": 332439
+}

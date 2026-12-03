@@ -1,0 +1,694 @@
+{
+  "id": "buriti",
+  "nome": "buriti",
+  "artigo": "o",
+  "cientifico": "Mauritia flexuosa",
+  "grupo": "arvore",
+  "emoji": "🌴",
+  "tipo": "conhecida",
+  "outros_nomes": [
+    "buritizeiro",
+    "miriti",
+    "muriti",
+    "moriti",
+    "palmeira-dos-brejos",
+    "carandaí-guaçu",
+    "grah (apinajé)"
+  ],
+  "biomas": [
+    "Cerrado",
+    "Amazônia",
+    "Caatinga"
+  ],
+  "endemica_brasil": false,
+  "status_brasil": {
+    "sigla": "NE",
+    "fonte": {
+      "titulo": "Portaria GM/MMA 1.783/2026",
+      "url": "https://dados.mma.gov.br/dataset/41a79b71-445f-4a6a-8c70-d46af991292a/resource/c724ad59-cf6d-4cf8-a513-997e927260e2/download/portaria_gm_mma_1783_2026_dou.pdf"
+    },
+    "nota": "Não consta da lista nacional de ameaçadas (Portaria GM/MMA 1.783/2026 (lista nacional da flora ameaçada vigente, de 26/10/2026, que revogou a 148/2022)). Sem avaliação nacional LC aberta (a ficha do CNCFlora exige JavaScript), por isso NE. Biomas pela API da Flora e Funga do Brasil (FB15723): Amazônia, Caatinga e Cerrado."
+  },
+  "inaturalist_taxon_id": 154979,
+  "fotos": [
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/293834003/large.jpeg",
+      "autor": "Rafael Silva",
+      "licenca": "cc-by-sa",
+      "link": "https://www.inaturalist.org/observations/169486268",
+      "largura": 2048,
+      "altura": 1536,
+      "descricao": "Fileira de buritis altos e finos, com copas em leque e folhas secas penduradas, num campo aberto e verde. Ao fundo, morros e serras azulados ao entardecer."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/177725143/large.jpg",
+      "autor": "rebecca bachman",
+      "licenca": "cc0",
+      "link": "https://www.inaturalist.org/observations/105864530",
+      "largura": 1899,
+      "altura": 2048,
+      "descricao": "Mão segurando um fruto de buriti coberto de escamas marrom-avermelhadas, com um pedaço da casca aberto mostrando a polpa alaranjada por dentro."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/530495197/large.jpg",
+      "autor": "Paulo C. O. Cunha",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/294717014",
+      "largura": 1365,
+      "altura": 2048,
+      "descricao": "Dois buritis de tronco reto e escuro em campo de capim seco, com um buritizal denso e morros com vegetação de Cerrado ao fundo, sob céu azul."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/325773048/large.jpeg",
+      "autor": "Lucas Kaminski",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/186416037",
+      "largura": 1536,
+      "altura": 2048,
+      "descricao": "Buritis altos de folhas em leque no meio da mata densa à beira de um rio de água barrenta, com vegetação baixa na margem."
+    }
+  ],
+  "fatos": [
+    {
+      "id": "buriti-01",
+      "categoria": "habitat",
+      "curto": "Onde tem buriti, tem água: a palmeira é sinal de nascentes, brejos e solo encharcado.",
+      "longo": "Os buritis crescem em veredas, matas de galeria e áreas alagadas, e são indicadores ecológicos de água na superfície e de solo mal drenado. Por isso costumam marcar nascentes e poços d'água no Cerrado.",
+      "fontes": [
+        {
+          "titulo": "Embrapa – Plantas para o Futuro",
+          "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1073440/1/regio-centro-oeste-26-07-20171-258-268.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Livro Plantas para o Futuro – Região Centro-Oeste (MMA/Embrapa), capítulo Mauritia flexuosa (Martins et al.): veredas e matas de galeria, locais inundados e nascentes; indicadores ecológicos de água na superfície."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/293834003/large.jpeg",
+          "alt": "Fileira de buritis altos e finos, com copas em leque e folhas secas penduradas, num campo aberto e verde. Ao fundo, morros e serras azulados ao entardecer.\n\nFoto: Rafael Silva (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/169486268"
+        },
+        "bluesky": {
+          "principal": "🌴 Buriti\n🔬 Mauritia flexuosa\n🌳 Cerrado · Amazônia · Caatinga\n\n💡 Onde tem buriti, tem água: a palmeira é sinal de nascentes, brejos e solo encharcado.",
+          "resposta": "📚 Fonte: Embrapa – Plantas para o Futuro\nhttps://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1073440/1/regio-centro-oeste-26-07-20171-258-268.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/154979\n📷 Rafael Silva (CC BY-SA)"
+        },
+        "x": "🌴 Buriti (Mauritia flexuosa)\n\n💡 Onde tem buriti, tem água: a palmeira é sinal de nascentes, brejos e solo encharcado.",
+        "threads": "🌴 Buriti\n🔬 Mauritia flexuosa\n🌳 Cerrado · Amazônia · Caatinga\n\n💡 Os buritis crescem em veredas, matas de galeria e áreas alagadas, e são indicadores ecológicos de água na superfície e de solo mal drenado. Por isso costumam marcar nascentes e poços d'água no Cerrado.",
+        "mastodon": "🌴 Buriti\n🔬 Mauritia flexuosa\n🌳 Cerrado · Amazônia · Caatinga\n\n💡 Os buritis crescem em veredas, matas de galeria e áreas alagadas, e são indicadores ecológicos de água na superfície e de solo mal drenado. Por isso costumam marcar nascentes e poços d'água no Cerrado.\n\n#BiodiversidadeBrasileira #Árvores #Cerrado",
+        "instagram": "🌴 Buriti\n🔬 Mauritia flexuosa\n🌳 Cerrado · Amazônia · Caatinga\n\n💡 Os buritis crescem em veredas, matas de galeria e áreas alagadas, e são indicadores ecológicos de água na superfície e de solo mal drenado. Por isso costumam marcar nascentes e poços d'água no Cerrado.\n\n📚 Fontes:\nEmbrapa – Plantas para o Futuro: https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1073440/1/regio-centro-oeste-26-07-20171-258-268.pdf\n📷 Rafael Silva (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Cerrado"
+      }
+    },
+    {
+      "id": "buriti-02",
+      "categoria": "recorde",
+      "curto": "A polpa do buriti tem cerca de cinco vezes mais pró-vitamina A que a cenoura.",
+      "longo": "A polpa alaranjada do buriti é uma das fontes vegetais mais ricas em pró-vitamina A: cerca de 3.551 microgramas por 100 g, contra 191 a 663 na cenoura. Também é boa fonte de ferro, cálcio, óleo e fibras.",
+      "fontes": [
+        {
+          "titulo": "Embrapa – Plantas para o Futuro",
+          "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1073440/1/regio-centro-oeste-26-07-20171-258-268.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Plantas para o Futuro – Centro-Oeste: 3.551 µgRAE/100 g na polpa; cenoura 191–663 µgRAE/100 g (Rodriguez-Amaya et al. 2008). 3.551/663 ≈ 5,4, logo 'cerca de cinco vezes' em relação ao maior valor da cenoura."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/177725143/large.jpg",
+          "alt": "Mão segurando um fruto de buriti coberto de escamas marrom-avermelhadas, com um pedaço da casca aberto mostrando a polpa alaranjada por dentro.\n\nFoto: rebecca bachman (CC0), via iNaturalist: https://www.inaturalist.org/observations/105864530"
+        },
+        "bluesky": {
+          "principal": "🌴 Buriti\n🔬 Mauritia flexuosa\n🌳 Cerrado · Amazônia · Caatinga\n\n💡 A polpa do buriti tem cerca de cinco vezes mais pró-vitamina A que a cenoura.",
+          "resposta": "📚 Fonte: Embrapa – Plantas para o Futuro\nhttps://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1073440/1/regio-centro-oeste-26-07-20171-258-268.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/154979\n📷 rebecca bachman (CC0)"
+        },
+        "x": "🌴 Buriti (Mauritia flexuosa)\n\n💡 A polpa do buriti tem cerca de cinco vezes mais pró-vitamina A que a cenoura.",
+        "threads": "🌴 Buriti\n🔬 Mauritia flexuosa\n🌳 Cerrado · Amazônia · Caatinga\n\n💡 A polpa alaranjada do buriti é uma das fontes vegetais mais ricas em pró-vitamina A: cerca de 3.551 microgramas por 100 g, contra 191 a 663 na cenoura. Também é boa fonte de ferro, cálcio, óleo e fibras.",
+        "mastodon": "🌴 Buriti\n🔬 Mauritia flexuosa\n🌳 Cerrado · Amazônia · Caatinga\n\n💡 A polpa alaranjada do buriti é uma das fontes vegetais mais ricas em pró-vitamina A: cerca de 3.551 microgramas por 100 g, contra 191 a 663 na cenoura. Também é boa fonte de ferro, cálcio, óleo e fibras.\n\n#BiodiversidadeBrasileira #Árvores #Cerrado",
+        "instagram": "🌴 Buriti\n🔬 Mauritia flexuosa\n🌳 Cerrado · Amazônia · Caatinga\n\n💡 A polpa alaranjada do buriti é uma das fontes vegetais mais ricas em pró-vitamina A: cerca de 3.551 microgramas por 100 g, contra 191 a 663 na cenoura. Também é boa fonte de ferro, cálcio, óleo e fibras.\n\n📚 Fontes:\nEmbrapa – Plantas para o Futuro: https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1073440/1/regio-centro-oeste-26-07-20171-258-268.pdf\n📷 rebecca bachman (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Cerrado"
+      }
+    },
+    {
+      "id": "buriti-03",
+      "categoria": "reproducao",
+      "curto": "Há buritis machos e buritis fêmeas: só as palmeiras femininas dão frutos.",
+      "longo": "O buriti é uma espécie dioica: as flores masculinas e as femininas nascem em plantas separadas. Num hectare é comum haver de 60 a 70 buritis femininos e de 75 a 85 masculinos.",
+      "fontes": [
+        {
+          "titulo": "Embrapa – Plantas para o Futuro",
+          "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1073440/1/regio-centro-oeste-26-07-20171-258-268.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Plantas para o Futuro – Centro-Oeste: espécie dioica (Dransfield et al. 2008); 60–70 femininos e 75–85 masculinos por hectare (Cymerys et al. 2005)."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/530495197/large.jpg",
+          "alt": "Dois buritis de tronco reto e escuro em campo de capim seco, com um buritizal denso e morros com vegetação de Cerrado ao fundo, sob céu azul.\n\nFoto: Paulo C. O. Cunha (CC BY), via iNaturalist: https://www.inaturalist.org/observations/294717014"
+        },
+        "bluesky": {
+          "principal": "🌴 Buriti\n🔬 Mauritia flexuosa\n🌳 Cerrado · Amazônia · Caatinga\n\n💡 Há buritis machos e buritis fêmeas: só as palmeiras femininas dão frutos.",
+          "resposta": "📚 Fonte: Embrapa – Plantas para o Futuro\nhttps://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1073440/1/regio-centro-oeste-26-07-20171-258-268.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/154979\n📷 Paulo C. O. Cunha (CC BY)"
+        },
+        "x": "🌴 Buriti (Mauritia flexuosa)\n\n💡 Há buritis machos e buritis fêmeas: só as palmeiras femininas dão frutos.",
+        "threads": "🌴 Buriti\n🔬 Mauritia flexuosa\n🌳 Cerrado · Amazônia · Caatinga\n\n💡 O buriti é uma espécie dioica: as flores masculinas e as femininas nascem em plantas separadas. Num hectare é comum haver de 60 a 70 buritis femininos e de 75 a 85 masculinos.",
+        "mastodon": "🌴 Buriti\n🔬 Mauritia flexuosa\n🌳 Cerrado · Amazônia · Caatinga\n\n💡 O buriti é uma espécie dioica: as flores masculinas e as femininas nascem em plantas separadas. Num hectare é comum haver de 60 a 70 buritis femininos e de 75 a 85 masculinos.\n\n#BiodiversidadeBrasileira #Árvores #Cerrado",
+        "instagram": "🌴 Buriti\n🔬 Mauritia flexuosa\n🌳 Cerrado · Amazônia · Caatinga\n\n💡 O buriti é uma espécie dioica: as flores masculinas e as femininas nascem em plantas separadas. Num hectare é comum haver de 60 a 70 buritis femininos e de 75 a 85 masculinos.\n\n📚 Fontes:\nEmbrapa – Plantas para o Futuro: https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1073440/1/regio-centro-oeste-26-07-20171-258-268.pdf\n📷 Paulo C. O. Cunha (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Cerrado"
+      }
+    },
+    {
+      "id": "buriti-04",
+      "categoria": "aparencia",
+      "curto": "O fruto parece coberto de escamas, como a pele de uma cobra ou de um peixe.",
+      "longo": "Os frutos do buriti são marrom-avermelhados, ovais, com cerca de 5 por 4 cm, e cobertos de escamas duras sobrepostas. Por dentro, a polpa é carnosa, alaranjada e oleosa, com uma semente.",
+      "fontes": [
+        {
+          "titulo": "Embrapa – Plantas para o Futuro",
+          "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1073440/1/regio-centro-oeste-26-07-20171-258-268.pdf"
+        },
+        {
+          "titulo": "Embrapa Rondônia",
+          "url": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/859495/1/folderburiti.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Plantas para o Futuro – Centro-Oeste: frutos cobertos com escamas sobrepostas, ~5x4 cm, mesocarpo alaranjado. Folder Embrapa Rondônia: escamas córneas. A comparação com cobra/peixe é descrição visual."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/325773048/large.jpeg",
+          "alt": "Buritis altos de folhas em leque no meio da mata densa à beira de um rio de água barrenta, com vegetação baixa na margem.\n\nFoto: Lucas Kaminski (CC BY), via iNaturalist: https://www.inaturalist.org/observations/186416037"
+        },
+        "bluesky": {
+          "principal": "🌴 Buriti\n🔬 Mauritia flexuosa\n🌳 Cerrado · Amazônia · Caatinga\n\n💡 O fruto parece coberto de escamas, como a pele de uma cobra ou de um peixe.",
+          "resposta": "📚 Fonte: Embrapa – Plantas para o Futuro\nhttps://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1073440/1/regio-centro-oeste-26-07-20171-258-268.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/154979\n📷 Lucas Kaminski (CC BY)"
+        },
+        "x": "🌴 Buriti (Mauritia flexuosa)\n\n💡 O fruto parece coberto de escamas, como a pele de uma cobra ou de um peixe.",
+        "threads": "🌴 Buriti\n🔬 Mauritia flexuosa\n🌳 Cerrado · Amazônia · Caatinga\n\n💡 Os frutos do buriti são marrom-avermelhados, ovais, com cerca de 5 por 4 cm, e cobertos de escamas duras sobrepostas. Por dentro, a polpa é carnosa, alaranjada e oleosa, com uma semente.",
+        "mastodon": "🌴 Buriti\n🔬 Mauritia flexuosa\n🌳 Cerrado · Amazônia · Caatinga\n\n💡 Os frutos do buriti são marrom-avermelhados, ovais, com cerca de 5 por 4 cm, e cobertos de escamas duras sobrepostas. Por dentro, a polpa é carnosa, alaranjada e oleosa, com uma semente.\n\n#BiodiversidadeBrasileira #Árvores #Cerrado",
+        "instagram": "🌴 Buriti\n🔬 Mauritia flexuosa\n🌳 Cerrado · Amazônia · Caatinga\n\n💡 Os frutos do buriti são marrom-avermelhados, ovais, com cerca de 5 por 4 cm, e cobertos de escamas duras sobrepostas. Por dentro, a polpa é carnosa, alaranjada e oleosa, com uma semente.\n\n📚 Fontes:\nEmbrapa – Plantas para o Futuro: https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1073440/1/regio-centro-oeste-26-07-20171-258-268.pdf\nEmbrapa Rondônia: https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/859495/1/folderburiti.pdf\n📷 Lucas Kaminski (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Cerrado"
+      }
+    },
+    {
+      "id": "buriti-05",
+      "categoria": "cultura",
+      "curto": "Dá para fazer quase tudo com o buriti: casa, rede, corda, cesto, doce, óleo, açúcar e até papel.",
+      "longo": "As folhas cobrem casas e viram cordas, redes, bolsas e esteiras. Os talos das folhas servem para portas, paredes e móveis, e o miolo esponjoso, para artesanato e papel. O fruto vira doce, suco e óleo, e do tronco se tira seiva e fécula.",
+      "fontes": [
+        {
+          "titulo": "Embrapa – Plantas para o Futuro",
+          "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1073440/1/regio-centro-oeste-26-07-20171-258-268.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Plantas para o Futuro – Centro-Oeste, seção Uso econômico: usos de folhas, pecíolos, medula, frutos e estipe."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/293834003/large.jpeg",
+          "alt": "Fileira de buritis altos e finos, com copas em leque e folhas secas penduradas, num campo aberto e verde. Ao fundo, morros e serras azulados ao entardecer.\n\nFoto: Rafael Silva (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/169486268"
+        },
+        "bluesky": {
+          "principal": "🌴 Buriti\n🔬 Mauritia flexuosa\n🌳 Cerrado · Amazônia · Caatinga\n\n💡 Dá para fazer quase tudo com o buriti: casa, rede, corda, cesto, doce, óleo, açúcar e até papel.",
+          "resposta": "📚 Fonte: Embrapa – Plantas para o Futuro\nhttps://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1073440/1/regio-centro-oeste-26-07-20171-258-268.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/154979\n📷 Rafael Silva (CC BY-SA)"
+        },
+        "x": "🌴 Buriti (Mauritia flexuosa)\n\n💡 Dá para fazer quase tudo com o buriti: casa, rede, corda, cesto, doce, óleo, açúcar e até papel.",
+        "threads": "🌴 Buriti\n🔬 Mauritia flexuosa\n🌳 Cerrado · Amazônia · Caatinga\n\n💡 As folhas cobrem casas e viram cordas, redes, bolsas e esteiras. Os talos das folhas servem para portas, paredes e móveis, e o miolo esponjoso, para artesanato e papel. O fruto vira doce, suco e óleo, e do tronco se tira seiva e fécula.",
+        "mastodon": "🌴 Buriti\n🔬 Mauritia flexuosa\n🌳 Cerrado · Amazônia · Caatinga\n\n💡 As folhas cobrem casas e viram cordas, redes, bolsas e esteiras. Os talos das folhas servem para portas, paredes e móveis, e o miolo esponjoso, para artesanato e papel. O fruto vira doce, suco e óleo, e do tronco se tira seiva e fécula.\n\n#BiodiversidadeBrasileira #Árvores #Cerrado",
+        "instagram": "🌴 Buriti\n🔬 Mauritia flexuosa\n🌳 Cerrado · Amazônia · Caatinga\n\n💡 As folhas cobrem casas e viram cordas, redes, bolsas e esteiras. Os talos das folhas servem para portas, paredes e móveis, e o miolo esponjoso, para artesanato e papel. O fruto vira doce, suco e óleo, e do tronco se tira seiva e fécula.\n\n📚 Fontes:\nEmbrapa – Plantas para o Futuro: https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1073440/1/regio-centro-oeste-26-07-20171-258-268.pdf\n📷 Rafael Silva (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Cerrado"
+      }
+    },
+    {
+      "id": "buriti-06",
+      "categoria": "conservacao",
+      "curto": "Lavouras e queimadas perto das veredas secam nascentes e matam buritizais, mesmo em áreas protegidas por lei.",
+      "longo": "As populações de buriti sofrem com a expansão agropecuária e a destruição de nascentes e veredas. Embora as veredas sejam Áreas de Preservação Permanente, é comum ver lavouras e queimadas perto dos buritizais, com perda de água, morte de palmeiras e menos plantas novas.",
+      "fontes": [
+        {
+          "titulo": "Embrapa – Plantas para o Futuro",
+          "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1073440/1/regio-centro-oeste-26-07-20171-258-268.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Plantas para o Futuro – Centro-Oeste, Situação de conservação da espécie: pressão antrópica, destruição de nascentes e veredas, lavouras e queimadas próximas, APP pelo Código Florestal."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/177725143/large.jpg",
+          "alt": "Mão segurando um fruto de buriti coberto de escamas marrom-avermelhadas, com um pedaço da casca aberto mostrando a polpa alaranjada por dentro.\n\nFoto: rebecca bachman (CC0), via iNaturalist: https://www.inaturalist.org/observations/105864530"
+        },
+        "bluesky": {
+          "principal": "🌴 Buriti\n🔬 Mauritia flexuosa\n🌳 Cerrado · Amazônia · Caatinga\n\n💡 Lavouras e queimadas perto das veredas secam nascentes e matam buritizais, mesmo em áreas protegidas por lei.",
+          "resposta": "📚 Fonte: Embrapa – Plantas para o Futuro\nhttps://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1073440/1/regio-centro-oeste-26-07-20171-258-268.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/154979\n📷 rebecca bachman (CC0)"
+        },
+        "x": "🌴 Buriti (Mauritia flexuosa)\n\n💡 Lavouras e queimadas perto das veredas secam nascentes e matam buritizais, mesmo em áreas protegidas por lei.",
+        "threads": "🌴 Buriti\n🔬 Mauritia flexuosa\n🌳 Cerrado · Amazônia · Caatinga\n\n💡 As populações de buriti sofrem com a expansão agropecuária e a destruição de nascentes e veredas. Embora as veredas sejam Áreas de Preservação Permanente, é comum ver lavouras e queimadas perto dos buritizais, com perda de água, morte de palmeiras e menos plantas novas.",
+        "mastodon": "🌴 Buriti\n🔬 Mauritia flexuosa\n🌳 Cerrado · Amazônia · Caatinga\n\n💡 As populações de buriti sofrem com a expansão agropecuária e a destruição de nascentes e veredas. Embora as veredas sejam Áreas de Preservação Permanente, é comum ver lavouras e queimadas perto dos buritizais, com perda de água, morte de palmeiras e menos plantas novas.\n\n#BiodiversidadeBrasileira #Árvores #Cerrado",
+        "instagram": "🌴 Buriti\n🔬 Mauritia flexuosa\n🌳 Cerrado · Amazônia · Caatinga\n\n💡 As populações de buriti sofrem com a expansão agropecuária e a destruição de nascentes e veredas. Embora as veredas sejam Áreas de Preservação Permanente, é comum ver lavouras e queimadas perto dos buritizais, com perda de água, morte de palmeiras e menos plantas novas.\n\n📚 Fontes:\nEmbrapa – Plantas para o Futuro: https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1073440/1/regio-centro-oeste-26-07-20171-258-268.pdf\n📷 rebecca bachman (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Cerrado"
+      }
+    },
+    {
+      "id": "buriti-07",
+      "categoria": "curiosidade",
+      "curto": "Da seiva do tronco se faz um mel que vira açúcar, com cerca de 92% de sacarose.",
+      "longo": "Quando o tronco do buriti é cortado, sai uma seiva que pode ser transformada em mel e depois em açúcar, com cerca de 92% de sacarose. Entre os quilombolas Kalunga, em Goiás, esse líquido é chamado de \"vinho\".",
+      "fontes": [
+        {
+          "titulo": "Embrapa – Plantas para o Futuro",
+          "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1073440/1/regio-centro-oeste-26-07-20171-258-268.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Plantas para o Futuro – Centro-Oeste: seiva do estipe transformada em mel e açúcar com ~92% de sacarose (Miranda et al. 2001); 'vinho' entre os Kalunga (Martins et al. 2012)."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/530495197/large.jpg",
+          "alt": "Dois buritis de tronco reto e escuro em campo de capim seco, com um buritizal denso e morros com vegetação de Cerrado ao fundo, sob céu azul.\n\nFoto: Paulo C. O. Cunha (CC BY), via iNaturalist: https://www.inaturalist.org/observations/294717014"
+        },
+        "bluesky": {
+          "principal": "🌴 Buriti\n🔬 Mauritia flexuosa\n🌳 Cerrado · Amazônia · Caatinga\n\n💡 Da seiva do tronco se faz um mel que vira açúcar, com cerca de 92% de sacarose.",
+          "resposta": "📚 Fonte: Embrapa – Plantas para o Futuro\nhttps://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1073440/1/regio-centro-oeste-26-07-20171-258-268.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/154979\n📷 Paulo C. O. Cunha (CC BY)"
+        },
+        "x": "🌴 Buriti (Mauritia flexuosa)\n\n💡 Da seiva do tronco se faz um mel que vira açúcar, com cerca de 92% de sacarose.",
+        "threads": "🌴 Buriti\n🔬 Mauritia flexuosa\n🌳 Cerrado · Amazônia · Caatinga\n\n💡 Quando o tronco do buriti é cortado, sai uma seiva que pode ser transformada em mel e depois em açúcar, com cerca de 92% de sacarose. Entre os quilombolas Kalunga, em Goiás, esse líquido é chamado de \"vinho\".",
+        "mastodon": "🌴 Buriti\n🔬 Mauritia flexuosa\n🌳 Cerrado · Amazônia · Caatinga\n\n💡 Quando o tronco do buriti é cortado, sai uma seiva que pode ser transformada em mel e depois em açúcar, com cerca de 92% de sacarose. Entre os quilombolas Kalunga, em Goiás, esse líquido é chamado de \"vinho\".\n\n#BiodiversidadeBrasileira #Árvores #Cerrado",
+        "instagram": "🌴 Buriti\n🔬 Mauritia flexuosa\n🌳 Cerrado · Amazônia · Caatinga\n\n💡 Quando o tronco do buriti é cortado, sai uma seiva que pode ser transformada em mel e depois em açúcar, com cerca de 92% de sacarose. Entre os quilombolas Kalunga, em Goiás, esse líquido é chamado de \"vinho\".\n\n📚 Fontes:\nEmbrapa – Plantas para o Futuro: https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1073440/1/regio-centro-oeste-26-07-20171-258-268.pdf\n📷 Paulo C. O. Cunha (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Cerrado"
+      }
+    },
+    {
+      "id": "buriti-08",
+      "categoria": "papel-ecologico",
+      "curto": "Com frutos quase o ano todo, o buriti é uma despensa importante para os animais do Cerrado.",
+      "longo": "No Cerrado, o buriti floresce de março a maio, mas tem frutos durante quase o ano todo. Essa oferta contínua faz dele um fornecedor importante de alimento para a fauna.",
+      "fontes": [
+        {
+          "titulo": "Embrapa – Plantas para o Futuro",
+          "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1073440/1/regio-centro-oeste-26-07-20171-258-268.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Plantas para o Futuro – Centro-Oeste: floração de março a maio, frutos durante quase todo ano, importante fornecedor de alimento para a fauna (Prada 1994)."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/325773048/large.jpeg",
+          "alt": "Buritis altos de folhas em leque no meio da mata densa à beira de um rio de água barrenta, com vegetação baixa na margem.\n\nFoto: Lucas Kaminski (CC BY), via iNaturalist: https://www.inaturalist.org/observations/186416037"
+        },
+        "bluesky": {
+          "principal": "🌴 Buriti\n🔬 Mauritia flexuosa\n🌳 Cerrado · Amazônia · Caatinga\n\n💡 Com frutos quase o ano todo, o buriti é uma despensa importante para os animais do Cerrado.",
+          "resposta": "📚 Fonte: Embrapa – Plantas para o Futuro\nhttps://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1073440/1/regio-centro-oeste-26-07-20171-258-268.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/154979\n📷 Lucas Kaminski (CC BY)"
+        },
+        "x": "🌴 Buriti (Mauritia flexuosa)\n\n💡 Com frutos quase o ano todo, o buriti é uma despensa importante para os animais do Cerrado.",
+        "threads": "🌴 Buriti\n🔬 Mauritia flexuosa\n🌳 Cerrado · Amazônia · Caatinga\n\n💡 No Cerrado, o buriti floresce de março a maio, mas tem frutos durante quase o ano todo. Essa oferta contínua faz dele um fornecedor importante de alimento para a fauna.",
+        "mastodon": "🌴 Buriti\n🔬 Mauritia flexuosa\n🌳 Cerrado · Amazônia · Caatinga\n\n💡 No Cerrado, o buriti floresce de março a maio, mas tem frutos durante quase o ano todo. Essa oferta contínua faz dele um fornecedor importante de alimento para a fauna.\n\n#BiodiversidadeBrasileira #Árvores #Cerrado",
+        "instagram": "🌴 Buriti\n🔬 Mauritia flexuosa\n🌳 Cerrado · Amazônia · Caatinga\n\n💡 No Cerrado, o buriti floresce de março a maio, mas tem frutos durante quase o ano todo. Essa oferta contínua faz dele um fornecedor importante de alimento para a fauna.\n\n📚 Fontes:\nEmbrapa – Plantas para o Futuro: https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1073440/1/regio-centro-oeste-26-07-20171-258-268.pdf\n📷 Lucas Kaminski (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Cerrado"
+      }
+    },
+    {
+      "id": "buriti-09",
+      "categoria": "cultura",
+      "curto": "Para os quilombolas Kalunga, em Goiás, o buriti é a palmeira mais importante da comunidade.",
+      "longo": "Na comunidade Kalunga Engenho II, no norte de Goiás, o buriti foi apontado como a principal palmeira, com usos em construção, alimentação, artesanato e remédios. A fécula do miolo do tronco já foi comida importante em tempos de escassez.",
+      "fontes": [
+        {
+          "titulo": "Embrapa – Plantas para o Futuro",
+          "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1073440/1/regio-centro-oeste-26-07-20171-258-268.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Plantas para o Futuro – Centro-Oeste: Kalunga Engenho II (Martins et al. 2012); fécula da medula importante na escassez (Martins 2012)."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/293834003/large.jpeg",
+          "alt": "Fileira de buritis altos e finos, com copas em leque e folhas secas penduradas, num campo aberto e verde. Ao fundo, morros e serras azulados ao entardecer.\n\nFoto: Rafael Silva (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/169486268"
+        },
+        "bluesky": {
+          "principal": "🌴 Buriti\n🔬 Mauritia flexuosa\n🌳 Cerrado · Amazônia · Caatinga\n\n💡 Para os quilombolas Kalunga, em Goiás, o buriti é a palmeira mais importante da comunidade.",
+          "resposta": "📚 Fonte: Embrapa – Plantas para o Futuro\nhttps://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1073440/1/regio-centro-oeste-26-07-20171-258-268.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/154979\n📷 Rafael Silva (CC BY-SA)"
+        },
+        "x": "🌴 Buriti (Mauritia flexuosa)\n\n💡 Para os quilombolas Kalunga, em Goiás, o buriti é a palmeira mais importante da comunidade.",
+        "threads": "🌴 Buriti\n🔬 Mauritia flexuosa\n🌳 Cerrado · Amazônia · Caatinga\n\n💡 Na comunidade Kalunga Engenho II, no norte de Goiás, o buriti foi apontado como a principal palmeira, com usos em construção, alimentação, artesanato e remédios. A fécula do miolo do tronco já foi comida importante em tempos de escassez.",
+        "mastodon": "🌴 Buriti\n🔬 Mauritia flexuosa\n🌳 Cerrado · Amazônia · Caatinga\n\n💡 Na comunidade Kalunga Engenho II, no norte de Goiás, o buriti foi apontado como a principal palmeira, com usos em construção, alimentação, artesanato e remédios. A fécula do miolo do tronco já foi comida importante em tempos de escassez.\n\n#BiodiversidadeBrasileira #Árvores #Cerrado",
+        "instagram": "🌴 Buriti\n🔬 Mauritia flexuosa\n🌳 Cerrado · Amazônia · Caatinga\n\n💡 Na comunidade Kalunga Engenho II, no norte de Goiás, o buriti foi apontado como a principal palmeira, com usos em construção, alimentação, artesanato e remédios. A fécula do miolo do tronco já foi comida importante em tempos de escassez.\n\n📚 Fontes:\nEmbrapa – Plantas para o Futuro: https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1073440/1/regio-centro-oeste-26-07-20171-258-268.pdf\n📷 Rafael Silva (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Cerrado"
+      }
+    },
+    {
+      "id": "buriti-10",
+      "categoria": "recorde",
+      "curto": "É uma das palmeiras com maior distribuição no Brasil, presente do Acre a São Paulo.",
+      "longo": "O buriti ocorre em grande parte da América do Sul e, no Brasil, em estados do Norte, Nordeste, Sudeste e Centro-Oeste, na Amazônia, no Cerrado e na Caatinga. Em Goiás forma populações densas.",
+      "fontes": [
+        {
+          "titulo": "Embrapa – Plantas para o Futuro",
+          "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1073440/1/regio-centro-oeste-26-07-20171-258-268.pdf"
+        },
+        {
+          "titulo": "Flora e Funga do Brasil",
+          "url": "https://floradobrasil.jbrj.gov.br/FB15723"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Plantas para o Futuro – Centro-Oeste: uma das palmeiras com maior distribuição geográfica no Brasil; estados listados; densas populações em Goiás. API Flora e Funga do Brasil FB15723: AC a SP, Amazônia, Caatinga e Cerrado."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/177725143/large.jpg",
+          "alt": "Mão segurando um fruto de buriti coberto de escamas marrom-avermelhadas, com um pedaço da casca aberto mostrando a polpa alaranjada por dentro.\n\nFoto: rebecca bachman (CC0), via iNaturalist: https://www.inaturalist.org/observations/105864530"
+        },
+        "bluesky": {
+          "principal": "🌴 Buriti\n🔬 Mauritia flexuosa\n🌳 Cerrado · Amazônia · Caatinga\n\n💡 É uma das palmeiras com maior distribuição no Brasil, presente do Acre a São Paulo.",
+          "resposta": "📚 Fonte: Embrapa – Plantas para o Futuro\nhttps://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1073440/1/regio-centro-oeste-26-07-20171-258-268.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/154979\n📷 rebecca bachman (CC0)"
+        },
+        "x": "🌴 Buriti (Mauritia flexuosa)\n\n💡 É uma das palmeiras com maior distribuição no Brasil, presente do Acre a São Paulo.",
+        "threads": "🌴 Buriti\n🔬 Mauritia flexuosa\n🌳 Cerrado · Amazônia · Caatinga\n\n💡 O buriti ocorre em grande parte da América do Sul e, no Brasil, em estados do Norte, Nordeste, Sudeste e Centro-Oeste, na Amazônia, no Cerrado e na Caatinga. Em Goiás forma populações densas.",
+        "mastodon": "🌴 Buriti\n🔬 Mauritia flexuosa\n🌳 Cerrado · Amazônia · Caatinga\n\n💡 O buriti ocorre em grande parte da América do Sul e, no Brasil, em estados do Norte, Nordeste, Sudeste e Centro-Oeste, na Amazônia, no Cerrado e na Caatinga. Em Goiás forma populações densas.\n\n#BiodiversidadeBrasileira #Árvores #Cerrado",
+        "instagram": "🌴 Buriti\n🔬 Mauritia flexuosa\n🌳 Cerrado · Amazônia · Caatinga\n\n💡 O buriti ocorre em grande parte da América do Sul e, no Brasil, em estados do Norte, Nordeste, Sudeste e Centro-Oeste, na Amazônia, no Cerrado e na Caatinga. Em Goiás forma populações densas.\n\n📚 Fontes:\nEmbrapa – Plantas para o Futuro: https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1073440/1/regio-centro-oeste-26-07-20171-258-268.pdf\nFlora e Funga do Brasil: https://floradobrasil.jbrj.gov.br/FB15723\n📷 rebecca bachman (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Cerrado"
+      }
+    },
+    {
+      "id": "buriti-11",
+      "categoria": "aparencia",
+      "curto": "As folhas em leque podem passar de 5 m de comprimento.",
+      "longo": "O buriti é uma palmeira de tronco único e liso, que pode passar de 20 m de altura. Suas folhas em forma de leque têm de 120 a 236 segmentos e chegam a quase 6 m de comprimento contando o talo.",
+      "fontes": [
+        {
+          "titulo": "Embrapa Rondônia",
+          "url": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/859495/1/folderburiti.pdf"
+        },
+        {
+          "titulo": "Embrapa – Plantas para o Futuro",
+          "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1073440/1/regio-centro-oeste-26-07-20171-258-268.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Folder Embrapa Rondônia (2005): 2,8 a 35 m de altura, folhas até 5,83 m de comprimento, 120 a 236 segmentos, caule liso. Plantas para o Futuro: até 20 m, folhas de ~3,5 m. Usei 'pode passar de 20 m' e 'quase 6 m' com base no valor máximo do folder."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/530495197/large.jpg",
+          "alt": "Dois buritis de tronco reto e escuro em campo de capim seco, com um buritizal denso e morros com vegetação de Cerrado ao fundo, sob céu azul.\n\nFoto: Paulo C. O. Cunha (CC BY), via iNaturalist: https://www.inaturalist.org/observations/294717014"
+        },
+        "bluesky": {
+          "principal": "🌴 Buriti\n🔬 Mauritia flexuosa\n🌳 Cerrado · Amazônia · Caatinga\n\n💡 As folhas em leque podem passar de 5 m de comprimento.",
+          "resposta": "📚 Fonte: Embrapa Rondônia\nhttps://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/859495/1/folderburiti.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/154979\n📷 Paulo C. O. Cunha (CC BY)"
+        },
+        "x": "🌴 Buriti (Mauritia flexuosa)\n\n💡 As folhas em leque podem passar de 5 m de comprimento.",
+        "threads": "🌴 Buriti\n🔬 Mauritia flexuosa\n🌳 Cerrado · Amazônia · Caatinga\n\n💡 O buriti é uma palmeira de tronco único e liso, que pode passar de 20 m de altura. Suas folhas em forma de leque têm de 120 a 236 segmentos e chegam a quase 6 m de comprimento contando o talo.",
+        "mastodon": "🌴 Buriti\n🔬 Mauritia flexuosa\n🌳 Cerrado · Amazônia · Caatinga\n\n💡 O buriti é uma palmeira de tronco único e liso, que pode passar de 20 m de altura. Suas folhas em forma de leque têm de 120 a 236 segmentos e chegam a quase 6 m de comprimento contando o talo.\n\n#BiodiversidadeBrasileira #Árvores #Cerrado",
+        "instagram": "🌴 Buriti\n🔬 Mauritia flexuosa\n🌳 Cerrado · Amazônia · Caatinga\n\n💡 O buriti é uma palmeira de tronco único e liso, que pode passar de 20 m de altura. Suas folhas em forma de leque têm de 120 a 236 segmentos e chegam a quase 6 m de comprimento contando o talo.\n\n📚 Fontes:\nEmbrapa Rondônia: https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/859495/1/folderburiti.pdf\nEmbrapa – Plantas para o Futuro: https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1073440/1/regio-centro-oeste-26-07-20171-258-268.pdf\n📷 Paulo C. O. Cunha (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Cerrado"
+      }
+    },
+    {
+      "id": "buriti-12",
+      "categoria": "reproducao",
+      "curto": "Uma palmeira pode dar de 1 a 9 cachos, cada um com 600 a 1.200 frutos.",
+      "longo": "Levantamentos no Acre estimam que um buriti produz de 1 a 9 cachos, cada um com 600 a 1.200 frutos, o que soma de 40 a 360 kg de fruto por palmeira. A produção só começa a cair depois de 40 a 60 anos.",
+      "fontes": [
+        {
+          "titulo": "Embrapa – Plantas para o Futuro",
+          "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1073440/1/regio-centro-oeste-26-07-20171-258-268.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Plantas para o Futuro – Centro-Oeste (Cymerys et al. 2005): 1 a 9 cachos, 600 a 1.200 frutos por cacho, 40 a 360 kg por palmeira; declínio após 40 a 60 anos."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/325773048/large.jpeg",
+          "alt": "Buritis altos de folhas em leque no meio da mata densa à beira de um rio de água barrenta, com vegetação baixa na margem.\n\nFoto: Lucas Kaminski (CC BY), via iNaturalist: https://www.inaturalist.org/observations/186416037"
+        },
+        "bluesky": {
+          "principal": "🌴 Buriti\n🔬 Mauritia flexuosa\n🌳 Cerrado · Amazônia · Caatinga\n\n💡 Uma palmeira pode dar de 1 a 9 cachos, cada um com 600 a 1.200 frutos.",
+          "resposta": "📚 Fonte: Embrapa – Plantas para o Futuro\nhttps://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1073440/1/regio-centro-oeste-26-07-20171-258-268.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/154979\n📷 Lucas Kaminski (CC BY)"
+        },
+        "x": "🌴 Buriti (Mauritia flexuosa)\n\n💡 Uma palmeira pode dar de 1 a 9 cachos, cada um com 600 a 1.200 frutos.",
+        "threads": "🌴 Buriti\n🔬 Mauritia flexuosa\n🌳 Cerrado · Amazônia · Caatinga\n\n💡 Levantamentos no Acre estimam que um buriti produz de 1 a 9 cachos, cada um com 600 a 1.200 frutos, o que soma de 40 a 360 kg de fruto por palmeira. A produção só começa a cair depois de 40 a 60 anos.",
+        "mastodon": "🌴 Buriti\n🔬 Mauritia flexuosa\n🌳 Cerrado · Amazônia · Caatinga\n\n💡 Levantamentos no Acre estimam que um buriti produz de 1 a 9 cachos, cada um com 600 a 1.200 frutos, o que soma de 40 a 360 kg de fruto por palmeira. A produção só começa a cair depois de 40 a 60 anos.\n\n#BiodiversidadeBrasileira #Árvores #Cerrado",
+        "instagram": "🌴 Buriti\n🔬 Mauritia flexuosa\n🌳 Cerrado · Amazônia · Caatinga\n\n💡 Levantamentos no Acre estimam que um buriti produz de 1 a 9 cachos, cada um com 600 a 1.200 frutos, o que soma de 40 a 360 kg de fruto por palmeira. A produção só começa a cair depois de 40 a 60 anos.\n\n📚 Fontes:\nEmbrapa – Plantas para o Futuro: https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1073440/1/regio-centro-oeste-26-07-20171-258-268.pdf\n📷 Lucas Kaminski (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Cerrado"
+      }
+    },
+    {
+      "id": "buriti-13",
+      "categoria": "ciencia",
+      "curto": "Pesquisadores misturaram óleo de buriti a plásticos e criaram um material que filtra a luz do sol.",
+      "longo": "Pesquisas da Universidade de Brasília e da Universidade Federal do Pará mostraram que o óleo de buriti, adicionado a plásticos como o poliestireno, gera um material fotoprotetor, que absorve radiação solar e se degrada mais rápido que o plástico puro. A tecnologia foi patenteada.",
+      "fontes": [
+        {
+          "titulo": "Embrapa – Plantas para o Futuro",
+          "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1073440/1/regio-centro-oeste-26-07-20171-258-268.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Plantas para o Futuro – Centro-Oeste: pesquisa UnB/UFPA (Bicalho 2006; Sibinelli 2008); compósitos fotoprotetores com óleo de buriti, degradação mais rápida, patente."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/293834003/large.jpeg",
+          "alt": "Fileira de buritis altos e finos, com copas em leque e folhas secas penduradas, num campo aberto e verde. Ao fundo, morros e serras azulados ao entardecer.\n\nFoto: Rafael Silva (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/169486268"
+        },
+        "bluesky": {
+          "principal": "🌴 Buriti\n🔬 Mauritia flexuosa\n🌳 Cerrado · Amazônia · Caatinga\n\n💡 Pesquisadores misturaram óleo de buriti a plásticos e criaram um material que filtra a luz do sol.",
+          "resposta": "📚 Fonte: Embrapa – Plantas para o Futuro\nhttps://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1073440/1/regio-centro-oeste-26-07-20171-258-268.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/154979\n📷 Rafael Silva (CC BY-SA)"
+        },
+        "x": "🌴 Buriti (Mauritia flexuosa)\n\n💡 Pesquisadores misturaram óleo de buriti a plásticos e criaram um material que filtra a luz do sol.",
+        "threads": "🌴 Buriti\n🔬 Mauritia flexuosa\n🌳 Cerrado · Amazônia · Caatinga\n\n💡 Pesquisas da Universidade de Brasília e da Universidade Federal do Pará mostraram que o óleo de buriti, adicionado a plásticos como o poliestireno, gera um material fotoprotetor, que absorve radiação solar e se degrada mais rápido que o plástico puro. A tecnologia foi patenteada.",
+        "mastodon": "🌴 Buriti\n🔬 Mauritia flexuosa\n🌳 Cerrado · Amazônia · Caatinga\n\n💡 Pesquisas da Universidade de Brasília e da Universidade Federal do Pará mostraram que o óleo de buriti, adicionado a plásticos como o poliestireno, gera um material fotoprotetor, que absorve radiação solar e se degrada mais rápido que o plástico puro. A tecnologia foi patenteada.\n\n#BiodiversidadeBrasileira #Árvores #Cerrado",
+        "instagram": "🌴 Buriti\n🔬 Mauritia flexuosa\n🌳 Cerrado · Amazônia · Caatinga\n\n💡 Pesquisas da Universidade de Brasília e da Universidade Federal do Pará mostraram que o óleo de buriti, adicionado a plásticos como o poliestireno, gera um material fotoprotetor, que absorve radiação solar e se degrada mais rápido que o plástico puro. A tecnologia foi patenteada.\n\n📚 Fontes:\nEmbrapa – Plantas para o Futuro: https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1073440/1/regio-centro-oeste-26-07-20171-258-268.pdf\n📷 Rafael Silva (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Cerrado"
+      }
+    },
+    {
+      "id": "buriti-14",
+      "categoria": "curiosidade",
+      "curto": "O óleo do buriti é laranja-avermelhado por causa do betacaroteno e pode servir de corante natural.",
+      "longo": "O óleo extraído da polpa tem cor laranja-avermelhada pelo alto teor de carotenoides, sobretudo betacaroteno. É rico em ácido oleico e pode servir como corante natural de margarinas, queijos e massas, além de uso em cosméticos.",
+      "fontes": [
+        {
+          "titulo": "Embrapa – Plantas para o Futuro",
+          "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1073440/1/regio-centro-oeste-26-07-20171-258-268.pdf"
+        },
+        {
+          "titulo": "Embrapa Rondônia",
+          "url": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/859495/1/folderburiti.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Plantas para o Futuro: cor laranja-avermelhada pelo betacaroteno; ácido oleico 73,7%; usos em alimentos, fármacos e cosméticos. Folder Embrapa Rondônia: potencial corante natural de margarinas, queijos e massas."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/177725143/large.jpg",
+          "alt": "Mão segurando um fruto de buriti coberto de escamas marrom-avermelhadas, com um pedaço da casca aberto mostrando a polpa alaranjada por dentro.\n\nFoto: rebecca bachman (CC0), via iNaturalist: https://www.inaturalist.org/observations/105864530"
+        },
+        "bluesky": {
+          "principal": "🌴 Buriti\n🔬 Mauritia flexuosa\n🌳 Cerrado · Amazônia · Caatinga\n\n💡 O óleo do buriti é laranja-avermelhado por causa do betacaroteno e pode servir de corante natural.",
+          "resposta": "📚 Fonte: Embrapa – Plantas para o Futuro\nhttps://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1073440/1/regio-centro-oeste-26-07-20171-258-268.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/154979\n📷 rebecca bachman (CC0)"
+        },
+        "x": "🌴 Buriti (Mauritia flexuosa)\n\n💡 O óleo do buriti é laranja-avermelhado por causa do betacaroteno e pode servir de corante natural.",
+        "threads": "🌴 Buriti\n🔬 Mauritia flexuosa\n🌳 Cerrado · Amazônia · Caatinga\n\n💡 O óleo extraído da polpa tem cor laranja-avermelhada pelo alto teor de carotenoides, sobretudo betacaroteno. É rico em ácido oleico e pode servir como corante natural de margarinas, queijos e massas, além de uso em cosméticos.",
+        "mastodon": "🌴 Buriti\n🔬 Mauritia flexuosa\n🌳 Cerrado · Amazônia · Caatinga\n\n💡 O óleo extraído da polpa tem cor laranja-avermelhada pelo alto teor de carotenoides, sobretudo betacaroteno. É rico em ácido oleico e pode servir como corante natural de margarinas, queijos e massas, além de uso em cosméticos.\n\n#BiodiversidadeBrasileira #Árvores #Cerrado",
+        "instagram": "🌴 Buriti\n🔬 Mauritia flexuosa\n🌳 Cerrado · Amazônia · Caatinga\n\n💡 O óleo extraído da polpa tem cor laranja-avermelhada pelo alto teor de carotenoides, sobretudo betacaroteno. É rico em ácido oleico e pode servir como corante natural de margarinas, queijos e massas, além de uso em cosméticos.\n\n📚 Fontes:\nEmbrapa – Plantas para o Futuro: https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1073440/1/regio-centro-oeste-26-07-20171-258-268.pdf\nEmbrapa Rondônia: https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/859495/1/folderburiti.pdf\n📷 rebecca bachman (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Cerrado"
+      }
+    },
+    {
+      "id": "buriti-15",
+      "categoria": "ciencia",
+      "curto": "Um doce de buriti ajudou crianças a se recuperar da falta de vitamina A em 20 dias, num estudo de 1989.",
+      "longo": "Num estudo publicado em 1989, crianças de 4 a 12 anos com sinais de deficiência de vitamina A nos olhos receberam 12 g de doce de buriti por dia. Em 20 dias, o quadro foi revertido, efeito atribuído também à gordura do doce, que ajuda a absorver a pró-vitamina A.",
+      "fontes": [
+        {
+          "titulo": "Embrapa – Plantas para o Futuro",
+          "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1073440/1/regio-centro-oeste-26-07-20171-258-268.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Plantas para o Futuro – Centro-Oeste: Mariath et al. (1989), 12 g/dia de doce de buriti, crianças de 4 a 12 anos, recuperação de hipovitaminose A com xeroftalmia em 20 dias; lipídios do doce (Silva et al. 2010)."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/530495197/large.jpg",
+          "alt": "Dois buritis de tronco reto e escuro em campo de capim seco, com um buritizal denso e morros com vegetação de Cerrado ao fundo, sob céu azul.\n\nFoto: Paulo C. O. Cunha (CC BY), via iNaturalist: https://www.inaturalist.org/observations/294717014"
+        },
+        "bluesky": {
+          "principal": "🌴 Buriti\n🔬 Mauritia flexuosa\n🌳 Cerrado · Amazônia · Caatinga\n\n💡 Um doce de buriti ajudou crianças a se recuperar da falta de vitamina A em 20 dias, num estudo de 1989.",
+          "resposta": "📚 Fonte: Embrapa – Plantas para o Futuro\nhttps://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1073440/1/regio-centro-oeste-26-07-20171-258-268.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/154979\n📷 Paulo C. O. Cunha (CC BY)"
+        },
+        "x": "🌴 Buriti (Mauritia flexuosa)\n\n💡 Um doce de buriti ajudou crianças a se recuperar da falta de vitamina A em 20 dias, num estudo de 1989.",
+        "threads": "🌴 Buriti\n🔬 Mauritia flexuosa\n🌳 Cerrado · Amazônia · Caatinga\n\n💡 Num estudo publicado em 1989, crianças de 4 a 12 anos com sinais de deficiência de vitamina A nos olhos receberam 12 g de doce de buriti por dia. Em 20 dias, o quadro foi revertido, efeito atribuído também à gordura do doce, que ajuda a absorver a pró-vitamina A.",
+        "mastodon": "🌴 Buriti\n🔬 Mauritia flexuosa\n🌳 Cerrado · Amazônia · Caatinga\n\n💡 Num estudo publicado em 1989, crianças de 4 a 12 anos com sinais de deficiência de vitamina A nos olhos receberam 12 g de doce de buriti por dia. Em 20 dias, o quadro foi revertido, efeito atribuído também à gordura do doce, que ajuda a absorver a pró-vitamina A.\n\n#BiodiversidadeBrasileira #Árvores #Cerrado",
+        "instagram": "🌴 Buriti\n🔬 Mauritia flexuosa\n🌳 Cerrado · Amazônia · Caatinga\n\n💡 Num estudo publicado em 1989, crianças de 4 a 12 anos com sinais de deficiência de vitamina A nos olhos receberam 12 g de doce de buriti por dia. Em 20 dias, o quadro foi revertido, efeito atribuído também à gordura do doce, que ajuda a absorver a pró-vitamina A.\n\n📚 Fontes:\nEmbrapa – Plantas para o Futuro: https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1073440/1/regio-centro-oeste-26-07-20171-258-268.pdf\n📷 Paulo C. O. Cunha (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Cerrado"
+      }
+    },
+    {
+      "id": "buriti-16",
+      "categoria": "reproducao",
+      "curto": "As sementes precisam ser plantadas logo: em poucas semanas perdem a força para germinar.",
+      "longo": "A semente do buriti é recalcitrante e perde viabilidade quando seca. Recém-colhidas, as sementes podem chegar a 100% de germinação, mas a taxa cai para cerca de 55% após 30 dias em temperatura ambiente. As mudas crescem devagar e só dão frutos depois de 7 a 8 anos.",
+      "fontes": [
+        {
+          "titulo": "Embrapa – Plantas para o Futuro",
+          "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1073440/1/regio-centro-oeste-26-07-20171-258-268.pdf"
+        },
+        {
+          "titulo": "Embrapa Rondônia",
+          "url": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/859495/1/folderburiti.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Plantas para o Futuro: sementes recalcitrantes; 55% de germinação após 30 dias; frutos entre 7 e 8 anos. Folder Embrapa Rondônia: perdem o poder germinativo em poucas semanas; 100% quando recém-colhidas."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/325773048/large.jpeg",
+          "alt": "Buritis altos de folhas em leque no meio da mata densa à beira de um rio de água barrenta, com vegetação baixa na margem.\n\nFoto: Lucas Kaminski (CC BY), via iNaturalist: https://www.inaturalist.org/observations/186416037"
+        },
+        "bluesky": {
+          "principal": "🌴 Buriti\n🔬 Mauritia flexuosa\n🌳 Cerrado · Amazônia · Caatinga\n\n💡 As sementes precisam ser plantadas logo: em poucas semanas perdem a força para germinar.",
+          "resposta": "📚 Fonte: Embrapa – Plantas para o Futuro\nhttps://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1073440/1/regio-centro-oeste-26-07-20171-258-268.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/154979\n📷 Lucas Kaminski (CC BY)"
+        },
+        "x": "🌴 Buriti (Mauritia flexuosa)\n\n💡 As sementes precisam ser plantadas logo: em poucas semanas perdem a força para germinar.",
+        "threads": "🌴 Buriti\n🔬 Mauritia flexuosa\n🌳 Cerrado · Amazônia · Caatinga\n\n💡 A semente do buriti é recalcitrante e perde viabilidade quando seca. Recém-colhidas, as sementes podem chegar a 100% de germinação, mas a taxa cai para cerca de 55% após 30 dias em temperatura ambiente. As mudas crescem devagar e só dão frutos depois de 7 a 8 anos.",
+        "mastodon": "🌴 Buriti\n🔬 Mauritia flexuosa\n🌳 Cerrado · Amazônia · Caatinga\n\n💡 A semente do buriti é recalcitrante e perde viabilidade quando seca. Recém-colhidas, as sementes podem chegar a 100% de germinação, mas a taxa cai para cerca de 55% após 30 dias em temperatura ambiente. As mudas crescem devagar e só dão frutos depois de 7 a 8 anos.\n\n#BiodiversidadeBrasileira #Árvores #Cerrado",
+        "instagram": "🌴 Buriti\n🔬 Mauritia flexuosa\n🌳 Cerrado · Amazônia · Caatinga\n\n💡 A semente do buriti é recalcitrante e perde viabilidade quando seca. Recém-colhidas, as sementes podem chegar a 100% de germinação, mas a taxa cai para cerca de 55% após 30 dias em temperatura ambiente. As mudas crescem devagar e só dão frutos depois de 7 a 8 anos.\n\n📚 Fontes:\nEmbrapa – Plantas para o Futuro: https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1073440/1/regio-centro-oeste-26-07-20171-258-268.pdf\nEmbrapa Rondônia: https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/859495/1/folderburiti.pdf\n📷 Lucas Kaminski (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Cerrado"
+      }
+    },
+    {
+      "id": "buriti-17",
+      "categoria": "cultura",
+      "curto": "A amêndoa do buriti é duríssima e já foi usada como marfim vegetal, em botões e pequenas esculturas.",
+      "longo": "A semente do buriti é espessa e muito dura, parecida com o marfim vegetal, embora de qualidade inferior. Ela se presta a trabalhos como botões e pequenas esculturas.",
+      "fontes": [
+        {
+          "titulo": "Embrapa Rondônia",
+          "url": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/859495/1/folderburiti.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Folder Embrapa Rondônia (2005): amêndoa espessa e duríssima, semelhante ao marfim vegetal, para botões e pequenas esculturas."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/293834003/large.jpeg",
+          "alt": "Fileira de buritis altos e finos, com copas em leque e folhas secas penduradas, num campo aberto e verde. Ao fundo, morros e serras azulados ao entardecer.\n\nFoto: Rafael Silva (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/169486268"
+        },
+        "bluesky": {
+          "principal": "🌴 Buriti\n🔬 Mauritia flexuosa\n🌳 Cerrado · Amazônia · Caatinga\n\n💡 A amêndoa do buriti é duríssima e já foi usada como marfim vegetal, em botões e pequenas esculturas.",
+          "resposta": "📚 Fonte: Embrapa Rondônia\nhttps://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/859495/1/folderburiti.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/154979\n📷 Rafael Silva (CC BY-SA)"
+        },
+        "x": "🌴 Buriti (Mauritia flexuosa)\n\n💡 A amêndoa do buriti é duríssima e já foi usada como marfim vegetal, em botões e pequenas esculturas.",
+        "threads": "🌴 Buriti\n🔬 Mauritia flexuosa\n🌳 Cerrado · Amazônia · Caatinga\n\n💡 A semente do buriti é espessa e muito dura, parecida com o marfim vegetal, embora de qualidade inferior. Ela se presta a trabalhos como botões e pequenas esculturas.",
+        "mastodon": "🌴 Buriti\n🔬 Mauritia flexuosa\n🌳 Cerrado · Amazônia · Caatinga\n\n💡 A semente do buriti é espessa e muito dura, parecida com o marfim vegetal, embora de qualidade inferior. Ela se presta a trabalhos como botões e pequenas esculturas.\n\n#BiodiversidadeBrasileira #Árvores #Cerrado",
+        "instagram": "🌴 Buriti\n🔬 Mauritia flexuosa\n🌳 Cerrado · Amazônia · Caatinga\n\n💡 A semente do buriti é espessa e muito dura, parecida com o marfim vegetal, embora de qualidade inferior. Ela se presta a trabalhos como botões e pequenas esculturas.\n\n📚 Fontes:\nEmbrapa Rondônia: https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/859495/1/folderburiti.pdf\n📷 Rafael Silva (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Cerrado"
+      }
+    },
+    {
+      "id": "buriti-18",
+      "categoria": "alimentacao",
+      "curto": "Na Amazônia, a polpa fermentada vira o \"vinho\" de buriti, tomado com açúcar e farinha de mandioca.",
+      "longo": "A polpa do buriti é muito apreciada: depois de fermentada, dá o vinho de buriti, consumido com açúcar e farinha de mandioca. Também vira doce, sorvete, picolé e refresco, e o óleo é usado na fritura.",
+      "fontes": [
+        {
+          "titulo": "Embrapa Rondônia",
+          "url": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/859495/1/folderburiti.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Folder Embrapa Rondônia (2005): vinho de buriti após fermentação, com açúcar e farinha de mandioca; doces, sorvetes, picolés, refrescos; óleo de miriti na fritura. 'Na Amazônia' pela origem do folder (Rondônia)."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/177725143/large.jpg",
+          "alt": "Mão segurando um fruto de buriti coberto de escamas marrom-avermelhadas, com um pedaço da casca aberto mostrando a polpa alaranjada por dentro.\n\nFoto: rebecca bachman (CC0), via iNaturalist: https://www.inaturalist.org/observations/105864530"
+        },
+        "bluesky": {
+          "principal": "🌴 Buriti\n🔬 Mauritia flexuosa\n🌳 Cerrado · Amazônia · Caatinga\n\n💡 Na Amazônia, a polpa fermentada vira o \"vinho\" de buriti, tomado com açúcar e farinha de mandioca.",
+          "resposta": "📚 Fonte: Embrapa Rondônia\nhttps://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/859495/1/folderburiti.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/154979\n📷 rebecca bachman (CC0)"
+        },
+        "x": "🌴 Buriti (Mauritia flexuosa)\n\n💡 Na Amazônia, a polpa fermentada vira o \"vinho\" de buriti, tomado com açúcar e farinha de mandioca.",
+        "threads": "🌴 Buriti\n🔬 Mauritia flexuosa\n🌳 Cerrado · Amazônia · Caatinga\n\n💡 A polpa do buriti é muito apreciada: depois de fermentada, dá o vinho de buriti, consumido com açúcar e farinha de mandioca. Também vira doce, sorvete, picolé e refresco, e o óleo é usado na fritura.",
+        "mastodon": "🌴 Buriti\n🔬 Mauritia flexuosa\n🌳 Cerrado · Amazônia · Caatinga\n\n💡 A polpa do buriti é muito apreciada: depois de fermentada, dá o vinho de buriti, consumido com açúcar e farinha de mandioca. Também vira doce, sorvete, picolé e refresco, e o óleo é usado na fritura.\n\n#BiodiversidadeBrasileira #Árvores #Cerrado",
+        "instagram": "🌴 Buriti\n🔬 Mauritia flexuosa\n🌳 Cerrado · Amazônia · Caatinga\n\n💡 A polpa do buriti é muito apreciada: depois de fermentada, dá o vinho de buriti, consumido com açúcar e farinha de mandioca. Também vira doce, sorvete, picolé e refresco, e o óleo é usado na fritura.\n\n📚 Fontes:\nEmbrapa Rondônia: https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/859495/1/folderburiti.pdf\n📷 rebecca bachman (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Cerrado"
+      }
+    },
+    {
+      "id": "buriti-19",
+      "categoria": "conservacao",
+      "curto": "Quase todo buriti consumido vem do extrativismo: ainda não há plantios comerciais conhecidos.",
+      "longo": "A exploração do buriti é basicamente extrativista. Por isso, estudar a biologia da espécie e a ecologia das veredas é importante para um manejo sustentável, e a conservação dentro e fora do ambiente natural é considerada prioritária.",
+      "fontes": [
+        {
+          "titulo": "Embrapa – Plantas para o Futuro",
+          "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1073440/1/regio-centro-oeste-26-07-20171-258-268.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Plantas para o Futuro – Centro-Oeste: exploração por extrativismo, sem plantios comerciais conhecidos; conservação in situ e ex situ prioritárias; estudos para manejo sustentável."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/530495197/large.jpg",
+          "alt": "Dois buritis de tronco reto e escuro em campo de capim seco, com um buritizal denso e morros com vegetação de Cerrado ao fundo, sob céu azul.\n\nFoto: Paulo C. O. Cunha (CC BY), via iNaturalist: https://www.inaturalist.org/observations/294717014"
+        },
+        "bluesky": {
+          "principal": "🌴 Buriti\n🔬 Mauritia flexuosa\n🌳 Cerrado · Amazônia · Caatinga\n\n💡 Quase todo buriti consumido vem do extrativismo: ainda não há plantios comerciais conhecidos.",
+          "resposta": "📚 Fonte: Embrapa – Plantas para o Futuro\nhttps://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1073440/1/regio-centro-oeste-26-07-20171-258-268.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/154979\n📷 Paulo C. O. Cunha (CC BY)"
+        },
+        "x": "🌴 Buriti (Mauritia flexuosa)\n\n💡 Quase todo buriti consumido vem do extrativismo: ainda não há plantios comerciais conhecidos.",
+        "threads": "🌴 Buriti\n🔬 Mauritia flexuosa\n🌳 Cerrado · Amazônia · Caatinga\n\n💡 A exploração do buriti é basicamente extrativista. Por isso, estudar a biologia da espécie e a ecologia das veredas é importante para um manejo sustentável, e a conservação dentro e fora do ambiente natural é considerada prioritária.",
+        "mastodon": "🌴 Buriti\n🔬 Mauritia flexuosa\n🌳 Cerrado · Amazônia · Caatinga\n\n💡 A exploração do buriti é basicamente extrativista. Por isso, estudar a biologia da espécie e a ecologia das veredas é importante para um manejo sustentável, e a conservação dentro e fora do ambiente natural é considerada prioritária.\n\n#BiodiversidadeBrasileira #Árvores #Cerrado",
+        "instagram": "🌴 Buriti\n🔬 Mauritia flexuosa\n🌳 Cerrado · Amazônia · Caatinga\n\n💡 A exploração do buriti é basicamente extrativista. Por isso, estudar a biologia da espécie e a ecologia das veredas é importante para um manejo sustentável, e a conservação dentro e fora do ambiente natural é considerada prioritária.\n\n📚 Fontes:\nEmbrapa – Plantas para o Futuro: https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1073440/1/regio-centro-oeste-26-07-20171-258-268.pdf\n📷 Paulo C. O. Cunha (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Cerrado"
+      }
+    },
+    {
+      "id": "buriti-20",
+      "categoria": "habitat",
+      "curto": "Na Amazônia, forma os miritizais, grandes grupos de buritis à beira de rios e igarapés.",
+      "longo": "Em terrenos baixos e alagáveis, às margens de rios e igarapés, o buriti forma agrupamentos característicos chamados de miritizais ou buritizais.",
+      "fontes": [
+        {
+          "titulo": "Embrapa Rondônia",
+          "url": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/859495/1/folderburiti.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Folder Embrapa Rondônia (2005): habita terrenos baixos alagáveis, margens de rios e igarapés, formando miritizais ou buritizais."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/325773048/large.jpeg",
+          "alt": "Buritis altos de folhas em leque no meio da mata densa à beira de um rio de água barrenta, com vegetação baixa na margem.\n\nFoto: Lucas Kaminski (CC BY), via iNaturalist: https://www.inaturalist.org/observations/186416037"
+        },
+        "bluesky": {
+          "principal": "🌴 Buriti\n🔬 Mauritia flexuosa\n🌳 Cerrado · Amazônia · Caatinga\n\n💡 Na Amazônia, forma os miritizais, grandes grupos de buritis à beira de rios e igarapés.",
+          "resposta": "📚 Fonte: Embrapa Rondônia\nhttps://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/859495/1/folderburiti.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/154979\n📷 Lucas Kaminski (CC BY)"
+        },
+        "x": "🌴 Buriti (Mauritia flexuosa)\n\n💡 Na Amazônia, forma os miritizais, grandes grupos de buritis à beira de rios e igarapés.",
+        "threads": "🌴 Buriti\n🔬 Mauritia flexuosa\n🌳 Cerrado · Amazônia · Caatinga\n\n💡 Em terrenos baixos e alagáveis, às margens de rios e igarapés, o buriti forma agrupamentos característicos chamados de miritizais ou buritizais.",
+        "mastodon": "🌴 Buriti\n🔬 Mauritia flexuosa\n🌳 Cerrado · Amazônia · Caatinga\n\n💡 Em terrenos baixos e alagáveis, às margens de rios e igarapés, o buriti forma agrupamentos característicos chamados de miritizais ou buritizais.\n\n#BiodiversidadeBrasileira #Árvores #Cerrado",
+        "instagram": "🌴 Buriti\n🔬 Mauritia flexuosa\n🌳 Cerrado · Amazônia · Caatinga\n\n💡 Em terrenos baixos e alagáveis, às margens de rios e igarapés, o buriti forma agrupamentos característicos chamados de miritizais ou buritizais.\n\n📚 Fontes:\nEmbrapa Rondônia: https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/859495/1/folderburiti.pdf\n📷 Lucas Kaminski (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Cerrado"
+      }
+    }
+  ],
+  "atualizado_em": "2026-11-27"
+}

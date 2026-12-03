@@ -1,0 +1,681 @@
+{
+  "id": "pequizeiro",
+  "nome": "pequizeiro",
+  "artigo": "o",
+  "cientifico": "Caryocar brasiliense",
+  "grupo": "arvore",
+  "emoji": "🌳",
+  "tipo": "conhecida",
+  "outros_nomes": [
+    "pequi",
+    "piqui",
+    "pequiá",
+    "saco-de-bode"
+  ],
+  "biomas": [
+    "Cerrado",
+    "Pantanal",
+    "Mata Atlântica",
+    "Caatinga",
+    "Amazônia"
+  ],
+  "endemica_brasil": false,
+  "status_brasil": {
+    "sigla": "NE",
+    "fonte": {
+      "titulo": "Portaria GM/MMA 1.783/2026",
+      "url": "https://dados.mma.gov.br/dataset/41a79b71-445f-4a6a-8c70-d46af991292a/resource/c724ad59-cf6d-4cf8-a513-997e927260e2/download/portaria_gm_mma_1783_2026_dou.pdf"
+    },
+    "nota": "Não consta da lista nacional de ameaçadas (Portaria GM/MMA 1.783/2026 (lista nacional da flora ameaçada vigente, de 26/10/2026, que revogou a 148/2022)). Sem avaliação nacional LC aberta (a ficha do CNCFlora exige JavaScript), por isso NE. Atenção: a subespécie Caryocar brasiliense subsp. intermedium entrou na lista como EN; a espécie como um todo e a subespécie típica não constam. A Embrapa (2009) cita listas estaduais (VU no Paraná; também em Mato Grosso). Biomas pela API da Flora e Funga do Brasil (FB6688)."
+  },
+  "inaturalist_taxon_id": 464113,
+  "fotos": [
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/712131844/large.jpg",
+      "autor": "Libris Simas Ferraz",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/388803497",
+      "largura": 2048,
+      "altura": 1152,
+      "descricao": "Cacho de flores de pequizeiro, com pétalas creme e muitos estames longos e finos, que lembram um pincel, ao lado de botões arroxeados e folhas verdes. O fundo é de chão seco e um tronco cinza."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/111700416/large.jpeg",
+      "autor": "Ericson Cernawsky Igual",
+      "licenca": "cc-by-sa",
+      "link": "https://www.inaturalist.org/observations/68911843",
+      "largura": 1080,
+      "altura": 1068,
+      "descricao": "Quatro frutos de pequi verdes, redondos e brilhantes, molhados de chuva, pendurados num galho. Ao fundo, capim verde e uma área aberta de Cerrado sob céu nublado."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/302441426/large.jpeg",
+      "autor": "Jean Martins",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/174110394",
+      "largura": 1542,
+      "altura": 2048,
+      "descricao": "Galhos de pequizeiro com folhas grandes de três folíolos serrilhados e cachos de botões rosados, diante de uma árvore de tronco inclinado e chão de terra vermelha."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/99961431/large.jpeg",
+      "autor": "João Arthur Rabello",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/62262123",
+      "largura": 1152,
+      "altura": 2048,
+      "descricao": "Flor aberta de pequizeiro, com pétalas verde-claras e um tufo de estames brancos de pontas amarelas, entre folhas largas e ramos com botões."
+    }
+  ],
+  "fatos": [
+    {
+      "id": "pequizeiro-01",
+      "categoria": "cultura",
+      "curto": "O nome pequi vem do tupi e quer dizer algo como \"casca espinhenta\", por causa dos espinhos do caroço.",
+      "longo": "Segundo a Embrapa, pequi vem do tupi py (pele, casca) + qui (espinho). O nome descreve o caroço do fruto, coberto de espinhos finos por baixo da polpa amarela.",
+      "fontes": [
+        {
+          "titulo": "Embrapa Florestas",
+          "url": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/578664/1/CT230.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Embrapa Florestas, Comunicado Técnico 230 (2009), Etimologia: pequi do tupi py + qui, casca espinhenta, pelos espinhos do endocarpo."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/712131844/large.jpg",
+          "alt": "Cacho de flores de pequizeiro, com pétalas creme e muitos estames longos e finos, que lembram um pincel, ao lado de botões arroxeados e folhas verdes. O fundo é de chão seco e um tronco cinza.\n\nFoto: Libris Simas Ferraz (CC BY), via iNaturalist: https://www.inaturalist.org/observations/388803497"
+        },
+        "bluesky": {
+          "principal": "🌳 Pequizeiro\n🔬 Caryocar brasiliense\n🌳 Cerrado · Pantanal · Mata Atlântica · Caatinga · Amazônia\n\n💡 O nome pequi vem do tupi e quer dizer algo como \"casca espinhenta\", por causa dos espinhos do caroço.",
+          "resposta": "📚 Fonte: Embrapa Florestas\nhttps://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/578664/1/CT230.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/464113\n📷 Libris Simas Ferraz (CC BY)"
+        },
+        "x": "🌳 Pequizeiro (Caryocar brasiliense)\n\n💡 O nome pequi vem do tupi e quer dizer algo como \"casca espinhenta\", por causa dos espinhos do caroço.",
+        "threads": "🌳 Pequizeiro\n🔬 Caryocar brasiliense\n🌳 Cerrado · Pantanal · Mata Atlântica · Caatinga · Amazônia\n\n💡 Segundo a Embrapa, pequi vem do tupi py (pele, casca) + qui (espinho). O nome descreve o caroço do fruto, coberto de espinhos finos por baixo da polpa amarela.",
+        "mastodon": "🌳 Pequizeiro\n🔬 Caryocar brasiliense\n🌳 Cerrado · Pantanal · Mata Atlântica · Caatinga · Amazônia\n\n💡 Segundo a Embrapa, pequi vem do tupi py (pele, casca) + qui (espinho). O nome descreve o caroço do fruto, coberto de espinhos finos por baixo da polpa amarela.\n\n#BiodiversidadeBrasileira #Árvores #Cerrado",
+        "instagram": "🌳 Pequizeiro\n🔬 Caryocar brasiliense\n🌳 Cerrado · Pantanal · Mata Atlântica · Caatinga · Amazônia\n\n💡 Segundo a Embrapa, pequi vem do tupi py (pele, casca) + qui (espinho). O nome descreve o caroço do fruto, coberto de espinhos finos por baixo da polpa amarela.\n\n📚 Fontes:\nEmbrapa Florestas: https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/578664/1/CT230.pdf\n📷 Libris Simas Ferraz (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Cerrado"
+      }
+    },
+    {
+      "id": "pequizeiro-02",
+      "categoria": "papel-ecologico",
+      "curto": "A flor abre ao anoitecer e é polinizada por morcegos que lambem o néctar e saem com pólen no pelo.",
+      "longo": "A cada início de noite, de uma a três flores de cada cacho se abrem e começam a produzir muito néctar. Os principais polinizadores são morcegos que tomam néctar, como Glossophaga soricina e Anoura geoffroyi. Mariposas e outros morcegos também podem polinizar.",
+      "fontes": [
+        {
+          "titulo": "Embrapa Florestas",
+          "url": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/578664/1/CT230.pdf"
+        },
+        {
+          "titulo": "Revista Pesquisa FAPESP",
+          "url": "https://revistapesquisa.fapesp.br/pequi-anao-em-zona-de-transicao-do-cerrado-se-adapta-a-polinizador-distinto/"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Embrapa CT 230: polinização essencialmente por morcegos Glossophaga soricina e Anoura geoffroyii; 1 a 3 flores abrem a cada início de noite; mariposas ocasionais. Pesquisa FAPESP (2026): morcegos lambem o néctar e carregam pólen no pelo."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/111700416/large.jpeg",
+          "alt": "Quatro frutos de pequi verdes, redondos e brilhantes, molhados de chuva, pendurados num galho. Ao fundo, capim verde e uma área aberta de Cerrado sob céu nublado.\n\nFoto: Ericson Cernawsky Igual (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/68911843"
+        },
+        "bluesky": {
+          "principal": "🌳 Pequizeiro\n🔬 Caryocar brasiliense\n🌳 Cerrado · Pantanal · Mata Atlântica · Caatinga · Amazônia\n\n💡 A flor abre ao anoitecer e é polinizada por morcegos que lambem o néctar e saem com pólen no pelo.",
+          "resposta": "📚 Fonte: Embrapa Florestas\nhttps://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/578664/1/CT230.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/464113\n📷 Ericson Cernawsky Igual (CC BY-SA)"
+        },
+        "x": "🌳 Pequizeiro (Caryocar brasiliense)\n\n💡 A flor abre ao anoitecer e é polinizada por morcegos que lambem o néctar e saem com pólen no pelo.",
+        "threads": "🌳 Pequizeiro\n🔬 Caryocar brasiliense\n🌳 Cerrado · Pantanal · Mata Atlântica · Caatinga · Amazônia\n\n💡 A cada início de noite, de uma a três flores de cada cacho se abrem e começam a produzir muito néctar. Os principais polinizadores são morcegos que tomam néctar, como Glossophaga soricina e Anoura geoffroyi. Mariposas e outros morcegos também podem polinizar.",
+        "mastodon": "🌳 Pequizeiro\n🔬 Caryocar brasiliense\n🌳 Cerrado · Pantanal · Mata Atlântica · Caatinga · Amazônia\n\n💡 A cada início de noite, de uma a três flores de cada cacho se abrem e começam a produzir muito néctar. Os principais polinizadores são morcegos que tomam néctar, como Glossophaga soricina e Anoura geoffroyi. Mariposas e outros morcegos também podem polinizar.\n\n#BiodiversidadeBrasileira #Árvores #Cerrado",
+        "instagram": "🌳 Pequizeiro\n🔬 Caryocar brasiliense\n🌳 Cerrado · Pantanal · Mata Atlântica · Caatinga · Amazônia\n\n💡 A cada início de noite, de uma a três flores de cada cacho se abrem e começam a produzir muito néctar. Os principais polinizadores são morcegos que tomam néctar, como Glossophaga soricina e Anoura geoffroyi. Mariposas e outros morcegos também podem polinizar.\n\n📚 Fontes:\nEmbrapa Florestas: https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/578664/1/CT230.pdf\nRevista Pesquisa FAPESP: https://revistapesquisa.fapesp.br/pequi-anao-em-zona-de-transicao-do-cerrado-se-adapta-a-polinizador-distinto/\n📷 Ericson Cernawsky Igual (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Cerrado"
+      }
+    },
+    {
+      "id": "pequizeiro-03",
+      "categoria": "curiosidade",
+      "curto": "Por baixo da polpa, o caroço é coberto de espinhos finos: por isso o pequi se rói com cuidado, nunca se morde.",
+      "longo": "O caroço do pequi (endocarpo) é duro e coberto por finas agulhas, de cerca de 4 mm, que envolvem a amêndoa. A camada protetora se chama putâmen. Os espinhos podem machucar até o gado que come os frutos caídos.",
+      "fontes": [
+        {
+          "titulo": "Embrapa Florestas",
+          "url": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/578664/1/CT230.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Embrapa CT 230: endocarpo espinuloso, espinhos de ~4 mm, ouriço constituído por finas agulhas (putamen); espinhos podem causar acidentes em bovinos. O conselho de roer com cuidado decorre dos espinhos descritos."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/302441426/large.jpeg",
+          "alt": "Galhos de pequizeiro com folhas grandes de três folíolos serrilhados e cachos de botões rosados, diante de uma árvore de tronco inclinado e chão de terra vermelha.\n\nFoto: Jean Martins (CC BY), via iNaturalist: https://www.inaturalist.org/observations/174110394"
+        },
+        "bluesky": {
+          "principal": "🌳 Pequizeiro\n🔬 Caryocar brasiliense\n🌳 Cerrado · Pantanal · Mata Atlântica · Caatinga · Amazônia\n\n💡 Por baixo da polpa, o caroço é coberto de espinhos finos: por isso o pequi se rói com cuidado, nunca se morde.",
+          "resposta": "📚 Fonte: Embrapa Florestas\nhttps://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/578664/1/CT230.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/464113\n📷 Jean Martins (CC BY)"
+        },
+        "x": "🌳 Pequizeiro (Caryocar brasiliense)\n\n💡 Por baixo da polpa, o caroço é coberto de espinhos finos: por isso o pequi se rói com cuidado, nunca se morde.",
+        "threads": "🌳 Pequizeiro\n🔬 Caryocar brasiliense\n🌳 Cerrado · Pantanal · Mata Atlântica · Caatinga · Amazônia\n\n💡 O caroço do pequi (endocarpo) é duro e coberto por finas agulhas, de cerca de 4 mm, que envolvem a amêndoa. A camada protetora se chama putâmen. Os espinhos podem machucar até o gado que come os frutos caídos.",
+        "mastodon": "🌳 Pequizeiro\n🔬 Caryocar brasiliense\n🌳 Cerrado · Pantanal · Mata Atlântica · Caatinga · Amazônia\n\n💡 O caroço do pequi (endocarpo) é duro e coberto por finas agulhas, de cerca de 4 mm, que envolvem a amêndoa. A camada protetora se chama putâmen. Os espinhos podem machucar até o gado que come os frutos caídos.\n\n#BiodiversidadeBrasileira #Árvores #Cerrado",
+        "instagram": "🌳 Pequizeiro\n🔬 Caryocar brasiliense\n🌳 Cerrado · Pantanal · Mata Atlântica · Caatinga · Amazônia\n\n💡 O caroço do pequi (endocarpo) é duro e coberto por finas agulhas, de cerca de 4 mm, que envolvem a amêndoa. A camada protetora se chama putâmen. Os espinhos podem machucar até o gado que come os frutos caídos.\n\n📚 Fontes:\nEmbrapa Florestas: https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/578664/1/CT230.pdf\n📷 Jean Martins (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Cerrado"
+      }
+    },
+    {
+      "id": "pequizeiro-04",
+      "categoria": "ciencia",
+      "curto": "Em Botucatu (SP) existe um pequi anão, da altura do joelho, que é polinizado por abelhas e não por morcegos.",
+      "longo": "A subespécie Caryocar brasiliense intermedium, da Cuesta Paulista, cresce rente ao chão. Estudo publicado em 2025 mostrou que suas flores abrem por volta das 2h da madrugada, têm néctar mais rico em sacarose e são polinizadas por abelhas-carpinteiras, ao contrário dos pequizeiros-árvore.",
+      "fontes": [
+        {
+          "titulo": "Revista Pesquisa FAPESP",
+          "url": "https://revistapesquisa.fapesp.br/pequi-anao-em-zona-de-transicao-do-cerrado-se-adapta-a-polinizador-distinto/"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Pesquisa FAPESP (mar/2026) sobre Ballarin et al., Annals of Botany (out/2025): forma anã até o joelho, abertura ~2h, néctar rico em sacarose, polinização por Xylocopa; forma arbórea abre ~17h e é polinizada por morcegos."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/99961431/large.jpeg",
+          "alt": "Flor aberta de pequizeiro, com pétalas verde-claras e um tufo de estames brancos de pontas amarelas, entre folhas largas e ramos com botões.\n\nFoto: João Arthur Rabello (CC BY), via iNaturalist: https://www.inaturalist.org/observations/62262123"
+        },
+        "bluesky": {
+          "principal": "🌳 Pequizeiro\n🔬 Caryocar brasiliense\n🌳 Cerrado · Pantanal · Mata Atlântica · Caatinga · Amazônia\n\n💡 Em Botucatu (SP) existe um pequi anão, da altura do joelho, que é polinizado por abelhas e não por morcegos.",
+          "resposta": "📚 Fonte: Revista Pesquisa FAPESP\nhttps://revistapesquisa.fapesp.br/pequi-anao-em-zona-de-transicao-do-cerrado-se-adapta-a-polinizador-distinto/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/464113\n📷 João Arthur Rabello (CC BY)"
+        },
+        "x": "🌳 Pequizeiro (Caryocar brasiliense)\n\n💡 Em Botucatu (SP) existe um pequi anão, da altura do joelho, que é polinizado por abelhas e não por morcegos.",
+        "threads": "🌳 Pequizeiro\n🔬 Caryocar brasiliense\n🌳 Cerrado · Pantanal · Mata Atlântica · Caatinga · Amazônia\n\n💡 A subespécie Caryocar brasiliense intermedium, da Cuesta Paulista, cresce rente ao chão. Estudo publicado em 2025 mostrou que suas flores abrem por volta das 2h da madrugada, têm néctar mais rico em sacarose e são polinizadas por abelhas-carpinteiras, ao contrário dos pequizeiros-árvore.",
+        "mastodon": "🌳 Pequizeiro\n🔬 Caryocar brasiliense\n🌳 Cerrado · Pantanal · Mata Atlântica · Caatinga · Amazônia\n\n💡 A subespécie Caryocar brasiliense intermedium, da Cuesta Paulista, cresce rente ao chão. Estudo publicado em 2025 mostrou que suas flores abrem por volta das 2h da madrugada, têm néctar mais rico em sacarose e são polinizadas por abelhas-carpinteiras, ao contrário dos pequizeiros-árvore.\n\n#BiodiversidadeBrasileira #Árvores #Cerrado",
+        "instagram": "🌳 Pequizeiro\n🔬 Caryocar brasiliense\n🌳 Cerrado · Pantanal · Mata Atlântica · Caatinga · Amazônia\n\n💡 A subespécie Caryocar brasiliense intermedium, da Cuesta Paulista, cresce rente ao chão. Estudo publicado em 2025 mostrou que suas flores abrem por volta das 2h da madrugada, têm néctar mais rico em sacarose e são polinizadas por abelhas-carpinteiras, ao contrário dos pequizeiros-árvore.\n\n📚 Fontes:\nRevista Pesquisa FAPESP: https://revistapesquisa.fapesp.br/pequi-anao-em-zona-de-transicao-do-cerrado-se-adapta-a-polinizador-distinto/\n📷 João Arthur Rabello (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Cerrado"
+      }
+    },
+    {
+      "id": "pequizeiro-05",
+      "categoria": "alimentacao",
+      "curto": "A polpa é tão rica em caroteno que a Embrapa a cita entre os frutos com mais vitamina A já analisados.",
+      "longo": "Análises químicas mostram que o pequi tem alto teor de caroteno (provitamina A), riboflavina, fósforo, ferro e cobre. A publicação da Embrapa diz que o teor de caroteno supera o de frutos famosos por isso, como o dendê e a pupunha.",
+      "fontes": [
+        {
+          "titulo": "Embrapa Florestas",
+          "url": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/578664/1/CT230.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Embrapa CT 230, Aproveitamento alimentar: alto teor de caroteno; 'o fruto mais rico nesta vitamina até hoje analisado'; supera dendê e pupunha. Afirmação antiga (compilação de 2008); suavizada para 'entre os frutos com mais vitamina A'."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/712131844/large.jpg",
+          "alt": "Cacho de flores de pequizeiro, com pétalas creme e muitos estames longos e finos, que lembram um pincel, ao lado de botões arroxeados e folhas verdes. O fundo é de chão seco e um tronco cinza.\n\nFoto: Libris Simas Ferraz (CC BY), via iNaturalist: https://www.inaturalist.org/observations/388803497"
+        },
+        "bluesky": {
+          "principal": "🌳 Pequizeiro\n🔬 Caryocar brasiliense\n🌳 Cerrado · Pantanal · Mata Atlântica · Caatinga · Amazônia\n\n💡 A polpa é tão rica em caroteno que a Embrapa a cita entre os frutos com mais vitamina A já analisados.",
+          "resposta": "📚 Fonte: Embrapa Florestas\nhttps://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/578664/1/CT230.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/464113\n📷 Libris Simas Ferraz (CC BY)"
+        },
+        "x": "🌳 Pequizeiro (Caryocar brasiliense)\n\n💡 A polpa é tão rica em caroteno que a Embrapa a cita entre os frutos com mais vitamina A já analisados.",
+        "threads": "🌳 Pequizeiro\n🔬 Caryocar brasiliense\n🌳 Cerrado · Pantanal · Mata Atlântica · Caatinga · Amazônia\n\n💡 Análises químicas mostram que o pequi tem alto teor de caroteno (provitamina A), riboflavina, fósforo, ferro e cobre. A publicação da Embrapa diz que o teor de caroteno supera o de frutos famosos por isso, como o dendê e a pupunha.",
+        "mastodon": "🌳 Pequizeiro\n🔬 Caryocar brasiliense\n🌳 Cerrado · Pantanal · Mata Atlântica · Caatinga · Amazônia\n\n💡 Análises químicas mostram que o pequi tem alto teor de caroteno (provitamina A), riboflavina, fósforo, ferro e cobre. A publicação da Embrapa diz que o teor de caroteno supera o de frutos famosos por isso, como o dendê e a pupunha.\n\n#BiodiversidadeBrasileira #Árvores #Cerrado",
+        "instagram": "🌳 Pequizeiro\n🔬 Caryocar brasiliense\n🌳 Cerrado · Pantanal · Mata Atlântica · Caatinga · Amazônia\n\n💡 Análises químicas mostram que o pequi tem alto teor de caroteno (provitamina A), riboflavina, fósforo, ferro e cobre. A publicação da Embrapa diz que o teor de caroteno supera o de frutos famosos por isso, como o dendê e a pupunha.\n\n📚 Fontes:\nEmbrapa Florestas: https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/578664/1/CT230.pdf\n📷 Libris Simas Ferraz (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Cerrado"
+      }
+    },
+    {
+      "id": "pequizeiro-06",
+      "categoria": "cultura",
+      "curto": "No Cerrado se diz \"ano de muito pequi, ano de muita criança\", tamanha a importância do fruto na mesa.",
+      "longo": "O pequi é alimento de primeira linha para a população rural do Centro-Oeste, e o ditado \"ano de muito pequi, ano de muita criança\" mostra isso. Na culinária goiana, o arroz com pequi e a galinhada com pequi estão entre os pratos típicos mais apreciados.",
+      "fontes": [
+        {
+          "titulo": "Embrapa Florestas",
+          "url": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/578664/1/CT230.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Embrapa CT 230, Aproveitamento alimentar: ditado citado literalmente; galinhada com pequi na culinária goiana. O ditado é cultura popular, apresentado como tal."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/111700416/large.jpeg",
+          "alt": "Quatro frutos de pequi verdes, redondos e brilhantes, molhados de chuva, pendurados num galho. Ao fundo, capim verde e uma área aberta de Cerrado sob céu nublado.\n\nFoto: Ericson Cernawsky Igual (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/68911843"
+        },
+        "bluesky": {
+          "principal": "🌳 Pequizeiro\n🔬 Caryocar brasiliense\n🌳 Cerrado · Pantanal · Mata Atlântica · Caatinga · Amazônia\n\n💡 No Cerrado se diz \"ano de muito pequi, ano de muita criança\", tamanha a importância do fruto na mesa.",
+          "resposta": "📚 Fonte: Embrapa Florestas\nhttps://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/578664/1/CT230.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/464113\n📷 Ericson Cernawsky Igual (CC BY-SA)"
+        },
+        "x": "🌳 Pequizeiro (Caryocar brasiliense)\n\n💡 No Cerrado se diz \"ano de muito pequi, ano de muita criança\", tamanha a importância do fruto na mesa.",
+        "threads": "🌳 Pequizeiro\n🔬 Caryocar brasiliense\n🌳 Cerrado · Pantanal · Mata Atlântica · Caatinga · Amazônia\n\n💡 O pequi é alimento de primeira linha para a população rural do Centro-Oeste, e o ditado \"ano de muito pequi, ano de muita criança\" mostra isso. Na culinária goiana, o arroz com pequi e a galinhada com pequi estão entre os pratos típicos mais apreciados.",
+        "mastodon": "🌳 Pequizeiro\n🔬 Caryocar brasiliense\n🌳 Cerrado · Pantanal · Mata Atlântica · Caatinga · Amazônia\n\n💡 O pequi é alimento de primeira linha para a população rural do Centro-Oeste, e o ditado \"ano de muito pequi, ano de muita criança\" mostra isso. Na culinária goiana, o arroz com pequi e a galinhada com pequi estão entre os pratos típicos mais apreciados.\n\n#BiodiversidadeBrasileira #Árvores #Cerrado",
+        "instagram": "🌳 Pequizeiro\n🔬 Caryocar brasiliense\n🌳 Cerrado · Pantanal · Mata Atlântica · Caatinga · Amazônia\n\n💡 O pequi é alimento de primeira linha para a população rural do Centro-Oeste, e o ditado \"ano de muito pequi, ano de muita criança\" mostra isso. Na culinária goiana, o arroz com pequi e a galinhada com pequi estão entre os pratos típicos mais apreciados.\n\n📚 Fontes:\nEmbrapa Florestas: https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/578664/1/CT230.pdf\n📷 Ericson Cernawsky Igual (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Cerrado"
+      }
+    },
+    {
+      "id": "pequizeiro-07",
+      "categoria": "conservacao",
+      "curto": "Em Minas Gerais, o pequizeiro é árvore imune de corte por lei desde 1992.",
+      "longo": "A Lei estadual 10.883/1992 declarou o pequizeiro de preservação permanente e imune de corte em Minas Gerais. Hoje o corte só é permitido em casos previstos, como obras de utilidade pública, e exige compensação: plantar de 5 a 10 mudas por árvore ou pagar ao fundo Pró-Pequi.",
+      "fontes": [
+        {
+          "titulo": "ALMG – Lei 10.883/1992",
+          "url": "https://www.almg.gov.br/legislacao-mineira/texto/LEI/10883/1992/"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Texto da lei no portal da ALMG, art. 1º (redação da Lei 20.308/2012) e art. 2º: supressão admitida em três situações, com compensação de 5 a 10 mudas, 100 Ufemgs por árvore ao Pró-Pequi ou criação de reserva."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/302441426/large.jpeg",
+          "alt": "Galhos de pequizeiro com folhas grandes de três folíolos serrilhados e cachos de botões rosados, diante de uma árvore de tronco inclinado e chão de terra vermelha.\n\nFoto: Jean Martins (CC BY), via iNaturalist: https://www.inaturalist.org/observations/174110394"
+        },
+        "bluesky": {
+          "principal": "🌳 Pequizeiro\n🔬 Caryocar brasiliense\n🌳 Cerrado · Pantanal · Mata Atlântica · Caatinga · Amazônia\n\n💡 Em Minas Gerais, o pequizeiro é árvore imune de corte por lei desde 1992.",
+          "resposta": "📚 Fonte: ALMG – Lei 10.883/1992\nhttps://www.almg.gov.br/legislacao-mineira/texto/LEI/10883/1992/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/464113\n📷 Jean Martins (CC BY)"
+        },
+        "x": "🌳 Pequizeiro (Caryocar brasiliense)\n\n💡 Em Minas Gerais, o pequizeiro é árvore imune de corte por lei desde 1992.",
+        "threads": "🌳 Pequizeiro\n🔬 Caryocar brasiliense\n🌳 Cerrado · Pantanal · Mata Atlântica · Caatinga · Amazônia\n\n💡 A Lei estadual 10.883/1992 declarou o pequizeiro de preservação permanente e imune de corte em Minas Gerais. Hoje o corte só é permitido em casos previstos, como obras de utilidade pública, e exige compensação: plantar de 5 a 10 mudas por árvore ou pagar ao fundo Pró-Pequi.",
+        "mastodon": "🌳 Pequizeiro\n🔬 Caryocar brasiliense\n🌳 Cerrado · Pantanal · Mata Atlântica · Caatinga · Amazônia\n\n💡 A Lei estadual 10.883/1992 declarou o pequizeiro de preservação permanente e imune de corte em Minas Gerais. Hoje o corte só é permitido em casos previstos, como obras de utilidade pública, e exige compensação: plantar de 5 a 10 mudas por árvore ou pagar ao fundo Pró-Pequi.\n\n#BiodiversidadeBrasileira #Árvores #Cerrado",
+        "instagram": "🌳 Pequizeiro\n🔬 Caryocar brasiliense\n🌳 Cerrado · Pantanal · Mata Atlântica · Caatinga · Amazônia\n\n💡 A Lei estadual 10.883/1992 declarou o pequizeiro de preservação permanente e imune de corte em Minas Gerais. Hoje o corte só é permitido em casos previstos, como obras de utilidade pública, e exige compensação: plantar de 5 a 10 mudas por árvore ou pagar ao fundo Pró-Pequi.\n\n📚 Fontes:\nALMG – Lei 10.883/1992: https://www.almg.gov.br/legislacao-mineira/texto/LEI/10883/1992/\n📷 Jean Martins (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Cerrado"
+      }
+    },
+    {
+      "id": "pequizeiro-08",
+      "categoria": "papel-ecologico",
+      "curto": "Gambás e gralhas-do-campo comem os frutos e espalham as sementes pelo Cerrado.",
+      "longo": "A dispersão das sementes do pequizeiro é feita por animais, principalmente o gambá-de-orelha-branca (Didelphis albiventris) e a gralha-do-campo (Cyanocorax cristatellus). Os frutos caídos são muito procurados pela fauna.",
+      "fontes": [
+        {
+          "titulo": "Embrapa Florestas",
+          "url": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/578664/1/CT230.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Embrapa CT 230, Dispersão: zoocórica, principalmente Didelphis albiventris e a gralha-do-cerrado (Cyanocorax cristatellus); frutos avidamente predados pela fauna. Nomes populares gambá-de-orelha-branca/gralha-do-campo são os usuais dessas espécies."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/99961431/large.jpeg",
+          "alt": "Flor aberta de pequizeiro, com pétalas verde-claras e um tufo de estames brancos de pontas amarelas, entre folhas largas e ramos com botões.\n\nFoto: João Arthur Rabello (CC BY), via iNaturalist: https://www.inaturalist.org/observations/62262123"
+        },
+        "bluesky": {
+          "principal": "🌳 Pequizeiro\n🔬 Caryocar brasiliense\n🌳 Cerrado · Pantanal · Mata Atlântica · Caatinga · Amazônia\n\n💡 Gambás e gralhas-do-campo comem os frutos e espalham as sementes pelo Cerrado.",
+          "resposta": "📚 Fonte: Embrapa Florestas\nhttps://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/578664/1/CT230.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/464113\n📷 João Arthur Rabello (CC BY)"
+        },
+        "x": "🌳 Pequizeiro (Caryocar brasiliense)\n\n💡 Gambás e gralhas-do-campo comem os frutos e espalham as sementes pelo Cerrado.",
+        "threads": "🌳 Pequizeiro\n🔬 Caryocar brasiliense\n🌳 Cerrado · Pantanal · Mata Atlântica · Caatinga · Amazônia\n\n💡 A dispersão das sementes do pequizeiro é feita por animais, principalmente o gambá-de-orelha-branca (Didelphis albiventris) e a gralha-do-campo (Cyanocorax cristatellus). Os frutos caídos são muito procurados pela fauna.",
+        "mastodon": "🌳 Pequizeiro\n🔬 Caryocar brasiliense\n🌳 Cerrado · Pantanal · Mata Atlântica · Caatinga · Amazônia\n\n💡 A dispersão das sementes do pequizeiro é feita por animais, principalmente o gambá-de-orelha-branca (Didelphis albiventris) e a gralha-do-campo (Cyanocorax cristatellus). Os frutos caídos são muito procurados pela fauna.\n\n#BiodiversidadeBrasileira #Árvores #Cerrado",
+        "instagram": "🌳 Pequizeiro\n🔬 Caryocar brasiliense\n🌳 Cerrado · Pantanal · Mata Atlântica · Caatinga · Amazônia\n\n💡 A dispersão das sementes do pequizeiro é feita por animais, principalmente o gambá-de-orelha-branca (Didelphis albiventris) e a gralha-do-campo (Cyanocorax cristatellus). Os frutos caídos são muito procurados pela fauna.\n\n📚 Fontes:\nEmbrapa Florestas: https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/578664/1/CT230.pdf\n📷 João Arthur Rabello (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Cerrado"
+      }
+    },
+    {
+      "id": "pequizeiro-09",
+      "categoria": "curiosidade",
+      "curto": "Um só pequizeiro pode produzir de 500 a 2 mil frutos.",
+      "longo": "Segundo a Embrapa, uma árvore produz de 500 a 2 mil frutos. Quando maduros, eles caem no chão e a casca se abre com o impacto, mostrando a polpa amarela rica em óleo.",
+      "fontes": [
+        {
+          "titulo": "Embrapa Florestas",
+          "url": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/578664/1/CT230.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Embrapa CT 230, Tecnologia de sementes: 500 a 2 mil frutos por árvore; frutos caem e o pericarpo fende no impacto. A fonte não diz 'por safra'; interpretação de produção anual."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/712131844/large.jpg",
+          "alt": "Cacho de flores de pequizeiro, com pétalas creme e muitos estames longos e finos, que lembram um pincel, ao lado de botões arroxeados e folhas verdes. O fundo é de chão seco e um tronco cinza.\n\nFoto: Libris Simas Ferraz (CC BY), via iNaturalist: https://www.inaturalist.org/observations/388803497"
+        },
+        "bluesky": {
+          "principal": "🌳 Pequizeiro\n🔬 Caryocar brasiliense\n🌳 Cerrado · Pantanal · Mata Atlântica · Caatinga · Amazônia\n\n💡 Um só pequizeiro pode produzir de 500 a 2 mil frutos.",
+          "resposta": "📚 Fonte: Embrapa Florestas\nhttps://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/578664/1/CT230.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/464113\n📷 Libris Simas Ferraz (CC BY)"
+        },
+        "x": "🌳 Pequizeiro (Caryocar brasiliense)\n\n💡 Um só pequizeiro pode produzir de 500 a 2 mil frutos.",
+        "threads": "🌳 Pequizeiro\n🔬 Caryocar brasiliense\n🌳 Cerrado · Pantanal · Mata Atlântica · Caatinga · Amazônia\n\n💡 Segundo a Embrapa, uma árvore produz de 500 a 2 mil frutos. Quando maduros, eles caem no chão e a casca se abre com o impacto, mostrando a polpa amarela rica em óleo.",
+        "mastodon": "🌳 Pequizeiro\n🔬 Caryocar brasiliense\n🌳 Cerrado · Pantanal · Mata Atlântica · Caatinga · Amazônia\n\n💡 Segundo a Embrapa, uma árvore produz de 500 a 2 mil frutos. Quando maduros, eles caem no chão e a casca se abre com o impacto, mostrando a polpa amarela rica em óleo.\n\n#BiodiversidadeBrasileira #Árvores #Cerrado",
+        "instagram": "🌳 Pequizeiro\n🔬 Caryocar brasiliense\n🌳 Cerrado · Pantanal · Mata Atlântica · Caatinga · Amazônia\n\n💡 Segundo a Embrapa, uma árvore produz de 500 a 2 mil frutos. Quando maduros, eles caem no chão e a casca se abre com o impacto, mostrando a polpa amarela rica em óleo.\n\n📚 Fontes:\nEmbrapa Florestas: https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/578664/1/CT230.pdf\n📷 Libris Simas Ferraz (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Cerrado"
+      }
+    },
+    {
+      "id": "pequizeiro-10",
+      "categoria": "aparencia",
+      "curto": "As flores são grandes, de 5 a 7,5 cm, brancas ou esverdeadas e cheias de estames que parecem um pincel.",
+      "longo": "O pequizeiro tem flores vistosas, de 50 a 75 mm de diâmetro, de cor esverdeada a branca, com numerosos estames brancos. Elas se agrupam em cachos de até 30 flores nas pontas dos ramos.",
+      "fontes": [
+        {
+          "titulo": "Embrapa Florestas",
+          "url": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/578664/1/CT230.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Embrapa CT 230, Descrição botânica: flores de 50 a 75 mm, esverdeadas a brancas, numerosos estames brancos; racemos com 1 a 30 flores. A comparação com pincel é descrição visual."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/111700416/large.jpeg",
+          "alt": "Quatro frutos de pequi verdes, redondos e brilhantes, molhados de chuva, pendurados num galho. Ao fundo, capim verde e uma área aberta de Cerrado sob céu nublado.\n\nFoto: Ericson Cernawsky Igual (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/68911843"
+        },
+        "bluesky": {
+          "principal": "🌳 Pequizeiro\n🔬 Caryocar brasiliense\n🌳 Cerrado · Pantanal · Mata Atlântica · Caatinga · Amazônia\n\n💡 As flores são grandes, de 5 a 7,5 cm, brancas ou esverdeadas e cheias de estames que parecem um pincel.",
+          "resposta": "📚 Fonte: Embrapa Florestas\nhttps://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/578664/1/CT230.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/464113\n📷 Ericson Cernawsky Igual (CC BY-SA)"
+        },
+        "x": "🌳 Pequizeiro (Caryocar brasiliense)\n\n💡 As flores são grandes, de 5 a 7,5 cm, brancas ou esverdeadas e cheias de estames que parecem um pincel.",
+        "threads": "🌳 Pequizeiro\n🔬 Caryocar brasiliense\n🌳 Cerrado · Pantanal · Mata Atlântica · Caatinga · Amazônia\n\n💡 O pequizeiro tem flores vistosas, de 50 a 75 mm de diâmetro, de cor esverdeada a branca, com numerosos estames brancos. Elas se agrupam em cachos de até 30 flores nas pontas dos ramos.",
+        "mastodon": "🌳 Pequizeiro\n🔬 Caryocar brasiliense\n🌳 Cerrado · Pantanal · Mata Atlântica · Caatinga · Amazônia\n\n💡 O pequizeiro tem flores vistosas, de 50 a 75 mm de diâmetro, de cor esverdeada a branca, com numerosos estames brancos. Elas se agrupam em cachos de até 30 flores nas pontas dos ramos.\n\n#BiodiversidadeBrasileira #Árvores #Cerrado",
+        "instagram": "🌳 Pequizeiro\n🔬 Caryocar brasiliense\n🌳 Cerrado · Pantanal · Mata Atlântica · Caatinga · Amazônia\n\n💡 O pequizeiro tem flores vistosas, de 50 a 75 mm de diâmetro, de cor esverdeada a branca, com numerosos estames brancos. Elas se agrupam em cachos de até 30 flores nas pontas dos ramos.\n\n📚 Fontes:\nEmbrapa Florestas: https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/578664/1/CT230.pdf\n📷 Ericson Cernawsky Igual (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Cerrado"
+      }
+    },
+    {
+      "id": "pequizeiro-11",
+      "categoria": "conservacao",
+      "curto": "A troca do Cerrado por lavouras de soja e pastagens ameaça os pequizais nativos.",
+      "longo": "A Embrapa aponta a destruição do Cerrado para plantio de soja e formação de pastagens, principalmente em Goiás, como a principal ameaça ao pequizeiro. A espécie aparece em listas estaduais de plantas ameaçadas, como a do Paraná.",
+      "fontes": [
+        {
+          "titulo": "Embrapa Florestas",
+          "url": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/578664/1/CT230.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Embrapa CT 230, Conservação de Recursos Genéticos: lista vermelha do Paraná (VU) e Mato Grosso; ameaça pela destruição do Cerrado para soja e pastagens, principalmente em Goiás."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/302441426/large.jpeg",
+          "alt": "Galhos de pequizeiro com folhas grandes de três folíolos serrilhados e cachos de botões rosados, diante de uma árvore de tronco inclinado e chão de terra vermelha.\n\nFoto: Jean Martins (CC BY), via iNaturalist: https://www.inaturalist.org/observations/174110394"
+        },
+        "bluesky": {
+          "principal": "🌳 Pequizeiro\n🔬 Caryocar brasiliense\n🌳 Cerrado · Pantanal · Mata Atlântica · Caatinga · Amazônia\n\n💡 A troca do Cerrado por lavouras de soja e pastagens ameaça os pequizais nativos.",
+          "resposta": "📚 Fonte: Embrapa Florestas\nhttps://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/578664/1/CT230.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/464113\n📷 Jean Martins (CC BY)"
+        },
+        "x": "🌳 Pequizeiro (Caryocar brasiliense)\n\n💡 A troca do Cerrado por lavouras de soja e pastagens ameaça os pequizais nativos.",
+        "threads": "🌳 Pequizeiro\n🔬 Caryocar brasiliense\n🌳 Cerrado · Pantanal · Mata Atlântica · Caatinga · Amazônia\n\n💡 A Embrapa aponta a destruição do Cerrado para plantio de soja e formação de pastagens, principalmente em Goiás, como a principal ameaça ao pequizeiro. A espécie aparece em listas estaduais de plantas ameaçadas, como a do Paraná.",
+        "mastodon": "🌳 Pequizeiro\n🔬 Caryocar brasiliense\n🌳 Cerrado · Pantanal · Mata Atlântica · Caatinga · Amazônia\n\n💡 A Embrapa aponta a destruição do Cerrado para plantio de soja e formação de pastagens, principalmente em Goiás, como a principal ameaça ao pequizeiro. A espécie aparece em listas estaduais de plantas ameaçadas, como a do Paraná.\n\n#BiodiversidadeBrasileira #Árvores #Cerrado",
+        "instagram": "🌳 Pequizeiro\n🔬 Caryocar brasiliense\n🌳 Cerrado · Pantanal · Mata Atlântica · Caatinga · Amazônia\n\n💡 A Embrapa aponta a destruição do Cerrado para plantio de soja e formação de pastagens, principalmente em Goiás, como a principal ameaça ao pequizeiro. A espécie aparece em listas estaduais de plantas ameaçadas, como a do Paraná.\n\n📚 Fontes:\nEmbrapa Florestas: https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/578664/1/CT230.pdf\n📷 Jean Martins (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Cerrado"
+      }
+    },
+    {
+      "id": "pequizeiro-12",
+      "categoria": "alimentacao",
+      "curto": "Dentro do caroço espinhento há uma amêndoa comestível com gosto que lembra amendoim.",
+      "longo": "A semente do pequi é uma amêndoa oleosa e saborosa, com sabor semelhante ao do amendoim. Para a Embrapa, ela é até mais gostosa que a polpa, e também é usada em licores. Do fruto ainda se extrai óleo.",
+      "fontes": [
+        {
+          "titulo": "Embrapa Florestas",
+          "url": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/578664/1/CT230.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Embrapa CT 230: amêndoa oleaginosa, saborosa, sabor semelhante ao amendoim, melhor sabor que a polpa; licores; óleo."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/99961431/large.jpeg",
+          "alt": "Flor aberta de pequizeiro, com pétalas verde-claras e um tufo de estames brancos de pontas amarelas, entre folhas largas e ramos com botões.\n\nFoto: João Arthur Rabello (CC BY), via iNaturalist: https://www.inaturalist.org/observations/62262123"
+        },
+        "bluesky": {
+          "principal": "🌳 Pequizeiro\n🔬 Caryocar brasiliense\n🌳 Cerrado · Pantanal · Mata Atlântica · Caatinga · Amazônia\n\n💡 Dentro do caroço espinhento há uma amêndoa comestível com gosto que lembra amendoim.",
+          "resposta": "📚 Fonte: Embrapa Florestas\nhttps://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/578664/1/CT230.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/464113\n📷 João Arthur Rabello (CC BY)"
+        },
+        "x": "🌳 Pequizeiro (Caryocar brasiliense)\n\n💡 Dentro do caroço espinhento há uma amêndoa comestível com gosto que lembra amendoim.",
+        "threads": "🌳 Pequizeiro\n🔬 Caryocar brasiliense\n🌳 Cerrado · Pantanal · Mata Atlântica · Caatinga · Amazônia\n\n💡 A semente do pequi é uma amêndoa oleosa e saborosa, com sabor semelhante ao do amendoim. Para a Embrapa, ela é até mais gostosa que a polpa, e também é usada em licores. Do fruto ainda se extrai óleo.",
+        "mastodon": "🌳 Pequizeiro\n🔬 Caryocar brasiliense\n🌳 Cerrado · Pantanal · Mata Atlântica · Caatinga · Amazônia\n\n💡 A semente do pequi é uma amêndoa oleosa e saborosa, com sabor semelhante ao do amendoim. Para a Embrapa, ela é até mais gostosa que a polpa, e também é usada em licores. Do fruto ainda se extrai óleo.\n\n#BiodiversidadeBrasileira #Árvores #Cerrado",
+        "instagram": "🌳 Pequizeiro\n🔬 Caryocar brasiliense\n🌳 Cerrado · Pantanal · Mata Atlântica · Caatinga · Amazônia\n\n💡 A semente do pequi é uma amêndoa oleosa e saborosa, com sabor semelhante ao do amendoim. Para a Embrapa, ela é até mais gostosa que a polpa, e também é usada em licores. Do fruto ainda se extrai óleo.\n\n📚 Fontes:\nEmbrapa Florestas: https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/578664/1/CT230.pdf\n📷 João Arthur Rabello (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Cerrado"
+      }
+    },
+    {
+      "id": "pequizeiro-13",
+      "categoria": "aparencia",
+      "curto": "Árvore de tronco torto e copa arredondada, costuma ter até uns 11 m, mas em alguns lugares não passa de 1,5 m.",
+      "longo": "As maiores árvores chegam a cerca de 11 m de altura, com tronco tortuoso e copa espalhada. Mas o porte varia muito: em Emas, perto de Pirassununga (SP), a espécie raramente passa de 1,5 m.",
+      "fontes": [
+        {
+          "titulo": "Embrapa Florestas",
+          "url": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/578664/1/CT230.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Embrapa CT 230: maiores com ~11 m e 83 cm de DAP; tronco tortuoso; copa espalhada e arredondada; em Emas (SP) raramente ultrapassa 1,50 m. A Pesquisa FAPESP cita árvores com mais de 10 m."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/712131844/large.jpg",
+          "alt": "Cacho de flores de pequizeiro, com pétalas creme e muitos estames longos e finos, que lembram um pincel, ao lado de botões arroxeados e folhas verdes. O fundo é de chão seco e um tronco cinza.\n\nFoto: Libris Simas Ferraz (CC BY), via iNaturalist: https://www.inaturalist.org/observations/388803497"
+        },
+        "bluesky": {
+          "principal": "🌳 Pequizeiro\n🔬 Caryocar brasiliense\n🌳 Cerrado · Pantanal · Mata Atlântica · Caatinga · Amazônia\n\n💡 Árvore de tronco torto e copa arredondada, costuma ter até uns 11 m, mas em alguns lugares não passa de 1,5 m.",
+          "resposta": "📚 Fonte: Embrapa Florestas\nhttps://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/578664/1/CT230.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/464113\n📷 Libris Simas Ferraz (CC BY)"
+        },
+        "x": "🌳 Pequizeiro (Caryocar brasiliense)\n\n💡 Árvore de tronco torto e copa arredondada, costuma ter até uns 11 m, mas em alguns lugares não passa de 1,5 m.",
+        "threads": "🌳 Pequizeiro\n🔬 Caryocar brasiliense\n🌳 Cerrado · Pantanal · Mata Atlântica · Caatinga · Amazônia\n\n💡 As maiores árvores chegam a cerca de 11 m de altura, com tronco tortuoso e copa espalhada. Mas o porte varia muito: em Emas, perto de Pirassununga (SP), a espécie raramente passa de 1,5 m.",
+        "mastodon": "🌳 Pequizeiro\n🔬 Caryocar brasiliense\n🌳 Cerrado · Pantanal · Mata Atlântica · Caatinga · Amazônia\n\n💡 As maiores árvores chegam a cerca de 11 m de altura, com tronco tortuoso e copa espalhada. Mas o porte varia muito: em Emas, perto de Pirassununga (SP), a espécie raramente passa de 1,5 m.\n\n#BiodiversidadeBrasileira #Árvores #Cerrado",
+        "instagram": "🌳 Pequizeiro\n🔬 Caryocar brasiliense\n🌳 Cerrado · Pantanal · Mata Atlântica · Caatinga · Amazônia\n\n💡 As maiores árvores chegam a cerca de 11 m de altura, com tronco tortuoso e copa espalhada. Mas o porte varia muito: em Emas, perto de Pirassununga (SP), a espécie raramente passa de 1,5 m.\n\n📚 Fontes:\nEmbrapa Florestas: https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/578664/1/CT230.pdf\n📷 Libris Simas Ferraz (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Cerrado"
+      }
+    },
+    {
+      "id": "pequizeiro-14",
+      "categoria": "comportamento",
+      "curto": "Depois de cortado, queimado ou atingido por geada, o pequizeiro rebrota com força a partir da base.",
+      "longo": "O pequizeiro tem brotação vigorosa da touça (a base do tronco) depois de corte, fogo ou geada. Ainda assim, geadas podem destruir toda a parte de cima das plantas jovens.",
+      "fontes": [
+        {
+          "titulo": "Embrapa Florestas",
+          "url": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/578664/1/CT230.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Embrapa CT 230, Características silviculturais: brotação vigorosa da touça após corte, fogo ou geada; geada pode destruir a parte aérea de jovens."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/111700416/large.jpeg",
+          "alt": "Quatro frutos de pequi verdes, redondos e brilhantes, molhados de chuva, pendurados num galho. Ao fundo, capim verde e uma área aberta de Cerrado sob céu nublado.\n\nFoto: Ericson Cernawsky Igual (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/68911843"
+        },
+        "bluesky": {
+          "principal": "🌳 Pequizeiro\n🔬 Caryocar brasiliense\n🌳 Cerrado · Pantanal · Mata Atlântica · Caatinga · Amazônia\n\n💡 Depois de cortado, queimado ou atingido por geada, o pequizeiro rebrota com força a partir da base.",
+          "resposta": "📚 Fonte: Embrapa Florestas\nhttps://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/578664/1/CT230.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/464113\n📷 Ericson Cernawsky Igual (CC BY-SA)"
+        },
+        "x": "🌳 Pequizeiro (Caryocar brasiliense)\n\n💡 Depois de cortado, queimado ou atingido por geada, o pequizeiro rebrota com força a partir da base.",
+        "threads": "🌳 Pequizeiro\n🔬 Caryocar brasiliense\n🌳 Cerrado · Pantanal · Mata Atlântica · Caatinga · Amazônia\n\n💡 O pequizeiro tem brotação vigorosa da touça (a base do tronco) depois de corte, fogo ou geada. Ainda assim, geadas podem destruir toda a parte de cima das plantas jovens.",
+        "mastodon": "🌳 Pequizeiro\n🔬 Caryocar brasiliense\n🌳 Cerrado · Pantanal · Mata Atlântica · Caatinga · Amazônia\n\n💡 O pequizeiro tem brotação vigorosa da touça (a base do tronco) depois de corte, fogo ou geada. Ainda assim, geadas podem destruir toda a parte de cima das plantas jovens.\n\n#BiodiversidadeBrasileira #Árvores #Cerrado",
+        "instagram": "🌳 Pequizeiro\n🔬 Caryocar brasiliense\n🌳 Cerrado · Pantanal · Mata Atlântica · Caatinga · Amazônia\n\n💡 O pequizeiro tem brotação vigorosa da touça (a base do tronco) depois de corte, fogo ou geada. Ainda assim, geadas podem destruir toda a parte de cima das plantas jovens.\n\n📚 Fontes:\nEmbrapa Florestas: https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/578664/1/CT230.pdf\n📷 Ericson Cernawsky Igual (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Cerrado"
+      }
+    },
+    {
+      "id": "pequizeiro-15",
+      "categoria": "habitat",
+      "curto": "É árvore típica do Cerrado, onde pode haver até 95 pequizeiros num único hectare.",
+      "longo": "O pequizeiro ocorre do sul do Pará ao Paraná, além da Bolívia e do Paraguai, principalmente no cerrado típico e no cerradão. Em áreas de cerrado, já foram contados até 95 indivíduos por hectare. Vive em solos ácidos e pobres.",
+      "fontes": [
+        {
+          "titulo": "Embrapa Florestas",
+          "url": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/578664/1/CT230.pdf"
+        },
+        {
+          "titulo": "Flora e Funga do Brasil",
+          "url": "https://floradobrasil.jbrj.gov.br/FB6688"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Embrapa CT 230: latitudes de 9ºS (sul do PA) a 24º30'S (PR), Bolívia e Paraguai; cerrado stricto sensu com até 95 ind./ha; solos de baixa fertilidade, pH 4,5–5. API Flora e Funga do Brasil FB6688: Cerrado (lato sensu)."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/302441426/large.jpeg",
+          "alt": "Galhos de pequizeiro com folhas grandes de três folíolos serrilhados e cachos de botões rosados, diante de uma árvore de tronco inclinado e chão de terra vermelha.\n\nFoto: Jean Martins (CC BY), via iNaturalist: https://www.inaturalist.org/observations/174110394"
+        },
+        "bluesky": {
+          "principal": "🌳 Pequizeiro\n🔬 Caryocar brasiliense\n🌳 Cerrado · Pantanal · Mata Atlântica · Caatinga · Amazônia\n\n💡 É árvore típica do Cerrado, onde pode haver até 95 pequizeiros num único hectare.",
+          "resposta": "📚 Fonte: Embrapa Florestas\nhttps://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/578664/1/CT230.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/464113\n📷 Jean Martins (CC BY)"
+        },
+        "x": "🌳 Pequizeiro (Caryocar brasiliense)\n\n💡 É árvore típica do Cerrado, onde pode haver até 95 pequizeiros num único hectare.",
+        "threads": "🌳 Pequizeiro\n🔬 Caryocar brasiliense\n🌳 Cerrado · Pantanal · Mata Atlântica · Caatinga · Amazônia\n\n💡 O pequizeiro ocorre do sul do Pará ao Paraná, além da Bolívia e do Paraguai, principalmente no cerrado típico e no cerradão. Em áreas de cerrado, já foram contados até 95 indivíduos por hectare. Vive em solos ácidos e pobres.",
+        "mastodon": "🌳 Pequizeiro\n🔬 Caryocar brasiliense\n🌳 Cerrado · Pantanal · Mata Atlântica · Caatinga · Amazônia\n\n💡 O pequizeiro ocorre do sul do Pará ao Paraná, além da Bolívia e do Paraguai, principalmente no cerrado típico e no cerradão. Em áreas de cerrado, já foram contados até 95 indivíduos por hectare. Vive em solos ácidos e pobres.\n\n#BiodiversidadeBrasileira #Árvores #Cerrado",
+        "instagram": "🌳 Pequizeiro\n🔬 Caryocar brasiliense\n🌳 Cerrado · Pantanal · Mata Atlântica · Caatinga · Amazônia\n\n💡 O pequizeiro ocorre do sul do Pará ao Paraná, além da Bolívia e do Paraguai, principalmente no cerrado típico e no cerradão. Em áreas de cerrado, já foram contados até 95 indivíduos por hectare. Vive em solos ácidos e pobres.\n\n📚 Fontes:\nEmbrapa Florestas: https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/578664/1/CT230.pdf\nFlora e Funga do Brasil: https://floradobrasil.jbrj.gov.br/FB6688\n📷 Jean Martins (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Cerrado"
+      }
+    },
+    {
+      "id": "pequizeiro-16",
+      "categoria": "curiosidade",
+      "curto": "Pequi não se colhe no pé: verde, ele não amadurece guardado. O certo é apanhar no chão, logo que cai.",
+      "longo": "Segundo a Embrapa, o pequi colhido na árvore antes da hora não presta e não amadurece abafado, como acontece com outras frutas. O melhor é recolher os frutos no chão assim que caem.",
+      "fontes": [
+        {
+          "titulo": "Embrapa Florestas",
+          "url": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/578664/1/CT230.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Embrapa CT 230, Colheita: 'O pequi não presta quando colhido na árvore, antes do amadurecimento; não amadurece quando abafado'; apanhar no chão logo que cai."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/99961431/large.jpeg",
+          "alt": "Flor aberta de pequizeiro, com pétalas verde-claras e um tufo de estames brancos de pontas amarelas, entre folhas largas e ramos com botões.\n\nFoto: João Arthur Rabello (CC BY), via iNaturalist: https://www.inaturalist.org/observations/62262123"
+        },
+        "bluesky": {
+          "principal": "🌳 Pequizeiro\n🔬 Caryocar brasiliense\n🌳 Cerrado · Pantanal · Mata Atlântica · Caatinga · Amazônia\n\n💡 Pequi não se colhe no pé: verde, ele não amadurece guardado. O certo é apanhar no chão, logo que cai.",
+          "resposta": "📚 Fonte: Embrapa Florestas\nhttps://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/578664/1/CT230.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/464113\n📷 João Arthur Rabello (CC BY)"
+        },
+        "x": "🌳 Pequizeiro (Caryocar brasiliense)\n\n💡 Pequi não se colhe no pé: verde, ele não amadurece guardado. O certo é apanhar no chão, logo que cai.",
+        "threads": "🌳 Pequizeiro\n🔬 Caryocar brasiliense\n🌳 Cerrado · Pantanal · Mata Atlântica · Caatinga · Amazônia\n\n💡 Segundo a Embrapa, o pequi colhido na árvore antes da hora não presta e não amadurece abafado, como acontece com outras frutas. O melhor é recolher os frutos no chão assim que caem.",
+        "mastodon": "🌳 Pequizeiro\n🔬 Caryocar brasiliense\n🌳 Cerrado · Pantanal · Mata Atlântica · Caatinga · Amazônia\n\n💡 Segundo a Embrapa, o pequi colhido na árvore antes da hora não presta e não amadurece abafado, como acontece com outras frutas. O melhor é recolher os frutos no chão assim que caem.\n\n#BiodiversidadeBrasileira #Árvores #Cerrado",
+        "instagram": "🌳 Pequizeiro\n🔬 Caryocar brasiliense\n🌳 Cerrado · Pantanal · Mata Atlântica · Caatinga · Amazônia\n\n💡 Segundo a Embrapa, o pequi colhido na árvore antes da hora não presta e não amadurece abafado, como acontece com outras frutas. O melhor é recolher os frutos no chão assim que caem.\n\n📚 Fontes:\nEmbrapa Florestas: https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/578664/1/CT230.pdf\n📷 João Arthur Rabello (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Cerrado"
+      }
+    },
+    {
+      "id": "pequizeiro-17",
+      "categoria": "reproducao",
+      "curto": "No Distrito Federal, floresce de junho a outubro, e os frutos maduros caem de outubro a janeiro.",
+      "longo": "No Distrito Federal, o pequizeiro floresce de junho a outubro e os frutos maduros aparecem de outubro a janeiro. Em Minas Gerais, a floração vai de setembro a novembro, e em São Paulo os frutos podem ir até maio.",
+      "fontes": [
+        {
+          "titulo": "Embrapa Florestas",
+          "url": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/578664/1/CT230.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Embrapa CT 230, Floração e Frutificação por região (DF, MG, MS, SP)."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/712131844/large.jpg",
+          "alt": "Cacho de flores de pequizeiro, com pétalas creme e muitos estames longos e finos, que lembram um pincel, ao lado de botões arroxeados e folhas verdes. O fundo é de chão seco e um tronco cinza.\n\nFoto: Libris Simas Ferraz (CC BY), via iNaturalist: https://www.inaturalist.org/observations/388803497"
+        },
+        "bluesky": {
+          "principal": "🌳 Pequizeiro\n🔬 Caryocar brasiliense\n🌳 Cerrado · Pantanal · Mata Atlântica · Caatinga · Amazônia\n\n💡 No Distrito Federal, floresce de junho a outubro, e os frutos maduros caem de outubro a janeiro.",
+          "resposta": "📚 Fonte: Embrapa Florestas\nhttps://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/578664/1/CT230.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/464113\n📷 Libris Simas Ferraz (CC BY)"
+        },
+        "x": "🌳 Pequizeiro (Caryocar brasiliense)\n\n💡 No Distrito Federal, floresce de junho a outubro, e os frutos maduros caem de outubro a janeiro.",
+        "threads": "🌳 Pequizeiro\n🔬 Caryocar brasiliense\n🌳 Cerrado · Pantanal · Mata Atlântica · Caatinga · Amazônia\n\n💡 No Distrito Federal, o pequizeiro floresce de junho a outubro e os frutos maduros aparecem de outubro a janeiro. Em Minas Gerais, a floração vai de setembro a novembro, e em São Paulo os frutos podem ir até maio.",
+        "mastodon": "🌳 Pequizeiro\n🔬 Caryocar brasiliense\n🌳 Cerrado · Pantanal · Mata Atlântica · Caatinga · Amazônia\n\n💡 No Distrito Federal, o pequizeiro floresce de junho a outubro e os frutos maduros aparecem de outubro a janeiro. Em Minas Gerais, a floração vai de setembro a novembro, e em São Paulo os frutos podem ir até maio.\n\n#BiodiversidadeBrasileira #Árvores #Cerrado",
+        "instagram": "🌳 Pequizeiro\n🔬 Caryocar brasiliense\n🌳 Cerrado · Pantanal · Mata Atlântica · Caatinga · Amazônia\n\n💡 No Distrito Federal, o pequizeiro floresce de junho a outubro e os frutos maduros aparecem de outubro a janeiro. Em Minas Gerais, a floração vai de setembro a novembro, e em São Paulo os frutos podem ir até maio.\n\n📚 Fontes:\nEmbrapa Florestas: https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/578664/1/CT230.pdf\n📷 Libris Simas Ferraz (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Cerrado"
+      }
+    },
+    {
+      "id": "pequizeiro-18",
+      "categoria": "cultura",
+      "curto": "A madeira não apodrece fácil e aguenta até o ambiente dos currais, por isso vira mourão e esteio.",
+      "longo": "A madeira do pequizeiro é densa e considerada imputrescível. É uma das poucas brasileiras que resistem aos detritos dos currais, e por isso foi usada em mourões, esteios, postes, dormentes e móveis rústicos. Também gera carvão de ótima qualidade.",
+      "fontes": [
+        {
+          "titulo": "Embrapa Florestas",
+          "url": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/578664/1/CT230.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Embrapa CT 230, Madeira: imputrescível; resiste à poluição dos currais; mourões, esteios, postes, dormentes, móveis rústicos; carvão de excelente qualidade."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/111700416/large.jpeg",
+          "alt": "Quatro frutos de pequi verdes, redondos e brilhantes, molhados de chuva, pendurados num galho. Ao fundo, capim verde e uma área aberta de Cerrado sob céu nublado.\n\nFoto: Ericson Cernawsky Igual (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/68911843"
+        },
+        "bluesky": {
+          "principal": "🌳 Pequizeiro\n🔬 Caryocar brasiliense\n🌳 Cerrado · Pantanal · Mata Atlântica · Caatinga · Amazônia\n\n💡 A madeira não apodrece fácil e aguenta até o ambiente dos currais, por isso vira mourão e esteio.",
+          "resposta": "📚 Fonte: Embrapa Florestas\nhttps://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/578664/1/CT230.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/464113\n📷 Ericson Cernawsky Igual (CC BY-SA)"
+        },
+        "x": "🌳 Pequizeiro (Caryocar brasiliense)\n\n💡 A madeira não apodrece fácil e aguenta até o ambiente dos currais, por isso vira mourão e esteio.",
+        "threads": "🌳 Pequizeiro\n🔬 Caryocar brasiliense\n🌳 Cerrado · Pantanal · Mata Atlântica · Caatinga · Amazônia\n\n💡 A madeira do pequizeiro é densa e considerada imputrescível. É uma das poucas brasileiras que resistem aos detritos dos currais, e por isso foi usada em mourões, esteios, postes, dormentes e móveis rústicos. Também gera carvão de ótima qualidade.",
+        "mastodon": "🌳 Pequizeiro\n🔬 Caryocar brasiliense\n🌳 Cerrado · Pantanal · Mata Atlântica · Caatinga · Amazônia\n\n💡 A madeira do pequizeiro é densa e considerada imputrescível. É uma das poucas brasileiras que resistem aos detritos dos currais, e por isso foi usada em mourões, esteios, postes, dormentes e móveis rústicos. Também gera carvão de ótima qualidade.\n\n#BiodiversidadeBrasileira #Árvores #Cerrado",
+        "instagram": "🌳 Pequizeiro\n🔬 Caryocar brasiliense\n🌳 Cerrado · Pantanal · Mata Atlântica · Caatinga · Amazônia\n\n💡 A madeira do pequizeiro é densa e considerada imputrescível. É uma das poucas brasileiras que resistem aos detritos dos currais, e por isso foi usada em mourões, esteios, postes, dormentes e móveis rústicos. Também gera carvão de ótima qualidade.\n\n📚 Fontes:\nEmbrapa Florestas: https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/578664/1/CT230.pdf\n📷 Ericson Cernawsky Igual (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Cerrado"
+      }
+    },
+    {
+      "id": "pequizeiro-19",
+      "categoria": "reproducao",
+      "curto": "A semente demora a germinar: o caroço tem substâncias que freiam a germinação.",
+      "longo": "O caroço do pequi contém inibidores que reduzem bastante a porcentagem e a velocidade de germinação. Por isso, produtores usam técnicas como estratificação em areia, e a muda ainda leva cerca de um ano no viveiro antes do plantio.",
+      "fontes": [
+        {
+          "titulo": "Embrapa Florestas",
+          "url": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/578664/1/CT230.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Embrapa CT 230: inibidores no putamen diminuem porcentagem e velocidade de germinação; estratificação em areia; mudas ~1 ano em viveiro."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/302441426/large.jpeg",
+          "alt": "Galhos de pequizeiro com folhas grandes de três folíolos serrilhados e cachos de botões rosados, diante de uma árvore de tronco inclinado e chão de terra vermelha.\n\nFoto: Jean Martins (CC BY), via iNaturalist: https://www.inaturalist.org/observations/174110394"
+        },
+        "bluesky": {
+          "principal": "🌳 Pequizeiro\n🔬 Caryocar brasiliense\n🌳 Cerrado · Pantanal · Mata Atlântica · Caatinga · Amazônia\n\n💡 A semente demora a germinar: o caroço tem substâncias que freiam a germinação.",
+          "resposta": "📚 Fonte: Embrapa Florestas\nhttps://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/578664/1/CT230.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/464113\n📷 Jean Martins (CC BY)"
+        },
+        "x": "🌳 Pequizeiro (Caryocar brasiliense)\n\n💡 A semente demora a germinar: o caroço tem substâncias que freiam a germinação.",
+        "threads": "🌳 Pequizeiro\n🔬 Caryocar brasiliense\n🌳 Cerrado · Pantanal · Mata Atlântica · Caatinga · Amazônia\n\n💡 O caroço do pequi contém inibidores que reduzem bastante a porcentagem e a velocidade de germinação. Por isso, produtores usam técnicas como estratificação em areia, e a muda ainda leva cerca de um ano no viveiro antes do plantio.",
+        "mastodon": "🌳 Pequizeiro\n🔬 Caryocar brasiliense\n🌳 Cerrado · Pantanal · Mata Atlântica · Caatinga · Amazônia\n\n💡 O caroço do pequi contém inibidores que reduzem bastante a porcentagem e a velocidade de germinação. Por isso, produtores usam técnicas como estratificação em areia, e a muda ainda leva cerca de um ano no viveiro antes do plantio.\n\n#BiodiversidadeBrasileira #Árvores #Cerrado",
+        "instagram": "🌳 Pequizeiro\n🔬 Caryocar brasiliense\n🌳 Cerrado · Pantanal · Mata Atlântica · Caatinga · Amazônia\n\n💡 O caroço do pequi contém inibidores que reduzem bastante a porcentagem e a velocidade de germinação. Por isso, produtores usam técnicas como estratificação em areia, e a muda ainda leva cerca de um ano no viveiro antes do plantio.\n\n📚 Fontes:\nEmbrapa Florestas: https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/578664/1/CT230.pdf\n📷 Jean Martins (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Cerrado"
+      }
+    },
+    {
+      "id": "pequizeiro-20",
+      "categoria": "papel-ecologico",
+      "curto": "As flores oferecem néctar e pólen e também recebem muitas visitas de abelhas sem ferrão do gênero Trigona.",
+      "longo": "O pequizeiro é considerado planta melífera, que oferece pólen e néctar. Além dos morcegos, as flores são muito visitadas por abelhas do gênero Trigona, o que não descarta alguma polinização por insetos.",
+      "fontes": [
+        {
+          "titulo": "Embrapa Florestas",
+          "url": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/578664/1/CT230.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Embrapa CT 230: planta melífera; muito visitada por abelhas do gênero Trigona, sem excluir entomofilia."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/99961431/large.jpeg",
+          "alt": "Flor aberta de pequizeiro, com pétalas verde-claras e um tufo de estames brancos de pontas amarelas, entre folhas largas e ramos com botões.\n\nFoto: João Arthur Rabello (CC BY), via iNaturalist: https://www.inaturalist.org/observations/62262123"
+        },
+        "bluesky": {
+          "principal": "🌳 Pequizeiro\n🔬 Caryocar brasiliense\n🌳 Cerrado · Pantanal · Mata Atlântica · Caatinga · Amazônia\n\n💡 As flores oferecem néctar e pólen e também recebem muitas visitas de abelhas sem ferrão do gênero Trigona.",
+          "resposta": "📚 Fonte: Embrapa Florestas\nhttps://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/578664/1/CT230.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/464113\n📷 João Arthur Rabello (CC BY)"
+        },
+        "x": "🌳 Pequizeiro (Caryocar brasiliense)\n\n💡 As flores oferecem néctar e pólen e também recebem muitas visitas de abelhas sem ferrão do gênero Trigona.",
+        "threads": "🌳 Pequizeiro\n🔬 Caryocar brasiliense\n🌳 Cerrado · Pantanal · Mata Atlântica · Caatinga · Amazônia\n\n💡 O pequizeiro é considerado planta melífera, que oferece pólen e néctar. Além dos morcegos, as flores são muito visitadas por abelhas do gênero Trigona, o que não descarta alguma polinização por insetos.",
+        "mastodon": "🌳 Pequizeiro\n🔬 Caryocar brasiliense\n🌳 Cerrado · Pantanal · Mata Atlântica · Caatinga · Amazônia\n\n💡 O pequizeiro é considerado planta melífera, que oferece pólen e néctar. Além dos morcegos, as flores são muito visitadas por abelhas do gênero Trigona, o que não descarta alguma polinização por insetos.\n\n#BiodiversidadeBrasileira #Árvores #Cerrado",
+        "instagram": "🌳 Pequizeiro\n🔬 Caryocar brasiliense\n🌳 Cerrado · Pantanal · Mata Atlântica · Caatinga · Amazônia\n\n💡 O pequizeiro é considerado planta melífera, que oferece pólen e néctar. Além dos morcegos, as flores são muito visitadas por abelhas do gênero Trigona, o que não descarta alguma polinização por insetos.\n\n📚 Fontes:\nEmbrapa Florestas: https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/578664/1/CT230.pdf\n📷 João Arthur Rabello (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Cerrado"
+      }
+    }
+  ],
+  "atualizado_em": "2026-11-27"
+}

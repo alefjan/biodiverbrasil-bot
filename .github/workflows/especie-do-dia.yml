@@ -1,0 +1,49 @@
+name: Biodiversidade do Brasil
+
+# Roda a cada 30 minutos; o bot só publica quando chega o próximo horário
+# (1 post a cada "intervaloHoras" de dados/config.json, a partir de "inicio").
+on:
+  schedule:
+    - cron: '*/30 * * * *'
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: 'Só simular (não publica)'
+        type: boolean
+        default: true
+
+permissions:
+  contents: write # para gravar dados/publicados.json
+
+concurrency:
+  group: biodiverbrasil-bot
+  cancel-in-progress: false
+
+jobs:
+  postar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Publicar (Bluesky, Mastodon, Threads, Instagram)
+        run: node src/bot.mjs
+        env:
+          BSKY_HANDLE: ${{ secrets.BSKY_HANDLE }}
+          BSKY_APP_PASSWORD: ${{ secrets.BSKY_APP_PASSWORD }}
+          MASTODON_URL: ${{ secrets.MASTODON_URL }}
+          MASTODON_TOKEN: ${{ secrets.MASTODON_TOKEN }}
+          THREADS_TOKEN: ${{ secrets.THREADS_TOKEN }}
+          INSTAGRAM_TOKEN: ${{ secrets.INSTAGRAM_TOKEN }}
+          DRY_RUN: ${{ (github.event_name == 'workflow_dispatch' && inputs.dry_run) && '1' || '0' }}
+      - name: Guardar o histórico
+        run: |
+          if ! git diff --quiet dados/publicados.json; then
+            git config user.name "biodiverbrasil-bot"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add dados/publicados.json
+            git commit -m "Publicado: $(node -e 'const p=require("./dados/publicados.json").posts.at(-1);console.log(p.fato)')"
+            git push
+          fi

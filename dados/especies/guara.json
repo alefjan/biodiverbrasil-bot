@@ -1,0 +1,610 @@
+{
+  "id": "guara",
+  "nome": "guará",
+  "artigo": "o",
+  "cientifico": "Eudocimus ruber",
+  "grupo": "ave",
+  "emoji": "🐦",
+  "tipo": "surpresa",
+  "outros_nomes": [
+    "guará-vermelho",
+    "guará-piranga",
+    "íbis-escarlate"
+  ],
+  "biomas": [
+    "Marinho-costeiro"
+  ],
+  "endemica_brasil": false,
+  "status_brasil": {
+    "sigla": "LC",
+    "fonte": {
+      "titulo": "ICMBio – SALVE",
+      "url": "https://doi.org/10.37002/salve.ficha.29641.2"
+    }
+  },
+  "fotos": [
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/660443848/large.jpg",
+      "autor": "Miguel",
+      "licenca": "cc-by-sa",
+      "link": "https://www.inaturalist.org/observations/361869680",
+      "largura": 2048,
+      "altura": 1556,
+      "descricao": "Um guará em pleno voo, de perfil, com as asas abertas e o corpo todo vermelho-escarlate. Só as pontas das asas são pretas, e o bico longo e curvo aponta para a frente. O fundo é de mata verde desfocada."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/618676596/large.jpg",
+      "autor": "Davi Eduardo",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/340023433",
+      "largura": 2048,
+      "altura": 1536,
+      "descricao": "Quatro guarás vermelhos procuram comida na água rasa e na lama de um manguezal, alguns com o bico mergulhado. Atrás deles, árvores de mangue com raízes aéreas."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/598879188/large.jpg",
+      "autor": "Odebrecht, Clarisse",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/330283195",
+      "largura": 2048,
+      "altura": 1583,
+      "descricao": "Um guará vermelho-vivo caminha na beira da água, sobre lama acinzentada, ao lado de três pequenas aves limícolas de plumagem pardo-acinzentada. O bico longo e curvado para baixo se destaca."
+    }
+  ],
+  "fatos": [
+    {
+      "id": "guara-01",
+      "categoria": "aparencia",
+      "curto": "O vermelho vivo vem da comida: pigmentos dos caranguejos que ele come; sem eles, as penas desbotam para um rosa apagado.",
+      "longo": "A cor do guará vem de carotenoides, principalmente a cantaxantina, presentes nos pequenos caranguejos do mangue. Em cativeiro, sem essa dieta, a plumagem perde o vermelho e fica rosa-clara.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/guara"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves: cantaxantina de caranguejos e perda de cor em cativeiro"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/660443848/large.jpg",
+          "alt": "Um guará em pleno voo, de perfil, com as asas abertas e o corpo todo vermelho-escarlate. Só as pontas das asas são pretas, e o bico longo e curvo aponta para a frente. O fundo é de mata verde desfocada.\n\nFoto: Miguel (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/361869680"
+        },
+        "bluesky": {
+          "principal": "🐦 Guará\n🔬 Eudocimus ruber\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 O vermelho vivo vem da comida: pigmentos dos caranguejos que ele come; sem eles, as penas desbotam para um rosa apagado.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/guara\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/3750\n📷 Miguel (CC BY-SA)"
+        },
+        "x": "🐦 Guará (Eudocimus ruber)\n\n💡 O vermelho vivo vem da comida: pigmentos dos caranguejos que ele come; sem eles, as penas desbotam para um rosa apagado.",
+        "threads": "🐦 Guará\n🔬 Eudocimus ruber\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 A cor do guará vem de carotenoides, principalmente a cantaxantina, presentes nos pequenos caranguejos do mangue. Em cativeiro, sem essa dieta, a plumagem perde o vermelho e fica rosa-clara.",
+        "mastodon": "🐦 Guará\n🔬 Eudocimus ruber\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 A cor do guará vem de carotenoides, principalmente a cantaxantina, presentes nos pequenos caranguejos do mangue. Em cativeiro, sem essa dieta, a plumagem perde o vermelho e fica rosa-clara.\n\n#BiodiversidadeBrasileira #Aves #Marinhocosteiro",
+        "instagram": "🐦 Guará\n🔬 Eudocimus ruber\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 A cor do guará vem de carotenoides, principalmente a cantaxantina, presentes nos pequenos caranguejos do mangue. Em cativeiro, sem essa dieta, a plumagem perde o vermelho e fica rosa-clara.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/guara\n📷 Miguel (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "guara-02",
+      "categoria": "alimentacao",
+      "curto": "Na Baía Babitonga (SC), mais de 90% do que os filhotes de guará comiam eram caranguejos.",
+      "longo": "Uma pesquisa da Univille analisou 3.816 itens de restos de comida regurgitados na colônia da Ilha Jarivatuba. Caranguejos foram 97,3% da dieta numa temporada e 91,7% na seguinte, de 10 tipos diferentes, como o chama-maré e o caranguejo-uçá.",
+      "fontes": [
+        {
+          "titulo": "Univille – tese sobre o guará",
+          "url": "https://www.univille.edu.br/account/ppgsma/VirtualDisk.html/downloadDirect/1413461/Tese_Final_Daniela_Fink_2.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "tese de D. Fink (Univille, 2018), cap. 2: 127 amostras, 3.816 itens, 97,3% e 91,7% caranguejos, 10 táxons"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/618676596/large.jpg",
+          "alt": "Quatro guarás vermelhos procuram comida na água rasa e na lama de um manguezal, alguns com o bico mergulhado. Atrás deles, árvores de mangue com raízes aéreas.\n\nFoto: Davi Eduardo (CC BY), via iNaturalist: https://www.inaturalist.org/observations/340023433"
+        },
+        "bluesky": {
+          "principal": "🐦 Guará\n🔬 Eudocimus ruber\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Na Baía Babitonga (SC), mais de 90% do que os filhotes de guará comiam eram caranguejos.",
+          "resposta": "📚 Fonte: Univille – tese sobre o guará\nhttps://www.univille.edu.br/account/ppgsma/VirtualDisk.html/downloadDirect/1413461/Tese_Final_Daniela_Fink_2.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/3750\n📷 Davi Eduardo (CC BY)"
+        },
+        "x": "🐦 Guará (Eudocimus ruber)\n\n💡 Na Baía Babitonga (SC), mais de 90% do que os filhotes de guará comiam eram caranguejos.",
+        "threads": "🐦 Guará\n🔬 Eudocimus ruber\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Uma pesquisa da Univille analisou 3.816 itens de restos de comida regurgitados na colônia da Ilha Jarivatuba. Caranguejos foram 97,3% da dieta numa temporada e 91,7% na seguinte, de 10 tipos diferentes, como o chama-maré e o caranguejo-uçá.",
+        "mastodon": "🐦 Guará\n🔬 Eudocimus ruber\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Uma pesquisa da Univille analisou 3.816 itens de restos de comida regurgitados na colônia da Ilha Jarivatuba. Caranguejos foram 97,3% da dieta numa temporada e 91,7% na seguinte, de 10 tipos diferentes, como o chama-maré e o caranguejo-uçá.\n\n#BiodiversidadeBrasileira #Aves #Marinhocosteiro",
+        "instagram": "🐦 Guará\n🔬 Eudocimus ruber\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Uma pesquisa da Univille analisou 3.816 itens de restos de comida regurgitados na colônia da Ilha Jarivatuba. Caranguejos foram 97,3% da dieta numa temporada e 91,7% na seguinte, de 10 tipos diferentes, como o chama-maré e o caranguejo-uçá.\n\n📚 Fontes:\nUniville – tese sobre o guará: https://www.univille.edu.br/account/ppgsma/VirtualDisk.html/downloadDirect/1413461/Tese_Final_Daniela_Fink_2.pdf\n📷 Davi Eduardo (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "guara-03",
+      "categoria": "conservacao",
+      "curto": "Sumiu do litoral do Sul e Sudeste e só voltou a aparecer nos manguezais de Santos e Cubatão (SP) no fim dos anos 1980.",
+      "longo": "Caça, coleta de ovos e destruição dos manguezais fizeram o guará desaparecer do Sul e Sudeste. No fim da década de 1980, alguns voltaram a ser vistos no litoral de Santos, e uma colônia surgiu no manguezal de Cubatão, então muito poluído.",
+      "fontes": [
+        {
+          "titulo": "Oecologia Australis (UFPR)",
+          "url": "https://doi.org/10.4257/oeco.2020.2404.20"
+        },
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/guara"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Vigário et al. 2020 (causas do declínio, registros em Santos no fim dos anos 1980) e WikiAves (colônia em Cubatão nos anos 1980)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/598879188/large.jpg",
+          "alt": "Um guará vermelho-vivo caminha na beira da água, sobre lama acinzentada, ao lado de três pequenas aves limícolas de plumagem pardo-acinzentada. O bico longo e curvado para baixo se destaca.\n\nFoto: Odebrecht, Clarisse (CC BY), via iNaturalist: https://www.inaturalist.org/observations/330283195"
+        },
+        "bluesky": {
+          "principal": "🐦 Guará\n🔬 Eudocimus ruber\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Sumiu do litoral do Sul e Sudeste e só voltou a aparecer nos manguezais de Santos e Cubatão (SP) no fim dos anos 1980.",
+          "resposta": "📚 Fonte: Oecologia Australis (UFPR)\nhttps://doi.org/10.4257/oeco.2020.2404.20\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/3750\n📷 Odebrecht, Clarisse (CC BY)"
+        },
+        "x": "🐦 Guará (Eudocimus ruber)\n\n💡 Sumiu do litoral do Sul e Sudeste e só voltou a aparecer nos manguezais de Santos e Cubatão (SP) no fim dos anos 1980.",
+        "threads": "🐦 Guará\n🔬 Eudocimus ruber\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Caça, coleta de ovos e destruição dos manguezais fizeram o guará desaparecer do Sul e Sudeste. No fim da década de 1980, alguns voltaram a ser vistos no litoral de Santos, e uma colônia surgiu no manguezal de Cubatão, então muito poluído.",
+        "mastodon": "🐦 Guará\n🔬 Eudocimus ruber\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Caça, coleta de ovos e destruição dos manguezais fizeram o guará desaparecer do Sul e Sudeste. No fim da década de 1980, alguns voltaram a ser vistos no litoral de Santos, e uma colônia surgiu no manguezal de Cubatão, então muito poluído.\n\n#BiodiversidadeBrasileira #Aves #Marinhocosteiro",
+        "instagram": "🐦 Guará\n🔬 Eudocimus ruber\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Caça, coleta de ovos e destruição dos manguezais fizeram o guará desaparecer do Sul e Sudeste. No fim da década de 1980, alguns voltaram a ser vistos no litoral de Santos, e uma colônia surgiu no manguezal de Cubatão, então muito poluído.\n\n📚 Fontes:\nOecologia Australis (UFPR): https://doi.org/10.4257/oeco.2020.2404.20\nWikiAves: https://www.wikiaves.com.br/wiki/guara\n📷 Odebrecht, Clarisse (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "guara-04",
+      "categoria": "cultura",
+      "curto": "Um manto tupinambá do século 17, feito com milhares de penas vermelhas de guará, voltou ao Brasil depois de mais de 300 anos na Dinamarca.",
+      "longo": "O manto, com 1,80 m de altura, estava no Museu Nacional da Dinamarca desde 1689. A doação ao Museu Nacional, no Rio de Janeiro, foi anunciada em 2023, e a peça é uma das principais do acervo reconstruído após o incêndio de 2018.",
+      "fontes": [
+        {
+          "titulo": "Agência Brasil",
+          "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2023-06/museu-nacional-repatria-manto-tupinamba-que-estava-na-dinamarca"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Agência Brasil (jun/2023): milhares de penas de guará, 1,80 m, em Copenhague desde 1689, destino Museu Nacional"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/660443848/large.jpg",
+          "alt": "Um guará em pleno voo, de perfil, com as asas abertas e o corpo todo vermelho-escarlate. Só as pontas das asas são pretas, e o bico longo e curvo aponta para a frente. O fundo é de mata verde desfocada.\n\nFoto: Miguel (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/361869680"
+        },
+        "bluesky": {
+          "principal": "🐦 Guará\n🔬 Eudocimus ruber\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Um manto tupinambá do século 17, feito com milhares de penas vermelhas de guará, voltou ao Brasil depois de mais de 300 anos na Dinamarca.",
+          "resposta": "📚 Fonte: Agência Brasil\nhttps://agenciabrasil.ebc.com.br/geral/noticia/2023-06/museu-nacional-repatria-manto-tupinamba-que-estava-na-dinamarca\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/3750\n📷 Miguel (CC BY-SA)"
+        },
+        "x": "🐦 Guará (Eudocimus ruber)\n\n💡 Um manto tupinambá do século 17, feito com milhares de penas vermelhas de guará, voltou ao Brasil depois de mais de 300 anos na Dinamarca.",
+        "threads": "🐦 Guará\n🔬 Eudocimus ruber\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 O manto, com 1,80 m de altura, estava no Museu Nacional da Dinamarca desde 1689. A doação ao Museu Nacional, no Rio de Janeiro, foi anunciada em 2023, e a peça é uma das principais do acervo reconstruído após o incêndio de 2018.",
+        "mastodon": "🐦 Guará\n🔬 Eudocimus ruber\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 O manto, com 1,80 m de altura, estava no Museu Nacional da Dinamarca desde 1689. A doação ao Museu Nacional, no Rio de Janeiro, foi anunciada em 2023, e a peça é uma das principais do acervo reconstruído após o incêndio de 2018.\n\n#BiodiversidadeBrasileira #Aves #Marinhocosteiro",
+        "instagram": "🐦 Guará\n🔬 Eudocimus ruber\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 O manto, com 1,80 m de altura, estava no Museu Nacional da Dinamarca desde 1689. A doação ao Museu Nacional, no Rio de Janeiro, foi anunciada em 2023, e a peça é uma das principais do acervo reconstruído após o incêndio de 2018.\n\n📚 Fontes:\nAgência Brasil: https://agenciabrasil.ebc.com.br/geral/noticia/2023-06/museu-nacional-repatria-manto-tupinamba-que-estava-na-dinamarca\n📷 Miguel (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "guara-05",
+      "categoria": "conservacao",
+      "curto": "Em Santa Catarina, voltou a fazer ninhos em 2012, depois de décadas sem ser visto no estado.",
+      "longo": "Após um longo sumiço no Sul, o guará teve reprodução confirmada em Santa Catarina em 2012, na Baía Babitonga. No Paraná, ele é registrado sem parar desde 2009 no Complexo Estuarino de Paranaguá.",
+      "fontes": [
+        {
+          "titulo": "Oecologia Australis (UFPR)",
+          "url": "https://doi.org/10.4257/oeco.2020.2404.20"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Vigário et al. 2020: reprodução confirmada em SC em 2012 e registros contínuos em Paranaguá desde 2009"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/618676596/large.jpg",
+          "alt": "Quatro guarás vermelhos procuram comida na água rasa e na lama de um manguezal, alguns com o bico mergulhado. Atrás deles, árvores de mangue com raízes aéreas.\n\nFoto: Davi Eduardo (CC BY), via iNaturalist: https://www.inaturalist.org/observations/340023433"
+        },
+        "bluesky": {
+          "principal": "🐦 Guará\n🔬 Eudocimus ruber\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Em Santa Catarina, voltou a fazer ninhos em 2012, depois de décadas sem ser visto no estado.",
+          "resposta": "📚 Fonte: Oecologia Australis (UFPR)\nhttps://doi.org/10.4257/oeco.2020.2404.20\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/3750\n📷 Davi Eduardo (CC BY)"
+        },
+        "x": "🐦 Guará (Eudocimus ruber)\n\n💡 Em Santa Catarina, voltou a fazer ninhos em 2012, depois de décadas sem ser visto no estado.",
+        "threads": "🐦 Guará\n🔬 Eudocimus ruber\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Após um longo sumiço no Sul, o guará teve reprodução confirmada em Santa Catarina em 2012, na Baía Babitonga. No Paraná, ele é registrado sem parar desde 2009 no Complexo Estuarino de Paranaguá.",
+        "mastodon": "🐦 Guará\n🔬 Eudocimus ruber\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Após um longo sumiço no Sul, o guará teve reprodução confirmada em Santa Catarina em 2012, na Baía Babitonga. No Paraná, ele é registrado sem parar desde 2009 no Complexo Estuarino de Paranaguá.\n\n#BiodiversidadeBrasileira #Aves #Marinhocosteiro",
+        "instagram": "🐦 Guará\n🔬 Eudocimus ruber\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Após um longo sumiço no Sul, o guará teve reprodução confirmada em Santa Catarina em 2012, na Baía Babitonga. No Paraná, ele é registrado sem parar desde 2009 no Complexo Estuarino de Paranaguá.\n\n📚 Fontes:\nOecologia Australis (UFPR): https://doi.org/10.4257/oeco.2020.2404.20\n📷 Davi Eduardo (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "guara-06",
+      "categoria": "curiosidade",
+      "curto": "Cidades como Guaratuba, Guaraqueçaba, Guaratiba e Guarapari carregam o nome do guará, sinal de que ele já foi comum ali.",
+      "longo": "Vários lugares do litoral do Paraná, Rio de Janeiro e Espírito Santo têm nomes de origem indígena ligados ao guará. Esses nomes ajudam a mostrar onde a ave vivia antes de desaparecer de boa parte da costa.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/guara"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves: topônimos indígenas Guaratuba, Guaraqueçaba, Guaratiba, Guarapari como indício de ocorrência passada"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/598879188/large.jpg",
+          "alt": "Um guará vermelho-vivo caminha na beira da água, sobre lama acinzentada, ao lado de três pequenas aves limícolas de plumagem pardo-acinzentada. O bico longo e curvado para baixo se destaca.\n\nFoto: Odebrecht, Clarisse (CC BY), via iNaturalist: https://www.inaturalist.org/observations/330283195"
+        },
+        "bluesky": {
+          "principal": "🐦 Guará\n🔬 Eudocimus ruber\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Cidades como Guaratuba, Guaraqueçaba, Guaratiba e Guarapari carregam o nome do guará, sinal de que ele já foi comum ali.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/guara\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/3750\n📷 Odebrecht, Clarisse (CC BY)"
+        },
+        "x": "🐦 Guará (Eudocimus ruber)\n\n💡 Cidades como Guaratuba, Guaraqueçaba, Guaratiba e Guarapari carregam o nome do guará, sinal de que ele já foi comum ali.",
+        "threads": "🐦 Guará\n🔬 Eudocimus ruber\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Vários lugares do litoral do Paraná, Rio de Janeiro e Espírito Santo têm nomes de origem indígena ligados ao guará. Esses nomes ajudam a mostrar onde a ave vivia antes de desaparecer de boa parte da costa.",
+        "mastodon": "🐦 Guará\n🔬 Eudocimus ruber\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Vários lugares do litoral do Paraná, Rio de Janeiro e Espírito Santo têm nomes de origem indígena ligados ao guará. Esses nomes ajudam a mostrar onde a ave vivia antes de desaparecer de boa parte da costa.\n\n#BiodiversidadeBrasileira #Aves #Marinhocosteiro",
+        "instagram": "🐦 Guará\n🔬 Eudocimus ruber\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Vários lugares do litoral do Paraná, Rio de Janeiro e Espírito Santo têm nomes de origem indígena ligados ao guará. Esses nomes ajudam a mostrar onde a ave vivia antes de desaparecer de boa parte da costa.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/guara\n📷 Odebrecht, Clarisse (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "guara-07",
+      "categoria": "aparencia",
+      "curto": "Os jovens não nascem vermelhos: têm plumagem mesclada de cinza, marrom e branco e vão ficando escarlates com a idade.",
+      "longo": "Pesquisadores separam jovens e adultos pela cor: adultos têm o vermelho intenso completo, jovens são cinza, marrons e brancos, e os intermediários têm só parte da plumagem vermelha.",
+      "fontes": [
+        {
+          "titulo": "Oecologia Australis (UFPR)",
+          "url": "https://doi.org/10.4257/oeco.2020.2404.20"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Vigário et al. 2020: critério de idade pela coloração da plumagem"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/660443848/large.jpg",
+          "alt": "Um guará em pleno voo, de perfil, com as asas abertas e o corpo todo vermelho-escarlate. Só as pontas das asas são pretas, e o bico longo e curvo aponta para a frente. O fundo é de mata verde desfocada.\n\nFoto: Miguel (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/361869680"
+        },
+        "bluesky": {
+          "principal": "🐦 Guará\n🔬 Eudocimus ruber\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Os jovens não nascem vermelhos: têm plumagem mesclada de cinza, marrom e branco e vão ficando escarlates com a idade.",
+          "resposta": "📚 Fonte: Oecologia Australis (UFPR)\nhttps://doi.org/10.4257/oeco.2020.2404.20\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/3750\n📷 Miguel (CC BY-SA)"
+        },
+        "x": "🐦 Guará (Eudocimus ruber)\n\n💡 Os jovens não nascem vermelhos: têm plumagem mesclada de cinza, marrom e branco e vão ficando escarlates com a idade.",
+        "threads": "🐦 Guará\n🔬 Eudocimus ruber\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Pesquisadores separam jovens e adultos pela cor: adultos têm o vermelho intenso completo, jovens são cinza, marrons e brancos, e os intermediários têm só parte da plumagem vermelha.",
+        "mastodon": "🐦 Guará\n🔬 Eudocimus ruber\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Pesquisadores separam jovens e adultos pela cor: adultos têm o vermelho intenso completo, jovens são cinza, marrons e brancos, e os intermediários têm só parte da plumagem vermelha.\n\n#BiodiversidadeBrasileira #Aves #Marinhocosteiro",
+        "instagram": "🐦 Guará\n🔬 Eudocimus ruber\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Pesquisadores separam jovens e adultos pela cor: adultos têm o vermelho intenso completo, jovens são cinza, marrons e brancos, e os intermediários têm só parte da plumagem vermelha.\n\n📚 Fontes:\nOecologia Australis (UFPR): https://doi.org/10.4257/oeco.2020.2404.20\n📷 Miguel (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "guara-08",
+      "categoria": "habitat",
+      "curto": "Depende dos manguezais para comer, descansar e fazer ninho, e originalmente vivia do Amapá a Santa Catarina.",
+      "longo": "O guará acompanha os manguezais e ambientes vizinhos ao longo da costa. Hoje há duas populações bem estabelecidas no Pará e no Maranhão e outra em recuperação no Sul e Sudeste.",
+      "fontes": [
+        {
+          "titulo": "Oecologia Australis (UFPR)",
+          "url": "https://doi.org/10.4257/oeco.2020.2404.20"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Vigário et al. 2020: ligação com manguezais, distribuição original Amapá–SC, três áreas populacionais"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/618676596/large.jpg",
+          "alt": "Quatro guarás vermelhos procuram comida na água rasa e na lama de um manguezal, alguns com o bico mergulhado. Atrás deles, árvores de mangue com raízes aéreas.\n\nFoto: Davi Eduardo (CC BY), via iNaturalist: https://www.inaturalist.org/observations/340023433"
+        },
+        "bluesky": {
+          "principal": "🐦 Guará\n🔬 Eudocimus ruber\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Depende dos manguezais para comer, descansar e fazer ninho, e originalmente vivia do Amapá a Santa Catarina.",
+          "resposta": "📚 Fonte: Oecologia Australis (UFPR)\nhttps://doi.org/10.4257/oeco.2020.2404.20\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/3750\n📷 Davi Eduardo (CC BY)"
+        },
+        "x": "🐦 Guará (Eudocimus ruber)\n\n💡 Depende dos manguezais para comer, descansar e fazer ninho, e originalmente vivia do Amapá a Santa Catarina.",
+        "threads": "🐦 Guará\n🔬 Eudocimus ruber\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 O guará acompanha os manguezais e ambientes vizinhos ao longo da costa. Hoje há duas populações bem estabelecidas no Pará e no Maranhão e outra em recuperação no Sul e Sudeste.",
+        "mastodon": "🐦 Guará\n🔬 Eudocimus ruber\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 O guará acompanha os manguezais e ambientes vizinhos ao longo da costa. Hoje há duas populações bem estabelecidas no Pará e no Maranhão e outra em recuperação no Sul e Sudeste.\n\n#BiodiversidadeBrasileira #Aves #Marinhocosteiro",
+        "instagram": "🐦 Guará\n🔬 Eudocimus ruber\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 O guará acompanha os manguezais e ambientes vizinhos ao longo da costa. Hoje há duas populações bem estabelecidas no Pará e no Maranhão e outra em recuperação no Sul e Sudeste.\n\n📚 Fontes:\nOecologia Australis (UFPR): https://doi.org/10.4257/oeco.2020.2404.20\n📷 Davi Eduardo (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "guara-09",
+      "categoria": "comportamento",
+      "curto": "No fim da tarde, os bandos voam em fila até as árvores do mangue onde passam a noite.",
+      "longo": "O guará busca comida na maré baixa, sozinho ou em grupos. Na maré alta, descansa nas árvores do manguezal e, ao pôr do sol, os grupos se reúnem e seguem em filas para os dormitórios.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/guara"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves: forrageio na maré baixa, repouso na maré alta, voo em filas para os dormitórios"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/598879188/large.jpg",
+          "alt": "Um guará vermelho-vivo caminha na beira da água, sobre lama acinzentada, ao lado de três pequenas aves limícolas de plumagem pardo-acinzentada. O bico longo e curvado para baixo se destaca.\n\nFoto: Odebrecht, Clarisse (CC BY), via iNaturalist: https://www.inaturalist.org/observations/330283195"
+        },
+        "bluesky": {
+          "principal": "🐦 Guará\n🔬 Eudocimus ruber\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 No fim da tarde, os bandos voam em fila até as árvores do mangue onde passam a noite.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/guara\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/3750\n📷 Odebrecht, Clarisse (CC BY)"
+        },
+        "x": "🐦 Guará (Eudocimus ruber)\n\n💡 No fim da tarde, os bandos voam em fila até as árvores do mangue onde passam a noite.",
+        "threads": "🐦 Guará\n🔬 Eudocimus ruber\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 O guará busca comida na maré baixa, sozinho ou em grupos. Na maré alta, descansa nas árvores do manguezal e, ao pôr do sol, os grupos se reúnem e seguem em filas para os dormitórios.",
+        "mastodon": "🐦 Guará\n🔬 Eudocimus ruber\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 O guará busca comida na maré baixa, sozinho ou em grupos. Na maré alta, descansa nas árvores do manguezal e, ao pôr do sol, os grupos se reúnem e seguem em filas para os dormitórios.\n\n#BiodiversidadeBrasileira #Aves #Marinhocosteiro",
+        "instagram": "🐦 Guará\n🔬 Eudocimus ruber\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 O guará busca comida na maré baixa, sozinho ou em grupos. Na maré alta, descansa nas árvores do manguezal e, ao pôr do sol, os grupos se reúnem e seguem em filas para os dormitórios.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/guara\n📷 Odebrecht, Clarisse (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "guara-10",
+      "categoria": "reproducao",
+      "curto": "Faz ninhos em colônias junto com garças e outras aves e põe, em média, 2 ovos por ninho.",
+      "longo": "Na Baía Babitonga, guarás se reproduzem de agosto a março em colônias mistas. Pesquisadores acompanharam mais de 250 ninhos em duas temporadas, com média de 2,1 a 2,3 ovos por ninho.",
+      "fontes": [
+        {
+          "titulo": "Univille – tese sobre o guará",
+          "url": "https://www.univille.edu.br/account/ppgsma/VirtualDisk.html/downloadDirect/1413461/Tese_Final_Daniela_Fink_2.pdf"
+        },
+        {
+          "titulo": "Oecologia Australis (UFPR)",
+          "url": "https://doi.org/10.4257/oeco.2020.2404.20"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "tese de D. Fink: 107 e 149 ninhos, 2,34 e 2,13 ovos por ninho, reprodução de agosto a março; Vigário et al. 2020: colônias com garças e colhereiros"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/660443848/large.jpg",
+          "alt": "Um guará em pleno voo, de perfil, com as asas abertas e o corpo todo vermelho-escarlate. Só as pontas das asas são pretas, e o bico longo e curvo aponta para a frente. O fundo é de mata verde desfocada.\n\nFoto: Miguel (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/361869680"
+        },
+        "bluesky": {
+          "principal": "🐦 Guará\n🔬 Eudocimus ruber\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Faz ninhos em colônias junto com garças e outras aves e põe, em média, 2 ovos por ninho.",
+          "resposta": "📚 Fonte: Univille – tese sobre o guará\nhttps://www.univille.edu.br/account/ppgsma/VirtualDisk.html/downloadDirect/1413461/Tese_Final_Daniela_Fink_2.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/3750\n📷 Miguel (CC BY-SA)"
+        },
+        "x": "🐦 Guará (Eudocimus ruber)\n\n💡 Faz ninhos em colônias junto com garças e outras aves e põe, em média, 2 ovos por ninho.",
+        "threads": "🐦 Guará\n🔬 Eudocimus ruber\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Na Baía Babitonga, guarás se reproduzem de agosto a março em colônias mistas. Pesquisadores acompanharam mais de 250 ninhos em duas temporadas, com média de 2,1 a 2,3 ovos por ninho.",
+        "mastodon": "🐦 Guará\n🔬 Eudocimus ruber\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Na Baía Babitonga, guarás se reproduzem de agosto a março em colônias mistas. Pesquisadores acompanharam mais de 250 ninhos em duas temporadas, com média de 2,1 a 2,3 ovos por ninho.\n\n#BiodiversidadeBrasileira #Aves #Marinhocosteiro",
+        "instagram": "🐦 Guará\n🔬 Eudocimus ruber\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Na Baía Babitonga, guarás se reproduzem de agosto a março em colônias mistas. Pesquisadores acompanharam mais de 250 ninhos em duas temporadas, com média de 2,1 a 2,3 ovos por ninho.\n\n📚 Fontes:\nUniville – tese sobre o guará: https://www.univille.edu.br/account/ppgsma/VirtualDisk.html/downloadDirect/1413461/Tese_Final_Daniela_Fink_2.pdf\nOecologia Australis (UFPR): https://doi.org/10.4257/oeco.2020.2404.20\n📷 Miguel (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "guara-11",
+      "categoria": "conservacao",
+      "curto": "Filhotes de guará já foram encontrados com elásticos de borracha no estômago, que podem entupir o intestino.",
+      "longo": "Em regurgitos de filhotes na Baía Babitonga, pesquisadores acharam elásticos e pontas de balão de borracha. Provavelmente as aves confundem esses resíduos com presas, e o material pode obstruir o sistema digestivo.",
+      "fontes": [
+        {
+          "titulo": "Univille – tese sobre o guará",
+          "url": "https://www.univille.edu.br/account/ppgsma/VirtualDisk.html/downloadDirect/1413461/Tese_Final_Daniela_Fink_2.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "tese de D. Fink, caps. 2 e 3: resíduos sólidos em 26 amostras, elásticos e balões, risco de obstrução"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/618676596/large.jpg",
+          "alt": "Quatro guarás vermelhos procuram comida na água rasa e na lama de um manguezal, alguns com o bico mergulhado. Atrás deles, árvores de mangue com raízes aéreas.\n\nFoto: Davi Eduardo (CC BY), via iNaturalist: https://www.inaturalist.org/observations/340023433"
+        },
+        "bluesky": {
+          "principal": "🐦 Guará\n🔬 Eudocimus ruber\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Filhotes de guará já foram encontrados com elásticos de borracha no estômago, que podem entupir o intestino.",
+          "resposta": "📚 Fonte: Univille – tese sobre o guará\nhttps://www.univille.edu.br/account/ppgsma/VirtualDisk.html/downloadDirect/1413461/Tese_Final_Daniela_Fink_2.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/3750\n📷 Davi Eduardo (CC BY)"
+        },
+        "x": "🐦 Guará (Eudocimus ruber)\n\n💡 Filhotes de guará já foram encontrados com elásticos de borracha no estômago, que podem entupir o intestino.",
+        "threads": "🐦 Guará\n🔬 Eudocimus ruber\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Em regurgitos de filhotes na Baía Babitonga, pesquisadores acharam elásticos e pontas de balão de borracha. Provavelmente as aves confundem esses resíduos com presas, e o material pode obstruir o sistema digestivo.",
+        "mastodon": "🐦 Guará\n🔬 Eudocimus ruber\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Em regurgitos de filhotes na Baía Babitonga, pesquisadores acharam elásticos e pontas de balão de borracha. Provavelmente as aves confundem esses resíduos com presas, e o material pode obstruir o sistema digestivo.\n\n#BiodiversidadeBrasileira #Aves #Marinhocosteiro",
+        "instagram": "🐦 Guará\n🔬 Eudocimus ruber\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Em regurgitos de filhotes na Baía Babitonga, pesquisadores acharam elásticos e pontas de balão de borracha. Provavelmente as aves confundem esses resíduos com presas, e o material pode obstruir o sistema digestivo.\n\n📚 Fontes:\nUniville – tese sobre o guará: https://www.univille.edu.br/account/ppgsma/VirtualDisk.html/downloadDirect/1413461/Tese_Final_Daniela_Fink_2.pdf\n📷 Davi Eduardo (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "guara-12",
+      "categoria": "ciencia",
+      "curto": "Uma infestação de lagartas no mangue-preto, em 2016, fez os guarás de SC construírem ninhos mais baixos e terem menos ovos eclodindo.",
+      "longo": "Em 2016, uma lagarta desfolhou o mangue-preto na Baía Babitonga. Na temporada seguinte, os ninhos ficaram mais baixos e próximos, e a eclosão caiu de 61% para cerca de 36%, mostrando como o guará depende da saúde do mangue.",
+      "fontes": [
+        {
+          "titulo": "Univille – tese sobre o guará",
+          "url": "https://www.univille.edu.br/account/ppgsma/VirtualDisk.html/downloadDirect/1413461/Tese_Final_Daniela_Fink_2.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "tese de D. Fink, cap. 1: infestação de Hyblaea puera, ninhos mais baixos, eclosão 61% e 35,65%"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/598879188/large.jpg",
+          "alt": "Um guará vermelho-vivo caminha na beira da água, sobre lama acinzentada, ao lado de três pequenas aves limícolas de plumagem pardo-acinzentada. O bico longo e curvado para baixo se destaca.\n\nFoto: Odebrecht, Clarisse (CC BY), via iNaturalist: https://www.inaturalist.org/observations/330283195"
+        },
+        "bluesky": {
+          "principal": "🐦 Guará\n🔬 Eudocimus ruber\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Uma infestação de lagartas no mangue-preto, em 2016, fez os guarás de SC construírem ninhos mais baixos e terem menos ovos eclodindo.",
+          "resposta": "📚 Fonte: Univille – tese sobre o guará\nhttps://www.univille.edu.br/account/ppgsma/VirtualDisk.html/downloadDirect/1413461/Tese_Final_Daniela_Fink_2.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/3750\n📷 Odebrecht, Clarisse (CC BY)"
+        },
+        "x": "🐦 Guará (Eudocimus ruber)\n\n💡 Uma infestação de lagartas no mangue-preto, em 2016, fez os guarás de SC construírem ninhos mais baixos e terem menos ovos eclodindo.",
+        "threads": "🐦 Guará\n🔬 Eudocimus ruber\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Em 2016, uma lagarta desfolhou o mangue-preto na Baía Babitonga. Na temporada seguinte, os ninhos ficaram mais baixos e próximos, e a eclosão caiu de 61% para cerca de 36%, mostrando como o guará depende da saúde do mangue.",
+        "mastodon": "🐦 Guará\n🔬 Eudocimus ruber\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Em 2016, uma lagarta desfolhou o mangue-preto na Baía Babitonga. Na temporada seguinte, os ninhos ficaram mais baixos e próximos, e a eclosão caiu de 61% para cerca de 36%, mostrando como o guará depende da saúde do mangue.\n\n#BiodiversidadeBrasileira #Aves #Marinhocosteiro",
+        "instagram": "🐦 Guará\n🔬 Eudocimus ruber\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Em 2016, uma lagarta desfolhou o mangue-preto na Baía Babitonga. Na temporada seguinte, os ninhos ficaram mais baixos e próximos, e a eclosão caiu de 61% para cerca de 36%, mostrando como o guará depende da saúde do mangue.\n\n📚 Fontes:\nUniville – tese sobre o guará: https://www.univille.edu.br/account/ppgsma/VirtualDisk.html/downloadDirect/1413461/Tese_Final_Daniela_Fink_2.pdf\n📷 Odebrecht, Clarisse (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "guara-13",
+      "categoria": "aparencia",
+      "curto": "Tem bico fino, longo e curvo para baixo, ideal para catar caranguejos na lama, e mede de 50 a 60 cm.",
+      "longo": "O guará é uma íbis de porte médio, com cerca de 50 a 60 cm. O bico comprido e curvado ajuda a capturar caranguejos nas tocas e na lama dos manguezais. Machos e fêmeas são parecidos.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/guara"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves: 50 a 60 cm, bico fino, longo e curvo, sem dimorfismo sexual"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/660443848/large.jpg",
+          "alt": "Um guará em pleno voo, de perfil, com as asas abertas e o corpo todo vermelho-escarlate. Só as pontas das asas são pretas, e o bico longo e curvo aponta para a frente. O fundo é de mata verde desfocada.\n\nFoto: Miguel (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/361869680"
+        },
+        "bluesky": {
+          "principal": "🐦 Guará\n🔬 Eudocimus ruber\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Tem bico fino, longo e curvo para baixo, ideal para catar caranguejos na lama, e mede de 50 a 60 cm.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/guara\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/3750\n📷 Miguel (CC BY-SA)"
+        },
+        "x": "🐦 Guará (Eudocimus ruber)\n\n💡 Tem bico fino, longo e curvo para baixo, ideal para catar caranguejos na lama, e mede de 50 a 60 cm.",
+        "threads": "🐦 Guará\n🔬 Eudocimus ruber\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 O guará é uma íbis de porte médio, com cerca de 50 a 60 cm. O bico comprido e curvado ajuda a capturar caranguejos nas tocas e na lama dos manguezais. Machos e fêmeas são parecidos.",
+        "mastodon": "🐦 Guará\n🔬 Eudocimus ruber\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 O guará é uma íbis de porte médio, com cerca de 50 a 60 cm. O bico comprido e curvado ajuda a capturar caranguejos nas tocas e na lama dos manguezais. Machos e fêmeas são parecidos.\n\n#BiodiversidadeBrasileira #Aves #Marinhocosteiro",
+        "instagram": "🐦 Guará\n🔬 Eudocimus ruber\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 O guará é uma íbis de porte médio, com cerca de 50 a 60 cm. O bico comprido e curvado ajuda a capturar caranguejos nas tocas e na lama dos manguezais. Machos e fêmeas são parecidos.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/guara\n📷 Miguel (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "guara-14",
+      "categoria": "curiosidade",
+      "curto": "É a ave nacional de Trinidad e Tobago, no Caribe.",
+      "longo": "Além do Brasil, o guará vive na Colômbia, Venezuela, Guianas e Trinidad e Tobago, onde é a ave-símbolo do país.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/guara"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves: ave nacional de Trinidad e Tobago e distribuição"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/618676596/large.jpg",
+          "alt": "Quatro guarás vermelhos procuram comida na água rasa e na lama de um manguezal, alguns com o bico mergulhado. Atrás deles, árvores de mangue com raízes aéreas.\n\nFoto: Davi Eduardo (CC BY), via iNaturalist: https://www.inaturalist.org/observations/340023433"
+        },
+        "bluesky": {
+          "principal": "🐦 Guará\n🔬 Eudocimus ruber\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 É a ave nacional de Trinidad e Tobago, no Caribe.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/guara\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/3750\n📷 Davi Eduardo (CC BY)"
+        },
+        "x": "🐦 Guará (Eudocimus ruber)\n\n💡 É a ave nacional de Trinidad e Tobago, no Caribe.",
+        "threads": "🐦 Guará\n🔬 Eudocimus ruber\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Além do Brasil, o guará vive na Colômbia, Venezuela, Guianas e Trinidad e Tobago, onde é a ave-símbolo do país.",
+        "mastodon": "🐦 Guará\n🔬 Eudocimus ruber\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Além do Brasil, o guará vive na Colômbia, Venezuela, Guianas e Trinidad e Tobago, onde é a ave-símbolo do país.\n\n#BiodiversidadeBrasileira #Aves #Marinhocosteiro",
+        "instagram": "🐦 Guará\n🔬 Eudocimus ruber\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Além do Brasil, o guará vive na Colômbia, Venezuela, Guianas e Trinidad e Tobago, onde é a ave-símbolo do país.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/guara\n📷 Davi Eduardo (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "guara-15",
+      "categoria": "habitat",
+      "curto": "Em Guaratuba (PR), depois de cerca de 80 anos de ausência, o guará voltou em 2008 e hoje usa ilhas do mangue como dormitório.",
+      "longo": "Um estudo da UFPR, com 114 saídas de barco entre 2019 e 2021, mapeou 72 locais usados por guarás na Baía de Guaratuba, quase todos sobre manguezais, incluindo dois dormitórios nas Ilhas do Perigo e do Capim.",
+      "fontes": [
+        {
+          "titulo": "Divers@! (UFPR)",
+          "url": "https://revistas.ufpr.br/diver/article/view/97229"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Fernandez et al. 2025 (Divers@!): ausência de ~80 anos, retorno em 2008, 114 saídas, 72 sítios, dormitórios"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/598879188/large.jpg",
+          "alt": "Um guará vermelho-vivo caminha na beira da água, sobre lama acinzentada, ao lado de três pequenas aves limícolas de plumagem pardo-acinzentada. O bico longo e curvado para baixo se destaca.\n\nFoto: Odebrecht, Clarisse (CC BY), via iNaturalist: https://www.inaturalist.org/observations/330283195"
+        },
+        "bluesky": {
+          "principal": "🐦 Guará\n🔬 Eudocimus ruber\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Em Guaratuba (PR), depois de cerca de 80 anos de ausência, o guará voltou em 2008 e hoje usa ilhas do mangue como dormitório.",
+          "resposta": "📚 Fonte: Divers@! (UFPR)\nhttps://revistas.ufpr.br/diver/article/view/97229\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/3750\n📷 Odebrecht, Clarisse (CC BY)"
+        },
+        "x": "🐦 Guará (Eudocimus ruber)\n\n💡 Em Guaratuba (PR), depois de cerca de 80 anos de ausência, o guará voltou em 2008 e hoje usa ilhas do mangue como dormitório.",
+        "threads": "🐦 Guará\n🔬 Eudocimus ruber\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Um estudo da UFPR, com 114 saídas de barco entre 2019 e 2021, mapeou 72 locais usados por guarás na Baía de Guaratuba, quase todos sobre manguezais, incluindo dois dormitórios nas Ilhas do Perigo e do Capim.",
+        "mastodon": "🐦 Guará\n🔬 Eudocimus ruber\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Um estudo da UFPR, com 114 saídas de barco entre 2019 e 2021, mapeou 72 locais usados por guarás na Baía de Guaratuba, quase todos sobre manguezais, incluindo dois dormitórios nas Ilhas do Perigo e do Capim.\n\n#BiodiversidadeBrasileira #Aves #Marinhocosteiro",
+        "instagram": "🐦 Guará\n🔬 Eudocimus ruber\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Um estudo da UFPR, com 114 saídas de barco entre 2019 e 2021, mapeou 72 locais usados por guarás na Baía de Guaratuba, quase todos sobre manguezais, incluindo dois dormitórios nas Ilhas do Perigo e do Capim.\n\n📚 Fontes:\nDivers@! (UFPR): https://revistas.ufpr.br/diver/article/view/97229\n📷 Odebrecht, Clarisse (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "guara-16",
+      "categoria": "como-ajudar",
+      "curto": "Vai observar guarás de barco? Mantenha uns 130 m de distância: a partir daí as aves tendem a não se incomodar.",
+      "longo": "Um estudo na Baía de Guaratuba viu que as reações dos guarás a barcos de turismo e pesca tendem a ser neutras a cerca de 130 m. Respeitar essa distância ajuda o turismo de observação sem estressar as aves.",
+      "fontes": [
+        {
+          "titulo": "Divers@! (UFPR)",
+          "url": "https://revistas.ufpr.br/diver/article/view/97229"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Fernandez et al. 2025: reações neutras a ~130 m, recomendação de distância"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/660443848/large.jpg",
+          "alt": "Um guará em pleno voo, de perfil, com as asas abertas e o corpo todo vermelho-escarlate. Só as pontas das asas são pretas, e o bico longo e curvo aponta para a frente. O fundo é de mata verde desfocada.\n\nFoto: Miguel (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/361869680"
+        },
+        "bluesky": {
+          "principal": "🐦 Guará\n🔬 Eudocimus ruber\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Vai observar guarás de barco? Mantenha uns 130 m de distância: a partir daí as aves tendem a não se incomodar.",
+          "resposta": "📚 Fonte: Divers@! (UFPR)\nhttps://revistas.ufpr.br/diver/article/view/97229\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/3750\n📷 Miguel (CC BY-SA)"
+        },
+        "x": "🐦 Guará (Eudocimus ruber)\n\n💡 Vai observar guarás de barco? Mantenha uns 130 m de distância: a partir daí as aves tendem a não se incomodar.",
+        "threads": "🐦 Guará\n🔬 Eudocimus ruber\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Um estudo na Baía de Guaratuba viu que as reações dos guarás a barcos de turismo e pesca tendem a ser neutras a cerca de 130 m. Respeitar essa distância ajuda o turismo de observação sem estressar as aves.",
+        "mastodon": "🐦 Guará\n🔬 Eudocimus ruber\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Um estudo na Baía de Guaratuba viu que as reações dos guarás a barcos de turismo e pesca tendem a ser neutras a cerca de 130 m. Respeitar essa distância ajuda o turismo de observação sem estressar as aves.\n\n#BiodiversidadeBrasileira #Aves #Marinhocosteiro",
+        "instagram": "🐦 Guará\n🔬 Eudocimus ruber\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Um estudo na Baía de Guaratuba viu que as reações dos guarás a barcos de turismo e pesca tendem a ser neutras a cerca de 130 m. Respeitar essa distância ajuda o turismo de observação sem estressar as aves.\n\n📚 Fontes:\nDivers@! (UFPR): https://revistas.ufpr.br/diver/article/view/97229\n📷 Miguel (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "guara-17",
+      "categoria": "comportamento",
+      "curto": "No litoral do Paraná, já foi visto um grupo de 225 guarás juntos.",
+      "longo": "Em um ano de contagens no Complexo Estuarino de Paranaguá, o maior bando teve 225 indivíduos, em janeiro, e mais de 90% das aves eram adultas. Os números foram mais estáveis nos meses menos chuvosos.",
+      "fontes": [
+        {
+          "titulo": "Oecologia Australis (UFPR)",
+          "url": "https://doi.org/10.4257/oeco.2020.2404.20"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Vigário et al. 2020: maior grupo de 225 indivíduos, 91,73% adultos, abril a agosto mais estável"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/618676596/large.jpg",
+          "alt": "Quatro guarás vermelhos procuram comida na água rasa e na lama de um manguezal, alguns com o bico mergulhado. Atrás deles, árvores de mangue com raízes aéreas.\n\nFoto: Davi Eduardo (CC BY), via iNaturalist: https://www.inaturalist.org/observations/340023433"
+        },
+        "bluesky": {
+          "principal": "🐦 Guará\n🔬 Eudocimus ruber\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 No litoral do Paraná, já foi visto um grupo de 225 guarás juntos.",
+          "resposta": "📚 Fonte: Oecologia Australis (UFPR)\nhttps://doi.org/10.4257/oeco.2020.2404.20\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/3750\n📷 Davi Eduardo (CC BY)"
+        },
+        "x": "🐦 Guará (Eudocimus ruber)\n\n💡 No litoral do Paraná, já foi visto um grupo de 225 guarás juntos.",
+        "threads": "🐦 Guará\n🔬 Eudocimus ruber\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Em um ano de contagens no Complexo Estuarino de Paranaguá, o maior bando teve 225 indivíduos, em janeiro, e mais de 90% das aves eram adultas. Os números foram mais estáveis nos meses menos chuvosos.",
+        "mastodon": "🐦 Guará\n🔬 Eudocimus ruber\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Em um ano de contagens no Complexo Estuarino de Paranaguá, o maior bando teve 225 indivíduos, em janeiro, e mais de 90% das aves eram adultas. Os números foram mais estáveis nos meses menos chuvosos.\n\n#BiodiversidadeBrasileira #Aves #Marinhocosteiro",
+        "instagram": "🐦 Guará\n🔬 Eudocimus ruber\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Em um ano de contagens no Complexo Estuarino de Paranaguá, o maior bando teve 225 indivíduos, em janeiro, e mais de 90% das aves eram adultas. Os números foram mais estáveis nos meses menos chuvosos.\n\n📚 Fontes:\nOecologia Australis (UFPR): https://doi.org/10.4257/oeco.2020.2404.20\n📷 Davi Eduardo (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "guara-18",
+      "categoria": "conservacao",
+      "curto": "Proteger manguezais é proteger o guará: a recolonização do Sul depende desses ambientes.",
+      "longo": "Pesquisadores que acompanham a volta do guará ao Paraná concluem que conservar os manguezais é essencial para sustentar o aumento da população. Em Guaratuba, a área usada pela ave coincide quase toda com o mangue.",
+      "fontes": [
+        {
+          "titulo": "Oecologia Australis (UFPR)",
+          "url": "https://doi.org/10.4257/oeco.2020.2404.20"
+        },
+        {
+          "titulo": "Divers@! (UFPR)",
+          "url": "https://revistas.ufpr.br/diver/article/view/97229"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Vigário et al. 2020 (conclusão sobre manguezais) e Fernandez et al. 2025 (sobreposição com manguezais)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/598879188/large.jpg",
+          "alt": "Um guará vermelho-vivo caminha na beira da água, sobre lama acinzentada, ao lado de três pequenas aves limícolas de plumagem pardo-acinzentada. O bico longo e curvado para baixo se destaca.\n\nFoto: Odebrecht, Clarisse (CC BY), via iNaturalist: https://www.inaturalist.org/observations/330283195"
+        },
+        "bluesky": {
+          "principal": "🐦 Guará\n🔬 Eudocimus ruber\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Proteger manguezais é proteger o guará: a recolonização do Sul depende desses ambientes.",
+          "resposta": "📚 Fonte: Oecologia Australis (UFPR)\nhttps://doi.org/10.4257/oeco.2020.2404.20\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/3750\n📷 Odebrecht, Clarisse (CC BY)"
+        },
+        "x": "🐦 Guará (Eudocimus ruber)\n\n💡 Proteger manguezais é proteger o guará: a recolonização do Sul depende desses ambientes.",
+        "threads": "🐦 Guará\n🔬 Eudocimus ruber\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Pesquisadores que acompanham a volta do guará ao Paraná concluem que conservar os manguezais é essencial para sustentar o aumento da população. Em Guaratuba, a área usada pela ave coincide quase toda com o mangue.",
+        "mastodon": "🐦 Guará\n🔬 Eudocimus ruber\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Pesquisadores que acompanham a volta do guará ao Paraná concluem que conservar os manguezais é essencial para sustentar o aumento da população. Em Guaratuba, a área usada pela ave coincide quase toda com o mangue.\n\n#BiodiversidadeBrasileira #Aves #Marinhocosteiro",
+        "instagram": "🐦 Guará\n🔬 Eudocimus ruber\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Pesquisadores que acompanham a volta do guará ao Paraná concluem que conservar os manguezais é essencial para sustentar o aumento da população. Em Guaratuba, a área usada pela ave coincide quase toda com o mangue.\n\n📚 Fontes:\nOecologia Australis (UFPR): https://doi.org/10.4257/oeco.2020.2404.20\nDivers@! (UFPR): https://revistas.ufpr.br/diver/article/view/97229\n📷 Odebrecht, Clarisse (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Marinhocosteiro"
+      }
+    }
+  ],
+  "atualizado_em": "2026-11-27",
+  "inaturalist_taxon_id": 3750
+}

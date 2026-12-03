@@ -1,0 +1,174 @@
+// Redes além do Bluesky: Mastodon, Threads e Instagram.
+// Cada rede só entra se tiver as credenciais no ambiente (ver .env.exemplo) e estiver em config.redes.
+// Sem dependências: fetch, FormData e Blob do Node 20+.
+import { baixarImagem, UA } from './lib.mjs';
+
+const espera = (ms) => new Promise((r) => setTimeout(r, ms));
+
+// Corta a descrição da foto mantendo o crédito no fim ("\n\nFoto: autor (licença), via iNaturalist: link").
+export function cortarAlt(alt, max) {
+  if ([...alt].length <= max) return alt;
+  const i = alt.lastIndexOf('\n\nFoto:');
+  const credito = i >= 0 ? alt.slice(i) : '';
+  const desc = [...(i >= 0 ? alt.slice(0, i) : alt)];
+  return `${desc.slice(0, Math.max(0, max - [...credito].length - 1)).join('').trimEnd()}…${credito}`;
+}
+
+async function jsonOuErro(r, onde) {
+  const corpo = await r.json().catch(() => ({}));
+  if (!r.ok) {
+    const msg = corpo.error?.message || corpo.error_description || corpo.error || JSON.stringify(corpo);
+    throw new Error(`${onde}: ${r.status} ${typeof msg === 'string' ? msg : JSON.stringify(msg)}`);
+  }
+  return corpo;
+}
+
+// ---------- Mastodon ----------
+// MASTODON_URL (ex.: https://mastodon.social) e MASTODON_TOKEN (Preferências → Desenvolvimento → Nova aplicação,
+// escopos read:accounts, write:statuses e write:media).
+
+const mastodon = {
+  nome: 'mastodon',
+  configurado: () => Boolean(process.env.MASTODON_URL && process.env.MASTODON_TOKEN),
+  faltam: 'MASTODON_URL e MASTODON_TOKEN',
+
+  async api(caminho, { metodo = 'GET', json, form, chave } = {}) {
+    const base = process.env.MASTODON_URL.replace(/\/+$/, '');
+    const r = await fetch(`${base}${caminho}`, {
+      method: metodo,
+      headers: {
+        'User-Agent': UA,
+        Authorization: `Bearer ${process.env.MASTODON_TOKEN}`,
+        ...(json && { 'Content-Type': 'application/json' }),
+        ...(chave && { 'Idempotency-Key': chave }),
+      },
+      body: form ?? (json && JSON.stringify(json)),
+    });
+    return jsonOuErro(r, `Mastodon ${caminho}`);
+  },
+
+  async testar() {
+    const c = await this.api('/api/v1/accounts/verify_credentials');
+    return `@${c.acct} em ${process.env.MASTODON_URL}`;
+  },
+
+  async publicar(p, { idFato }) {
+    let midia;
+    if (p.foto) {
+      const img = await baixarImagem(p.foto.url, 8 * 1024 * 1024);
+      const form = new FormData();
+      form.append('file', new Blob([img.bytes], { type: img.tipo }), 'foto.jpg');
+      form.append('description', cortarAlt(p.foto.alt, 1500));
+      midia = await this.api('/api/v2/media', { metodo: 'POST', form });
+      for (let i = 0; !midia.url && i < 15; i++) {
+        await espera(2000);
+        midia = await this.api(`/api/v1/media/${midia.id}`);
+      }
+    }
+    const post = await this.api('/api/v1/statuses', {
+      metodo: 'POST',
+      chave: `${idFato}-principal`,
+      json: { status: p.mastodon, language: 'pt', visibility: 'public', ...(midia && { media_ids: [midia.id] }) },
+    });
+    // A resposta (fonte, iNaturalist, crédito) sai como "não listada" para não encher a linha do tempo.
+    await this.api('/api/v1/statuses', {
+      metodo: 'POST',
+      chave: `${idFato}-resposta`,
+      json: { status: p.bluesky.resposta, language: 'pt', visibility: 'unlisted', in_reply_to_id: post.id },
+    });
+    return post.url;
+  },
+};
+
+// ---------- Meta (Threads e Instagram) ----------
+// Os dois usam o mesmo esquema: cria um "contêiner", espera ficar pronto e publica.
+// A foto vai por URL pública (as do iNaturalist servem).
+
+async function meta(base, caminho, token, { metodo = 'GET', params = {} } = {}) {
+  const qs = new URLSearchParams({ ...params, access_token: token });
+  const r = await fetch(`${base}${caminho}?${qs}`, { method: metodo, headers: { 'User-Agent': UA } });
+  return jsonOuErro(r, `${new URL(base).host}${caminho}`);
+}
+
+async function esperarConteiner(consultar, campo) {
+  for (let i = 0; i < 30; i++) {
+    const c = await consultar();
+    const s = c[campo];
+    if (s === 'FINISHED' || s === 'PUBLISHED') return;
+    if (s === 'ERROR' || s === 'EXPIRED') throw new Error(`contêiner com status ${s}: ${c.error_message || ''}`);
+    await espera(3000);
+  }
+  throw new Error('o contêiner não ficou pronto em 90 s');
+}
+
+// THREADS_TOKEN: token de longa duração (60 dias) do app da Meta com threads_basic e threads_content_publish.
+const THREADS = 'https://graph.threads.net/v1.0';
+const threads = {
+  nome: 'threads',
+  configurado: () => Boolean(process.env.THREADS_TOKEN),
+  faltam: 'THREADS_TOKEN',
+  chamar: (caminho, opcoes) => meta(THREADS, caminho, process.env.THREADS_TOKEN, opcoes),
+
+  async testar() {
+    const u = await this.chamar('/me', { params: { fields: 'id,username' } });
+    return `@${u.username} (id ${u.id})`;
+  },
+
+  async criarEPublicar(params) {
+    const { id } = await this.chamar('/me/threads', { metodo: 'POST', params });
+    await esperarConteiner(() => this.chamar(`/${id}`, { params: { fields: 'status,error_message' } }), 'status');
+    return (await this.chamar('/me/threads_publish', { metodo: 'POST', params: { creation_id: id } })).id;
+  },
+
+  async publicar(p) {
+    const principal = await this.criarEPublicar(
+      p.foto
+        ? { media_type: 'IMAGE', image_url: p.foto.url, text: p.threads, alt_text: cortarAlt(p.foto.alt, 1000) }
+        : { media_type: 'TEXT', text: p.threads },
+    );
+    await this.criarEPublicar({ media_type: 'TEXT', text: p.bluesky.resposta, reply_to_id: principal });
+    const { permalink } = await this.chamar(`/${principal}`, { params: { fields: 'permalink' } }).catch(() => ({}));
+    return permalink || principal;
+  },
+
+  // A renovação fica fora da versão (/v1.0) na API do Threads.
+  renovar: () =>
+    meta('https://graph.threads.net', '/refresh_access_token', process.env.THREADS_TOKEN, { params: { grant_type: 'th_refresh_token' } }),
+};
+
+// INSTAGRAM_TOKEN: token de longa duração (60 dias) da "API do Instagram com login do Instagram"
+// (conta profissional; escopos instagram_business_basic e instagram_business_content_publish).
+const IG = `https://graph.instagram.com/${process.env.INSTAGRAM_API_VERSION || 'v24.0'}`;
+const instagram = {
+  nome: 'instagram',
+  configurado: () => Boolean(process.env.INSTAGRAM_TOKEN),
+  faltam: 'INSTAGRAM_TOKEN',
+  chamar: (caminho, opcoes) => meta(IG, caminho, process.env.INSTAGRAM_TOKEN, opcoes),
+
+  async testar() {
+    const u = await this.chamar('/me', { params: { fields: 'user_id,username,account_type' } });
+    return `@${u.username} (${u.account_type || 'conta'}, id ${u.user_id})`;
+  },
+
+  async publicar(p) {
+    if (!p.foto) return { pulado: 'o Instagram só aceita post com foto' };
+    // O feed do Instagram só aceita proporções entre 4:5 (retrato) e 1,91:1 (paisagem).
+    if (p.aspecto) {
+      const r = p.aspecto.width / p.aspecto.height;
+      if (r < 0.8 || r > 1.91) return { pulado: `foto com proporção ${r.toFixed(2)} (o Instagram aceita de 0,8 a 1,91)` };
+    }
+    const { id } = await this.chamar('/me/media', {
+      metodo: 'POST',
+      params: { image_url: p.foto.url, caption: p.instagram, alt_text: cortarAlt(p.foto.alt, 1000) },
+    });
+    await esperarConteiner(() => this.chamar(`/${id}`, { params: { fields: 'status_code' } }), 'status_code');
+    const pub = await this.chamar('/me/media_publish', { metodo: 'POST', params: { creation_id: id } });
+    const { permalink } = await this.chamar(`/${pub.id}`, { params: { fields: 'permalink' } }).catch(() => ({}));
+    return permalink || pub.id;
+  },
+
+  renovar: () =>
+    meta('https://graph.instagram.com', '/refresh_access_token', process.env.INSTAGRAM_TOKEN, { params: { grant_type: 'ig_refresh_token' } }),
+};
+
+export const REDES_EXTRAS = { mastodon, threads, instagram };

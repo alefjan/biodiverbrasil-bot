@@ -1,0 +1,726 @@
+{
+  "id": "vitoria-regia",
+  "nome": "vitória-régia",
+  "artigo": "a",
+  "cientifico": "Victoria amazonica",
+  "grupo": "planta",
+  "emoji": "🌸",
+  "tipo": "conhecida",
+  "outros_nomes": [
+    "rainha-dos-lagos",
+    "estrela-das-águas"
+  ],
+  "biomas": [
+    "Amazônia",
+    "Pantanal"
+  ],
+  "endemica_brasil": false,
+  "status_brasil": {
+    "sigla": "NE",
+    "fonte": {
+      "titulo": "Portaria GM/MMA 1.783/2026",
+      "url": "https://dados.mma.gov.br/dataset/41a79b71-445f-4a6a-8c70-d46af991292a/resource/c724ad59-cf6d-4cf8-a513-997e927260e2/download/portaria_gm_mma_1783_2026_dou.pdf"
+    },
+    "nota": "Não consta da lista nacional de ameaçadas (Portaria GM/MMA 1.783/2026 (lista nacional da flora ameaçada vigente, de 26/10/2026, que revogou a 148/2022)). Sem avaliação nacional LC aberta (a ficha do CNCFlora exige JavaScript), por isso NE. Biomas (Amazônia e Pantanal) e estados (AC, AM, PA, MT, MS) pela API da Flora e Funga do Brasil."
+  },
+  "inaturalist_taxon_id": 179027,
+  "fotos": [
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/570603476/large.jpg",
+      "autor": "Martin Klippel",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/315843827",
+      "largura": 1638,
+      "altura": 2048,
+      "descricao": "Flor de vitória-régia aberta à noite, grande e branca, com muitas pétalas, boiando entre plantinhas aquáticas verdes. Uma pequena perereca marrom está pousada numa das pétalas."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/68253999/large.jpg",
+      "autor": "David Bird",
+      "licenca": "cc0",
+      "link": "https://www.inaturalist.org/observations/42986245",
+      "largura": 1433,
+      "altura": 1036,
+      "descricao": "Folha jovem de vitória-régia boiando em água escura, verde e enrugada por cima, com a borda virada para cima, avermelhada e cheia de espinhos."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/134741334/large.jpg",
+      "autor": "NINA WENÓLI",
+      "licenca": "cc0",
+      "link": "https://www.inaturalist.org/observations/82112471",
+      "largura": 1024,
+      "altura": 1024,
+      "descricao": "Botão de flor cor-de-rosa entre folhas redondas de vitória-régia, algumas com a borda levantada mostrando o lado de baixo, marrom-avermelhado e nervurado, com capim ao fundo."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/110446819/large.jpg",
+      "autor": "Sidnei Dantas",
+      "licenca": "cc-by-sa",
+      "link": "https://www.inaturalist.org/observations/68242239",
+      "largura": 640,
+      "altura": 597,
+      "descricao": "Vários patos marrons de pescoço comprido pousados sobre um tapete de folhas de vitória-régia, verdes e avermelhadas, à beira de um alagado com capim."
+    }
+  ],
+  "fatos": [
+    {
+      "id": "vitoria-regia-01",
+      "categoria": "recorde",
+      "curto": "As folhas redondas podem chegar a 2,5 m de diâmetro, e o Museu Goeldi já registrou folhas de 2,2 m.",
+      "longo": "A vitória-régia tem folhas flutuantes enormes, que podem atingir até 2,5 metros de diâmetro. No lago do Museu Paraense Emílio Goeldi, em Belém, há registros de folhas com 2,2 metros.",
+      "fontes": [
+        {
+          "titulo": "Museu Goeldi",
+          "url": "https://www.gov.br/museugoeldi/pt-br/arquivos/noticias/ha-mais-de-um-seculo-no-goeldi-a-vitoria-regia-e-uma-bela-joia-vegetal"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Notícia do Museu Goeldi: folhas de até 2,5 m; registros de 2,2 m no museu. Outras fontes falam em até 3 m; usei o valor mais conservador."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/570603476/large.jpg",
+          "alt": "Flor de vitória-régia aberta à noite, grande e branca, com muitas pétalas, boiando entre plantinhas aquáticas verdes. Uma pequena perereca marrom está pousada numa das pétalas.\n\nFoto: Martin Klippel (CC BY), via iNaturalist: https://www.inaturalist.org/observations/315843827"
+        },
+        "bluesky": {
+          "principal": "🌸 Vitória-régia\n🔬 Victoria amazonica\n🌳 Amazônia · Pantanal\n\n💡 As folhas redondas podem chegar a 2,5 m de diâmetro, e o Museu Goeldi já registrou folhas de 2,2 m.",
+          "resposta": "📚 Fonte: Museu Goeldi\nhttps://www.gov.br/museugoeldi/pt-br/arquivos/noticias/ha-mais-de-um-seculo-no-goeldi-a-vitoria-regia-e-uma-bela-joia-vegetal\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/179027\n📷 Martin Klippel (CC BY)"
+        },
+        "x": "🌸 Vitória-régia (Victoria amazonica)\n\n💡 As folhas redondas podem chegar a 2,5 m de diâmetro, e o Museu Goeldi já registrou folhas de 2,2 m.",
+        "threads": "🌸 Vitória-régia\n🔬 Victoria amazonica\n🌳 Amazônia · Pantanal\n\n💡 A vitória-régia tem folhas flutuantes enormes, que podem atingir até 2,5 metros de diâmetro. No lago do Museu Paraense Emílio Goeldi, em Belém, há registros de folhas com 2,2 metros.",
+        "mastodon": "🌸 Vitória-régia\n🔬 Victoria amazonica\n🌳 Amazônia · Pantanal\n\n💡 A vitória-régia tem folhas flutuantes enormes, que podem atingir até 2,5 metros de diâmetro. No lago do Museu Paraense Emílio Goeldi, em Belém, há registros de folhas com 2,2 metros.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌸 Vitória-régia\n🔬 Victoria amazonica\n🌳 Amazônia · Pantanal\n\n💡 A vitória-régia tem folhas flutuantes enormes, que podem atingir até 2,5 metros de diâmetro. No lago do Museu Paraense Emílio Goeldi, em Belém, há registros de folhas com 2,2 metros.\n\n📚 Fontes:\nMuseu Goeldi: https://www.gov.br/museugoeldi/pt-br/arquivos/noticias/ha-mais-de-um-seculo-no-goeldi-a-vitoria-regia-e-uma-bela-joia-vegetal\n📷 Martin Klippel (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "vitoria-regia-02",
+      "categoria": "curiosidade",
+      "curto": "Na primeira noite, a flor esquenta: pode ficar até 11 °C mais quente que o ar em volta.",
+      "longo": "Quando abre pela primeira vez, ao anoitecer, a flor da vitória-régia produz calor e fica até 11 °C acima da temperatura do ar. Ao mesmo tempo, solta um cheiro forte de fruta que atrai os besouros polinizadores.",
+      "fontes": [
+        {
+          "titulo": "Acta Amazonica (INPA)",
+          "url": "https://www.scielo.br/j/aa/a/HVTyy5Qybq3wnCmMHSTFtHy/?lang=en"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Prance & Arias 1975, Acta Amazonica 5(2), resumo em inglês e texto: temperatura até 11 °C acima do ambiente na primeira noite. O resumo em português diz 9,5 °C; o curto usa 'até 11 °C' como o texto principal."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/68253999/large.jpg",
+          "alt": "Folha jovem de vitória-régia boiando em água escura, verde e enrugada por cima, com a borda virada para cima, avermelhada e cheia de espinhos.\n\nFoto: David Bird (CC0), via iNaturalist: https://www.inaturalist.org/observations/42986245"
+        },
+        "bluesky": {
+          "principal": "🌸 Vitória-régia\n🔬 Victoria amazonica\n🌳 Amazônia · Pantanal\n\n💡 Na primeira noite, a flor esquenta: pode ficar até 11 °C mais quente que o ar em volta.",
+          "resposta": "📚 Fonte: Acta Amazonica (INPA)\nhttps://www.scielo.br/j/aa/a/HVTyy5Qybq3wnCmMHSTFtHy/?lang=en\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/179027\n📷 David Bird (CC0)"
+        },
+        "x": "🌸 Vitória-régia (Victoria amazonica)\n\n💡 Na primeira noite, a flor esquenta: pode ficar até 11 °C mais quente que o ar em volta.",
+        "threads": "🌸 Vitória-régia\n🔬 Victoria amazonica\n🌳 Amazônia · Pantanal\n\n💡 Quando abre pela primeira vez, ao anoitecer, a flor da vitória-régia produz calor e fica até 11 °C acima da temperatura do ar. Ao mesmo tempo, solta um cheiro forte de fruta que atrai os besouros polinizadores.",
+        "mastodon": "🌸 Vitória-régia\n🔬 Victoria amazonica\n🌳 Amazônia · Pantanal\n\n💡 Quando abre pela primeira vez, ao anoitecer, a flor da vitória-régia produz calor e fica até 11 °C acima da temperatura do ar. Ao mesmo tempo, solta um cheiro forte de fruta que atrai os besouros polinizadores.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌸 Vitória-régia\n🔬 Victoria amazonica\n🌳 Amazônia · Pantanal\n\n💡 Quando abre pela primeira vez, ao anoitecer, a flor da vitória-régia produz calor e fica até 11 °C acima da temperatura do ar. Ao mesmo tempo, solta um cheiro forte de fruta que atrai os besouros polinizadores.\n\n📚 Fontes:\nActa Amazonica (INPA): https://www.scielo.br/j/aa/a/HVTyy5Qybq3wnCmMHSTFtHy/?lang=en\n📷 David Bird (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "vitoria-regia-03",
+      "categoria": "papel-ecologico",
+      "curto": "A flor prende besouros por cerca de 24 horas e os alimenta com um tecido cheio de amido.",
+      "longo": "Besouros do gênero Cyclocephala entram na flor branca na primeira noite. Ela se fecha de madrugada e os mantém presos por cerca de um dia, enquanto eles comem partes esponjosas ricas em amido. Em Manaus, uma espécie nova de besouro estava em mais de 90% das flores estudadas.",
+      "fontes": [
+        {
+          "titulo": "Acta Amazonica (INPA)",
+          "url": "https://www.scielo.br/j/aa/a/HVTyy5Qybq3wnCmMHSTFtHy/?lang=en"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Prance & Arias 1975: besouros presos por 24 h, alimentam-se dos apêndices carpelares amiláceos; nova espécie de Cyclocephala em mais de 90% das flores."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/134741334/large.jpg",
+          "alt": "Botão de flor cor-de-rosa entre folhas redondas de vitória-régia, algumas com a borda levantada mostrando o lado de baixo, marrom-avermelhado e nervurado, com capim ao fundo.\n\nFoto: NINA WENÓLI (CC0), via iNaturalist: https://www.inaturalist.org/observations/82112471"
+        },
+        "bluesky": {
+          "principal": "🌸 Vitória-régia\n🔬 Victoria amazonica\n🌳 Amazônia · Pantanal\n\n💡 A flor prende besouros por cerca de 24 horas e os alimenta com um tecido cheio de amido.",
+          "resposta": "📚 Fonte: Acta Amazonica (INPA)\nhttps://www.scielo.br/j/aa/a/HVTyy5Qybq3wnCmMHSTFtHy/?lang=en\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/179027\n📷 NINA WENÓLI (CC0)"
+        },
+        "x": "🌸 Vitória-régia (Victoria amazonica)\n\n💡 A flor prende besouros por cerca de 24 horas e os alimenta com um tecido cheio de amido.",
+        "threads": "🌸 Vitória-régia\n🔬 Victoria amazonica\n🌳 Amazônia · Pantanal\n\n💡 Besouros do gênero Cyclocephala entram na flor branca na primeira noite. Ela se fecha de madrugada e os mantém presos por cerca de um dia, enquanto eles comem partes esponjosas ricas em amido. Em Manaus, uma espécie nova de besouro estava em mais de 90% das flores estudadas.",
+        "mastodon": "🌸 Vitória-régia\n🔬 Victoria amazonica\n🌳 Amazônia · Pantanal\n\n💡 Besouros do gênero Cyclocephala entram na flor branca na primeira noite. Ela se fecha de madrugada e os mantém presos por cerca de um dia, enquanto eles comem partes esponjosas ricas em amido. Em Manaus, uma espécie nova de besouro estava em mais de 90% das flores estudadas.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌸 Vitória-régia\n🔬 Victoria amazonica\n🌳 Amazônia · Pantanal\n\n💡 Besouros do gênero Cyclocephala entram na flor branca na primeira noite. Ela se fecha de madrugada e os mantém presos por cerca de um dia, enquanto eles comem partes esponjosas ricas em amido. Em Manaus, uma espécie nova de besouro estava em mais de 90% das flores estudadas.\n\n📚 Fontes:\nActa Amazonica (INPA): https://www.scielo.br/j/aa/a/HVTyy5Qybq3wnCmMHSTFtHy/?lang=en\n📷 NINA WENÓLI (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "vitoria-regia-04",
+      "categoria": "reproducao",
+      "curto": "A flor abre branca numa noite e, no dia seguinte, fica rosa-arroxeada.",
+      "longo": "Na primeira noite a flor é branca e perfumada. No segundo dia, ainda fechada, as pétalas formam antocianinas e mudam para um vermelho-arroxeado. Na segunda noite ela reabre sem cheiro e sem calor, solta os besouros cobertos de pólen e depois afunda no lago.",
+      "fontes": [
+        {
+          "titulo": "Acta Amazonica (INPA)",
+          "url": "https://www.scielo.br/j/aa/a/HVTyy5Qybq3wnCmMHSTFtHy/?lang=en"
+        },
+        {
+          "titulo": "Museu Goeldi",
+          "url": "https://www.gov.br/museugoeldi/pt-br/arquivos/noticias/ha-mais-de-um-seculo-no-goeldi-a-vitoria-regia-e-uma-bela-joia-vegetal"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Prance & Arias 1975: pétalas mudam para vermelho-púrpura escuro por formação de antocianinas 16–18 h após a abertura; segunda noite sem odor nem calor. Museu Goeldi: ciclo de dois dias, branca e depois rosa, flor afunda."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/110446819/large.jpg",
+          "alt": "Vários patos marrons de pescoço comprido pousados sobre um tapete de folhas de vitória-régia, verdes e avermelhadas, à beira de um alagado com capim.\n\nFoto: Sidnei Dantas (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/68242239"
+        },
+        "bluesky": {
+          "principal": "🌸 Vitória-régia\n🔬 Victoria amazonica\n🌳 Amazônia · Pantanal\n\n💡 A flor abre branca numa noite e, no dia seguinte, fica rosa-arroxeada.",
+          "resposta": "📚 Fonte: Acta Amazonica (INPA)\nhttps://www.scielo.br/j/aa/a/HVTyy5Qybq3wnCmMHSTFtHy/?lang=en\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/179027\n📷 Sidnei Dantas (CC BY-SA)"
+        },
+        "x": "🌸 Vitória-régia (Victoria amazonica)\n\n💡 A flor abre branca numa noite e, no dia seguinte, fica rosa-arroxeada.",
+        "threads": "🌸 Vitória-régia\n🔬 Victoria amazonica\n🌳 Amazônia · Pantanal\n\n💡 Na primeira noite a flor é branca e perfumada. No segundo dia, ainda fechada, as pétalas formam antocianinas e mudam para um vermelho-arroxeado. Na segunda noite ela reabre sem cheiro e sem calor, solta os besouros cobertos de pólen e depois afunda no lago.",
+        "mastodon": "🌸 Vitória-régia\n🔬 Victoria amazonica\n🌳 Amazônia · Pantanal\n\n💡 Na primeira noite a flor é branca e perfumada. No segundo dia, ainda fechada, as pétalas formam antocianinas e mudam para um vermelho-arroxeado. Na segunda noite ela reabre sem cheiro e sem calor, solta os besouros cobertos de pólen e depois afunda no lago.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌸 Vitória-régia\n🔬 Victoria amazonica\n🌳 Amazônia · Pantanal\n\n💡 Na primeira noite a flor é branca e perfumada. No segundo dia, ainda fechada, as pétalas formam antocianinas e mudam para um vermelho-arroxeado. Na segunda noite ela reabre sem cheiro e sem calor, solta os besouros cobertos de pólen e depois afunda no lago.\n\n📚 Fontes:\nActa Amazonica (INPA): https://www.scielo.br/j/aa/a/HVTyy5Qybq3wnCmMHSTFtHy/?lang=en\nMuseu Goeldi: https://www.gov.br/museugoeldi/pt-br/arquivos/noticias/ha-mais-de-um-seculo-no-goeldi-a-vitoria-regia-e-uma-bela-joia-vegetal\n📷 Sidnei Dantas (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "vitoria-regia-05",
+      "categoria": "cultura",
+      "curto": "Segundo uma lenda tupi, a vitória-régia é uma jovem que se jogou no rio para alcançar o reflexo da Lua.",
+      "longo": "Na lenda contada na Amazônia, a jovem Naiá se apaixonou pela Lua e, ao ver seu reflexo na água, atirou-se no rio. Comovida, a Lua a transformou na \"estrela das águas\", a vitória-régia, de flor branca e perfumada.",
+      "fontes": [
+        {
+          "titulo": "Museu Goeldi",
+          "url": "https://www.gov.br/museugoeldi/pt-br/arquivos/noticias/ha-mais-de-um-seculo-no-goeldi-a-vitoria-regia-e-uma-bela-joia-vegetal"
+        },
+        {
+          "titulo": "Acta Amazonica (INPA)",
+          "url": "https://www.scielo.br/j/aa/a/HVTyy5Qybq3wnCmMHSTFtHy/?lang=en"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Lenda contada pelo Museu Goeldi (Naiá, 'estrela das águas', associada aos tupi-guaranis) e por Prance & Arias 1975 (versão tupi com Nauê). Escrito como lenda."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/570603476/large.jpg",
+          "alt": "Flor de vitória-régia aberta à noite, grande e branca, com muitas pétalas, boiando entre plantinhas aquáticas verdes. Uma pequena perereca marrom está pousada numa das pétalas.\n\nFoto: Martin Klippel (CC BY), via iNaturalist: https://www.inaturalist.org/observations/315843827"
+        },
+        "bluesky": {
+          "principal": "🌸 Vitória-régia\n🔬 Victoria amazonica\n🌳 Amazônia · Pantanal\n\n💡 Segundo uma lenda tupi, a vitória-régia é uma jovem que se jogou no rio para alcançar o reflexo da Lua.",
+          "resposta": "📚 Fonte: Museu Goeldi\nhttps://www.gov.br/museugoeldi/pt-br/arquivos/noticias/ha-mais-de-um-seculo-no-goeldi-a-vitoria-regia-e-uma-bela-joia-vegetal\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/179027\n📷 Martin Klippel (CC BY)"
+        },
+        "x": "🌸 Vitória-régia (Victoria amazonica)\n\n💡 Segundo uma lenda tupi, a vitória-régia é uma jovem que se jogou no rio para alcançar o reflexo da Lua.",
+        "threads": "🌸 Vitória-régia\n🔬 Victoria amazonica\n🌳 Amazônia · Pantanal\n\n💡 Na lenda contada na Amazônia, a jovem Naiá se apaixonou pela Lua e, ao ver seu reflexo na água, atirou-se no rio. Comovida, a Lua a transformou na \"estrela das águas\", a vitória-régia, de flor branca e perfumada.",
+        "mastodon": "🌸 Vitória-régia\n🔬 Victoria amazonica\n🌳 Amazônia · Pantanal\n\n💡 Na lenda contada na Amazônia, a jovem Naiá se apaixonou pela Lua e, ao ver seu reflexo na água, atirou-se no rio. Comovida, a Lua a transformou na \"estrela das águas\", a vitória-régia, de flor branca e perfumada.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌸 Vitória-régia\n🔬 Victoria amazonica\n🌳 Amazônia · Pantanal\n\n💡 Na lenda contada na Amazônia, a jovem Naiá se apaixonou pela Lua e, ao ver seu reflexo na água, atirou-se no rio. Comovida, a Lua a transformou na \"estrela das águas\", a vitória-régia, de flor branca e perfumada.\n\n📚 Fontes:\nMuseu Goeldi: https://www.gov.br/museugoeldi/pt-br/arquivos/noticias/ha-mais-de-um-seculo-no-goeldi-a-vitoria-regia-e-uma-bela-joia-vegetal\nActa Amazonica (INPA): https://www.scielo.br/j/aa/a/HVTyy5Qybq3wnCmMHSTFtHy/?lang=en\n📷 Martin Klippel (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "vitoria-regia-06",
+      "categoria": "aparencia",
+      "curto": "A borda da folha se dobra para cima até 10 cm, como a beirada de uma bandeja.",
+      "longo": "As folhas da vitória-régia têm bordas elevadas que chegam a 10 cm de altura, num ângulo de 90 graus com a base. Isso dá à folha o formato de uma grande bandeja flutuante.",
+      "fontes": [
+        {
+          "titulo": "Museu Goeldi",
+          "url": "https://www.gov.br/museugoeldi/pt-br/arquivos/noticias/ha-mais-de-um-seculo-no-goeldi-a-vitoria-regia-e-uma-bela-joia-vegetal"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Museu Goeldi: bordas elevadas de até 10 cm, 90º com a base da folha."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/68253999/large.jpg",
+          "alt": "Folha jovem de vitória-régia boiando em água escura, verde e enrugada por cima, com a borda virada para cima, avermelhada e cheia de espinhos.\n\nFoto: David Bird (CC0), via iNaturalist: https://www.inaturalist.org/observations/42986245"
+        },
+        "bluesky": {
+          "principal": "🌸 Vitória-régia\n🔬 Victoria amazonica\n🌳 Amazônia · Pantanal\n\n💡 A borda da folha se dobra para cima até 10 cm, como a beirada de uma bandeja.",
+          "resposta": "📚 Fonte: Museu Goeldi\nhttps://www.gov.br/museugoeldi/pt-br/arquivos/noticias/ha-mais-de-um-seculo-no-goeldi-a-vitoria-regia-e-uma-bela-joia-vegetal\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/179027\n📷 David Bird (CC0)"
+        },
+        "x": "🌸 Vitória-régia (Victoria amazonica)\n\n💡 A borda da folha se dobra para cima até 10 cm, como a beirada de uma bandeja.",
+        "threads": "🌸 Vitória-régia\n🔬 Victoria amazonica\n🌳 Amazônia · Pantanal\n\n💡 As folhas da vitória-régia têm bordas elevadas que chegam a 10 cm de altura, num ângulo de 90 graus com a base. Isso dá à folha o formato de uma grande bandeja flutuante.",
+        "mastodon": "🌸 Vitória-régia\n🔬 Victoria amazonica\n🌳 Amazônia · Pantanal\n\n💡 As folhas da vitória-régia têm bordas elevadas que chegam a 10 cm de altura, num ângulo de 90 graus com a base. Isso dá à folha o formato de uma grande bandeja flutuante.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌸 Vitória-régia\n🔬 Victoria amazonica\n🌳 Amazônia · Pantanal\n\n💡 As folhas da vitória-régia têm bordas elevadas que chegam a 10 cm de altura, num ângulo de 90 graus com a base. Isso dá à folha o formato de uma grande bandeja flutuante.\n\n📚 Fontes:\nMuseu Goeldi: https://www.gov.br/museugoeldi/pt-br/arquivos/noticias/ha-mais-de-um-seculo-no-goeldi-a-vitoria-regia-e-uma-bela-joia-vegetal\n📷 David Bird (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "vitoria-regia-07",
+      "categoria": "aparencia",
+      "curto": "Por baixo, a folha é roxa e coberta de espinhos, que ajudam a protegê-la de quem quer comê-la.",
+      "longo": "A face de baixo da folha é arroxeada e tem uma rede de nervuras grossas armadas de espinhos de alguns centímetros. Segundo o Museu Goeldi, os espinhos servem de defesa contra predadores.",
+      "fontes": [
+        {
+          "titulo": "Museu Goeldi",
+          "url": "https://www.gov.br/museugoeldi/pt-br/arquivos/noticias/ha-mais-de-um-seculo-no-goeldi-a-vitoria-regia-e-uma-bela-joia-vegetal"
+        },
+        {
+          "titulo": "National Geographic Brasil",
+          "url": "https://www.nationalgeographicbrasil.com/ciencia/2022/03/o-que-vitorias-regias-podem-ensinar-a-engenheiros-arquitetos-e-designers"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Museu Goeldi: face inferior roxa com espinhos, defesa contra predadores. NatGeo Brasil (2022): espinhos de alguns centímetros na face inferior."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/134741334/large.jpg",
+          "alt": "Botão de flor cor-de-rosa entre folhas redondas de vitória-régia, algumas com a borda levantada mostrando o lado de baixo, marrom-avermelhado e nervurado, com capim ao fundo.\n\nFoto: NINA WENÓLI (CC0), via iNaturalist: https://www.inaturalist.org/observations/82112471"
+        },
+        "bluesky": {
+          "principal": "🌸 Vitória-régia\n🔬 Victoria amazonica\n🌳 Amazônia · Pantanal\n\n💡 Por baixo, a folha é roxa e coberta de espinhos, que ajudam a protegê-la de quem quer comê-la.",
+          "resposta": "📚 Fonte: Museu Goeldi\nhttps://www.gov.br/museugoeldi/pt-br/arquivos/noticias/ha-mais-de-um-seculo-no-goeldi-a-vitoria-regia-e-uma-bela-joia-vegetal\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/179027\n📷 NINA WENÓLI (CC0)"
+        },
+        "x": "🌸 Vitória-régia (Victoria amazonica)\n\n💡 Por baixo, a folha é roxa e coberta de espinhos, que ajudam a protegê-la de quem quer comê-la.",
+        "threads": "🌸 Vitória-régia\n🔬 Victoria amazonica\n🌳 Amazônia · Pantanal\n\n💡 A face de baixo da folha é arroxeada e tem uma rede de nervuras grossas armadas de espinhos de alguns centímetros. Segundo o Museu Goeldi, os espinhos servem de defesa contra predadores.",
+        "mastodon": "🌸 Vitória-régia\n🔬 Victoria amazonica\n🌳 Amazônia · Pantanal\n\n💡 A face de baixo da folha é arroxeada e tem uma rede de nervuras grossas armadas de espinhos de alguns centímetros. Segundo o Museu Goeldi, os espinhos servem de defesa contra predadores.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌸 Vitória-régia\n🔬 Victoria amazonica\n🌳 Amazônia · Pantanal\n\n💡 A face de baixo da folha é arroxeada e tem uma rede de nervuras grossas armadas de espinhos de alguns centímetros. Segundo o Museu Goeldi, os espinhos servem de defesa contra predadores.\n\n📚 Fontes:\nMuseu Goeldi: https://www.gov.br/museugoeldi/pt-br/arquivos/noticias/ha-mais-de-um-seculo-no-goeldi-a-vitoria-regia-e-uma-bela-joia-vegetal\nNational Geographic Brasil: https://www.nationalgeographicbrasil.com/ciencia/2022/03/o-que-vitorias-regias-podem-ensinar-a-engenheiros-arquitetos-e-designers\n📷 NINA WENÓLI (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "vitoria-regia-08",
+      "categoria": "ciencia",
+      "curto": "As nervuras da folha formam uma estrutura tão eficiente que inspiraram estudos de engenharia em 2022.",
+      "longo": "Um estudo de cientistas britânicos e franceses, publicado em 2022 na Science Advances, mostrou que a rede de nervuras ramificadas e em círculos deixa a folha rígida usando pouco material, cobrindo uma grande área para a fotossíntese. O tecido entre as veias tem só cerca de 1 mm de espessura.",
+      "fontes": [
+        {
+          "titulo": "National Geographic Brasil",
+          "url": "https://www.nationalgeographicbrasil.com/ciencia/2022/03/o-que-vitorias-regias-podem-ensinar-a-engenheiros-arquitetos-e-designers"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "NatGeo Brasil (22/03/2022) sobre Box et al., Science Advances 2022: nervuras radiais e transversais concêntricas; mais área de fotossíntese com menos biomassa; tecido de ~1 mm."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/110446819/large.jpg",
+          "alt": "Vários patos marrons de pescoço comprido pousados sobre um tapete de folhas de vitória-régia, verdes e avermelhadas, à beira de um alagado com capim.\n\nFoto: Sidnei Dantas (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/68242239"
+        },
+        "bluesky": {
+          "principal": "🌸 Vitória-régia\n🔬 Victoria amazonica\n🌳 Amazônia · Pantanal\n\n💡 As nervuras da folha formam uma estrutura tão eficiente que inspiraram estudos de engenharia em 2022.",
+          "resposta": "📚 Fonte: National Geographic Brasil\nhttps://www.nationalgeographicbrasil.com/ciencia/2022/03/o-que-vitorias-regias-podem-ensinar-a-engenheiros-arquitetos-e-designers\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/179027\n📷 Sidnei Dantas (CC BY-SA)"
+        },
+        "x": "🌸 Vitória-régia (Victoria amazonica)\n\n💡 As nervuras da folha formam uma estrutura tão eficiente que inspiraram estudos de engenharia em 2022.",
+        "threads": "🌸 Vitória-régia\n🔬 Victoria amazonica\n🌳 Amazônia · Pantanal\n\n💡 Um estudo de cientistas britânicos e franceses, publicado em 2022 na Science Advances, mostrou que a rede de nervuras ramificadas e em círculos deixa a folha rígida usando pouco material, cobrindo uma grande área para a fotossíntese. O tecido entre as veias tem só cerca de 1 mm de espessura.",
+        "mastodon": "🌸 Vitória-régia\n🔬 Victoria amazonica\n🌳 Amazônia · Pantanal\n\n💡 Um estudo de cientistas britânicos e franceses, publicado em 2022 na Science Advances, mostrou que a rede de nervuras ramificadas e em círculos deixa a folha rígida usando pouco material, cobrindo uma grande área para a fotossíntese. O tecido entre as veias tem só cerca de 1 mm de espessura.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌸 Vitória-régia\n🔬 Victoria amazonica\n🌳 Amazônia · Pantanal\n\n💡 Um estudo de cientistas britânicos e franceses, publicado em 2022 na Science Advances, mostrou que a rede de nervuras ramificadas e em círculos deixa a folha rígida usando pouco material, cobrindo uma grande área para a fotossíntese. O tecido entre as veias tem só cerca de 1 mm de espessura.\n\n📚 Fontes:\nNational Geographic Brasil: https://www.nationalgeographicbrasil.com/ciencia/2022/03/o-que-vitorias-regias-podem-ensinar-a-engenheiros-arquitetos-e-designers\n📷 Sidnei Dantas (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "vitoria-regia-09",
+      "categoria": "cultura",
+      "curto": "A folha gigante inspirou o jardineiro Joseph Paxton a projetar o Palácio de Cristal, em Londres, em 1851.",
+      "longo": "O britânico Joseph Paxton foi o primeiro a fazer a vitória-régia crescer com sucesso fora da Amazônia e se inspirou na estrutura da folha para criar o Palácio de Cristal, de ferro e vidro, construído para a Grande Exposição de 1851.",
+      "fontes": [
+        {
+          "titulo": "National Geographic Brasil",
+          "url": "https://www.nationalgeographicbrasil.com/ciencia/2022/03/o-que-vitorias-regias-podem-ensinar-a-engenheiros-arquitetos-e-designers"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "NatGeo Brasil (2022): Paxton primeiro a cultivar com sucesso fora da Amazônia e inspiração para o Palácio de Cristal da Grande Exposição de 1851."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/570603476/large.jpg",
+          "alt": "Flor de vitória-régia aberta à noite, grande e branca, com muitas pétalas, boiando entre plantinhas aquáticas verdes. Uma pequena perereca marrom está pousada numa das pétalas.\n\nFoto: Martin Klippel (CC BY), via iNaturalist: https://www.inaturalist.org/observations/315843827"
+        },
+        "bluesky": {
+          "principal": "🌸 Vitória-régia\n🔬 Victoria amazonica\n🌳 Amazônia · Pantanal\n\n💡 A folha gigante inspirou o jardineiro Joseph Paxton a projetar o Palácio de Cristal, em Londres, em 1851.",
+          "resposta": "📚 Fonte: National Geographic Brasil\nhttps://www.nationalgeographicbrasil.com/ciencia/2022/03/o-que-vitorias-regias-podem-ensinar-a-engenheiros-arquitetos-e-designers\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/179027\n📷 Martin Klippel (CC BY)"
+        },
+        "x": "🌸 Vitória-régia (Victoria amazonica)\n\n💡 A folha gigante inspirou o jardineiro Joseph Paxton a projetar o Palácio de Cristal, em Londres, em 1851.",
+        "threads": "🌸 Vitória-régia\n🔬 Victoria amazonica\n🌳 Amazônia · Pantanal\n\n💡 O britânico Joseph Paxton foi o primeiro a fazer a vitória-régia crescer com sucesso fora da Amazônia e se inspirou na estrutura da folha para criar o Palácio de Cristal, de ferro e vidro, construído para a Grande Exposição de 1851.",
+        "mastodon": "🌸 Vitória-régia\n🔬 Victoria amazonica\n🌳 Amazônia · Pantanal\n\n💡 O britânico Joseph Paxton foi o primeiro a fazer a vitória-régia crescer com sucesso fora da Amazônia e se inspirou na estrutura da folha para criar o Palácio de Cristal, de ferro e vidro, construído para a Grande Exposição de 1851.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌸 Vitória-régia\n🔬 Victoria amazonica\n🌳 Amazônia · Pantanal\n\n💡 O britânico Joseph Paxton foi o primeiro a fazer a vitória-régia crescer com sucesso fora da Amazônia e se inspirou na estrutura da folha para criar o Palácio de Cristal, de ferro e vidro, construído para a Grande Exposição de 1851.\n\n📚 Fontes:\nNational Geographic Brasil: https://www.nationalgeographicbrasil.com/ciencia/2022/03/o-que-vitorias-regias-podem-ensinar-a-engenheiros-arquitetos-e-designers\n📷 Martin Klippel (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "vitoria-regia-10",
+      "categoria": "reproducao",
+      "curto": "Os besouros saem da flor cobertos de pólen e voam direto para flores novas, brancas e perfumadas.",
+      "longo": "Ao serem soltos na segunda noite, os besouros passam pelos estames e ficam cobertos de pólen. Eles procuram flores de primeira noite, que estão quentes, brancas e cheirosas, e assim levam o pólen de uma planta para outra.",
+      "fontes": [
+        {
+          "titulo": "Acta Amazonica (INPA)",
+          "url": "https://www.scielo.br/j/aa/a/HVTyy5Qybq3wnCmMHSTFtHy/?lang=en"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Prance & Arias 1975: experimento com besouros marcados mostrou que eles voam para flores de primeira noite, fazendo polinização cruzada."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/68253999/large.jpg",
+          "alt": "Folha jovem de vitória-régia boiando em água escura, verde e enrugada por cima, com a borda virada para cima, avermelhada e cheia de espinhos.\n\nFoto: David Bird (CC0), via iNaturalist: https://www.inaturalist.org/observations/42986245"
+        },
+        "bluesky": {
+          "principal": "🌸 Vitória-régia\n🔬 Victoria amazonica\n🌳 Amazônia · Pantanal\n\n💡 Os besouros saem da flor cobertos de pólen e voam direto para flores novas, brancas e perfumadas.",
+          "resposta": "📚 Fonte: Acta Amazonica (INPA)\nhttps://www.scielo.br/j/aa/a/HVTyy5Qybq3wnCmMHSTFtHy/?lang=en\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/179027\n📷 David Bird (CC0)"
+        },
+        "x": "🌸 Vitória-régia (Victoria amazonica)\n\n💡 Os besouros saem da flor cobertos de pólen e voam direto para flores novas, brancas e perfumadas.",
+        "threads": "🌸 Vitória-régia\n🔬 Victoria amazonica\n🌳 Amazônia · Pantanal\n\n💡 Ao serem soltos na segunda noite, os besouros passam pelos estames e ficam cobertos de pólen. Eles procuram flores de primeira noite, que estão quentes, brancas e cheirosas, e assim levam o pólen de uma planta para outra.",
+        "mastodon": "🌸 Vitória-régia\n🔬 Victoria amazonica\n🌳 Amazônia · Pantanal\n\n💡 Ao serem soltos na segunda noite, os besouros passam pelos estames e ficam cobertos de pólen. Eles procuram flores de primeira noite, que estão quentes, brancas e cheirosas, e assim levam o pólen de uma planta para outra.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌸 Vitória-régia\n🔬 Victoria amazonica\n🌳 Amazônia · Pantanal\n\n💡 Ao serem soltos na segunda noite, os besouros passam pelos estames e ficam cobertos de pólen. Eles procuram flores de primeira noite, que estão quentes, brancas e cheirosas, e assim levam o pólen de uma planta para outra.\n\n📚 Fontes:\nActa Amazonica (INPA): https://www.scielo.br/j/aa/a/HVTyy5Qybq3wnCmMHSTFtHy/?lang=en\n📷 David Bird (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "vitoria-regia-11",
+      "categoria": "cultura",
+      "curto": "Já se chamou Victoria regia, em homenagem à rainha Vitória da Inglaterra, em 1837.",
+      "longo": "A planta foi publicada por Poeppig em 1832 como Euryale amazonica. Em 1837, John Lindley criou o gênero Victoria e a chamou de Victoria regia, em homenagem à rainha Vitória. O nome aceito hoje é Victoria amazonica, mas o popular \"vitória-régia\" ficou.",
+      "fontes": [
+        {
+          "titulo": "Museu Goeldi",
+          "url": "https://www.gov.br/museugoeldi/pt-br/arquivos/noticias/ha-mais-de-um-seculo-no-goeldi-a-vitoria-regia-e-uma-bela-joia-vegetal"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Museu Goeldi: Poeppig 1832 (Euryale amazonica); Lindley 1837 (Victoria regia, homenagem à rainha Victoria); depois Victoria amazonica. Prance & Arias 1975 confirmam que o nome correto é V. amazonica."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/134741334/large.jpg",
+          "alt": "Botão de flor cor-de-rosa entre folhas redondas de vitória-régia, algumas com a borda levantada mostrando o lado de baixo, marrom-avermelhado e nervurado, com capim ao fundo.\n\nFoto: NINA WENÓLI (CC0), via iNaturalist: https://www.inaturalist.org/observations/82112471"
+        },
+        "bluesky": {
+          "principal": "🌸 Vitória-régia\n🔬 Victoria amazonica\n🌳 Amazônia · Pantanal\n\n💡 Já se chamou Victoria regia, em homenagem à rainha Vitória da Inglaterra, em 1837.",
+          "resposta": "📚 Fonte: Museu Goeldi\nhttps://www.gov.br/museugoeldi/pt-br/arquivos/noticias/ha-mais-de-um-seculo-no-goeldi-a-vitoria-regia-e-uma-bela-joia-vegetal\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/179027\n📷 NINA WENÓLI (CC0)"
+        },
+        "x": "🌸 Vitória-régia (Victoria amazonica)\n\n💡 Já se chamou Victoria regia, em homenagem à rainha Vitória da Inglaterra, em 1837.",
+        "threads": "🌸 Vitória-régia\n🔬 Victoria amazonica\n🌳 Amazônia · Pantanal\n\n💡 A planta foi publicada por Poeppig em 1832 como Euryale amazonica. Em 1837, John Lindley criou o gênero Victoria e a chamou de Victoria regia, em homenagem à rainha Vitória. O nome aceito hoje é Victoria amazonica, mas o popular \"vitória-régia\" ficou.",
+        "mastodon": "🌸 Vitória-régia\n🔬 Victoria amazonica\n🌳 Amazônia · Pantanal\n\n💡 A planta foi publicada por Poeppig em 1832 como Euryale amazonica. Em 1837, John Lindley criou o gênero Victoria e a chamou de Victoria regia, em homenagem à rainha Vitória. O nome aceito hoje é Victoria amazonica, mas o popular \"vitória-régia\" ficou.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌸 Vitória-régia\n🔬 Victoria amazonica\n🌳 Amazônia · Pantanal\n\n💡 A planta foi publicada por Poeppig em 1832 como Euryale amazonica. Em 1837, John Lindley criou o gênero Victoria e a chamou de Victoria regia, em homenagem à rainha Vitória. O nome aceito hoje é Victoria amazonica, mas o popular \"vitória-régia\" ficou.\n\n📚 Fontes:\nMuseu Goeldi: https://www.gov.br/museugoeldi/pt-br/arquivos/noticias/ha-mais-de-um-seculo-no-goeldi-a-vitoria-regia-e-uma-bela-joia-vegetal\n📷 NINA WENÓLI (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "vitoria-regia-12",
+      "categoria": "curiosidade",
+      "curto": "As sementes, do tamanho de uma ervilha, são comestíveis e estouram no calor como pipoca.",
+      "longo": "As sementes da vitória-régia são pequenas, do tamanho de um grão de ervilha, e ricas em amido e ferro. Quando aquecidas, estouram como pipoca.",
+      "fontes": [
+        {
+          "titulo": "Revista Pesquisa FAPESP",
+          "url": "https://revistapesquisa.fapesp.br/bela-e-espinhosa/"
+        },
+        {
+          "titulo": "Museu Goeldi",
+          "url": "https://www.gov.br/museugoeldi/pt-br/arquivos/noticias/ha-mais-de-um-seculo-no-goeldi-a-vitoria-regia-e-uma-bela-joia-vegetal"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Pesquisa FAPESP ed. 182 (2011): semente do tamanho de ervilha, comestível, estoura como pipoca. Museu Goeldi: sementes ricas em ferro e amido, estouram quando aquecidas."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/110446819/large.jpg",
+          "alt": "Vários patos marrons de pescoço comprido pousados sobre um tapete de folhas de vitória-régia, verdes e avermelhadas, à beira de um alagado com capim.\n\nFoto: Sidnei Dantas (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/68242239"
+        },
+        "bluesky": {
+          "principal": "🌸 Vitória-régia\n🔬 Victoria amazonica\n🌳 Amazônia · Pantanal\n\n💡 As sementes, do tamanho de uma ervilha, são comestíveis e estouram no calor como pipoca.",
+          "resposta": "📚 Fonte: Revista Pesquisa FAPESP\nhttps://revistapesquisa.fapesp.br/bela-e-espinhosa/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/179027\n📷 Sidnei Dantas (CC BY-SA)"
+        },
+        "x": "🌸 Vitória-régia (Victoria amazonica)\n\n💡 As sementes, do tamanho de uma ervilha, são comestíveis e estouram no calor como pipoca.",
+        "threads": "🌸 Vitória-régia\n🔬 Victoria amazonica\n🌳 Amazônia · Pantanal\n\n💡 As sementes da vitória-régia são pequenas, do tamanho de um grão de ervilha, e ricas em amido e ferro. Quando aquecidas, estouram como pipoca.",
+        "mastodon": "🌸 Vitória-régia\n🔬 Victoria amazonica\n🌳 Amazônia · Pantanal\n\n💡 As sementes da vitória-régia são pequenas, do tamanho de um grão de ervilha, e ricas em amido e ferro. Quando aquecidas, estouram como pipoca.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌸 Vitória-régia\n🔬 Victoria amazonica\n🌳 Amazônia · Pantanal\n\n💡 As sementes da vitória-régia são pequenas, do tamanho de um grão de ervilha, e ricas em amido e ferro. Quando aquecidas, estouram como pipoca.\n\n📚 Fontes:\nRevista Pesquisa FAPESP: https://revistapesquisa.fapesp.br/bela-e-espinhosa/\nMuseu Goeldi: https://www.gov.br/museugoeldi/pt-br/arquivos/noticias/ha-mais-de-um-seculo-no-goeldi-a-vitoria-regia-e-uma-bela-joia-vegetal\n📷 Sidnei Dantas (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "vitoria-regia-13",
+      "categoria": "reproducao",
+      "curto": "O fruto amadurece debaixo d'água, e as sementes sobem à superfície e viajam boiando.",
+      "longo": "Depois da segunda noite, a flor afunda até o fundo do lago e o fruto amadurece submerso. Quando ele se desfaz, as sementes, envoltas numa camada gelatinosa, sobem e flutuam por um tempo, espalhando-se com as cheias.",
+      "fontes": [
+        {
+          "titulo": "Acta Amazonica (INPA)",
+          "url": "https://www.scielo.br/j/aa/a/HVTyy5Qybq3wnCmMHSTFtHy/?lang=en"
+        },
+        {
+          "titulo": "Revista Pesquisa FAPESP",
+          "url": "https://revistapesquisa.fapesp.br/bela-e-espinhosa/"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Prance & Arias 1975, seção Dispersal of seeds: flor afunda, fruto se decompõe, sementes com tecido gelatinoso sobem e flutuam. Pesquisa FAPESP 2011: fruto cresce debaixo d'água, dispersão principalmente em julho, no auge da cheia."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/570603476/large.jpg",
+          "alt": "Flor de vitória-régia aberta à noite, grande e branca, com muitas pétalas, boiando entre plantinhas aquáticas verdes. Uma pequena perereca marrom está pousada numa das pétalas.\n\nFoto: Martin Klippel (CC BY), via iNaturalist: https://www.inaturalist.org/observations/315843827"
+        },
+        "bluesky": {
+          "principal": "🌸 Vitória-régia\n🔬 Victoria amazonica\n🌳 Amazônia · Pantanal\n\n💡 O fruto amadurece debaixo d'água, e as sementes sobem à superfície e viajam boiando.",
+          "resposta": "📚 Fonte: Acta Amazonica (INPA)\nhttps://www.scielo.br/j/aa/a/HVTyy5Qybq3wnCmMHSTFtHy/?lang=en\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/179027\n📷 Martin Klippel (CC BY)"
+        },
+        "x": "🌸 Vitória-régia (Victoria amazonica)\n\n💡 O fruto amadurece debaixo d'água, e as sementes sobem à superfície e viajam boiando.",
+        "threads": "🌸 Vitória-régia\n🔬 Victoria amazonica\n🌳 Amazônia · Pantanal\n\n💡 Depois da segunda noite, a flor afunda até o fundo do lago e o fruto amadurece submerso. Quando ele se desfaz, as sementes, envoltas numa camada gelatinosa, sobem e flutuam por um tempo, espalhando-se com as cheias.",
+        "mastodon": "🌸 Vitória-régia\n🔬 Victoria amazonica\n🌳 Amazônia · Pantanal\n\n💡 Depois da segunda noite, a flor afunda até o fundo do lago e o fruto amadurece submerso. Quando ele se desfaz, as sementes, envoltas numa camada gelatinosa, sobem e flutuam por um tempo, espalhando-se com as cheias.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌸 Vitória-régia\n🔬 Victoria amazonica\n🌳 Amazônia · Pantanal\n\n💡 Depois da segunda noite, a flor afunda até o fundo do lago e o fruto amadurece submerso. Quando ele se desfaz, as sementes, envoltas numa camada gelatinosa, sobem e flutuam por um tempo, espalhando-se com as cheias.\n\n📚 Fontes:\nActa Amazonica (INPA): https://www.scielo.br/j/aa/a/HVTyy5Qybq3wnCmMHSTFtHy/?lang=en\nRevista Pesquisa FAPESP: https://revistapesquisa.fapesp.br/bela-e-espinhosa/\n📷 Martin Klippel (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "vitoria-regia-14",
+      "categoria": "curiosidade",
+      "curto": "O perfume da flor lembra uma mistura de caramelo com abacaxi.",
+      "longo": "Na primeira noite, a flor solta um cheiro forte e frutado, descrito pelos pesquisadores do INPA como uma mistura de caramelo (butterscotch) e abacaxi. O cheiro começa quando a flor esquenta e some até o amanhecer.",
+      "fontes": [
+        {
+          "titulo": "Acta Amazonica (INPA)",
+          "url": "https://www.scielo.br/j/aa/a/HVTyy5Qybq3wnCmMHSTFtHy/?lang=en"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Prance & Arias 1975: 'strong fruit odour (reminiscent of a mixture of butter-scotch and pineapple)'; odor começa com o aumento da temperatura e desaparece até o amanhecer."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/68253999/large.jpg",
+          "alt": "Folha jovem de vitória-régia boiando em água escura, verde e enrugada por cima, com a borda virada para cima, avermelhada e cheia de espinhos.\n\nFoto: David Bird (CC0), via iNaturalist: https://www.inaturalist.org/observations/42986245"
+        },
+        "bluesky": {
+          "principal": "🌸 Vitória-régia\n🔬 Victoria amazonica\n🌳 Amazônia · Pantanal\n\n💡 O perfume da flor lembra uma mistura de caramelo com abacaxi.",
+          "resposta": "📚 Fonte: Acta Amazonica (INPA)\nhttps://www.scielo.br/j/aa/a/HVTyy5Qybq3wnCmMHSTFtHy/?lang=en\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/179027\n📷 David Bird (CC0)"
+        },
+        "x": "🌸 Vitória-régia (Victoria amazonica)\n\n💡 O perfume da flor lembra uma mistura de caramelo com abacaxi.",
+        "threads": "🌸 Vitória-régia\n🔬 Victoria amazonica\n🌳 Amazônia · Pantanal\n\n💡 Na primeira noite, a flor solta um cheiro forte e frutado, descrito pelos pesquisadores do INPA como uma mistura de caramelo (butterscotch) e abacaxi. O cheiro começa quando a flor esquenta e some até o amanhecer.",
+        "mastodon": "🌸 Vitória-régia\n🔬 Victoria amazonica\n🌳 Amazônia · Pantanal\n\n💡 Na primeira noite, a flor solta um cheiro forte e frutado, descrito pelos pesquisadores do INPA como uma mistura de caramelo (butterscotch) e abacaxi. O cheiro começa quando a flor esquenta e some até o amanhecer.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌸 Vitória-régia\n🔬 Victoria amazonica\n🌳 Amazônia · Pantanal\n\n💡 Na primeira noite, a flor solta um cheiro forte e frutado, descrito pelos pesquisadores do INPA como uma mistura de caramelo (butterscotch) e abacaxi. O cheiro começa quando a flor esquenta e some até o amanhecer.\n\n📚 Fontes:\nActa Amazonica (INPA): https://www.scielo.br/j/aa/a/HVTyy5Qybq3wnCmMHSTFtHy/?lang=en\n📷 David Bird (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "vitoria-regia-15",
+      "categoria": "habitat",
+      "curto": "Vive em lagos e áreas alagadas da Amazônia e do Pantanal, e floresce até em água com mais de 5 m de fundura.",
+      "longo": "No Brasil, a vitória-régia ocorre na Amazônia e no Pantanal (AC, AM, PA, MT e MS), em lagos e várzeas. Perto de Manaus, pesquisadores a encontraram florindo em até 5,25 m de profundidade, durante a cheia de 1975. Se a água sobe demais, a planta morre.",
+      "fontes": [
+        {
+          "titulo": "Flora e Funga do Brasil",
+          "url": "https://floradobrasil.jbrj.gov.br/FB24053"
+        },
+        {
+          "titulo": "Acta Amazonica (INPA)",
+          "url": "https://www.scielo.br/j/aa/a/HVTyy5Qybq3wnCmMHSTFtHy/?lang=en"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "API da Flora e Funga do Brasil (FB24053): nativa, Amazônia e Pantanal, AC, AM, PA, MT, MS, vegetação aquática. Prance & Arias 1975: profundidade máxima com flores de 5,25 m (julho de 1975); morre quando a água fica funda demais."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/134741334/large.jpg",
+          "alt": "Botão de flor cor-de-rosa entre folhas redondas de vitória-régia, algumas com a borda levantada mostrando o lado de baixo, marrom-avermelhado e nervurado, com capim ao fundo.\n\nFoto: NINA WENÓLI (CC0), via iNaturalist: https://www.inaturalist.org/observations/82112471"
+        },
+        "bluesky": {
+          "principal": "🌸 Vitória-régia\n🔬 Victoria amazonica\n🌳 Amazônia · Pantanal\n\n💡 Vive em lagos e áreas alagadas da Amazônia e do Pantanal, e floresce até em água com mais de 5 m de fundura.",
+          "resposta": "📚 Fonte: Flora e Funga do Brasil\nhttps://floradobrasil.jbrj.gov.br/FB24053\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/179027\n📷 NINA WENÓLI (CC0)"
+        },
+        "x": "🌸 Vitória-régia (Victoria amazonica)\n\n💡 Vive em lagos e áreas alagadas da Amazônia e do Pantanal, e floresce até em água com mais de 5 m de fundura.",
+        "threads": "🌸 Vitória-régia\n🔬 Victoria amazonica\n🌳 Amazônia · Pantanal\n\n💡 No Brasil, a vitória-régia ocorre na Amazônia e no Pantanal (AC, AM, PA, MT e MS), em lagos e várzeas. Perto de Manaus, pesquisadores a encontraram florindo em até 5,25 m de profundidade, durante a cheia de 1975. Se a água sobe demais, a planta morre.",
+        "mastodon": "🌸 Vitória-régia\n🔬 Victoria amazonica\n🌳 Amazônia · Pantanal\n\n💡 No Brasil, a vitória-régia ocorre na Amazônia e no Pantanal (AC, AM, PA, MT e MS), em lagos e várzeas. Perto de Manaus, pesquisadores a encontraram florindo em até 5,25 m de profundidade, durante a cheia de 1975. Se a água sobe demais, a planta morre.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌸 Vitória-régia\n🔬 Victoria amazonica\n🌳 Amazônia · Pantanal\n\n💡 No Brasil, a vitória-régia ocorre na Amazônia e no Pantanal (AC, AM, PA, MT e MS), em lagos e várzeas. Perto de Manaus, pesquisadores a encontraram florindo em até 5,25 m de profundidade, durante a cheia de 1975. Se a água sobe demais, a planta morre.\n\n📚 Fontes:\nFlora e Funga do Brasil: https://floradobrasil.jbrj.gov.br/FB24053\nActa Amazonica (INPA): https://www.scielo.br/j/aa/a/HVTyy5Qybq3wnCmMHSTFtHy/?lang=en\n📷 NINA WENÓLI (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "vitoria-regia-16",
+      "categoria": "comportamento",
+      "curto": "Todos os botões prontos de um lago abrem quase ao mesmo tempo, no fim da tarde, guiados pela luz.",
+      "longo": "Na Amazônia, as flores da vitória-régia abrem no primeiro dia entre 17h30 e 18h30, quando a luz diminui. Por isso, numa área com muitas plantas, todas as flores prontas se abrem juntas, um espetáculo segundo os pesquisadores.",
+      "fontes": [
+        {
+          "titulo": "Acta Amazonica (INPA)",
+          "url": "https://www.scielo.br/j/aa/a/HVTyy5Qybq3wnCmMHSTFtHy/?lang=en"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Prance & Arias 1975: abertura entre 17:30 e 18:30, dependente da intensidade luminosa (Gessner); botões abrem ao mesmo tempo, 'spectacular to watch'."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/110446819/large.jpg",
+          "alt": "Vários patos marrons de pescoço comprido pousados sobre um tapete de folhas de vitória-régia, verdes e avermelhadas, à beira de um alagado com capim.\n\nFoto: Sidnei Dantas (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/68242239"
+        },
+        "bluesky": {
+          "principal": "🌸 Vitória-régia\n🔬 Victoria amazonica\n🌳 Amazônia · Pantanal\n\n💡 Todos os botões prontos de um lago abrem quase ao mesmo tempo, no fim da tarde, guiados pela luz.",
+          "resposta": "📚 Fonte: Acta Amazonica (INPA)\nhttps://www.scielo.br/j/aa/a/HVTyy5Qybq3wnCmMHSTFtHy/?lang=en\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/179027\n📷 Sidnei Dantas (CC BY-SA)"
+        },
+        "x": "🌸 Vitória-régia (Victoria amazonica)\n\n💡 Todos os botões prontos de um lago abrem quase ao mesmo tempo, no fim da tarde, guiados pela luz.",
+        "threads": "🌸 Vitória-régia\n🔬 Victoria amazonica\n🌳 Amazônia · Pantanal\n\n💡 Na Amazônia, as flores da vitória-régia abrem no primeiro dia entre 17h30 e 18h30, quando a luz diminui. Por isso, numa área com muitas plantas, todas as flores prontas se abrem juntas, um espetáculo segundo os pesquisadores.",
+        "mastodon": "🌸 Vitória-régia\n🔬 Victoria amazonica\n🌳 Amazônia · Pantanal\n\n💡 Na Amazônia, as flores da vitória-régia abrem no primeiro dia entre 17h30 e 18h30, quando a luz diminui. Por isso, numa área com muitas plantas, todas as flores prontas se abrem juntas, um espetáculo segundo os pesquisadores.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌸 Vitória-régia\n🔬 Victoria amazonica\n🌳 Amazônia · Pantanal\n\n💡 Na Amazônia, as flores da vitória-régia abrem no primeiro dia entre 17h30 e 18h30, quando a luz diminui. Por isso, numa área com muitas plantas, todas as flores prontas se abrem juntas, um espetáculo segundo os pesquisadores.\n\n📚 Fontes:\nActa Amazonica (INPA): https://www.scielo.br/j/aa/a/HVTyy5Qybq3wnCmMHSTFtHy/?lang=en\n📷 Sidnei Dantas (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "vitoria-regia-17",
+      "categoria": "papel-ecologico",
+      "curto": "A jaçanã anda sobre as folhas da vitória-régia e às vezes faz ninho nelas.",
+      "longo": "A jaçanã (Jacana jacana), chamada de piaçoca em Manaus, é comum nos lagos com vitória-régia e caminha de folha em folha. Pesquisadores encontraram ninhos com 3 a 4 ovos sobre as folhas e viram a ave comendo os besouros que polinizam a flor.",
+      "fontes": [
+        {
+          "titulo": "Acta Amazonica (INPA)",
+          "url": "https://www.scielo.br/j/aa/a/HVTyy5Qybq3wnCmMHSTFtHy/?lang=en"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Prance & Arias 1975: Wattled Jaçana (Jacana jacana), localmente piaçoca; ninhos com 3-4 ovos sobre as folhas; ave comendo besouros."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/570603476/large.jpg",
+          "alt": "Flor de vitória-régia aberta à noite, grande e branca, com muitas pétalas, boiando entre plantinhas aquáticas verdes. Uma pequena perereca marrom está pousada numa das pétalas.\n\nFoto: Martin Klippel (CC BY), via iNaturalist: https://www.inaturalist.org/observations/315843827"
+        },
+        "bluesky": {
+          "principal": "🌸 Vitória-régia\n🔬 Victoria amazonica\n🌳 Amazônia · Pantanal\n\n💡 A jaçanã anda sobre as folhas da vitória-régia e às vezes faz ninho nelas.",
+          "resposta": "📚 Fonte: Acta Amazonica (INPA)\nhttps://www.scielo.br/j/aa/a/HVTyy5Qybq3wnCmMHSTFtHy/?lang=en\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/179027\n📷 Martin Klippel (CC BY)"
+        },
+        "x": "🌸 Vitória-régia (Victoria amazonica)\n\n💡 A jaçanã anda sobre as folhas da vitória-régia e às vezes faz ninho nelas.",
+        "threads": "🌸 Vitória-régia\n🔬 Victoria amazonica\n🌳 Amazônia · Pantanal\n\n💡 A jaçanã (Jacana jacana), chamada de piaçoca em Manaus, é comum nos lagos com vitória-régia e caminha de folha em folha. Pesquisadores encontraram ninhos com 3 a 4 ovos sobre as folhas e viram a ave comendo os besouros que polinizam a flor.",
+        "mastodon": "🌸 Vitória-régia\n🔬 Victoria amazonica\n🌳 Amazônia · Pantanal\n\n💡 A jaçanã (Jacana jacana), chamada de piaçoca em Manaus, é comum nos lagos com vitória-régia e caminha de folha em folha. Pesquisadores encontraram ninhos com 3 a 4 ovos sobre as folhas e viram a ave comendo os besouros que polinizam a flor.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌸 Vitória-régia\n🔬 Victoria amazonica\n🌳 Amazônia · Pantanal\n\n💡 A jaçanã (Jacana jacana), chamada de piaçoca em Manaus, é comum nos lagos com vitória-régia e caminha de folha em folha. Pesquisadores encontraram ninhos com 3 a 4 ovos sobre as folhas e viram a ave comendo os besouros que polinizam a flor.\n\n📚 Fontes:\nActa Amazonica (INPA): https://www.scielo.br/j/aa/a/HVTyy5Qybq3wnCmMHSTFtHy/?lang=en\n📷 Martin Klippel (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "vitoria-regia-18",
+      "categoria": "conservacao",
+      "curto": "O Museu Goeldi, em Belém, cultiva vitórias-régias desde 1896, e a primeira flor saiu em 1900.",
+      "longo": "A primeira tentativa de cultivo no Museu Paraense Emílio Goeldi foi em 1896, e a primeira flor apareceu em 1900. Em mais de 120 anos, as técnicas foram aperfeiçoadas, e hoje cerca de 10 plantas vivem numa lagoa artificial de 600 m³.",
+      "fontes": [
+        {
+          "titulo": "Museu Goeldi",
+          "url": "https://www.gov.br/museugoeldi/pt-br/arquivos/noticias/ha-mais-de-um-seculo-no-goeldi-a-vitoria-regia-e-uma-bela-joia-vegetal"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Museu Goeldi: tentativa de 1896, primeira flor em 1900, 120 anos de técnicas, ~10 espécimes em lagoa de 600 m³."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/68253999/large.jpg",
+          "alt": "Folha jovem de vitória-régia boiando em água escura, verde e enrugada por cima, com a borda virada para cima, avermelhada e cheia de espinhos.\n\nFoto: David Bird (CC0), via iNaturalist: https://www.inaturalist.org/observations/42986245"
+        },
+        "bluesky": {
+          "principal": "🌸 Vitória-régia\n🔬 Victoria amazonica\n🌳 Amazônia · Pantanal\n\n💡 O Museu Goeldi, em Belém, cultiva vitórias-régias desde 1896, e a primeira flor saiu em 1900.",
+          "resposta": "📚 Fonte: Museu Goeldi\nhttps://www.gov.br/museugoeldi/pt-br/arquivos/noticias/ha-mais-de-um-seculo-no-goeldi-a-vitoria-regia-e-uma-bela-joia-vegetal\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/179027\n📷 David Bird (CC0)"
+        },
+        "x": "🌸 Vitória-régia (Victoria amazonica)\n\n💡 O Museu Goeldi, em Belém, cultiva vitórias-régias desde 1896, e a primeira flor saiu em 1900.",
+        "threads": "🌸 Vitória-régia\n🔬 Victoria amazonica\n🌳 Amazônia · Pantanal\n\n💡 A primeira tentativa de cultivo no Museu Paraense Emílio Goeldi foi em 1896, e a primeira flor apareceu em 1900. Em mais de 120 anos, as técnicas foram aperfeiçoadas, e hoje cerca de 10 plantas vivem numa lagoa artificial de 600 m³.",
+        "mastodon": "🌸 Vitória-régia\n🔬 Victoria amazonica\n🌳 Amazônia · Pantanal\n\n💡 A primeira tentativa de cultivo no Museu Paraense Emílio Goeldi foi em 1896, e a primeira flor apareceu em 1900. Em mais de 120 anos, as técnicas foram aperfeiçoadas, e hoje cerca de 10 plantas vivem numa lagoa artificial de 600 m³.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌸 Vitória-régia\n🔬 Victoria amazonica\n🌳 Amazônia · Pantanal\n\n💡 A primeira tentativa de cultivo no Museu Paraense Emílio Goeldi foi em 1896, e a primeira flor apareceu em 1900. Em mais de 120 anos, as técnicas foram aperfeiçoadas, e hoje cerca de 10 plantas vivem numa lagoa artificial de 600 m³.\n\n📚 Fontes:\nMuseu Goeldi: https://www.gov.br/museugoeldi/pt-br/arquivos/noticias/ha-mais-de-um-seculo-no-goeldi-a-vitoria-regia-e-uma-bela-joia-vegetal\n📷 David Bird (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "vitoria-regia-19",
+      "categoria": "ciencia",
+      "curto": "Não é uma planta de um ano só: onde o nível da água é estável, uma vitória-régia vive vários anos.",
+      "longo": "Muitas vitórias-régias morrem em menos de um ano porque o nível dos rios muda. Mas onde a água é estável a mesma planta dura vários anos: em 1975, uma delas cultivada no Museu Goeldi já tinha 7 anos.",
+      "fontes": [
+        {
+          "titulo": "Acta Amazonica (INPA)",
+          "url": "https://www.scielo.br/j/aa/a/HVTyy5Qybq3wnCmMHSTFtHy/?lang=en"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Prance & Arias 1975: não é estritamente anual; planta do Museu Goeldi com 7 anos (P. B. Cavalcante, com. pess.)."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/134741334/large.jpg",
+          "alt": "Botão de flor cor-de-rosa entre folhas redondas de vitória-régia, algumas com a borda levantada mostrando o lado de baixo, marrom-avermelhado e nervurado, com capim ao fundo.\n\nFoto: NINA WENÓLI (CC0), via iNaturalist: https://www.inaturalist.org/observations/82112471"
+        },
+        "bluesky": {
+          "principal": "🌸 Vitória-régia\n🔬 Victoria amazonica\n🌳 Amazônia · Pantanal\n\n💡 Não é uma planta de um ano só: onde o nível da água é estável, uma vitória-régia vive vários anos.",
+          "resposta": "📚 Fonte: Acta Amazonica (INPA)\nhttps://www.scielo.br/j/aa/a/HVTyy5Qybq3wnCmMHSTFtHy/?lang=en\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/179027\n📷 NINA WENÓLI (CC0)"
+        },
+        "x": "🌸 Vitória-régia (Victoria amazonica)\n\n💡 Não é uma planta de um ano só: onde o nível da água é estável, uma vitória-régia vive vários anos.",
+        "threads": "🌸 Vitória-régia\n🔬 Victoria amazonica\n🌳 Amazônia · Pantanal\n\n💡 Muitas vitórias-régias morrem em menos de um ano porque o nível dos rios muda. Mas onde a água é estável a mesma planta dura vários anos: em 1975, uma delas cultivada no Museu Goeldi já tinha 7 anos.",
+        "mastodon": "🌸 Vitória-régia\n🔬 Victoria amazonica\n🌳 Amazônia · Pantanal\n\n💡 Muitas vitórias-régias morrem em menos de um ano porque o nível dos rios muda. Mas onde a água é estável a mesma planta dura vários anos: em 1975, uma delas cultivada no Museu Goeldi já tinha 7 anos.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌸 Vitória-régia\n🔬 Victoria amazonica\n🌳 Amazônia · Pantanal\n\n💡 Muitas vitórias-régias morrem em menos de um ano porque o nível dos rios muda. Mas onde a água é estável a mesma planta dura vários anos: em 1975, uma delas cultivada no Museu Goeldi já tinha 7 anos.\n\n📚 Fontes:\nActa Amazonica (INPA): https://www.scielo.br/j/aa/a/HVTyy5Qybq3wnCmMHSTFtHy/?lang=en\n📷 NINA WENÓLI (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "vitoria-regia-20",
+      "categoria": "reproducao",
+      "curto": "Um único fruto pode ter centenas de sementes: pesquisadores contaram mais de 700 em um deles.",
+      "longo": "Em frutos coletados perto de Manaus, o número de sementes variou muito, de menos de 100 a 711 por fruto. Os testes mostraram também que a flor consegue se autopolinizar, embora a polinização pelos besouros seja a regra.",
+      "fontes": [
+        {
+          "titulo": "Acta Amazonica (INPA)",
+          "url": "https://www.scielo.br/j/aa/a/HVTyy5Qybq3wnCmMHSTFtHy/?lang=en"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Prance & Arias 1975, tabela de sementes por cápsula (88 a 711) e seção Seed-set: flores ensacadas produziram sementes, autopolinização possível."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/110446819/large.jpg",
+          "alt": "Vários patos marrons de pescoço comprido pousados sobre um tapete de folhas de vitória-régia, verdes e avermelhadas, à beira de um alagado com capim.\n\nFoto: Sidnei Dantas (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/68242239"
+        },
+        "bluesky": {
+          "principal": "🌸 Vitória-régia\n🔬 Victoria amazonica\n🌳 Amazônia · Pantanal\n\n💡 Um único fruto pode ter centenas de sementes: pesquisadores contaram mais de 700 em um deles.",
+          "resposta": "📚 Fonte: Acta Amazonica (INPA)\nhttps://www.scielo.br/j/aa/a/HVTyy5Qybq3wnCmMHSTFtHy/?lang=en\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/179027\n📷 Sidnei Dantas (CC BY-SA)"
+        },
+        "x": "🌸 Vitória-régia (Victoria amazonica)\n\n💡 Um único fruto pode ter centenas de sementes: pesquisadores contaram mais de 700 em um deles.",
+        "threads": "🌸 Vitória-régia\n🔬 Victoria amazonica\n🌳 Amazônia · Pantanal\n\n💡 Em frutos coletados perto de Manaus, o número de sementes variou muito, de menos de 100 a 711 por fruto. Os testes mostraram também que a flor consegue se autopolinizar, embora a polinização pelos besouros seja a regra.",
+        "mastodon": "🌸 Vitória-régia\n🔬 Victoria amazonica\n🌳 Amazônia · Pantanal\n\n💡 Em frutos coletados perto de Manaus, o número de sementes variou muito, de menos de 100 a 711 por fruto. Os testes mostraram também que a flor consegue se autopolinizar, embora a polinização pelos besouros seja a regra.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌸 Vitória-régia\n🔬 Victoria amazonica\n🌳 Amazônia · Pantanal\n\n💡 Em frutos coletados perto de Manaus, o número de sementes variou muito, de menos de 100 a 711 por fruto. Os testes mostraram também que a flor consegue se autopolinizar, embora a polinização pelos besouros seja a regra.\n\n📚 Fontes:\nActa Amazonica (INPA): https://www.scielo.br/j/aa/a/HVTyy5Qybq3wnCmMHSTFtHy/?lang=en\n📷 Sidnei Dantas (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "vitoria-regia-21",
+      "categoria": "cultura",
+      "curto": "Na Amazônia, o suco da folha já foi usado para tingir cabelo de preto e para curtir couro.",
+      "longo": "Além das sementes comestíveis, a vitória-régia tem usos tradicionais: o suco da folha serve para tingir cabelos de preto e para o curtimento de couros e peles finas.",
+      "fontes": [
+        {
+          "titulo": "Revista Pesquisa FAPESP",
+          "url": "https://revistapesquisa.fapesp.br/bela-e-espinhosa/"
+        },
+        {
+          "titulo": "Museu Goeldi",
+          "url": "https://www.gov.br/museugoeldi/pt-br/arquivos/noticias/ha-mais-de-um-seculo-no-goeldi-a-vitoria-regia-e-uma-bela-joia-vegetal"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Pesquisa FAPESP 2011: suco da folha para tingir cabelo de preto e curtir couros. Museu Goeldi: uso no curtimento de peles finas e couros."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/570603476/large.jpg",
+          "alt": "Flor de vitória-régia aberta à noite, grande e branca, com muitas pétalas, boiando entre plantinhas aquáticas verdes. Uma pequena perereca marrom está pousada numa das pétalas.\n\nFoto: Martin Klippel (CC BY), via iNaturalist: https://www.inaturalist.org/observations/315843827"
+        },
+        "bluesky": {
+          "principal": "🌸 Vitória-régia\n🔬 Victoria amazonica\n🌳 Amazônia · Pantanal\n\n💡 Na Amazônia, o suco da folha já foi usado para tingir cabelo de preto e para curtir couro.",
+          "resposta": "📚 Fonte: Revista Pesquisa FAPESP\nhttps://revistapesquisa.fapesp.br/bela-e-espinhosa/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/179027\n📷 Martin Klippel (CC BY)"
+        },
+        "x": "🌸 Vitória-régia (Victoria amazonica)\n\n💡 Na Amazônia, o suco da folha já foi usado para tingir cabelo de preto e para curtir couro.",
+        "threads": "🌸 Vitória-régia\n🔬 Victoria amazonica\n🌳 Amazônia · Pantanal\n\n💡 Além das sementes comestíveis, a vitória-régia tem usos tradicionais: o suco da folha serve para tingir cabelos de preto e para o curtimento de couros e peles finas.",
+        "mastodon": "🌸 Vitória-régia\n🔬 Victoria amazonica\n🌳 Amazônia · Pantanal\n\n💡 Além das sementes comestíveis, a vitória-régia tem usos tradicionais: o suco da folha serve para tingir cabelos de preto e para o curtimento de couros e peles finas.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌸 Vitória-régia\n🔬 Victoria amazonica\n🌳 Amazônia · Pantanal\n\n💡 Além das sementes comestíveis, a vitória-régia tem usos tradicionais: o suco da folha serve para tingir cabelos de preto e para o curtimento de couros e peles finas.\n\n📚 Fontes:\nRevista Pesquisa FAPESP: https://revistapesquisa.fapesp.br/bela-e-espinhosa/\nMuseu Goeldi: https://www.gov.br/museugoeldi/pt-br/arquivos/noticias/ha-mais-de-um-seculo-no-goeldi-a-vitoria-regia-e-uma-bela-joia-vegetal\n📷 Martin Klippel (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    }
+  ],
+  "atualizado_em": "2026-11-27"
+}

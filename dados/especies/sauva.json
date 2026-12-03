@@ -1,0 +1,592 @@
+{
+  "id": "sauva",
+  "nome": "saúva",
+  "artigo": "a",
+  "cientifico": "Atta sexdens",
+  "grupo": "inseto",
+  "emoji": "🐜",
+  "tipo": "conhecida",
+  "outros_nomes": [
+    "saúva-limão",
+    "formiga-cortadeira",
+    "içá ou tanajura (a rainha com asas)"
+  ],
+  "biomas": [
+    "Amazônia",
+    "Cerrado",
+    "Mata Atlântica"
+  ],
+  "endemica_brasil": false,
+  "status_brasil": {
+    "sigla": "NE",
+    "fonte": {
+      "titulo": "Portaria MMA 1.704/2026",
+      "url": "https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/saiba-mais/documentos-e-downloads/10-portaria-mma-no-1-704-de-16-de-junho-de-2026.pdf"
+    },
+    "nota": "Não consta da lista nacional de ameaçadas (Portaria MMA 1.704/2026 (lista nacional da fauna ameaçada vigente, que substituiu os anexos da 444/2014 alterados pela 148/2022)) nem da lista NT/DD 2026 do ICMBio. Ficha do SALVE inacessível (Cloudflare), sem avaliação LC confirmada, por isso NE. Saúva é o gênero Atta; escolhida Atta sexdens, a saúva-limão. A parente Atta robusta está na lista de ameaçadas."
+  },
+  "fotos": [
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/615899455/large.jpg",
+      "autor": "Jean Martins",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/338650443",
+      "largura": 2048,
+      "altura": 1366,
+      "descricao": "Uma saúva de corpo marrom-avermelhado e pernas longas carrega um pedaço de folha verde, preso nas mandíbulas e erguido acima da cabeça, sobre uma pedra clara."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/53695277/large.jpeg",
+      "autor": "Diogo Luiz",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/34142487",
+      "largura": 1986,
+      "altura": 2004,
+      "descricao": "Vista de cima de uma saúva marrom-avermelhada, com o corpo coberto de pelinhos e espinhos, descendo por uma folha seca e úmida na serapilheira."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/218700239/large.jpg",
+      "autor": "Enéas V. Gouvêa Junior",
+      "licenca": "cc-by-sa",
+      "link": "https://www.inaturalist.org/observations/128739271",
+      "largura": 1711,
+      "altura": 2048,
+      "descricao": "Várias saúvas avermelhadas andam sobre terra seca; algumas arrastam pedaços de folha verde."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/544671953/large.jpg",
+      "autor": "Cajá-manga",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/302232333",
+      "largura": 2047,
+      "altura": 1633,
+      "descricao": "Uma saúva grande, de cabeça larga e marrom-avermelhada, caminha entre folhas verdes de capim e palha seca no chão."
+    }
+  ],
+  "fatos": [
+    {
+      "id": "sauva-01",
+      "categoria": "alimentacao",
+      "curto": "A saúva não come as folhas que carrega: ela as usa para cultivar um fungo, que é o seu alimento.",
+      "longo": "Os pedaços de folha vão para dentro do ninho e servem de adubo para o fungo Leucoagaricus gongylophorus. O fungo digere as folhas e vira a comida da colônia: é o principal alimento da rainha e o único das larvas.",
+      "fontes": [
+        {
+          "titulo": "Revista Pesquisa FAPESP",
+          "url": "https://revistapesquisa.fapesp.br/a-inversao-do-jogo-plantas-contra-sauvas/"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Cultivo do fungo, que as folhas não são comidas e dieta da rainha e larvas conferidos na Pesquisa FAPESP."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/615899455/large.jpg",
+          "alt": "Uma saúva de corpo marrom-avermelhado e pernas longas carrega um pedaço de folha verde, preso nas mandíbulas e erguido acima da cabeça, sobre uma pedra clara.\n\nFoto: Jean Martins (CC BY), via iNaturalist: https://www.inaturalist.org/observations/338650443"
+        },
+        "bluesky": {
+          "principal": "🐜 Saúva\n🔬 Atta sexdens\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 A saúva não come as folhas que carrega: ela as usa para cultivar um fungo, que é o seu alimento.",
+          "resposta": "📚 Fonte: Revista Pesquisa FAPESP\nhttps://revistapesquisa.fapesp.br/a-inversao-do-jogo-plantas-contra-sauvas/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/464621\n📷 Jean Martins (CC BY)"
+        },
+        "x": "🐜 Saúva (Atta sexdens)\n\n💡 A saúva não come as folhas que carrega: ela as usa para cultivar um fungo, que é o seu alimento.",
+        "threads": "🐜 Saúva\n🔬 Atta sexdens\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 Os pedaços de folha vão para dentro do ninho e servem de adubo para o fungo Leucoagaricus gongylophorus. O fungo digere as folhas e vira a comida da colônia: é o principal alimento da rainha e o único das larvas.",
+        "mastodon": "🐜 Saúva\n🔬 Atta sexdens\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 Os pedaços de folha vão para dentro do ninho e servem de adubo para o fungo Leucoagaricus gongylophorus. O fungo digere as folhas e vira a comida da colônia: é o principal alimento da rainha e o único das larvas.\n\n#BiodiversidadeBrasileira #Insetos #Amazônia",
+        "instagram": "🐜 Saúva\n🔬 Atta sexdens\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 Os pedaços de folha vão para dentro do ninho e servem de adubo para o fungo Leucoagaricus gongylophorus. O fungo digere as folhas e vira a comida da colônia: é o principal alimento da rainha e o único das larvas.\n\n📚 Fontes:\nRevista Pesquisa FAPESP: https://revistapesquisa.fapesp.br/a-inversao-do-jogo-plantas-contra-sauvas/\n📷 Jean Martins (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Insetos #Amazônia"
+      }
+    },
+    {
+      "id": "sauva-02",
+      "categoria": "ciencia",
+      "curto": "As formigas inventaram a agricultura uns 66 milhões de anos antes dos humanos, logo depois do asteroide dos dinossauros.",
+      "longo": "Um estudo publicado na Science em 2024 indica que o cultivo de fungos pelas formigas começou há cerca de 66 milhões de anos, quando o impacto do asteroide escureceu o planeta e favoreceu fungos que vivem de matéria morta. Os humanos domesticaram plantas há só uns 12 mil anos.",
+      "fontes": [
+        {
+          "titulo": "Agência FAPESP",
+          "url": "https://agencia.fapesp.br/meteoro-que-extinguiu-os-dinossauros-levou-a-invencao-da-agricultura-das-formigas/52937"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "66 milhões de anos, Science 2024 e 12 mil anos conferidos na Agência FAPESP."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/53695277/large.jpeg",
+          "alt": "Vista de cima de uma saúva marrom-avermelhada, com o corpo coberto de pelinhos e espinhos, descendo por uma folha seca e úmida na serapilheira.\n\nFoto: Diogo Luiz (CC BY), via iNaturalist: https://www.inaturalist.org/observations/34142487"
+        },
+        "bluesky": {
+          "principal": "🐜 Saúva\n🔬 Atta sexdens\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 As formigas inventaram a agricultura uns 66 milhões de anos antes dos humanos, logo depois do asteroide dos dinossauros.",
+          "resposta": "📚 Fonte: Agência FAPESP\nhttps://agencia.fapesp.br/meteoro-que-extinguiu-os-dinossauros-levou-a-invencao-da-agricultura-das-formigas/52937\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/464621\n📷 Diogo Luiz (CC BY)"
+        },
+        "x": "🐜 Saúva (Atta sexdens)\n\n💡 As formigas inventaram a agricultura uns 66 milhões de anos antes dos humanos, logo depois do asteroide dos dinossauros.",
+        "threads": "🐜 Saúva\n🔬 Atta sexdens\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 Um estudo publicado na Science em 2024 indica que o cultivo de fungos pelas formigas começou há cerca de 66 milhões de anos, quando o impacto do asteroide escureceu o planeta e favoreceu fungos que vivem de matéria morta. Os humanos domesticaram plantas há só uns 12 mil anos.",
+        "mastodon": "🐜 Saúva\n🔬 Atta sexdens\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 Um estudo publicado na Science em 2024 indica que o cultivo de fungos pelas formigas começou há cerca de 66 milhões de anos, quando o impacto do asteroide escureceu o planeta e favoreceu fungos que vivem de matéria morta. Os humanos domesticaram plantas há só uns 12 mil anos.\n\n#BiodiversidadeBrasileira #Insetos #Amazônia",
+        "instagram": "🐜 Saúva\n🔬 Atta sexdens\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 Um estudo publicado na Science em 2024 indica que o cultivo de fungos pelas formigas começou há cerca de 66 milhões de anos, quando o impacto do asteroide escureceu o planeta e favoreceu fungos que vivem de matéria morta. Os humanos domesticaram plantas há só uns 12 mil anos.\n\n📚 Fontes:\nAgência FAPESP: https://agencia.fapesp.br/meteoro-que-extinguiu-os-dinossauros-levou-a-invencao-da-agricultura-das-formigas/52937\n📷 Diogo Luiz (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Insetos #Amazônia"
+      }
+    },
+    {
+      "id": "sauva-03",
+      "categoria": "recorde",
+      "curto": "Um sauveiro adulto, com uns três anos, pode abrigar até 5 milhões de formigas e ocupar 100 m².",
+      "longo": "Um ninho maduro de saúva-limão, com cerca de três anos, pode reunir até 5 milhões de formigas e cobrir 100 metros quadrados. Suas câmaras e túneis podem passar de 10 metros de profundidade.",
+      "fontes": [
+        {
+          "titulo": "Revista Pesquisa FAPESP",
+          "url": "https://revistapesquisa.fapesp.br/a-inversao-do-jogo-plantas-contra-sauvas/"
+        },
+        {
+          "titulo": "Agência FAPESP",
+          "url": "https://agencia.fapesp.br/estudo-desvenda-mecanismo-evolutivo-que-pode-levar-ao-controle-de-formigas/22442"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "5 milhões e 100 m² na Pesquisa FAPESP; mais de 10 m de profundidade na Agência FAPESP (dado para saúvas)."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/218700239/large.jpg",
+          "alt": "Várias saúvas avermelhadas andam sobre terra seca; algumas arrastam pedaços de folha verde.\n\nFoto: Enéas V. Gouvêa Junior (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/128739271"
+        },
+        "bluesky": {
+          "principal": "🐜 Saúva\n🔬 Atta sexdens\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 Um sauveiro adulto, com uns três anos, pode abrigar até 5 milhões de formigas e ocupar 100 m².",
+          "resposta": "📚 Fonte: Revista Pesquisa FAPESP\nhttps://revistapesquisa.fapesp.br/a-inversao-do-jogo-plantas-contra-sauvas/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/464621\n📷 Enéas V. Gouvêa Junior (CC BY-SA)"
+        },
+        "x": "🐜 Saúva (Atta sexdens)\n\n💡 Um sauveiro adulto, com uns três anos, pode abrigar até 5 milhões de formigas e ocupar 100 m².",
+        "threads": "🐜 Saúva\n🔬 Atta sexdens\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 Um ninho maduro de saúva-limão, com cerca de três anos, pode reunir até 5 milhões de formigas e cobrir 100 metros quadrados. Suas câmaras e túneis podem passar de 10 metros de profundidade.",
+        "mastodon": "🐜 Saúva\n🔬 Atta sexdens\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 Um ninho maduro de saúva-limão, com cerca de três anos, pode reunir até 5 milhões de formigas e cobrir 100 metros quadrados. Suas câmaras e túneis podem passar de 10 metros de profundidade.\n\n#BiodiversidadeBrasileira #Insetos #Amazônia",
+        "instagram": "🐜 Saúva\n🔬 Atta sexdens\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 Um ninho maduro de saúva-limão, com cerca de três anos, pode reunir até 5 milhões de formigas e cobrir 100 metros quadrados. Suas câmaras e túneis podem passar de 10 metros de profundidade.\n\n📚 Fontes:\nRevista Pesquisa FAPESP: https://revistapesquisa.fapesp.br/a-inversao-do-jogo-plantas-contra-sauvas/\nAgência FAPESP: https://agencia.fapesp.br/estudo-desvenda-mecanismo-evolutivo-que-pode-levar-ao-controle-de-formigas/22442\n📷 Enéas V. Gouvêa Junior (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Insetos #Amazônia"
+      }
+    },
+    {
+      "id": "sauva-04",
+      "categoria": "comportamento",
+      "curto": "Quando a pressão do ar cai, sinal de chuva, as saúvas aceleram e trazem até o dobro de folhas para o ninho.",
+      "longo": "Num experimento da Esalq-USP, com a pressão em queda, as batedoras saíram do ninho 2,8 vezes mais rápido que com pressão estável, e as cortadeiras levaram de 1,5 a 2 vezes mais folhas. É um jeito de garantir comida para o fungo antes do temporal.",
+      "fontes": [
+        {
+          "titulo": "Agência FAPESP",
+          "url": "https://agencia.fapesp.br/sauvas-aceleram-corte-e-transporte-de-folhas-diante-de-ameaca-de-chuva-e-vendaval/32108"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "2,8 vezes e 1,5 a 2 vezes mais folhas conferidos na Agência FAPESP (estudo na revista Ethology)."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/544671953/large.jpg",
+          "alt": "Uma saúva grande, de cabeça larga e marrom-avermelhada, caminha entre folhas verdes de capim e palha seca no chão.\n\nFoto: Cajá-manga (CC BY), via iNaturalist: https://www.inaturalist.org/observations/302232333"
+        },
+        "bluesky": {
+          "principal": "🐜 Saúva\n🔬 Atta sexdens\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 Quando a pressão do ar cai, sinal de chuva, as saúvas aceleram e trazem até o dobro de folhas para o ninho.",
+          "resposta": "📚 Fonte: Agência FAPESP\nhttps://agencia.fapesp.br/sauvas-aceleram-corte-e-transporte-de-folhas-diante-de-ameaca-de-chuva-e-vendaval/32108\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/464621\n📷 Cajá-manga (CC BY)"
+        },
+        "x": "🐜 Saúva (Atta sexdens)\n\n💡 Quando a pressão do ar cai, sinal de chuva, as saúvas aceleram e trazem até o dobro de folhas para o ninho.",
+        "threads": "🐜 Saúva\n🔬 Atta sexdens\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 Num experimento da Esalq-USP, com a pressão em queda, as batedoras saíram do ninho 2,8 vezes mais rápido que com pressão estável, e as cortadeiras levaram de 1,5 a 2 vezes mais folhas. É um jeito de garantir comida para o fungo antes do temporal.",
+        "mastodon": "🐜 Saúva\n🔬 Atta sexdens\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 Num experimento da Esalq-USP, com a pressão em queda, as batedoras saíram do ninho 2,8 vezes mais rápido que com pressão estável, e as cortadeiras levaram de 1,5 a 2 vezes mais folhas. É um jeito de garantir comida para o fungo antes do temporal.\n\n#BiodiversidadeBrasileira #Insetos #Amazônia",
+        "instagram": "🐜 Saúva\n🔬 Atta sexdens\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 Num experimento da Esalq-USP, com a pressão em queda, as batedoras saíram do ninho 2,8 vezes mais rápido que com pressão estável, e as cortadeiras levaram de 1,5 a 2 vezes mais folhas. É um jeito de garantir comida para o fungo antes do temporal.\n\n📚 Fontes:\nAgência FAPESP: https://agencia.fapesp.br/sauvas-aceleram-corte-e-transporte-de-folhas-diante-de-ameaca-de-chuva-e-vendaval/32108\n📷 Cajá-manga (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Insetos #Amazônia"
+      }
+    },
+    {
+      "id": "sauva-05",
+      "categoria": "papel-ecologico",
+      "curto": "Saúvas levam adubo para o fundo da terra: os restos do fungo vão para \"panelas de lixo\" a metros de profundidade.",
+      "longo": "Ao carregar folhas para o ninho, as saúvas levam matéria orgânica e sais minerais para alguns metros abaixo do solo. Os restos do fungo e as formigas mortas vão para câmaras de lixo, onde se decompõem e formam bolsões de nutrientes.",
+      "fontes": [
+        {
+          "titulo": "Boletim de Zoologia (USP)",
+          "url": "https://revistas.usp.br/bolzoo/article/download/122116/118871/228412"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Panelas de lixo e transporte de nutrientes para o subsolo conferidos no artigo de L. M. Coutinho (1984)."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/615899455/large.jpg",
+          "alt": "Uma saúva de corpo marrom-avermelhado e pernas longas carrega um pedaço de folha verde, preso nas mandíbulas e erguido acima da cabeça, sobre uma pedra clara.\n\nFoto: Jean Martins (CC BY), via iNaturalist: https://www.inaturalist.org/observations/338650443"
+        },
+        "bluesky": {
+          "principal": "🐜 Saúva\n🔬 Atta sexdens\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 Saúvas levam adubo para o fundo da terra: os restos do fungo vão para \"panelas de lixo\" a metros de profundidade.",
+          "resposta": "📚 Fonte: Boletim de Zoologia (USP)\nhttps://revistas.usp.br/bolzoo/article/download/122116/118871/228412\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/464621\n📷 Jean Martins (CC BY)"
+        },
+        "x": "🐜 Saúva (Atta sexdens)\n\n💡 Saúvas levam adubo para o fundo da terra: os restos do fungo vão para \"panelas de lixo\" a metros de profundidade.",
+        "threads": "🐜 Saúva\n🔬 Atta sexdens\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 Ao carregar folhas para o ninho, as saúvas levam matéria orgânica e sais minerais para alguns metros abaixo do solo. Os restos do fungo e as formigas mortas vão para câmaras de lixo, onde se decompõem e formam bolsões de nutrientes.",
+        "mastodon": "🐜 Saúva\n🔬 Atta sexdens\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 Ao carregar folhas para o ninho, as saúvas levam matéria orgânica e sais minerais para alguns metros abaixo do solo. Os restos do fungo e as formigas mortas vão para câmaras de lixo, onde se decompõem e formam bolsões de nutrientes.\n\n#BiodiversidadeBrasileira #Insetos #Amazônia",
+        "instagram": "🐜 Saúva\n🔬 Atta sexdens\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 Ao carregar folhas para o ninho, as saúvas levam matéria orgânica e sais minerais para alguns metros abaixo do solo. Os restos do fungo e as formigas mortas vão para câmaras de lixo, onde se decompõem e formam bolsões de nutrientes.\n\n📚 Fontes:\nBoletim de Zoologia (USP): https://revistas.usp.br/bolzoo/article/download/122116/118871/228412\n📷 Jean Martins (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Insetos #Amazônia"
+      }
+    },
+    {
+      "id": "sauva-06",
+      "categoria": "comportamento",
+      "curto": "Só uma pequena parte da colônia sai do ninho: rainha, jardineiras e filhotes ficam sempre lá dentro.",
+      "longo": "As saúvas dividem o trabalho. Batedoras procuram plantas e marcam o caminho com feromônio, cortadeiras cortam e carregam folhas e soldados defendem a entrada. Rainha, jardineiras e formas imaturas ficam dentro do ninho.",
+      "fontes": [
+        {
+          "titulo": "Agência FAPESP",
+          "url": "https://agencia.fapesp.br/sauvas-aceleram-corte-e-transporte-de-folhas-diante-de-ameaca-de-chuva-e-vendaval/32108"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Divisão de tarefas e trilha de feromônio conferidas na Agência FAPESP."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/53695277/large.jpeg",
+          "alt": "Vista de cima de uma saúva marrom-avermelhada, com o corpo coberto de pelinhos e espinhos, descendo por uma folha seca e úmida na serapilheira.\n\nFoto: Diogo Luiz (CC BY), via iNaturalist: https://www.inaturalist.org/observations/34142487"
+        },
+        "bluesky": {
+          "principal": "🐜 Saúva\n🔬 Atta sexdens\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 Só uma pequena parte da colônia sai do ninho: rainha, jardineiras e filhotes ficam sempre lá dentro.",
+          "resposta": "📚 Fonte: Agência FAPESP\nhttps://agencia.fapesp.br/sauvas-aceleram-corte-e-transporte-de-folhas-diante-de-ameaca-de-chuva-e-vendaval/32108\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/464621\n📷 Diogo Luiz (CC BY)"
+        },
+        "x": "🐜 Saúva (Atta sexdens)\n\n💡 Só uma pequena parte da colônia sai do ninho: rainha, jardineiras e filhotes ficam sempre lá dentro.",
+        "threads": "🐜 Saúva\n🔬 Atta sexdens\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 As saúvas dividem o trabalho. Batedoras procuram plantas e marcam o caminho com feromônio, cortadeiras cortam e carregam folhas e soldados defendem a entrada. Rainha, jardineiras e formas imaturas ficam dentro do ninho.",
+        "mastodon": "🐜 Saúva\n🔬 Atta sexdens\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 As saúvas dividem o trabalho. Batedoras procuram plantas e marcam o caminho com feromônio, cortadeiras cortam e carregam folhas e soldados defendem a entrada. Rainha, jardineiras e formas imaturas ficam dentro do ninho.\n\n#BiodiversidadeBrasileira #Insetos #Amazônia",
+        "instagram": "🐜 Saúva\n🔬 Atta sexdens\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 As saúvas dividem o trabalho. Batedoras procuram plantas e marcam o caminho com feromônio, cortadeiras cortam e carregam folhas e soldados defendem a entrada. Rainha, jardineiras e formas imaturas ficam dentro do ninho.\n\n📚 Fontes:\nAgência FAPESP: https://agencia.fapesp.br/sauvas-aceleram-corte-e-transporte-de-folhas-diante-de-ameaca-de-chuva-e-vendaval/32108\n📷 Diogo Luiz (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Insetos #Amazônia"
+      }
+    },
+    {
+      "id": "sauva-07",
+      "categoria": "alimentacao",
+      "curto": "O fungo cultivado forma bolinhas cheias de açúcar, as gongilídias, que as formigas colhem para comer.",
+      "longo": "Dentro do ninho, o fungo produz estruturas inchadas e ricas em açúcar, chamadas gongilídias, que servem de alimento para a colônia. Os cientistas ainda não sabem como as formigas induzem essa formação.",
+      "fontes": [
+        {
+          "titulo": "Agência FAPESP",
+          "url": "https://agencia.fapesp.br/meteoro-que-extinguiu-os-dinossauros-levou-a-invencao-da-agricultura-das-formigas/52937"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Gongilídias ricas em açúcar e mecanismo desconhecido conferidos na Agência FAPESP."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/218700239/large.jpg",
+          "alt": "Várias saúvas avermelhadas andam sobre terra seca; algumas arrastam pedaços de folha verde.\n\nFoto: Enéas V. Gouvêa Junior (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/128739271"
+        },
+        "bluesky": {
+          "principal": "🐜 Saúva\n🔬 Atta sexdens\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 O fungo cultivado forma bolinhas cheias de açúcar, as gongilídias, que as formigas colhem para comer.",
+          "resposta": "📚 Fonte: Agência FAPESP\nhttps://agencia.fapesp.br/meteoro-que-extinguiu-os-dinossauros-levou-a-invencao-da-agricultura-das-formigas/52937\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/464621\n📷 Enéas V. Gouvêa Junior (CC BY-SA)"
+        },
+        "x": "🐜 Saúva (Atta sexdens)\n\n💡 O fungo cultivado forma bolinhas cheias de açúcar, as gongilídias, que as formigas colhem para comer.",
+        "threads": "🐜 Saúva\n🔬 Atta sexdens\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 Dentro do ninho, o fungo produz estruturas inchadas e ricas em açúcar, chamadas gongilídias, que servem de alimento para a colônia. Os cientistas ainda não sabem como as formigas induzem essa formação.",
+        "mastodon": "🐜 Saúva\n🔬 Atta sexdens\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 Dentro do ninho, o fungo produz estruturas inchadas e ricas em açúcar, chamadas gongilídias, que servem de alimento para a colônia. Os cientistas ainda não sabem como as formigas induzem essa formação.\n\n#BiodiversidadeBrasileira #Insetos #Amazônia",
+        "instagram": "🐜 Saúva\n🔬 Atta sexdens\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 Dentro do ninho, o fungo produz estruturas inchadas e ricas em açúcar, chamadas gongilídias, que servem de alimento para a colônia. Os cientistas ainda não sabem como as formigas induzem essa formação.\n\n📚 Fontes:\nAgência FAPESP: https://agencia.fapesp.br/meteoro-que-extinguiu-os-dinossauros-levou-a-invencao-da-agricultura-das-formigas/52937\n📷 Enéas V. Gouvêa Junior (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Insetos #Amazônia"
+      }
+    },
+    {
+      "id": "sauva-08",
+      "categoria": "alimentacao",
+      "curto": "Cada sauveiro de saúva-limão pode processar cerca de uma tonelada de plantas frescas por ano.",
+      "longo": "Estimativas citadas por pesquisadores indicam que um único ninho de saúva-limão pode consumir cerca de uma tonelada de matéria vegetal fresca por ano, tudo para alimentar o fungo.",
+      "fontes": [
+        {
+          "titulo": "Revista Pesquisa FAPESP",
+          "url": "https://revistapesquisa.fapesp.br/a-inversao-do-jogo-plantas-contra-sauvas/"
+        },
+        {
+          "titulo": "Boletim de Zoologia (USP)",
+          "url": "https://revistas.usp.br/bolzoo/article/download/122116/118871/228412"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Cerca de 1 t por ano conferida nas duas fontes (estimativa de Autuori, 1947)."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/544671953/large.jpg",
+          "alt": "Uma saúva grande, de cabeça larga e marrom-avermelhada, caminha entre folhas verdes de capim e palha seca no chão.\n\nFoto: Cajá-manga (CC BY), via iNaturalist: https://www.inaturalist.org/observations/302232333"
+        },
+        "bluesky": {
+          "principal": "🐜 Saúva\n🔬 Atta sexdens\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 Cada sauveiro de saúva-limão pode processar cerca de uma tonelada de plantas frescas por ano.",
+          "resposta": "📚 Fonte: Revista Pesquisa FAPESP\nhttps://revistapesquisa.fapesp.br/a-inversao-do-jogo-plantas-contra-sauvas/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/464621\n📷 Cajá-manga (CC BY)"
+        },
+        "x": "🐜 Saúva (Atta sexdens)\n\n💡 Cada sauveiro de saúva-limão pode processar cerca de uma tonelada de plantas frescas por ano.",
+        "threads": "🐜 Saúva\n🔬 Atta sexdens\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 Estimativas citadas por pesquisadores indicam que um único ninho de saúva-limão pode consumir cerca de uma tonelada de matéria vegetal fresca por ano, tudo para alimentar o fungo.",
+        "mastodon": "🐜 Saúva\n🔬 Atta sexdens\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 Estimativas citadas por pesquisadores indicam que um único ninho de saúva-limão pode consumir cerca de uma tonelada de matéria vegetal fresca por ano, tudo para alimentar o fungo.\n\n#BiodiversidadeBrasileira #Insetos #Amazônia",
+        "instagram": "🐜 Saúva\n🔬 Atta sexdens\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 Estimativas citadas por pesquisadores indicam que um único ninho de saúva-limão pode consumir cerca de uma tonelada de matéria vegetal fresca por ano, tudo para alimentar o fungo.\n\n📚 Fontes:\nRevista Pesquisa FAPESP: https://revistapesquisa.fapesp.br/a-inversao-do-jogo-plantas-contra-sauvas/\nBoletim de Zoologia (USP): https://revistas.usp.br/bolzoo/article/download/122116/118871/228412\n📷 Cajá-manga (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Insetos #Amazônia"
+      }
+    },
+    {
+      "id": "sauva-09",
+      "categoria": "curiosidade",
+      "curto": "Quando o fungo começa a formar cogumelos, as saúvas os arrancam logo, para ele seguir como uma esponja de fios.",
+      "longo": "As saúvas mantêm o fungo só na forma de micélio, uma massa de fios. Se ele começa a formar cogumelos, as formigas eliminam rapidamente essas partes.",
+      "fontes": [
+        {
+          "titulo": "Agência FAPESP",
+          "url": "https://agencia.fapesp.br/estudo-desvenda-mecanismo-evolutivo-que-pode-levar-ao-controle-de-formigas/22442"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Remoção de cogumelos conferida na Agência FAPESP."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/615899455/large.jpg",
+          "alt": "Uma saúva de corpo marrom-avermelhado e pernas longas carrega um pedaço de folha verde, preso nas mandíbulas e erguido acima da cabeça, sobre uma pedra clara.\n\nFoto: Jean Martins (CC BY), via iNaturalist: https://www.inaturalist.org/observations/338650443"
+        },
+        "bluesky": {
+          "principal": "🐜 Saúva\n🔬 Atta sexdens\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 Quando o fungo começa a formar cogumelos, as saúvas os arrancam logo, para ele seguir como uma esponja de fios.",
+          "resposta": "📚 Fonte: Agência FAPESP\nhttps://agencia.fapesp.br/estudo-desvenda-mecanismo-evolutivo-que-pode-levar-ao-controle-de-formigas/22442\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/464621\n📷 Jean Martins (CC BY)"
+        },
+        "x": "🐜 Saúva (Atta sexdens)\n\n💡 Quando o fungo começa a formar cogumelos, as saúvas os arrancam logo, para ele seguir como uma esponja de fios.",
+        "threads": "🐜 Saúva\n🔬 Atta sexdens\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 As saúvas mantêm o fungo só na forma de micélio, uma massa de fios. Se ele começa a formar cogumelos, as formigas eliminam rapidamente essas partes.",
+        "mastodon": "🐜 Saúva\n🔬 Atta sexdens\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 As saúvas mantêm o fungo só na forma de micélio, uma massa de fios. Se ele começa a formar cogumelos, as formigas eliminam rapidamente essas partes.\n\n#BiodiversidadeBrasileira #Insetos #Amazônia",
+        "instagram": "🐜 Saúva\n🔬 Atta sexdens\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 As saúvas mantêm o fungo só na forma de micélio, uma massa de fios. Se ele começa a formar cogumelos, as formigas eliminam rapidamente essas partes.\n\n📚 Fontes:\nAgência FAPESP: https://agencia.fapesp.br/estudo-desvenda-mecanismo-evolutivo-que-pode-levar-ao-controle-de-formigas/22442\n📷 Jean Martins (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Insetos #Amazônia"
+      }
+    },
+    {
+      "id": "sauva-10",
+      "categoria": "ciencia",
+      "curto": "A roça das saúvas também tem parasitas: fungos Escovopsis atacam o fungo cultivado e podem matar a colônia.",
+      "longo": "Fungos do gênero Escovopsis parasitam as roças de fungo das saúvas, numa relação que pode ter dezenas de milhões de anos. Em laboratório, colônias infectadas acabam morrendo. Um estudo brasileiro achou cerca de 20 espécies novas desse parasita.",
+      "fontes": [
+        {
+          "titulo": "Agência FAPESP",
+          "url": "https://agencia.fapesp.br/estudo-desvenda-mecanismo-evolutivo-que-pode-levar-ao-controle-de-formigas/22442"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Escovopsis, morte das colônias em laboratório e ~20 espécies novas conferidos na Agência FAPESP."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/53695277/large.jpeg",
+          "alt": "Vista de cima de uma saúva marrom-avermelhada, com o corpo coberto de pelinhos e espinhos, descendo por uma folha seca e úmida na serapilheira.\n\nFoto: Diogo Luiz (CC BY), via iNaturalist: https://www.inaturalist.org/observations/34142487"
+        },
+        "bluesky": {
+          "principal": "🐜 Saúva\n🔬 Atta sexdens\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 A roça das saúvas também tem parasitas: fungos Escovopsis atacam o fungo cultivado e podem matar a colônia.",
+          "resposta": "📚 Fonte: Agência FAPESP\nhttps://agencia.fapesp.br/estudo-desvenda-mecanismo-evolutivo-que-pode-levar-ao-controle-de-formigas/22442\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/464621\n📷 Diogo Luiz (CC BY)"
+        },
+        "x": "🐜 Saúva (Atta sexdens)\n\n💡 A roça das saúvas também tem parasitas: fungos Escovopsis atacam o fungo cultivado e podem matar a colônia.",
+        "threads": "🐜 Saúva\n🔬 Atta sexdens\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 Fungos do gênero Escovopsis parasitam as roças de fungo das saúvas, numa relação que pode ter dezenas de milhões de anos. Em laboratório, colônias infectadas acabam morrendo. Um estudo brasileiro achou cerca de 20 espécies novas desse parasita.",
+        "mastodon": "🐜 Saúva\n🔬 Atta sexdens\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 Fungos do gênero Escovopsis parasitam as roças de fungo das saúvas, numa relação que pode ter dezenas de milhões de anos. Em laboratório, colônias infectadas acabam morrendo. Um estudo brasileiro achou cerca de 20 espécies novas desse parasita.\n\n#BiodiversidadeBrasileira #Insetos #Amazônia",
+        "instagram": "🐜 Saúva\n🔬 Atta sexdens\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 Fungos do gênero Escovopsis parasitam as roças de fungo das saúvas, numa relação que pode ter dezenas de milhões de anos. Em laboratório, colônias infectadas acabam morrendo. Um estudo brasileiro achou cerca de 20 espécies novas desse parasita.\n\n📚 Fontes:\nAgência FAPESP: https://agencia.fapesp.br/estudo-desvenda-mecanismo-evolutivo-que-pode-levar-ao-controle-de-formigas/22442\n📷 Diogo Luiz (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Insetos #Amazônia"
+      }
+    },
+    {
+      "id": "sauva-11",
+      "categoria": "ciencia",
+      "curto": "O fungo da saúva produz enzimas que transformam folhas duras em açúcares simples, como glicose.",
+      "longo": "O fungo cultivado libera enzimas como celulases, pectinases, amilases e xilanases, que quebram os carboidratos das folhas em açúcares solúveis, principalmente glicose e xilose. As formigas adultas aproveitam esses produtos e a seiva das plantas.",
+      "fontes": [
+        {
+          "titulo": "Revista Pesquisa FAPESP",
+          "url": "https://revistapesquisa.fapesp.br/a-inversao-do-jogo-plantas-contra-sauvas/"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Enzimas e açúcares conferidos na Pesquisa FAPESP."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/218700239/large.jpg",
+          "alt": "Várias saúvas avermelhadas andam sobre terra seca; algumas arrastam pedaços de folha verde.\n\nFoto: Enéas V. Gouvêa Junior (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/128739271"
+        },
+        "bluesky": {
+          "principal": "🐜 Saúva\n🔬 Atta sexdens\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 O fungo da saúva produz enzimas que transformam folhas duras em açúcares simples, como glicose.",
+          "resposta": "📚 Fonte: Revista Pesquisa FAPESP\nhttps://revistapesquisa.fapesp.br/a-inversao-do-jogo-plantas-contra-sauvas/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/464621\n📷 Enéas V. Gouvêa Junior (CC BY-SA)"
+        },
+        "x": "🐜 Saúva (Atta sexdens)\n\n💡 O fungo da saúva produz enzimas que transformam folhas duras em açúcares simples, como glicose.",
+        "threads": "🐜 Saúva\n🔬 Atta sexdens\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 O fungo cultivado libera enzimas como celulases, pectinases, amilases e xilanases, que quebram os carboidratos das folhas em açúcares solúveis, principalmente glicose e xilose. As formigas adultas aproveitam esses produtos e a seiva das plantas.",
+        "mastodon": "🐜 Saúva\n🔬 Atta sexdens\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 O fungo cultivado libera enzimas como celulases, pectinases, amilases e xilanases, que quebram os carboidratos das folhas em açúcares solúveis, principalmente glicose e xilose. As formigas adultas aproveitam esses produtos e a seiva das plantas.\n\n#BiodiversidadeBrasileira #Insetos #Amazônia",
+        "instagram": "🐜 Saúva\n🔬 Atta sexdens\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 O fungo cultivado libera enzimas como celulases, pectinases, amilases e xilanases, que quebram os carboidratos das folhas em açúcares solúveis, principalmente glicose e xilose. As formigas adultas aproveitam esses produtos e a seiva das plantas.\n\n📚 Fontes:\nRevista Pesquisa FAPESP: https://revistapesquisa.fapesp.br/a-inversao-do-jogo-plantas-contra-sauvas/\n📷 Enéas V. Gouvêa Junior (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Insetos #Amazônia"
+      }
+    },
+    {
+      "id": "sauva-12",
+      "categoria": "papel-ecologico",
+      "curto": "Em muitos cerrados, a saúva talvez seja a principal consumidora de plantas, papel que costumamos dar a bichos grandes.",
+      "longo": "O ecólogo Leopoldo Coutinho, da USP, descreveu a saúva como talvez o principal consumidor primário de muitos ecossistemas de Cerrado. Conforme a densidade de ninhos, elas podem mudar o fluxo de energia e a ciclagem de nutrientes do ambiente.",
+      "fontes": [
+        {
+          "titulo": "Boletim de Zoologia (USP)",
+          "url": "https://revistas.usp.br/bolzoo/article/download/122116/118871/228412"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Afirmação de Coutinho (1984) conferida na introdução do artigo."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/544671953/large.jpg",
+          "alt": "Uma saúva grande, de cabeça larga e marrom-avermelhada, caminha entre folhas verdes de capim e palha seca no chão.\n\nFoto: Cajá-manga (CC BY), via iNaturalist: https://www.inaturalist.org/observations/302232333"
+        },
+        "bluesky": {
+          "principal": "🐜 Saúva\n🔬 Atta sexdens\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 Em muitos cerrados, a saúva talvez seja a principal consumidora de plantas, papel que costumamos dar a bichos grandes.",
+          "resposta": "📚 Fonte: Boletim de Zoologia (USP)\nhttps://revistas.usp.br/bolzoo/article/download/122116/118871/228412\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/464621\n📷 Cajá-manga (CC BY)"
+        },
+        "x": "🐜 Saúva (Atta sexdens)\n\n💡 Em muitos cerrados, a saúva talvez seja a principal consumidora de plantas, papel que costumamos dar a bichos grandes.",
+        "threads": "🐜 Saúva\n🔬 Atta sexdens\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 O ecólogo Leopoldo Coutinho, da USP, descreveu a saúva como talvez o principal consumidor primário de muitos ecossistemas de Cerrado. Conforme a densidade de ninhos, elas podem mudar o fluxo de energia e a ciclagem de nutrientes do ambiente.",
+        "mastodon": "🐜 Saúva\n🔬 Atta sexdens\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 O ecólogo Leopoldo Coutinho, da USP, descreveu a saúva como talvez o principal consumidor primário de muitos ecossistemas de Cerrado. Conforme a densidade de ninhos, elas podem mudar o fluxo de energia e a ciclagem de nutrientes do ambiente.\n\n#BiodiversidadeBrasileira #Insetos #Amazônia",
+        "instagram": "🐜 Saúva\n🔬 Atta sexdens\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 O ecólogo Leopoldo Coutinho, da USP, descreveu a saúva como talvez o principal consumidor primário de muitos ecossistemas de Cerrado. Conforme a densidade de ninhos, elas podem mudar o fluxo de energia e a ciclagem de nutrientes do ambiente.\n\n📚 Fontes:\nBoletim de Zoologia (USP): https://revistas.usp.br/bolzoo/article/download/122116/118871/228412\n📷 Cajá-manga (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Insetos #Amazônia"
+      }
+    },
+    {
+      "id": "sauva-13",
+      "categoria": "curiosidade",
+      "curto": "Existem 14 espécies de saúva, todas do gênero Atta, e cerca de 200 espécies de formigas que cultivam fungos.",
+      "longo": "As saúvas formam o gênero Atta, com 14 espécies. Elas fazem parte da tribo Attini, de cerca de 200 espécies, que inclui também as quenquéns, do gênero Acromyrmex. Todas cultivam fungos.",
+      "fontes": [
+        {
+          "titulo": "Revista Pesquisa FAPESP",
+          "url": "https://revistapesquisa.fapesp.br/a-inversao-do-jogo-plantas-contra-sauvas/"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "14 espécies de Atta e ~200 Attini conferidos na Pesquisa FAPESP."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/615899455/large.jpg",
+          "alt": "Uma saúva de corpo marrom-avermelhado e pernas longas carrega um pedaço de folha verde, preso nas mandíbulas e erguido acima da cabeça, sobre uma pedra clara.\n\nFoto: Jean Martins (CC BY), via iNaturalist: https://www.inaturalist.org/observations/338650443"
+        },
+        "bluesky": {
+          "principal": "🐜 Saúva\n🔬 Atta sexdens\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 Existem 14 espécies de saúva, todas do gênero Atta, e cerca de 200 espécies de formigas que cultivam fungos.",
+          "resposta": "📚 Fonte: Revista Pesquisa FAPESP\nhttps://revistapesquisa.fapesp.br/a-inversao-do-jogo-plantas-contra-sauvas/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/464621\n📷 Jean Martins (CC BY)"
+        },
+        "x": "🐜 Saúva (Atta sexdens)\n\n💡 Existem 14 espécies de saúva, todas do gênero Atta, e cerca de 200 espécies de formigas que cultivam fungos.",
+        "threads": "🐜 Saúva\n🔬 Atta sexdens\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 As saúvas formam o gênero Atta, com 14 espécies. Elas fazem parte da tribo Attini, de cerca de 200 espécies, que inclui também as quenquéns, do gênero Acromyrmex. Todas cultivam fungos.",
+        "mastodon": "🐜 Saúva\n🔬 Atta sexdens\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 As saúvas formam o gênero Atta, com 14 espécies. Elas fazem parte da tribo Attini, de cerca de 200 espécies, que inclui também as quenquéns, do gênero Acromyrmex. Todas cultivam fungos.\n\n#BiodiversidadeBrasileira #Insetos #Amazônia",
+        "instagram": "🐜 Saúva\n🔬 Atta sexdens\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 As saúvas formam o gênero Atta, com 14 espécies. Elas fazem parte da tribo Attini, de cerca de 200 espécies, que inclui também as quenquéns, do gênero Acromyrmex. Todas cultivam fungos.\n\n📚 Fontes:\nRevista Pesquisa FAPESP: https://revistapesquisa.fapesp.br/a-inversao-do-jogo-plantas-contra-sauvas/\n📷 Jean Martins (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Insetos #Amazônia"
+      }
+    },
+    {
+      "id": "sauva-14",
+      "categoria": "ciencia",
+      "curto": "As formigas-cortadeiras de hoje surgiram há uns 27 milhões de anos, com a expansão do Cerrado.",
+      "longo": "Segundo o estudo publicado na Science em 2024, a expansão do Cerrado, há cerca de 27 milhões de anos, foi uma nova pressão evolutiva que diversificou as formigas agricultoras e deu origem às cortadeiras atuais.",
+      "fontes": [
+        {
+          "titulo": "Agência FAPESP",
+          "url": "https://agencia.fapesp.br/meteoro-que-extinguiu-os-dinossauros-levou-a-invencao-da-agricultura-das-formigas/52937"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "27 milhões de anos e Cerrado conferidos na Agência FAPESP."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/53695277/large.jpeg",
+          "alt": "Vista de cima de uma saúva marrom-avermelhada, com o corpo coberto de pelinhos e espinhos, descendo por uma folha seca e úmida na serapilheira.\n\nFoto: Diogo Luiz (CC BY), via iNaturalist: https://www.inaturalist.org/observations/34142487"
+        },
+        "bluesky": {
+          "principal": "🐜 Saúva\n🔬 Atta sexdens\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 As formigas-cortadeiras de hoje surgiram há uns 27 milhões de anos, com a expansão do Cerrado.",
+          "resposta": "📚 Fonte: Agência FAPESP\nhttps://agencia.fapesp.br/meteoro-que-extinguiu-os-dinossauros-levou-a-invencao-da-agricultura-das-formigas/52937\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/464621\n📷 Diogo Luiz (CC BY)"
+        },
+        "x": "🐜 Saúva (Atta sexdens)\n\n💡 As formigas-cortadeiras de hoje surgiram há uns 27 milhões de anos, com a expansão do Cerrado.",
+        "threads": "🐜 Saúva\n🔬 Atta sexdens\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 Segundo o estudo publicado na Science em 2024, a expansão do Cerrado, há cerca de 27 milhões de anos, foi uma nova pressão evolutiva que diversificou as formigas agricultoras e deu origem às cortadeiras atuais.",
+        "mastodon": "🐜 Saúva\n🔬 Atta sexdens\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 Segundo o estudo publicado na Science em 2024, a expansão do Cerrado, há cerca de 27 milhões de anos, foi uma nova pressão evolutiva que diversificou as formigas agricultoras e deu origem às cortadeiras atuais.\n\n#BiodiversidadeBrasileira #Insetos #Amazônia",
+        "instagram": "🐜 Saúva\n🔬 Atta sexdens\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 Segundo o estudo publicado na Science em 2024, a expansão do Cerrado, há cerca de 27 milhões de anos, foi uma nova pressão evolutiva que diversificou as formigas agricultoras e deu origem às cortadeiras atuais.\n\n📚 Fontes:\nAgência FAPESP: https://agencia.fapesp.br/meteoro-que-extinguiu-os-dinossauros-levou-a-invencao-da-agricultura-das-formigas/52937\n📷 Diogo Luiz (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Insetos #Amazônia"
+      }
+    },
+    {
+      "id": "sauva-15",
+      "categoria": "cultura",
+      "curto": "No Vale do Paraíba (SP), a içá, rainha alada da saúva, é comida torrada há gerações.",
+      "longo": "Nas revoadas, saem do ninho as içás ou tanajuras, fêmeas aladas que podem fundar novos formigueiros. No Vale do Paraíba, comê-las torradas é um costume antigo; a parte aproveitada é o abdômen, cheio de ovos. Há relatos do consumo também na Amazônia e no Nordeste.",
+      "fontes": [
+        {
+          "titulo": "Univap – anais INIC 2017",
+          "url": "https://www.inicepg.univap.br/cd/INIC_2017/anais/arquivos/RE_0909_0764_01.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Consumo no Vale do Paraíba, abdômen com ovos e outras regiões conferidos no trabalho do Senac/Univap (2017). Fonte de iniciação científica; ideal reforçar com fonte mais forte."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/218700239/large.jpg",
+          "alt": "Várias saúvas avermelhadas andam sobre terra seca; algumas arrastam pedaços de folha verde.\n\nFoto: Enéas V. Gouvêa Junior (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/128739271"
+        },
+        "bluesky": {
+          "principal": "🐜 Saúva\n🔬 Atta sexdens\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 No Vale do Paraíba (SP), a içá, rainha alada da saúva, é comida torrada há gerações.",
+          "resposta": "📚 Fonte: Univap – anais INIC 2017\nhttps://www.inicepg.univap.br/cd/INIC_2017/anais/arquivos/RE_0909_0764_01.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/464621\n📷 Enéas V. Gouvêa Junior (CC BY-SA)"
+        },
+        "x": "🐜 Saúva (Atta sexdens)\n\n💡 No Vale do Paraíba (SP), a içá, rainha alada da saúva, é comida torrada há gerações.",
+        "threads": "🐜 Saúva\n🔬 Atta sexdens\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 Nas revoadas, saem do ninho as içás ou tanajuras, fêmeas aladas que podem fundar novos formigueiros. No Vale do Paraíba, comê-las torradas é um costume antigo; a parte aproveitada é o abdômen, cheio de ovos. Há relatos do consumo também na Amazônia e no Nordeste.",
+        "mastodon": "🐜 Saúva\n🔬 Atta sexdens\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 Nas revoadas, saem do ninho as içás ou tanajuras, fêmeas aladas que podem fundar novos formigueiros. No Vale do Paraíba, comê-las torradas é um costume antigo; a parte aproveitada é o abdômen, cheio de ovos. Há relatos do consumo também na Amazônia e no Nordeste.\n\n#BiodiversidadeBrasileira #Insetos #Amazônia",
+        "instagram": "🐜 Saúva\n🔬 Atta sexdens\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 Nas revoadas, saem do ninho as içás ou tanajuras, fêmeas aladas que podem fundar novos formigueiros. No Vale do Paraíba, comê-las torradas é um costume antigo; a parte aproveitada é o abdômen, cheio de ovos. Há relatos do consumo também na Amazônia e no Nordeste.\n\n📚 Fontes:\nUnivap – anais INIC 2017: https://www.inicepg.univap.br/cd/INIC_2017/anais/arquivos/RE_0909_0764_01.pdf\n📷 Enéas V. Gouvêa Junior (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Insetos #Amazônia"
+      }
+    },
+    {
+      "id": "sauva-16",
+      "categoria": "conservacao",
+      "curto": "A saúva-limão é comum, mas sua parente mais próxima, a Atta robusta, está ameaçada de extinção.",
+      "longo": "A Atta robusta, parente mais próxima da saúva-limão, só vive nas restingas do Rio de Janeiro e do Espírito Santo e está na lista nacional de fauna ameaçada. As restingas perdem área todo ano para urbanização, fogo, turismo e pastagens.",
+      "fontes": [
+        {
+          "titulo": "Revista Pesquisa FAPESP",
+          "url": "https://revistapesquisa.fapesp.br/a-inversao-do-jogo-plantas-contra-sauvas/"
+        },
+        {
+          "titulo": "Genetics and Molecular Biology (SciELO)",
+          "url": "https://scielo.br/j/gmb/a/9K48ntGbktYWtbbkQYS4RCv/?lang=en"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Parentesco e distribuição na Pesquisa FAPESP; lista de ameaçadas e ameaças às restingas no artigo da GMB."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/544671953/large.jpg",
+          "alt": "Uma saúva grande, de cabeça larga e marrom-avermelhada, caminha entre folhas verdes de capim e palha seca no chão.\n\nFoto: Cajá-manga (CC BY), via iNaturalist: https://www.inaturalist.org/observations/302232333"
+        },
+        "bluesky": {
+          "principal": "🐜 Saúva\n🔬 Atta sexdens\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 A saúva-limão é comum, mas sua parente mais próxima, a Atta robusta, está ameaçada de extinção.",
+          "resposta": "📚 Fonte: Revista Pesquisa FAPESP\nhttps://revistapesquisa.fapesp.br/a-inversao-do-jogo-plantas-contra-sauvas/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/464621\n📷 Cajá-manga (CC BY)"
+        },
+        "x": "🐜 Saúva (Atta sexdens)\n\n💡 A saúva-limão é comum, mas sua parente mais próxima, a Atta robusta, está ameaçada de extinção.",
+        "threads": "🐜 Saúva\n🔬 Atta sexdens\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 A Atta robusta, parente mais próxima da saúva-limão, só vive nas restingas do Rio de Janeiro e do Espírito Santo e está na lista nacional de fauna ameaçada. As restingas perdem área todo ano para urbanização, fogo, turismo e pastagens.",
+        "mastodon": "🐜 Saúva\n🔬 Atta sexdens\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 A Atta robusta, parente mais próxima da saúva-limão, só vive nas restingas do Rio de Janeiro e do Espírito Santo e está na lista nacional de fauna ameaçada. As restingas perdem área todo ano para urbanização, fogo, turismo e pastagens.\n\n#BiodiversidadeBrasileira #Insetos #Amazônia",
+        "instagram": "🐜 Saúva\n🔬 Atta sexdens\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 A Atta robusta, parente mais próxima da saúva-limão, só vive nas restingas do Rio de Janeiro e do Espírito Santo e está na lista nacional de fauna ameaçada. As restingas perdem área todo ano para urbanização, fogo, turismo e pastagens.\n\n📚 Fontes:\nRevista Pesquisa FAPESP: https://revistapesquisa.fapesp.br/a-inversao-do-jogo-plantas-contra-sauvas/\nGenetics and Molecular Biology (SciELO): https://scielo.br/j/gmb/a/9K48ntGbktYWtbbkQYS4RCv/?lang=en\n📷 Cajá-manga (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Insetos #Amazônia"
+      }
+    },
+    {
+      "id": "sauva-17",
+      "categoria": "papel-ecologico",
+      "curto": "Na restinga, saúvas como a Atta robusta ajudam a espalhar e fazer germinar sementes.",
+      "longo": "Estudos sobre a Atta robusta mostram que a saúva participa da dispersão e da germinação de sementes, da distribuição das plântulas e da modificação do solo, ajudando a manter as comunidades de plantas da restinga.",
+      "fontes": [
+        {
+          "titulo": "Genetics and Molecular Biology (SciELO)",
+          "url": "https://scielo.br/j/gmb/a/9K48ntGbktYWtbbkQYS4RCv/?lang=en"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Papel na dispersão e germinação conferido no artigo da GMB (dado de A. robusta, parente da saúva-limão)."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/615899455/large.jpg",
+          "alt": "Uma saúva de corpo marrom-avermelhado e pernas longas carrega um pedaço de folha verde, preso nas mandíbulas e erguido acima da cabeça, sobre uma pedra clara.\n\nFoto: Jean Martins (CC BY), via iNaturalist: https://www.inaturalist.org/observations/338650443"
+        },
+        "bluesky": {
+          "principal": "🐜 Saúva\n🔬 Atta sexdens\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 Na restinga, saúvas como a Atta robusta ajudam a espalhar e fazer germinar sementes.",
+          "resposta": "📚 Fonte: Genetics and Molecular Biology (SciELO)\nhttps://scielo.br/j/gmb/a/9K48ntGbktYWtbbkQYS4RCv/?lang=en\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/464621\n📷 Jean Martins (CC BY)"
+        },
+        "x": "🐜 Saúva (Atta sexdens)\n\n💡 Na restinga, saúvas como a Atta robusta ajudam a espalhar e fazer germinar sementes.",
+        "threads": "🐜 Saúva\n🔬 Atta sexdens\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 Estudos sobre a Atta robusta mostram que a saúva participa da dispersão e da germinação de sementes, da distribuição das plântulas e da modificação do solo, ajudando a manter as comunidades de plantas da restinga.",
+        "mastodon": "🐜 Saúva\n🔬 Atta sexdens\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 Estudos sobre a Atta robusta mostram que a saúva participa da dispersão e da germinação de sementes, da distribuição das plântulas e da modificação do solo, ajudando a manter as comunidades de plantas da restinga.\n\n#BiodiversidadeBrasileira #Insetos #Amazônia",
+        "instagram": "🐜 Saúva\n🔬 Atta sexdens\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 Estudos sobre a Atta robusta mostram que a saúva participa da dispersão e da germinação de sementes, da distribuição das plântulas e da modificação do solo, ajudando a manter as comunidades de plantas da restinga.\n\n📚 Fontes:\nGenetics and Molecular Biology (SciELO): https://scielo.br/j/gmb/a/9K48ntGbktYWtbbkQYS4RCv/?lang=en\n📷 Jean Martins (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Insetos #Amazônia"
+      }
+    }
+  ],
+  "atualizado_em": "2026-11-27",
+  "inaturalist_taxon_id": 464621
+}

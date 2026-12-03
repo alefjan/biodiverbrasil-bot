@@ -1,0 +1,41 @@
+name: Renovar tokens (Threads e Instagram)
+
+# Os tokens da Meta valem 60 dias. Este workflow renova os dois no dia 1 e no dia 15 de cada mês
+# e grava os novos nos segredos do repositório. Precisa do segredo GH_PAT_SEGREDOS: um token
+# "fine-grained" do GitHub com acesso só a este repositório e a permissão "Secrets: Read and write".
+on:
+  schedule:
+    - cron: '0 12 1,15 * *'
+  workflow_dispatch:
+
+jobs:
+  renovar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Renovar
+        run: |
+          mkdir -p "$RUNNER_TEMP/tokens"
+          node src/bot.mjs --renovar-tokens
+        env:
+          THREADS_TOKEN: ${{ secrets.THREADS_TOKEN }}
+          INSTAGRAM_TOKEN: ${{ secrets.INSTAGRAM_TOKEN }}
+          SAIDA_TOKENS: ${{ runner.temp }}/tokens
+      - name: Gravar nos segredos
+        env:
+          GH_TOKEN: ${{ secrets.GH_PAT_SEGREDOS }}
+        run: |
+          if [ -z "$GH_TOKEN" ]; then
+            echo "::warning::Sem GH_PAT_SEGREDOS: renove à mão com 'node --env-file=.env src/bot.mjs --renovar-tokens'."
+            exit 0
+          fi
+          for arq in "$RUNNER_TEMP"/tokens/*; do
+            [ -f "$arq" ] || continue
+            echo "::add-mask::$(cat "$arq")"
+            gh secret set "$(basename "$arq")" --repo "$GITHUB_REPOSITORY" < "$arq"
+            echo "$(basename "$arq") atualizado"
+          done

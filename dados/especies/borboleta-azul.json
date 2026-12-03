@@ -1,0 +1,518 @@
+{
+  "id": "borboleta-azul",
+  "nome": "borboleta-azul",
+  "artigo": "a",
+  "cientifico": "Morpho helenor",
+  "grupo": "inseto",
+  "emoji": "🦋",
+  "tipo": "conhecida",
+  "outros_nomes": [
+    "morfo-azul",
+    "capitão-do-mato"
+  ],
+  "biomas": [
+    "Mata Atlântica",
+    "Amazônia",
+    "Cerrado"
+  ],
+  "endemica_brasil": false,
+  "status_brasil": {
+    "sigla": "NE",
+    "fonte": {
+      "titulo": "Portaria MMA 1.704/2026",
+      "url": "https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/saiba-mais/documentos-e-downloads/10-portaria-mma-no-1-704-de-16-de-junho-de-2026.pdf"
+    },
+    "nota": "Não consta da lista nacional de ameaçadas (Portaria MMA 1.704/2026 (lista nacional da fauna ameaçada vigente, que substituiu os anexos da 444/2014 alterados pela 148/2022)) nem da lista NT/DD 2026 do ICMBio. Ficha do SALVE inacessível (Cloudflare), sem avaliação LC confirmada, por isso NE. Das Morpho, a lista de ameaçadas traz só M. epistrophus nikolajewna (VU) e a lista DD traz M. telemachus richardus. Espécie comum e de ampla distribuição. Biomas: Mata Atlântica pela Pesquisa FAPESP; Amazônia e Cerrado pelos registros no GBIF (PA, AM, MT, GO)."
+  },
+  "fotos": [
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/10284500/large.jpeg",
+      "autor": "B. Phalan",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/7817766",
+      "largura": 1833,
+      "altura": 1323,
+      "descricao": "Uma morfo-azul pousada no chão de mata, entre capim e folhas secas, com as asas entreabertas: uma face aparece azul-celeste brilhante com borda preta e pintinhas brancas, e a outra mostra o lado de baixo marrom com ocelos."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/112291202/large.jpeg",
+      "autor": "Amanda Montanhini",
+      "licenca": "cc0",
+      "link": "https://www.inaturalist.org/observations/69229043",
+      "largura": 1836,
+      "altura": 1381,
+      "descricao": "Uma morfo-azul pousada de lado no chão de terra, com as asas fechadas. O lado de baixo é marrom, com faixas brancas e alaranjadas na borda e uma fileira de manchas redondas em forma de olho."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/152097129/large.jpeg",
+      "autor": "Carlos Alexandre Mattos Raposo",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/91908320",
+      "largura": 2048,
+      "altura": 1365,
+      "descricao": "Uma morfo-azul pousada sobre um pedaço de cana-de-açúcar no chão, com as asas fechadas mostrando o lado de baixo marrom-escuro, borda listrada de vermelho e branco e ocelos amarelos e vermelhos."
+    }
+  ],
+  "fatos": [
+    {
+      "id": "borboleta-azul-01",
+      "categoria": "aparencia",
+      "curto": "O azul dessa borboleta não é tinta: não há pigmento azul nas asas, só escamas microscópicas que refletem a luz.",
+      "longo": "A cor da morfo-azul é estrutural. As escamas das asas têm estruturas em escala nanométrica que refletem a luz azul, e o brilho muda conforme a luz e o ângulo de quem olha.",
+      "fontes": [
+        {
+          "titulo": "Revista Pesquisa FAPESP",
+          "url": "https://revistapesquisa.fapesp.br/borboletas-morpho-parecem-desaparecer-gracas-ao-azul-iridescente"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Cor estrutural, sem pigmento, conferida na Pesquisa FAPESP."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/10284500/large.jpeg",
+          "alt": "Uma morfo-azul pousada no chão de mata, entre capim e folhas secas, com as asas entreabertas: uma face aparece azul-celeste brilhante com borda preta e pintinhas brancas, e a outra mostra o lado de baixo marrom com ocelos.\n\nFoto: B. Phalan (CC BY), via iNaturalist: https://www.inaturalist.org/observations/7817766"
+        },
+        "bluesky": {
+          "principal": "🦋 Borboleta-azul\n🔬 Morpho helenor\n🌳 Mata Atlântica · Amazônia · Cerrado\n\n💡 O azul dessa borboleta não é tinta: não há pigmento azul nas asas, só escamas microscópicas que refletem a luz.",
+          "resposta": "📚 Fonte: Revista Pesquisa FAPESP\nhttps://revistapesquisa.fapesp.br/borboletas-morpho-parecem-desaparecer-gracas-ao-azul-iridescente\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/81741\n📷 B. Phalan (CC BY)"
+        },
+        "x": "🦋 Borboleta-azul (Morpho helenor)\n\n💡 O azul dessa borboleta não é tinta: não há pigmento azul nas asas, só escamas microscópicas que refletem a luz.",
+        "threads": "🦋 Borboleta-azul\n🔬 Morpho helenor\n🌳 Mata Atlântica · Amazônia · Cerrado\n\n💡 A cor da morfo-azul é estrutural. As escamas das asas têm estruturas em escala nanométrica que refletem a luz azul, e o brilho muda conforme a luz e o ângulo de quem olha.",
+        "mastodon": "🦋 Borboleta-azul\n🔬 Morpho helenor\n🌳 Mata Atlântica · Amazônia · Cerrado\n\n💡 A cor da morfo-azul é estrutural. As escamas das asas têm estruturas em escala nanométrica que refletem a luz azul, e o brilho muda conforme a luz e o ângulo de quem olha.\n\n#BiodiversidadeBrasileira #Insetos #MataAtlântica",
+        "instagram": "🦋 Borboleta-azul\n🔬 Morpho helenor\n🌳 Mata Atlântica · Amazônia · Cerrado\n\n💡 A cor da morfo-azul é estrutural. As escamas das asas têm estruturas em escala nanométrica que refletem a luz azul, e o brilho muda conforme a luz e o ângulo de quem olha.\n\n📚 Fontes:\nRevista Pesquisa FAPESP: https://revistapesquisa.fapesp.br/borboletas-morpho-parecem-desaparecer-gracas-ao-azul-iridescente\n📷 B. Phalan (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Insetos #MataAtlântica"
+      }
+    },
+    {
+      "id": "borboleta-azul-02",
+      "categoria": "comportamento",
+      "curto": "Em voo, o azul pisca e some a cada batida de asa, o que deixa os pássaros sem saber onde ela está.",
+      "longo": "Só a face de cima das asas é azul; a de baixo é marrom. Quando a borboleta voa, o azul aparece e desaparece como um flash, e fica difícil para um predador acompanhá-la com os olhos.",
+      "fontes": [
+        {
+          "titulo": "Revista Pesquisa FAPESP",
+          "url": "https://revistapesquisa.fapesp.br/borboletas-morpho-parecem-desaparecer-gracas-ao-azul-iridescente"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Efeito flash e face inferior marrom conferidos na Pesquisa FAPESP."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/112291202/large.jpeg",
+          "alt": "Uma morfo-azul pousada de lado no chão de terra, com as asas fechadas. O lado de baixo é marrom, com faixas brancas e alaranjadas na borda e uma fileira de manchas redondas em forma de olho.\n\nFoto: Amanda Montanhini (CC0), via iNaturalist: https://www.inaturalist.org/observations/69229043"
+        },
+        "bluesky": {
+          "principal": "🦋 Borboleta-azul\n🔬 Morpho helenor\n🌳 Mata Atlântica · Amazônia · Cerrado\n\n💡 Em voo, o azul pisca e some a cada batida de asa, o que deixa os pássaros sem saber onde ela está.",
+          "resposta": "📚 Fonte: Revista Pesquisa FAPESP\nhttps://revistapesquisa.fapesp.br/borboletas-morpho-parecem-desaparecer-gracas-ao-azul-iridescente\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/81741\n📷 Amanda Montanhini (CC0)"
+        },
+        "x": "🦋 Borboleta-azul (Morpho helenor)\n\n💡 Em voo, o azul pisca e some a cada batida de asa, o que deixa os pássaros sem saber onde ela está.",
+        "threads": "🦋 Borboleta-azul\n🔬 Morpho helenor\n🌳 Mata Atlântica · Amazônia · Cerrado\n\n💡 Só a face de cima das asas é azul; a de baixo é marrom. Quando a borboleta voa, o azul aparece e desaparece como um flash, e fica difícil para um predador acompanhá-la com os olhos.",
+        "mastodon": "🦋 Borboleta-azul\n🔬 Morpho helenor\n🌳 Mata Atlântica · Amazônia · Cerrado\n\n💡 Só a face de cima das asas é azul; a de baixo é marrom. Quando a borboleta voa, o azul aparece e desaparece como um flash, e fica difícil para um predador acompanhá-la com os olhos.\n\n#BiodiversidadeBrasileira #Insetos #MataAtlântica",
+        "instagram": "🦋 Borboleta-azul\n🔬 Morpho helenor\n🌳 Mata Atlântica · Amazônia · Cerrado\n\n💡 Só a face de cima das asas é azul; a de baixo é marrom. Quando a borboleta voa, o azul aparece e desaparece como um flash, e fica difícil para um predador acompanhá-la com os olhos.\n\n📚 Fontes:\nRevista Pesquisa FAPESP: https://revistapesquisa.fapesp.br/borboletas-morpho-parecem-desaparecer-gracas-ao-azul-iridescente\n📷 Amanda Montanhini (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Insetos #MataAtlântica"
+      }
+    },
+    {
+      "id": "borboleta-azul-03",
+      "categoria": "ciencia",
+      "curto": "Borboletas com o lado de baixo pintado de azul foram menos recapturadas: o truque do pisca-pisca depende do marrom.",
+      "longo": "Na Serra do Japi (SP), pesquisadores da Unicamp pintaram de azul o lado de baixo das asas de 135 borboletas e marcaram 134 como controle. Em 30 dias, recapturaram 20,7% das azuis contra 37,3% das controle, sinal de que perder o contraste azul-marrom custa caro.",
+      "fontes": [
+        {
+          "titulo": "Revista Pesquisa FAPESP",
+          "url": "https://revistapesquisa.fapesp.br/borboletas-morpho-parecem-desaparecer-gracas-ao-azul-iridescente"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "135 x 134 borboletas, 30 dias e 20,7% x 37,3% conferidos na Pesquisa FAPESP (estudo na Ethology, 2024)."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/152097129/large.jpeg",
+          "alt": "Uma morfo-azul pousada sobre um pedaço de cana-de-açúcar no chão, com as asas fechadas mostrando o lado de baixo marrom-escuro, borda listrada de vermelho e branco e ocelos amarelos e vermelhos.\n\nFoto: Carlos Alexandre Mattos Raposo (CC BY), via iNaturalist: https://www.inaturalist.org/observations/91908320"
+        },
+        "bluesky": {
+          "principal": "🦋 Borboleta-azul\n🔬 Morpho helenor\n🌳 Mata Atlântica · Amazônia · Cerrado\n\n💡 Borboletas com o lado de baixo pintado de azul foram menos recapturadas: o truque do pisca-pisca depende do marrom.",
+          "resposta": "📚 Fonte: Revista Pesquisa FAPESP\nhttps://revistapesquisa.fapesp.br/borboletas-morpho-parecem-desaparecer-gracas-ao-azul-iridescente\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/81741\n📷 Carlos Alexandre Mattos Raposo (CC BY)"
+        },
+        "x": "🦋 Borboleta-azul (Morpho helenor)\n\n💡 Borboletas com o lado de baixo pintado de azul foram menos recapturadas: o truque do pisca-pisca depende do marrom.",
+        "threads": "🦋 Borboleta-azul\n🔬 Morpho helenor\n🌳 Mata Atlântica · Amazônia · Cerrado\n\n💡 Na Serra do Japi (SP), pesquisadores da Unicamp pintaram de azul o lado de baixo das asas de 135 borboletas e marcaram 134 como controle. Em 30 dias, recapturaram 20,7% das azuis contra 37,3% das controle, sinal de que perder o contraste azul-marrom custa caro.",
+        "mastodon": "🦋 Borboleta-azul\n🔬 Morpho helenor\n🌳 Mata Atlântica · Amazônia · Cerrado\n\n💡 Na Serra do Japi (SP), pesquisadores da Unicamp pintaram de azul o lado de baixo das asas de 135 borboletas e marcaram 134 como controle. Em 30 dias, recapturaram 20,7% das azuis contra 37,3% das controle, sinal de que perder o contraste azul-marrom custa caro.\n\n#BiodiversidadeBrasileira #Insetos #MataAtlântica",
+        "instagram": "🦋 Borboleta-azul\n🔬 Morpho helenor\n🌳 Mata Atlântica · Amazônia · Cerrado\n\n💡 Na Serra do Japi (SP), pesquisadores da Unicamp pintaram de azul o lado de baixo das asas de 135 borboletas e marcaram 134 como controle. Em 30 dias, recapturaram 20,7% das azuis contra 37,3% das controle, sinal de que perder o contraste azul-marrom custa caro.\n\n📚 Fontes:\nRevista Pesquisa FAPESP: https://revistapesquisa.fapesp.br/borboletas-morpho-parecem-desaparecer-gracas-ao-azul-iridescente\n📷 Carlos Alexandre Mattos Raposo (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Insetos #MataAtlântica"
+      }
+    },
+    {
+      "id": "borboleta-azul-04",
+      "categoria": "comportamento",
+      "curto": "Voa baixinho no interior da mata, a cerca de 1 metro do chão, com batidas de asa bruscas.",
+      "longo": "A morfo-azul é uma borboleta do sub-bosque: voa a mais ou menos 1 metro de altura, com movimentos de asa bruscos, o que reforça o efeito de flash do azul.",
+      "fontes": [
+        {
+          "titulo": "Revista Pesquisa FAPESP",
+          "url": "https://revistapesquisa.fapesp.br/borboletas-morpho-parecem-desaparecer-gracas-ao-azul-iridescente"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Altura de voo e batidas bruscas conferidas na Pesquisa FAPESP."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/10284500/large.jpeg",
+          "alt": "Uma morfo-azul pousada no chão de mata, entre capim e folhas secas, com as asas entreabertas: uma face aparece azul-celeste brilhante com borda preta e pintinhas brancas, e a outra mostra o lado de baixo marrom com ocelos.\n\nFoto: B. Phalan (CC BY), via iNaturalist: https://www.inaturalist.org/observations/7817766"
+        },
+        "bluesky": {
+          "principal": "🦋 Borboleta-azul\n🔬 Morpho helenor\n🌳 Mata Atlântica · Amazônia · Cerrado\n\n💡 Voa baixinho no interior da mata, a cerca de 1 metro do chão, com batidas de asa bruscas.",
+          "resposta": "📚 Fonte: Revista Pesquisa FAPESP\nhttps://revistapesquisa.fapesp.br/borboletas-morpho-parecem-desaparecer-gracas-ao-azul-iridescente\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/81741\n📷 B. Phalan (CC BY)"
+        },
+        "x": "🦋 Borboleta-azul (Morpho helenor)\n\n💡 Voa baixinho no interior da mata, a cerca de 1 metro do chão, com batidas de asa bruscas.",
+        "threads": "🦋 Borboleta-azul\n🔬 Morpho helenor\n🌳 Mata Atlântica · Amazônia · Cerrado\n\n💡 A morfo-azul é uma borboleta do sub-bosque: voa a mais ou menos 1 metro de altura, com movimentos de asa bruscos, o que reforça o efeito de flash do azul.",
+        "mastodon": "🦋 Borboleta-azul\n🔬 Morpho helenor\n🌳 Mata Atlântica · Amazônia · Cerrado\n\n💡 A morfo-azul é uma borboleta do sub-bosque: voa a mais ou menos 1 metro de altura, com movimentos de asa bruscos, o que reforça o efeito de flash do azul.\n\n#BiodiversidadeBrasileira #Insetos #MataAtlântica",
+        "instagram": "🦋 Borboleta-azul\n🔬 Morpho helenor\n🌳 Mata Atlântica · Amazônia · Cerrado\n\n💡 A morfo-azul é uma borboleta do sub-bosque: voa a mais ou menos 1 metro de altura, com movimentos de asa bruscos, o que reforça o efeito de flash do azul.\n\n📚 Fontes:\nRevista Pesquisa FAPESP: https://revistapesquisa.fapesp.br/borboletas-morpho-parecem-desaparecer-gracas-ao-azul-iridescente\n📷 B. Phalan (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Insetos #MataAtlântica"
+      }
+    },
+    {
+      "id": "borboleta-azul-05",
+      "categoria": "papel-ecologico",
+      "curto": "Bem-te-vis e sabiás estão entre os caçadores da morfo-azul, e costumam pegá-la em pleno voo.",
+      "longo": "Entre os predadores citados pelos pesquisadores estão o bem-te-vi (Pitangus sulphuratus), o neinei, o bem-te-vi-rajado o sabiá-laranjeira e o sabiá-barranco. Essas aves capturam presas principalmente no ar.",
+      "fontes": [
+        {
+          "titulo": "Revista Pesquisa FAPESP",
+          "url": "https://revistapesquisa.fapesp.br/borboletas-morpho-parecem-desaparecer-gracas-ao-azul-iridescente"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Aves predadoras (Megarynchus pitangua, Pitangus sulphuratus, Myiodynastes maculatus, Turdus rufiventris e T. leucomelas) conferidas na Pesquisa FAPESP."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/112291202/large.jpeg",
+          "alt": "Uma morfo-azul pousada de lado no chão de terra, com as asas fechadas. O lado de baixo é marrom, com faixas brancas e alaranjadas na borda e uma fileira de manchas redondas em forma de olho.\n\nFoto: Amanda Montanhini (CC0), via iNaturalist: https://www.inaturalist.org/observations/69229043"
+        },
+        "bluesky": {
+          "principal": "🦋 Borboleta-azul\n🔬 Morpho helenor\n🌳 Mata Atlântica · Amazônia · Cerrado\n\n💡 Bem-te-vis e sabiás estão entre os caçadores da morfo-azul, e costumam pegá-la em pleno voo.",
+          "resposta": "📚 Fonte: Revista Pesquisa FAPESP\nhttps://revistapesquisa.fapesp.br/borboletas-morpho-parecem-desaparecer-gracas-ao-azul-iridescente\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/81741\n📷 Amanda Montanhini (CC0)"
+        },
+        "x": "🦋 Borboleta-azul (Morpho helenor)\n\n💡 Bem-te-vis e sabiás estão entre os caçadores da morfo-azul, e costumam pegá-la em pleno voo.",
+        "threads": "🦋 Borboleta-azul\n🔬 Morpho helenor\n🌳 Mata Atlântica · Amazônia · Cerrado\n\n💡 Entre os predadores citados pelos pesquisadores estão o bem-te-vi (Pitangus sulphuratus), o neinei, o bem-te-vi-rajado o sabiá-laranjeira e o sabiá-barranco. Essas aves capturam presas principalmente no ar.",
+        "mastodon": "🦋 Borboleta-azul\n🔬 Morpho helenor\n🌳 Mata Atlântica · Amazônia · Cerrado\n\n💡 Entre os predadores citados pelos pesquisadores estão o bem-te-vi (Pitangus sulphuratus), o neinei, o bem-te-vi-rajado o sabiá-laranjeira e o sabiá-barranco. Essas aves capturam presas principalmente no ar.\n\n#BiodiversidadeBrasileira #Insetos #MataAtlântica",
+        "instagram": "🦋 Borboleta-azul\n🔬 Morpho helenor\n🌳 Mata Atlântica · Amazônia · Cerrado\n\n💡 Entre os predadores citados pelos pesquisadores estão o bem-te-vi (Pitangus sulphuratus), o neinei, o bem-te-vi-rajado o sabiá-laranjeira e o sabiá-barranco. Essas aves capturam presas principalmente no ar.\n\n📚 Fontes:\nRevista Pesquisa FAPESP: https://revistapesquisa.fapesp.br/borboletas-morpho-parecem-desaparecer-gracas-ao-azul-iridescente\n📷 Amanda Montanhini (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Insetos #MataAtlântica"
+      }
+    },
+    {
+      "id": "borboleta-azul-06",
+      "categoria": "alimentacao",
+      "curto": "Néctar? Que nada: a morfo-azul adulta se alimenta de frutas caídas que estão apodrecendo no chão.",
+      "longo": "A dieta natural dos adultos é de frutos caídos em fermentação. Por isso ela entra no grupo das borboletas frugívoras, que o ICMBio usa no monitoramento da biodiversidade.",
+      "fontes": [
+        {
+          "titulo": "Revista Pesquisa FAPESP",
+          "url": "https://revistapesquisa.fapesp.br/borboletas-morpho-parecem-desaparecer-gracas-ao-azul-iridescente"
+        },
+        {
+          "titulo": "ICMBio – guia de borboletas frugívoras",
+          "url": "https://www.gov.br/icmbio/pt-br/assuntos/monitoramento/guia_identificacao_de_borboletas_mata_atlantica_sul.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Frutos caídos na Pesquisa FAPESP; M. helenor no guia de borboletas frugívoras do ICMBio."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/152097129/large.jpeg",
+          "alt": "Uma morfo-azul pousada sobre um pedaço de cana-de-açúcar no chão, com as asas fechadas mostrando o lado de baixo marrom-escuro, borda listrada de vermelho e branco e ocelos amarelos e vermelhos.\n\nFoto: Carlos Alexandre Mattos Raposo (CC BY), via iNaturalist: https://www.inaturalist.org/observations/91908320"
+        },
+        "bluesky": {
+          "principal": "🦋 Borboleta-azul\n🔬 Morpho helenor\n🌳 Mata Atlântica · Amazônia · Cerrado\n\n💡 Néctar? Que nada: a morfo-azul adulta se alimenta de frutas caídas que estão apodrecendo no chão.",
+          "resposta": "📚 Fonte: Revista Pesquisa FAPESP\nhttps://revistapesquisa.fapesp.br/borboletas-morpho-parecem-desaparecer-gracas-ao-azul-iridescente\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/81741\n📷 Carlos Alexandre Mattos Raposo (CC BY)"
+        },
+        "x": "🦋 Borboleta-azul (Morpho helenor)\n\n💡 Néctar? Que nada: a morfo-azul adulta se alimenta de frutas caídas que estão apodrecendo no chão.",
+        "threads": "🦋 Borboleta-azul\n🔬 Morpho helenor\n🌳 Mata Atlântica · Amazônia · Cerrado\n\n💡 A dieta natural dos adultos é de frutos caídos em fermentação. Por isso ela entra no grupo das borboletas frugívoras, que o ICMBio usa no monitoramento da biodiversidade.",
+        "mastodon": "🦋 Borboleta-azul\n🔬 Morpho helenor\n🌳 Mata Atlântica · Amazônia · Cerrado\n\n💡 A dieta natural dos adultos é de frutos caídos em fermentação. Por isso ela entra no grupo das borboletas frugívoras, que o ICMBio usa no monitoramento da biodiversidade.\n\n#BiodiversidadeBrasileira #Insetos #MataAtlântica",
+        "instagram": "🦋 Borboleta-azul\n🔬 Morpho helenor\n🌳 Mata Atlântica · Amazônia · Cerrado\n\n💡 A dieta natural dos adultos é de frutos caídos em fermentação. Por isso ela entra no grupo das borboletas frugívoras, que o ICMBio usa no monitoramento da biodiversidade.\n\n📚 Fontes:\nRevista Pesquisa FAPESP: https://revistapesquisa.fapesp.br/borboletas-morpho-parecem-desaparecer-gracas-ao-azul-iridescente\nICMBio – guia de borboletas frugívoras: https://www.gov.br/icmbio/pt-br/assuntos/monitoramento/guia_identificacao_de_borboletas_mata_atlantica_sul.pdf\n📷 Carlos Alexandre Mattos Raposo (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Insetos #MataAtlântica"
+      }
+    },
+    {
+      "id": "borboleta-azul-07",
+      "categoria": "ciencia",
+      "curto": "Para pegar morfos, cientistas usam isca de banana amassada com caldo de cana, fermentada por dois dias.",
+      "longo": "No estudo da Serra do Japi, as borboletas foram atraídas com uma mistura de banana amassada e caldo de cana fermentada por pelo menos 48 horas, imitando as frutas passadas que elas comem.",
+      "fontes": [
+        {
+          "titulo": "Revista Pesquisa FAPESP",
+          "url": "https://revistapesquisa.fapesp.br/borboletas-morpho-parecem-desaparecer-gracas-ao-azul-iridescente"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Isca e 48 h conferidas na Pesquisa FAPESP."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/10284500/large.jpeg",
+          "alt": "Uma morfo-azul pousada no chão de mata, entre capim e folhas secas, com as asas entreabertas: uma face aparece azul-celeste brilhante com borda preta e pintinhas brancas, e a outra mostra o lado de baixo marrom com ocelos.\n\nFoto: B. Phalan (CC BY), via iNaturalist: https://www.inaturalist.org/observations/7817766"
+        },
+        "bluesky": {
+          "principal": "🦋 Borboleta-azul\n🔬 Morpho helenor\n🌳 Mata Atlântica · Amazônia · Cerrado\n\n💡 Para pegar morfos, cientistas usam isca de banana amassada com caldo de cana, fermentada por dois dias.",
+          "resposta": "📚 Fonte: Revista Pesquisa FAPESP\nhttps://revistapesquisa.fapesp.br/borboletas-morpho-parecem-desaparecer-gracas-ao-azul-iridescente\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/81741\n📷 B. Phalan (CC BY)"
+        },
+        "x": "🦋 Borboleta-azul (Morpho helenor)\n\n💡 Para pegar morfos, cientistas usam isca de banana amassada com caldo de cana, fermentada por dois dias.",
+        "threads": "🦋 Borboleta-azul\n🔬 Morpho helenor\n🌳 Mata Atlântica · Amazônia · Cerrado\n\n💡 No estudo da Serra do Japi, as borboletas foram atraídas com uma mistura de banana amassada e caldo de cana fermentada por pelo menos 48 horas, imitando as frutas passadas que elas comem.",
+        "mastodon": "🦋 Borboleta-azul\n🔬 Morpho helenor\n🌳 Mata Atlântica · Amazônia · Cerrado\n\n💡 No estudo da Serra do Japi, as borboletas foram atraídas com uma mistura de banana amassada e caldo de cana fermentada por pelo menos 48 horas, imitando as frutas passadas que elas comem.\n\n#BiodiversidadeBrasileira #Insetos #MataAtlântica",
+        "instagram": "🦋 Borboleta-azul\n🔬 Morpho helenor\n🌳 Mata Atlântica · Amazônia · Cerrado\n\n💡 No estudo da Serra do Japi, as borboletas foram atraídas com uma mistura de banana amassada e caldo de cana fermentada por pelo menos 48 horas, imitando as frutas passadas que elas comem.\n\n📚 Fontes:\nRevista Pesquisa FAPESP: https://revistapesquisa.fapesp.br/borboletas-morpho-parecem-desaparecer-gracas-ao-azul-iridescente\n📷 B. Phalan (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Insetos #MataAtlântica"
+      }
+    },
+    {
+      "id": "borboleta-azul-08",
+      "categoria": "ciencia",
+      "curto": "Cada escama azul tem na base uma película de quitina com só uns 220 nanômetros de espessura.",
+      "longo": "Um estudo das escamas da Morpho helenor mostrou que o azul vem de duas estruturas afinadas entre si: uma película fina na base da escama, com cerca de 220 nm de espessura, e camadas empilhadas nas nervuras. Juntas, elas produzem um azul saturado.",
+      "fontes": [
+        {
+          "titulo": "Artigo científico (PMC)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4841846"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Lâmina de ~220 nm e multicamadas nas nervuras conferidas no artigo (PMC4841846)."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/112291202/large.jpeg",
+          "alt": "Uma morfo-azul pousada de lado no chão de terra, com as asas fechadas. O lado de baixo é marrom, com faixas brancas e alaranjadas na borda e uma fileira de manchas redondas em forma de olho.\n\nFoto: Amanda Montanhini (CC0), via iNaturalist: https://www.inaturalist.org/observations/69229043"
+        },
+        "bluesky": {
+          "principal": "🦋 Borboleta-azul\n🔬 Morpho helenor\n🌳 Mata Atlântica · Amazônia · Cerrado\n\n💡 Cada escama azul tem na base uma película de quitina com só uns 220 nanômetros de espessura.",
+          "resposta": "📚 Fonte: Artigo científico (PMC)\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC4841846\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/81741\n📷 Amanda Montanhini (CC0)"
+        },
+        "x": "🦋 Borboleta-azul (Morpho helenor)\n\n💡 Cada escama azul tem na base uma película de quitina com só uns 220 nanômetros de espessura.",
+        "threads": "🦋 Borboleta-azul\n🔬 Morpho helenor\n🌳 Mata Atlântica · Amazônia · Cerrado\n\n💡 Um estudo das escamas da Morpho helenor mostrou que o azul vem de duas estruturas afinadas entre si: uma película fina na base da escama, com cerca de 220 nm de espessura, e camadas empilhadas nas nervuras. Juntas, elas produzem um azul saturado.",
+        "mastodon": "🦋 Borboleta-azul\n🔬 Morpho helenor\n🌳 Mata Atlântica · Amazônia · Cerrado\n\n💡 Um estudo das escamas da Morpho helenor mostrou que o azul vem de duas estruturas afinadas entre si: uma película fina na base da escama, com cerca de 220 nm de espessura, e camadas empilhadas nas nervuras. Juntas, elas produzem um azul saturado.\n\n#BiodiversidadeBrasileira #Insetos #MataAtlântica",
+        "instagram": "🦋 Borboleta-azul\n🔬 Morpho helenor\n🌳 Mata Atlântica · Amazônia · Cerrado\n\n💡 Um estudo das escamas da Morpho helenor mostrou que o azul vem de duas estruturas afinadas entre si: uma película fina na base da escama, com cerca de 220 nm de espessura, e camadas empilhadas nas nervuras. Juntas, elas produzem um azul saturado.\n\n📚 Fontes:\nArtigo científico (PMC): https://pmc.ncbi.nlm.nih.gov/articles/PMC4841846\n📷 Amanda Montanhini (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Insetos #MataAtlântica"
+      }
+    },
+    {
+      "id": "borboleta-azul-09",
+      "categoria": "aparencia",
+      "curto": "Embaixo das escamas azuis há escamas escuras com melanina, que funcionam como um fundo preto e deixam o azul mais vivo.",
+      "longo": "As escamas de cobertura são transparentes, sem pigmento. Por baixo delas ficam escamas com pigmento do tipo melanina, que absorvem a luz que escapa e evitam que o azul fique desbotado.",
+      "fontes": [
+        {
+          "titulo": "Artigo científico (PMC)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4841846"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Escamas de cobertura sem pigmento e escamas de fundo com melanina conferidas no artigo."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/152097129/large.jpeg",
+          "alt": "Uma morfo-azul pousada sobre um pedaço de cana-de-açúcar no chão, com as asas fechadas mostrando o lado de baixo marrom-escuro, borda listrada de vermelho e branco e ocelos amarelos e vermelhos.\n\nFoto: Carlos Alexandre Mattos Raposo (CC BY), via iNaturalist: https://www.inaturalist.org/observations/91908320"
+        },
+        "bluesky": {
+          "principal": "🦋 Borboleta-azul\n🔬 Morpho helenor\n🌳 Mata Atlântica · Amazônia · Cerrado\n\n💡 Embaixo das escamas azuis há escamas escuras com melanina, que funcionam como um fundo preto e deixam o azul mais vivo.",
+          "resposta": "📚 Fonte: Artigo científico (PMC)\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC4841846\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/81741\n📷 Carlos Alexandre Mattos Raposo (CC BY)"
+        },
+        "x": "🦋 Borboleta-azul (Morpho helenor)\n\n💡 Embaixo das escamas azuis há escamas escuras com melanina, que funcionam como um fundo preto e deixam o azul mais vivo.",
+        "threads": "🦋 Borboleta-azul\n🔬 Morpho helenor\n🌳 Mata Atlântica · Amazônia · Cerrado\n\n💡 As escamas de cobertura são transparentes, sem pigmento. Por baixo delas ficam escamas com pigmento do tipo melanina, que absorvem a luz que escapa e evitam que o azul fique desbotado.",
+        "mastodon": "🦋 Borboleta-azul\n🔬 Morpho helenor\n🌳 Mata Atlântica · Amazônia · Cerrado\n\n💡 As escamas de cobertura são transparentes, sem pigmento. Por baixo delas ficam escamas com pigmento do tipo melanina, que absorvem a luz que escapa e evitam que o azul fique desbotado.\n\n#BiodiversidadeBrasileira #Insetos #MataAtlântica",
+        "instagram": "🦋 Borboleta-azul\n🔬 Morpho helenor\n🌳 Mata Atlântica · Amazônia · Cerrado\n\n💡 As escamas de cobertura são transparentes, sem pigmento. Por baixo delas ficam escamas com pigmento do tipo melanina, que absorvem a luz que escapa e evitam que o azul fique desbotado.\n\n📚 Fontes:\nArtigo científico (PMC): https://pmc.ncbi.nlm.nih.gov/articles/PMC4841846\n📷 Carlos Alexandre Mattos Raposo (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Insetos #MataAtlântica"
+      }
+    },
+    {
+      "id": "borboleta-azul-10",
+      "categoria": "conservacao",
+      "curto": "Calor demais na fase de casulo deixa o azul da morfo mais apagado, alerta estudo sobre aquecimento global.",
+      "longo": "Pesquisadores do Smithsonian criaram pupas de Morpho helenor em diferentes temperaturas. No calor maior, mais pupas morreram, o desenvolvimento demorou e os adultos saíram com azul mais opaco, porque o espaço entre as microestruturas das escamas diminuiu.",
+      "fontes": [
+        {
+          "titulo": "eCycle (estudo do Smithsonian)",
+          "url": "https://www.ecycle.com.br/calor-pode-apagar-o-azul-brilhante-das-borboletas-morpho-aponta-estudo/"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Resultados conferidos na reportagem da eCycle (ago/2026) sobre o artigo na PNAS Nexus; a página do Smithsonian bloqueou o acesso. Reforçar com o artigo original."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/10284500/large.jpeg",
+          "alt": "Uma morfo-azul pousada no chão de mata, entre capim e folhas secas, com as asas entreabertas: uma face aparece azul-celeste brilhante com borda preta e pintinhas brancas, e a outra mostra o lado de baixo marrom com ocelos.\n\nFoto: B. Phalan (CC BY), via iNaturalist: https://www.inaturalist.org/observations/7817766"
+        },
+        "bluesky": {
+          "principal": "🦋 Borboleta-azul\n🔬 Morpho helenor\n🌳 Mata Atlântica · Amazônia · Cerrado\n\n💡 Calor demais na fase de casulo deixa o azul da morfo mais apagado, alerta estudo sobre aquecimento global.",
+          "resposta": "📚 Fonte: eCycle (estudo do Smithsonian)\nhttps://www.ecycle.com.br/calor-pode-apagar-o-azul-brilhante-das-borboletas-morpho-aponta-estudo/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/81741\n📷 B. Phalan (CC BY)"
+        },
+        "x": "🦋 Borboleta-azul (Morpho helenor)\n\n💡 Calor demais na fase de casulo deixa o azul da morfo mais apagado, alerta estudo sobre aquecimento global.",
+        "threads": "🦋 Borboleta-azul\n🔬 Morpho helenor\n🌳 Mata Atlântica · Amazônia · Cerrado\n\n💡 Pesquisadores do Smithsonian criaram pupas de Morpho helenor em diferentes temperaturas. No calor maior, mais pupas morreram, o desenvolvimento demorou e os adultos saíram com azul mais opaco, porque o espaço entre as microestruturas das escamas diminuiu.",
+        "mastodon": "🦋 Borboleta-azul\n🔬 Morpho helenor\n🌳 Mata Atlântica · Amazônia · Cerrado\n\n💡 Pesquisadores do Smithsonian criaram pupas de Morpho helenor em diferentes temperaturas. No calor maior, mais pupas morreram, o desenvolvimento demorou e os adultos saíram com azul mais opaco, porque o espaço entre as microestruturas das escamas diminuiu.\n\n#BiodiversidadeBrasileira #Insetos #MataAtlântica",
+        "instagram": "🦋 Borboleta-azul\n🔬 Morpho helenor\n🌳 Mata Atlântica · Amazônia · Cerrado\n\n💡 Pesquisadores do Smithsonian criaram pupas de Morpho helenor em diferentes temperaturas. No calor maior, mais pupas morreram, o desenvolvimento demorou e os adultos saíram com azul mais opaco, porque o espaço entre as microestruturas das escamas diminuiu.\n\n📚 Fontes:\neCycle (estudo do Smithsonian): https://www.ecycle.com.br/calor-pode-apagar-o-azul-brilhante-das-borboletas-morpho-aponta-estudo/\n📷 B. Phalan (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Insetos #MataAtlântica"
+      }
+    },
+    {
+      "id": "borboleta-azul-11",
+      "categoria": "ciencia",
+      "curto": "A diferença no azul causada pelo calor seria percebida por aves e por outras morfos, segundo modelos de visão.",
+      "longo": "Modelos que imitam a visão de aves predadoras e de outras borboletas Morpho indicam que o azul mais opaco das borboletas criadas no calor seria notado por eles. Ainda não se sabe se isso afeta a sobrevivência ou a escolha de parceiros.",
+      "fontes": [
+        {
+          "titulo": "eCycle (estudo do Smithsonian)",
+          "url": "https://www.ecycle.com.br/calor-pode-apagar-o-azul-brilhante-das-borboletas-morpho-aponta-estudo/"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Percepção por aves e coespecíficos e incerteza sobre efeitos conferidas na eCycle."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/112291202/large.jpeg",
+          "alt": "Uma morfo-azul pousada de lado no chão de terra, com as asas fechadas. O lado de baixo é marrom, com faixas brancas e alaranjadas na borda e uma fileira de manchas redondas em forma de olho.\n\nFoto: Amanda Montanhini (CC0), via iNaturalist: https://www.inaturalist.org/observations/69229043"
+        },
+        "bluesky": {
+          "principal": "🦋 Borboleta-azul\n🔬 Morpho helenor\n🌳 Mata Atlântica · Amazônia · Cerrado\n\n💡 A diferença no azul causada pelo calor seria percebida por aves e por outras morfos, segundo modelos de visão.",
+          "resposta": "📚 Fonte: eCycle (estudo do Smithsonian)\nhttps://www.ecycle.com.br/calor-pode-apagar-o-azul-brilhante-das-borboletas-morpho-aponta-estudo/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/81741\n📷 Amanda Montanhini (CC0)"
+        },
+        "x": "🦋 Borboleta-azul (Morpho helenor)\n\n💡 A diferença no azul causada pelo calor seria percebida por aves e por outras morfos, segundo modelos de visão.",
+        "threads": "🦋 Borboleta-azul\n🔬 Morpho helenor\n🌳 Mata Atlântica · Amazônia · Cerrado\n\n💡 Modelos que imitam a visão de aves predadoras e de outras borboletas Morpho indicam que o azul mais opaco das borboletas criadas no calor seria notado por eles. Ainda não se sabe se isso afeta a sobrevivência ou a escolha de parceiros.",
+        "mastodon": "🦋 Borboleta-azul\n🔬 Morpho helenor\n🌳 Mata Atlântica · Amazônia · Cerrado\n\n💡 Modelos que imitam a visão de aves predadoras e de outras borboletas Morpho indicam que o azul mais opaco das borboletas criadas no calor seria notado por eles. Ainda não se sabe se isso afeta a sobrevivência ou a escolha de parceiros.\n\n#BiodiversidadeBrasileira #Insetos #MataAtlântica",
+        "instagram": "🦋 Borboleta-azul\n🔬 Morpho helenor\n🌳 Mata Atlântica · Amazônia · Cerrado\n\n💡 Modelos que imitam a visão de aves predadoras e de outras borboletas Morpho indicam que o azul mais opaco das borboletas criadas no calor seria notado por eles. Ainda não se sabe se isso afeta a sobrevivência ou a escolha de parceiros.\n\n📚 Fontes:\neCycle (estudo do Smithsonian): https://www.ecycle.com.br/calor-pode-apagar-o-azul-brilhante-das-borboletas-morpho-aponta-estudo/\n📷 Amanda Montanhini (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Insetos #MataAtlântica"
+      }
+    },
+    {
+      "id": "borboleta-azul-12",
+      "categoria": "como-ajudar",
+      "curto": "Borboletas que comem frutas, como a morfo-azul, ajudam o ICMBio a medir a saúde das florestas protegidas.",
+      "longo": "O ICMBio monitora borboletas frugívoras em unidades de conservação da Mata Atlântica, do Cerrado e da Amazônia, e tem guias para identificá-las. Morpho helenor está no guia. Fotografar e registrar borboletas no iNaturalist também gera dados para a ciência.",
+      "fontes": [
+        {
+          "titulo": "ICMBio – guia de borboletas frugívoras",
+          "url": "https://www.gov.br/icmbio/pt-br/assuntos/monitoramento/guia_identificacao_de_borboletas_mata_atlantica_sul.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Programa de monitoramento em 3 biomas e presença de M. helenor no guia conferidos no PDF do ICMBio."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/152097129/large.jpeg",
+          "alt": "Uma morfo-azul pousada sobre um pedaço de cana-de-açúcar no chão, com as asas fechadas mostrando o lado de baixo marrom-escuro, borda listrada de vermelho e branco e ocelos amarelos e vermelhos.\n\nFoto: Carlos Alexandre Mattos Raposo (CC BY), via iNaturalist: https://www.inaturalist.org/observations/91908320"
+        },
+        "bluesky": {
+          "principal": "🦋 Borboleta-azul\n🔬 Morpho helenor\n🌳 Mata Atlântica · Amazônia · Cerrado\n\n💡 Borboletas que comem frutas, como a morfo-azul, ajudam o ICMBio a medir a saúde das florestas protegidas.",
+          "resposta": "📚 Fonte: ICMBio – guia de borboletas frugívoras\nhttps://www.gov.br/icmbio/pt-br/assuntos/monitoramento/guia_identificacao_de_borboletas_mata_atlantica_sul.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/81741\n📷 Carlos Alexandre Mattos Raposo (CC BY)"
+        },
+        "x": "🦋 Borboleta-azul (Morpho helenor)\n\n💡 Borboletas que comem frutas, como a morfo-azul, ajudam o ICMBio a medir a saúde das florestas protegidas.",
+        "threads": "🦋 Borboleta-azul\n🔬 Morpho helenor\n🌳 Mata Atlântica · Amazônia · Cerrado\n\n💡 O ICMBio monitora borboletas frugívoras em unidades de conservação da Mata Atlântica, do Cerrado e da Amazônia, e tem guias para identificá-las. Morpho helenor está no guia. Fotografar e registrar borboletas no iNaturalist também gera dados para a ciência.",
+        "mastodon": "🦋 Borboleta-azul\n🔬 Morpho helenor\n🌳 Mata Atlântica · Amazônia · Cerrado\n\n💡 O ICMBio monitora borboletas frugívoras em unidades de conservação da Mata Atlântica, do Cerrado e da Amazônia, e tem guias para identificá-las. Morpho helenor está no guia. Fotografar e registrar borboletas no iNaturalist também gera dados para a ciência.\n\n#BiodiversidadeBrasileira #Insetos #MataAtlântica",
+        "instagram": "🦋 Borboleta-azul\n🔬 Morpho helenor\n🌳 Mata Atlântica · Amazônia · Cerrado\n\n💡 O ICMBio monitora borboletas frugívoras em unidades de conservação da Mata Atlântica, do Cerrado e da Amazônia, e tem guias para identificá-las. Morpho helenor está no guia. Fotografar e registrar borboletas no iNaturalist também gera dados para a ciência.\n\n📚 Fontes:\nICMBio – guia de borboletas frugívoras: https://www.gov.br/icmbio/pt-br/assuntos/monitoramento/guia_identificacao_de_borboletas_mata_atlantica_sul.pdf\n📷 Carlos Alexandre Mattos Raposo (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Insetos #MataAtlântica"
+      }
+    },
+    {
+      "id": "borboleta-azul-13",
+      "categoria": "habitat",
+      "curto": "É comum na Mata Atlântica e ocorre em grande parte da América do Sul e da América Central.",
+      "longo": "A morfo-azul vive no interior de matas e é comum na Mata Atlântica. A espécie tem ampla distribuição, da América Central a boa parte da América do Sul, com registros também na Amazônia e no Cerrado brasileiros.",
+      "fontes": [
+        {
+          "titulo": "Revista Pesquisa FAPESP",
+          "url": "https://revistapesquisa.fapesp.br/borboletas-morpho-parecem-desaparecer-gracas-ao-azul-iridescente"
+        },
+        {
+          "titulo": "GBIF",
+          "url": "https://www.gbif.org/species/search?q=Morpho%20helenor"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Comum na Mata Atlântica e ampla distribuição na Pesquisa FAPESP; registros em PA, AM, MT e GO consultados na API do GBIF em 27/11/2026."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/10284500/large.jpeg",
+          "alt": "Uma morfo-azul pousada no chão de mata, entre capim e folhas secas, com as asas entreabertas: uma face aparece azul-celeste brilhante com borda preta e pintinhas brancas, e a outra mostra o lado de baixo marrom com ocelos.\n\nFoto: B. Phalan (CC BY), via iNaturalist: https://www.inaturalist.org/observations/7817766"
+        },
+        "bluesky": {
+          "principal": "🦋 Borboleta-azul\n🔬 Morpho helenor\n🌳 Mata Atlântica · Amazônia · Cerrado\n\n💡 É comum na Mata Atlântica e ocorre em grande parte da América do Sul e da América Central.",
+          "resposta": "📚 Fonte: Revista Pesquisa FAPESP\nhttps://revistapesquisa.fapesp.br/borboletas-morpho-parecem-desaparecer-gracas-ao-azul-iridescente\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/81741\n📷 B. Phalan (CC BY)"
+        },
+        "x": "🦋 Borboleta-azul (Morpho helenor)\n\n💡 É comum na Mata Atlântica e ocorre em grande parte da América do Sul e da América Central.",
+        "threads": "🦋 Borboleta-azul\n🔬 Morpho helenor\n🌳 Mata Atlântica · Amazônia · Cerrado\n\n💡 A morfo-azul vive no interior de matas e é comum na Mata Atlântica. A espécie tem ampla distribuição, da América Central a boa parte da América do Sul, com registros também na Amazônia e no Cerrado brasileiros.",
+        "mastodon": "🦋 Borboleta-azul\n🔬 Morpho helenor\n🌳 Mata Atlântica · Amazônia · Cerrado\n\n💡 A morfo-azul vive no interior de matas e é comum na Mata Atlântica. A espécie tem ampla distribuição, da América Central a boa parte da América do Sul, com registros também na Amazônia e no Cerrado brasileiros.\n\n#BiodiversidadeBrasileira #Insetos #MataAtlântica",
+        "instagram": "🦋 Borboleta-azul\n🔬 Morpho helenor\n🌳 Mata Atlântica · Amazônia · Cerrado\n\n💡 A morfo-azul vive no interior de matas e é comum na Mata Atlântica. A espécie tem ampla distribuição, da América Central a boa parte da América do Sul, com registros também na Amazônia e no Cerrado brasileiros.\n\n📚 Fontes:\nRevista Pesquisa FAPESP: https://revistapesquisa.fapesp.br/borboletas-morpho-parecem-desaparecer-gracas-ao-azul-iridescente\nGBIF: https://www.gbif.org/species/search?q=Morpho%20helenor\n📷 B. Phalan (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Insetos #MataAtlântica"
+      }
+    },
+    {
+      "id": "borboleta-azul-14",
+      "categoria": "curiosidade",
+      "curto": "Pousada, o azul não faz diferença: modelos no chão com asas azuis ou marrons foram bicados quase igual.",
+      "longo": "Num terceiro experimento, borboletas mortas foram presas ao chão. Houve marcas de bico em 13,5% das de asas azuis e em 16,5% das marrons. Ou seja, a proteção do azul parece funcionar mesmo é em voo.",
+      "fontes": [
+        {
+          "titulo": "Revista Pesquisa FAPESP",
+          "url": "https://revistapesquisa.fapesp.br/borboletas-morpho-parecem-desaparecer-gracas-ao-azul-iridescente"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "13,5% x 16,5% conferidos na Pesquisa FAPESP."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/112291202/large.jpeg",
+          "alt": "Uma morfo-azul pousada de lado no chão de terra, com as asas fechadas. O lado de baixo é marrom, com faixas brancas e alaranjadas na borda e uma fileira de manchas redondas em forma de olho.\n\nFoto: Amanda Montanhini (CC0), via iNaturalist: https://www.inaturalist.org/observations/69229043"
+        },
+        "bluesky": {
+          "principal": "🦋 Borboleta-azul\n🔬 Morpho helenor\n🌳 Mata Atlântica · Amazônia · Cerrado\n\n💡 Pousada, o azul não faz diferença: modelos no chão com asas azuis ou marrons foram bicados quase igual.",
+          "resposta": "📚 Fonte: Revista Pesquisa FAPESP\nhttps://revistapesquisa.fapesp.br/borboletas-morpho-parecem-desaparecer-gracas-ao-azul-iridescente\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/81741\n📷 Amanda Montanhini (CC0)"
+        },
+        "x": "🦋 Borboleta-azul (Morpho helenor)\n\n💡 Pousada, o azul não faz diferença: modelos no chão com asas azuis ou marrons foram bicados quase igual.",
+        "threads": "🦋 Borboleta-azul\n🔬 Morpho helenor\n🌳 Mata Atlântica · Amazônia · Cerrado\n\n💡 Num terceiro experimento, borboletas mortas foram presas ao chão. Houve marcas de bico em 13,5% das de asas azuis e em 16,5% das marrons. Ou seja, a proteção do azul parece funcionar mesmo é em voo.",
+        "mastodon": "🦋 Borboleta-azul\n🔬 Morpho helenor\n🌳 Mata Atlântica · Amazônia · Cerrado\n\n💡 Num terceiro experimento, borboletas mortas foram presas ao chão. Houve marcas de bico em 13,5% das de asas azuis e em 16,5% das marrons. Ou seja, a proteção do azul parece funcionar mesmo é em voo.\n\n#BiodiversidadeBrasileira #Insetos #MataAtlântica",
+        "instagram": "🦋 Borboleta-azul\n🔬 Morpho helenor\n🌳 Mata Atlântica · Amazônia · Cerrado\n\n💡 Num terceiro experimento, borboletas mortas foram presas ao chão. Houve marcas de bico em 13,5% das de asas azuis e em 16,5% das marrons. Ou seja, a proteção do azul parece funcionar mesmo é em voo.\n\n📚 Fontes:\nRevista Pesquisa FAPESP: https://revistapesquisa.fapesp.br/borboletas-morpho-parecem-desaparecer-gracas-ao-azul-iridescente\n📷 Amanda Montanhini (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Insetos #MataAtlântica"
+      }
+    },
+    {
+      "id": "borboleta-azul-15",
+      "categoria": "ciencia",
+      "curto": "Cobrir o azul de marrom não mudou a sobrevivência das borboletas no campo, outro achado curioso do estudo.",
+      "longo": "Quando os pesquisadores pintaram de marrom o azul da face de cima de 85 borboletas, a recaptura foi de 27%, contra 24% das 83 do grupo controle. A diferença não foi estatisticamente significativa.",
+      "fontes": [
+        {
+          "titulo": "Revista Pesquisa FAPESP",
+          "url": "https://revistapesquisa.fapesp.br/borboletas-morpho-parecem-desaparecer-gracas-ao-azul-iridescente"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "85 x 83 borboletas e 27% x 24% conferidos na Pesquisa FAPESP."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/152097129/large.jpeg",
+          "alt": "Uma morfo-azul pousada sobre um pedaço de cana-de-açúcar no chão, com as asas fechadas mostrando o lado de baixo marrom-escuro, borda listrada de vermelho e branco e ocelos amarelos e vermelhos.\n\nFoto: Carlos Alexandre Mattos Raposo (CC BY), via iNaturalist: https://www.inaturalist.org/observations/91908320"
+        },
+        "bluesky": {
+          "principal": "🦋 Borboleta-azul\n🔬 Morpho helenor\n🌳 Mata Atlântica · Amazônia · Cerrado\n\n💡 Cobrir o azul de marrom não mudou a sobrevivência das borboletas no campo, outro achado curioso do estudo.",
+          "resposta": "📚 Fonte: Revista Pesquisa FAPESP\nhttps://revistapesquisa.fapesp.br/borboletas-morpho-parecem-desaparecer-gracas-ao-azul-iridescente\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/81741\n📷 Carlos Alexandre Mattos Raposo (CC BY)"
+        },
+        "x": "🦋 Borboleta-azul (Morpho helenor)\n\n💡 Cobrir o azul de marrom não mudou a sobrevivência das borboletas no campo, outro achado curioso do estudo.",
+        "threads": "🦋 Borboleta-azul\n🔬 Morpho helenor\n🌳 Mata Atlântica · Amazônia · Cerrado\n\n💡 Quando os pesquisadores pintaram de marrom o azul da face de cima de 85 borboletas, a recaptura foi de 27%, contra 24% das 83 do grupo controle. A diferença não foi estatisticamente significativa.",
+        "mastodon": "🦋 Borboleta-azul\n🔬 Morpho helenor\n🌳 Mata Atlântica · Amazônia · Cerrado\n\n💡 Quando os pesquisadores pintaram de marrom o azul da face de cima de 85 borboletas, a recaptura foi de 27%, contra 24% das 83 do grupo controle. A diferença não foi estatisticamente significativa.\n\n#BiodiversidadeBrasileira #Insetos #MataAtlântica",
+        "instagram": "🦋 Borboleta-azul\n🔬 Morpho helenor\n🌳 Mata Atlântica · Amazônia · Cerrado\n\n💡 Quando os pesquisadores pintaram de marrom o azul da face de cima de 85 borboletas, a recaptura foi de 27%, contra 24% das 83 do grupo controle. A diferença não foi estatisticamente significativa.\n\n📚 Fontes:\nRevista Pesquisa FAPESP: https://revistapesquisa.fapesp.br/borboletas-morpho-parecem-desaparecer-gracas-ao-azul-iridescente\n📷 Carlos Alexandre Mattos Raposo (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Insetos #MataAtlântica"
+      }
+    }
+  ],
+  "atualizado_em": "2026-11-27",
+  "inaturalist_taxon_id": 81741
+}

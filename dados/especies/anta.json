@@ -1,0 +1,777 @@
+{
+  "id": "anta",
+  "nome": "anta",
+  "artigo": "a",
+  "cientifico": "Tapirus terrestris",
+  "grupo": "mamifero",
+  "emoji": "🐾",
+  "tipo": "conhecida",
+  "outros_nomes": [
+    "anta-brasileira",
+    "anta-sul-americana",
+    "anta-de-terras-baixas"
+  ],
+  "biomas": [
+    "Amazônia",
+    "Caatinga",
+    "Cerrado",
+    "Mata Atlântica",
+    "Pantanal"
+  ],
+  "endemica_brasil": false,
+  "status_brasil": {
+    "sigla": "VU",
+    "fonte": {
+      "titulo": "Portaria MMA nº 1.704/2026",
+      "url": "https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/saiba-mais/documentos-e-downloads/10-portaria-mma-no-1-704-de-16-de-junho-de-2026.pdf"
+    },
+    "nota": "Lista nacional vigente (Portaria MMA nº 1.704, de 16/06/2026, que substituiu os anexos da Portaria 444/2014, antes alterados pela 148/2022): Tapirus terrestris VU. A avaliação de 2012 do ICMBio considerou a espécie regionalmente extinta na Caatinga, mas expedições da INCAB-IPÊ (2023–2025) acharam populações residentes no bioma, por isso a Caatinga está nos biomas. Ficha SALVE inacessível (Cloudflare)."
+  },
+  "inaturalist_taxon_id": 861187,
+  "fotos": [
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/228255427/large.jpg",
+      "autor": "Thomas Galewski",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/133958526",
+      "largura": 2048,
+      "altura": 1365,
+      "descricao": "Uma anta de pelagem marrom sai do capim seco para uma estrada de terra, com a tromba curta voltada para baixo. A luz é dourada, de amanhecer ou fim de tarde."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/356637817/large.jpg",
+      "autor": "....Christopher Borges....",
+      "licenca": "cc-by-sa",
+      "link": "https://www.inaturalist.org/observations/201981293",
+      "largura": 2000,
+      "altura": 1333,
+      "descricao": "Um filhote de anta parado no meio de capim seco, de perfil para a câmera. A pelagem marrom tem listras e pintas brancas, e as orelhas têm a borda clara."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/579942193/large.jpg",
+      "autor": "Josh Noseworthy",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/320737089",
+      "largura": 2048,
+      "altura": 1536,
+      "descricao": "Uma anta nada num rio de água barrenta, só com a cabeça e o pescoço fora da água. Dá para ver a tromba curta, a orelha arredondada e a crina curta na nuca."
+    }
+  ],
+  "fatos": [
+    {
+      "id": "anta-01",
+      "categoria": "curiosidade",
+      "curto": "Dada como extinta na Caatinga em 2012, a anta foi reencontrada lá: há populações vivendo na Bahia e no Piauí.",
+      "longo": "Na avaliação de 2012, especialistas classificaram a anta como regionalmente extinta na Caatinga, com poucos dados. Entre 2023 e 2025, expedições da INCAB-IPÊ acharam sinais e um vídeo de armadilha fotográfica, e identificaram potenciais populações residentes na Bahia e no Piauí.",
+      "fontes": [
+        {
+          "titulo": "IPÊ",
+          "url": "https://ipe.org.br/noticias/pesquisadoras-encontram-populacoes-de-antas-em-regioes-de-caatinga-bioma-onde-a-especie-era-considerada-extinta"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Notícia do IPÊ (09/04/2025): 'Regionalmente Extinta' na Caatinga em 2012; expedições 2023, 2024 e 2025; vídeo de armadilha fotográfica; duas potenciais populações na BA e duas no PI; animais residentes."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/228255427/large.jpg",
+          "alt": "Uma anta de pelagem marrom sai do capim seco para uma estrada de terra, com a tromba curta voltada para baixo. A luz é dourada, de amanhecer ou fim de tarde.\n\nFoto: Thomas Galewski (CC BY), via iNaturalist: https://www.inaturalist.org/observations/133958526"
+        },
+        "bluesky": {
+          "principal": "🐾 Anta\n🔬 Tapirus terrestris\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Vulnerável no Brasil\n\n💡 Dada como extinta na Caatinga em 2012, a anta foi reencontrada lá: há populações vivendo na Bahia e no Piauí.",
+          "resposta": "📚 Fonte: IPÊ\nhttps://ipe.org.br/noticias/pesquisadoras-encontram-populacoes-de-antas-em-regioes-de-caatinga-bioma-onde-a-especie-era-considerada-extinta\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/861187\n📷 Thomas Galewski (CC BY)"
+        },
+        "x": "🐾 Anta (Tapirus terrestris)\n\n💡 Dada como extinta na Caatinga em 2012, a anta foi reencontrada lá: há populações vivendo na Bahia e no Piauí.",
+        "threads": "🐾 Anta\n🔬 Tapirus terrestris\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Vulnerável no Brasil\n\n💡 Na avaliação de 2012, especialistas classificaram a anta como regionalmente extinta na Caatinga, com poucos dados. Entre 2023 e 2025, expedições da INCAB-IPÊ acharam sinais e um vídeo de armadilha fotográfica, e identificaram potenciais populações residentes na Bahia e no Piauí.",
+        "mastodon": "🐾 Anta\n🔬 Tapirus terrestris\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Vulnerável no Brasil\n\n💡 Na avaliação de 2012, especialistas classificaram a anta como regionalmente extinta na Caatinga, com poucos dados. Entre 2023 e 2025, expedições da INCAB-IPÊ acharam sinais e um vídeo de armadilha fotográfica, e identificaram potenciais populações residentes na Bahia e no Piauí.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🐾 Anta\n🔬 Tapirus terrestris\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Vulnerável no Brasil\n\n💡 Na avaliação de 2012, especialistas classificaram a anta como regionalmente extinta na Caatinga, com poucos dados. Entre 2023 e 2025, expedições da INCAB-IPÊ acharam sinais e um vídeo de armadilha fotográfica, e identificaram potenciais populações residentes na Bahia e no Piauí.\n\n📚 Fontes:\nIPÊ: https://ipe.org.br/noticias/pesquisadoras-encontram-populacoes-de-antas-em-regioes-de-caatinga-bioma-onde-a-especie-era-considerada-extinta\n📷 Thomas Galewski (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "anta-02",
+      "categoria": "recorde",
+      "curto": "É o maior mamífero terrestre da América do Sul: um adulto pode chegar a 300 kg e passar de 2 metros de comprimento.",
+      "longo": "A anta-brasileira tem cerca de 1,10 m de altura e, em alguns casos, mais de 2 m de comprimento. Os adultos chegam a 300 kg, e as fêmeas costumam ser maiores que os machos.",
+      "fontes": [
+        {
+          "titulo": "ICMBio – PAN Ungulados",
+          "url": "https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/pan-ungulados/1-ciclo/produtos/2025-pan-ungulados-relatorio-tecnico-ipe-atropelamento-anta.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Relatório técnico INCAB-IPÊ (PAN Ungulados/ICMBio), item 1.3: maior mamífero terrestre da América do Sul, até 300 kg, ~1,10 m de altura, >2 m de comprimento, fêmeas em geral maiores."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/356637817/large.jpg",
+          "alt": "Um filhote de anta parado no meio de capim seco, de perfil para a câmera. A pelagem marrom tem listras e pintas brancas, e as orelhas têm a borda clara.\n\nFoto: ....Christopher Borges.... (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/201981293"
+        },
+        "bluesky": {
+          "principal": "🐾 Anta\n🔬 Tapirus terrestris\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Vulnerável no Brasil\n\n💡 É o maior mamífero terrestre da América do Sul: um adulto pode chegar a 300 kg e passar de 2 metros de comprimento.",
+          "resposta": "📚 Fonte: ICMBio – PAN Ungulados\nhttps://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/pan-ungulados/1-ciclo/produtos/2025-pan-ungulados-relatorio-tecnico-ipe-atropelamento-anta.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/861187\n📷 ....Christopher Borges.... (CC BY-SA)"
+        },
+        "x": "🐾 Anta (Tapirus terrestris)\n\n💡 É o maior mamífero terrestre da América do Sul: um adulto pode chegar a 300 kg e passar de 2 metros de comprimento.",
+        "threads": "🐾 Anta\n🔬 Tapirus terrestris\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Vulnerável no Brasil\n\n💡 A anta-brasileira tem cerca de 1,10 m de altura e, em alguns casos, mais de 2 m de comprimento. Os adultos chegam a 300 kg, e as fêmeas costumam ser maiores que os machos.",
+        "mastodon": "🐾 Anta\n🔬 Tapirus terrestris\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Vulnerável no Brasil\n\n💡 A anta-brasileira tem cerca de 1,10 m de altura e, em alguns casos, mais de 2 m de comprimento. Os adultos chegam a 300 kg, e as fêmeas costumam ser maiores que os machos.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🐾 Anta\n🔬 Tapirus terrestris\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Vulnerável no Brasil\n\n💡 A anta-brasileira tem cerca de 1,10 m de altura e, em alguns casos, mais de 2 m de comprimento. Os adultos chegam a 300 kg, e as fêmeas costumam ser maiores que os machos.\n\n📚 Fontes:\nICMBio – PAN Ungulados: https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/pan-ungulados/1-ciclo/produtos/2025-pan-ungulados-relatorio-tecnico-ipe-atropelamento-anta.pdf\n📷 ....Christopher Borges.... (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "anta-03",
+      "categoria": "aparencia",
+      "curto": "O filhote nasce com listras e pintas claras, num padrão que lembra uma melancia e o camufla na mata.",
+      "longo": "Os filhotes de anta têm a pelagem marcada por manchas e listras claras, que funcionam como camuflagem. Com o passar dos meses, o desenho vai sumindo até dar lugar à cor lisa e escura do adulto.",
+      "fontes": [
+        {
+          "titulo": "Dublin Zoo",
+          "url": "https://www.dublinzoo.ie/animal/tapir/"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Página do Dublin Zoo sobre Tapirus terrestris: filhotes com 'watermelon' spots and stripes para camuflagem, que somem em poucos meses. Fonte de nível inferior (zoológico); nenhuma fonte oficial brasileira aberta tratava do tema."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/579942193/large.jpg",
+          "alt": "Uma anta nada num rio de água barrenta, só com a cabeça e o pescoço fora da água. Dá para ver a tromba curta, a orelha arredondada e a crina curta na nuca.\n\nFoto: Josh Noseworthy (CC BY), via iNaturalist: https://www.inaturalist.org/observations/320737089"
+        },
+        "bluesky": {
+          "principal": "🐾 Anta\n🔬 Tapirus terrestris\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Vulnerável no Brasil\n\n💡 O filhote nasce com listras e pintas claras, num padrão que lembra uma melancia e o camufla na mata.",
+          "resposta": "📚 Fonte: Dublin Zoo\nhttps://www.dublinzoo.ie/animal/tapir/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/861187\n📷 Josh Noseworthy (CC BY)"
+        },
+        "x": "🐾 Anta (Tapirus terrestris)\n\n💡 O filhote nasce com listras e pintas claras, num padrão que lembra uma melancia e o camufla na mata.",
+        "threads": "🐾 Anta\n🔬 Tapirus terrestris\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Vulnerável no Brasil\n\n💡 Os filhotes de anta têm a pelagem marcada por manchas e listras claras, que funcionam como camuflagem. Com o passar dos meses, o desenho vai sumindo até dar lugar à cor lisa e escura do adulto.",
+        "mastodon": "🐾 Anta\n🔬 Tapirus terrestris\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Vulnerável no Brasil\n\n💡 Os filhotes de anta têm a pelagem marcada por manchas e listras claras, que funcionam como camuflagem. Com o passar dos meses, o desenho vai sumindo até dar lugar à cor lisa e escura do adulto.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🐾 Anta\n🔬 Tapirus terrestris\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Vulnerável no Brasil\n\n💡 Os filhotes de anta têm a pelagem marcada por manchas e listras claras, que funcionam como camuflagem. Com o passar dos meses, o desenho vai sumindo até dar lugar à cor lisa e escura do adulto.\n\n📚 Fontes:\nDublin Zoo: https://www.dublinzoo.ie/animal/tapir/\n📷 Josh Noseworthy (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "anta-04",
+      "categoria": "papel-ecologico",
+      "curto": "É chamada de 'jardineira da floresta': engole frutos inteiros e espalha as sementes pela mata nas fezes.",
+      "longo": "A anta engole os frutos com as sementes. Na passagem pelo intestino, muitas sementes ficam com a germinação facilitada, e o animal as leva para longe da planta-mãe. Como anda muito, ajuda a regenerar a vegetação, sobretudo a de sementes grandes.",
+      "fontes": [
+        {
+          "titulo": "ICMBio – PAN Ungulados",
+          "url": "https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/pan-ungulados/1-ciclo/produtos/2025-pan-ungulados-relatorio-tecnico-ipe-atropelamento-anta.pdf"
+        },
+        {
+          "titulo": "Agência FAPESP",
+          "url": "https://agencia.fapesp.br/56338"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Relatório INCAB-IPÊ: frutos engolidos inteiros, 'capacidade de germinação potencializada', 'JARDINEIRA DA FLORESTA'. Agência FAPESP (nov/2025): 'dispersoras de grandes sementes'."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/228255427/large.jpg",
+          "alt": "Uma anta de pelagem marrom sai do capim seco para uma estrada de terra, com a tromba curta voltada para baixo. A luz é dourada, de amanhecer ou fim de tarde.\n\nFoto: Thomas Galewski (CC BY), via iNaturalist: https://www.inaturalist.org/observations/133958526"
+        },
+        "bluesky": {
+          "principal": "🐾 Anta\n🔬 Tapirus terrestris\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Vulnerável no Brasil\n\n💡 É chamada de 'jardineira da floresta': engole frutos inteiros e espalha as sementes pela mata nas fezes.",
+          "resposta": "📚 Fonte: ICMBio – PAN Ungulados\nhttps://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/pan-ungulados/1-ciclo/produtos/2025-pan-ungulados-relatorio-tecnico-ipe-atropelamento-anta.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/861187\n📷 Thomas Galewski (CC BY)"
+        },
+        "x": "🐾 Anta (Tapirus terrestris)\n\n💡 É chamada de 'jardineira da floresta': engole frutos inteiros e espalha as sementes pela mata nas fezes.",
+        "threads": "🐾 Anta\n🔬 Tapirus terrestris\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Vulnerável no Brasil\n\n💡 A anta engole os frutos com as sementes. Na passagem pelo intestino, muitas sementes ficam com a germinação facilitada, e o animal as leva para longe da planta-mãe. Como anda muito, ajuda a regenerar a vegetação, sobretudo a de sementes grandes.",
+        "mastodon": "🐾 Anta\n🔬 Tapirus terrestris\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Vulnerável no Brasil\n\n💡 A anta engole os frutos com as sementes. Na passagem pelo intestino, muitas sementes ficam com a germinação facilitada, e o animal as leva para longe da planta-mãe. Como anda muito, ajuda a regenerar a vegetação, sobretudo a de sementes grandes.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🐾 Anta\n🔬 Tapirus terrestris\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Vulnerável no Brasil\n\n💡 A anta engole os frutos com as sementes. Na passagem pelo intestino, muitas sementes ficam com a germinação facilitada, e o animal as leva para longe da planta-mãe. Como anda muito, ajuda a regenerar a vegetação, sobretudo a de sementes grandes.\n\n📚 Fontes:\nICMBio – PAN Ungulados: https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/pan-ungulados/1-ciclo/produtos/2025-pan-ungulados-relatorio-tecnico-ipe-atropelamento-anta.pdf\nAgência FAPESP: https://agencia.fapesp.br/56338\n📷 Thomas Galewski (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "anta-05",
+      "categoria": "reproducao",
+      "curto": "A gestação dura de 13 a 14 meses, mais de um ano, e nasce um único filhote.",
+      "longo": "A gravidez da anta passa de um ano: dura cerca de 13 a 14 meses e termina com um filhote só. Depois do parto, a fêmea pode levar de 4 a 5 meses para entrar no cio de novo.",
+      "fontes": [
+        {
+          "titulo": "ICMBio – PAN Ungulados",
+          "url": "https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/pan-ungulados/1-ciclo/produtos/2025-pan-ungulados-relatorio-tecnico-ipe-atropelamento-anta.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Relatório INCAB-IPÊ: 'A gestação dura cerca de 13-14 meses, nascendo um único filhote'; cio 4–5 meses após o parto."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/356637817/large.jpg",
+          "alt": "Um filhote de anta parado no meio de capim seco, de perfil para a câmera. A pelagem marrom tem listras e pintas brancas, e as orelhas têm a borda clara.\n\nFoto: ....Christopher Borges.... (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/201981293"
+        },
+        "bluesky": {
+          "principal": "🐾 Anta\n🔬 Tapirus terrestris\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Vulnerável no Brasil\n\n💡 A gestação dura de 13 a 14 meses, mais de um ano, e nasce um único filhote.",
+          "resposta": "📚 Fonte: ICMBio – PAN Ungulados\nhttps://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/pan-ungulados/1-ciclo/produtos/2025-pan-ungulados-relatorio-tecnico-ipe-atropelamento-anta.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/861187\n📷 ....Christopher Borges.... (CC BY-SA)"
+        },
+        "x": "🐾 Anta (Tapirus terrestris)\n\n💡 A gestação dura de 13 a 14 meses, mais de um ano, e nasce um único filhote.",
+        "threads": "🐾 Anta\n🔬 Tapirus terrestris\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Vulnerável no Brasil\n\n💡 A gravidez da anta passa de um ano: dura cerca de 13 a 14 meses e termina com um filhote só. Depois do parto, a fêmea pode levar de 4 a 5 meses para entrar no cio de novo.",
+        "mastodon": "🐾 Anta\n🔬 Tapirus terrestris\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Vulnerável no Brasil\n\n💡 A gravidez da anta passa de um ano: dura cerca de 13 a 14 meses e termina com um filhote só. Depois do parto, a fêmea pode levar de 4 a 5 meses para entrar no cio de novo.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🐾 Anta\n🔬 Tapirus terrestris\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Vulnerável no Brasil\n\n💡 A gravidez da anta passa de um ano: dura cerca de 13 a 14 meses e termina com um filhote só. Depois do parto, a fêmea pode levar de 4 a 5 meses para entrar no cio de novo.\n\n📚 Fontes:\nICMBio – PAN Ungulados: https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/pan-ungulados/1-ciclo/produtos/2025-pan-ungulados-relatorio-tecnico-ipe-atropelamento-anta.pdf\n📷 ....Christopher Borges.... (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "anta-06",
+      "categoria": "comportamento",
+      "curto": "Nada muito bem e consegue usar o focinho comprido como snorkel para respirar escondida debaixo d'água.",
+      "longo": "A anta é uma ótima nadadora e vive muito perto de rios e matas ciliares. O focinho flexível, formado pelo lábio superior e pelo nariz, pode ficar para fora da água como um snorkel enquanto o resto do corpo fica submerso.",
+      "fontes": [
+        {
+          "titulo": "Dublin Zoo",
+          "url": "https://www.dublinzoo.ie/animal/tapir/"
+        },
+        {
+          "titulo": "ICMBio – PAN Ungulados",
+          "url": "https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/pan-ungulados/1-ciclo/produtos/2025-pan-ungulados-relatorio-tecnico-ipe-atropelamento-anta.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Dublin Zoo: 'strong swimmers', focinho 'made of their upper lip and nose' usado como snorkel. Relatório INCAB-IPÊ: habitat predominante em florestas ao longo de corpos d'água."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/579942193/large.jpg",
+          "alt": "Uma anta nada num rio de água barrenta, só com a cabeça e o pescoço fora da água. Dá para ver a tromba curta, a orelha arredondada e a crina curta na nuca.\n\nFoto: Josh Noseworthy (CC BY), via iNaturalist: https://www.inaturalist.org/observations/320737089"
+        },
+        "bluesky": {
+          "principal": "🐾 Anta\n🔬 Tapirus terrestris\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Vulnerável no Brasil\n\n💡 Nada muito bem e consegue usar o focinho comprido como snorkel para respirar escondida debaixo d'água.",
+          "resposta": "📚 Fonte: Dublin Zoo\nhttps://www.dublinzoo.ie/animal/tapir/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/861187\n📷 Josh Noseworthy (CC BY)"
+        },
+        "x": "🐾 Anta (Tapirus terrestris)\n\n💡 Nada muito bem e consegue usar o focinho comprido como snorkel para respirar escondida debaixo d'água.",
+        "threads": "🐾 Anta\n🔬 Tapirus terrestris\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Vulnerável no Brasil\n\n💡 A anta é uma ótima nadadora e vive muito perto de rios e matas ciliares. O focinho flexível, formado pelo lábio superior e pelo nariz, pode ficar para fora da água como um snorkel enquanto o resto do corpo fica submerso.",
+        "mastodon": "🐾 Anta\n🔬 Tapirus terrestris\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Vulnerável no Brasil\n\n💡 A anta é uma ótima nadadora e vive muito perto de rios e matas ciliares. O focinho flexível, formado pelo lábio superior e pelo nariz, pode ficar para fora da água como um snorkel enquanto o resto do corpo fica submerso.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🐾 Anta\n🔬 Tapirus terrestris\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Vulnerável no Brasil\n\n💡 A anta é uma ótima nadadora e vive muito perto de rios e matas ciliares. O focinho flexível, formado pelo lábio superior e pelo nariz, pode ficar para fora da água como um snorkel enquanto o resto do corpo fica submerso.\n\n📚 Fontes:\nDublin Zoo: https://www.dublinzoo.ie/animal/tapir/\nICMBio – PAN Ungulados: https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/pan-ungulados/1-ciclo/produtos/2025-pan-ungulados-relatorio-tecnico-ipe-atropelamento-anta.pdf\n📷 Josh Noseworthy (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "anta-07",
+      "categoria": "curiosidade",
+      "curto": "Parece um porco grande, mas seus parentes mais próximos são os cavalos e os rinocerontes.",
+      "longo": "A anta pertence à família Tapiridae, da ordem Perissodactyla, a mesma dos cavalos e dos rinocerontes. É o grupo dos chamados perissodáctilos.",
+      "fontes": [
+        {
+          "titulo": "ICMBio – PAN Ungulados",
+          "url": "https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/pan-ungulados/1-ciclo/produtos/2025-pan-ungulados-relatorio-tecnico-ipe-atropelamento-anta.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Relatório INCAB-IPÊ: 'pertence à Família Tapiridae da Ordem Perissodáctila e é aparentada de equinos e rinocerontes'."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/228255427/large.jpg",
+          "alt": "Uma anta de pelagem marrom sai do capim seco para uma estrada de terra, com a tromba curta voltada para baixo. A luz é dourada, de amanhecer ou fim de tarde.\n\nFoto: Thomas Galewski (CC BY), via iNaturalist: https://www.inaturalist.org/observations/133958526"
+        },
+        "bluesky": {
+          "principal": "🐾 Anta\n🔬 Tapirus terrestris\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Vulnerável no Brasil\n\n💡 Parece um porco grande, mas seus parentes mais próximos são os cavalos e os rinocerontes.",
+          "resposta": "📚 Fonte: ICMBio – PAN Ungulados\nhttps://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/pan-ungulados/1-ciclo/produtos/2025-pan-ungulados-relatorio-tecnico-ipe-atropelamento-anta.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/861187\n📷 Thomas Galewski (CC BY)"
+        },
+        "x": "🐾 Anta (Tapirus terrestris)\n\n💡 Parece um porco grande, mas seus parentes mais próximos são os cavalos e os rinocerontes.",
+        "threads": "🐾 Anta\n🔬 Tapirus terrestris\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Vulnerável no Brasil\n\n💡 A anta pertence à família Tapiridae, da ordem Perissodactyla, a mesma dos cavalos e dos rinocerontes. É o grupo dos chamados perissodáctilos.",
+        "mastodon": "🐾 Anta\n🔬 Tapirus terrestris\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Vulnerável no Brasil\n\n💡 A anta pertence à família Tapiridae, da ordem Perissodactyla, a mesma dos cavalos e dos rinocerontes. É o grupo dos chamados perissodáctilos.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🐾 Anta\n🔬 Tapirus terrestris\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Vulnerável no Brasil\n\n💡 A anta pertence à família Tapiridae, da ordem Perissodactyla, a mesma dos cavalos e dos rinocerontes. É o grupo dos chamados perissodáctilos.\n\n📚 Fontes:\nICMBio – PAN Ungulados: https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/pan-ungulados/1-ciclo/produtos/2025-pan-ungulados-relatorio-tecnico-ipe-atropelamento-anta.pdf\n📷 Thomas Galewski (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "anta-08",
+      "categoria": "conservacao",
+      "curto": "Em seis anos de monitoramento em Mato Grosso do Sul, 501 antas foram achadas mortas em rodovias.",
+      "longo": "Entre 2013 e 2019, a INCAB-IPÊ registrou 501 carcaças de antas nas estradas de Mato Grosso do Sul, uma média de 84 por ano. Três rodovias, a BR-267, a BR-262 e a MS-040, concentraram cerca de 80% dos casos.",
+      "fontes": [
+        {
+          "titulo": "ICMBio – PAN Ungulados",
+          "url": "https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/pan-ungulados/1-ciclo/produtos/2025-pan-ungulados-relatorio-tecnico-ipe-atropelamento-anta.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Relatório INCAB-IPÊ: mar/2013 a mar/2019, 501 carcaças, média de 84 antas atropeladas/ano; BR-267, BR-262 e MS-040 com ~80% dos registros."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/356637817/large.jpg",
+          "alt": "Um filhote de anta parado no meio de capim seco, de perfil para a câmera. A pelagem marrom tem listras e pintas brancas, e as orelhas têm a borda clara.\n\nFoto: ....Christopher Borges.... (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/201981293"
+        },
+        "bluesky": {
+          "principal": "🐾 Anta\n🔬 Tapirus terrestris\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Vulnerável no Brasil\n\n💡 Em seis anos de monitoramento em Mato Grosso do Sul, 501 antas foram achadas mortas em rodovias.",
+          "resposta": "📚 Fonte: ICMBio – PAN Ungulados\nhttps://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/pan-ungulados/1-ciclo/produtos/2025-pan-ungulados-relatorio-tecnico-ipe-atropelamento-anta.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/861187\n📷 ....Christopher Borges.... (CC BY-SA)"
+        },
+        "x": "🐾 Anta (Tapirus terrestris)\n\n💡 Em seis anos de monitoramento em Mato Grosso do Sul, 501 antas foram achadas mortas em rodovias.",
+        "threads": "🐾 Anta\n🔬 Tapirus terrestris\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Vulnerável no Brasil\n\n💡 Entre 2013 e 2019, a INCAB-IPÊ registrou 501 carcaças de antas nas estradas de Mato Grosso do Sul, uma média de 84 por ano. Três rodovias, a BR-267, a BR-262 e a MS-040, concentraram cerca de 80% dos casos.",
+        "mastodon": "🐾 Anta\n🔬 Tapirus terrestris\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Vulnerável no Brasil\n\n💡 Entre 2013 e 2019, a INCAB-IPÊ registrou 501 carcaças de antas nas estradas de Mato Grosso do Sul, uma média de 84 por ano. Três rodovias, a BR-267, a BR-262 e a MS-040, concentraram cerca de 80% dos casos.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🐾 Anta\n🔬 Tapirus terrestris\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Vulnerável no Brasil\n\n💡 Entre 2013 e 2019, a INCAB-IPÊ registrou 501 carcaças de antas nas estradas de Mato Grosso do Sul, uma média de 84 por ano. Três rodovias, a BR-267, a BR-262 e a MS-040, concentraram cerca de 80% dos casos.\n\n📚 Fontes:\nICMBio – PAN Ungulados: https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/pan-ungulados/1-ciclo/produtos/2025-pan-ungulados-relatorio-tecnico-ipe-atropelamento-anta.pdf\n📷 ....Christopher Borges.... (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "anta-09",
+      "categoria": "ciencia",
+      "curto": "Funciona como sentinela: agrotóxicos achados em antas no Cerrado depois apareceram também em moradores da região.",
+      "longo": "Entre 2015 e 2018, a INCAB-IPÊ detectou 13 compostos, entre eles nove pesticidas e quatro metais, em antas de Mato Grosso do Sul. Em 2023, exames em 94 moradores da mesma região encontraram agrotóxicos em 36 pessoas, confirmando o alerta dado pelos animais.",
+      "fontes": [
+        {
+          "titulo": "ICMBio – PAN Ungulados",
+          "url": "https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/pan-ungulados/1-ciclo/produtos/2025-pan-ungulados-release-agroquimicos-e-metais.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Release INCAB-IPÊ (PAN Ungulados/ICMBio): anta como 'espécie SENTINELA'; 13 compostos (9 pesticidas, 4 metais) em antas 2015–2018; 94 moradores de Nova Alvorada do Sul e Nova Andradina, 36 positivos."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/579942193/large.jpg",
+          "alt": "Uma anta nada num rio de água barrenta, só com a cabeça e o pescoço fora da água. Dá para ver a tromba curta, a orelha arredondada e a crina curta na nuca.\n\nFoto: Josh Noseworthy (CC BY), via iNaturalist: https://www.inaturalist.org/observations/320737089"
+        },
+        "bluesky": {
+          "principal": "🐾 Anta\n🔬 Tapirus terrestris\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Vulnerável no Brasil\n\n💡 Funciona como sentinela: agrotóxicos achados em antas no Cerrado depois apareceram também em moradores da região.",
+          "resposta": "📚 Fonte: ICMBio – PAN Ungulados\nhttps://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/pan-ungulados/1-ciclo/produtos/2025-pan-ungulados-release-agroquimicos-e-metais.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/861187\n📷 Josh Noseworthy (CC BY)"
+        },
+        "x": "🐾 Anta (Tapirus terrestris)\n\n💡 Funciona como sentinela: agrotóxicos achados em antas no Cerrado depois apareceram também em moradores da região.",
+        "threads": "🐾 Anta\n🔬 Tapirus terrestris\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Vulnerável no Brasil\n\n💡 Entre 2015 e 2018, a INCAB-IPÊ detectou 13 compostos, entre eles nove pesticidas e quatro metais, em antas de Mato Grosso do Sul. Em 2023, exames em 94 moradores da mesma região encontraram agrotóxicos em 36 pessoas, confirmando o alerta dado pelos animais.",
+        "mastodon": "🐾 Anta\n🔬 Tapirus terrestris\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Vulnerável no Brasil\n\n💡 Entre 2015 e 2018, a INCAB-IPÊ detectou 13 compostos, entre eles nove pesticidas e quatro metais, em antas de Mato Grosso do Sul. Em 2023, exames em 94 moradores da mesma região encontraram agrotóxicos em 36 pessoas, confirmando o alerta dado pelos animais.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🐾 Anta\n🔬 Tapirus terrestris\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Vulnerável no Brasil\n\n💡 Entre 2015 e 2018, a INCAB-IPÊ detectou 13 compostos, entre eles nove pesticidas e quatro metais, em antas de Mato Grosso do Sul. Em 2023, exames em 94 moradores da mesma região encontraram agrotóxicos em 36 pessoas, confirmando o alerta dado pelos animais.\n\n📚 Fontes:\nICMBio – PAN Ungulados: https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/pan-ungulados/1-ciclo/produtos/2025-pan-ungulados-release-agroquimicos-e-metais.pdf\n📷 Josh Noseworthy (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "anta-10",
+      "categoria": "aparencia",
+      "curto": "O focinho comprido e flexível, chamado probóscide, funciona como uma pequena tromba para pegar folhas e frutos.",
+      "longo": "A anta tem uma probóscide, formada pelo lábio superior e pelo nariz, que se dobra e agarra. Ela usa essa 'mini tromba' para puxar folhas, brotos e frutos e também para farejar o ambiente.",
+      "fontes": [
+        {
+          "titulo": "ICMBio – PAN Ungulados",
+          "url": "https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/pan-ungulados/1-ciclo/produtos/2025-pan-ungulados-relatorio-tecnico-ipe-atropelamento-anta.pdf"
+        },
+        {
+          "titulo": "Dublin Zoo",
+          "url": "https://www.dublinzoo.ie/animal/tapir/"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Relatório INCAB-IPÊ: 'Possui uma probóscide, que utiliza para a alimentação'. Dublin Zoo: focinho preênsil usado para farejar e agarrar comida."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/228255427/large.jpg",
+          "alt": "Uma anta de pelagem marrom sai do capim seco para uma estrada de terra, com a tromba curta voltada para baixo. A luz é dourada, de amanhecer ou fim de tarde.\n\nFoto: Thomas Galewski (CC BY), via iNaturalist: https://www.inaturalist.org/observations/133958526"
+        },
+        "bluesky": {
+          "principal": "🐾 Anta\n🔬 Tapirus terrestris\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Vulnerável no Brasil\n\n💡 O focinho comprido e flexível, chamado probóscide, funciona como uma pequena tromba para pegar folhas e frutos.",
+          "resposta": "📚 Fonte: ICMBio – PAN Ungulados\nhttps://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/pan-ungulados/1-ciclo/produtos/2025-pan-ungulados-relatorio-tecnico-ipe-atropelamento-anta.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/861187\n📷 Thomas Galewski (CC BY)"
+        },
+        "x": "🐾 Anta (Tapirus terrestris)\n\n💡 O focinho comprido e flexível, chamado probóscide, funciona como uma pequena tromba para pegar folhas e frutos.",
+        "threads": "🐾 Anta\n🔬 Tapirus terrestris\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Vulnerável no Brasil\n\n💡 A anta tem uma probóscide, formada pelo lábio superior e pelo nariz, que se dobra e agarra. Ela usa essa 'mini tromba' para puxar folhas, brotos e frutos e também para farejar o ambiente.",
+        "mastodon": "🐾 Anta\n🔬 Tapirus terrestris\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Vulnerável no Brasil\n\n💡 A anta tem uma probóscide, formada pelo lábio superior e pelo nariz, que se dobra e agarra. Ela usa essa 'mini tromba' para puxar folhas, brotos e frutos e também para farejar o ambiente.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🐾 Anta\n🔬 Tapirus terrestris\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Vulnerável no Brasil\n\n💡 A anta tem uma probóscide, formada pelo lábio superior e pelo nariz, que se dobra e agarra. Ela usa essa 'mini tromba' para puxar folhas, brotos e frutos e também para farejar o ambiente.\n\n📚 Fontes:\nICMBio – PAN Ungulados: https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/pan-ungulados/1-ciclo/produtos/2025-pan-ungulados-relatorio-tecnico-ipe-atropelamento-anta.pdf\nDublin Zoo: https://www.dublinzoo.ie/animal/tapir/\n📷 Thomas Galewski (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "anta-11",
+      "categoria": "habitat",
+      "curto": "Cada anta usa em média mais de 500 hectares, e divide boa parte dessa área com vizinhas, sem defender território.",
+      "longo": "A área de uso de uma anta é grande, em média mais de 500 hectares, com matas na beira de rios como ambiente preferido. Ela compartilha grande parte desse espaço com outras antas e não mostra sinais de defesa de território.",
+      "fontes": [
+        {
+          "titulo": "ICMBio – PAN Ungulados",
+          "url": "https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/pan-ungulados/1-ciclo/produtos/2025-pan-ungulados-relatorio-tecnico-ipe-atropelamento-anta.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Relatório INCAB-IPÊ: área de uso 'em média de mais de 500 hectares'; compartilha com outras antas, 'não apresentando quaisquer indícios de defesa de território'; habitat florestal ripário."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/356637817/large.jpg",
+          "alt": "Um filhote de anta parado no meio de capim seco, de perfil para a câmera. A pelagem marrom tem listras e pintas brancas, e as orelhas têm a borda clara.\n\nFoto: ....Christopher Borges.... (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/201981293"
+        },
+        "bluesky": {
+          "principal": "🐾 Anta\n🔬 Tapirus terrestris\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Vulnerável no Brasil\n\n💡 Cada anta usa em média mais de 500 hectares, e divide boa parte dessa área com vizinhas, sem defender território.",
+          "resposta": "📚 Fonte: ICMBio – PAN Ungulados\nhttps://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/pan-ungulados/1-ciclo/produtos/2025-pan-ungulados-relatorio-tecnico-ipe-atropelamento-anta.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/861187\n📷 ....Christopher Borges.... (CC BY-SA)"
+        },
+        "x": "🐾 Anta (Tapirus terrestris)\n\n💡 Cada anta usa em média mais de 500 hectares, e divide boa parte dessa área com vizinhas, sem defender território.",
+        "threads": "🐾 Anta\n🔬 Tapirus terrestris\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Vulnerável no Brasil\n\n💡 A área de uso de uma anta é grande, em média mais de 500 hectares, com matas na beira de rios como ambiente preferido. Ela compartilha grande parte desse espaço com outras antas e não mostra sinais de defesa de território.",
+        "mastodon": "🐾 Anta\n🔬 Tapirus terrestris\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Vulnerável no Brasil\n\n💡 A área de uso de uma anta é grande, em média mais de 500 hectares, com matas na beira de rios como ambiente preferido. Ela compartilha grande parte desse espaço com outras antas e não mostra sinais de defesa de território.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🐾 Anta\n🔬 Tapirus terrestris\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Vulnerável no Brasil\n\n💡 A área de uso de uma anta é grande, em média mais de 500 hectares, com matas na beira de rios como ambiente preferido. Ela compartilha grande parte desse espaço com outras antas e não mostra sinais de defesa de território.\n\n📚 Fontes:\nICMBio – PAN Ungulados: https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/pan-ungulados/1-ciclo/produtos/2025-pan-ungulados-relatorio-tecnico-ipe-atropelamento-anta.pdf\n📷 ....Christopher Borges.... (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "anta-12",
+      "categoria": "cultura",
+      "curto": "Chamar alguém de 'anta' como insulto não faz sentido, e uma campanha do IPÊ quer transformar o nome em elogio.",
+      "longo": "No Brasil, 'anta' virou sinônimo de pessoa pouco inteligente. A campanha #antaÉelogio, do IPÊ, combate essa associação e lembra o papel enorme do animal na floresta, como dispersor de sementes.",
+      "fontes": [
+        {
+          "titulo": "IPÊ",
+          "url": "https://ipe.org.br/?p=2126"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "IPÊ, texto do Dia Mundial da Anta (26/04/2022): campanha #antaÉelogio contra a associação pejorativa da anta com baixa inteligência; anta leva sementes de uma área para outra."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/579942193/large.jpg",
+          "alt": "Uma anta nada num rio de água barrenta, só com a cabeça e o pescoço fora da água. Dá para ver a tromba curta, a orelha arredondada e a crina curta na nuca.\n\nFoto: Josh Noseworthy (CC BY), via iNaturalist: https://www.inaturalist.org/observations/320737089"
+        },
+        "bluesky": {
+          "principal": "🐾 Anta\n🔬 Tapirus terrestris\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Vulnerável no Brasil\n\n💡 Chamar alguém de 'anta' como insulto não faz sentido, e uma campanha do IPÊ quer transformar o nome em elogio.",
+          "resposta": "📚 Fonte: IPÊ\nhttps://ipe.org.br/?p=2126\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/861187\n📷 Josh Noseworthy (CC BY)"
+        },
+        "x": "🐾 Anta (Tapirus terrestris)\n\n💡 Chamar alguém de 'anta' como insulto não faz sentido, e uma campanha do IPÊ quer transformar o nome em elogio.",
+        "threads": "🐾 Anta\n🔬 Tapirus terrestris\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Vulnerável no Brasil\n\n💡 No Brasil, 'anta' virou sinônimo de pessoa pouco inteligente. A campanha #antaÉelogio, do IPÊ, combate essa associação e lembra o papel enorme do animal na floresta, como dispersor de sementes.",
+        "mastodon": "🐾 Anta\n🔬 Tapirus terrestris\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Vulnerável no Brasil\n\n💡 No Brasil, 'anta' virou sinônimo de pessoa pouco inteligente. A campanha #antaÉelogio, do IPÊ, combate essa associação e lembra o papel enorme do animal na floresta, como dispersor de sementes.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🐾 Anta\n🔬 Tapirus terrestris\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Vulnerável no Brasil\n\n💡 No Brasil, 'anta' virou sinônimo de pessoa pouco inteligente. A campanha #antaÉelogio, do IPÊ, combate essa associação e lembra o papel enorme do animal na floresta, como dispersor de sementes.\n\n📚 Fontes:\nIPÊ: https://ipe.org.br/?p=2126\n📷 Josh Noseworthy (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "anta-13",
+      "categoria": "reproducao",
+      "curto": "Reprodução em câmera lenta: a anta amadurece aos 4 anos e tem um filhote a cada um ano e meio a dois anos.",
+      "longo": "Machos e fêmeas atingem a maturidade sexual por volta dos quatro anos. Uma fêmea costuma ter um filhote a cada 18 a 24 meses, e o intervalo pode chegar a três anos. Por isso, populações afetadas demoram muito para se recuperar.",
+      "fontes": [
+        {
+          "titulo": "ICMBio – PAN Ungulados",
+          "url": "https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/pan-ungulados/1-ciclo/produtos/2025-pan-ungulados-relatorio-tecnico-ipe-atropelamento-anta.pdf"
+        },
+        {
+          "titulo": "IPÊ",
+          "url": "https://ipe.org.br/?p=2126"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Relatório INCAB-IPÊ: maturidade com cerca de quatro anos; um filhote a cada um ano e meio ou dois; recuperação lenta das populações. IPÊ (2022): 'intervalos entre nascimentos de até três anos'."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/228255427/large.jpg",
+          "alt": "Uma anta de pelagem marrom sai do capim seco para uma estrada de terra, com a tromba curta voltada para baixo. A luz é dourada, de amanhecer ou fim de tarde.\n\nFoto: Thomas Galewski (CC BY), via iNaturalist: https://www.inaturalist.org/observations/133958526"
+        },
+        "bluesky": {
+          "principal": "🐾 Anta\n🔬 Tapirus terrestris\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Vulnerável no Brasil\n\n💡 Reprodução em câmera lenta: a anta amadurece aos 4 anos e tem um filhote a cada um ano e meio a dois anos.",
+          "resposta": "📚 Fonte: ICMBio – PAN Ungulados\nhttps://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/pan-ungulados/1-ciclo/produtos/2025-pan-ungulados-relatorio-tecnico-ipe-atropelamento-anta.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/861187\n📷 Thomas Galewski (CC BY)"
+        },
+        "x": "🐾 Anta (Tapirus terrestris)\n\n💡 Reprodução em câmera lenta: a anta amadurece aos 4 anos e tem um filhote a cada um ano e meio a dois anos.",
+        "threads": "🐾 Anta\n🔬 Tapirus terrestris\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Vulnerável no Brasil\n\n💡 Machos e fêmeas atingem a maturidade sexual por volta dos quatro anos. Uma fêmea costuma ter um filhote a cada 18 a 24 meses, e o intervalo pode chegar a três anos. Por isso, populações afetadas demoram muito para se recuperar.",
+        "mastodon": "🐾 Anta\n🔬 Tapirus terrestris\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Vulnerável no Brasil\n\n💡 Machos e fêmeas atingem a maturidade sexual por volta dos quatro anos. Uma fêmea costuma ter um filhote a cada 18 a 24 meses, e o intervalo pode chegar a três anos. Por isso, populações afetadas demoram muito para se recuperar.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🐾 Anta\n🔬 Tapirus terrestris\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Vulnerável no Brasil\n\n💡 Machos e fêmeas atingem a maturidade sexual por volta dos quatro anos. Uma fêmea costuma ter um filhote a cada 18 a 24 meses, e o intervalo pode chegar a três anos. Por isso, populações afetadas demoram muito para se recuperar.\n\n📚 Fontes:\nICMBio – PAN Ungulados: https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/pan-ungulados/1-ciclo/produtos/2025-pan-ungulados-relatorio-tecnico-ipe-atropelamento-anta.pdf\nIPÊ: https://ipe.org.br/?p=2126\n📷 Thomas Galewski (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "anta-14",
+      "categoria": "comportamento",
+      "curto": "Sai para comer no fim da tarde e de madrugada, e passa as horas mais quentes descansando escondida na mata.",
+      "longo": "A anta é noturna e crepuscular. Ela come principalmente ao amanhecer e ao entardecer, e nas horas mais quentes do dia fica parada num lugar protegido da floresta. É solitária, mas às vezes aparece em par ou com o filhote.",
+      "fontes": [
+        {
+          "titulo": "ICMBio – PAN Ungulados",
+          "url": "https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/pan-ungulados/1-ciclo/produtos/2025-pan-ungulados-relatorio-tecnico-ipe-atropelamento-anta.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Relatório INCAB-IPÊ: 'animal noturno/crepuscular', forrageia ao amanhecer, descansa nas horas mais quentes escondida, retoma ao entardecer; solitária, às vezes casal ou fêmea com filhote."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/356637817/large.jpg",
+          "alt": "Um filhote de anta parado no meio de capim seco, de perfil para a câmera. A pelagem marrom tem listras e pintas brancas, e as orelhas têm a borda clara.\n\nFoto: ....Christopher Borges.... (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/201981293"
+        },
+        "bluesky": {
+          "principal": "🐾 Anta\n🔬 Tapirus terrestris\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Vulnerável no Brasil\n\n💡 Sai para comer no fim da tarde e de madrugada, e passa as horas mais quentes descansando escondida na mata.",
+          "resposta": "📚 Fonte: ICMBio – PAN Ungulados\nhttps://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/pan-ungulados/1-ciclo/produtos/2025-pan-ungulados-relatorio-tecnico-ipe-atropelamento-anta.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/861187\n📷 ....Christopher Borges.... (CC BY-SA)"
+        },
+        "x": "🐾 Anta (Tapirus terrestris)\n\n💡 Sai para comer no fim da tarde e de madrugada, e passa as horas mais quentes descansando escondida na mata.",
+        "threads": "🐾 Anta\n🔬 Tapirus terrestris\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Vulnerável no Brasil\n\n💡 A anta é noturna e crepuscular. Ela come principalmente ao amanhecer e ao entardecer, e nas horas mais quentes do dia fica parada num lugar protegido da floresta. É solitária, mas às vezes aparece em par ou com o filhote.",
+        "mastodon": "🐾 Anta\n🔬 Tapirus terrestris\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Vulnerável no Brasil\n\n💡 A anta é noturna e crepuscular. Ela come principalmente ao amanhecer e ao entardecer, e nas horas mais quentes do dia fica parada num lugar protegido da floresta. É solitária, mas às vezes aparece em par ou com o filhote.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🐾 Anta\n🔬 Tapirus terrestris\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Vulnerável no Brasil\n\n💡 A anta é noturna e crepuscular. Ela come principalmente ao amanhecer e ao entardecer, e nas horas mais quentes do dia fica parada num lugar protegido da floresta. É solitária, mas às vezes aparece em par ou com o filhote.\n\n📚 Fontes:\nICMBio – PAN Ungulados: https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/pan-ungulados/1-ciclo/produtos/2025-pan-ungulados-relatorio-tecnico-ipe-atropelamento-anta.pdf\n📷 ....Christopher Borges.... (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "anta-15",
+      "categoria": "ciencia",
+      "curto": "Pesquisadores a chamam de 'detetive ecológico': seguindo suas andanças, descobrem por onde criar corredores de mata.",
+      "longo": "Como anda longas distâncias entre fragmentos de floresta, a anta revela as rotas que a fauna usa na paisagem. O IPÊ monitorou 25 antas com rádio por 12 anos no Pontal do Paranapanema (SP) e usou esses dados para indicar áreas de restauração e corredores.",
+      "fontes": [
+        {
+          "titulo": "ICMBio – PAN Ungulados",
+          "url": "https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/pan-ungulados/1-ciclo/produtos/2025-pan-ungulados-relatorio-tecnico-ipe-atropelamento-anta.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Relatório INCAB-IPÊ: 'DETETIVE ECOLÓGICO ou ESPÉCIE PAISAGEM'; 25 antas com radiotelemetria por 12 anos no Pontal; dados usados para corredores e restauração."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/579942193/large.jpg",
+          "alt": "Uma anta nada num rio de água barrenta, só com a cabeça e o pescoço fora da água. Dá para ver a tromba curta, a orelha arredondada e a crina curta na nuca.\n\nFoto: Josh Noseworthy (CC BY), via iNaturalist: https://www.inaturalist.org/observations/320737089"
+        },
+        "bluesky": {
+          "principal": "🐾 Anta\n🔬 Tapirus terrestris\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Vulnerável no Brasil\n\n💡 Pesquisadores a chamam de 'detetive ecológico': seguindo suas andanças, descobrem por onde criar corredores de mata.",
+          "resposta": "📚 Fonte: ICMBio – PAN Ungulados\nhttps://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/pan-ungulados/1-ciclo/produtos/2025-pan-ungulados-relatorio-tecnico-ipe-atropelamento-anta.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/861187\n📷 Josh Noseworthy (CC BY)"
+        },
+        "x": "🐾 Anta (Tapirus terrestris)\n\n💡 Pesquisadores a chamam de 'detetive ecológico': seguindo suas andanças, descobrem por onde criar corredores de mata.",
+        "threads": "🐾 Anta\n🔬 Tapirus terrestris\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Vulnerável no Brasil\n\n💡 Como anda longas distâncias entre fragmentos de floresta, a anta revela as rotas que a fauna usa na paisagem. O IPÊ monitorou 25 antas com rádio por 12 anos no Pontal do Paranapanema (SP) e usou esses dados para indicar áreas de restauração e corredores.",
+        "mastodon": "🐾 Anta\n🔬 Tapirus terrestris\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Vulnerável no Brasil\n\n💡 Como anda longas distâncias entre fragmentos de floresta, a anta revela as rotas que a fauna usa na paisagem. O IPÊ monitorou 25 antas com rádio por 12 anos no Pontal do Paranapanema (SP) e usou esses dados para indicar áreas de restauração e corredores.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🐾 Anta\n🔬 Tapirus terrestris\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Vulnerável no Brasil\n\n💡 Como anda longas distâncias entre fragmentos de floresta, a anta revela as rotas que a fauna usa na paisagem. O IPÊ monitorou 25 antas com rádio por 12 anos no Pontal do Paranapanema (SP) e usou esses dados para indicar áreas de restauração e corredores.\n\n📚 Fontes:\nICMBio – PAN Ungulados: https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/pan-ungulados/1-ciclo/produtos/2025-pan-ungulados-relatorio-tecnico-ipe-atropelamento-anta.pdf\n📷 Josh Noseworthy (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "anta-16",
+      "categoria": "conservacao",
+      "curto": "Na Mata Atlântica do interior de SP, quanto mais picotada a floresta, menor a chance de encontrar antas.",
+      "longo": "Pesquisadores da Unesp usaram armadilhas fotográficas em 42 paisagens paulistas entre 2014 e 2019. A fragmentação reduziu a presença da anta, e o desenho da paisagem pesou mais que a quantidade total de floresta. A caça também cresce onde a mata é mais retalhada.",
+      "fontes": [
+        {
+          "titulo": "Agência FAPESP",
+          "url": "https://agencia.fapesp.br/56338"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Agência FAPESP (04/11/2025), 'Perda de hábitat ameaça anta-brasileira na Mata Atlântica': 42 paisagens, 2014–2019, Biological Conservation; configuração pesa mais que quantidade; caça aumenta em paisagens fragmentadas."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/228255427/large.jpg",
+          "alt": "Uma anta de pelagem marrom sai do capim seco para uma estrada de terra, com a tromba curta voltada para baixo. A luz é dourada, de amanhecer ou fim de tarde.\n\nFoto: Thomas Galewski (CC BY), via iNaturalist: https://www.inaturalist.org/observations/133958526"
+        },
+        "bluesky": {
+          "principal": "🐾 Anta\n🔬 Tapirus terrestris\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Vulnerável no Brasil\n\n💡 Na Mata Atlântica do interior de SP, quanto mais picotada a floresta, menor a chance de encontrar antas.",
+          "resposta": "📚 Fonte: Agência FAPESP\nhttps://agencia.fapesp.br/56338\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/861187\n📷 Thomas Galewski (CC BY)"
+        },
+        "x": "🐾 Anta (Tapirus terrestris)\n\n💡 Na Mata Atlântica do interior de SP, quanto mais picotada a floresta, menor a chance de encontrar antas.",
+        "threads": "🐾 Anta\n🔬 Tapirus terrestris\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Vulnerável no Brasil\n\n💡 Pesquisadores da Unesp usaram armadilhas fotográficas em 42 paisagens paulistas entre 2014 e 2019. A fragmentação reduziu a presença da anta, e o desenho da paisagem pesou mais que a quantidade total de floresta. A caça também cresce onde a mata é mais retalhada.",
+        "mastodon": "🐾 Anta\n🔬 Tapirus terrestris\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Vulnerável no Brasil\n\n💡 Pesquisadores da Unesp usaram armadilhas fotográficas em 42 paisagens paulistas entre 2014 e 2019. A fragmentação reduziu a presença da anta, e o desenho da paisagem pesou mais que a quantidade total de floresta. A caça também cresce onde a mata é mais retalhada.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🐾 Anta\n🔬 Tapirus terrestris\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Vulnerável no Brasil\n\n💡 Pesquisadores da Unesp usaram armadilhas fotográficas em 42 paisagens paulistas entre 2014 e 2019. A fragmentação reduziu a presença da anta, e o desenho da paisagem pesou mais que a quantidade total de floresta. A caça também cresce onde a mata é mais retalhada.\n\n📚 Fontes:\nAgência FAPESP: https://agencia.fapesp.br/56338\n📷 Thomas Galewski (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "anta-17",
+      "categoria": "alimentacao",
+      "curto": "É herbívora: come principalmente frutos, brotos e folhas, e num estudo provou frutos de 23 famílias de plantas.",
+      "longo": "A dieta da anta é feita de frutos, brotos e folhas. Um estudo citado pela National Geographic Brasil registrou o consumo de 58 tipos de frutos, de 23 famílias de plantas diferentes, o que mostra quantas espécies dependem dela para espalhar sementes.",
+      "fontes": [
+        {
+          "titulo": "ICMBio – PAN Ungulados",
+          "url": "https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/pan-ungulados/1-ciclo/produtos/2025-pan-ungulados-relatorio-tecnico-ipe-atropelamento-anta.pdf"
+        },
+        {
+          "titulo": "National Geographic Brasil",
+          "url": "https://www.nationalgeographicbrasil.com/animais/2020/04/jardineiras-da-floresta-ameaca-antas-poe-em-risco-biodiversidade-de-ecossistemas"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Relatório INCAB-IPÊ: herbívora, 'frutos, brotos e folhas'. NatGeo Brasil (2020): estudo com consumo de 58 frutos de 23 famílias de plantas."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/356637817/large.jpg",
+          "alt": "Um filhote de anta parado no meio de capim seco, de perfil para a câmera. A pelagem marrom tem listras e pintas brancas, e as orelhas têm a borda clara.\n\nFoto: ....Christopher Borges.... (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/201981293"
+        },
+        "bluesky": {
+          "principal": "🐾 Anta\n🔬 Tapirus terrestris\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Vulnerável no Brasil\n\n💡 É herbívora: come principalmente frutos, brotos e folhas, e num estudo provou frutos de 23 famílias de plantas.",
+          "resposta": "📚 Fonte: ICMBio – PAN Ungulados\nhttps://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/pan-ungulados/1-ciclo/produtos/2025-pan-ungulados-relatorio-tecnico-ipe-atropelamento-anta.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/861187\n📷 ....Christopher Borges.... (CC BY-SA)"
+        },
+        "x": "🐾 Anta (Tapirus terrestris)\n\n💡 É herbívora: come principalmente frutos, brotos e folhas, e num estudo provou frutos de 23 famílias de plantas.",
+        "threads": "🐾 Anta\n🔬 Tapirus terrestris\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Vulnerável no Brasil\n\n💡 A dieta da anta é feita de frutos, brotos e folhas. Um estudo citado pela National Geographic Brasil registrou o consumo de 58 tipos de frutos, de 23 famílias de plantas diferentes, o que mostra quantas espécies dependem dela para espalhar sementes.",
+        "mastodon": "🐾 Anta\n🔬 Tapirus terrestris\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Vulnerável no Brasil\n\n💡 A dieta da anta é feita de frutos, brotos e folhas. Um estudo citado pela National Geographic Brasil registrou o consumo de 58 tipos de frutos, de 23 famílias de plantas diferentes, o que mostra quantas espécies dependem dela para espalhar sementes.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🐾 Anta\n🔬 Tapirus terrestris\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Vulnerável no Brasil\n\n💡 A dieta da anta é feita de frutos, brotos e folhas. Um estudo citado pela National Geographic Brasil registrou o consumo de 58 tipos de frutos, de 23 famílias de plantas diferentes, o que mostra quantas espécies dependem dela para espalhar sementes.\n\n📚 Fontes:\nICMBio – PAN Ungulados: https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/pan-ungulados/1-ciclo/produtos/2025-pan-ungulados-relatorio-tecnico-ipe-atropelamento-anta.pdf\nNational Geographic Brasil: https://www.nationalgeographicbrasil.com/animais/2020/04/jardineiras-da-floresta-ameaca-antas-poe-em-risco-biodiversidade-de-ecossistemas\n📷 ....Christopher Borges.... (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "anta-18",
+      "categoria": "curiosidade",
+      "curto": "Em Campo Grande (MS), antas circulam dentro da cidade, em parques, avenidas e até em quintais.",
+      "longo": "Os registros de antas no perímetro urbano de Campo Grande ficaram tão frequentes que a INCAB-IPÊ criou, em 2021, o Projeto Antas Urbanas. Moradores ajudam enviando avistamentos por um grupo de WhatsApp, e os animais são monitorados com câmeras e coleiras.",
+      "fontes": [
+        {
+          "titulo": "IMASUL – INCAB-IPÊ",
+          "url": "https://www.imasul.ms.gov.br/wp-content/uploads/2025/02/83.017.022.2024-29.02.2024-RAA-01.2024-PROJETO-ANTAS-URBANAS-PATRICIA-MEDICI_compressed.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Relatório parcial 2021–2024 do Projeto Antas Urbanas (INCAB-IPÊ, protocolado no IMASUL): resgates em parques urbanos, avenidas, comércios e residências; projeto iniciado em 2021; grupo de WhatsApp de ciência cidadã; armadilhas fotográficas e capturas."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/579942193/large.jpg",
+          "alt": "Uma anta nada num rio de água barrenta, só com a cabeça e o pescoço fora da água. Dá para ver a tromba curta, a orelha arredondada e a crina curta na nuca.\n\nFoto: Josh Noseworthy (CC BY), via iNaturalist: https://www.inaturalist.org/observations/320737089"
+        },
+        "bluesky": {
+          "principal": "🐾 Anta\n🔬 Tapirus terrestris\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Vulnerável no Brasil\n\n💡 Em Campo Grande (MS), antas circulam dentro da cidade, em parques, avenidas e até em quintais.",
+          "resposta": "📚 Fonte: IMASUL – INCAB-IPÊ\nhttps://www.imasul.ms.gov.br/wp-content/uploads/2025/02/83.017.022.2024-29.02.2024-RAA-01.2024-PROJETO-ANTAS-URBANAS-PATRICIA-MEDICI_compressed.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/861187\n📷 Josh Noseworthy (CC BY)"
+        },
+        "x": "🐾 Anta (Tapirus terrestris)\n\n💡 Em Campo Grande (MS), antas circulam dentro da cidade, em parques, avenidas e até em quintais.",
+        "threads": "🐾 Anta\n🔬 Tapirus terrestris\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Vulnerável no Brasil\n\n💡 Os registros de antas no perímetro urbano de Campo Grande ficaram tão frequentes que a INCAB-IPÊ criou, em 2021, o Projeto Antas Urbanas. Moradores ajudam enviando avistamentos por um grupo de WhatsApp, e os animais são monitorados com câmeras e coleiras.",
+        "mastodon": "🐾 Anta\n🔬 Tapirus terrestris\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Vulnerável no Brasil\n\n💡 Os registros de antas no perímetro urbano de Campo Grande ficaram tão frequentes que a INCAB-IPÊ criou, em 2021, o Projeto Antas Urbanas. Moradores ajudam enviando avistamentos por um grupo de WhatsApp, e os animais são monitorados com câmeras e coleiras.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🐾 Anta\n🔬 Tapirus terrestris\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Vulnerável no Brasil\n\n💡 Os registros de antas no perímetro urbano de Campo Grande ficaram tão frequentes que a INCAB-IPÊ criou, em 2021, o Projeto Antas Urbanas. Moradores ajudam enviando avistamentos por um grupo de WhatsApp, e os animais são monitorados com câmeras e coleiras.\n\n📚 Fontes:\nIMASUL – INCAB-IPÊ: https://www.imasul.ms.gov.br/wp-content/uploads/2025/02/83.017.022.2024-29.02.2024-RAA-01.2024-PROJETO-ANTAS-URBANAS-PATRICIA-MEDICI_compressed.pdf\n📷 Josh Noseworthy (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "anta-19",
+      "categoria": "ciencia",
+      "curto": "Em 2024, câmeras em Minas Gerais flagraram uma anta malhada de branco, o primeiro caso de piebaldismo conhecido em antas.",
+      "longo": "No Parque Estadual Veredas do Peruaçu (MG), armadilhas fotográficas registraram 21 vezes uma fêmea com grandes manchas sem pigmento. Ela andava com um filhote de cor normal. Os autores descrevem o caso como o primeiro registro de piebaldismo na família das antas.",
+      "fontes": [
+        {
+          "titulo": "Biota Neotropica",
+          "url": "https://www.scielo.br/j/bn/a/t3V7BRpzz74bCb46GhPy8sd/?lang=en"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Biota Neotropica 26(3), 2026, Pinho et al.: fêmea com piebaldismo, set–dez/2024, 21 registros independentes, filhote sem anomalia; 'first piebaldism record for tapirids'."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/228255427/large.jpg",
+          "alt": "Uma anta de pelagem marrom sai do capim seco para uma estrada de terra, com a tromba curta voltada para baixo. A luz é dourada, de amanhecer ou fim de tarde.\n\nFoto: Thomas Galewski (CC BY), via iNaturalist: https://www.inaturalist.org/observations/133958526"
+        },
+        "bluesky": {
+          "principal": "🐾 Anta\n🔬 Tapirus terrestris\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Vulnerável no Brasil\n\n💡 Em 2024, câmeras em Minas Gerais flagraram uma anta malhada de branco, o primeiro caso de piebaldismo conhecido em antas.",
+          "resposta": "📚 Fonte: Biota Neotropica\nhttps://www.scielo.br/j/bn/a/t3V7BRpzz74bCb46GhPy8sd/?lang=en\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/861187\n📷 Thomas Galewski (CC BY)"
+        },
+        "x": "🐾 Anta (Tapirus terrestris)\n\n💡 Em 2024, câmeras em Minas Gerais flagraram uma anta malhada de branco, o primeiro caso de piebaldismo conhecido em antas.",
+        "threads": "🐾 Anta\n🔬 Tapirus terrestris\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Vulnerável no Brasil\n\n💡 No Parque Estadual Veredas do Peruaçu (MG), armadilhas fotográficas registraram 21 vezes uma fêmea com grandes manchas sem pigmento. Ela andava com um filhote de cor normal. Os autores descrevem o caso como o primeiro registro de piebaldismo na família das antas.",
+        "mastodon": "🐾 Anta\n🔬 Tapirus terrestris\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Vulnerável no Brasil\n\n💡 No Parque Estadual Veredas do Peruaçu (MG), armadilhas fotográficas registraram 21 vezes uma fêmea com grandes manchas sem pigmento. Ela andava com um filhote de cor normal. Os autores descrevem o caso como o primeiro registro de piebaldismo na família das antas.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🐾 Anta\n🔬 Tapirus terrestris\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Vulnerável no Brasil\n\n💡 No Parque Estadual Veredas do Peruaçu (MG), armadilhas fotográficas registraram 21 vezes uma fêmea com grandes manchas sem pigmento. Ela andava com um filhote de cor normal. Os autores descrevem o caso como o primeiro registro de piebaldismo na família das antas.\n\n📚 Fontes:\nBiota Neotropica: https://www.scielo.br/j/bn/a/t3V7BRpzz74bCb46GhPy8sd/?lang=en\n📷 Thomas Galewski (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "anta-20",
+      "categoria": "conservacao",
+      "curto": "Bater numa anta de até 300 kg é perigoso para quem dirige: em MS, a imprensa noticiou 23 mortes em acidentes assim.",
+      "longo": "Entre 2013 e 2019, a INCAB-IPÊ reuniu 46 notícias de colisões com antas em Mato Grosso do Sul, com 65 pessoas feridas e 23 mortes. Proteger a anta nas estradas, com cercas e passagens de fauna, também salva vidas humanas.",
+      "fontes": [
+        {
+          "titulo": "ICMBio – PAN Ungulados",
+          "url": "https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/pan-ungulados/1-ciclo/produtos/2025-pan-ungulados-relatorio-tecnico-ipe-atropelamento-anta.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Relatório INCAB-IPÊ, item 3.3: 46 matérias de mídia entre mar/2013 e mar/2019, 65 feridos e 23 óbitos; medidas de mitigação (passagens, cercas) aumentam a segurança dos usuários."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/356637817/large.jpg",
+          "alt": "Um filhote de anta parado no meio de capim seco, de perfil para a câmera. A pelagem marrom tem listras e pintas brancas, e as orelhas têm a borda clara.\n\nFoto: ....Christopher Borges.... (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/201981293"
+        },
+        "bluesky": {
+          "principal": "🐾 Anta\n🔬 Tapirus terrestris\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Vulnerável no Brasil\n\n💡 Bater numa anta de até 300 kg é perigoso para quem dirige: em MS, a imprensa noticiou 23 mortes em acidentes assim.",
+          "resposta": "📚 Fonte: ICMBio – PAN Ungulados\nhttps://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/pan-ungulados/1-ciclo/produtos/2025-pan-ungulados-relatorio-tecnico-ipe-atropelamento-anta.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/861187\n📷 ....Christopher Borges.... (CC BY-SA)"
+        },
+        "x": "🐾 Anta (Tapirus terrestris)\n\n💡 Bater numa anta de até 300 kg é perigoso para quem dirige: em MS, a imprensa noticiou 23 mortes em acidentes assim.",
+        "threads": "🐾 Anta\n🔬 Tapirus terrestris\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Vulnerável no Brasil\n\n💡 Entre 2013 e 2019, a INCAB-IPÊ reuniu 46 notícias de colisões com antas em Mato Grosso do Sul, com 65 pessoas feridas e 23 mortes. Proteger a anta nas estradas, com cercas e passagens de fauna, também salva vidas humanas.",
+        "mastodon": "🐾 Anta\n🔬 Tapirus terrestris\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Vulnerável no Brasil\n\n💡 Entre 2013 e 2019, a INCAB-IPÊ reuniu 46 notícias de colisões com antas em Mato Grosso do Sul, com 65 pessoas feridas e 23 mortes. Proteger a anta nas estradas, com cercas e passagens de fauna, também salva vidas humanas.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🐾 Anta\n🔬 Tapirus terrestris\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Vulnerável no Brasil\n\n💡 Entre 2013 e 2019, a INCAB-IPÊ reuniu 46 notícias de colisões com antas em Mato Grosso do Sul, com 65 pessoas feridas e 23 mortes. Proteger a anta nas estradas, com cercas e passagens de fauna, também salva vidas humanas.\n\n📚 Fontes:\nICMBio – PAN Ungulados: https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/pan-ungulados/1-ciclo/produtos/2025-pan-ungulados-relatorio-tecnico-ipe-atropelamento-anta.pdf\n📷 ....Christopher Borges.... (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "anta-21",
+      "categoria": "conservacao",
+      "curto": "O risco muda de bioma para bioma: no Cerrado e na Mata Atlântica a anta é considerada ameaçada.",
+      "longo": "A avaliação nacional de 2012 analisou cada bioma. Na Amazônia e no Pantanal, a anta ficou como quase ameaçada; no Cerrado e na Mata Atlântica, como ameaçada, por desmatamento, fragmentação e atropelamentos. No país como um todo, é Vulnerável.",
+      "fontes": [
+        {
+          "titulo": "ICMBio – PAN Ungulados",
+          "url": "https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/pan-ungulados/1-ciclo/produtos/2025-pan-ungulados-relatorio-tecnico-ipe-atropelamento-anta.pdf"
+        },
+        {
+          "titulo": "Portaria MMA nº 1.704/2026",
+          "url": "https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/saiba-mais/documentos-e-downloads/10-portaria-mma-no-1-704-de-16-de-junho-de-2026.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Relatório INCAB-IPÊ cita a avaliação nacional (Medici et al., 2012) por bioma: Amazônia e Pantanal quase ameaçada, Cerrado e Mata Atlântica ameaçada (com ameaças). Portaria 1.704/2026: VU nacional."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/579942193/large.jpg",
+          "alt": "Uma anta nada num rio de água barrenta, só com a cabeça e o pescoço fora da água. Dá para ver a tromba curta, a orelha arredondada e a crina curta na nuca.\n\nFoto: Josh Noseworthy (CC BY), via iNaturalist: https://www.inaturalist.org/observations/320737089"
+        },
+        "bluesky": {
+          "principal": "🐾 Anta\n🔬 Tapirus terrestris\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Vulnerável no Brasil\n\n💡 O risco muda de bioma para bioma: no Cerrado e na Mata Atlântica a anta é considerada ameaçada.",
+          "resposta": "📚 Fonte: ICMBio – PAN Ungulados\nhttps://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/pan-ungulados/1-ciclo/produtos/2025-pan-ungulados-relatorio-tecnico-ipe-atropelamento-anta.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/861187\n📷 Josh Noseworthy (CC BY)"
+        },
+        "x": "🐾 Anta (Tapirus terrestris)\n\n💡 O risco muda de bioma para bioma: no Cerrado e na Mata Atlântica a anta é considerada ameaçada.",
+        "threads": "🐾 Anta\n🔬 Tapirus terrestris\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Vulnerável no Brasil\n\n💡 A avaliação nacional de 2012 analisou cada bioma. Na Amazônia e no Pantanal, a anta ficou como quase ameaçada; no Cerrado e na Mata Atlântica, como ameaçada, por desmatamento, fragmentação e atropelamentos. No país como um todo, é Vulnerável.",
+        "mastodon": "🐾 Anta\n🔬 Tapirus terrestris\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Vulnerável no Brasil\n\n💡 A avaliação nacional de 2012 analisou cada bioma. Na Amazônia e no Pantanal, a anta ficou como quase ameaçada; no Cerrado e na Mata Atlântica, como ameaçada, por desmatamento, fragmentação e atropelamentos. No país como um todo, é Vulnerável.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🐾 Anta\n🔬 Tapirus terrestris\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Vulnerável no Brasil\n\n💡 A avaliação nacional de 2012 analisou cada bioma. Na Amazônia e no Pantanal, a anta ficou como quase ameaçada; no Cerrado e na Mata Atlântica, como ameaçada, por desmatamento, fragmentação e atropelamentos. No país como um todo, é Vulnerável.\n\n📚 Fontes:\nICMBio – PAN Ungulados: https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/pan-ungulados/1-ciclo/produtos/2025-pan-ungulados-relatorio-tecnico-ipe-atropelamento-anta.pdf\nPortaria MMA nº 1.704/2026: https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/saiba-mais/documentos-e-downloads/10-portaria-mma-no-1-704-de-16-de-junho-de-2026.pdf\n📷 Josh Noseworthy (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "anta-22",
+      "categoria": "como-ajudar",
+      "curto": "Em estradas que cortam matas e rios, dirija de dia sempre que puder: à noite o risco de bater num animal é 13 vezes maior.",
+      "longo": "Uma cartilha do ICMBio com o ICAS recomenda preferir viagens de dia, respeitar a velocidade e redobrar a atenção perto de áreas protegidas, rios e alagados. Se um animal como a anta cruzar a pista, reduza com calma e nunca desvie em alta velocidade.",
+      "fontes": [
+        {
+          "titulo": "ICMBio – cartilha",
+          "url": "https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/pan-pequenos-mamiferos-areas-florestais/1-ciclo/produtos/acao_4-3_material_educativo_cartilha_motoristas_fauna_capa.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Cartilha ICMBio/ICAS (2023): noite aumenta 13x o risco de colisão com animal; dirigir de dia; atenção em áreas protegidas, rios e alagados; reduzir com segurança e não desviar em alta velocidade; anta citada entre os animais de grande porte."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/228255427/large.jpg",
+          "alt": "Uma anta de pelagem marrom sai do capim seco para uma estrada de terra, com a tromba curta voltada para baixo. A luz é dourada, de amanhecer ou fim de tarde.\n\nFoto: Thomas Galewski (CC BY), via iNaturalist: https://www.inaturalist.org/observations/133958526"
+        },
+        "bluesky": {
+          "principal": "🐾 Anta\n🔬 Tapirus terrestris\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Vulnerável no Brasil\n\n💡 Em estradas que cortam matas e rios, dirija de dia sempre que puder: à noite o risco de bater num animal é 13 vezes maior.",
+          "resposta": "📚 Fonte: ICMBio – cartilha\nhttps://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/pan-pequenos-mamiferos-areas-florestais/1-ciclo/produtos/acao_4-3_material_educativo_cartilha_motoristas_fauna_capa.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/861187\n📷 Thomas Galewski (CC BY)"
+        },
+        "x": "🐾 Anta (Tapirus terrestris)\n\n💡 Em estradas que cortam matas e rios, dirija de dia sempre que puder: à noite o risco de bater num animal é 13 vezes maior.",
+        "threads": "🐾 Anta\n🔬 Tapirus terrestris\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Vulnerável no Brasil\n\n💡 Uma cartilha do ICMBio com o ICAS recomenda preferir viagens de dia, respeitar a velocidade e redobrar a atenção perto de áreas protegidas, rios e alagados. Se um animal como a anta cruzar a pista, reduza com calma e nunca desvie em alta velocidade.",
+        "mastodon": "🐾 Anta\n🔬 Tapirus terrestris\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Vulnerável no Brasil\n\n💡 Uma cartilha do ICMBio com o ICAS recomenda preferir viagens de dia, respeitar a velocidade e redobrar a atenção perto de áreas protegidas, rios e alagados. Se um animal como a anta cruzar a pista, reduza com calma e nunca desvie em alta velocidade.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🐾 Anta\n🔬 Tapirus terrestris\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Vulnerável no Brasil\n\n💡 Uma cartilha do ICMBio com o ICAS recomenda preferir viagens de dia, respeitar a velocidade e redobrar a atenção perto de áreas protegidas, rios e alagados. Se um animal como a anta cruzar a pista, reduza com calma e nunca desvie em alta velocidade.\n\n📚 Fontes:\nICMBio – cartilha: https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/pan-pequenos-mamiferos-areas-florestais/1-ciclo/produtos/acao_4-3_material_educativo_cartilha_motoristas_fauna_capa.pdf\n📷 Thomas Galewski (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "anta-23",
+      "categoria": "curiosidade",
+      "curto": "Na natureza, uma anta pode viver cerca de 22 a 24 anos, se escapar da caça, do fogo e das estradas.",
+      "longo": "Segundo a INCAB-IPÊ, a anta-brasileira vive cerca de 22 a 24 anos em vida livre. Mesmo assim, como cada fêmea tem poucos filhotes ao longo da vida, cada adulto perdido faz muita falta para a população.",
+      "fontes": [
+        {
+          "titulo": "ICMBio – PAN Ungulados",
+          "url": "https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/pan-ungulados/1-ciclo/produtos/2025-pan-ungulados-relatorio-tecnico-ipe-atropelamento-anta.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Relatório INCAB-IPÊ: 'estima-se que vivam cerca de 22-24 anos na natureza'; reprodução lenta."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/356637817/large.jpg",
+          "alt": "Um filhote de anta parado no meio de capim seco, de perfil para a câmera. A pelagem marrom tem listras e pintas brancas, e as orelhas têm a borda clara.\n\nFoto: ....Christopher Borges.... (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/201981293"
+        },
+        "bluesky": {
+          "principal": "🐾 Anta\n🔬 Tapirus terrestris\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Vulnerável no Brasil\n\n💡 Na natureza, uma anta pode viver cerca de 22 a 24 anos, se escapar da caça, do fogo e das estradas.",
+          "resposta": "📚 Fonte: ICMBio – PAN Ungulados\nhttps://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/pan-ungulados/1-ciclo/produtos/2025-pan-ungulados-relatorio-tecnico-ipe-atropelamento-anta.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/861187\n📷 ....Christopher Borges.... (CC BY-SA)"
+        },
+        "x": "🐾 Anta (Tapirus terrestris)\n\n💡 Na natureza, uma anta pode viver cerca de 22 a 24 anos, se escapar da caça, do fogo e das estradas.",
+        "threads": "🐾 Anta\n🔬 Tapirus terrestris\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Vulnerável no Brasil\n\n💡 Segundo a INCAB-IPÊ, a anta-brasileira vive cerca de 22 a 24 anos em vida livre. Mesmo assim, como cada fêmea tem poucos filhotes ao longo da vida, cada adulto perdido faz muita falta para a população.",
+        "mastodon": "🐾 Anta\n🔬 Tapirus terrestris\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Vulnerável no Brasil\n\n💡 Segundo a INCAB-IPÊ, a anta-brasileira vive cerca de 22 a 24 anos em vida livre. Mesmo assim, como cada fêmea tem poucos filhotes ao longo da vida, cada adulto perdido faz muita falta para a população.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🐾 Anta\n🔬 Tapirus terrestris\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Vulnerável no Brasil\n\n💡 Segundo a INCAB-IPÊ, a anta-brasileira vive cerca de 22 a 24 anos em vida livre. Mesmo assim, como cada fêmea tem poucos filhotes ao longo da vida, cada adulto perdido faz muita falta para a população.\n\n📚 Fontes:\nICMBio – PAN Ungulados: https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/pan-ungulados/1-ciclo/produtos/2025-pan-ungulados-relatorio-tecnico-ipe-atropelamento-anta.pdf\n📷 ....Christopher Borges.... (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    }
+  ],
+  "atualizado_em": "2026-11-27"
+}

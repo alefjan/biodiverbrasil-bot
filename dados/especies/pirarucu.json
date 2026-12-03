@@ -1,0 +1,594 @@
+{
+  "id": "pirarucu",
+  "nome": "pirarucu",
+  "artigo": "o",
+  "cientifico": "Arapaima gigas",
+  "grupo": "peixe",
+  "emoji": "🐟",
+  "tipo": "conhecida",
+  "outros_nomes": [
+    "bodeco (jovem)"
+  ],
+  "biomas": [
+    "Amazônia"
+  ],
+  "endemica_brasil": false,
+  "status_brasil": {
+    "sigla": "NT",
+    "fonte": {
+      "titulo": "ICMBio – listas NT e DD 2026",
+      "url": "https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/fauna-brasileira/lista-de-especies-quase-ameacadas-e-dados-insuficientes"
+    },
+    "nota": "Quase Ameaçada (NT) na lista NT 2026 do ICMBio (avaliação nacional de 2021; as espécies revalidadas A. agassizii, A. leptosoma e A. mapae aparecem à parte na lista DD). Não consta da Portaria GM/MMA 1.667/2026 (lista nacional de peixes e invertebrados aquáticos ameaçados, que revogou a 445/2014). IUCN: DD; CITES Anexo II."
+  },
+  "fotos": [
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/764698696/large.jpg",
+      "autor": "R Vasconcellos",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/415303238",
+      "largura": 2048,
+      "altura": 1365,
+      "descricao": "Um pirarucu subindo à superfície da água barrenta para respirar, visto de cima, com o dorso esverdeado e brilhante e a ponta da cauda avermelhada. Em volta da cabeça, a água se agita e forma bolhas."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/250780983/large.jpeg",
+      "autor": "Conrado Pável de Oliveira",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/145934516",
+      "largura": 2048,
+      "altura": 1365,
+      "descricao": "Um pirarucu visto de cima logo abaixo da superfície de um rio de água escura, cor de chá. O dorso é escuro, e as bordas das escamas da parte de trás do corpo têm manchas vermelho-alaranjadas."
+    }
+  ],
+  "fatos": [
+    {
+      "id": "pirarucu-01",
+      "categoria": "comportamento",
+      "curto": "Respira ar: a cada 10 a 20 minutos precisa subir à superfície para \"engolir\" ar, com um som que se ouve de longe.",
+      "longo": "O pirarucu usa a bexiga natatória como uma espécie de pulmão e não sobrevive só com o oxigênio da água. A subida para respirar, chamada de boiada, faz um barulho característico que pescadores reconhecem à distância.",
+      "fontes": [
+        {
+          "titulo": "National Geographic",
+          "url": "https://www.nationalgeographic.com/animals/article/arapaima-brazil-amazon-conservation-fishing"
+        },
+        {
+          "titulo": "FishBase",
+          "url": "https://www.fishbase.se/summary/SpeciesSummary.php?id=2076"
+        },
+        {
+          "titulo": "ICMBio – Monitora",
+          "url": "https://www.gov.br/icmbio/pt-br/assuntos/monitoramento/conteudo/Materiais-de-Apoio/Silvaetal2023RoteiroMetodologicoPirarucu.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "National Geographic (10 a 20 minutos, bexiga natatória), FishBase (respiração aérea obrigatória, som audível de longe), ICMBio (boiada)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/764698696/large.jpg",
+          "alt": "Um pirarucu subindo à superfície da água barrenta para respirar, visto de cima, com o dorso esverdeado e brilhante e a ponta da cauda avermelhada. Em volta da cabeça, a água se agita e forma bolhas.\n\nFoto: R Vasconcellos (CC BY), via iNaturalist: https://www.inaturalist.org/observations/415303238"
+        },
+        "bluesky": {
+          "principal": "🐟 Pirarucu\n🔬 Arapaima gigas\n🌳 Amazônia\n🛡️ Quase ameaçada no Brasil\n\n💡 Respira ar: a cada 10 a 20 minutos precisa subir à superfície para \"engolir\" ar, com um som que se ouve de longe.",
+          "resposta": "📚 Fonte: National Geographic\nhttps://www.nationalgeographic.com/animals/article/arapaima-brazil-amazon-conservation-fishing\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/94494\n📷 R Vasconcellos (CC BY)"
+        },
+        "x": "🐟 Pirarucu (Arapaima gigas)\n\n💡 Respira ar: a cada 10 a 20 minutos precisa subir à superfície para \"engolir\" ar, com um som que se ouve de longe.",
+        "threads": "🐟 Pirarucu\n🔬 Arapaima gigas\n🌳 Amazônia\n🛡️ Quase ameaçada no Brasil\n\n💡 O pirarucu usa a bexiga natatória como uma espécie de pulmão e não sobrevive só com o oxigênio da água. A subida para respirar, chamada de boiada, faz um barulho característico que pescadores reconhecem à distância.",
+        "mastodon": "🐟 Pirarucu\n🔬 Arapaima gigas\n🌳 Amazônia\n🛡️ Quase ameaçada no Brasil\n\n💡 O pirarucu usa a bexiga natatória como uma espécie de pulmão e não sobrevive só com o oxigênio da água. A subida para respirar, chamada de boiada, faz um barulho característico que pescadores reconhecem à distância.\n\n#BiodiversidadeBrasileira #Peixes #Amazônia",
+        "instagram": "🐟 Pirarucu\n🔬 Arapaima gigas\n🌳 Amazônia\n🛡️ Quase ameaçada no Brasil\n\n💡 O pirarucu usa a bexiga natatória como uma espécie de pulmão e não sobrevive só com o oxigênio da água. A subida para respirar, chamada de boiada, faz um barulho característico que pescadores reconhecem à distância.\n\n📚 Fontes:\nNational Geographic: https://www.nationalgeographic.com/animals/article/arapaima-brazil-amazon-conservation-fishing\nFishBase: https://www.fishbase.se/summary/SpeciesSummary.php?id=2076\nICMBio – Monitora: https://www.gov.br/icmbio/pt-br/assuntos/monitoramento/conteudo/Materiais-de-Apoio/Silvaetal2023RoteiroMetodologicoPirarucu.pdf\n📷 R Vasconcellos (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Amazônia"
+      }
+    },
+    {
+      "id": "pirarucu-02",
+      "categoria": "recorde",
+      "curto": "É um dos maiores peixes de água doce do mundo e o maior com escamas: pode chegar a cerca de 3 m e 200 kg.",
+      "longo": "Os pirarucus adultos costumam ter por volta de 2 m. Os maiores registros chegam a cerca de 3 m de comprimento e 200 kg, tamanho que fez dele símbolo da Amazônia.",
+      "fontes": [
+        {
+          "titulo": "National Geographic",
+          "url": "https://www.nationalgeographic.com/animals/article/arapaima-brazil-amazon-conservation-fishing"
+        },
+        {
+          "titulo": "FishBase",
+          "url": "https://www.fishbase.se/summary/SpeciesSummary.php?id=2076"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "National Geographic (até 10 pés ~3 m, maior peixe com escamas de água doce) e FishBase (comprimento comum de 200 cm, peso máximo publicado de 200 kg); usado o valor de peso mais conservador"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/250780983/large.jpeg",
+          "alt": "Um pirarucu visto de cima logo abaixo da superfície de um rio de água escura, cor de chá. O dorso é escuro, e as bordas das escamas da parte de trás do corpo têm manchas vermelho-alaranjadas.\n\nFoto: Conrado Pável de Oliveira (CC BY), via iNaturalist: https://www.inaturalist.org/observations/145934516"
+        },
+        "bluesky": {
+          "principal": "🐟 Pirarucu\n🔬 Arapaima gigas\n🌳 Amazônia\n🛡️ Quase ameaçada no Brasil\n\n💡 É um dos maiores peixes de água doce do mundo e o maior com escamas: pode chegar a cerca de 3 m e 200 kg.",
+          "resposta": "📚 Fonte: National Geographic\nhttps://www.nationalgeographic.com/animals/article/arapaima-brazil-amazon-conservation-fishing\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/94494\n📷 Conrado Pável de Oliveira (CC BY)"
+        },
+        "x": "🐟 Pirarucu (Arapaima gigas)\n\n💡 É um dos maiores peixes de água doce do mundo e o maior com escamas: pode chegar a cerca de 3 m e 200 kg.",
+        "threads": "🐟 Pirarucu\n🔬 Arapaima gigas\n🌳 Amazônia\n🛡️ Quase ameaçada no Brasil\n\n💡 Os pirarucus adultos costumam ter por volta de 2 m. Os maiores registros chegam a cerca de 3 m de comprimento e 200 kg, tamanho que fez dele símbolo da Amazônia.",
+        "mastodon": "🐟 Pirarucu\n🔬 Arapaima gigas\n🌳 Amazônia\n🛡️ Quase ameaçada no Brasil\n\n💡 Os pirarucus adultos costumam ter por volta de 2 m. Os maiores registros chegam a cerca de 3 m de comprimento e 200 kg, tamanho que fez dele símbolo da Amazônia.\n\n#BiodiversidadeBrasileira #Peixes #Amazônia",
+        "instagram": "🐟 Pirarucu\n🔬 Arapaima gigas\n🌳 Amazônia\n🛡️ Quase ameaçada no Brasil\n\n💡 Os pirarucus adultos costumam ter por volta de 2 m. Os maiores registros chegam a cerca de 3 m de comprimento e 200 kg, tamanho que fez dele símbolo da Amazônia.\n\n📚 Fontes:\nNational Geographic: https://www.nationalgeographic.com/animals/article/arapaima-brazil-amazon-conservation-fishing\nFishBase: https://www.fishbase.se/summary/SpeciesSummary.php?id=2076\n📷 Conrado Pável de Oliveira (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Amazônia"
+      }
+    },
+    {
+      "id": "pirarucu-03",
+      "categoria": "ciencia",
+      "curto": "Pescadores contam pirarucus pelo som e pela boiada: um método que une saber tradicional e ciência e virou base do manejo.",
+      "longo": "Em lagos da Amazônia, cada pescador conta, em silêncio, os pirarucus que sobem para respirar numa área durante 20 minutos. O método, publicado em 2004 com o Instituto Mamirauá, mostrou que a contagem dos pescadores é confiável.",
+      "fontes": [
+        {
+          "titulo": "ICMBio – Monitora",
+          "url": "https://www.gov.br/icmbio/pt-br/assuntos/monitoramento/conteudo/Materiais-de-Apoio/Silvaetal2023RoteiroMetodologicoPirarucu.pdf"
+        },
+        {
+          "titulo": "Portal Amazônia / Instituto Mamirauá",
+          "url": "https://portalamazonia.com/sustentabilidade/com-manejo-sustentavel-pirarucu-recupera-estoque-natural-na-regiao-do-medio-solimoes"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "ICMBio (método de Castello 2004, 20 minutos, contagem silenciosa) e Portal Amazônia/Mamirauá (metodologia de 2004)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/764698696/large.jpg",
+          "alt": "Um pirarucu subindo à superfície da água barrenta para respirar, visto de cima, com o dorso esverdeado e brilhante e a ponta da cauda avermelhada. Em volta da cabeça, a água se agita e forma bolhas.\n\nFoto: R Vasconcellos (CC BY), via iNaturalist: https://www.inaturalist.org/observations/415303238"
+        },
+        "bluesky": {
+          "principal": "🐟 Pirarucu\n🔬 Arapaima gigas\n🌳 Amazônia\n🛡️ Quase ameaçada no Brasil\n\n💡 Pescadores contam pirarucus pelo som e pela boiada: um método que une saber tradicional e ciência e virou base do manejo.",
+          "resposta": "📚 Fonte: ICMBio – Monitora\nhttps://www.gov.br/icmbio/pt-br/assuntos/monitoramento/conteudo/Materiais-de-Apoio/Silvaetal2023RoteiroMetodologicoPirarucu.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/94494\n📷 R Vasconcellos (CC BY)"
+        },
+        "x": "🐟 Pirarucu (Arapaima gigas)\n\n💡 Pescadores contam pirarucus pelo som e pela boiada: um método que une saber tradicional e ciência e virou base do manejo.",
+        "threads": "🐟 Pirarucu\n🔬 Arapaima gigas\n🌳 Amazônia\n🛡️ Quase ameaçada no Brasil\n\n💡 Em lagos da Amazônia, cada pescador conta, em silêncio, os pirarucus que sobem para respirar numa área durante 20 minutos. O método, publicado em 2004 com o Instituto Mamirauá, mostrou que a contagem dos pescadores é confiável.",
+        "mastodon": "🐟 Pirarucu\n🔬 Arapaima gigas\n🌳 Amazônia\n🛡️ Quase ameaçada no Brasil\n\n💡 Em lagos da Amazônia, cada pescador conta, em silêncio, os pirarucus que sobem para respirar numa área durante 20 minutos. O método, publicado em 2004 com o Instituto Mamirauá, mostrou que a contagem dos pescadores é confiável.\n\n#BiodiversidadeBrasileira #Peixes #Amazônia",
+        "instagram": "🐟 Pirarucu\n🔬 Arapaima gigas\n🌳 Amazônia\n🛡️ Quase ameaçada no Brasil\n\n💡 Em lagos da Amazônia, cada pescador conta, em silêncio, os pirarucus que sobem para respirar numa área durante 20 minutos. O método, publicado em 2004 com o Instituto Mamirauá, mostrou que a contagem dos pescadores é confiável.\n\n📚 Fontes:\nICMBio – Monitora: https://www.gov.br/icmbio/pt-br/assuntos/monitoramento/conteudo/Materiais-de-Apoio/Silvaetal2023RoteiroMetodologicoPirarucu.pdf\nPortal Amazônia / Instituto Mamirauá: https://portalamazonia.com/sustentabilidade/com-manejo-sustentavel-pirarucu-recupera-estoque-natural-na-regiao-do-medio-solimoes\n📷 R Vasconcellos (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Amazônia"
+      }
+    },
+    {
+      "id": "pirarucu-04",
+      "categoria": "conservacao",
+      "curto": "Com o manejo feito pelas comunidades, a população de pirarucu no Médio Solimões cresceu 620% desde 1999.",
+      "longo": "Segundo o Instituto Mamirauá, isso equivale a um crescimento médio de cerca de 25% ao ano. O tamanho médio dos peixes também subiu, de 1,27 m em 1998 para 1,80 m em 2022.",
+      "fontes": [
+        {
+          "titulo": "Portal Amazônia / Instituto Mamirauá",
+          "url": "https://portalamazonia.com/sustentabilidade/com-manejo-sustentavel-pirarucu-recupera-estoque-natural-na-regiao-do-medio-solimoes"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Portal Amazônia, com dados do Instituto Mamirauá: 620%, ~25% ao ano, 1,27 m (1998) e 1,80 m (2022)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/250780983/large.jpeg",
+          "alt": "Um pirarucu visto de cima logo abaixo da superfície de um rio de água escura, cor de chá. O dorso é escuro, e as bordas das escamas da parte de trás do corpo têm manchas vermelho-alaranjadas.\n\nFoto: Conrado Pável de Oliveira (CC BY), via iNaturalist: https://www.inaturalist.org/observations/145934516"
+        },
+        "bluesky": {
+          "principal": "🐟 Pirarucu\n🔬 Arapaima gigas\n🌳 Amazônia\n🛡️ Quase ameaçada no Brasil\n\n💡 Com o manejo feito pelas comunidades, a população de pirarucu no Médio Solimões cresceu 620% desde 1999.",
+          "resposta": "📚 Fonte: Portal Amazônia / Instituto Mamirauá\nhttps://portalamazonia.com/sustentabilidade/com-manejo-sustentavel-pirarucu-recupera-estoque-natural-na-regiao-do-medio-solimoes\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/94494\n📷 Conrado Pável de Oliveira (CC BY)"
+        },
+        "x": "🐟 Pirarucu (Arapaima gigas)\n\n💡 Com o manejo feito pelas comunidades, a população de pirarucu no Médio Solimões cresceu 620% desde 1999.",
+        "threads": "🐟 Pirarucu\n🔬 Arapaima gigas\n🌳 Amazônia\n🛡️ Quase ameaçada no Brasil\n\n💡 Segundo o Instituto Mamirauá, isso equivale a um crescimento médio de cerca de 25% ao ano. O tamanho médio dos peixes também subiu, de 1,27 m em 1998 para 1,80 m em 2022.",
+        "mastodon": "🐟 Pirarucu\n🔬 Arapaima gigas\n🌳 Amazônia\n🛡️ Quase ameaçada no Brasil\n\n💡 Segundo o Instituto Mamirauá, isso equivale a um crescimento médio de cerca de 25% ao ano. O tamanho médio dos peixes também subiu, de 1,27 m em 1998 para 1,80 m em 2022.\n\n#BiodiversidadeBrasileira #Peixes #Amazônia",
+        "instagram": "🐟 Pirarucu\n🔬 Arapaima gigas\n🌳 Amazônia\n🛡️ Quase ameaçada no Brasil\n\n💡 Segundo o Instituto Mamirauá, isso equivale a um crescimento médio de cerca de 25% ao ano. O tamanho médio dos peixes também subiu, de 1,27 m em 1998 para 1,80 m em 2022.\n\n📚 Fontes:\nPortal Amazônia / Instituto Mamirauá: https://portalamazonia.com/sustentabilidade/com-manejo-sustentavel-pirarucu-recupera-estoque-natural-na-regiao-do-medio-solimoes\n📷 Conrado Pável de Oliveira (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Amazônia"
+      }
+    },
+    {
+      "id": "pirarucu-05",
+      "categoria": "reproducao",
+      "curto": "O pai cuida dos filhotes por até 3 meses e chega a guiá-los sobre a própria cabeça, como camuflagem.",
+      "longo": "Na reprodução, o macho cava o ninho em águas calmas, onde a fêmea põe os ovos. Depois, é ele quem protege os alevinos até a fase juvenil.",
+      "fontes": [
+        {
+          "titulo": "Portal Amazônia / Ufra",
+          "url": "https://portalamazonia.com/amazonia/3-especies-de-peixes-da-amazonia-que-tem-um-cuidado-especial-com-os-filhotes/"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Portal Amazônia, com o professor Igor Hamoy (Ufra): cuidado paterno de até 3 meses, filhotes sobre a cabeça, ninho cavado pelo macho"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/764698696/large.jpg",
+          "alt": "Um pirarucu subindo à superfície da água barrenta para respirar, visto de cima, com o dorso esverdeado e brilhante e a ponta da cauda avermelhada. Em volta da cabeça, a água se agita e forma bolhas.\n\nFoto: R Vasconcellos (CC BY), via iNaturalist: https://www.inaturalist.org/observations/415303238"
+        },
+        "bluesky": {
+          "principal": "🐟 Pirarucu\n🔬 Arapaima gigas\n🌳 Amazônia\n🛡️ Quase ameaçada no Brasil\n\n💡 O pai cuida dos filhotes por até 3 meses e chega a guiá-los sobre a própria cabeça, como camuflagem.",
+          "resposta": "📚 Fonte: Portal Amazônia / Ufra\nhttps://portalamazonia.com/amazonia/3-especies-de-peixes-da-amazonia-que-tem-um-cuidado-especial-com-os-filhotes/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/94494\n📷 R Vasconcellos (CC BY)"
+        },
+        "x": "🐟 Pirarucu (Arapaima gigas)\n\n💡 O pai cuida dos filhotes por até 3 meses e chega a guiá-los sobre a própria cabeça, como camuflagem.",
+        "threads": "🐟 Pirarucu\n🔬 Arapaima gigas\n🌳 Amazônia\n🛡️ Quase ameaçada no Brasil\n\n💡 Na reprodução, o macho cava o ninho em águas calmas, onde a fêmea põe os ovos. Depois, é ele quem protege os alevinos até a fase juvenil.",
+        "mastodon": "🐟 Pirarucu\n🔬 Arapaima gigas\n🌳 Amazônia\n🛡️ Quase ameaçada no Brasil\n\n💡 Na reprodução, o macho cava o ninho em águas calmas, onde a fêmea põe os ovos. Depois, é ele quem protege os alevinos até a fase juvenil.\n\n#BiodiversidadeBrasileira #Peixes #Amazônia",
+        "instagram": "🐟 Pirarucu\n🔬 Arapaima gigas\n🌳 Amazônia\n🛡️ Quase ameaçada no Brasil\n\n💡 Na reprodução, o macho cava o ninho em águas calmas, onde a fêmea põe os ovos. Depois, é ele quem protege os alevinos até a fase juvenil.\n\n📚 Fontes:\nPortal Amazônia / Ufra: https://portalamazonia.com/amazonia/3-especies-de-peixes-da-amazonia-que-tem-um-cuidado-especial-com-os-filhotes/\n📷 R Vasconcellos (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Amazônia"
+      }
+    },
+    {
+      "id": "pirarucu-06",
+      "categoria": "curiosidade",
+      "curto": "O nome vem do tupi e quer dizer algo como \"peixe vermelho\", por causa da cauda avermelhada.",
+      "longo": "Pirarucu é uma palavra de origem tupi. O nome faz referência à cor vermelha que aparece na parte de trás do corpo e na cauda do peixe.",
+      "fontes": [
+        {
+          "titulo": "National Geographic",
+          "url": "https://www.nationalgeographic.com/animals/article/arapaima-brazil-amazon-conservation-fishing"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "National Geographic: \"pirarucu\", palavra tupi que significa \"peixe vermelho\", pela cauda avermelhada"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/250780983/large.jpeg",
+          "alt": "Um pirarucu visto de cima logo abaixo da superfície de um rio de água escura, cor de chá. O dorso é escuro, e as bordas das escamas da parte de trás do corpo têm manchas vermelho-alaranjadas.\n\nFoto: Conrado Pável de Oliveira (CC BY), via iNaturalist: https://www.inaturalist.org/observations/145934516"
+        },
+        "bluesky": {
+          "principal": "🐟 Pirarucu\n🔬 Arapaima gigas\n🌳 Amazônia\n🛡️ Quase ameaçada no Brasil\n\n💡 O nome vem do tupi e quer dizer algo como \"peixe vermelho\", por causa da cauda avermelhada.",
+          "resposta": "📚 Fonte: National Geographic\nhttps://www.nationalgeographic.com/animals/article/arapaima-brazil-amazon-conservation-fishing\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/94494\n📷 Conrado Pável de Oliveira (CC BY)"
+        },
+        "x": "🐟 Pirarucu (Arapaima gigas)\n\n💡 O nome vem do tupi e quer dizer algo como \"peixe vermelho\", por causa da cauda avermelhada.",
+        "threads": "🐟 Pirarucu\n🔬 Arapaima gigas\n🌳 Amazônia\n🛡️ Quase ameaçada no Brasil\n\n💡 Pirarucu é uma palavra de origem tupi. O nome faz referência à cor vermelha que aparece na parte de trás do corpo e na cauda do peixe.",
+        "mastodon": "🐟 Pirarucu\n🔬 Arapaima gigas\n🌳 Amazônia\n🛡️ Quase ameaçada no Brasil\n\n💡 Pirarucu é uma palavra de origem tupi. O nome faz referência à cor vermelha que aparece na parte de trás do corpo e na cauda do peixe.\n\n#BiodiversidadeBrasileira #Peixes #Amazônia",
+        "instagram": "🐟 Pirarucu\n🔬 Arapaima gigas\n🌳 Amazônia\n🛡️ Quase ameaçada no Brasil\n\n💡 Pirarucu é uma palavra de origem tupi. O nome faz referência à cor vermelha que aparece na parte de trás do corpo e na cauda do peixe.\n\n📚 Fontes:\nNational Geographic: https://www.nationalgeographic.com/animals/article/arapaima-brazil-amazon-conservation-fishing\n📷 Conrado Pável de Oliveira (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Amazônia"
+      }
+    },
+    {
+      "id": "pirarucu-07",
+      "categoria": "conservacao",
+      "curto": "Nas áreas de manejo, só se pode pescar até 30% dos adultos contados no ano anterior, e nunca peixes com menos de 1,5 m.",
+      "longo": "A cota de captura é autorizada pelo Ibama a partir da contagem. O tamanho mínimo de 1,5 m garante que os peixes cheguem à idade adulta e se reproduzam antes de serem pescados.",
+      "fontes": [
+        {
+          "titulo": "ICMBio – Monitora",
+          "url": "https://www.gov.br/icmbio/pt-br/assuntos/monitoramento/conteudo/Materiais-de-Apoio/Silvaetal2023RoteiroMetodologicoPirarucu.pdf"
+        },
+        {
+          "titulo": "National Geographic",
+          "url": "https://www.nationalgeographic.com/animals/article/arapaima-brazil-amazon-conservation-fishing"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "ICMBio (cota de até 30% dos adultos, tamanho mínimo de 1,5 m pela IN Ibama 34/2004) e National Geographic"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/764698696/large.jpg",
+          "alt": "Um pirarucu subindo à superfície da água barrenta para respirar, visto de cima, com o dorso esverdeado e brilhante e a ponta da cauda avermelhada. Em volta da cabeça, a água se agita e forma bolhas.\n\nFoto: R Vasconcellos (CC BY), via iNaturalist: https://www.inaturalist.org/observations/415303238"
+        },
+        "bluesky": {
+          "principal": "🐟 Pirarucu\n🔬 Arapaima gigas\n🌳 Amazônia\n🛡️ Quase ameaçada no Brasil\n\n💡 Nas áreas de manejo, só se pode pescar até 30% dos adultos contados no ano anterior, e nunca peixes com menos de 1,5 m.",
+          "resposta": "📚 Fonte: ICMBio – Monitora\nhttps://www.gov.br/icmbio/pt-br/assuntos/monitoramento/conteudo/Materiais-de-Apoio/Silvaetal2023RoteiroMetodologicoPirarucu.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/94494\n📷 R Vasconcellos (CC BY)"
+        },
+        "x": "🐟 Pirarucu (Arapaima gigas)\n\n💡 Nas áreas de manejo, só se pode pescar até 30% dos adultos contados no ano anterior, e nunca peixes com menos de 1,5 m.",
+        "threads": "🐟 Pirarucu\n🔬 Arapaima gigas\n🌳 Amazônia\n🛡️ Quase ameaçada no Brasil\n\n💡 A cota de captura é autorizada pelo Ibama a partir da contagem. O tamanho mínimo de 1,5 m garante que os peixes cheguem à idade adulta e se reproduzam antes de serem pescados.",
+        "mastodon": "🐟 Pirarucu\n🔬 Arapaima gigas\n🌳 Amazônia\n🛡️ Quase ameaçada no Brasil\n\n💡 A cota de captura é autorizada pelo Ibama a partir da contagem. O tamanho mínimo de 1,5 m garante que os peixes cheguem à idade adulta e se reproduzam antes de serem pescados.\n\n#BiodiversidadeBrasileira #Peixes #Amazônia",
+        "instagram": "🐟 Pirarucu\n🔬 Arapaima gigas\n🌳 Amazônia\n🛡️ Quase ameaçada no Brasil\n\n💡 A cota de captura é autorizada pelo Ibama a partir da contagem. O tamanho mínimo de 1,5 m garante que os peixes cheguem à idade adulta e se reproduzam antes de serem pescados.\n\n📚 Fontes:\nICMBio – Monitora: https://www.gov.br/icmbio/pt-br/assuntos/monitoramento/conteudo/Materiais-de-Apoio/Silvaetal2023RoteiroMetodologicoPirarucu.pdf\nNational Geographic: https://www.nationalgeographic.com/animals/article/arapaima-brazil-amazon-conservation-fishing\n📷 R Vasconcellos (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Amazônia"
+      }
+    },
+    {
+      "id": "pirarucu-08",
+      "categoria": "habitat",
+      "curto": "Vive nos lagos e várzeas da Amazônia: na cheia entra na floresta alagada e na seca volta para os lagos.",
+      "longo": "O pirarucu acompanha o pulso das águas. Quando o rio sobe, ocupa as áreas inundadas mais altas; quando desce, fica concentrado nos lagos e canais, época em que a pesca manejada acontece.",
+      "fontes": [
+        {
+          "titulo": "FishBase",
+          "url": "https://www.fishbase.se/summary/SpeciesSummary.php?id=2076"
+        },
+        {
+          "titulo": "National Geographic",
+          "url": "https://www.nationalgeographic.com/animals/article/arapaima-brazil-amazon-conservation-fishing"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "FishBase (movimento entre várzea e lagos) e National Geographic (pesca na seca, peixes confinados em lagos)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/250780983/large.jpeg",
+          "alt": "Um pirarucu visto de cima logo abaixo da superfície de um rio de água escura, cor de chá. O dorso é escuro, e as bordas das escamas da parte de trás do corpo têm manchas vermelho-alaranjadas.\n\nFoto: Conrado Pável de Oliveira (CC BY), via iNaturalist: https://www.inaturalist.org/observations/145934516"
+        },
+        "bluesky": {
+          "principal": "🐟 Pirarucu\n🔬 Arapaima gigas\n🌳 Amazônia\n🛡️ Quase ameaçada no Brasil\n\n💡 Vive nos lagos e várzeas da Amazônia: na cheia entra na floresta alagada e na seca volta para os lagos.",
+          "resposta": "📚 Fonte: FishBase\nhttps://www.fishbase.se/summary/SpeciesSummary.php?id=2076\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/94494\n📷 Conrado Pável de Oliveira (CC BY)"
+        },
+        "x": "🐟 Pirarucu (Arapaima gigas)\n\n💡 Vive nos lagos e várzeas da Amazônia: na cheia entra na floresta alagada e na seca volta para os lagos.",
+        "threads": "🐟 Pirarucu\n🔬 Arapaima gigas\n🌳 Amazônia\n🛡️ Quase ameaçada no Brasil\n\n💡 O pirarucu acompanha o pulso das águas. Quando o rio sobe, ocupa as áreas inundadas mais altas; quando desce, fica concentrado nos lagos e canais, época em que a pesca manejada acontece.",
+        "mastodon": "🐟 Pirarucu\n🔬 Arapaima gigas\n🌳 Amazônia\n🛡️ Quase ameaçada no Brasil\n\n💡 O pirarucu acompanha o pulso das águas. Quando o rio sobe, ocupa as áreas inundadas mais altas; quando desce, fica concentrado nos lagos e canais, época em que a pesca manejada acontece.\n\n#BiodiversidadeBrasileira #Peixes #Amazônia",
+        "instagram": "🐟 Pirarucu\n🔬 Arapaima gigas\n🌳 Amazônia\n🛡️ Quase ameaçada no Brasil\n\n💡 O pirarucu acompanha o pulso das águas. Quando o rio sobe, ocupa as áreas inundadas mais altas; quando desce, fica concentrado nos lagos e canais, época em que a pesca manejada acontece.\n\n📚 Fontes:\nFishBase: https://www.fishbase.se/summary/SpeciesSummary.php?id=2076\nNational Geographic: https://www.nationalgeographic.com/animals/article/arapaima-brazil-amazon-conservation-fishing\n📷 Conrado Pável de Oliveira (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Amazônia"
+      }
+    },
+    {
+      "id": "pirarucu-09",
+      "categoria": "conservacao",
+      "curto": "Foi pescado em excesso a ponto de sumir de alguns lugares: um estudo de 2014 viu a espécie desaparecer de uma das comunidades estudadas.",
+      "longo": "Em 1996, o pirarucu entrou na lista de espécies em risco e a pesca extrativa foi proibida. Um estudo de 2014 encontrou populações esgotadas em três de quatro comunidades e extintas em uma quinta.",
+      "fontes": [
+        {
+          "titulo": "National Geographic",
+          "url": "https://www.nationalgeographic.com/animals/article/arapaima-brazil-amazon-conservation-fishing"
+        },
+        {
+          "titulo": "Portal Amazônia / Instituto Mamirauá",
+          "url": "https://portalamazonia.com/sustentabilidade/com-manejo-sustentavel-pirarucu-recupera-estoque-natural-na-regiao-do-medio-solimoes"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "National Geographic (estudo de 2014) e Portal Amazônia/Mamirauá (lista de 1996 e proibição)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/764698696/large.jpg",
+          "alt": "Um pirarucu subindo à superfície da água barrenta para respirar, visto de cima, com o dorso esverdeado e brilhante e a ponta da cauda avermelhada. Em volta da cabeça, a água se agita e forma bolhas.\n\nFoto: R Vasconcellos (CC BY), via iNaturalist: https://www.inaturalist.org/observations/415303238"
+        },
+        "bluesky": {
+          "principal": "🐟 Pirarucu\n🔬 Arapaima gigas\n🌳 Amazônia\n🛡️ Quase ameaçada no Brasil\n\n💡 Foi pescado em excesso a ponto de sumir de alguns lugares: um estudo de 2014 viu a espécie desaparecer de uma das comunidades estudadas.",
+          "resposta": "📚 Fonte: National Geographic\nhttps://www.nationalgeographic.com/animals/article/arapaima-brazil-amazon-conservation-fishing\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/94494\n📷 R Vasconcellos (CC BY)"
+        },
+        "x": "🐟 Pirarucu (Arapaima gigas)\n\n💡 Foi pescado em excesso a ponto de sumir de alguns lugares: um estudo de 2014 viu a espécie desaparecer de uma das comunidades estudadas.",
+        "threads": "🐟 Pirarucu\n🔬 Arapaima gigas\n🌳 Amazônia\n🛡️ Quase ameaçada no Brasil\n\n💡 Em 1996, o pirarucu entrou na lista de espécies em risco e a pesca extrativa foi proibida. Um estudo de 2014 encontrou populações esgotadas em três de quatro comunidades e extintas em uma quinta.",
+        "mastodon": "🐟 Pirarucu\n🔬 Arapaima gigas\n🌳 Amazônia\n🛡️ Quase ameaçada no Brasil\n\n💡 Em 1996, o pirarucu entrou na lista de espécies em risco e a pesca extrativa foi proibida. Um estudo de 2014 encontrou populações esgotadas em três de quatro comunidades e extintas em uma quinta.\n\n#BiodiversidadeBrasileira #Peixes #Amazônia",
+        "instagram": "🐟 Pirarucu\n🔬 Arapaima gigas\n🌳 Amazônia\n🛡️ Quase ameaçada no Brasil\n\n💡 Em 1996, o pirarucu entrou na lista de espécies em risco e a pesca extrativa foi proibida. Um estudo de 2014 encontrou populações esgotadas em três de quatro comunidades e extintas em uma quinta.\n\n📚 Fontes:\nNational Geographic: https://www.nationalgeographic.com/animals/article/arapaima-brazil-amazon-conservation-fishing\nPortal Amazônia / Instituto Mamirauá: https://portalamazonia.com/sustentabilidade/com-manejo-sustentavel-pirarucu-recupera-estoque-natural-na-regiao-do-medio-solimoes\n📷 R Vasconcellos (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Amazônia"
+      }
+    },
+    {
+      "id": "pirarucu-10",
+      "categoria": "reproducao",
+      "curto": "Não desova de uma vez só: a espécie tem \"desova parcial\", com casais se reproduzindo em momentos diferentes.",
+      "longo": "A reprodução se concentra no período da cheia, entre dezembro e maio, que é a época do defeso, quando a pesca fica proibida.",
+      "fontes": [
+        {
+          "titulo": "Portal Amazônia / Ufra",
+          "url": "https://portalamazonia.com/amazonia/3-especies-de-peixes-da-amazonia-que-tem-um-cuidado-especial-com-os-filhotes/"
+        },
+        {
+          "titulo": "Portal Amazônia / Instituto Mamirauá",
+          "url": "https://portalamazonia.com/sustentabilidade/com-manejo-sustentavel-pirarucu-recupera-estoque-natural-na-regiao-do-medio-solimoes"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Portal Amazônia/Ufra (desova parcial) e Portal Amazônia/Mamirauá (defeso de dezembro a maio, período reprodutivo)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/250780983/large.jpeg",
+          "alt": "Um pirarucu visto de cima logo abaixo da superfície de um rio de água escura, cor de chá. O dorso é escuro, e as bordas das escamas da parte de trás do corpo têm manchas vermelho-alaranjadas.\n\nFoto: Conrado Pável de Oliveira (CC BY), via iNaturalist: https://www.inaturalist.org/observations/145934516"
+        },
+        "bluesky": {
+          "principal": "🐟 Pirarucu\n🔬 Arapaima gigas\n🌳 Amazônia\n🛡️ Quase ameaçada no Brasil\n\n💡 Não desova de uma vez só: a espécie tem \"desova parcial\", com casais se reproduzindo em momentos diferentes.",
+          "resposta": "📚 Fonte: Portal Amazônia / Ufra\nhttps://portalamazonia.com/amazonia/3-especies-de-peixes-da-amazonia-que-tem-um-cuidado-especial-com-os-filhotes/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/94494\n📷 Conrado Pável de Oliveira (CC BY)"
+        },
+        "x": "🐟 Pirarucu (Arapaima gigas)\n\n💡 Não desova de uma vez só: a espécie tem \"desova parcial\", com casais se reproduzindo em momentos diferentes.",
+        "threads": "🐟 Pirarucu\n🔬 Arapaima gigas\n🌳 Amazônia\n🛡️ Quase ameaçada no Brasil\n\n💡 A reprodução se concentra no período da cheia, entre dezembro e maio, que é a época do defeso, quando a pesca fica proibida.",
+        "mastodon": "🐟 Pirarucu\n🔬 Arapaima gigas\n🌳 Amazônia\n🛡️ Quase ameaçada no Brasil\n\n💡 A reprodução se concentra no período da cheia, entre dezembro e maio, que é a época do defeso, quando a pesca fica proibida.\n\n#BiodiversidadeBrasileira #Peixes #Amazônia",
+        "instagram": "🐟 Pirarucu\n🔬 Arapaima gigas\n🌳 Amazônia\n🛡️ Quase ameaçada no Brasil\n\n💡 A reprodução se concentra no período da cheia, entre dezembro e maio, que é a época do defeso, quando a pesca fica proibida.\n\n📚 Fontes:\nPortal Amazônia / Ufra: https://portalamazonia.com/amazonia/3-especies-de-peixes-da-amazonia-que-tem-um-cuidado-especial-com-os-filhotes/\nPortal Amazônia / Instituto Mamirauá: https://portalamazonia.com/sustentabilidade/com-manejo-sustentavel-pirarucu-recupera-estoque-natural-na-regiao-do-medio-solimoes\n📷 Conrado Pável de Oliveira (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Amazônia"
+      }
+    },
+    {
+      "id": "pirarucu-11",
+      "categoria": "ciencia",
+      "curto": "Suas escamas estão entre os materiais mais resistentes da natureza.",
+      "longo": "Em reportagem sobre a recuperação da espécie, a National Geographic descreve as escamas do pirarucu como um dos materiais mais resistentes encontrados na natureza.",
+      "fontes": [
+        {
+          "titulo": "National Geographic",
+          "url": "https://www.nationalgeographic.com/animals/article/arapaima-brazil-amazon-conservation-fishing"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "National Geographic (legenda: escamas entre os materiais mais resistentes da natureza)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/764698696/large.jpg",
+          "alt": "Um pirarucu subindo à superfície da água barrenta para respirar, visto de cima, com o dorso esverdeado e brilhante e a ponta da cauda avermelhada. Em volta da cabeça, a água se agita e forma bolhas.\n\nFoto: R Vasconcellos (CC BY), via iNaturalist: https://www.inaturalist.org/observations/415303238"
+        },
+        "bluesky": {
+          "principal": "🐟 Pirarucu\n🔬 Arapaima gigas\n🌳 Amazônia\n🛡️ Quase ameaçada no Brasil\n\n💡 Suas escamas estão entre os materiais mais resistentes da natureza.",
+          "resposta": "📚 Fonte: National Geographic\nhttps://www.nationalgeographic.com/animals/article/arapaima-brazil-amazon-conservation-fishing\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/94494\n📷 R Vasconcellos (CC BY)"
+        },
+        "x": "🐟 Pirarucu (Arapaima gigas)\n\n💡 Suas escamas estão entre os materiais mais resistentes da natureza.",
+        "threads": "🐟 Pirarucu\n🔬 Arapaima gigas\n🌳 Amazônia\n🛡️ Quase ameaçada no Brasil\n\n💡 Em reportagem sobre a recuperação da espécie, a National Geographic descreve as escamas do pirarucu como um dos materiais mais resistentes encontrados na natureza.",
+        "mastodon": "🐟 Pirarucu\n🔬 Arapaima gigas\n🌳 Amazônia\n🛡️ Quase ameaçada no Brasil\n\n💡 Em reportagem sobre a recuperação da espécie, a National Geographic descreve as escamas do pirarucu como um dos materiais mais resistentes encontrados na natureza.\n\n#BiodiversidadeBrasileira #Peixes #Amazônia",
+        "instagram": "🐟 Pirarucu\n🔬 Arapaima gigas\n🌳 Amazônia\n🛡️ Quase ameaçada no Brasil\n\n💡 Em reportagem sobre a recuperação da espécie, a National Geographic descreve as escamas do pirarucu como um dos materiais mais resistentes encontrados na natureza.\n\n📚 Fontes:\nNational Geographic: https://www.nationalgeographic.com/animals/article/arapaima-brazil-amazon-conservation-fishing\n📷 R Vasconcellos (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Amazônia"
+      }
+    },
+    {
+      "id": "pirarucu-12",
+      "categoria": "cultura",
+      "curto": "O pirarucu de manejo assessorado pelo Instituto Mamirauá ganhou em 2021 o selo de Indicação Geográfica, que reconhece sua origem.",
+      "longo": "O selo, concedido pelo INPI, reconhece a origem e o modo de produção do pirarucu de manejo. Em 2023, as comunidades assessoradas receberam em média R$ 6,68 por quilo, contra R$ 4,50 da média do Amazonas.",
+      "fontes": [
+        {
+          "titulo": "Portal Amazônia / Instituto Mamirauá",
+          "url": "https://portalamazonia.com/sustentabilidade/com-manejo-sustentavel-pirarucu-recupera-estoque-natural-na-regiao-do-medio-solimoes"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Portal Amazônia/Mamirauá: Indicação Geográfica em 2021, preços de 2023"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/250780983/large.jpeg",
+          "alt": "Um pirarucu visto de cima logo abaixo da superfície de um rio de água escura, cor de chá. O dorso é escuro, e as bordas das escamas da parte de trás do corpo têm manchas vermelho-alaranjadas.\n\nFoto: Conrado Pável de Oliveira (CC BY), via iNaturalist: https://www.inaturalist.org/observations/145934516"
+        },
+        "bluesky": {
+          "principal": "🐟 Pirarucu\n🔬 Arapaima gigas\n🌳 Amazônia\n🛡️ Quase ameaçada no Brasil\n\n💡 O pirarucu de manejo assessorado pelo Instituto Mamirauá ganhou em 2021 o selo de Indicação Geográfica, que reconhece sua origem.",
+          "resposta": "📚 Fonte: Portal Amazônia / Instituto Mamirauá\nhttps://portalamazonia.com/sustentabilidade/com-manejo-sustentavel-pirarucu-recupera-estoque-natural-na-regiao-do-medio-solimoes\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/94494\n📷 Conrado Pável de Oliveira (CC BY)"
+        },
+        "x": "🐟 Pirarucu (Arapaima gigas)\n\n💡 O pirarucu de manejo assessorado pelo Instituto Mamirauá ganhou em 2021 o selo de Indicação Geográfica, que reconhece sua origem.",
+        "threads": "🐟 Pirarucu\n🔬 Arapaima gigas\n🌳 Amazônia\n🛡️ Quase ameaçada no Brasil\n\n💡 O selo, concedido pelo INPI, reconhece a origem e o modo de produção do pirarucu de manejo. Em 2023, as comunidades assessoradas receberam em média R$ 6,68 por quilo, contra R$ 4,50 da média do Amazonas.",
+        "mastodon": "🐟 Pirarucu\n🔬 Arapaima gigas\n🌳 Amazônia\n🛡️ Quase ameaçada no Brasil\n\n💡 O selo, concedido pelo INPI, reconhece a origem e o modo de produção do pirarucu de manejo. Em 2023, as comunidades assessoradas receberam em média R$ 6,68 por quilo, contra R$ 4,50 da média do Amazonas.\n\n#BiodiversidadeBrasileira #Peixes #Amazônia",
+        "instagram": "🐟 Pirarucu\n🔬 Arapaima gigas\n🌳 Amazônia\n🛡️ Quase ameaçada no Brasil\n\n💡 O selo, concedido pelo INPI, reconhece a origem e o modo de produção do pirarucu de manejo. Em 2023, as comunidades assessoradas receberam em média R$ 6,68 por quilo, contra R$ 4,50 da média do Amazonas.\n\n📚 Fontes:\nPortal Amazônia / Instituto Mamirauá: https://portalamazonia.com/sustentabilidade/com-manejo-sustentavel-pirarucu-recupera-estoque-natural-na-regiao-do-medio-solimoes\n📷 Conrado Pável de Oliveira (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Amazônia"
+      }
+    },
+    {
+      "id": "pirarucu-13",
+      "categoria": "conservacao",
+      "curto": "O manejo gera renda: em 2022, o pirarucu manejado com apoio do Mamirauá faturou mais de R$ 4,3 milhões para 41 comunidades.",
+      "longo": "São 12 áreas de manejo e 1.176 pessoas beneficiadas. Para cada pescador, a temporada rende cerca de R$ 4 mil brutos, até 40% da renda vinda da pesca.",
+      "fontes": [
+        {
+          "titulo": "Portal Amazônia / Instituto Mamirauá",
+          "url": "https://portalamazonia.com/sustentabilidade/com-manejo-sustentavel-pirarucu-recupera-estoque-natural-na-regiao-do-medio-solimoes"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Portal Amazônia/Mamirauá: 41 comunidades, 12 áreas, 1.176 pessoas, R$ 4,3 milhões, ~R$ 4 mil por pescador"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/764698696/large.jpg",
+          "alt": "Um pirarucu subindo à superfície da água barrenta para respirar, visto de cima, com o dorso esverdeado e brilhante e a ponta da cauda avermelhada. Em volta da cabeça, a água se agita e forma bolhas.\n\nFoto: R Vasconcellos (CC BY), via iNaturalist: https://www.inaturalist.org/observations/415303238"
+        },
+        "bluesky": {
+          "principal": "🐟 Pirarucu\n🔬 Arapaima gigas\n🌳 Amazônia\n🛡️ Quase ameaçada no Brasil\n\n💡 O manejo gera renda: em 2022, o pirarucu manejado com apoio do Mamirauá faturou mais de R$ 4,3 milhões para 41 comunidades.",
+          "resposta": "📚 Fonte: Portal Amazônia / Instituto Mamirauá\nhttps://portalamazonia.com/sustentabilidade/com-manejo-sustentavel-pirarucu-recupera-estoque-natural-na-regiao-do-medio-solimoes\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/94494\n📷 R Vasconcellos (CC BY)"
+        },
+        "x": "🐟 Pirarucu (Arapaima gigas)\n\n💡 O manejo gera renda: em 2022, o pirarucu manejado com apoio do Mamirauá faturou mais de R$ 4,3 milhões para 41 comunidades.",
+        "threads": "🐟 Pirarucu\n🔬 Arapaima gigas\n🌳 Amazônia\n🛡️ Quase ameaçada no Brasil\n\n💡 São 12 áreas de manejo e 1.176 pessoas beneficiadas. Para cada pescador, a temporada rende cerca de R$ 4 mil brutos, até 40% da renda vinda da pesca.",
+        "mastodon": "🐟 Pirarucu\n🔬 Arapaima gigas\n🌳 Amazônia\n🛡️ Quase ameaçada no Brasil\n\n💡 São 12 áreas de manejo e 1.176 pessoas beneficiadas. Para cada pescador, a temporada rende cerca de R$ 4 mil brutos, até 40% da renda vinda da pesca.\n\n#BiodiversidadeBrasileira #Peixes #Amazônia",
+        "instagram": "🐟 Pirarucu\n🔬 Arapaima gigas\n🌳 Amazônia\n🛡️ Quase ameaçada no Brasil\n\n💡 São 12 áreas de manejo e 1.176 pessoas beneficiadas. Para cada pescador, a temporada rende cerca de R$ 4 mil brutos, até 40% da renda vinda da pesca.\n\n📚 Fontes:\nPortal Amazônia / Instituto Mamirauá: https://portalamazonia.com/sustentabilidade/com-manejo-sustentavel-pirarucu-recupera-estoque-natural-na-regiao-do-medio-solimoes\n📷 R Vasconcellos (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Amazônia"
+      }
+    },
+    {
+      "id": "pirarucu-14",
+      "categoria": "ciencia",
+      "curto": "Pescadores contam os pirarucus em duas classes: \"bodecos\", de 1 a 1,5 m, e adultos, acima de 1,5 m.",
+      "longo": "Na contagem, só entram os peixes a partir de 1 m. A separação entre jovens e adultos permite acompanhar se a população está se renovando, e a contagem é feita na seca, sem vento nem chuva.",
+      "fontes": [
+        {
+          "titulo": "ICMBio – Monitora",
+          "url": "https://www.gov.br/icmbio/pt-br/assuntos/monitoramento/conteudo/Materiais-de-Apoio/Silvaetal2023RoteiroMetodologicoPirarucu.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "ICMBio: classes de tamanho, contagem na seca e sem vento ou chuva"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/250780983/large.jpeg",
+          "alt": "Um pirarucu visto de cima logo abaixo da superfície de um rio de água escura, cor de chá. O dorso é escuro, e as bordas das escamas da parte de trás do corpo têm manchas vermelho-alaranjadas.\n\nFoto: Conrado Pável de Oliveira (CC BY), via iNaturalist: https://www.inaturalist.org/observations/145934516"
+        },
+        "bluesky": {
+          "principal": "🐟 Pirarucu\n🔬 Arapaima gigas\n🌳 Amazônia\n🛡️ Quase ameaçada no Brasil\n\n💡 Pescadores contam os pirarucus em duas classes: \"bodecos\", de 1 a 1,5 m, e adultos, acima de 1,5 m.",
+          "resposta": "📚 Fonte: ICMBio – Monitora\nhttps://www.gov.br/icmbio/pt-br/assuntos/monitoramento/conteudo/Materiais-de-Apoio/Silvaetal2023RoteiroMetodologicoPirarucu.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/94494\n📷 Conrado Pável de Oliveira (CC BY)"
+        },
+        "x": "🐟 Pirarucu (Arapaima gigas)\n\n💡 Pescadores contam os pirarucus em duas classes: \"bodecos\", de 1 a 1,5 m, e adultos, acima de 1,5 m.",
+        "threads": "🐟 Pirarucu\n🔬 Arapaima gigas\n🌳 Amazônia\n🛡️ Quase ameaçada no Brasil\n\n💡 Na contagem, só entram os peixes a partir de 1 m. A separação entre jovens e adultos permite acompanhar se a população está se renovando, e a contagem é feita na seca, sem vento nem chuva.",
+        "mastodon": "🐟 Pirarucu\n🔬 Arapaima gigas\n🌳 Amazônia\n🛡️ Quase ameaçada no Brasil\n\n💡 Na contagem, só entram os peixes a partir de 1 m. A separação entre jovens e adultos permite acompanhar se a população está se renovando, e a contagem é feita na seca, sem vento nem chuva.\n\n#BiodiversidadeBrasileira #Peixes #Amazônia",
+        "instagram": "🐟 Pirarucu\n🔬 Arapaima gigas\n🌳 Amazônia\n🛡️ Quase ameaçada no Brasil\n\n💡 Na contagem, só entram os peixes a partir de 1 m. A separação entre jovens e adultos permite acompanhar se a população está se renovando, e a contagem é feita na seca, sem vento nem chuva.\n\n📚 Fontes:\nICMBio – Monitora: https://www.gov.br/icmbio/pt-br/assuntos/monitoramento/conteudo/Materiais-de-Apoio/Silvaetal2023RoteiroMetodologicoPirarucu.pdf\n📷 Conrado Pável de Oliveira (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Amazônia"
+      }
+    },
+    {
+      "id": "pirarucu-15",
+      "categoria": "curiosidade",
+      "curto": "Fora da Amazônia, onde também é criado em fazendas, o pirarucu passou a ser classificado pelo Ibama como espécie invasora, em 2026.",
+      "longo": "A Instrução Normativa nº 7/2026 do Ibama classifica o pirarucu como exótico invasor fora da sua área natural. Na Amazônia, onde é nativo, a pesca segue regras de manejo.",
+      "fontes": [
+        {
+          "titulo": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/noticias/ibama-classifica-pirarucu-como-especie-invasora/"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "CNN Brasil (23/03/2026): IN Ibama nº 7/2026"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/764698696/large.jpg",
+          "alt": "Um pirarucu subindo à superfície da água barrenta para respirar, visto de cima, com o dorso esverdeado e brilhante e a ponta da cauda avermelhada. Em volta da cabeça, a água se agita e forma bolhas.\n\nFoto: R Vasconcellos (CC BY), via iNaturalist: https://www.inaturalist.org/observations/415303238"
+        },
+        "bluesky": {
+          "principal": "🐟 Pirarucu\n🔬 Arapaima gigas\n🌳 Amazônia\n🛡️ Quase ameaçada no Brasil\n\n💡 Fora da Amazônia, onde também é criado em fazendas, o pirarucu passou a ser classificado pelo Ibama como espécie invasora, em 2026.",
+          "resposta": "📚 Fonte: CNN Brasil\nhttps://www.cnnbrasil.com.br/noticias/ibama-classifica-pirarucu-como-especie-invasora/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/94494\n📷 R Vasconcellos (CC BY)"
+        },
+        "x": "🐟 Pirarucu (Arapaima gigas)\n\n💡 Fora da Amazônia, onde também é criado em fazendas, o pirarucu passou a ser classificado pelo Ibama como espécie invasora, em 2026.",
+        "threads": "🐟 Pirarucu\n🔬 Arapaima gigas\n🌳 Amazônia\n🛡️ Quase ameaçada no Brasil\n\n💡 A Instrução Normativa nº 7/2026 do Ibama classifica o pirarucu como exótico invasor fora da sua área natural. Na Amazônia, onde é nativo, a pesca segue regras de manejo.",
+        "mastodon": "🐟 Pirarucu\n🔬 Arapaima gigas\n🌳 Amazônia\n🛡️ Quase ameaçada no Brasil\n\n💡 A Instrução Normativa nº 7/2026 do Ibama classifica o pirarucu como exótico invasor fora da sua área natural. Na Amazônia, onde é nativo, a pesca segue regras de manejo.\n\n#BiodiversidadeBrasileira #Peixes #Amazônia",
+        "instagram": "🐟 Pirarucu\n🔬 Arapaima gigas\n🌳 Amazônia\n🛡️ Quase ameaçada no Brasil\n\n💡 A Instrução Normativa nº 7/2026 do Ibama classifica o pirarucu como exótico invasor fora da sua área natural. Na Amazônia, onde é nativo, a pesca segue regras de manejo.\n\n📚 Fontes:\nCNN Brasil: https://www.cnnbrasil.com.br/noticias/ibama-classifica-pirarucu-como-especie-invasora/\n📷 R Vasconcellos (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Amazônia"
+      }
+    },
+    {
+      "id": "pirarucu-16",
+      "categoria": "papel-ecologico",
+      "curto": "É um predador de topo nos lagos amazônicos, no alto da cadeia alimentar.",
+      "longo": "Com nível trófico estimado em 4,5, o pirarucu está entre os peixes que ocupam o topo da teia alimentar dos lagos e várzeas onde vive.",
+      "fontes": [
+        {
+          "titulo": "FishBase",
+          "url": "https://www.fishbase.se/summary/SpeciesSummary.php?id=2076"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "FishBase: nível trófico 4,5"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/250780983/large.jpeg",
+          "alt": "Um pirarucu visto de cima logo abaixo da superfície de um rio de água escura, cor de chá. O dorso é escuro, e as bordas das escamas da parte de trás do corpo têm manchas vermelho-alaranjadas.\n\nFoto: Conrado Pável de Oliveira (CC BY), via iNaturalist: https://www.inaturalist.org/observations/145934516"
+        },
+        "bluesky": {
+          "principal": "🐟 Pirarucu\n🔬 Arapaima gigas\n🌳 Amazônia\n🛡️ Quase ameaçada no Brasil\n\n💡 É um predador de topo nos lagos amazônicos, no alto da cadeia alimentar.",
+          "resposta": "📚 Fonte: FishBase\nhttps://www.fishbase.se/summary/SpeciesSummary.php?id=2076\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/94494\n📷 Conrado Pável de Oliveira (CC BY)"
+        },
+        "x": "🐟 Pirarucu (Arapaima gigas)\n\n💡 É um predador de topo nos lagos amazônicos, no alto da cadeia alimentar.",
+        "threads": "🐟 Pirarucu\n🔬 Arapaima gigas\n🌳 Amazônia\n🛡️ Quase ameaçada no Brasil\n\n💡 Com nível trófico estimado em 4,5, o pirarucu está entre os peixes que ocupam o topo da teia alimentar dos lagos e várzeas onde vive.",
+        "mastodon": "🐟 Pirarucu\n🔬 Arapaima gigas\n🌳 Amazônia\n🛡️ Quase ameaçada no Brasil\n\n💡 Com nível trófico estimado em 4,5, o pirarucu está entre os peixes que ocupam o topo da teia alimentar dos lagos e várzeas onde vive.\n\n#BiodiversidadeBrasileira #Peixes #Amazônia",
+        "instagram": "🐟 Pirarucu\n🔬 Arapaima gigas\n🌳 Amazônia\n🛡️ Quase ameaçada no Brasil\n\n💡 Com nível trófico estimado em 4,5, o pirarucu está entre os peixes que ocupam o topo da teia alimentar dos lagos e várzeas onde vive.\n\n📚 Fontes:\nFishBase: https://www.fishbase.se/summary/SpeciesSummary.php?id=2076\n📷 Conrado Pável de Oliveira (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Amazônia"
+      }
+    },
+    {
+      "id": "pirarucu-17",
+      "categoria": "como-ajudar",
+      "curto": "Vai comer pirarucu? Prefira o de manejo comunitário, com origem identificada, e respeite o defeso de dezembro a maio.",
+      "longo": "O manejo legal segue cotas, tamanho mínimo e época certa de pesca, e remunera melhor as comunidades que protegem os lagos.",
+      "fontes": [
+        {
+          "titulo": "Portal Amazônia / Instituto Mamirauá",
+          "url": "https://portalamazonia.com/sustentabilidade/com-manejo-sustentavel-pirarucu-recupera-estoque-natural-na-regiao-do-medio-solimoes"
+        },
+        {
+          "titulo": "ICMBio – Monitora",
+          "url": "https://www.gov.br/icmbio/pt-br/assuntos/monitoramento/conteudo/Materiais-de-Apoio/Silvaetal2023RoteiroMetodologicoPirarucu.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Portal Amazônia/Mamirauá (defeso, preço melhor no manejo) e ICMBio (regras de manejo)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/764698696/large.jpg",
+          "alt": "Um pirarucu subindo à superfície da água barrenta para respirar, visto de cima, com o dorso esverdeado e brilhante e a ponta da cauda avermelhada. Em volta da cabeça, a água se agita e forma bolhas.\n\nFoto: R Vasconcellos (CC BY), via iNaturalist: https://www.inaturalist.org/observations/415303238"
+        },
+        "bluesky": {
+          "principal": "🐟 Pirarucu\n🔬 Arapaima gigas\n🌳 Amazônia\n🛡️ Quase ameaçada no Brasil\n\n💡 Vai comer pirarucu? Prefira o de manejo comunitário, com origem identificada, e respeite o defeso de dezembro a maio.",
+          "resposta": "📚 Fonte: Portal Amazônia / Instituto Mamirauá\nhttps://portalamazonia.com/sustentabilidade/com-manejo-sustentavel-pirarucu-recupera-estoque-natural-na-regiao-do-medio-solimoes\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/94494\n📷 R Vasconcellos (CC BY)"
+        },
+        "x": "🐟 Pirarucu (Arapaima gigas)\n\n💡 Vai comer pirarucu? Prefira o de manejo comunitário, com origem identificada, e respeite o defeso de dezembro a maio.",
+        "threads": "🐟 Pirarucu\n🔬 Arapaima gigas\n🌳 Amazônia\n🛡️ Quase ameaçada no Brasil\n\n💡 O manejo legal segue cotas, tamanho mínimo e época certa de pesca, e remunera melhor as comunidades que protegem os lagos.",
+        "mastodon": "🐟 Pirarucu\n🔬 Arapaima gigas\n🌳 Amazônia\n🛡️ Quase ameaçada no Brasil\n\n💡 O manejo legal segue cotas, tamanho mínimo e época certa de pesca, e remunera melhor as comunidades que protegem os lagos.\n\n#BiodiversidadeBrasileira #Peixes #Amazônia",
+        "instagram": "🐟 Pirarucu\n🔬 Arapaima gigas\n🌳 Amazônia\n🛡️ Quase ameaçada no Brasil\n\n💡 O manejo legal segue cotas, tamanho mínimo e época certa de pesca, e remunera melhor as comunidades que protegem os lagos.\n\n📚 Fontes:\nPortal Amazônia / Instituto Mamirauá: https://portalamazonia.com/sustentabilidade/com-manejo-sustentavel-pirarucu-recupera-estoque-natural-na-regiao-do-medio-solimoes\nICMBio – Monitora: https://www.gov.br/icmbio/pt-br/assuntos/monitoramento/conteudo/Materiais-de-Apoio/Silvaetal2023RoteiroMetodologicoPirarucu.pdf\n📷 R Vasconcellos (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Amazônia"
+      }
+    }
+  ],
+  "atualizado_em": "2026-11-27",
+  "inaturalist_taxon_id": 94494
+}

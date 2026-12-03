@@ -1,0 +1,12 @@
+{
+  "name": "biodiverbrasil-bot",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Bot 'Espécie do dia' do @biodiverbrasil no Bluesky",
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "simular": "node src/bot.mjs --dry-run",
+    "conferir": "node src/bot.mjs --dry-run --todas"
+  }
+}

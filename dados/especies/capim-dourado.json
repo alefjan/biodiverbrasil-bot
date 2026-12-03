@@ -1,0 +1,585 @@
+{
+  "id": "capim-dourado",
+  "nome": "capim-dourado",
+  "artigo": "o",
+  "cientifico": "Syngonanthus nitens",
+  "grupo": "planta",
+  "emoji": "🌾",
+  "tipo": "surpresa",
+  "outros_nomes": [
+    "sempre-viva",
+    "sedinha"
+  ],
+  "biomas": [
+    "Cerrado",
+    "Amazônia",
+    "Caatinga",
+    "Mata Atlântica"
+  ],
+  "endemica_brasil": false,
+  "status_brasil": {
+    "sigla": "NE",
+    "fonte": {
+      "titulo": "Portaria GM/MMA 1.783/2026",
+      "url": "https://dados.mma.gov.br/dataset/41a79b71-445f-4a6a-8c70-d46af991292a/resource/c724ad59-cf6d-4cf8-a513-997e927260e2/download/portaria_gm_mma_1783_2026_dou.pdf"
+    },
+    "nota": "Não consta da lista nacional de ameaçadas (Portaria GM/MMA 1.783/2026 (lista nacional da flora ameaçada vigente, de 26/10/2026, que revogou a 148/2022)). Sem avaliação nacional LC aberta (a ficha do CNCFlora exige JavaScript), por isso NE. Outras cinco Syngonanthus estão na lista (S. hygrotrichus, S. incurvifolius, S. itambeensis, S. laricifolius, S. vittatus), mas não S. nitens. Atenção: a lista do guia chama a espécie de \"sempre-viva-pé-de-ouro\", nome dado a Comanthera elegans/C. nitida; por isso usei \"capim-dourado\" como nome e id."
+  },
+  "inaturalist_taxon_id": 1484262,
+  "fotos": [],
+  "fatos": [
+    {
+      "id": "capim-dourado-01",
+      "categoria": "curiosidade",
+      "curto": "Apesar do nome, o capim-dourado não é capim: é uma sempre-viva, parente de flores que duram anos depois de secas.",
+      "longo": "O capim-dourado (Syngonanthus nitens) é da família Eriocaulaceae, a das sempre-vivas, e não das gramíneas. O que brilha como ouro são as hastes das flores (escapos), que mantêm a cor depois de colhidas.",
+      "fontes": [
+        {
+          "titulo": "Acta Botanica Brasilica",
+          "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/190668/1/SP19650ID30946.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Schmidt et al. 2008, Acta bot. bras. 22(1): S. nitens é uma sempre-viva (Eriocaulaceae); escapos dourados; sempre-vivas usadas em decoração e artesanato."
+      },
+      "posts": {
+        "foto": null,
+        "bluesky": {
+          "principal": "🌾 Capim-dourado\n🔬 Syngonanthus nitens\n🌳 Cerrado · Amazônia · Caatinga · Mata Atlântica\n\n💡 Apesar do nome, o capim-dourado não é capim: é uma sempre-viva, parente de flores que duram anos depois de secas.",
+          "resposta": "📚 Fonte: Acta Botanica Brasilica\nhttps://www.alice.cnptia.embrapa.br/alice/bitstream/doc/190668/1/SP19650ID30946.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/1484262"
+        },
+        "x": "🌾 Capim-dourado (Syngonanthus nitens)\n\n💡 Apesar do nome, o capim-dourado não é capim: é uma sempre-viva, parente de flores que duram anos depois de secas.",
+        "threads": "🌾 Capim-dourado\n🔬 Syngonanthus nitens\n🌳 Cerrado · Amazônia · Caatinga · Mata Atlântica\n\n💡 O capim-dourado (Syngonanthus nitens) é da família Eriocaulaceae, a das sempre-vivas, e não das gramíneas. O que brilha como ouro são as hastes das flores (escapos), que mantêm a cor depois de colhidas.",
+        "mastodon": "🌾 Capim-dourado\n🔬 Syngonanthus nitens\n🌳 Cerrado · Amazônia · Caatinga · Mata Atlântica\n\n💡 O capim-dourado (Syngonanthus nitens) é da família Eriocaulaceae, a das sempre-vivas, e não das gramíneas. O que brilha como ouro são as hastes das flores (escapos), que mantêm a cor depois de colhidas.\n\n#BiodiversidadeBrasileira #Plantas #Cerrado",
+        "instagram": "🌾 Capim-dourado\n🔬 Syngonanthus nitens\n🌳 Cerrado · Amazônia · Caatinga · Mata Atlântica\n\n💡 O capim-dourado (Syngonanthus nitens) é da família Eriocaulaceae, a das sempre-vivas, e não das gramíneas. O que brilha como ouro são as hastes das flores (escapos), que mantêm a cor depois de colhidas.\n\n📚 Fontes:\nActa Botanica Brasilica: https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/190668/1/SP19650ID30946.pdf\n\n#BiodiversidadeBrasileira #Plantas #Cerrado"
+      }
+    },
+    {
+      "id": "capim-dourado-02",
+      "categoria": "cultura",
+      "curto": "O artesanato de capim-dourado nasceu há cerca de 80 anos na comunidade da Mumbuca, no Jalapão (TO).",
+      "longo": "Segundo pesquisadoras da UnB, uma moradora da Mumbuca, em Mateiros (TO), aprendeu a técnica com indígenas que passaram pela região, possivelmente do povo Xerente. O saber passou entre as mulheres da comunidade e, com o turismo nos anos 1990, virou fonte de renda em todo o Jalapão.",
+      "fontes": [
+        {
+          "titulo": "UnB – Figueiredo (2007)",
+          "url": "https://www.repositorio.unb.br/bitstream/10482/3486/1/2007_IsabelBenedettiFigueiredo.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Dissertação UnB (Figueiredo 2007), item 1.1 (citando Schmidt 2005): artesanato iniciado na Mumbuca (Mateiros, TO) há ~8 décadas, técnica aprendida com índios possivelmente Xerente, transmitida entre mulheres; expansão com o turismo em meados de 1990."
+      },
+      "posts": {
+        "foto": null,
+        "bluesky": {
+          "principal": "🌾 Capim-dourado\n🔬 Syngonanthus nitens\n🌳 Cerrado · Amazônia · Caatinga · Mata Atlântica\n\n💡 O artesanato de capim-dourado nasceu há cerca de 80 anos na comunidade da Mumbuca, no Jalapão (TO).",
+          "resposta": "📚 Fonte: UnB – Figueiredo (2007)\nhttps://www.repositorio.unb.br/bitstream/10482/3486/1/2007_IsabelBenedettiFigueiredo.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/1484262"
+        },
+        "x": "🌾 Capim-dourado (Syngonanthus nitens)\n\n💡 O artesanato de capim-dourado nasceu há cerca de 80 anos na comunidade da Mumbuca, no Jalapão (TO).",
+        "threads": "🌾 Capim-dourado\n🔬 Syngonanthus nitens\n🌳 Cerrado · Amazônia · Caatinga · Mata Atlântica\n\n💡 Segundo pesquisadoras da UnB, uma moradora da Mumbuca, em Mateiros (TO), aprendeu a técnica com indígenas que passaram pela região, possivelmente do povo Xerente. O saber passou entre as mulheres da comunidade e, com o turismo nos anos 1990, virou fonte de renda em todo o Jalapão.",
+        "mastodon": "🌾 Capim-dourado\n🔬 Syngonanthus nitens\n🌳 Cerrado · Amazônia · Caatinga · Mata Atlântica\n\n💡 Segundo pesquisadoras da UnB, uma moradora da Mumbuca, em Mateiros (TO), aprendeu a técnica com indígenas que passaram pela região, possivelmente do povo Xerente. O saber passou entre as mulheres da comunidade e, com o turismo nos anos 1990, virou fonte de renda em todo o Jalapão.\n\n#BiodiversidadeBrasileira #Plantas #Cerrado",
+        "instagram": "🌾 Capim-dourado\n🔬 Syngonanthus nitens\n🌳 Cerrado · Amazônia · Caatinga · Mata Atlântica\n\n💡 Segundo pesquisadoras da UnB, uma moradora da Mumbuca, em Mateiros (TO), aprendeu a técnica com indígenas que passaram pela região, possivelmente do povo Xerente. O saber passou entre as mulheres da comunidade e, com o turismo nos anos 1990, virou fonte de renda em todo o Jalapão.\n\n📚 Fontes:\nUnB – Figueiredo (2007): https://www.repositorio.unb.br/bitstream/10482/3486/1/2007_IsabelBenedettiFigueiredo.pdf\n\n#BiodiversidadeBrasileira #Plantas #Cerrado"
+      }
+    },
+    {
+      "id": "capim-dourado-03",
+      "categoria": "ciencia",
+      "curto": "O fogo faz o capim-dourado florescer: sem queimadas, o número de plantas floridas despenca.",
+      "longo": "Num experimento em campos úmidos do Jalapão, áreas queimadas a cada dois ou três anos tiveram mais plantas floridas, enquanto a exclusão do fogo causou uma grande queda na floração. O fogo não afetou a densidade total, a sobrevivência nem a dispersão das sementes.",
+      "fontes": [
+        {
+          "titulo": "UnB – Figueiredo (2007)",
+          "url": "https://www.repositorio.unb.br/bitstream/10482/3486/1/2007_IsabelBenedettiFigueiredo.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Dissertação UnB (Figueiredo 2007), resumo: fogo estimulou a floração; exclusão do fogo causou grande decréscimo de indivíduos floridos; densidade total, recrutamento, sobrevivência e dispersão não afetados."
+      },
+      "posts": {
+        "foto": null,
+        "bluesky": {
+          "principal": "🌾 Capim-dourado\n🔬 Syngonanthus nitens\n🌳 Cerrado · Amazônia · Caatinga · Mata Atlântica\n\n💡 O fogo faz o capim-dourado florescer: sem queimadas, o número de plantas floridas despenca.",
+          "resposta": "📚 Fonte: UnB – Figueiredo (2007)\nhttps://www.repositorio.unb.br/bitstream/10482/3486/1/2007_IsabelBenedettiFigueiredo.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/1484262"
+        },
+        "x": "🌾 Capim-dourado (Syngonanthus nitens)\n\n💡 O fogo faz o capim-dourado florescer: sem queimadas, o número de plantas floridas despenca.",
+        "threads": "🌾 Capim-dourado\n🔬 Syngonanthus nitens\n🌳 Cerrado · Amazônia · Caatinga · Mata Atlântica\n\n💡 Num experimento em campos úmidos do Jalapão, áreas queimadas a cada dois ou três anos tiveram mais plantas floridas, enquanto a exclusão do fogo causou uma grande queda na floração. O fogo não afetou a densidade total, a sobrevivência nem a dispersão das sementes.",
+        "mastodon": "🌾 Capim-dourado\n🔬 Syngonanthus nitens\n🌳 Cerrado · Amazônia · Caatinga · Mata Atlântica\n\n💡 Num experimento em campos úmidos do Jalapão, áreas queimadas a cada dois ou três anos tiveram mais plantas floridas, enquanto a exclusão do fogo causou uma grande queda na floração. O fogo não afetou a densidade total, a sobrevivência nem a dispersão das sementes.\n\n#BiodiversidadeBrasileira #Plantas #Cerrado",
+        "instagram": "🌾 Capim-dourado\n🔬 Syngonanthus nitens\n🌳 Cerrado · Amazônia · Caatinga · Mata Atlântica\n\n💡 Num experimento em campos úmidos do Jalapão, áreas queimadas a cada dois ou três anos tiveram mais plantas floridas, enquanto a exclusão do fogo causou uma grande queda na floração. O fogo não afetou a densidade total, a sobrevivência nem a dispersão das sementes.\n\n📚 Fontes:\nUnB – Figueiredo (2007): https://www.repositorio.unb.br/bitstream/10482/3486/1/2007_IsabelBenedettiFigueiredo.pdf\n\n#BiodiversidadeBrasileira #Plantas #Cerrado"
+      }
+    },
+    {
+      "id": "capim-dourado-04",
+      "categoria": "cultura",
+      "curto": "As peças de capim-dourado são costuradas com a \"seda\" do buriti, uma fibra tirada das folhas novas da palmeira.",
+      "longo": "O artesanato é feito costurando feixes de hastes de capim-dourado em espiral com a seda de buriti, fibra retirada das folhas novas e ainda fechadas da palmeira. Assim nascem cestos, chapéus, bolsas, mandalas e bijuterias.",
+      "fontes": [
+        {
+          "titulo": "UnB – Figueiredo (2007)",
+          "url": "https://www.repositorio.unb.br/bitstream/10482/3486/1/2007_IsabelBenedettiFigueiredo.pdf"
+        },
+        {
+          "titulo": "Acta Botanica Brasilica",
+          "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/190668/1/SP19650ID30946.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Figueiredo 2007, item 1.1: feixes concêntricos costurados com seda de buriti (folhas novas não expandidas); peças listadas. Schmidt et al. 2008: seda de buriti (Mauritia flexuosa)."
+      },
+      "posts": {
+        "foto": null,
+        "bluesky": {
+          "principal": "🌾 Capim-dourado\n🔬 Syngonanthus nitens\n🌳 Cerrado · Amazônia · Caatinga · Mata Atlântica\n\n💡 As peças de capim-dourado são costuradas com a \"seda\" do buriti, uma fibra tirada das folhas novas da palmeira.",
+          "resposta": "📚 Fonte: UnB – Figueiredo (2007)\nhttps://www.repositorio.unb.br/bitstream/10482/3486/1/2007_IsabelBenedettiFigueiredo.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/1484262"
+        },
+        "x": "🌾 Capim-dourado (Syngonanthus nitens)\n\n💡 As peças de capim-dourado são costuradas com a \"seda\" do buriti, uma fibra tirada das folhas novas da palmeira.",
+        "threads": "🌾 Capim-dourado\n🔬 Syngonanthus nitens\n🌳 Cerrado · Amazônia · Caatinga · Mata Atlântica\n\n💡 O artesanato é feito costurando feixes de hastes de capim-dourado em espiral com a seda de buriti, fibra retirada das folhas novas e ainda fechadas da palmeira. Assim nascem cestos, chapéus, bolsas, mandalas e bijuterias.",
+        "mastodon": "🌾 Capim-dourado\n🔬 Syngonanthus nitens\n🌳 Cerrado · Amazônia · Caatinga · Mata Atlântica\n\n💡 O artesanato é feito costurando feixes de hastes de capim-dourado em espiral com a seda de buriti, fibra retirada das folhas novas e ainda fechadas da palmeira. Assim nascem cestos, chapéus, bolsas, mandalas e bijuterias.\n\n#BiodiversidadeBrasileira #Plantas #Cerrado",
+        "instagram": "🌾 Capim-dourado\n🔬 Syngonanthus nitens\n🌳 Cerrado · Amazônia · Caatinga · Mata Atlântica\n\n💡 O artesanato é feito costurando feixes de hastes de capim-dourado em espiral com a seda de buriti, fibra retirada das folhas novas e ainda fechadas da palmeira. Assim nascem cestos, chapéus, bolsas, mandalas e bijuterias.\n\n📚 Fontes:\nUnB – Figueiredo (2007): https://www.repositorio.unb.br/bitstream/10482/3486/1/2007_IsabelBenedettiFigueiredo.pdf\nActa Botanica Brasilica: https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/190668/1/SP19650ID30946.pdf\n\n#BiodiversidadeBrasileira #Plantas #Cerrado"
+      }
+    },
+    {
+      "id": "capim-dourado-05",
+      "categoria": "conservacao",
+      "curto": "Colher antes da hora mata a planta: em agosto, uma hora de colheita chega a arrancar umas 60 plantas inteiras.",
+      "longo": "Hastes ainda imaturas não se soltam fácil, e muitas vezes a roseta inteira sai do chão e a planta morre. Pesquisadoras registraram em média 60 rosetas arrancadas por hora de colheita em agosto. Colhidas em outubro, maduras, as hastes saem sem prejudicar a planta.",
+      "fontes": [
+        {
+          "titulo": "UnB – Figueiredo (2007)",
+          "url": "https://www.repositorio.unb.br/bitstream/10482/3486/1/2007_IsabelBenedettiFigueiredo.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Figueiredo 2007, item 1.1: colheita precoce arranca rosetas; média de 60 rosetas desenterradas por hora em agosto (dados não publicados de Schmidt & Figueiredo); colheita em outubro não causa morte (Schmidt et al. 2007)."
+      },
+      "posts": {
+        "foto": null,
+        "bluesky": {
+          "principal": "🌾 Capim-dourado\n🔬 Syngonanthus nitens\n🌳 Cerrado · Amazônia · Caatinga · Mata Atlântica\n\n💡 Colher antes da hora mata a planta: em agosto, uma hora de colheita chega a arrancar umas 60 plantas inteiras.",
+          "resposta": "📚 Fonte: UnB – Figueiredo (2007)\nhttps://www.repositorio.unb.br/bitstream/10482/3486/1/2007_IsabelBenedettiFigueiredo.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/1484262"
+        },
+        "x": "🌾 Capim-dourado (Syngonanthus nitens)\n\n💡 Colher antes da hora mata a planta: em agosto, uma hora de colheita chega a arrancar umas 60 plantas inteiras.",
+        "threads": "🌾 Capim-dourado\n🔬 Syngonanthus nitens\n🌳 Cerrado · Amazônia · Caatinga · Mata Atlântica\n\n💡 Hastes ainda imaturas não se soltam fácil, e muitas vezes a roseta inteira sai do chão e a planta morre. Pesquisadoras registraram em média 60 rosetas arrancadas por hora de colheita em agosto. Colhidas em outubro, maduras, as hastes saem sem prejudicar a planta.",
+        "mastodon": "🌾 Capim-dourado\n🔬 Syngonanthus nitens\n🌳 Cerrado · Amazônia · Caatinga · Mata Atlântica\n\n💡 Hastes ainda imaturas não se soltam fácil, e muitas vezes a roseta inteira sai do chão e a planta morre. Pesquisadoras registraram em média 60 rosetas arrancadas por hora de colheita em agosto. Colhidas em outubro, maduras, as hastes saem sem prejudicar a planta.\n\n#BiodiversidadeBrasileira #Plantas #Cerrado",
+        "instagram": "🌾 Capim-dourado\n🔬 Syngonanthus nitens\n🌳 Cerrado · Amazônia · Caatinga · Mata Atlântica\n\n💡 Hastes ainda imaturas não se soltam fácil, e muitas vezes a roseta inteira sai do chão e a planta morre. Pesquisadoras registraram em média 60 rosetas arrancadas por hora de colheita em agosto. Colhidas em outubro, maduras, as hastes saem sem prejudicar a planta.\n\n📚 Fontes:\nUnB – Figueiredo (2007): https://www.repositorio.unb.br/bitstream/10482/3486/1/2007_IsabelBenedettiFigueiredo.pdf\n\n#BiodiversidadeBrasileira #Plantas #Cerrado"
+      }
+    },
+    {
+      "id": "capim-dourado-06",
+      "categoria": "reproducao",
+      "curto": "As sementes são minúsculas: menos de 1 mm e cerca de 0,03 miligrama cada.",
+      "longo": "As sementes do capim-dourado são oblongas, marrons e estriadas, com cerca de 0,9 mm de comprimento e 0,3 mm de largura, e pesam em média 0,033 mg. Elas ficam em pares dentro das cabecinhas de flores.",
+      "fontes": [
+        {
+          "titulo": "Acta Botanica Brasilica",
+          "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/190668/1/SP19650ID30946.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Schmidt et al. 2008, Resultados: sementes oblongas, 0,033 mg, 0,89 mm × 0,32 mm, marrons, estrias longitudinais, geralmente em pares."
+      },
+      "posts": {
+        "foto": null,
+        "bluesky": {
+          "principal": "🌾 Capim-dourado\n🔬 Syngonanthus nitens\n🌳 Cerrado · Amazônia · Caatinga · Mata Atlântica\n\n💡 As sementes são minúsculas: menos de 1 mm e cerca de 0,03 miligrama cada.",
+          "resposta": "📚 Fonte: Acta Botanica Brasilica\nhttps://www.alice.cnptia.embrapa.br/alice/bitstream/doc/190668/1/SP19650ID30946.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/1484262"
+        },
+        "x": "🌾 Capim-dourado (Syngonanthus nitens)\n\n💡 As sementes são minúsculas: menos de 1 mm e cerca de 0,03 miligrama cada.",
+        "threads": "🌾 Capim-dourado\n🔬 Syngonanthus nitens\n🌳 Cerrado · Amazônia · Caatinga · Mata Atlântica\n\n💡 As sementes do capim-dourado são oblongas, marrons e estriadas, com cerca de 0,9 mm de comprimento e 0,3 mm de largura, e pesam em média 0,033 mg. Elas ficam em pares dentro das cabecinhas de flores.",
+        "mastodon": "🌾 Capim-dourado\n🔬 Syngonanthus nitens\n🌳 Cerrado · Amazônia · Caatinga · Mata Atlântica\n\n💡 As sementes do capim-dourado são oblongas, marrons e estriadas, com cerca de 0,9 mm de comprimento e 0,3 mm de largura, e pesam em média 0,033 mg. Elas ficam em pares dentro das cabecinhas de flores.\n\n#BiodiversidadeBrasileira #Plantas #Cerrado",
+        "instagram": "🌾 Capim-dourado\n🔬 Syngonanthus nitens\n🌳 Cerrado · Amazônia · Caatinga · Mata Atlântica\n\n💡 As sementes do capim-dourado são oblongas, marrons e estriadas, com cerca de 0,9 mm de comprimento e 0,3 mm de largura, e pesam em média 0,033 mg. Elas ficam em pares dentro das cabecinhas de flores.\n\n📚 Fontes:\nActa Botanica Brasilica: https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/190668/1/SP19650ID30946.pdf\n\n#BiodiversidadeBrasileira #Plantas #Cerrado"
+      }
+    },
+    {
+      "id": "capim-dourado-07",
+      "categoria": "como-ajudar",
+      "curto": "Colher só depois que as sementes se formam e espalhar as sementes na hora ajuda o capim-dourado a voltar.",
+      "longo": "Pesquisadores recomendam colher as hastes depois da frutificação, a partir do fim de setembro, e espalhar à mão as sementes no próprio campo na hora da colheita. Isso não atrapalha o artesanato, que usa as hastes e não as flores.",
+      "fontes": [
+        {
+          "titulo": "Acta Botanica Brasilica",
+          "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/190668/1/SP19650ID30946.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Schmidt et al. 2008, resumo: colheita após a frutificação (fim de setembro) e dispersão manual das sementes pelos extrativistas não prejudicam o artesanato."
+      },
+      "posts": {
+        "foto": null,
+        "bluesky": {
+          "principal": "🌾 Capim-dourado\n🔬 Syngonanthus nitens\n🌳 Cerrado · Amazônia · Caatinga · Mata Atlântica\n\n💡 Colher só depois que as sementes se formam e espalhar as sementes na hora ajuda o capim-dourado a voltar.",
+          "resposta": "📚 Fonte: Acta Botanica Brasilica\nhttps://www.alice.cnptia.embrapa.br/alice/bitstream/doc/190668/1/SP19650ID30946.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/1484262"
+        },
+        "x": "🌾 Capim-dourado (Syngonanthus nitens)\n\n💡 Colher só depois que as sementes se formam e espalhar as sementes na hora ajuda o capim-dourado a voltar.",
+        "threads": "🌾 Capim-dourado\n🔬 Syngonanthus nitens\n🌳 Cerrado · Amazônia · Caatinga · Mata Atlântica\n\n💡 Pesquisadores recomendam colher as hastes depois da frutificação, a partir do fim de setembro, e espalhar à mão as sementes no próprio campo na hora da colheita. Isso não atrapalha o artesanato, que usa as hastes e não as flores.",
+        "mastodon": "🌾 Capim-dourado\n🔬 Syngonanthus nitens\n🌳 Cerrado · Amazônia · Caatinga · Mata Atlântica\n\n💡 Pesquisadores recomendam colher as hastes depois da frutificação, a partir do fim de setembro, e espalhar à mão as sementes no próprio campo na hora da colheita. Isso não atrapalha o artesanato, que usa as hastes e não as flores.\n\n#BiodiversidadeBrasileira #Plantas #Cerrado",
+        "instagram": "🌾 Capim-dourado\n🔬 Syngonanthus nitens\n🌳 Cerrado · Amazônia · Caatinga · Mata Atlântica\n\n💡 Pesquisadores recomendam colher as hastes depois da frutificação, a partir do fim de setembro, e espalhar à mão as sementes no próprio campo na hora da colheita. Isso não atrapalha o artesanato, que usa as hastes e não as flores.\n\n📚 Fontes:\nActa Botanica Brasilica: https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/190668/1/SP19650ID30946.pdf\n\n#BiodiversidadeBrasileira #Plantas #Cerrado"
+      }
+    },
+    {
+      "id": "capim-dourado-08",
+      "categoria": "habitat",
+      "curto": "Vive nos campos úmidos ao lado das veredas, onde a temperatura pode ir de 13 °C a 40 °C num mesmo dia.",
+      "longo": "O capim-dourado é típico de campos limpos úmidos, de solo encharcado ou arenoso, vizinhos às veredas e matas de galeria com buritis. No Jalapão, a temperatura do ar a 40 cm do chão desses campos variou de 13 a 40 °C num único dia de agosto.",
+      "fontes": [
+        {
+          "titulo": "Acta Botanica Brasilica",
+          "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/190668/1/SP19650ID30946.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Schmidt et al. 2008, Área de estudo: campos úmidos adjacentes a veredas e matas de galeria com buriti; temperatura do ar a 40 cm variando de 13 a 40 ºC num mesmo dia (agosto)."
+      },
+      "posts": {
+        "foto": null,
+        "bluesky": {
+          "principal": "🌾 Capim-dourado\n🔬 Syngonanthus nitens\n🌳 Cerrado · Amazônia · Caatinga · Mata Atlântica\n\n💡 Vive nos campos úmidos ao lado das veredas, onde a temperatura pode ir de 13 °C a 40 °C num mesmo dia.",
+          "resposta": "📚 Fonte: Acta Botanica Brasilica\nhttps://www.alice.cnptia.embrapa.br/alice/bitstream/doc/190668/1/SP19650ID30946.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/1484262"
+        },
+        "x": "🌾 Capim-dourado (Syngonanthus nitens)\n\n💡 Vive nos campos úmidos ao lado das veredas, onde a temperatura pode ir de 13 °C a 40 °C num mesmo dia.",
+        "threads": "🌾 Capim-dourado\n🔬 Syngonanthus nitens\n🌳 Cerrado · Amazônia · Caatinga · Mata Atlântica\n\n💡 O capim-dourado é típico de campos limpos úmidos, de solo encharcado ou arenoso, vizinhos às veredas e matas de galeria com buritis. No Jalapão, a temperatura do ar a 40 cm do chão desses campos variou de 13 a 40 °C num único dia de agosto.",
+        "mastodon": "🌾 Capim-dourado\n🔬 Syngonanthus nitens\n🌳 Cerrado · Amazônia · Caatinga · Mata Atlântica\n\n💡 O capim-dourado é típico de campos limpos úmidos, de solo encharcado ou arenoso, vizinhos às veredas e matas de galeria com buritis. No Jalapão, a temperatura do ar a 40 cm do chão desses campos variou de 13 a 40 °C num único dia de agosto.\n\n#BiodiversidadeBrasileira #Plantas #Cerrado",
+        "instagram": "🌾 Capim-dourado\n🔬 Syngonanthus nitens\n🌳 Cerrado · Amazônia · Caatinga · Mata Atlântica\n\n💡 O capim-dourado é típico de campos limpos úmidos, de solo encharcado ou arenoso, vizinhos às veredas e matas de galeria com buritis. No Jalapão, a temperatura do ar a 40 cm do chão desses campos variou de 13 a 40 °C num único dia de agosto.\n\n📚 Fontes:\nActa Botanica Brasilica: https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/190668/1/SP19650ID30946.pdf\n\n#BiodiversidadeBrasileira #Plantas #Cerrado"
+      }
+    },
+    {
+      "id": "capim-dourado-09",
+      "categoria": "conservacao",
+      "curto": "No Tocantins, só se colhe capim-dourado com licença e a partir de 20 de setembro, quando as hastes estão maduras.",
+      "longo": "Desde 2004, portarias do Naturatins, o órgão ambiental do Tocantins, fixam a data de início da colheita para evitar a coleta de hastes imaturas, que mata as plantas. A colheita só é liberada a partir de 20 de setembro, e quem colhe precisa de autorização.",
+      "fontes": [
+        {
+          "titulo": "UnB – Figueiredo (2007)",
+          "url": "https://www.repositorio.unb.br/bitstream/10482/3486/1/2007_IsabelBenedettiFigueiredo.pdf"
+        },
+        {
+          "titulo": "Conexão Tocantins",
+          "url": "https://conexaoto.com.br/2020/08/25/lei-garante-uso-sustentavel-do-capim-dourado-e-do-buriti"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Figueiredo 2007: Portaria 055/2004, reeditada nas 092/2005 e 362/2007 do Naturatins, contra a colheita precoce. Conexão Tocantins (2020): Naturatins emite autorizações; hastes disponíveis para colheita a partir de 20 de setembro. A data de 20/9 aparece em várias matérias do governo do TO."
+      },
+      "posts": {
+        "foto": null,
+        "bluesky": {
+          "principal": "🌾 Capim-dourado\n🔬 Syngonanthus nitens\n🌳 Cerrado · Amazônia · Caatinga · Mata Atlântica\n\n💡 No Tocantins, só se colhe capim-dourado com licença e a partir de 20 de setembro, quando as hastes estão maduras.",
+          "resposta": "📚 Fonte: UnB – Figueiredo (2007)\nhttps://www.repositorio.unb.br/bitstream/10482/3486/1/2007_IsabelBenedettiFigueiredo.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/1484262"
+        },
+        "x": "🌾 Capim-dourado (Syngonanthus nitens)\n\n💡 No Tocantins, só se colhe capim-dourado com licença e a partir de 20 de setembro, quando as hastes estão maduras.",
+        "threads": "🌾 Capim-dourado\n🔬 Syngonanthus nitens\n🌳 Cerrado · Amazônia · Caatinga · Mata Atlântica\n\n💡 Desde 2004, portarias do Naturatins, o órgão ambiental do Tocantins, fixam a data de início da colheita para evitar a coleta de hastes imaturas, que mata as plantas. A colheita só é liberada a partir de 20 de setembro, e quem colhe precisa de autorização.",
+        "mastodon": "🌾 Capim-dourado\n🔬 Syngonanthus nitens\n🌳 Cerrado · Amazônia · Caatinga · Mata Atlântica\n\n💡 Desde 2004, portarias do Naturatins, o órgão ambiental do Tocantins, fixam a data de início da colheita para evitar a coleta de hastes imaturas, que mata as plantas. A colheita só é liberada a partir de 20 de setembro, e quem colhe precisa de autorização.\n\n#BiodiversidadeBrasileira #Plantas #Cerrado",
+        "instagram": "🌾 Capim-dourado\n🔬 Syngonanthus nitens\n🌳 Cerrado · Amazônia · Caatinga · Mata Atlântica\n\n💡 Desde 2004, portarias do Naturatins, o órgão ambiental do Tocantins, fixam a data de início da colheita para evitar a coleta de hastes imaturas, que mata as plantas. A colheita só é liberada a partir de 20 de setembro, e quem colhe precisa de autorização.\n\n📚 Fontes:\nUnB – Figueiredo (2007): https://www.repositorio.unb.br/bitstream/10482/3486/1/2007_IsabelBenedettiFigueiredo.pdf\nConexão Tocantins: https://conexaoto.com.br/2020/08/25/lei-garante-uso-sustentavel-do-capim-dourado-e-do-buriti\n\n#BiodiversidadeBrasileira #Plantas #Cerrado"
+      }
+    },
+    {
+      "id": "capim-dourado-10",
+      "categoria": "reproducao",
+      "curto": "Uma só cabecinha de flores pode ter mais de 200 sementes, e cada planta solta de 60 a 2 mil por ano.",
+      "longo": "Os capítulos (as cabecinhas de flores) tiveram em média 60 sementes, com máximo de 237. Como cada planta produz de 1 a 10 hastes floridas, pesquisadores estimam de 60 a 2 mil sementes por planta por ano. A dispersão acontece principalmente em outubro e novembro.",
+      "fontes": [
+        {
+          "titulo": "Acta Botanica Brasilica",
+          "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/190668/1/SP19650ID30946.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Schmidt et al. 2008: média de 60 ± 14 sementes por capítulo (máx. 237); 1 a 10 escapos por indivíduo; 60 a 2.000 sementes/ano; dispersão de fim de outubro a novembro."
+      },
+      "posts": {
+        "foto": null,
+        "bluesky": {
+          "principal": "🌾 Capim-dourado\n🔬 Syngonanthus nitens\n🌳 Cerrado · Amazônia · Caatinga · Mata Atlântica\n\n💡 Uma só cabecinha de flores pode ter mais de 200 sementes, e cada planta solta de 60 a 2 mil por ano.",
+          "resposta": "📚 Fonte: Acta Botanica Brasilica\nhttps://www.alice.cnptia.embrapa.br/alice/bitstream/doc/190668/1/SP19650ID30946.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/1484262"
+        },
+        "x": "🌾 Capim-dourado (Syngonanthus nitens)\n\n💡 Uma só cabecinha de flores pode ter mais de 200 sementes, e cada planta solta de 60 a 2 mil por ano.",
+        "threads": "🌾 Capim-dourado\n🔬 Syngonanthus nitens\n🌳 Cerrado · Amazônia · Caatinga · Mata Atlântica\n\n💡 Os capítulos (as cabecinhas de flores) tiveram em média 60 sementes, com máximo de 237. Como cada planta produz de 1 a 10 hastes floridas, pesquisadores estimam de 60 a 2 mil sementes por planta por ano. A dispersão acontece principalmente em outubro e novembro.",
+        "mastodon": "🌾 Capim-dourado\n🔬 Syngonanthus nitens\n🌳 Cerrado · Amazônia · Caatinga · Mata Atlântica\n\n💡 Os capítulos (as cabecinhas de flores) tiveram em média 60 sementes, com máximo de 237. Como cada planta produz de 1 a 10 hastes floridas, pesquisadores estimam de 60 a 2 mil sementes por planta por ano. A dispersão acontece principalmente em outubro e novembro.\n\n#BiodiversidadeBrasileira #Plantas #Cerrado",
+        "instagram": "🌾 Capim-dourado\n🔬 Syngonanthus nitens\n🌳 Cerrado · Amazônia · Caatinga · Mata Atlântica\n\n💡 Os capítulos (as cabecinhas de flores) tiveram em média 60 sementes, com máximo de 237. Como cada planta produz de 1 a 10 hastes floridas, pesquisadores estimam de 60 a 2 mil sementes por planta por ano. A dispersão acontece principalmente em outubro e novembro.\n\n📚 Fontes:\nActa Botanica Brasilica: https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/190668/1/SP19650ID30946.pdf\n\n#BiodiversidadeBrasileira #Plantas #Cerrado"
+      }
+    },
+    {
+      "id": "capim-dourado-11",
+      "categoria": "reproducao",
+      "curto": "As sementes só germinam com luz: enterradas, ficam esperando.",
+      "longo": "No laboratório, as sementes de capim-dourado não germinaram no escuro. Depois de 39 dias sem luz, foram iluminadas e germinaram quase todas, como as do controle. Essa exigência evita que sementes soterradas brotem sem conseguir chegar à superfície.",
+      "fontes": [
+        {
+          "titulo": "Acta Botanica Brasilica",
+          "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/190668/1/SP19650ID30946.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Schmidt et al. 2008: sem germinação no escuro (fotoblastismo positivo); após 39 dias no escuro, 88% de germinação sob luz; exigência por luz reduz germinação de sementes soterradas."
+      },
+      "posts": {
+        "foto": null,
+        "bluesky": {
+          "principal": "🌾 Capim-dourado\n🔬 Syngonanthus nitens\n🌳 Cerrado · Amazônia · Caatinga · Mata Atlântica\n\n💡 As sementes só germinam com luz: enterradas, ficam esperando.",
+          "resposta": "📚 Fonte: Acta Botanica Brasilica\nhttps://www.alice.cnptia.embrapa.br/alice/bitstream/doc/190668/1/SP19650ID30946.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/1484262"
+        },
+        "x": "🌾 Capim-dourado (Syngonanthus nitens)\n\n💡 As sementes só germinam com luz: enterradas, ficam esperando.",
+        "threads": "🌾 Capim-dourado\n🔬 Syngonanthus nitens\n🌳 Cerrado · Amazônia · Caatinga · Mata Atlântica\n\n💡 No laboratório, as sementes de capim-dourado não germinaram no escuro. Depois de 39 dias sem luz, foram iluminadas e germinaram quase todas, como as do controle. Essa exigência evita que sementes soterradas brotem sem conseguir chegar à superfície.",
+        "mastodon": "🌾 Capim-dourado\n🔬 Syngonanthus nitens\n🌳 Cerrado · Amazônia · Caatinga · Mata Atlântica\n\n💡 No laboratório, as sementes de capim-dourado não germinaram no escuro. Depois de 39 dias sem luz, foram iluminadas e germinaram quase todas, como as do controle. Essa exigência evita que sementes soterradas brotem sem conseguir chegar à superfície.\n\n#BiodiversidadeBrasileira #Plantas #Cerrado",
+        "instagram": "🌾 Capim-dourado\n🔬 Syngonanthus nitens\n🌳 Cerrado · Amazônia · Caatinga · Mata Atlântica\n\n💡 No laboratório, as sementes de capim-dourado não germinaram no escuro. Depois de 39 dias sem luz, foram iluminadas e germinaram quase todas, como as do controle. Essa exigência evita que sementes soterradas brotem sem conseguir chegar à superfície.\n\n📚 Fontes:\nActa Botanica Brasilica: https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/190668/1/SP19650ID30946.pdf\n\n#BiodiversidadeBrasileira #Plantas #Cerrado"
+      }
+    },
+    {
+      "id": "capim-dourado-12",
+      "categoria": "curiosidade",
+      "curto": "Mesmo congeladas a 20 °C negativos, as sementes continuaram germinando bem.",
+      "longo": "Em teste de laboratório, sementes de capim-dourado ficaram três dias a -20 °C e, depois de descongeladas, germinaram em proporção semelhante às sementes que não foram congeladas. Também toleraram água ácida e imersão.",
+      "fontes": [
+        {
+          "titulo": "Acta Botanica Brasilica",
+          "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/190668/1/SP19650ID30946.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Schmidt et al. 2008: congelamento a -20 ºC por três dias, germinação de 72% (semelhante ao controle); acidez (pH 4 e 5) e hipóxia sem efeito negativo."
+      },
+      "posts": {
+        "foto": null,
+        "bluesky": {
+          "principal": "🌾 Capim-dourado\n🔬 Syngonanthus nitens\n🌳 Cerrado · Amazônia · Caatinga · Mata Atlântica\n\n💡 Mesmo congeladas a 20 °C negativos, as sementes continuaram germinando bem.",
+          "resposta": "📚 Fonte: Acta Botanica Brasilica\nhttps://www.alice.cnptia.embrapa.br/alice/bitstream/doc/190668/1/SP19650ID30946.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/1484262"
+        },
+        "x": "🌾 Capim-dourado (Syngonanthus nitens)\n\n💡 Mesmo congeladas a 20 °C negativos, as sementes continuaram germinando bem.",
+        "threads": "🌾 Capim-dourado\n🔬 Syngonanthus nitens\n🌳 Cerrado · Amazônia · Caatinga · Mata Atlântica\n\n💡 Em teste de laboratório, sementes de capim-dourado ficaram três dias a -20 °C e, depois de descongeladas, germinaram em proporção semelhante às sementes que não foram congeladas. Também toleraram água ácida e imersão.",
+        "mastodon": "🌾 Capim-dourado\n🔬 Syngonanthus nitens\n🌳 Cerrado · Amazônia · Caatinga · Mata Atlântica\n\n💡 Em teste de laboratório, sementes de capim-dourado ficaram três dias a -20 °C e, depois de descongeladas, germinaram em proporção semelhante às sementes que não foram congeladas. Também toleraram água ácida e imersão.\n\n#BiodiversidadeBrasileira #Plantas #Cerrado",
+        "instagram": "🌾 Capim-dourado\n🔬 Syngonanthus nitens\n🌳 Cerrado · Amazônia · Caatinga · Mata Atlântica\n\n💡 Em teste de laboratório, sementes de capim-dourado ficaram três dias a -20 °C e, depois de descongeladas, germinaram em proporção semelhante às sementes que não foram congeladas. Também toleraram água ácida e imersão.\n\n📚 Fontes:\nActa Botanica Brasilica: https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/190668/1/SP19650ID30946.pdf\n\n#BiodiversidadeBrasileira #Plantas #Cerrado"
+      }
+    },
+    {
+      "id": "capim-dourado-13",
+      "categoria": "reproducao",
+      "curto": "Além das sementes, a planta se multiplica rebrotando: cerca de 60% das plantas novas surgem assim.",
+      "longo": "O capim-dourado também se reproduz de forma clonal, com novas rosetas brotando de gemas da planta-mãe. Em um ano de acompanhamento, cerca de 60% das plantas recrutadas vieram dessa rebrota. A planta pode florir já no primeiro ano de vida.",
+      "fontes": [
+        {
+          "titulo": "Acta Botanica Brasilica",
+          "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/190668/1/SP19650ID30946.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Schmidt et al. 2008, Espécie estudada (citando Schmidt 2005): reprodução clonal por gemas axilares, ~60% das novas plantas em um ano; maturidade sexual no primeiro ano."
+      },
+      "posts": {
+        "foto": null,
+        "bluesky": {
+          "principal": "🌾 Capim-dourado\n🔬 Syngonanthus nitens\n🌳 Cerrado · Amazônia · Caatinga · Mata Atlântica\n\n💡 Além das sementes, a planta se multiplica rebrotando: cerca de 60% das plantas novas surgem assim.",
+          "resposta": "📚 Fonte: Acta Botanica Brasilica\nhttps://www.alice.cnptia.embrapa.br/alice/bitstream/doc/190668/1/SP19650ID30946.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/1484262"
+        },
+        "x": "🌾 Capim-dourado (Syngonanthus nitens)\n\n💡 Além das sementes, a planta se multiplica rebrotando: cerca de 60% das plantas novas surgem assim.",
+        "threads": "🌾 Capim-dourado\n🔬 Syngonanthus nitens\n🌳 Cerrado · Amazônia · Caatinga · Mata Atlântica\n\n💡 O capim-dourado também se reproduz de forma clonal, com novas rosetas brotando de gemas da planta-mãe. Em um ano de acompanhamento, cerca de 60% das plantas recrutadas vieram dessa rebrota. A planta pode florir já no primeiro ano de vida.",
+        "mastodon": "🌾 Capim-dourado\n🔬 Syngonanthus nitens\n🌳 Cerrado · Amazônia · Caatinga · Mata Atlântica\n\n💡 O capim-dourado também se reproduz de forma clonal, com novas rosetas brotando de gemas da planta-mãe. Em um ano de acompanhamento, cerca de 60% das plantas recrutadas vieram dessa rebrota. A planta pode florir já no primeiro ano de vida.\n\n#BiodiversidadeBrasileira #Plantas #Cerrado",
+        "instagram": "🌾 Capim-dourado\n🔬 Syngonanthus nitens\n🌳 Cerrado · Amazônia · Caatinga · Mata Atlântica\n\n💡 O capim-dourado também se reproduz de forma clonal, com novas rosetas brotando de gemas da planta-mãe. Em um ano de acompanhamento, cerca de 60% das plantas recrutadas vieram dessa rebrota. A planta pode florir já no primeiro ano de vida.\n\n📚 Fontes:\nActa Botanica Brasilica: https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/190668/1/SP19650ID30946.pdf\n\n#BiodiversidadeBrasileira #Plantas #Cerrado"
+      }
+    },
+    {
+      "id": "capim-dourado-14",
+      "categoria": "cultura",
+      "curto": "Os moradores do Jalapão dizem que é preciso ter fogo num ano para o capim-dourado florescer no seguinte.",
+      "longo": "No Jalapão, os campos úmidos são manejados com queimadas a cada dois ou três anos. Os extrativistas afirmam que o fogo de um ano faz o capim-dourado florir no ano seguinte, saber tradicional que a pesquisa confirmou em parte.",
+      "fontes": [
+        {
+          "titulo": "UnB – Figueiredo (2007)",
+          "url": "https://www.repositorio.unb.br/bitstream/10482/3486/1/2007_IsabelBenedettiFigueiredo.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Figueiredo 2007, item 1.1: queima a intervalos de 2 a 3 anos; extrativistas afirmam ser necessário fogo num ano para florescer no seguinte. Resultado do estudo (fato 03) apoia o estímulo do fogo à floração."
+      },
+      "posts": {
+        "foto": null,
+        "bluesky": {
+          "principal": "🌾 Capim-dourado\n🔬 Syngonanthus nitens\n🌳 Cerrado · Amazônia · Caatinga · Mata Atlântica\n\n💡 Os moradores do Jalapão dizem que é preciso ter fogo num ano para o capim-dourado florescer no seguinte.",
+          "resposta": "📚 Fonte: UnB – Figueiredo (2007)\nhttps://www.repositorio.unb.br/bitstream/10482/3486/1/2007_IsabelBenedettiFigueiredo.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/1484262"
+        },
+        "x": "🌾 Capim-dourado (Syngonanthus nitens)\n\n💡 Os moradores do Jalapão dizem que é preciso ter fogo num ano para o capim-dourado florescer no seguinte.",
+        "threads": "🌾 Capim-dourado\n🔬 Syngonanthus nitens\n🌳 Cerrado · Amazônia · Caatinga · Mata Atlântica\n\n💡 No Jalapão, os campos úmidos são manejados com queimadas a cada dois ou três anos. Os extrativistas afirmam que o fogo de um ano faz o capim-dourado florir no ano seguinte, saber tradicional que a pesquisa confirmou em parte.",
+        "mastodon": "🌾 Capim-dourado\n🔬 Syngonanthus nitens\n🌳 Cerrado · Amazônia · Caatinga · Mata Atlântica\n\n💡 No Jalapão, os campos úmidos são manejados com queimadas a cada dois ou três anos. Os extrativistas afirmam que o fogo de um ano faz o capim-dourado florir no ano seguinte, saber tradicional que a pesquisa confirmou em parte.\n\n#BiodiversidadeBrasileira #Plantas #Cerrado",
+        "instagram": "🌾 Capim-dourado\n🔬 Syngonanthus nitens\n🌳 Cerrado · Amazônia · Caatinga · Mata Atlântica\n\n💡 No Jalapão, os campos úmidos são manejados com queimadas a cada dois ou três anos. Os extrativistas afirmam que o fogo de um ano faz o capim-dourado florir no ano seguinte, saber tradicional que a pesquisa confirmou em parte.\n\n📚 Fontes:\nUnB – Figueiredo (2007): https://www.repositorio.unb.br/bitstream/10482/3486/1/2007_IsabelBenedettiFigueiredo.pdf\n\n#BiodiversidadeBrasileira #Plantas #Cerrado"
+      }
+    },
+    {
+      "id": "capim-dourado-15",
+      "categoria": "aparencia",
+      "curto": "De uma rosetinha de folhas de poucos centímetros saem até 10 hastes douradas e brilhantes.",
+      "longo": "A planta forma uma roseta de folhas finas de 1 a 4 cm, de onde saem de 1 a 10 hastes lisas. No alto de cada uma há uma cabecinha de flores com brácteas cor de creme brilhante. As hastes douradas e as cabecinhas claras identificam a espécie.",
+      "fontes": [
+        {
+          "titulo": "Acta Botanica Brasilica",
+          "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/190668/1/SP19650ID30946.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Schmidt et al. 2008, Espécie estudada (Giulietti et al. 1996): roseta de folhas lineares de 1 a 4 cm; 1 a 10 escapos glabros; capítulos com brácteas creme brilhantes; escapos dourados."
+      },
+      "posts": {
+        "foto": null,
+        "bluesky": {
+          "principal": "🌾 Capim-dourado\n🔬 Syngonanthus nitens\n🌳 Cerrado · Amazônia · Caatinga · Mata Atlântica\n\n💡 De uma rosetinha de folhas de poucos centímetros saem até 10 hastes douradas e brilhantes.",
+          "resposta": "📚 Fonte: Acta Botanica Brasilica\nhttps://www.alice.cnptia.embrapa.br/alice/bitstream/doc/190668/1/SP19650ID30946.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/1484262"
+        },
+        "x": "🌾 Capim-dourado (Syngonanthus nitens)\n\n💡 De uma rosetinha de folhas de poucos centímetros saem até 10 hastes douradas e brilhantes.",
+        "threads": "🌾 Capim-dourado\n🔬 Syngonanthus nitens\n🌳 Cerrado · Amazônia · Caatinga · Mata Atlântica\n\n💡 A planta forma uma roseta de folhas finas de 1 a 4 cm, de onde saem de 1 a 10 hastes lisas. No alto de cada uma há uma cabecinha de flores com brácteas cor de creme brilhante. As hastes douradas e as cabecinhas claras identificam a espécie.",
+        "mastodon": "🌾 Capim-dourado\n🔬 Syngonanthus nitens\n🌳 Cerrado · Amazônia · Caatinga · Mata Atlântica\n\n💡 A planta forma uma roseta de folhas finas de 1 a 4 cm, de onde saem de 1 a 10 hastes lisas. No alto de cada uma há uma cabecinha de flores com brácteas cor de creme brilhante. As hastes douradas e as cabecinhas claras identificam a espécie.\n\n#BiodiversidadeBrasileira #Plantas #Cerrado",
+        "instagram": "🌾 Capim-dourado\n🔬 Syngonanthus nitens\n🌳 Cerrado · Amazônia · Caatinga · Mata Atlântica\n\n💡 A planta forma uma roseta de folhas finas de 1 a 4 cm, de onde saem de 1 a 10 hastes lisas. No alto de cada uma há uma cabecinha de flores com brácteas cor de creme brilhante. As hastes douradas e as cabecinhas claras identificam a espécie.\n\n📚 Fontes:\nActa Botanica Brasilica: https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/190668/1/SP19650ID30946.pdf\n\n#BiodiversidadeBrasileira #Plantas #Cerrado"
+      }
+    },
+    {
+      "id": "capim-dourado-16",
+      "categoria": "habitat",
+      "curto": "É mais famoso no Jalapão (TO), mas ocorre em boa parte do Brasil Central e em outros 12 estados.",
+      "longo": "O capim-dourado é comum no Brasil Central. A Flora e Funga do Brasil registra a espécie em 13 estados, como TO, GO, MG, BA, DF e MT, no Cerrado e também em áreas da Amazônia, da Caatinga e da Mata Atlântica, em campos úmidos, campos rupestres e campinaranas.",
+      "fontes": [
+        {
+          "titulo": "Flora e Funga do Brasil",
+          "url": "https://floradobrasil.jbrj.gov.br/FB7668"
+        },
+        {
+          "titulo": "Acta Botanica Brasilica",
+          "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/190668/1/SP19650ID30946.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "API da Flora e Funga do Brasil (FB7668): GO, MG, SP, CE, RO, PI, DF, MT, BA, PR, SE, AM, TO (13 estados); Amazônia, Caatinga, Cerrado, Mata Atlântica; campinarana, campo limpo, campo rupestre, cerrado, savana amazônica. Schmidt et al. 2008: bastante comum no Brasil Central."
+      },
+      "posts": {
+        "foto": null,
+        "bluesky": {
+          "principal": "🌾 Capim-dourado\n🔬 Syngonanthus nitens\n🌳 Cerrado · Amazônia · Caatinga · Mata Atlântica\n\n💡 É mais famoso no Jalapão (TO), mas ocorre em boa parte do Brasil Central e em outros 12 estados.",
+          "resposta": "📚 Fonte: Flora e Funga do Brasil\nhttps://floradobrasil.jbrj.gov.br/FB7668\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/1484262"
+        },
+        "x": "🌾 Capim-dourado (Syngonanthus nitens)\n\n💡 É mais famoso no Jalapão (TO), mas ocorre em boa parte do Brasil Central e em outros 12 estados.",
+        "threads": "🌾 Capim-dourado\n🔬 Syngonanthus nitens\n🌳 Cerrado · Amazônia · Caatinga · Mata Atlântica\n\n💡 O capim-dourado é comum no Brasil Central. A Flora e Funga do Brasil registra a espécie em 13 estados, como TO, GO, MG, BA, DF e MT, no Cerrado e também em áreas da Amazônia, da Caatinga e da Mata Atlântica, em campos úmidos, campos rupestres e campinaranas.",
+        "mastodon": "🌾 Capim-dourado\n🔬 Syngonanthus nitens\n🌳 Cerrado · Amazônia · Caatinga · Mata Atlântica\n\n💡 O capim-dourado é comum no Brasil Central. A Flora e Funga do Brasil registra a espécie em 13 estados, como TO, GO, MG, BA, DF e MT, no Cerrado e também em áreas da Amazônia, da Caatinga e da Mata Atlântica, em campos úmidos, campos rupestres e campinaranas.\n\n#BiodiversidadeBrasileira #Plantas #Cerrado",
+        "instagram": "🌾 Capim-dourado\n🔬 Syngonanthus nitens\n🌳 Cerrado · Amazônia · Caatinga · Mata Atlântica\n\n💡 O capim-dourado é comum no Brasil Central. A Flora e Funga do Brasil registra a espécie em 13 estados, como TO, GO, MG, BA, DF e MT, no Cerrado e também em áreas da Amazônia, da Caatinga e da Mata Atlântica, em campos úmidos, campos rupestres e campinaranas.\n\n📚 Fontes:\nFlora e Funga do Brasil: https://floradobrasil.jbrj.gov.br/FB7668\nActa Botanica Brasilica: https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/190668/1/SP19650ID30946.pdf\n\n#BiodiversidadeBrasileira #Plantas #Cerrado"
+      }
+    },
+    {
+      "id": "capim-dourado-17",
+      "categoria": "cultura",
+      "curto": "Na Serra do Espinhaço, em Minas e na Bahia, a mesma planta é chamada de sedinha e vira arranjo de flores.",
+      "longo": "As hastes de Syngonanthus nitens são usadas em arranjos florais na Cadeia do Espinhaço (MG e BA), onde a planta é conhecida como sedinha, e também na Chapada dos Veadeiros (GO) e no Distrito Federal. No vale do rio Paranã e no Jalapão, viram artesanato costurado.",
+      "fontes": [
+        {
+          "titulo": "Acta Botanica Brasilica",
+          "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/190668/1/SP19650ID30946.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Schmidt et al. 2008, introdução: arranjos florais no Espinhaço (sedinha), Chapada dos Veadeiros e DF; artesanato no vale do Paranã e no Jalapão."
+      },
+      "posts": {
+        "foto": null,
+        "bluesky": {
+          "principal": "🌾 Capim-dourado\n🔬 Syngonanthus nitens\n🌳 Cerrado · Amazônia · Caatinga · Mata Atlântica\n\n💡 Na Serra do Espinhaço, em Minas e na Bahia, a mesma planta é chamada de sedinha e vira arranjo de flores.",
+          "resposta": "📚 Fonte: Acta Botanica Brasilica\nhttps://www.alice.cnptia.embrapa.br/alice/bitstream/doc/190668/1/SP19650ID30946.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/1484262"
+        },
+        "x": "🌾 Capim-dourado (Syngonanthus nitens)\n\n💡 Na Serra do Espinhaço, em Minas e na Bahia, a mesma planta é chamada de sedinha e vira arranjo de flores.",
+        "threads": "🌾 Capim-dourado\n🔬 Syngonanthus nitens\n🌳 Cerrado · Amazônia · Caatinga · Mata Atlântica\n\n💡 As hastes de Syngonanthus nitens são usadas em arranjos florais na Cadeia do Espinhaço (MG e BA), onde a planta é conhecida como sedinha, e também na Chapada dos Veadeiros (GO) e no Distrito Federal. No vale do rio Paranã e no Jalapão, viram artesanato costurado.",
+        "mastodon": "🌾 Capim-dourado\n🔬 Syngonanthus nitens\n🌳 Cerrado · Amazônia · Caatinga · Mata Atlântica\n\n💡 As hastes de Syngonanthus nitens são usadas em arranjos florais na Cadeia do Espinhaço (MG e BA), onde a planta é conhecida como sedinha, e também na Chapada dos Veadeiros (GO) e no Distrito Federal. No vale do rio Paranã e no Jalapão, viram artesanato costurado.\n\n#BiodiversidadeBrasileira #Plantas #Cerrado",
+        "instagram": "🌾 Capim-dourado\n🔬 Syngonanthus nitens\n🌳 Cerrado · Amazônia · Caatinga · Mata Atlântica\n\n💡 As hastes de Syngonanthus nitens são usadas em arranjos florais na Cadeia do Espinhaço (MG e BA), onde a planta é conhecida como sedinha, e também na Chapada dos Veadeiros (GO) e no Distrito Federal. No vale do rio Paranã e no Jalapão, viram artesanato costurado.\n\n📚 Fontes:\nActa Botanica Brasilica: https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/190668/1/SP19650ID30946.pdf\n\n#BiodiversidadeBrasileira #Plantas #Cerrado"
+      }
+    },
+    {
+      "id": "capim-dourado-18",
+      "categoria": "conservacao",
+      "curto": "Em 2019, o Tocantins criou por lei uma política estadual de uso sustentável do capim-dourado e do buriti.",
+      "longo": "A Lei estadual 3.594 instituiu a Política Estadual de Uso Sustentável do capim-dourado e da palha do buriti. O Naturatins emite as autorizações de coleta e deve oferecer educação ambiental e capacitação em manejo, incluindo o Manejo Integrado do Fogo.",
+      "fontes": [
+        {
+          "titulo": "Conexão Tocantins",
+          "url": "https://conexaoto.com.br/2020/08/25/lei-garante-uso-sustentavel-do-capim-dourado-e-do-buriti"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Conexão Tocantins (25/08/2020): Lei 3.594, sancionada no fim do ano anterior (2019), política estadual; Naturatins emite autorizações; educação ambiental, capacitação, Manejo Integrado do Fogo. Fonte de imprensa regional; não abri o texto da lei."
+      },
+      "posts": {
+        "foto": null,
+        "bluesky": {
+          "principal": "🌾 Capim-dourado\n🔬 Syngonanthus nitens\n🌳 Cerrado · Amazônia · Caatinga · Mata Atlântica\n\n💡 Em 2019, o Tocantins criou por lei uma política estadual de uso sustentável do capim-dourado e do buriti.",
+          "resposta": "📚 Fonte: Conexão Tocantins\nhttps://conexaoto.com.br/2020/08/25/lei-garante-uso-sustentavel-do-capim-dourado-e-do-buriti\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/1484262"
+        },
+        "x": "🌾 Capim-dourado (Syngonanthus nitens)\n\n💡 Em 2019, o Tocantins criou por lei uma política estadual de uso sustentável do capim-dourado e do buriti.",
+        "threads": "🌾 Capim-dourado\n🔬 Syngonanthus nitens\n🌳 Cerrado · Amazônia · Caatinga · Mata Atlântica\n\n💡 A Lei estadual 3.594 instituiu a Política Estadual de Uso Sustentável do capim-dourado e da palha do buriti. O Naturatins emite as autorizações de coleta e deve oferecer educação ambiental e capacitação em manejo, incluindo o Manejo Integrado do Fogo.",
+        "mastodon": "🌾 Capim-dourado\n🔬 Syngonanthus nitens\n🌳 Cerrado · Amazônia · Caatinga · Mata Atlântica\n\n💡 A Lei estadual 3.594 instituiu a Política Estadual de Uso Sustentável do capim-dourado e da palha do buriti. O Naturatins emite as autorizações de coleta e deve oferecer educação ambiental e capacitação em manejo, incluindo o Manejo Integrado do Fogo.\n\n#BiodiversidadeBrasileira #Plantas #Cerrado",
+        "instagram": "🌾 Capim-dourado\n🔬 Syngonanthus nitens\n🌳 Cerrado · Amazônia · Caatinga · Mata Atlântica\n\n💡 A Lei estadual 3.594 instituiu a Política Estadual de Uso Sustentável do capim-dourado e da palha do buriti. O Naturatins emite as autorizações de coleta e deve oferecer educação ambiental e capacitação em manejo, incluindo o Manejo Integrado do Fogo.\n\n📚 Fontes:\nConexão Tocantins: https://conexaoto.com.br/2020/08/25/lei-garante-uso-sustentavel-do-capim-dourado-e-do-buriti\n\n#BiodiversidadeBrasileira #Plantas #Cerrado"
+      }
+    },
+    {
+      "id": "capim-dourado-19",
+      "categoria": "conservacao",
+      "curto": "No Cerrado, a coleta desordenada de sempre-vivas já pôs três espécies do mesmo gênero em risco de extinção.",
+      "longo": "A exploração sem controle de sempre-vivas para arranjos ornamentais levou algumas espécies do Cerrado, inclusive três do gênero Syngonanthus, ao risco de extinção, com quedas drásticas nas populações. Por isso o manejo do capim-dourado é acompanhado de perto.",
+      "fontes": [
+        {
+          "titulo": "UnB – Figueiredo (2007)",
+          "url": "https://www.repositorio.unb.br/bitstream/10482/3486/1/2007_IsabelBenedettiFigueiredo.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Figueiredo 2007, item 1.3 (citando Giulietti et al. 1988): exploração desordenada pôs algumas sempre-vivas, inclusive três espécies de Syngonanthus, sob risco de extinção."
+      },
+      "posts": {
+        "foto": null,
+        "bluesky": {
+          "principal": "🌾 Capim-dourado\n🔬 Syngonanthus nitens\n🌳 Cerrado · Amazônia · Caatinga · Mata Atlântica\n\n💡 No Cerrado, a coleta desordenada de sempre-vivas já pôs três espécies do mesmo gênero em risco de extinção.",
+          "resposta": "📚 Fonte: UnB – Figueiredo (2007)\nhttps://www.repositorio.unb.br/bitstream/10482/3486/1/2007_IsabelBenedettiFigueiredo.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/1484262"
+        },
+        "x": "🌾 Capim-dourado (Syngonanthus nitens)\n\n💡 No Cerrado, a coleta desordenada de sempre-vivas já pôs três espécies do mesmo gênero em risco de extinção.",
+        "threads": "🌾 Capim-dourado\n🔬 Syngonanthus nitens\n🌳 Cerrado · Amazônia · Caatinga · Mata Atlântica\n\n💡 A exploração sem controle de sempre-vivas para arranjos ornamentais levou algumas espécies do Cerrado, inclusive três do gênero Syngonanthus, ao risco de extinção, com quedas drásticas nas populações. Por isso o manejo do capim-dourado é acompanhado de perto.",
+        "mastodon": "🌾 Capim-dourado\n🔬 Syngonanthus nitens\n🌳 Cerrado · Amazônia · Caatinga · Mata Atlântica\n\n💡 A exploração sem controle de sempre-vivas para arranjos ornamentais levou algumas espécies do Cerrado, inclusive três do gênero Syngonanthus, ao risco de extinção, com quedas drásticas nas populações. Por isso o manejo do capim-dourado é acompanhado de perto.\n\n#BiodiversidadeBrasileira #Plantas #Cerrado",
+        "instagram": "🌾 Capim-dourado\n🔬 Syngonanthus nitens\n🌳 Cerrado · Amazônia · Caatinga · Mata Atlântica\n\n💡 A exploração sem controle de sempre-vivas para arranjos ornamentais levou algumas espécies do Cerrado, inclusive três do gênero Syngonanthus, ao risco de extinção, com quedas drásticas nas populações. Por isso o manejo do capim-dourado é acompanhado de perto.\n\n📚 Fontes:\nUnB – Figueiredo (2007): https://www.repositorio.unb.br/bitstream/10482/3486/1/2007_IsabelBenedettiFigueiredo.pdf\n\n#BiodiversidadeBrasileira #Plantas #Cerrado"
+      }
+    },
+    {
+      "id": "capim-dourado-20",
+      "categoria": "cultura",
+      "curto": "Hoje é difícil achar uma família no Jalapão em que ninguém saiba fazer artesanato de capim-dourado.",
+      "longo": "Com o turismo e cursos de capacitação, o artesanato se espalhou pelos povoados do Jalapão, inclusive entre homens. Segundo a pesquisa, hoje é difícil encontrar uma família da região em que pelo menos uma pessoa não saiba fazer as peças.",
+      "fontes": [
+        {
+          "titulo": "UnB – Figueiredo (2007)",
+          "url": "https://www.repositorio.unb.br/bitstream/10482/3486/1/2007_IsabelBenedettiFigueiredo.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Figueiredo 2007, item 1.1: 'Hoje, é difícil encontrar uma família do Jalapão onde pelo menos uma pessoa não saiba confeccionar o artesanato'; difusão por governo do TO e Sebrae."
+      },
+      "posts": {
+        "foto": null,
+        "bluesky": {
+          "principal": "🌾 Capim-dourado\n🔬 Syngonanthus nitens\n🌳 Cerrado · Amazônia · Caatinga · Mata Atlântica\n\n💡 Hoje é difícil achar uma família no Jalapão em que ninguém saiba fazer artesanato de capim-dourado.",
+          "resposta": "📚 Fonte: UnB – Figueiredo (2007)\nhttps://www.repositorio.unb.br/bitstream/10482/3486/1/2007_IsabelBenedettiFigueiredo.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/1484262"
+        },
+        "x": "🌾 Capim-dourado (Syngonanthus nitens)\n\n💡 Hoje é difícil achar uma família no Jalapão em que ninguém saiba fazer artesanato de capim-dourado.",
+        "threads": "🌾 Capim-dourado\n🔬 Syngonanthus nitens\n🌳 Cerrado · Amazônia · Caatinga · Mata Atlântica\n\n💡 Com o turismo e cursos de capacitação, o artesanato se espalhou pelos povoados do Jalapão, inclusive entre homens. Segundo a pesquisa, hoje é difícil encontrar uma família da região em que pelo menos uma pessoa não saiba fazer as peças.",
+        "mastodon": "🌾 Capim-dourado\n🔬 Syngonanthus nitens\n🌳 Cerrado · Amazônia · Caatinga · Mata Atlântica\n\n💡 Com o turismo e cursos de capacitação, o artesanato se espalhou pelos povoados do Jalapão, inclusive entre homens. Segundo a pesquisa, hoje é difícil encontrar uma família da região em que pelo menos uma pessoa não saiba fazer as peças.\n\n#BiodiversidadeBrasileira #Plantas #Cerrado",
+        "instagram": "🌾 Capim-dourado\n🔬 Syngonanthus nitens\n🌳 Cerrado · Amazônia · Caatinga · Mata Atlântica\n\n💡 Com o turismo e cursos de capacitação, o artesanato se espalhou pelos povoados do Jalapão, inclusive entre homens. Segundo a pesquisa, hoje é difícil encontrar uma família da região em que pelo menos uma pessoa não saiba fazer as peças.\n\n📚 Fontes:\nUnB – Figueiredo (2007): https://www.repositorio.unb.br/bitstream/10482/3486/1/2007_IsabelBenedettiFigueiredo.pdf\n\n#BiodiversidadeBrasileira #Plantas #Cerrado"
+      }
+    }
+  ],
+  "atualizado_em": "2026-11-27"
+}
