@@ -1,0 +1,45 @@
+name: Lembrete - renovar GH_PAT_SEGREDOS
+
+# O token GH_PAT_SEGREDOS (fine-grained "biodiverbrasil-renovar-tokens", conta alefjan)
+# vence em 05/12/2027. Sem ele, o workflow "Renovar tokens" não consegue gravar os tokens
+# novos do Threads/Instagram. A partir de 20/10/2027 este workflow abre uma issue
+# (o GitHub manda e-mail). Ao renovar o token, atualize VENCE_EM abaixo.
+
+on:
+  schedule:
+    - cron: '0 12 * * 1' # toda segunda, 9h de Brasília
+  workflow_dispatch:
+
+permissions:
+  issues: write
+
+env:
+  VENCE_EM: '2027-12-05'
+  AVISAR_DIAS_ANTES: '46'
+
+jobs:
+  lembrete:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Abrir issue se estiver perto do vencimento
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          hoje=$(date -u +%s)
+          vence=$(date -u -d "$VENCE_EM" +%s)
+          dias=$(( (vence - hoje) / 86400 ))
+          echo "Faltam $dias dias para o GH_PAT_SEGREDOS vencer ($VENCE_EM)."
+          if [ "$dias" -gt "$AVISAR_DIAS_ANTES" ]; then echo "Ainda é cedo."; exit 0; fi
+          titulo="Renovar o GH_PAT_SEGREDOS (vence em $VENCE_EM)"
+          if gh issue list --state open --search "in:title \"$titulo\"" --json number --jq 'length' | grep -qv '^0$'; then
+            echo "Issue já aberta."; exit 0
+          fi
+          gh issue create --title "$titulo" --body "O token do GitHub \`GH_PAT_SEGREDOS\` (fine-grained \`biodiverbrasil-renovar-tokens\`, conta alefjan) vence em **$VENCE_EM** (faltam $dias dias).
+
+          Sem ele, o workflow **Renovar tokens** para de renovar os tokens do Threads e do Instagram, que vencem a cada 60 dias.
+
+          Como renovar:
+          1. https://github.com/settings/personal-access-tokens → abrir \`biodiverbrasil-renovar-tokens\` → **Regenerate token** (ou criar um novo: só este repositório, Secrets = Read and write).
+          2. Gravar: \`scripts/gh-fela.ps1 secret set GH_PAT_SEGREDOS -R $GH_REPO\`
+          3. Atualizar \`VENCE_EM\` em \`.github/workflows/lembrete-gh-pat.yml\` e fechar esta issue."
