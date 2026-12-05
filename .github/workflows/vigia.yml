@@ -3,6 +3,7 @@ name: Vigia (avisos automáticos)
 # Avisos que funcionam sem ninguém lembrar: abre uma issue (o GitHub manda e-mail) quando
 #  1. o bot está sem publicar há mais de 24 h (só depois do primeiro post);
 #  2. o token do Threads vence em menos de 15 dias (a renovação automática falhou);
+#  4. passou da hora de recarregar o chip pré-pago do WhatsApp (dados/lembretes.json);
 # e 3. mantém os agendamentos vivos: o GitHub desliga os workflows agendados de repositórios
 #     públicos depois de 60 dias sem commits; se o último commit tiver mais de 40 dias, faz um
 #     commit vazio.
@@ -85,6 +86,21 @@ jobs:
           3. Se já venceu: gerar outro no app \`biodiversidade-fios\` (Casos de uso → Threads → Gerador de token de usuário).
 
           Feche esta issue depois de renovar."
+          fi
+
+      - name: 4. Recarregar o chip do WhatsApp
+        run: |
+          . "$RUNNER_TEMP/issue.sh"
+          read -r ultima avisar operadora < <(node -e 'const c=require("./dados/lembretes.json").chip; console.log(c.ultimaRecarga || "-", c.avisarAposDias || 75, c.operadora || "operadora")')
+          if [ "$ultima" = "-" ]; then echo "Chip sem data de recarga em dados/lembretes.json: lembrete desligado."; exit 0; fi
+          dias=$(( ( $(date -u +%s) - $(date -u -d "$ultima" +%s) ) / 86400 ))
+          echo "Última recarga do chip: $ultima (há $dias dias; aviso com $avisar)."
+          if [ "$dias" -ge "$avisar" ]; then
+            abrir_issue "Recarregar o chip do WhatsApp do projeto" "A última recarga do chip ($operadora) foi em **$ultima**, há **$dias dias**. Linha pré-paga sem recarga é cancelada uns 90 dias depois, e o número (e o WhatsApp do projeto) pode ir para outra pessoa.
+
+          O que fazer:
+          1. Faça uma recarga pequena (app ou site da $operadora).
+          2. Atualize \`ultimaRecarga\` em \`dados/lembretes.json\` com a data de hoje (lápis no site do GitHub) e feche esta issue."
           fi
 
       - name: 3. Manter os agendamentos vivos

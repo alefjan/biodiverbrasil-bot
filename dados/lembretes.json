@@ -1,0 +1,13 @@
+{
+  "_leiaMe": [
+    "Lembretes do workflow Vigia (.github/workflows/vigia.yml). O repositório é PÚBLICO: nunca ponha número de telefone, senha ou token aqui.",
+    "chip: o chip pré-pago do WhatsApp do projeto. Linha pré-paga sem recarga é cancelada uns 90 dias depois da última (regra da operadora/Anatel), e o número pode ir para outra pessoa.",
+    "Depois de cada recarga, troque ultimaRecarga para a data (AAAA-MM-DD). Dá para editar pelo site do GitHub (ícone de lápis neste arquivo) ou pedir ao Claude.",
+    "Com ultimaRecarga null, o lembrete fica desligado. A issue abre quando passar de avisarAposDias."
+  ],
+  "chip": {
+    "operadora": null,
+    "ultimaRecarga": null,
+    "avisarAposDias": 75
+  }
+}
