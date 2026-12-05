@@ -1,0 +1,53 @@
+name: Métricas e relatório
+
+# A cada 6 horas: fotografa curtidas/reposts/respostas dos posts com 24 h, 7 d e 30 d de vida
+# e os seguidores do dia (src/metricas.mjs). Às segundas, gera o relatório semanal (src/relatorio.mjs).
+on:
+  schedule:
+    - cron: '17 */6 * * *'
+  workflow_dispatch:
+    inputs:
+      relatorio:
+        description: 'Gerar o relatório agora'
+        type: boolean
+        default: true
+
+permissions:
+  contents: write # para gravar dados/historico/ e relatorios/
+
+concurrency:
+  group: biodiverbrasil-bot # a mesma fila do bot, para os dois não brigarem no git push
+  cancel-in-progress: false
+
+jobs:
+  coletar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Coletar métricas
+        run: node src/metricas.mjs
+        env:
+          BSKY_HANDLE: ${{ secrets.BSKY_HANDLE }}
+          MASTODON_URL: ${{ secrets.MASTODON_URL }}
+          MASTODON_TOKEN: ${{ secrets.MASTODON_TOKEN }}
+      - name: Relatório (segunda de manhã, ou quando pedir à mão)
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            [ "${{ inputs.relatorio }}" = "true" ] && node src/relatorio.mjs || true
+          elif [ "$(TZ=America/Sao_Paulo date +%u)" = "1" ] && [ "$(TZ=America/Sao_Paulo date +%H)" = "09" ]; then
+            node src/relatorio.mjs
+          fi
+      - name: Guardar
+        run: |
+          git add -N dados/historico relatorios 2>/dev/null || true
+          if ! git diff --quiet dados/historico relatorios 2>/dev/null; then
+            git config user.name "biodiverbrasil-bot"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add dados/historico relatorios
+            git commit -m "Métricas $(date -u +%Y-%m-%dT%H:%MZ)"
+            git pull --rebase -q && git push
+          fi

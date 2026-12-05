@@ -1,5 +1,5 @@
 // Bot do @biodiverbrasil: publica 1 fato de espécie a cada N horas (config.json) no Bluesky
-// e, se houver credenciais, no Mastodon, no Threads e no Instagram (src/redes.mjs).
+// e, se houver credenciais, no Mastodon, no Threads, no Instagram e no Telegram (src/redes.mjs).
 // Sem dependências: usa só o fetch do Node 20+ e a API XRPC do Bluesky.
 //
 // Uso:
@@ -12,11 +12,18 @@
 //   node src/bot.mjs --agora                            publica já, sem esperar o horário (teste manual)
 //   node src/bot.mjs --fato=capivara-03 --redes=mastodon   teste: publica só nessas redes e NÃO grava o histórico
 //   node src/bot.mjs --renovar-tokens                   renova os tokens de 60 dias do Threads e do Instagram
+//   node src/bot.mjs --cotas                            mostra quais redes recebem cada post num dia simulado (dados/redes.json)
+//
+// Quanto cada rede recebe (posts por dia, séries, janela de horário): dados/redes.json.
+// Cada post publicado vira linhas em dados/historico/publicacoes/ (formato em DADOS.md).
 //
 // Variáveis de ambiente: ver .env.exemplo. DRY_RUN=1 simula.
 import { readFile, writeFile } from 'node:fs/promises';
 import { baixarImagem, carregarEspecies, montarPosts, tamanho, UA, LIMITES } from './lib.mjs';
 import { REDES_EXTRAS } from './redes.mjs';
+import { carregarRedes, decidir } from './cotas.mjs';
+import { acrescentar, lerTudo, linhasPublicacao } from './historico.mjs';
+import { local } from './tempo.mjs';
 
 const args = process.argv.slice(2);
 const opcao = (nome) => args.find((a) => a.startsWith(`--${nome}=`))?.split('=').slice(1).join('=');
@@ -28,9 +35,15 @@ const ARQ_PUBLICADOS = new URL('../dados/publicados.json', import.meta.url);
 const config = JSON.parse(await readFile(ARQ_CONFIG, 'utf8'));
 const publicados = await readFile(ARQ_PUBLICADOS, 'utf8').then(JSON.parse).catch(() => ({ posts: [] }));
 
-// Redes ligadas: config.redes (padrão: todas), filtradas por --redes=a,b (modo de teste) e pelas credenciais.
+// Redes ligadas: dados/redes.json, filtradas por --redes=a,b (modo de teste) e pelas credenciais.
+// Enquanto não existe dados/grade.json, todo post é da série config.serieDosPosts ("ancora").
+const REDES = await carregarRedes();
+const SERIE = config.serieDosPosts ?? 'ancora';
 const FILTRO = opcao('redes')?.split(',').map((r) => r.trim());
-const ligada = (r) => (config.redes ?? ['bluesky', ...Object.keys(REDES_EXTRAS)]).includes(r) && (!FILTRO || FILTRO.includes(r));
+const ligada = (r) => REDES[r]?.ligada !== false && Boolean(REDES[r]) && (!FILTRO || FILTRO.includes(r));
+const mesAnterior = (() => { const d = new Date(); d.setUTCDate(1); d.setUTCMonth(d.getUTCMonth() - 1); return local(d).mes; })();
+const historicoRedes = await lerTudo('publicacoes', { desde: mesAnterior });
+const cota = (r, agora = new Date()) => (FILTRO ? { vai: true, motivo: 'teste' } : decidir(REDES[r], { serie: SERIE, agora, historico: historicoRedes }));
 const blueskyConfigurado = () => Boolean(process.env.BSKY_HANDLE && process.env.BSKY_APP_PASSWORD);
 const extrasAtivas = () => Object.values(REDES_EXTRAS).filter((r) => ligada(r.nome) && r.configurado());
 // Avisos que aparecem destacados no GitHub Actions.
@@ -147,9 +160,51 @@ function mostrar(rotulo, e, fato, p) {
   console.log(`--- resposta (${t2} caracteres)`);
   console.log(p.bluesky.resposta);
   if (p.foto) console.log(`--- texto alternativo da foto\n${p.foto.alt}`);
-  for (const r of extrasAtivas()) console.log(`--- ${r.nome} (${tamanho(p[r.nome])} caracteres)\n${p[r.nome]}`);
+  for (const r of extrasAtivas()) { const tx = r.texto ? r.texto(p) : p[r.nome]; console.log(`--- ${r.nome} (${tamanho(tx)} caracteres)\n${tx}`); }
   return t1 <= LIMITES.bluesky && t2 <= LIMITES.bluesky;
 }
+
+// --cotas: simula as próximas 24 h e mostra, post a post, quais redes recebem e por quê.
+// Usa dados/grade.json se existir; senão, os horários atuais (1 a cada config.intervaloHoras).
+// Também mostra a grade planejada no PLANO-CONTEUDO-BOT.md, para ver como fica quando ela entrar.
+const GRADE_PLANEJADA = [['07:00', 'bomdia'], ['10:30', 'ancora'], ['14:00', 'semanal'], ['17:30', 'curiosidade'], ['21:00', 'quem-e'], ['00:30', 'quem-e-resposta'], ['03:45', 'lembra-dela']];
+
+async function simularCotas() {
+  const nomes = Object.keys(REDES);
+  const rodar = (titulo, posts) => {
+    console.log(`\n=== ${titulo}`);
+    console.log(`${'quando'.padEnd(12)}${'série'.padEnd(17)}${nomes.map((n) => n.padEnd(11)).join('')}`);
+    const sim = [];
+    const total = Object.fromEntries(nomes.map((n) => [n, 0]));
+    const motivos = [];
+    for (const { quando, serie } of posts) {
+      const linha = nomes.map((n) => {
+        const d = decidir(REDES[n], { serie, agora: quando, historico: sim });
+        if (d.vai) { sim.push({ rede: n, status: 'ok', publicadoEm: quando.toISOString() }); total[n]++; return '✅'.padEnd(10); }
+        motivos.push(`${local(quando).hhmm} ${n}: ${d.motivo}`);
+        return '·'.padEnd(11);
+      });
+      console.log(`${(local(quando).diaSemana + ' ' + local(quando).hhmm).padEnd(12)}${serie.padEnd(17)}${linha.join('')}`);
+    }
+    console.log(`${'total'.padEnd(29)}${nomes.map((n) => String(total[n]).padEnd(11)).join('')}`);
+    console.log(`por quê não: ${motivos.length ? '\n  ' + motivos.join('\n  ') : 'nenhum bloqueio'}`);
+  };
+  const h0 = Math.max(0, horarioAtual() + 1);
+  const atuais = [];
+  for (let h = h0; atuais.length < Math.round(24 / config.intervaloHoras); h++) {
+    atuais.push({ quando: new Date(Date.parse(config.inicio) + h * config.intervaloHoras * 3600000), serie: SERIE });
+  }
+  rodar(`Bot atual: 1 post a cada ${config.intervaloHoras} h, série "${SERIE}"`, atuais);
+  const amanha = local(Date.now() + 86400000).data;
+  const planejada = GRADE_PLANEJADA.map(([hhmm, serie]) => {
+    const dia = minutosPara(hhmm) < 6 * 60 ? local(Date.parse(`${amanha}T12:00:00-03:00`) + 86400000).data : amanha;
+    return { quando: new Date(`${dia}T${hhmm}:00-03:00`), serie };
+  });
+  rodar(`Grade planejada (PLANO-CONTEUDO-BOT.md), dia ${amanha}`, planejada);
+  console.log('\nPara mudar: edite dados/redes.json e rode de novo.');
+  return 0;
+}
+const minutosPara = (hhmm) => { const [h, m] = hhmm.split(':').map(Number); return h * 60 + m; };
 
 async function principal() {
   if (args.includes('--testar-login')) {
@@ -185,6 +240,8 @@ ${novo}`);
     }
     return falhou;
   }
+
+  if (args.includes('--cotas')) return simularCotas();
 
   const especies = await carregarEspecies();
   const historico = publicados.posts;
@@ -246,32 +303,55 @@ ${novo}`);
   // O Bluesky é a rede principal: se falhar, nada sai e o horário fica para a próxima rodada.
   // As outras falham sozinhas (com aviso), sem impedir que o histórico seja gravado.
   const redes = {};
-  if (ligada('bluesky')) {
+  const resultados = {}; // vai para dados/historico/publicacoes/
+  const agora = new Date();
+  for (const r of ['bluesky', ...extrasAtivas().map((x) => x.nome)].filter(ligada)) {
+    const d = cota(r, agora);
+    if (!d.vai) { console.log(`➖ ${r}: ${d.motivo}`); resultados[r] = { status: 'cota', motivo: d.motivo }; }
+  }
+  const vai = (r) => !resultados[r];
+  if (ligada('bluesky') && vai('bluesky')) {
     const sessao = await entrar();
     const raiz = await publicar(sessao, p.bluesky.principal, { foto: p.foto, aspecto: p.aspecto });
     const resp = await publicar(sessao, p.bluesky.resposta, { resposta: { root: raiz, parent: raiz } });
     console.log(`\nbluesky: ${raiz.uri}\n  resposta: ${resp.uri}`);
     redes.bluesky = raiz.uri;
+    const url = `https://bsky.app/profile/${sessao.handle}/post/${raiz.uri.split('/').pop()}`;
+    resultados.bluesky = { status: 'ok', uri: raiz.uri, url, texto: p.bluesky.principal };
   }
-  for (const r of extrasAtivas()) {
+  for (const r of extrasAtivas().filter((x) => vai(x.nome))) {
     try {
       const res = await r.publicar(p, { idFato: fato.id });
       if (res?.pulado) {
         aviso(`${r.nome}: pulado, ${res.pulado}`);
         redes[r.nome] = { pulado: res.pulado };
+        resultados[r.nome] = { status: 'pulado', motivo: res.pulado };
         continue;
       }
       console.log(`${r.nome}: ${res}`);
       redes[r.nome] = res;
+      const link = String(res);
+      resultados[r.nome] = { status: 'ok', ...(link.startsWith('http') ? { url: link, uri: link } : { uri: link }), texto: r.texto ? r.texto(p) : p[r.nome] };
     } catch (err) {
       aviso(`${r.nome} falhou em ${fato.id}: ${err.message}`);
       redes[r.nome] = { erro: err.message };
+      resultados[r.nome] = { status: 'erro', motivo: err.message };
     }
+  }
+  if (!Object.values(resultados).some((x) => x.status === 'ok')) {
+    console.log('\nNenhuma rede recebeu este post (cotas em dados/redes.json). Nada foi gravado.');
+    return 0;
   }
 
   if (FILTRO) return console.log('\n(teste com --redes: o histórico não foi gravado)'), 0;
-  historico.push({ horario: horarioAtual(), quando: new Date().toISOString(), especie: e.id, fato: fato.id, uri: redes.bluesky, redes });
+  const vezesAntes = historico.filter((x) => x.fato === fato.id).length;
+  historico.push({ horario: horarioAtual(), quando: agora.toISOString(), especie: e.id, fato: fato.id, uri: redes.bluesky, redes });
   await writeFile(ARQ_PUBLICADOS, `${JSON.stringify(publicados, null, 2)}\n`);
+  const fotoUsada = p.foto && e.fotos?.find((x) => x.url === p.foto.url);
+  await acrescentar('publicacoes', local(agora).mes, linhasPublicacao({
+    publicadoEm: agora, serie: SERIE, especie: e, fatos: [fato], foto: fotoUsada, indiceFoto: e.fotos?.indexOf(fotoUsada),
+    reprise: vezesAntes > 0, vezesAntes, resultados, botVersao: '0.2',
+  }));
   return 0;
 }
 

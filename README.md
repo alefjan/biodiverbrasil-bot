@@ -11,11 +11,18 @@ O mesmo fato também sai no **Mastodon**, no **Threads** e no **Instagram** quan
 | `dados/especies/<id>.json` | a base: uma espécie por arquivo, com 15–30 fatos, fontes, fotos e os **posts prontos** de cada rede (Bluesky, X, Threads, Mastodon, Instagram) |
 | `dados/GUIA-BASE.md` | como montar e ampliar a base (regras de conteúdo, fontes, fotos, lista de espécies) |
 | `dados/config.json` | início, intervalo, proporção de tipos e quais verificações liberam publicação |
-| `dados/publicados.json` | histórico do que já saiu, gravado pelo bot |
+| `dados/redes.json` | **quanto cada rede recebe** (posts por dia, séries, janela de horário); mude à vontade e confira com `--cotas` |
+| `dados/publicados.json` | qual horário já saiu (estado do agendador) |
+| `dados/historico/` | publicações por rede, métricas (24 h, 7 d, 30 d) e seguidores; só de acréscimo |
+| `relatorios/` | relatório semanal para leitura humana |
+| `DADOS.md` | dicionário de dados, boas práticas e como a nota de engajamento é calculada |
 | `src/montar.mjs` | valida a base e gera os posts prontos |
 | `src/fotos.mjs` | busca fotos CC no iNaturalist e baixa cópias para descrever |
 | `src/bot.mjs` | escolhe e publica |
 | `src/redes.mjs` | Mastodon, Threads e Instagram |
+| `src/cotas.mjs` | aplica o `redes.json` |
+| `src/metricas.mjs` | coleta métricas e seguidores (Actions, a cada 6 h) |
+| `src/relatorio.mjs` | lê a base e gera o relatório e os agregados |
 | `GUIA-CONTAS.md` | como criar as contas e os tokens das outras redes |
 
 ## Formato do post
@@ -46,6 +53,9 @@ node src/bot.mjs --dry-run --proximos=20        # a fila dos próximos 20 posts
 node src/bot.mjs --dry-run --fato=capivara-03   # simula um fato
 node --env-file=.env src/bot.mjs --testar-login
 node --env-file=.env src/bot.mjs --agora        # publica o próximo já (teste manual)
+node src/bot.mjs --cotas                        # quais redes recebem cada post (dados/redes.json)
+node --env-file=.env src/metricas.mjs --dry-run # o que o coletor de métricas pegaria
+node src/relatorio.mjs --tela                   # relatório na tela (sem --tela, grava em relatorios/)
 ```
 
 O `.env` (fora do git) segue o modelo `.env.exemplo`: `BSKY_HANDLE` e `BSKY_APP_PASSWORD` (uma **senha de app** do Bluesky), mais os tokens das outras redes.

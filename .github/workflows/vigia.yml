@@ -1,0 +1,100 @@
+name: Vigia (avisos automáticos)
+
+# Avisos que funcionam sem ninguém lembrar: abre uma issue (o GitHub manda e-mail) quando
+#  1. o bot está sem publicar há mais de 24 h (só depois do primeiro post);
+#  2. o token do Threads vence em menos de 15 dias (a renovação automática falhou);
+# e 3. mantém os agendamentos vivos: o GitHub desliga os workflows agendados de repositórios
+#     públicos depois de 60 dias sem commits; se o último commit tiver mais de 40 dias, faz um
+#     commit vazio.
+# Cada issue só é aberta uma vez (enquanto estiver aberta, não repete).
+
+on:
+  schedule:
+    - cron: '40 11 * * *' # todo dia, 8h40 de Brasília
+  workflow_dispatch:
+
+permissions:
+  contents: write # commit vazio do item 3
+  issues: write
+
+concurrency:
+  group: biodiverbrasil-bot
+  cancel-in-progress: false
+
+jobs:
+  vigiar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: Função de issue
+        run: |
+          cat > "$RUNNER_TEMP/issue.sh" <<'SH'
+          # uso: abrir_issue "título" "corpo"  (não repete se já houver uma aberta com o mesmo título)
+          abrir_issue() {
+            if [ "$(gh issue list --state open --search "in:title \"$1\"" --json title --jq "map(select(.title == \"$1\")) | length")" != "0" ]; then
+              echo "Issue já aberta: $1"; return 0
+            fi
+            gh issue create --title "$1" --body "$2" && echo "Issue aberta: $1"
+          }
+          SH
+
+      - name: 1. Bot sem publicar há mais de 24 h
+        run: |
+          . "$RUNNER_TEMP/issue.sh"
+          ultimo=$(node -e 'const p=require("./dados/publicados.json").posts.at(-1); console.log(p ? p.quando : "")')
+          if [ -z "$ultimo" ]; then echo "Ainda não houve nenhum post (fatos sem revisão?). Nada a avisar."; exit 0; fi
+          horas=$(( ( $(date -u +%s) - $(date -u -d "$ultimo" +%s) ) / 3600 ))
+          echo "Último post: $ultimo (há $horas h)."
+          if [ "$horas" -gt 24 ]; then
+            abrir_issue "Bot sem publicar há mais de 24 h" "O último post foi em **$ultimo** (há $horas h).
+
+          Onde olhar:
+          - Actions → **Espécie do dia**: a última execução falhou? Leia o log.
+          - Acabaram os fatos liberados? (\`node src/bot.mjs --proximos=5\` mostra a fila)
+          - Login do Bluesky (a rede principal): \`node --env-file=.env src/bot.mjs --testar-login\`
+
+          Feche esta issue quando o bot voltar a publicar."
+          fi
+
+      - name: 2. Token do Threads perto de vencer
+        env:
+          THREADS_TOKEN: ${{ secrets.THREADS_TOKEN }}
+        run: |
+          . "$RUNNER_TEMP/issue.sh"
+          if [ -z "$THREADS_TOKEN" ]; then echo "Sem THREADS_TOKEN."; exit 0; fi
+          dias=$(node -e '
+            const t = process.env.THREADS_TOKEN;
+            fetch(`https://graph.threads.net/v1.0/debug_token?input_token=${t}&access_token=${t}`)
+              .then((r) => r.json())
+              .then((j) => { const e = j.data?.expires_at; console.log(j.data?.is_valid === false ? -1 : e ? Math.floor((e * 1000 - Date.now()) / 86400000) : 999); })
+              .catch(() => console.log(999));')
+          echo "Token do Threads: faltam $dias dias (-1 = inválido, 999 = não deu para saber)."
+          if [ "$dias" -lt 15 ]; then
+            abrir_issue "Token do Threads vence em menos de 15 dias" "Faltam **$dias dias** (-1 = o token já não vale). A renovação automática (workflow **Renovar tokens**, dias 1 e 15) não está funcionando.
+
+          O que fazer:
+          1. Actions → **Renovar tokens** → veja o log da última execução (o \`GH_PAT_SEGREDOS\` venceu?).
+          2. Renovar à mão: \`node --env-file=.env src/bot.mjs --renovar-tokens\` e gravar o novo com \`scripts/gh-fela.ps1 secret set THREADS_TOKEN -R $GH_REPO\` (e no \`.env\`).
+          3. Se já venceu: gerar outro no app \`biodiversidade-fios\` (Casos de uso → Threads → Gerador de token de usuário).
+
+          Feche esta issue depois de renovar."
+          fi
+
+      - name: 3. Manter os agendamentos vivos
+        run: |
+          ultimo=$(git log -1 --format=%ct)
+          dias=$(( ( $(date -u +%s) - ultimo ) / 86400 ))
+          echo "Último commit há $dias dias."
+          if [ "$dias" -ge 40 ]; then
+            git config user.name "biodiverbrasil-bot"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit --allow-empty -m "Mantém os agendamentos ativos (último commit há $dias dias)"
+            git push
+          fi

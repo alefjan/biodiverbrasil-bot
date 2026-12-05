@@ -171,4 +171,77 @@ const instagram = {
     meta('https://graph.instagram.com', '/refresh_access_token', process.env.INSTAGRAM_TOKEN, { params: { grant_type: 'ig_refresh_token' } }),
 };
 
-export const REDES_EXTRAS = { mastodon, threads, instagram };
+// ---------- Telegram (canal) ----------
+// TELEGRAM_TOKEN (do @BotFather) e TELEGRAM_CANAL (ex.: @biodiverbrasil). O bot precisa ser administrador
+// do canal com permissão de publicar. Texto puro (sem parse_mode), para não ter de escapar nada.
+// Usa o texto do Instagram (fato longo + fontes + crédito + hashtags); a legenda de foto aceita até 1024.
+
+const LEGENDA_MAX = 1024;
+export function textoTelegram(p) {
+  if (!p.foto || [...p.instagram].length <= LEGENDA_MAX) return { legenda: p.instagram, extra: null };
+  // Longo demais para legenda: foto com o texto do Threads e as fontes numa resposta.
+  return { legenda: p.threads, extra: p.bluesky.resposta };
+}
+
+const telegram = {
+  nome: 'telegram',
+  configurado: () => Boolean(process.env.TELEGRAM_TOKEN && process.env.TELEGRAM_CANAL),
+  faltam: 'TELEGRAM_TOKEN e TELEGRAM_CANAL',
+  texto: (p) => { const t = textoTelegram(p); return t.extra ? `${t.legenda}\n\n(resposta)\n${t.extra}` : t.legenda; },
+
+  async api(metodo, dados) {
+    const url = `https://api.telegram.org/bot${process.env.TELEGRAM_TOKEN}/${metodo}`;
+    const r = await fetch(url, dados instanceof FormData
+      ? { method: 'POST', body: dados }
+      : { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(dados ?? {}) });
+    const corpo = await r.json().catch(() => ({}));
+    if (!corpo.ok) throw new Error(`Telegram ${metodo}: ${corpo.error_code || r.status} ${corpo.description || ''}`.trim());
+    return corpo.result;
+  },
+
+  async testar() {
+    const canal = process.env.TELEGRAM_CANAL;
+    const eu = await this.api('getMe');
+    const chat = await this.api('getChat', { chat_id: canal });
+    const membro = await this.api('getChatMember', { chat_id: canal, user_id: eu.id });
+    if (membro.status !== 'administrator' && membro.status !== 'creator') {
+      throw new Error(`@${eu.username} não é administrador de ${canal} (status: ${membro.status})`);
+    }
+    if (membro.can_post_messages === false) throw new Error(`@${eu.username} é admin de ${canal}, mas sem permissão de publicar`);
+    return `@${eu.username} publica em "${chat.title}" (${canal})`;
+  },
+
+  link(msg) {
+    const canal = process.env.TELEGRAM_CANAL;
+    return canal.startsWith('@') ? `https://t.me/${canal.slice(1)}/${msg.message_id}` : String(msg.message_id);
+  },
+
+  async publicar(p) {
+    const chat_id = process.env.TELEGRAM_CANAL;
+    const { legenda, extra } = textoTelegram(p);
+    let msg;
+    if (p.foto) {
+      try {
+        msg = await this.api('sendPhoto', { chat_id, photo: p.foto.url, caption: legenda });
+      } catch {
+        // Se o Telegram não conseguir baixar a foto pela URL, manda os bytes.
+        const img = await baixarImagem(p.foto.url, 10 * 1024 * 1024);
+        const form = new FormData();
+        form.append('chat_id', chat_id);
+        form.append('caption', legenda);
+        form.append('photo', new Blob([img.bytes], { type: img.tipo }), 'foto.jpg');
+        msg = await this.api('sendPhoto', form);
+      }
+    } else {
+      msg = await this.api('sendMessage', { chat_id, text: legenda, link_preview_options: { is_disabled: true } });
+    }
+    if (extra) {
+      await this.api('sendMessage', {
+        chat_id, text: extra, reply_parameters: { message_id: msg.message_id }, link_preview_options: { is_disabled: true },
+      });
+    }
+    return this.link(msg);
+  },
+};
+
+export const REDES_EXTRAS = { mastodon, threads, instagram, telegram };

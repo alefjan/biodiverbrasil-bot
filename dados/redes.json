@@ -1,0 +1,43 @@
+{
+  "_leiaMe": [
+    "Quanto conteúdo cada rede recebe. Mude aqui à vontade: o bot lê este arquivo a cada execução, sem mexer no código.",
+    "ligada: false desliga a rede (mesmo com credenciais).",
+    "postsPorDia: no máximo quantos posts por dia (fuso de São Paulo). Aceita fração: 0.5 = 1 a cada 2 dias; 0.43 ≈ 3 por semana.",
+    "series: \"todas\" ou a lista das séries que essa rede recebe (nomes em grade.json; antes da grade, todo post é \"ancora\").",
+    "janela: [\"HH:MM\", \"HH:MM\"]: só publica dentro desse intervalo (hora de São Paulo). Pode virar a meia-noite: [\"22:00\", \"02:00\"].",
+    "intervaloMinimoHoras: tempo mínimo entre dois posts na mesma rede.",
+    "horarios (opcional): só aceita os horários da grade próximos (±45 min) destes. Ex.: [\"10:30\", \"21:00\"].",
+    "diasDaSemana (opcional): só nesses dias. Ex.: [\"seg\", \"qua\", \"sex\"].",
+    "Para conferir o efeito: node src/bot.mjs --cotas (mostra um dia simulado, rede a rede)."
+  ],
+  "padrao": {
+    "ligada": true,
+    "series": "todas",
+    "janela": ["07:00", "23:30"],
+    "intervaloMinimoHoras": 2
+  },
+  "redes": {
+    "bluesky": {
+      "postsPorDia": 7,
+      "janela": ["00:00", "23:59"],
+      "intervaloMinimoHoras": 0
+    },
+    "mastodon": {
+      "postsPorDia": 4,
+      "series": ["bomdia", "ancora", "semanal", "quem-e"]
+    },
+    "threads": {
+      "postsPorDia": 3,
+      "series": ["bomdia", "ancora", "semanal"]
+    },
+    "instagram": {
+      "postsPorDia": 1,
+      "series": ["ancora"],
+      "janela": ["09:00", "21:00"]
+    },
+    "telegram": {
+      "postsPorDia": 3,
+      "series": ["bomdia", "ancora", "semanal"]
+    }
+  }
+}

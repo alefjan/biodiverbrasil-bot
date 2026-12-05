@@ -13,7 +13,7 @@ on:
         default: true
 
 permissions:
-  contents: write # para gravar dados/publicados.json
+  contents: write # para gravar dados/publicados.json e dados/historico/
 
 concurrency:
   group: biodiverbrasil-bot
@@ -28,7 +28,7 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-      - name: Publicar (Bluesky, Mastodon, Threads, Instagram)
+      - name: Publicar (Bluesky, Mastodon, Threads, Instagram, Telegram)
         run: node src/bot.mjs
         env:
           BSKY_HANDLE: ${{ secrets.BSKY_HANDLE }}
@@ -37,13 +37,16 @@ jobs:
           MASTODON_TOKEN: ${{ secrets.MASTODON_TOKEN }}
           THREADS_TOKEN: ${{ secrets.THREADS_TOKEN }}
           INSTAGRAM_TOKEN: ${{ secrets.INSTAGRAM_TOKEN }}
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          TELEGRAM_CANAL: ${{ secrets.TELEGRAM_CANAL }}
           DRY_RUN: ${{ (github.event_name == 'workflow_dispatch' && inputs.dry_run) && '1' || '0' }}
       - name: Guardar o histórico
         run: |
-          if ! git diff --quiet dados/publicados.json; then
+          git add -N dados/historico 2>/dev/null || true
+          if ! git diff --quiet dados/publicados.json dados/historico; then
             git config user.name "biodiverbrasil-bot"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add dados/publicados.json
+            git add dados/publicados.json dados/historico
             git commit -m "Publicado: $(node -e 'const p=require("./dados/publicados.json").posts.at(-1);console.log(p.fato)')"
             git push
           fi
