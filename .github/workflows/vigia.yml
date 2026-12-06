@@ -4,6 +4,7 @@ name: Vigia (avisos automáticos)
 #  1. o bot está sem publicar há mais de 24 h (só depois do primeiro post);
 #  2. o token do Threads vence em menos de 15 dias (a renovação automática falhou);
 #  4. passou da hora de recarregar o chip pré-pago do WhatsApp (dados/lembretes.json);
+#  5. o login de alguma rede falha (testar-login); fecha a issue sozinho quando volta;
 # e 3. mantém os agendamentos vivos: o GitHub desliga os workflows agendados de repositórios
 #     públicos depois de 60 dias sem commits; se o último commit tiver mais de 40 dias, faz um
 #     commit vazio.
@@ -102,6 +103,49 @@ jobs:
           1. Faça uma recarga pequena (app ou site da $operadora).
           2. Atualize \`ultimaRecarga\` em \`dados/lembretes.json\` com a data de hoje (lápis no site do GitHub) e feche esta issue."
           fi
+
+      - name: 5. Login das redes (abre issue quando cai, fecha quando volta)
+        env:
+          BSKY_HANDLE: ${{ secrets.BSKY_HANDLE }}
+          BSKY_APP_PASSWORD: ${{ secrets.BSKY_APP_PASSWORD }}
+          MASTODON_URL: ${{ secrets.MASTODON_URL }}
+          MASTODON_TOKEN: ${{ secrets.MASTODON_TOKEN }}
+          THREADS_TOKEN: ${{ secrets.THREADS_TOKEN }}
+          INSTAGRAM_TOKEN: ${{ secrets.INSTAGRAM_TOKEN }}
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          TELEGRAM_CANAL: ${{ secrets.TELEGRAM_CANAL }}
+        run: |
+          . "$RUNNER_TEMP/issue.sh"
+          saida=$(node src/bot.mjs --testar-login 2>&1 || true)
+          echo "$saida"
+          # Só redes com credencial entram no teste (✅ ou ❌); as "➖" (sem credencial ou desligadas) são ignoradas.
+          while IFS= read -r linha; do
+            rede=$(echo "$linha" | sed -E 's/^(✅|❌) ([a-z]+):.*/\2/')
+            titulo="Login falhando: $rede"
+            aberta=$(gh issue list --state open --search "in:title \"$titulo\"" --json number,title --jq "map(select(.title == \"$titulo\")) | .[0].number // empty")
+            case "$linha" in
+              ❌*)
+                abrir_issue "$titulo" "O teste diário de login do **$rede** falhou:
+
+          \`\`\`
+          $linha
+          \`\`\`
+
+          O que fazer:
+          - **Checkpoint / conta bloqueada** (Threads e Instagram): entre na conta pelo app ou pelo site e conclua a verificação; depois gere um token novo no app da Meta (\`contas/CONTAS.md\`).
+          - **401 / token inválido**: gere outra senha de app ou token e grave no GitHub (\`scripts/gh-fela.ps1 secret set ...\`) e no \`.env\`.
+          - Conferir localmente: \`node --env-file=.env src/bot.mjs --testar-login\`.
+
+          Esta issue **fecha sozinha** (com um comentário) no dia em que o login voltar a funcionar."
+                ;;
+              ✅*)
+                if [ -n "$aberta" ]; then
+                  gh issue comment "$aberta" --body "✅ O login do **$rede** voltou a funcionar ($(date -u +%d/%m/%Y)): \`$linha\`. Fechando."
+                  gh issue close "$aberta" && echo "Issue fechada: $titulo"
+                fi
+                ;;
+            esac
+          done < <(echo "$saida" | grep -E '^(✅|❌) [a-z]+:')
 
       - name: 3. Manter os agendamentos vivos
         run: |
