@@ -212,7 +212,7 @@ async function principal() {
     const testes = [['bluesky', blueskyConfigurado, async () => { const s = await entrar(); return `@${s.handle} (${s.did})`; }, 'BSKY_HANDLE e BSKY_APP_PASSWORD']];
     for (const r of Object.values(REDES_EXTRAS)) testes.push([r.nome, r.configurado, () => r.testar(), r.faltam]);
     for (const [nome, configurado, testar, faltam] of testes) {
-      if (!ligada(nome)) { console.log(`➖ ${nome}: desligada em config.redes`); continue; }
+      if (!ligada(nome)) { console.log(`➖ ${nome}: desligada em redes.json`); continue; }
       if (!configurado()) { console.log(`➖ ${nome}: sem credenciais (${faltam})`); continue; }
       try { console.log(`✅ ${nome}: ${await testar()}`); } catch (err) { falhou = 1; console.log(`❌ ${nome}: ${err.message}`); }
     }
@@ -225,6 +225,7 @@ async function principal() {
     // workflow renovar-tokens.yml fazer isso. Com SAIDA_TOKENS=pasta, grava os novos em arquivos (para o Actions).
     let falhou = 0;
     for (const r of [REDES_EXTRAS.threads, REDES_EXTRAS.instagram]) {
+      if (!ligada(r.nome)) { console.log(`➖ ${r.nome}: desligada em redes.json (não renova)`); continue; }
       if (!r.configurado()) { console.log(`➖ ${r.nome}: sem token`); continue; }
       try {
         const { access_token: novo, expires_in: seg } = await r.renovar();

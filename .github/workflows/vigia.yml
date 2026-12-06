@@ -71,6 +71,9 @@ jobs:
         run: |
           . "$RUNNER_TEMP/issue.sh"
           if [ -z "$THREADS_TOKEN" ]; then echo "Sem THREADS_TOKEN."; exit 0; fi
+          if [ "$(node -e 'console.log(require("./dados/redes.json").redes?.threads?.ligada ?? require("./dados/redes.json").threads?.ligada ?? true)')" = "false" ]; then
+            echo "Threads desligado em dados/redes.json: não consulta a API."; exit 0
+          fi
           dias=$(node -e '
             const t = process.env.THREADS_TOKEN;
             fetch(`https://graph.threads.net/v1.0/debug_token?input_token=${t}&access_token=${t}`)
