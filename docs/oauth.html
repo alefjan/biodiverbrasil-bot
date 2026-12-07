@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Autorização · Biodiversidade do Brasil</title>
+<style>
+  body { font-family: system-ui, sans-serif; line-height: 1.6; max-width: 40rem; margin: 0 auto; padding: 1.5rem 1rem; color: #1d2b1f; background: #fbfaf5; }
+  code { display: block; padding: .75rem; background: #e8eee3; border-radius: 6px; word-break: break-all; font-size: 1.05rem; }
+</style>
+</head>
+<body>
+<h1>Autorização recebida</h1>
+<p id="msg">Copie o código abaixo e cole no terminal do bot. Ele vale por poucos minutos e só funciona junto com a chave secreta do app, que não fica nesta página.</p>
+<code id="code">(sem código na URL)</code>
+<p><a href="privacidade.html">Política de privacidade</a></p>
+<script>
+  // A página só lê a URL no seu navegador: nada é enviado a lugar nenhum.
+  const p = new URLSearchParams(location.search);
+  if (p.get('code')) document.getElementById('code').textContent = p.get('code');
+  if (p.get('error')) { document.getElementById('msg').textContent = 'O Pinterest devolveu um erro:'; document.getElementById('code').textContent = p.get('error') + ' ' + (p.get('error_description') || ''); }
+</script>
+</body>
+</html>
