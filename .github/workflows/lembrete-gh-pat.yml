@@ -41,5 +41,5 @@ jobs:
 
           Como renovar:
           1. https://github.com/settings/personal-access-tokens → abrir \`biodiverbrasil-renovar-tokens\` → **Regenerate token** (ou criar um novo: só este repositório, Secrets = Read and write).
-          2. Gravar: \`scripts/gh-fela.ps1 secret set GH_PAT_SEGREDOS -R $GH_REPO\`
+          2. Gravar: \`organizacao-e-planejamento/scripts/gh-fela.ps1 secret set GH_PAT_SEGREDOS -R $GH_REPO\`
           3. Atualizar \`VENCE_EM\` em \`.github/workflows/lembrete-gh-pat.yml\` e fechar esta issue."

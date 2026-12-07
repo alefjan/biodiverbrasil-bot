@@ -24,7 +24,7 @@ Mini estudo e dicionário de dados (03/12/2026). Vale para o bot, o coletor de m
 | **`null` ≠ `0`** | Tratamento de dados ausentes | `visualizacoes: null` quer dizer que a rede não informa; `0` quer dizer que ninguém viu. O relatório nunca mistura os dois. |
 | **Normalizar pelo tamanho da audiência** | Métricas de engajamento (*engagement rate*) | 30 curtidas com 400 seguidores valem mais que 30 com 4.000. |
 | **Encolher médias de grupos pequenos** (*empirical Bayes*, *shrinkage*) | Estatística bayesiana; rankings como o do IMDb | Uma espécie com 1 post viral não passa na frente de uma com 10 posts bons. |
-| **Exploração × aproveitamento** (*multi-armed bandit*, ε-greedy) | Aprendizado por reforço; testes A/B contínuos | 20% dos sorteios vão para o que foi pouco testado (seção 6 do `PLANO-CONTEUDO-BOT.md`). |
+| **Exploração × aproveitamento** (*multi-armed bandit*, ε-greedy) | Aprendizado por reforço; testes A/B contínuos | 20% dos sorteios vão para o que foi pouco testado (seção 6 do `biodiverbrasil/redes/PLANO-CONTEUDO-BOT.md`). |
 | **Mediana, e não média, para dado de engajamento** | Distribuições de cauda longa (um post viral distorce a média) | Notas e mapas de horário usam mediana. |
 | **Separar o dado bruto do derivado** | Arquitetura medalhão (bronze → prata → ouro) | Bruto: `dados/historico/` (vai para o git). Derivado: `dados/agregados/` (fora do git, refeito a qualquer hora). Leitura humana: `relatorios/`. |
 
@@ -184,7 +184,7 @@ node src/bot.mjs --cotas      # simula as próximas 24 h e a grade planejada, re
 | `node src/relatorio.mjs [--dias=90] [--tela]` | relatório em `relatorios/` + agregados (o Actions gera às segundas, 9h) |
 
 ## 8. Ainda falta
-- Métricas do Threads e do Instagram: dependem das permissões de insights da Meta (`threads_manage_insights`, `instagram_business_manage_insights`). Entram junto com a conta (`contas/CONTAS.md`).
+- Métricas do Threads e do Instagram: dependem das permissões de insights da Meta (`threads_manage_insights`, `instagram_business_manage_insights`). Entram junto com a conta (`organizacao-e-planejamento/contas/CONTAS.md`).
 - Leitura do `manual/*.csv` no relatório.
 - O sorteio com pesos (passo 3 do plano) passa a ler o `agregados/estado.json`.
 - Entregar o relatório semanal também no Telegram particular, quando o bot do Telegram existir.
