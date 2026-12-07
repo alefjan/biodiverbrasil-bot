@@ -5,6 +5,7 @@ name: Vigia (avisos automáticos)
 #  2. o token do Threads vence em menos de 15 dias (a renovação automática falhou);
 #  4. passou da hora de recarregar o chip pré-pago do WhatsApp (dados/lembretes.json);
 #  5. o login de alguma rede falha (testar-login); fecha a issue sozinho quando volta;
+#  6. o GH_PAT_SEGREDOS não consegue ler os segredos (venceu, apagado, sem permissão); idem;
 # e 3. mantém os agendamentos vivos: o GitHub desliga os workflows agendados de repositórios
 #     públicos depois de 60 dias sem commits; se o último commit tiver mais de 40 dias, faz um
 #     commit vazio.
@@ -149,6 +150,39 @@ jobs:
                 ;;
             esac
           done < <(echo "$saida" | grep -E '^(✅|❌) [a-z]+:')
+
+      - name: 6. Token GH_PAT_SEGREDOS (abre issue quando falha, fecha quando volta)
+        env:
+          GH_PAT_SEGREDOS: ${{ secrets.GH_PAT_SEGREDOS }}
+        run: |
+          . "$RUNNER_TEMP/issue.sh"
+          titulo="GH_PAT_SEGREDOS sem acesso aos segredos"
+          aberta=$(gh issue list --state open --search "in:title \"$titulo\"" --json number,title --jq "map(select(.title == \"$titulo\")) | .[0].number // empty")
+          if [ -z "$GH_PAT_SEGREDOS" ]; then
+            abrir_issue "$titulo" "O segredo \`GH_PAT_SEGREDOS\` está vazio ou não existe. Sem ele, o workflow **Renovar tokens** não consegue gravar os tokens renovados. Refaça pelo passo 4b do \`contas/TUTORIAL-REDES.md\` (resource owner: org \`biodiverbrasil\`)."
+            exit 0
+          fi
+          # Consulta só de leitura: a chave pública dos segredos exige a permissão Secrets do token.
+          if erro=$(GH_TOKEN="$GH_PAT_SEGREDOS" gh api "repos/$GH_REPO/actions/secrets/public-key" --jq .key_id 2>&1); then
+            echo "GH_PAT_SEGREDOS ok (lê os segredos do repo)."
+            if [ -n "$aberta" ]; then
+              gh issue comment "$aberta" --body "✅ O \`GH_PAT_SEGREDOS\` voltou a funcionar ($(date -u +%d/%m/%Y)). Fechando."
+              gh issue close "$aberta" && echo "Issue fechada: $titulo"
+            fi
+          else
+            echo "GH_PAT_SEGREDOS falhou: $erro"
+            abrir_issue "$titulo" "O teste diário do \`GH_PAT_SEGREDOS\` falhou:
+
+          \`\`\`
+          $erro
+          \`\`\`
+
+          Sem ele, o workflow **Renovar tokens** não grava os tokens renovados (Threads, Instagram e, depois, Pinterest), e eles vencem.
+
+          Causas comuns: o token venceu (validade em \`.github/workflows/lembrete-gh-pat.yml\`), foi apagado, perdeu a permissão **Secrets: Read and write** ou não tem a org \`biodiverbrasil\` como dona. Refaça pelo passo 4b do \`contas/TUTORIAL-REDES.md\`.
+
+          Esta issue **fecha sozinha** no dia em que o token voltar a funcionar."
+          fi
 
       - name: 3. Manter os agendamentos vivos
         run: |

@@ -1,8 +1,8 @@
 name: Lembrete - renovar GH_PAT_SEGREDOS
 
-# O token GH_PAT_SEGREDOS (fine-grained "biodiverbrasil-renovar-tokens", conta alefjan)
-# vence em 05/12/2027. Sem ele, o workflow "Renovar tokens" não consegue gravar os tokens
-# novos do Threads/Instagram. A partir de 20/10/2027 este workflow abre uma issue
+# O token GH_PAT_SEGREDOS (fine-grained "biodiverbrasil-renovar-tokens", dono: org biodiverbrasil, refeito em 07/12/2026)
+# vence em 08/12/2027. Sem ele, o workflow "Renovar tokens" não consegue gravar os tokens
+# novos do Threads/Instagram. A partir de 23/10/2027 este workflow abre uma issue
 # (o GitHub manda e-mail). Ao renovar o token, atualize VENCE_EM abaixo.
 
 on:
@@ -14,7 +14,7 @@ permissions:
   issues: write
 
 env:
-  VENCE_EM: '2027-12-05'
+  VENCE_EM: '2027-12-08'
   AVISAR_DIAS_ANTES: '46'
 
 jobs:
@@ -35,7 +35,7 @@ jobs:
           if gh issue list --state open --search "in:title \"$titulo\"" --json number --jq 'length' | grep -qv '^0$'; then
             echo "Issue já aberta."; exit 0
           fi
-          gh issue create --title "$titulo" --body "O token do GitHub \`GH_PAT_SEGREDOS\` (fine-grained \`biodiverbrasil-renovar-tokens\`, conta alefjan) vence em **$VENCE_EM** (faltam $dias dias).
+          gh issue create --title "$titulo" --body "O token do GitHub \`GH_PAT_SEGREDOS\` (fine-grained \`biodiverbrasil-renovar-tokens\`, dono: org biodiverbrasil) vence em **$VENCE_EM** (faltam $dias dias).
 
           Sem ele, o workflow **Renovar tokens** para de renovar os tokens do Threads e do Instagram, que vencem a cada 60 dias.
 
