@@ -6,6 +6,7 @@ name: Vigia (avisos automáticos)
 #  4. passou da hora de recarregar o chip pré-pago do WhatsApp (dados/lembretes.json);
 #  5. o login de alguma rede falha (testar-login); fecha a issue sozinho quando volta;
 #  6. o GH_PAT_SEGREDOS não consegue ler os segredos (venceu, apagado, sem permissão); idem;
+#  7. o domínio biodiverbrasil.com.br está perto de vencer no Registro.br (dados/lembretes.json);
 # e 3. mantém os agendamentos vivos: o GitHub desliga os workflows agendados de repositórios
 #     públicos depois de 60 dias sem commits; se o último commit tiver mais de 40 dias, faz um
 #     commit vazio.
@@ -182,6 +183,22 @@ jobs:
           Causas comuns: o token venceu (validade em \`.github/workflows/lembrete-gh-pat.yml\`), foi apagado, perdeu a permissão **Secrets: Read and write** ou não tem a org \`biodiverbrasil\` como dona. Refaça pelo passo 4b do \`organizacao-e-planejamento/contas/TUTORIAL-REDES.md\`.
 
           Esta issue **fecha sozinha** no dia em que o token voltar a funcionar."
+          fi
+
+      - name: 7. Domínio perto de vencer
+        run: |
+          . "$RUNNER_TEMP/issue.sh"
+          read -r nome vence avisar < <(node -e 'const d=require("./dados/lembretes.json").dominio||{}; console.log(d.nome||"-", d.vence||"-", d.avisarAntesDias||60)')
+          if [ "$vence" = "-" ]; then echo "Domínio sem data de vencimento em dados/lembretes.json: lembrete desligado."; exit 0; fi
+          faltam=$(( ( $(date -u -d "$vence" +%s) - $(date -u +%s) ) / 86400 ))
+          echo "Domínio $nome vence em $vence (faltam $faltam dias; aviso com $avisar)."
+          if [ "$faltam" -le "$avisar" ]; then
+            abrir_issue "Renovar o domínio $nome" "O domínio **$nome** vence em **$vence** (faltam **$faltam dias**). O Registro.br **não renova sozinho**: sem pagar, o site e o e-mail do domínio saem do ar e, depois, o nome fica livre para outra pessoa registrar.
+
+          O que fazer:
+          1. Entre em **registro.br** digitando o endereço (não clique em link de e-mail) → Painel → Domínios → $nome → **Renovar** (dá para pagar vários anos de uma vez).
+          2. Cuidado com golpe: a cobrança verdadeira é emitida no site; beneficiário **NIC.br, CNPJ 05.506.560/0001-36**; nunca chega por correio.
+          3. Atualize \`vence\` em \`dados/lembretes.json\` com a nova data (lápis no site do GitHub) e feche esta issue."
           fi
 
       - name: 3. Manter os agendamentos vivos
