@@ -1,0 +1,18 @@
+---
+// Versão sóbria (editais, imprensa, escolas). Textos em src/i18n/paginas.mjs.
+import Base from '../layouts/Base.astro';
+import Secoes from '../components/Secoes.astro';
+import { T, rota } from '../i18n/textos.mjs';
+import { SOBRE } from '../i18n/paginas.mjs';
+const { lang = 'pt' } = Astro.props;
+const c = SOBRE[lang];
+---
+<Base lang={lang} titulo={c.curto} descricao={c.desc} sobria>
+  <div class="envolve estreito">
+    <div class="bloco prosa">
+      <h1>{c.titulo}</h1>
+      <Secoes secoes={c.secoes} />
+      <p><a href={rota(lang, 'seguir')}>{T[lang].nav.seguir} →</a></p>
+    </div>
+  </div>
+</Base>

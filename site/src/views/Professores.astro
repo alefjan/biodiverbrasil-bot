@@ -1,0 +1,36 @@
+---
+// D8: subpágina de professores por espécie, versão sóbria, imprime em 1 página.
+// Só aparece com material revisado por uma pessoa (status "humano").
+import Base from '../layouts/Base.astro';
+import { T, rota, cap } from '../i18n/textos.mjs';
+import { localizar, materialProfessores } from '../lib/dados.mjs';
+
+const { lang = 'pt', especie } = Astro.props;
+const t = T[lang];
+const e = localizar(lang, especie);
+const m = materialProfessores(especie);
+---
+<Base lang={lang} titulo={t.emSalaDeAula(e)} descricao={`${t.paraProfessores}: ${e.nome} (${e.cientifico})`} sobria>
+  <div class="envolve estreito">
+    <div class="bloco">
+      <p><a class="voltar" href={rota(lang, 'especies', e.id)}>← {e.nome}</a></p>
+      {m.demo && <p class="aviso-lingua">{t.exemplo}</p>}
+      <h1>{t.emSalaDeAula(e)}</h1>
+      <p><span class="chip">{m.anos}</span><span class="chip">{m.disciplina}</span><span class="chip">{m.duracao}</span></p>
+      <p class="sem-imprimir"><button class="botao" type="button" data-imprimir hidden>🖨️ {t.imprimir}</button></p>
+      <h2>{t.paraContar}</h2>
+      <p>{m.resumo}</p>
+      {m.perguntas?.length > 0 && (
+        <>
+          <h2>{t.perguntasTurma}</h2>
+          {m.perguntas.map((p, i) => (
+            <details class="pergunta"><summary>{i + 1}. {p.pergunta}</summary><p>{p.resposta}</p></details>
+          ))}
+        </>
+      )}
+      {m.atividade && <><h2>{t.atividade}</h2><p>{m.atividade}</p></>}
+      <h2>{t.fontes}</h2>
+      <p>{t.mesmasFontes}: <a href={`${rota(lang, 'especies', e.id)}#conheca-mais`}>{cap(e.nome)}</a>.</p>
+    </div>
+  </div>
+</Base>

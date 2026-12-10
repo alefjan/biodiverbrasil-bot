@@ -1,0 +1,196 @@
+/* Marca opção 2, Pop tropical (organizacao-e-planejamento/marca/opcao-2-pop-tropical).
+   Regra fixa: texto em tinta sobre cor viva; branco só sobre tinta ou azul-arara.
+   .sobria = versão sóbria (professores, sobre, privacidade e impressão). */
+@font-face{font-family:'Lilita One';font-style:normal;font-weight:400;font-display:swap;src:url(/fontes/lilita-one.woff2) format('woff2')}
+@font-face{font-family:'Nunito';font-style:normal;font-weight:200 1000;font-display:swap;src:url(/fontes/nunito.woff2) format('woff2')}
+@font-face{font-family:'Caveat Brush';font-style:normal;font-weight:400;font-display:swap;src:url(/fontes/caveat-brush.woff2) format('woff2')}
+
+:root{
+  --tinta:#1A1238;--papel:#FFF4E0;--folha:#1DB954;--ipe:#FFD23F;--boto:#FF7EB6;--guara:#FF7A1F;--arara:#2B63F5;--branco:#fff;
+  --display:'Lilita One','Arial Black','PingFang SC','Microsoft YaHei','Noto Sans SC',sans-serif;--texto:'Nunito','Segoe UI',system-ui,'PingFang SC','Microsoft YaHei','Noto Sans SC',sans-serif;--rabisco:'Caveat Brush',cursive;
+  --borda:4px solid var(--tinta);--sombra:5px 5px 0 var(--tinta);--raio:20px;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--papel);color:var(--tinta);font:600 17px/1.55 var(--texto);overflow-x:hidden}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-underline-offset:3px}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:4px solid var(--arara);outline-offset:3px;border-radius:6px}
+.pular{position:absolute;left:-999px;top:8px;background:var(--tinta);color:#fff;padding:8px 14px;border-radius:10px;z-index:10}
+.pular:focus{left:8px}
+.envolve{max-width:1080px;margin:0 auto;padding:0 16px}
+.estreito{max-width:680px}
+
+/* Faixa de demonstração e de tradução */
+.faixa{background:var(--tinta);color:#fff;text-align:center;font:800 14px/1.4 var(--texto);padding:8px 12px}
+.faixa.demo{background:var(--boto);color:var(--tinta);border-bottom:var(--borda)}
+
+/* Topo */
+.topo{background:var(--ipe);border-bottom:var(--borda);position:sticky;top:0;z-index:5}
+.topo .envolve{display:flex;align-items:center;gap:12px;min-height:62px}
+.marca{display:flex;align-items:center;gap:10px;text-decoration:none;margin-right:auto}
+.marca img{width:40px;height:40px}
+.marca span{font:400 19px/1 var(--display);text-transform:uppercase}
+.marca small{display:block;font:800 11px var(--texto);text-transform:none;opacity:.8;margin-top:2px}
+.nav ul{list-style:none;margin:0;padding:0;display:flex;gap:4px;flex-wrap:wrap}
+.nav a{display:block;text-decoration:none;font:800 15px var(--texto);padding:8px 10px;border-radius:12px}
+.nav a:hover,.nav a[aria-current=page]{background:var(--tinta);color:#fff}
+.idioma{font:900 13px var(--texto);text-decoration:none;border:3px solid var(--tinta);border-radius:10px;padding:4px 8px;background:#fff}
+.menu-celular{display:none}
+@media (max-width:760px){
+  .nav{display:none}
+  .menu-celular{display:block;position:relative}
+  .menu-celular summary{list-style:none;cursor:pointer;font:900 14px var(--texto);border:3px solid var(--tinta);border-radius:12px;padding:6px 10px;background:#fff}
+  .menu-celular summary::-webkit-details-marker{display:none}
+  .menu-celular ul{position:absolute;right:0;top:calc(100% + 8px);background:#fff;border:var(--borda);border-radius:16px;box-shadow:var(--sombra);list-style:none;margin:0;padding:8px;min-width:200px}
+  .menu-celular a{display:block;padding:10px 12px;text-decoration:none;font-weight:800;border-radius:10px}
+  .menu-celular a:hover{background:var(--ipe)}
+  .marca span{font-size:16px}
+}
+
+/* Títulos e blocos */
+h1,h2,h3{font-family:var(--display);font-weight:400;line-height:1.1;margin:0 0 10px}
+h1{font-size:clamp(30px,7vw,46px)}
+h2{font-size:clamp(23px,5vw,30px)}
+h3{font-size:21px}
+.bloco{margin:34px 0}
+.legenda{font-size:13px;opacity:.8;font-weight:700}
+.botao{display:inline-flex;align-items:center;justify-content:center;gap:8px;text-align:center;font:900 16px var(--texto);padding:12px 18px;border-radius:16px;border:var(--borda);box-shadow:var(--sombra);text-decoration:none;color:var(--tinta);background:#fff;cursor:pointer;transition:transform .12s,box-shadow .12s}
+.botao:hover{transform:translate(-2px,-2px);box-shadow:7px 7px 0 var(--tinta)}
+.botao.cheio{display:flex;width:100%}
+.b-ipe{background:var(--ipe)}.b-folha{background:var(--folha)}.b-boto{background:var(--boto)}.b-guara{background:var(--guara)}
+.b-arara{background:var(--arara);color:#fff}.b-tinta{background:var(--tinta);color:#fff}
+.chip{display:inline-block;padding:4px 11px;border-radius:999px;border:3px solid var(--tinta);font:800 14px var(--texto);margin:3px 4px 3px 0;background:#fff;text-decoration:none;cursor:pointer}
+.chip[aria-pressed=true],.chip.on{background:var(--tinta);color:#fff}
+.selo{display:inline-block;font:900 14px var(--texto);padding:3px 10px;border-radius:8px;border:3px solid var(--tinta)}
+.selo.folha{background:var(--folha)}.selo.ipe{background:var(--ipe)}.selo.guara{background:var(--guara)}.selo.boto{background:var(--boto)}.selo.branco{background:#fff}
+
+/* Início: link da bio */
+.capa{background:var(--ipe);border-bottom:var(--borda);padding:28px 0 36px}
+.capa .envolve{max-width:560px;text-align:center}
+.capa .logo{width:min(280px,74%);margin:0 auto}
+.capa h1{text-transform:uppercase;-webkit-text-stroke:.14em #fff;paint-order:stroke fill;margin:14px 0 4px;overflow-wrap:break-word;hyphens:auto}
+.lema{font:400 26px var(--rabisco);margin:4px 0;transform:rotate(-2deg)}
+.sub{margin:0 0 20px;font-weight:800}
+.links{display:grid;gap:13px;list-style:none;margin:0;padding:0;text-align:left}
+.links a{display:flex;align-items:center;gap:14px;text-decoration:none;font:400 20px var(--display);text-transform:uppercase;background:#fff;border:5px solid var(--tinta);border-radius:22px;padding:11px 16px;box-shadow:6px 6px 0 var(--tinta);transition:transform .12s,box-shadow .12s}
+.links a:hover{transform:translate(-2px,-2px) rotate(-1deg);box-shadow:9px 9px 0 var(--tinta)}
+.links small{display:block;font:800 15px var(--texto);text-transform:none;overflow-wrap:anywhere}
+.links a>span:last-child{min-width:0}
+.ic{flex:none;width:44px;height:44px;border-radius:50%;border:4px solid var(--tinta);display:grid;place-items:center;font-size:20px}
+.ic.arara{background:var(--arara);color:#fff}.ic.folha{background:var(--folha)}.ic.boto{background:var(--boto)}.ic.guara{background:var(--guara)}.ic.ipe{background:var(--ipe)}
+.breve{margin:30px auto 0;max-width:560px;background:var(--papel);border:5px solid var(--tinta);border-radius:26px;box-shadow:8px 8px 0 var(--tinta);padding:16px 18px;transform:rotate(-1deg)}
+.breve h2{font-size:22px;text-transform:uppercase;margin:0 0 6px}
+.breve p{margin:0}
+
+/* Cartões */
+.grade{display:grid;gap:16px;grid-template-columns:repeat(auto-fill,minmax(160px,1fr))}
+.grade.larga{grid-template-columns:repeat(auto-fill,minmax(230px,1fr))}
+.cartao{background:#fff;border:var(--borda);border-radius:var(--raio);overflow:hidden;box-shadow:var(--sombra);text-decoration:none;display:flex;flex-direction:column;transition:transform .12s,box-shadow .12s}
+a.cartao:hover{transform:translate(-2px,-2px) rotate(-.5deg);box-shadow:8px 8px 0 var(--tinta)}
+.cartao img{aspect-ratio:4/3;object-fit:cover;width:100%;border-bottom:var(--borda)}
+.cartao .txt{padding:10px 12px 12px;font-size:15px;line-height:1.4}
+.cartao b{display:block;font:400 19px/1.1 var(--display);margin-bottom:3px}
+.cartao i{display:block;font-size:13.5px;font-weight:700}
+.cartao .redes{display:block;font-size:13px;font-weight:800;opacity:.85;margin-top:4px}
+.destaque{display:grid;gap:0;grid-template-columns:1fr}
+.destaque img{aspect-ratio:16/10}
+.destaque .txt{font-size:17px}
+.destaque b{font-size:26px}
+@media (min-width:760px){.destaque{grid-template-columns:1.2fr 1fr}.destaque img{height:100%;aspect-ratio:auto;border-bottom:0;border-right:var(--borda)}.destaque .txt{padding:20px;align-self:center}}
+.mais{font-weight:900;text-decoration:underline}
+
+/* Página da espécie */
+.especie-topo{display:grid;gap:22px;margin-top:22px}
+@media (min-width:900px){.especie-topo{grid-template-columns:1.1fr 1fr;align-items:start}}
+.moldura{background:#fff;border:6px solid #fff;outline:var(--borda);box-shadow:8px 8px 0 var(--tinta);border-radius:6px;transform:rotate(-1deg);margin:6px}
+.moldura img{border-radius:2px}
+.credito{font-size:13px;font-weight:700;margin:12px 4px 0;opacity:.85}
+.especie-topo h1{margin:0}
+.cientifico{font-style:italic;font-size:18px;font-weight:700;margin:2px 0 10px}
+.curiosidade{font-size:20px;font-weight:900;line-height:1.45;margin:14px 0;background:#fff;border:var(--borda);border-radius:var(--raio);padding:14px 16px;box-shadow:var(--sombra);position:relative}
+.curiosidade::before{content:'💡';position:absolute;top:-16px;left:12px;font-size:24px}
+.ficha{display:grid;grid-template-columns:auto 1fr;gap:6px 14px;background:#fff;border:3px solid var(--tinta);border-radius:16px;padding:12px 14px;margin:14px 0;font-size:15.5px}
+.ficha dt{font-weight:900}.ficha dd{margin:0}
+.partilha{display:flex;gap:10px;flex-wrap:wrap;margin:16px 0}
+.partilha .botao{padding:10px 14px;font-size:15px}
+[hidden]{display:none!important}
+.onde{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.onde li{display:flex;gap:10px;align-items:center;background:#fff;border:3px solid var(--tinta);border-radius:14px;padding:8px 12px;font-weight:800;font-size:15px}
+.onde .ic{width:32px;height:32px;font-size:15px;border-width:3px}
+.onde a{margin-left:auto;font-weight:900}
+details.conheca{margin:26px 0}
+details.conheca>summary{list-style:none}
+details.conheca>summary::-webkit-details-marker{display:none}
+details.conheca>summary .botao{width:100%;font-size:18px}
+details.conheca>summary .aberto{display:none}
+details.conheca[open]>summary .fechado{display:none}
+details.conheca[open]>summary .aberto{display:inline}
+.texto-corrido{background:#fff;border:var(--borda);border-radius:var(--raio);padding:6px 20px 14px;margin-top:16px}
+.fato{border-left:6px solid var(--guara);padding:2px 0 2px 14px;margin:18px 0}
+.fato:nth-child(3n+2){border-color:var(--boto)}.fato:nth-child(3n){border-color:var(--folha)}
+.fato p{margin:0 0 4px}
+.fato .fonte{font-size:13.5px;font-weight:700;opacity:.85}
+.fontes{font-size:14.5px;padding-left:22px}
+.fontes li{margin:4px 0;overflow-wrap:anywhere}
+.aviso-lingua{font-size:14px;background:var(--papel);border:2px dashed var(--tinta);border-radius:12px;padding:8px 12px;margin:10px 0}
+
+/* Filtros */
+.filtros{margin:10px 0 18px}
+.filtros fieldset{border:0;padding:0;margin:8px 0}
+.filtros legend{font:900 14px var(--texto);margin-bottom:2px}
+.explica{background:#fff;border:3px dashed var(--tinta);border-radius:14px;padding:10px 14px;font-size:15px;margin:22px 0}
+
+/* Rodapé */
+.rodape{background:var(--tinta);color:#fff;margin-top:50px;padding:26px 0 30px;font-size:15px}
+.rodape a{color:#fff}
+.rodape ul{list-style:none;margin:0 0 10px;padding:0;display:flex;flex-wrap:wrap;gap:6px 18px;font-weight:800}
+.rodape p{margin:4px 0;opacity:.9}
+
+/* Versão sóbria: professores, sobre, privacidade */
+.sobria{background:#fff}
+.sobria h1,.sobria h2,.sobria h3{font-family:var(--texto);font-weight:900;letter-spacing:-.01em}
+.sobria .botao{box-shadow:none;border-width:3px}
+.sobria .chip{border-width:2px;font-size:13.5px}
+.sobria main{line-height:1.6}
+.sobria .texto-corrido{border-width:2px}
+.pergunta{background:#fff;border:2px solid var(--tinta);border-radius:12px;padding:10px 14px;margin:10px 0}
+.pergunta summary{font-weight:900;cursor:pointer}
+.pergunta p{margin:8px 0 0}
+.voltar{font-weight:900;text-decoration:none;color:#0E7A37}
+.prosa h2{margin-top:30px}
+.prosa p,.prosa li{max-width:68ch}
+
+@media (prefers-reduced-motion:reduce){*{transition:none!important}.botao:hover,a.cartao:hover,.links a:hover{transform:none}}
+
+/* Impressão: sóbria, sem navegação nem botões, economiza tinta */
+@media print{
+  @page{margin:14mm}
+  body{background:#fff;font:400 11.5pt/1.45 var(--texto)}
+  .topo,.rodape,.faixa,.partilha,.nav,.menu-celular,.pular,.sem-imprimir,details.conheca>summary{display:none!important}
+  .moldura,.cartao,.curiosidade,.ficha,.texto-corrido,.onde li,.pergunta{box-shadow:none!important;transform:none!important;border-width:1px!important;outline-width:1px}
+  h1,h2,h3{font-family:var(--texto);font-weight:900}
+  a{text-decoration:none}
+  .especie-topo{grid-template-columns:1fr 1.4fr}
+  .moldura img{max-height:60mm;object-fit:cover}
+}
+
+/* Espécie ainda sem foto no catálogo: o emoji num fundo da marca */
+.sem-foto{display:grid;place-items:center;aspect-ratio:4/3;font-size:64px;background:var(--ipe);border-bottom:var(--borda)}
+.cartao:nth-child(4n+2) .sem-foto{background:var(--boto)}.cartao:nth-child(4n+3) .sem-foto{background:var(--folha)}.cartao:nth-child(4n) .sem-foto{background:var(--guara)}
+.sem-foto.grande{font-size:120px;border-bottom:0}
+.b-tinta{box-shadow:5px 5px 0 var(--guara)}
+.b-tinta:hover{box-shadow:7px 7px 0 var(--guara)}
+
+/* Seletor de idioma */
+.idiomas{position:relative}
+.idiomas summary{list-style:none;cursor:pointer}
+.idiomas summary::-webkit-details-marker{display:none}
+.idiomas ul{position:absolute;right:0;top:calc(100% + 8px);background:#fff;border:var(--borda);border-radius:16px;box-shadow:var(--sombra);list-style:none;margin:0;padding:8px;min-width:160px;z-index:6}
+.idiomas a{display:block;padding:9px 12px;text-decoration:none;font-weight:800;border-radius:10px}
+.idiomas a:hover{background:var(--ipe)}
+.idiomas a[aria-current]{background:var(--tinta);color:#fff}
+
+/* Chinês: a Lilita One não tem esses caracteres; o título cai na fonte do sistema, em negrito */
+:lang(zh-Hans) h1,:lang(zh-Hans) h2,:lang(zh-Hans) h3,:lang(zh-Hans) .lema{font-weight:900}
+:lang(zh-Hans) .lema{font-family:var(--texto);font-size:22px}

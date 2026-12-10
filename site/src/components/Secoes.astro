@@ -1,0 +1,12 @@
+---
+import { EMAIL } from '../i18n/paginas.mjs';
+const { secoes } = Astro.props;
+---
+{secoes.map((s) => (
+  <>
+    {s.h && <h2 id={s.id}>{s.h}</h2>}
+    {(s.p || []).map((p) => <p>{p}</p>)}
+    {s.li && <ul>{s.li.map((i) => <li>{i}</li>)}</ul>}
+    {s.email && <p><a href={`mailto:${EMAIL}`} set:html={`<!--email_off-->${EMAIL}<!--/email_off-->`} /></p>}
+  </>
+))}

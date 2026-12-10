@@ -1,0 +1,16 @@
+---
+import Base from '../layouts/Base.astro';
+import { T, rota } from '../i18n/textos.mjs';
+const t = T.pt;
+const en = T.en;
+---
+<Base lang="pt" titulo={t.p404Titulo}>
+  <div class="envolve estreito">
+    <div class="bloco">
+      <h1>{t.p404Titulo}</h1>
+      <p>{t.p404Texto}</p>
+      <p><a class="botao b-ipe" href={rota('pt', 'seguir')}>{t.p404Seguir} →</a> <a class="botao" href="/">{t.p404Inicio}</a></p>
+      <p lang="en" class="legenda" style="margin-top:28px">{en.p404Titulo} <a href="/en/">{en.p404Inicio}</a></p>
+    </div>
+  </div>
+</Base>

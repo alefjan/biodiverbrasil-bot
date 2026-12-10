@@ -1,0 +1,92 @@
+---
+// D5: híbrido. 1ª tela = link da bio; rolando, a vitrine (só com espécies já postadas).
+import Base from '../layouts/Base.astro';
+import RedesBio from '../components/RedesBio.astro';
+import CartaoEspecie from '../components/CartaoEspecie.astro';
+import Foto from '../components/Foto.astro';
+import { T, rota, REDES, BIOMAS, bioma, slug, dataCurta } from '../i18n/textos.mjs';
+import { especiesPublicadas, ultimasNasRedes, localizar, materialProfessores } from '../lib/dados.mjs';
+
+const { lang = 'pt' } = Astro.props;
+const ALT_OG = {
+  pt: 'Logo Biodiversidade do Brasil, a frase “O Brasil extraordinário que você ainda não viu” e fotos de micos-leões-dourados e de um boto-cor-de-rosa.',
+  en: 'Biodiversidade do Brasil logo, the phrase “The extraordinary Brazil you have not seen yet” and photos of golden lion tamarins and a pink river dolphin.',
+  es: 'Logo de Biodiversidade do Brasil, la frase en portugués “El Brasil extraordinario que todavía no has visto” y fotos de titís leones dorados y de un delfín rosado.',
+  zh: 'Biodiversidade do Brasil 的标志、葡萄牙语标语“你还没见过的非凡巴西”，以及金狮狨和亚马孙河豚的照片。',
+};
+const t = T[lang];
+const especies = especiesPublicadas().map((e) => localizar(lang, e));
+const porId = new Map(especies.map((e) => [e.id, e]));
+const recente = especies[0];
+const ultimas = ultimasNasRedes(9)
+  .filter((u) => u.especie !== recente?.id)
+  .filter((u, i, a) => a.findIndex((x) => x.especie === u.especie) === i)
+  .slice(0, 4);
+const biomas = BIOMAS.filter((b) => especies.some((e) => e.biomas.includes(b)));
+const temProfessores = especies.some((e) => materialProfessores(e));
+---
+<Base lang={lang} imagemAlt={ALT_OG[lang]}>
+  <section class="capa">
+    <div class="envolve">
+      <img class="logo" src="/img/logo.svg" alt={t.site} width="300" height="150">
+      <h1>{t.frase}</h1>
+      <p class="lema">{t.lema}</p>
+      <p class="sub">{t.sub}</p>
+      <RedesBio lang={lang} />
+    </div>
+  </section>
+
+  <div class="envolve">
+    {!recente && (
+      <section class="breve" aria-labelledby="breve">
+        <h2 id="breve">{t.construindo}</h2>
+        <p>{t.construindoTexto}</p>
+      </section>
+    )}
+
+    {recente && (
+      <section class="bloco" aria-labelledby="agora">
+        <h2 id="agora">{t.saiuAgora}</h2>
+        <a class="cartao destaque" href={rota(lang, 'especies', recente.id)}>
+          {recente.fotos[0]
+            ? <Foto foto={recente.fotos[0]} lang={lang} credito={false} larguras={[480, 800, 1100]} sizes="(min-width: 760px) 560px, 100vw" carregar="eager" />
+            : <span class="sem-foto grande" aria-hidden="true">{recente.emoji}</span>}
+          <span class="txt">
+            <b>{recente.nome} {recente.emoji}</b>
+            <span lang={recente.destaque.traduzido ? undefined : 'pt-BR'}>{recente.destaque.curto}</span>
+            <span class="mais"> {t.conhecaMais} →</span>
+          </span>
+        </a>
+      </section>
+    )}
+
+    {ultimas.length > 0 && (
+      <section class="bloco" aria-labelledby="ultimas">
+        <h2 id="ultimas">{t.ultimas}</h2>
+        <div class="grade">
+          {ultimas.map((u) => {
+            const e = porId.get(u.especie);
+            const redes = u.redes.map((r) => REDES[r.rede]?.nome.split(' ·')[0] || r.rede).join(' · ');
+            return <CartaoEspecie e={e} lang={lang} extra={`${redes} · ${dataCurta(lang, u.data)}`} />;
+          })}
+        </div>
+      </section>
+    )}
+
+    {biomas.length > 0 && (
+      <section class="bloco" aria-labelledby="biomas">
+        <h2 id="biomas">{t.porBioma}</h2>
+        <p>{biomas.map((b) => <a class="chip" href={`${rota(lang, 'especies')}?bioma=${slug(b)}`}>{bioma(lang, b)}</a>)}</p>
+        <p style="margin-top:16px"><a class="botao b-guara" href={rota(lang, 'especies')}>{t.verTodas} →</a></p>
+      </section>
+    )}
+
+    {temProfessores && (
+      <section class="bloco">
+        <a class="cartao" href={rota(lang, 'professores')} style="max-width:560px">
+          <span class="txt" style="padding:16px"><b>🍎 {t.paraProfessores}</b>{t.paraProfessoresTexto} <span class="mais">{t.abrir} →</span></span>
+        </a>
+      </section>
+    )}
+  </div>
+</Base>

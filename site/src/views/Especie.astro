@@ -1,0 +1,115 @@
+---
+// Página da espécie (decisão de 08/12/2026): resumo rápido → "Conheça mais" (expande,
+// texto corrido) → botão para professores. Só fatos que já saíram nas redes (D1).
+// Bloco vazio não aparece. v2/v3 entram no "Conheça mais" quando houver dado revisado.
+import { getImage } from 'astro:assets';
+import Base from '../layouts/Base.astro';
+import Foto from '../components/Foto.astro';
+import { T, rota, rotaProfessoresEspecie, grupo, bioma, status, REDES, LICENCAS, dataCurta, cap } from '../i18n/textos.mjs';
+import { localizar, materialProfessores } from '../lib/dados.mjs';
+
+const { lang = 'pt', especie } = Astro.props;
+const t = T[lang];
+const e = localizar(lang, especie);
+const st = status(lang, e.status_brasil?.sigla);
+const foto = e.fotos[0];
+const destaque = e.destaque;
+const prof = materialProfessores(especie);
+const url = new URL(rota(lang, 'especies', e.id), Astro.site).href;
+
+// Fontes numeradas, sem repetir.
+const fontes = [];
+const numero = (f) => {
+  let i = fontes.findIndex((x) => x.url === f.url);
+  if (i < 0) { fontes.push(f); i = fontes.length - 1; }
+  return i + 1;
+};
+const fatos = e.fatosPublicados.map((f) => ({ ...f, refs: (f.fontes || []).map((x) => ({ ...x, n: numero(x) })) }));
+if (e.status_brasil?.fonte?.url) numero(e.status_brasil.fonte);
+
+const og = foto ? await getImage({ src: foto.url, width: 1200, height: Math.round(1200 * foto.altura / foto.largura), format: 'jpg', quality: 72 }) : null;
+const textoPartilha = `${cap(e.nome)} ${e.emoji}: ${destaque.curto}`;
+const naoTraduzido = lang !== 'pt' && !e.traduzido;
+const jsonld = {
+  '@context': 'https://schema.org', '@type': 'WebPage', name: cap(e.nome), url, inLanguage: t.lang,
+  description: destaque.curto,
+  about: { '@type': 'Taxon', name: e.cientifico, alternateName: e.nome, taxonRank: 'species', sameAs: `https://www.inaturalist.org/taxa/${e.inaturalist_taxon_id}` },
+  ...(og ? { image: new URL(og.src, Astro.site).href } : {}),
+};
+---
+<Base lang={lang} titulo={`${cap(e.nome)} (${e.cientifico})`} descricao={destaque.curto} imagem={og?.src} imagemAlt={foto?.descricao} tipo="article" jsonld={jsonld}>
+  <div class="envolve">
+    <article>
+      <div class="especie-topo">
+        {foto
+          ? <div class="moldura"><Foto foto={foto} lang={lang} carregar="eager" credito={false} larguras={[480, 800, 1100]} /></div>
+          : <div class="moldura"><span class="sem-foto grande" aria-hidden="true">{e.emoji}</span></div>}
+        <div>
+          <h1>{e.nome} {e.emoji}</h1>
+          <p class="cientifico">{e.cientifico}</p>
+          <p>
+            <span class={`selo ${st.cor}`} title={st.explica}>{st.nome} ({st.sigla})</span>
+            <span class="chip">{t.biomasN(e.biomas.length)}</span>
+          </p>
+          {naoTraduzido && <p class="aviso-lingua">{t.naoTraduzido}</p>}
+          <p class="curiosidade" lang={destaque.traduzido === false ? 'pt-BR' : undefined}>{destaque.curto}</p>
+          <dl class="ficha">
+            <dt>{t.grupo}</dt><dd>{grupo(lang, e.grupo)}</dd>
+            <dt>{t.ondeVive}</dt><dd>{e.biomas.map((b) => bioma(lang, b)).join(', ')}</dd>
+            <dt>{t.soNoBrasil}</dt><dd>{e.endemica_brasil ? t.sim : t.nao}</dd>
+          </dl>
+          <div class="partilha" data-partilha data-titulo={cap(e.nome)} data-texto={textoPartilha} data-url={url}>
+            <a class="botao b-folha" target="_blank" rel="noopener" href={`https://wa.me/?text=${encodeURIComponent(`${textoPartilha}\n${url}`)}`}>💬 {t.mandeNoZap}</a>
+            <a class="botao b-arara" target="_blank" rel="noopener" href={`https://t.me/share/url?url=${encodeURIComponent(url)}&text=${encodeURIComponent(textoPartilha)}`}>✈️ {t.telegram}</a>
+            <button class="botao" type="button" data-copiar data-ok={t.copiado} hidden>🔗 {t.copiar}</button>
+            <button class="botao" type="button" data-nativo hidden>↗ {t.compartilhar}</button>
+          </div>
+          {foto && <p class="credito">{t.fotoDe}: <a href={foto.link} target="_blank" rel="noopener">{foto.autor}</a>, {LICENCAS[foto.licenca] || foto.licenca}, {t.via}</p>}
+        </div>
+      </div>
+
+      {e.ondeSaiu.length > 0 && (
+        <section class="bloco" aria-labelledby="onde">
+          <h2 id="onde">{t.ondeSaiu}</h2>
+          <ul class="onde">
+            {e.ondeSaiu.map((o) => {
+              const r = REDES[o.rede] || { nome: o.rede, icone: '•' };
+              return (
+                <li>
+                  <span class={`ic ${r.cor || 'ipe'}`} aria-hidden="true">{r.icone}</span>
+                  <span>{r.nome.split(' ·')[0]} · {dataCurta(lang, o.data)}</span>
+                  {o.url && <a href={o.url} target="_blank" rel="noopener">{t.verPost} ↗</a>}
+                </li>
+              );
+            })}
+          </ul>
+        </section>
+      )}
+
+      <details class="conheca" id="conheca-mais">
+        <summary><span class="botao b-ipe"><span class="fechado">{t.conhecaMaisSobre(e)} ↓</span><span class="aberto">{t.conhecaMais} ↑ ({t.fechar})</span></span></summary>
+        <div class="texto-corrido">
+          {fatos.map((f) => (
+            <div class="fato" lang={f.traduzido === false ? 'pt-BR' : undefined}>
+              <p>{f.longo}</p>
+              {f.refs.length > 0 && <p class="fonte">{f.refs.length > 1 ? t.fontes : t.fonte}: {f.refs.map((r, i) => <>{i > 0 && ', '}<a href={r.url} target="_blank" rel="noopener">{r.titulo}</a> [{r.n}]</>)}</p>}
+            </div>
+          ))}
+          {e.outros_nomes?.length > 0 && <p><b>{t.outrosNomes}:</b> {e.outros_nomes.join(', ')}</p>}
+          <p><b>{t.conservacao}:</b> {st.nome} ({st.sigla}). {st.explica}
+            {e.status_brasil?.fonte?.url && <> {t.conservacaoFonte}: <a href={e.status_brasil.fonte.url} target="_blank" rel="noopener">{e.status_brasil.fonte.titulo}</a>.</>}
+          </p>
+          {fontes.length > 0 && (
+            <>
+              <h2 style="font-size:22px;margin-top:22px">{t.fontes}</h2>
+              <ol class="fontes">{fontes.map((f) => <li><a href={f.url} target="_blank" rel="noopener">{f.titulo}</a></li>)}</ol>
+            </>
+          )}
+          <p class="legenda"><a href={`${rota(lang, 'sobre')}#revisao`}>{t.comoRevisamos} →</a></p>
+        </div>
+      </details>
+
+      {prof && <p><a class="botao b-tinta cheio" href={rotaProfessoresEspecie(lang, e.id)}>🍎 {t.paraProfessores}</a></p>}
+    </article>
+  </div>
+</Base>

@@ -1,0 +1,21 @@
+---
+import Base from '../layouts/Base.astro';
+import RedesBio from '../components/RedesBio.astro';
+import { rota } from '../i18n/textos.mjs';
+import { SEGUIR } from '../i18n/paginas.mjs';
+const { lang = 'pt' } = Astro.props;
+const c = SEGUIR[lang];
+const rss = rota(lang, 'rss');
+---
+<Base lang={lang} titulo={c.titulo} descricao={c.desc}>
+  <div class="envolve estreito">
+    <div class="bloco prosa">
+      <h1>{c.titulo}</h1>
+      <p>{c.intro}</p>
+      <RedesBio lang={lang} />
+      <h2>RSS</h2>
+      <p>{c.rss}</p>
+      <p><a class="botao b-guara" href={rss}>📰 biodiverbrasil.com.br{rss}</a></p>
+    </div>
+  </div>
+</Base>

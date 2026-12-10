@@ -1,0 +1,96 @@
+---
+import '../styles/site.css';
+import { T, rota, trocarIdioma, IDIOMAS, NOME_IDIOMA, HREFLANG } from '../i18n/textos.mjs';
+import { DEMO } from '../lib/dados.mjs';
+
+const {
+  lang = 'pt', titulo, descricao, imagem = '/img/og.png', imagemAlt,
+  sobria = false, tipo = 'website', jsonld = null, traducaoRevisada = false,
+} = Astro.props;
+const t = T[lang];
+const caminho = Astro.url.pathname;
+const url = new URL(caminho, Astro.site).href;
+const tituloCompleto = titulo ? `${titulo} · ${t.site}` : t.site;
+const desc = descricao || t.frase;
+const imgAbs = new URL(imagem, Astro.site).href;
+const alternos = IDIOMAS.map((l) => ({ l, href: new URL(trocarIdioma(caminho, l), Astro.site).href, rel: trocarIdioma(caminho, l) }));
+const nav = [
+  ['especies', t.nav.especies], ['professores', t.nav.professores], ['seguir', t.nav.seguir], ['sobre', t.nav.sobre],
+];
+const atual = (chave) => caminho.startsWith(rota(lang, chave)) && rota(lang, chave) !== rota(lang, 'inicio');
+---
+<!doctype html>
+<html lang={t.lang}>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{tituloCompleto}</title>
+<meta name="description" content={desc}>
+<link rel="canonical" href={url}>
+{alternos.map((a) => <link rel="alternate" hreflang={HREFLANG[a.l]} href={a.href}>)}
+<link rel="alternate" hreflang="x-default" href={alternos[0].href}>
+<link rel="alternate" type="application/rss+xml" title={t.site} href={rota(lang, 'rss')}>
+<meta property="og:type" content={tipo}>
+<meta property="og:locale" content={t.ogLocale}>
+<meta property="og:site_name" content={t.site}>
+<meta property="og:title" content={titulo || t.site}>
+<meta property="og:description" content={desc}>
+<meta property="og:url" content={url}>
+<meta property="og:image" content={imgAbs}>
+{imagemAlt && <meta property="og:image:alt" content={imagemAlt}>}
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#FFD23F">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/img/icone-512.png">
+<link rel="preload" href="/fontes/lilita-one.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fontes/nunito.woff2" as="font" type="font/woff2" crossorigin>
+{jsonld && <script type="application/ld+json" set:html={JSON.stringify(jsonld)} />}
+<script is:inline src="/js/site.js" defer></script>
+</head>
+<body class={sobria ? 'sobria' : ''}>
+<a class="pular" href="#conteudo">{t.pular}</a>
+{DEMO && <div class="faixa demo" role="note">{t.demo}</div>}
+{lang !== 'pt' && !traducaoRevisada && <div class="faixa" role="note">{t.traducaoAuto}</div>}
+<header class="topo">
+  <div class="envolve">
+    <a class="marca" href={rota(lang, 'inicio')}>
+      <img src="/favicon.svg" alt="" width="40" height="40">
+      <span>{t.site}<small>@biodiverbrasil</small></span>
+    </a>
+    <nav class="nav" aria-label={t.menu}>
+      <ul>
+        {nav.map(([chave, nome]) => <li><a href={rota(lang, chave)} aria-current={atual(chave) ? 'page' : undefined}>{nome}</a></li>)}
+      </ul>
+    </nav>
+    <details class="idiomas">
+      <summary class="idioma" aria-label={t.idioma}>🌐 {lang.toUpperCase()}</summary>
+      <ul>
+        {alternos.map((a) => <li><a href={a.rel} hreflang={HREFLANG[a.l]} lang={HREFLANG[a.l]} aria-current={a.l === lang ? 'true' : undefined}>{NOME_IDIOMA[a.l]}</a></li>)}
+      </ul>
+    </details>
+    <details class="menu-celular">
+      <summary>{t.menu}</summary>
+      <ul>
+        {nav.map(([chave, nome]) => <li><a href={rota(lang, chave)}>{nome}</a></li>)}
+      </ul>
+    </details>
+  </div>
+</header>
+<main id="conteudo">
+  <slot />
+</main>
+<footer class="rodape">
+  <div class="envolve">
+    <ul>
+      <li><a href={rota(lang, 'sobre')}>{t.nav.sobre}</a></li>
+      <li><a href={rota(lang, 'seguir')}>{t.nav.seguir}</a></li>
+      <li><a href={rota(lang, 'rss')}>{t.rss}</a></li>
+      <li><a href={rota(lang, 'privacidade')}>{t.privacidade}</a></li>
+    </ul>
+    <p>@biodiverbrasil · biodiverbrasil.com.br</p>
+    <p>{t.rodapeFotos}</p>
+    <p>{t.rodapeCookies}</p>
+  </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,18 @@
+---
+import { Image } from 'astro:assets';
+import { rota, grupo, slug, status } from '../i18n/textos.mjs';
+const { e, lang = 'pt', extra = null } = Astro.props;
+const foto = e.fotos?.[0];
+const st = status(lang, e.status_brasil?.sigla);
+---
+<a class="cartao" href={rota(lang, 'especies', e.id)}
+   data-biomas={e.biomas.map(slug).join(' ')} data-grupo={e.grupo} data-ameacada={st.ameacada ? '1' : '0'}>
+  {foto
+    ? <Image src={foto.url} width={foto.largura} height={foto.altura} widths={[320, 640]} sizes="(min-width: 760px) 240px, 50vw" format="webp" quality={72} alt="" loading="lazy" decoding="async" />
+    : <span class="sem-foto" aria-hidden="true">{e.emoji}</span>}
+  <span class="txt">
+    <b>{e.nome} {e.emoji}</b>
+    <i>{e.cientifico}</i>
+    {extra && <span class="redes">{extra}</span>}
+  </span>
+</a>

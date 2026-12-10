@@ -1,0 +1,17 @@
+---
+// Migrada do docs/privacidade.html do bot (07/12/2026), com a parte do site. Textos em src/i18n/paginas.mjs.
+import Base from '../layouts/Base.astro';
+import Secoes from '../components/Secoes.astro';
+import { PRIVACIDADE } from '../i18n/paginas.mjs';
+const { lang = 'pt' } = Astro.props;
+const c = PRIVACIDADE[lang];
+---
+<Base lang={lang} titulo={c.titulo} descricao={c.desc} sobria>
+  <div class="envolve estreito">
+    <div class="bloco prosa">
+      <h1>{c.titulo}</h1>
+      <p class="legenda">{c.data}</p>
+      <Secoes secoes={c.secoes} />
+    </div>
+  </div>
+</Base>

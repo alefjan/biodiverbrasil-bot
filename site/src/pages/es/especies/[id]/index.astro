@@ -1,0 +1,8 @@
+---
+import V from '../../../../views/Especie.astro';
+import { especiesPublicadas, materialProfessores } from '../../../../lib/dados.mjs';
+export function getStaticPaths() {
+  return especiesPublicadas().map((e) => ({ params: { id: e.id }, props: { especie: e } }));
+}
+---
+<V lang="es" especie={Astro.props.especie} />

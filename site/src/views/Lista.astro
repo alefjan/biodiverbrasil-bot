@@ -1,0 +1,47 @@
+---
+// D7: lista com filtros simples (bioma, grupo, só ameaçadas), feitos no navegador (js/site.js).
+// Sem JavaScript, aparecem todas. Busca no texto (Pagefind) quando passar de ~100 espécies.
+import Base from '../layouts/Base.astro';
+import CartaoEspecie from '../components/CartaoEspecie.astro';
+import { T, rota, BIOMAS, bioma, slug, grupo, GRUPOS } from '../i18n/textos.mjs';
+import { especiesPublicadas, localizar } from '../lib/dados.mjs';
+
+const { lang = 'pt' } = Astro.props;
+const t = T[lang];
+const especies = especiesPublicadas().map((e) => localizar(lang, e))
+  .sort((a, b) => a.nome.localeCompare(b.nome, T[lang].locale));
+const biomas = BIOMAS.filter((b) => especies.some((e) => e.biomas.includes(b)));
+const grupos = Object.keys(GRUPOS).filter((g) => especies.some((e) => e.grupo === g));
+---
+<Base lang={lang} titulo={t.especiesTitulo} descricao={`${t.especiesTitulo}: ${t.sub}`}>
+  <div class="envolve">
+    <div class="bloco">
+      <h1>{t.especiesTitulo} <span style="font:800 17px var(--texto);opacity:.75">· {t.publicadas(especies.length)}</span></h1>
+
+      {especies.length > 0 && (
+        <form class="filtros sem-imprimir" data-filtros hidden aria-label={t.filtroBioma}>
+          <fieldset>
+            <legend>{t.filtroBioma}</legend>
+            <button type="button" class="chip" data-filtro="bioma" data-valor="" aria-pressed="true">{t.todos}</button>
+            {biomas.map((b) => <button type="button" class="chip" data-filtro="bioma" data-valor={slug(b)} aria-pressed="false">{bioma(lang, b)}</button>)}
+          </fieldset>
+          <fieldset>
+            <legend>{t.filtroGrupo}</legend>
+            <button type="button" class="chip" data-filtro="grupo" data-valor="" aria-pressed="true">{t.todos}</button>
+            {grupos.map((g) => <button type="button" class="chip" data-filtro="grupo" data-valor={g} aria-pressed="false">{grupo(lang, g, true)}</button>)}
+          </fieldset>
+          <fieldset>
+            <button type="button" class="chip" data-filtro="ameacada" data-valor="1" aria-pressed="false">🛡️ {t.soAmeacadas}</button>
+          </fieldset>
+        </form>
+      )}
+
+      {especies.length > 0
+        ? <div class="grade" data-lista>{especies.map((e) => <CartaoEspecie e={e} lang={lang} />)}</div>
+        : <p>{t.nenhumaAinda}</p>}
+      <p class="explica" data-vazio hidden>{t.nenhumaNoFiltro}</p>
+
+      <p class="explica">{t.porQuePoucas} <a href={rota(lang, 'seguir')}><b>{t.sigaPrimeiro} →</b></a></p>
+    </div>
+  </div>
+</Base>

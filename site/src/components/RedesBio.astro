@@ -1,0 +1,20 @@
+---
+// Link da bio: as mesmas redes da v0, abrindo em nova aba.
+import { REDES, REDES_BIO } from '../i18n/textos.mjs';
+const { lang = 'pt' } = Astro.props;
+const det = (r) => (typeof r.detalhe === 'string' ? r.detalhe : r.detalhe?.[lang]);
+---
+<ul class="links">
+  {REDES_BIO.map((id) => {
+    const r = REDES[id];
+    const texto = det(r);
+    return (
+      <li><a rel={r.me ? 'me noopener' : 'noopener'} target="_blank" href={r.perfil}>
+        <span class={`ic ${r.cor}`} aria-hidden="true">{r.icone}</span>
+        <span>{r.nome}{r.email
+          ? <small set:html={`<!--email_off-->${texto}<!--/email_off-->`} />
+          : <small>{texto}</small>}</span>
+      </a></li>
+    );
+  })}
+</ul>

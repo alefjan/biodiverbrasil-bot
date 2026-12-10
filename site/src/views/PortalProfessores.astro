@@ -1,0 +1,21 @@
+---
+import Base from '../layouts/Base.astro';
+import CartaoEspecie from '../components/CartaoEspecie.astro';
+import { T, rotaProfessoresEspecie } from '../i18n/textos.mjs';
+import { especiesPublicadas, localizar, materialProfessores } from '../lib/dados.mjs';
+
+const { lang = 'pt' } = Astro.props;
+const t = T[lang];
+const lista = especiesPublicadas().filter((e) => materialProfessores(e)).map((e) => localizar(lang, e));
+---
+<Base lang={lang} titulo={t.professoresTitulo} descricao={t.professoresIntro} sobria>
+  <div class="envolve">
+    <div class="bloco">
+      <h1>🍎 {t.professoresTitulo}</h1>
+      <p style="max-width:68ch">{t.professoresIntro}</p>
+      {lista.length > 0
+        ? <ul class="grade" style="list-style:none;padding:0">{lista.map((e) => <li><a class="cartao" href={rotaProfessoresEspecie(lang, e.id)}><span class="txt"><b>{e.nome} {e.emoji}</b><i>{e.cientifico}</i></span></a></li>)}</ul>
+        : <p class="explica">{t.professoresVazio}</p>}
+    </div>
+  </div>
+</Base>
