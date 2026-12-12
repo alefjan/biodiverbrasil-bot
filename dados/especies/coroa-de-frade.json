@@ -1,0 +1,665 @@
+{
+  "id": "coroa-de-frade",
+  "nome": "coroa-de-frade",
+  "artigo": "a",
+  "cientifico": "Melocactus bahiensis",
+  "grupo": "planta",
+  "emoji": "🌵",
+  "tipo": "surpresa",
+  "outros_nomes": [
+    "coroa-de-frade-baiana"
+  ],
+  "biomas": [
+    "Caatinga"
+  ],
+  "endemica_brasil": true,
+  "status_brasil": {
+    "sigla": "NE",
+    "fonte": {
+      "titulo": "Portaria GM/MMA 1.783/2026",
+      "url": "https://dados.mma.gov.br/dataset/41a79b71-445f-4a6a-8c70-d46af991292a/resource/c724ad59-cf6d-4cf8-a513-997e927260e2/download/portaria_gm_mma_1783_2026_dou.pdf"
+    },
+    "nota": "Não consta da lista nacional da flora ameaçada vigente (Portaria GM/MMA 1.783/2026, que revogou a 148/2022); conferido no texto da portaria em 09/12/2026. A lista traz outras nove espécies de Melocactus e uma subespécie (M. azureus EN, M. conoideus CR, M. deinacanthus CR, M. ferreophilus EN, M. glaucescens EN, M. lanssensianus EN, M. pachyacanthus EN, M. paucispinus VU, M. violaceus VU e M. violaceus subsp. ritteri EN). Sem avaliação nacional LC aberta (a ficha do CNCFlora exige JavaScript e não abriu), por isso NE. Nome aceito, endemismo, bioma (Caatinga), estado (BA) e vegetação sobre afloramentos rochosos pelos dados da Flora e Funga do Brasil (FB1562, arquivo DwC-A do IPT do JBRJ em fontes/jbrj-cache). A Wikipédia e a Embrapa Semiárido (sementes coletadas em Petrolina, PE) indicam ocorrência também em PE e MG, e um estudo etnobotânico a cita na PB: o limite da distribuição merece conferência. A espécie pertence ao 'grupo M. oreas', de taxonomia ainda pouco resolvida (Taylor et al. 2014). Cactaceae: CITES Anexo II (pista da base, não conferida)."
+  },
+  "fotos": [
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/516227249/large.jpg",
+      "autor": "Estela Spinelli",
+      "licenca": "cc0",
+      "link": "https://www.inaturalist.org/observations/287115302",
+      "largura": 1536,
+      "altura": 2048,
+      "descricao": "Uma coroa-de-frade vista de cima, sobre chão de pedra clara e folhas secas. O corpo verde-acinzentado, com gomos e espinhos longos e avermelhados, termina num cefálio vermelho e felpudo, salpicado de pontinhos cor-de-rosa."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/625230912/large.jpg",
+      "autor": "Gabriel Fernandes",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/343258580",
+      "largura": 2048,
+      "altura": 1365,
+      "descricao": "Uma coroa-de-frade inclinada entre galhos e plantinhas verdes. O corpo verde tem fileiras de espinhos claros, e o cefálio alto e avermelhado, com faixas, tem uma pequena flor cor-de-rosa aberta perto do topo."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/299679644/large.jpeg",
+      "autor": "Joey Santore",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/172612410",
+      "largura": 1620,
+      "altura": 1080,
+      "descricao": "Uma touceira de coroa-de-frade com duas cabeças sobre uma laje de pedra avermelhada. Cada cabeça tem um cefálio branco e vermelho, e ao pé da planta há folhas secas e um fruto rosado caído."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/312006130/large.jpg",
+      "autor": "Rosario Douglas",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/179231388",
+      "largura": 2048,
+      "altura": 1371,
+      "descricao": "Uma coroa-de-frade redonda e verde, com gomos fundos e espinhos acinzentados, no meio de capim seco e cascalho. No topo, o cefálio é baixo, esbranquiçado no centro e marrom-avermelhado nas bordas."
+    }
+  ],
+  "fatos": [
+    {
+      "categoria": "curiosidade",
+      "curto": "A 'coroa' do nome é uma estrutura densa e avermelhada que nasce no topo da planta adulta, chamada cefálio.",
+      "longo": "O corpo é uma bola verde-acinzentada cheia de espinhos. Quando a planta fica adulta, surge no alto uma estrutura densa e avermelhada: o cefálio. Ele protege as flores e os frutos em formação, e é ele que dá à planta o nome de coroa-de-frade.",
+      "fontes": [
+        {
+          "titulo": "Cerratinga (ISPN)",
+          "url": "https://www.cerratinga.org.br/especies/coroa-de-frade/"
+        },
+        {
+          "titulo": "Embrapa Agroindústria Tropical",
+          "url": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1098254/1/BPD18021.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Cerratinga (Melocactus spp.): estrutura densa avermelhada no topo dos adultos, o cefálio, que dá o nome; Embrapa BPD 172 (2018): cefálio discoide no ápice que protege flores e frutos | validador 09/12: conferido na fonte"
+      },
+      "id": "coroa-de-frade-01",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/516227249/large.jpg",
+          "alt": "Uma coroa-de-frade vista de cima, sobre chão de pedra clara e folhas secas. O corpo verde-acinzentado, com gomos e espinhos longos e avermelhados, termina num cefálio vermelho e felpudo, salpicado de pontinhos cor-de-rosa.\n\nFoto: Estela Spinelli (CC0), via iNaturalist: https://www.inaturalist.org/observations/287115302"
+        },
+        "bluesky": {
+          "principal": "🌵 Coroa-de-frade\n🔬 Melocactus bahiensis\n🌳 Caatinga\n\n💡 A 'coroa' do nome é uma estrutura densa e avermelhada que nasce no topo da planta adulta, chamada cefálio.",
+          "resposta": "📚 Fonte: Cerratinga (ISPN)\nhttps://www.cerratinga.org.br/especies/coroa-de-frade/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/440343\n📷 Estela Spinelli (CC0)"
+        },
+        "x": "🌵 Coroa-de-frade (Melocactus bahiensis)\n\n💡 A 'coroa' do nome é uma estrutura densa e avermelhada que nasce no topo da planta adulta, chamada cefálio.",
+        "threads": "🌵 Coroa-de-frade\n🔬 Melocactus bahiensis\n🌳 Caatinga\n\n💡 O corpo é uma bola verde-acinzentada cheia de espinhos. Quando a planta fica adulta, surge no alto uma estrutura densa e avermelhada: o cefálio. Ele protege as flores e os frutos em formação, e é ele que dá à planta o nome de coroa-de-frade.",
+        "mastodon": "🌵 Coroa-de-frade\n🔬 Melocactus bahiensis\n🌳 Caatinga\n\n💡 O corpo é uma bola verde-acinzentada cheia de espinhos. Quando a planta fica adulta, surge no alto uma estrutura densa e avermelhada: o cefálio. Ele protege as flores e os frutos em formação, e é ele que dá à planta o nome de coroa-de-frade.\n\n#BiodiversidadeBrasileira #Plantas #Caatinga",
+        "instagram": "🌵 Coroa-de-frade\n🔬 Melocactus bahiensis\n🌳 Caatinga\n\n💡 O corpo é uma bola verde-acinzentada cheia de espinhos. Quando a planta fica adulta, surge no alto uma estrutura densa e avermelhada: o cefálio. Ele protege as flores e os frutos em formação, e é ele que dá à planta o nome de coroa-de-frade.\n\n📚 Fontes:\nCerratinga (ISPN): https://www.cerratinga.org.br/especies/coroa-de-frade/\nEmbrapa Agroindústria Tropical: https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1098254/1/BPD18021.pdf\n📷 Estela Spinelli (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Caatinga"
+      }
+    },
+    {
+      "categoria": "aparencia",
+      "curto": "Quando forma a coroa, o corpo para de crescer: daí em diante, só o cefálio vai aumentando, ano após ano.",
+      "longo": "Nas coroas-de-frade, o aparecimento do cefálio marca a passagem da fase jovem para a reprodutiva. O caule deixa de crescer, mas o cefálio continua se alongando e produzindo flores e frutos.",
+      "fontes": [
+        {
+          "titulo": "Embrapa Agroindústria Tropical",
+          "url": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1098254/1/BPD18021.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Embrapa BPD 172 (2018), Introdução: formação do cefálio é a transição para a fase reprodutiva; o crescimento das plantas de Melocactus cessa com o cefálio, que se alonga e forma flores e frutos (Machado 2009; Wyka 2007). Dado do gênero | validador 09/12: conferido na fonte"
+      },
+      "id": "coroa-de-frade-02",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/625230912/large.jpg",
+          "alt": "Uma coroa-de-frade inclinada entre galhos e plantinhas verdes. O corpo verde tem fileiras de espinhos claros, e o cefálio alto e avermelhado, com faixas, tem uma pequena flor cor-de-rosa aberta perto do topo.\n\nFoto: Gabriel Fernandes (CC BY), via iNaturalist: https://www.inaturalist.org/observations/343258580"
+        },
+        "bluesky": {
+          "principal": "🌵 Coroa-de-frade\n🔬 Melocactus bahiensis\n🌳 Caatinga\n\n💡 Quando forma a coroa, o corpo para de crescer: daí em diante, só o cefálio vai aumentando, ano após ano.",
+          "resposta": "📚 Fonte: Embrapa Agroindústria Tropical\nhttps://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1098254/1/BPD18021.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/440343\n📷 Gabriel Fernandes (CC BY)"
+        },
+        "x": "🌵 Coroa-de-frade (Melocactus bahiensis)\n\n💡 Quando forma a coroa, o corpo para de crescer: daí em diante, só o cefálio vai aumentando, ano após ano.",
+        "threads": "🌵 Coroa-de-frade\n🔬 Melocactus bahiensis\n🌳 Caatinga\n\n💡 Nas coroas-de-frade, o aparecimento do cefálio marca a passagem da fase jovem para a reprodutiva. O caule deixa de crescer, mas o cefálio continua se alongando e produzindo flores e frutos.",
+        "mastodon": "🌵 Coroa-de-frade\n🔬 Melocactus bahiensis\n🌳 Caatinga\n\n💡 Nas coroas-de-frade, o aparecimento do cefálio marca a passagem da fase jovem para a reprodutiva. O caule deixa de crescer, mas o cefálio continua se alongando e produzindo flores e frutos.\n\n#BiodiversidadeBrasileira #Plantas #Caatinga",
+        "instagram": "🌵 Coroa-de-frade\n🔬 Melocactus bahiensis\n🌳 Caatinga\n\n💡 Nas coroas-de-frade, o aparecimento do cefálio marca a passagem da fase jovem para a reprodutiva. O caule deixa de crescer, mas o cefálio continua se alongando e produzindo flores e frutos.\n\n📚 Fontes:\nEmbrapa Agroindústria Tropical: https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1098254/1/BPD18021.pdf\n📷 Gabriel Fernandes (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Caatinga"
+      }
+    },
+    {
+      "categoria": "cultura",
+      "curto": "No sertão da Paraíba, há quem a guarde em casa para afastar mau-olhado.",
+      "longo": "Num estudo com 118 moradores de Cabaceiras (PB), a coroa-de-frade apareceu com usos de magia e religião: a planta inteira é posta em potes dentro de casa contra o mau-olhado. É uma crença popular, não um efeito comprovado.",
+      "fontes": [
+        {
+          "titulo": "J Ethnobiol Ethnomed (Lucena et al., 2013)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/23981911/"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "texto completo (Europe PMC, PMC3846487), Tabela de usos: Melocactus bahiensis, uso mágico-religioso, planta inteira posta em potes em casa, contra mau-olhado; texto cita 'evil eye and envy'. A identificação como M. bahiensis na PB merece conferência, porque a Flora a dá só para a BA | validador: a tabela de Lucena et al. 2013 (texto completo, Europe PMC) diz \"Put into jars at home / Evil eye\"; \"inveja\" não aparece e foi retirada | validador 09/12: conferido na fonte"
+      },
+      "id": "coroa-de-frade-03",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/299679644/large.jpeg",
+          "alt": "Uma touceira de coroa-de-frade com duas cabeças sobre uma laje de pedra avermelhada. Cada cabeça tem um cefálio branco e vermelho, e ao pé da planta há folhas secas e um fruto rosado caído.\n\nFoto: Joey Santore (CC BY), via iNaturalist: https://www.inaturalist.org/observations/172612410"
+        },
+        "bluesky": {
+          "principal": "🌵 Coroa-de-frade\n🔬 Melocactus bahiensis\n🌳 Caatinga\n\n💡 No sertão da Paraíba, há quem a guarde em casa para afastar mau-olhado.",
+          "resposta": "📚 Fonte: J Ethnobiol Ethnomed (Lucena et al., 2013)\nhttps://pubmed.ncbi.nlm.nih.gov/23981911/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/440343\n📷 Joey Santore (CC BY)"
+        },
+        "x": "🌵 Coroa-de-frade (Melocactus bahiensis)\n\n💡 No sertão da Paraíba, há quem a guarde em casa para afastar mau-olhado.",
+        "threads": "🌵 Coroa-de-frade\n🔬 Melocactus bahiensis\n🌳 Caatinga\n\n💡 Num estudo com 118 moradores de Cabaceiras (PB), a coroa-de-frade apareceu com usos de magia e religião: a planta inteira é posta em potes dentro de casa contra o mau-olhado. É uma crença popular, não um efeito comprovado.",
+        "mastodon": "🌵 Coroa-de-frade\n🔬 Melocactus bahiensis\n🌳 Caatinga\n\n💡 Num estudo com 118 moradores de Cabaceiras (PB), a coroa-de-frade apareceu com usos de magia e religião: a planta inteira é posta em potes dentro de casa contra o mau-olhado. É uma crença popular, não um efeito comprovado.\n\n#BiodiversidadeBrasileira #Plantas #Caatinga",
+        "instagram": "🌵 Coroa-de-frade\n🔬 Melocactus bahiensis\n🌳 Caatinga\n\n💡 Num estudo com 118 moradores de Cabaceiras (PB), a coroa-de-frade apareceu com usos de magia e religião: a planta inteira é posta em potes dentro de casa contra o mau-olhado. É uma crença popular, não um efeito comprovado.\n\n📚 Fontes:\nJ Ethnobiol Ethnomed (Lucena et al., 2013): https://pubmed.ncbi.nlm.nih.gov/23981911/\n📷 Joey Santore (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Caatinga"
+      }
+    },
+    {
+      "categoria": "ciencia",
+      "curto": "O fruto rosado tem um pigmento que recebeu o nome de melocactina em 2020.",
+      "longo": "Químicos poloneses analisaram frutos de quatro coroas-de-frade, entre elas esta. O pigmento principal, da família das betacianinas, foi batizado de melocactina. A espécie é conhecida por ter os frutos frescos consumidos por pessoas.",
+      "fontes": [
+        {
+          "titulo": "J Agric Food Chem (Sutor e Wybraniec, 2020)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/32931695/"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo no PubMed e texto completo (Europe PMC, PMC7584357): melocactina (betanidina 5-O-β-soforosídeo) é o pigmento principal (35,5% em M. bahiensis); 'M. bahiensis is very well-known for its fresh fruits in human diet' | validador 09/12: conferido na fonte"
+      },
+      "id": "coroa-de-frade-04",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/312006130/large.jpg",
+          "alt": "Uma coroa-de-frade redonda e verde, com gomos fundos e espinhos acinzentados, no meio de capim seco e cascalho. No topo, o cefálio é baixo, esbranquiçado no centro e marrom-avermelhado nas bordas.\n\nFoto: Rosario Douglas (CC BY), via iNaturalist: https://www.inaturalist.org/observations/179231388"
+        },
+        "bluesky": {
+          "principal": "🌵 Coroa-de-frade\n🔬 Melocactus bahiensis\n🌳 Caatinga\n\n💡 O fruto rosado tem um pigmento que recebeu o nome de melocactina em 2020.",
+          "resposta": "📚 Fonte: J Agric Food Chem (Sutor e Wybraniec, 2020)\nhttps://pubmed.ncbi.nlm.nih.gov/32931695/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/440343\n📷 Rosario Douglas (CC BY)"
+        },
+        "x": "🌵 Coroa-de-frade (Melocactus bahiensis)\n\n💡 O fruto rosado tem um pigmento que recebeu o nome de melocactina em 2020.",
+        "threads": "🌵 Coroa-de-frade\n🔬 Melocactus bahiensis\n🌳 Caatinga\n\n💡 Químicos poloneses analisaram frutos de quatro coroas-de-frade, entre elas esta. O pigmento principal, da família das betacianinas, foi batizado de melocactina. A espécie é conhecida por ter os frutos frescos consumidos por pessoas.",
+        "mastodon": "🌵 Coroa-de-frade\n🔬 Melocactus bahiensis\n🌳 Caatinga\n\n💡 Químicos poloneses analisaram frutos de quatro coroas-de-frade, entre elas esta. O pigmento principal, da família das betacianinas, foi batizado de melocactina. A espécie é conhecida por ter os frutos frescos consumidos por pessoas.\n\n#BiodiversidadeBrasileira #Plantas #Caatinga",
+        "instagram": "🌵 Coroa-de-frade\n🔬 Melocactus bahiensis\n🌳 Caatinga\n\n💡 Químicos poloneses analisaram frutos de quatro coroas-de-frade, entre elas esta. O pigmento principal, da família das betacianinas, foi batizado de melocactina. A espécie é conhecida por ter os frutos frescos consumidos por pessoas.\n\n📚 Fontes:\nJ Agric Food Chem (Sutor e Wybraniec, 2020): https://pubmed.ncbi.nlm.nih.gov/32931695/\n📷 Rosario Douglas (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Caatinga"
+      }
+    },
+    {
+      "categoria": "reproducao",
+      "curto": "Não faz brotos nem ramos: na natureza, a única forma de surgir uma coroa-de-frade nova é por semente.",
+      "longo": "As coroas-de-frade não se ramificam. Brotos só aparecem quando a planta sofre algum ferimento. Por isso, cada indivíduo arrancado da natureza só é reposto se as sementes conseguirem germinar e crescer.",
+      "fontes": [
+        {
+          "titulo": "Informativo Abrates (Embrapa Semiárido)",
+          "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1109064/1/Influencia-da-temperatura-e-do-tempo-de-armazenamento-na-germinacao.pdf"
+        },
+        {
+          "titulo": "Embrapa Agroindústria Tropical",
+          "url": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1098254/1/BPD18021.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Silva, Amariz e Kiill (2018): M. bahiensis tem propagação exclusivamente por sementes; Embrapa BPD 172: Melocactus não produz ramificações laterais; brotos só após injúria mecânica"
+      },
+      "id": "coroa-de-frade-05",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/516227249/large.jpg",
+          "alt": "Uma coroa-de-frade vista de cima, sobre chão de pedra clara e folhas secas. O corpo verde-acinzentado, com gomos e espinhos longos e avermelhados, termina num cefálio vermelho e felpudo, salpicado de pontinhos cor-de-rosa.\n\nFoto: Estela Spinelli (CC0), via iNaturalist: https://www.inaturalist.org/observations/287115302"
+        },
+        "bluesky": {
+          "principal": "🌵 Coroa-de-frade\n🔬 Melocactus bahiensis\n🌳 Caatinga\n\n💡 Não faz brotos nem ramos: na natureza, a única forma de surgir uma coroa-de-frade nova é por semente.",
+          "resposta": "📚 Fonte: Informativo Abrates (Embrapa Semiárido)\nhttps://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1109064/1/Influencia-da-temperatura-e-do-tempo-de-armazenamento-na-germinacao.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/440343\n📷 Estela Spinelli (CC0)"
+        },
+        "x": "🌵 Coroa-de-frade (Melocactus bahiensis)\n\n💡 Não faz brotos nem ramos: na natureza, a única forma de surgir uma coroa-de-frade nova é por semente.",
+        "threads": "🌵 Coroa-de-frade\n🔬 Melocactus bahiensis\n🌳 Caatinga\n\n💡 As coroas-de-frade não se ramificam. Brotos só aparecem quando a planta sofre algum ferimento. Por isso, cada indivíduo arrancado da natureza só é reposto se as sementes conseguirem germinar e crescer.",
+        "mastodon": "🌵 Coroa-de-frade\n🔬 Melocactus bahiensis\n🌳 Caatinga\n\n💡 As coroas-de-frade não se ramificam. Brotos só aparecem quando a planta sofre algum ferimento. Por isso, cada indivíduo arrancado da natureza só é reposto se as sementes conseguirem germinar e crescer.\n\n#BiodiversidadeBrasileira #Plantas #Caatinga",
+        "instagram": "🌵 Coroa-de-frade\n🔬 Melocactus bahiensis\n🌳 Caatinga\n\n💡 As coroas-de-frade não se ramificam. Brotos só aparecem quando a planta sofre algum ferimento. Por isso, cada indivíduo arrancado da natureza só é reposto se as sementes conseguirem germinar e crescer.\n\n📚 Fontes:\nInformativo Abrates (Embrapa Semiárido): https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1109064/1/Influencia-da-temperatura-e-do-tempo-de-armazenamento-na-germinacao.pdf\nEmbrapa Agroindústria Tropical: https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1098254/1/BPD18021.pdf\n📷 Estela Spinelli (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Caatinga"
+      }
+    },
+    {
+      "categoria": "recorde",
+      "curto": "O Brasil é o maior centro de diversidade das coroas-de-frade, com 23 espécies, 21 delas só daqui.",
+      "longo": "A Bahia, terra desta espécie, é o estado campeão: abriga 18 espécies do gênero Melocactus, 10 delas endêmicas. No mundo, o gênero tem cerca de 38 espécies, da América Central e do Caribe aos Andes e ao Brasil.",
+      "fontes": [
+        {
+          "titulo": "Embrapa Agroindústria Tropical",
+          "url": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1098254/1/BPD18021.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Embrapa BPD 172 (2018): gênero com 38 espécies; Brasil maior centro de diversidade com 23 espécies, 21 endêmicas; Bahia com 18 espécies, 10 endêmicas (Taylor et al. 2015). Outra fonte da Embrapa (Silva et al. 2018) fala em 37 espécies e 11 endêmicas na BA: usei os números do BPD"
+      },
+      "id": "coroa-de-frade-06",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/625230912/large.jpg",
+          "alt": "Uma coroa-de-frade inclinada entre galhos e plantinhas verdes. O corpo verde tem fileiras de espinhos claros, e o cefálio alto e avermelhado, com faixas, tem uma pequena flor cor-de-rosa aberta perto do topo.\n\nFoto: Gabriel Fernandes (CC BY), via iNaturalist: https://www.inaturalist.org/observations/343258580"
+        },
+        "bluesky": {
+          "principal": "🌵 Coroa-de-frade\n🔬 Melocactus bahiensis\n🌳 Caatinga\n\n💡 O Brasil é o maior centro de diversidade das coroas-de-frade, com 23 espécies, 21 delas só daqui.",
+          "resposta": "📚 Fonte: Embrapa Agroindústria Tropical\nhttps://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1098254/1/BPD18021.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/440343\n📷 Gabriel Fernandes (CC BY)"
+        },
+        "x": "🌵 Coroa-de-frade (Melocactus bahiensis)\n\n💡 O Brasil é o maior centro de diversidade das coroas-de-frade, com 23 espécies, 21 delas só daqui.",
+        "threads": "🌵 Coroa-de-frade\n🔬 Melocactus bahiensis\n🌳 Caatinga\n\n💡 A Bahia, terra desta espécie, é o estado campeão: abriga 18 espécies do gênero Melocactus, 10 delas endêmicas. No mundo, o gênero tem cerca de 38 espécies, da América Central e do Caribe aos Andes e ao Brasil.",
+        "mastodon": "🌵 Coroa-de-frade\n🔬 Melocactus bahiensis\n🌳 Caatinga\n\n💡 A Bahia, terra desta espécie, é o estado campeão: abriga 18 espécies do gênero Melocactus, 10 delas endêmicas. No mundo, o gênero tem cerca de 38 espécies, da América Central e do Caribe aos Andes e ao Brasil.\n\n#BiodiversidadeBrasileira #Plantas #Caatinga",
+        "instagram": "🌵 Coroa-de-frade\n🔬 Melocactus bahiensis\n🌳 Caatinga\n\n💡 A Bahia, terra desta espécie, é o estado campeão: abriga 18 espécies do gênero Melocactus, 10 delas endêmicas. No mundo, o gênero tem cerca de 38 espécies, da América Central e do Caribe aos Andes e ao Brasil.\n\n📚 Fontes:\nEmbrapa Agroindústria Tropical: https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1098254/1/BPD18021.pdf\n📷 Gabriel Fernandes (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Caatinga"
+      }
+    },
+    {
+      "categoria": "cultura",
+      "curto": "Do miolo da planta, que guarda água, faz-se um xarope caseiro contra tosse e catarro.",
+      "longo": "Moradores do Cariri paraibano relataram usar o parênquima aquífero, o tecido que armazena água, em xaropes contra tosse, coqueluche, catarro e verminoses. É um uso tradicional, sem comprovação científica de eficácia.",
+      "fontes": [
+        {
+          "titulo": "J Ethnobiol Ethnomed (Lucena et al., 2013)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/23981911/"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "texto completo (Europe PMC): miolo (parênquima aquífero) em xaropes para ameba, catarro, coqueluche, tosse e verme"
+      },
+      "id": "coroa-de-frade-07",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/299679644/large.jpeg",
+          "alt": "Uma touceira de coroa-de-frade com duas cabeças sobre uma laje de pedra avermelhada. Cada cabeça tem um cefálio branco e vermelho, e ao pé da planta há folhas secas e um fruto rosado caído.\n\nFoto: Joey Santore (CC BY), via iNaturalist: https://www.inaturalist.org/observations/172612410"
+        },
+        "bluesky": {
+          "principal": "🌵 Coroa-de-frade\n🔬 Melocactus bahiensis\n🌳 Caatinga\n\n💡 Do miolo da planta, que guarda água, faz-se um xarope caseiro contra tosse e catarro.",
+          "resposta": "📚 Fonte: J Ethnobiol Ethnomed (Lucena et al., 2013)\nhttps://pubmed.ncbi.nlm.nih.gov/23981911/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/440343\n📷 Joey Santore (CC BY)"
+        },
+        "x": "🌵 Coroa-de-frade (Melocactus bahiensis)\n\n💡 Do miolo da planta, que guarda água, faz-se um xarope caseiro contra tosse e catarro.",
+        "threads": "🌵 Coroa-de-frade\n🔬 Melocactus bahiensis\n🌳 Caatinga\n\n💡 Moradores do Cariri paraibano relataram usar o parênquima aquífero, o tecido que armazena água, em xaropes contra tosse, coqueluche, catarro e verminoses. É um uso tradicional, sem comprovação científica de eficácia.",
+        "mastodon": "🌵 Coroa-de-frade\n🔬 Melocactus bahiensis\n🌳 Caatinga\n\n💡 Moradores do Cariri paraibano relataram usar o parênquima aquífero, o tecido que armazena água, em xaropes contra tosse, coqueluche, catarro e verminoses. É um uso tradicional, sem comprovação científica de eficácia.\n\n#BiodiversidadeBrasileira #Plantas #Caatinga",
+        "instagram": "🌵 Coroa-de-frade\n🔬 Melocactus bahiensis\n🌳 Caatinga\n\n💡 Moradores do Cariri paraibano relataram usar o parênquima aquífero, o tecido que armazena água, em xaropes contra tosse, coqueluche, catarro e verminoses. É um uso tradicional, sem comprovação científica de eficácia.\n\n📚 Fontes:\nJ Ethnobiol Ethnomed (Lucena et al., 2013): https://pubmed.ncbi.nlm.nih.gov/23981911/\n📷 Joey Santore (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Caatinga"
+      }
+    },
+    {
+      "categoria": "habitat",
+      "curto": "Só existe no Brasil: cresce entre pedras e lajedos da Caatinga baiana.",
+      "longo": "A Flora e Funga do Brasil registra a espécie como endêmica do país, nativa da Bahia e da Caatinga, crescendo sobre rochas ou no chão, na vegetação de afloramentos rochosos. É uma planta baixa e suculenta, que estoca água no corpo.",
+      "fontes": [
+        {
+          "titulo": "Flora e Funga do Brasil",
+          "url": "https://floradobrasil.jbrj.gov.br/FB1562"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "dados da Flora e Funga do Brasil (FB1562) no arquivo DwC-A do IPT (fontes/jbrj-cache): endêmica, BA, Caatinga, rupícola e terrícola, vegetação sobre afloramentos rochosos, erva/subarbusto suculenta. A ficha web tem bloqueio anti-robô e não abriu"
+      },
+      "id": "coroa-de-frade-08",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/312006130/large.jpg",
+          "alt": "Uma coroa-de-frade redonda e verde, com gomos fundos e espinhos acinzentados, no meio de capim seco e cascalho. No topo, o cefálio é baixo, esbranquiçado no centro e marrom-avermelhado nas bordas.\n\nFoto: Rosario Douglas (CC BY), via iNaturalist: https://www.inaturalist.org/observations/179231388"
+        },
+        "bluesky": {
+          "principal": "🌵 Coroa-de-frade\n🔬 Melocactus bahiensis\n🌳 Caatinga\n\n💡 Só existe no Brasil: cresce entre pedras e lajedos da Caatinga baiana.",
+          "resposta": "📚 Fonte: Flora e Funga do Brasil\nhttps://floradobrasil.jbrj.gov.br/FB1562\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/440343\n📷 Rosario Douglas (CC BY)"
+        },
+        "x": "🌵 Coroa-de-frade (Melocactus bahiensis)\n\n💡 Só existe no Brasil: cresce entre pedras e lajedos da Caatinga baiana.",
+        "threads": "🌵 Coroa-de-frade\n🔬 Melocactus bahiensis\n🌳 Caatinga\n\n💡 A Flora e Funga do Brasil registra a espécie como endêmica do país, nativa da Bahia e da Caatinga, crescendo sobre rochas ou no chão, na vegetação de afloramentos rochosos. É uma planta baixa e suculenta, que estoca água no corpo.",
+        "mastodon": "🌵 Coroa-de-frade\n🔬 Melocactus bahiensis\n🌳 Caatinga\n\n💡 A Flora e Funga do Brasil registra a espécie como endêmica do país, nativa da Bahia e da Caatinga, crescendo sobre rochas ou no chão, na vegetação de afloramentos rochosos. É uma planta baixa e suculenta, que estoca água no corpo.\n\n#BiodiversidadeBrasileira #Plantas #Caatinga",
+        "instagram": "🌵 Coroa-de-frade\n🔬 Melocactus bahiensis\n🌳 Caatinga\n\n💡 A Flora e Funga do Brasil registra a espécie como endêmica do país, nativa da Bahia e da Caatinga, crescendo sobre rochas ou no chão, na vegetação de afloramentos rochosos. É uma planta baixa e suculenta, que estoca água no corpo.\n\n📚 Fontes:\nFlora e Funga do Brasil: https://floradobrasil.jbrj.gov.br/FB1562\n📷 Rosario Douglas (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Caatinga"
+      }
+    },
+    {
+      "categoria": "conservacao",
+      "curto": "Arrancar a planta inteira para doces, remédios e enfeites ameaça várias coroas-de-frade da Caatinga.",
+      "longo": "Segundo a Embrapa, algumas espécies do gênero correm risco por causa da degradação da Caatinga e da coleta predatória, sobretudo para venda como planta ornamental. Como crescem devagar e só se reproduzem por sementes, as populações demoram a se recuperar.",
+      "fontes": [
+        {
+          "titulo": "Embrapa Agroindústria Tropical",
+          "url": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1098254/1/BPD18021.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Embrapa BPD 172: risco de extinção de algumas Melocactus endêmicas pela degradação da Caatinga e coleta predatória da planta inteira para doces, medicina popular e principalmente comércio ornamental; crescimento lento e propagação só por sementes"
+      },
+      "id": "coroa-de-frade-09",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/516227249/large.jpg",
+          "alt": "Uma coroa-de-frade vista de cima, sobre chão de pedra clara e folhas secas. O corpo verde-acinzentado, com gomos e espinhos longos e avermelhados, termina num cefálio vermelho e felpudo, salpicado de pontinhos cor-de-rosa.\n\nFoto: Estela Spinelli (CC0), via iNaturalist: https://www.inaturalist.org/observations/287115302"
+        },
+        "bluesky": {
+          "principal": "🌵 Coroa-de-frade\n🔬 Melocactus bahiensis\n🌳 Caatinga\n\n💡 Arrancar a planta inteira para doces, remédios e enfeites ameaça várias coroas-de-frade da Caatinga.",
+          "resposta": "📚 Fonte: Embrapa Agroindústria Tropical\nhttps://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1098254/1/BPD18021.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/440343\n📷 Estela Spinelli (CC0)"
+        },
+        "x": "🌵 Coroa-de-frade (Melocactus bahiensis)\n\n💡 Arrancar a planta inteira para doces, remédios e enfeites ameaça várias coroas-de-frade da Caatinga.",
+        "threads": "🌵 Coroa-de-frade\n🔬 Melocactus bahiensis\n🌳 Caatinga\n\n💡 Segundo a Embrapa, algumas espécies do gênero correm risco por causa da degradação da Caatinga e da coleta predatória, sobretudo para venda como planta ornamental. Como crescem devagar e só se reproduzem por sementes, as populações demoram a se recuperar.",
+        "mastodon": "🌵 Coroa-de-frade\n🔬 Melocactus bahiensis\n🌳 Caatinga\n\n💡 Segundo a Embrapa, algumas espécies do gênero correm risco por causa da degradação da Caatinga e da coleta predatória, sobretudo para venda como planta ornamental. Como crescem devagar e só se reproduzem por sementes, as populações demoram a se recuperar.\n\n#BiodiversidadeBrasileira #Plantas #Caatinga",
+        "instagram": "🌵 Coroa-de-frade\n🔬 Melocactus bahiensis\n🌳 Caatinga\n\n💡 Segundo a Embrapa, algumas espécies do gênero correm risco por causa da degradação da Caatinga e da coleta predatória, sobretudo para venda como planta ornamental. Como crescem devagar e só se reproduzem por sementes, as populações demoram a se recuperar.\n\n📚 Fontes:\nEmbrapa Agroindústria Tropical: https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1098254/1/BPD18021.pdf\n📷 Estela Spinelli (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Caatinga"
+      }
+    },
+    {
+      "categoria": "papel-ecologico",
+      "curto": "Nas coroas-de-frade da Chapada Diamantina, lagartos e formigas comem os frutos e espalham as sementes.",
+      "longo": "Num estudo em Morro do Chapéu (BA) com duas espécies parentes, dois lagartos e três formigas levaram os frutos. Os lagartos tiravam mais frutos perto do meio-dia, logo depois que eles brotavam do cefálio pela manhã.",
+      "fontes": [
+        {
+          "titulo": "Acta Bot Bras (Fonseca et al., 2012)",
+          "url": "https://www.scielo.br/j/abb/a/X78zv9bcWtGvyZ9SJSXCzKd/abstract/?lang=en"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo no SciELO: M. glaucescens e M. paucispinus (não M. bahiensis), Morro do Chapéu; 2 espécies de lagarto e 3 de formiga dispersoras; frutos emergem de manhã, lagartos removem mais ao meio-dia. Dado do gênero: não há estudo de dispersão de M. bahiensis"
+      },
+      "id": "coroa-de-frade-10",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/625230912/large.jpg",
+          "alt": "Uma coroa-de-frade inclinada entre galhos e plantinhas verdes. O corpo verde tem fileiras de espinhos claros, e o cefálio alto e avermelhado, com faixas, tem uma pequena flor cor-de-rosa aberta perto do topo.\n\nFoto: Gabriel Fernandes (CC BY), via iNaturalist: https://www.inaturalist.org/observations/343258580"
+        },
+        "bluesky": {
+          "principal": "🌵 Coroa-de-frade\n🔬 Melocactus bahiensis\n🌳 Caatinga\n\n💡 Nas coroas-de-frade da Chapada Diamantina, lagartos e formigas comem os frutos e espalham as sementes.",
+          "resposta": "📚 Fonte: Acta Bot Bras (Fonseca et al., 2012)\nhttps://www.scielo.br/j/abb/a/X78zv9bcWtGvyZ9SJSXCzKd/abstract/?lang=en\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/440343\n📷 Gabriel Fernandes (CC BY)"
+        },
+        "x": "🌵 Coroa-de-frade (Melocactus bahiensis)\n\n💡 Nas coroas-de-frade da Chapada Diamantina, lagartos e formigas comem os frutos e espalham as sementes.",
+        "threads": "🌵 Coroa-de-frade\n🔬 Melocactus bahiensis\n🌳 Caatinga\n\n💡 Num estudo em Morro do Chapéu (BA) com duas espécies parentes, dois lagartos e três formigas levaram os frutos. Os lagartos tiravam mais frutos perto do meio-dia, logo depois que eles brotavam do cefálio pela manhã.",
+        "mastodon": "🌵 Coroa-de-frade\n🔬 Melocactus bahiensis\n🌳 Caatinga\n\n💡 Num estudo em Morro do Chapéu (BA) com duas espécies parentes, dois lagartos e três formigas levaram os frutos. Os lagartos tiravam mais frutos perto do meio-dia, logo depois que eles brotavam do cefálio pela manhã.\n\n#BiodiversidadeBrasileira #Plantas #Caatinga",
+        "instagram": "🌵 Coroa-de-frade\n🔬 Melocactus bahiensis\n🌳 Caatinga\n\n💡 Num estudo em Morro do Chapéu (BA) com duas espécies parentes, dois lagartos e três formigas levaram os frutos. Os lagartos tiravam mais frutos perto do meio-dia, logo depois que eles brotavam do cefálio pela manhã.\n\n📚 Fontes:\nActa Bot Bras (Fonseca et al., 2012): https://www.scielo.br/j/abb/a/X78zv9bcWtGvyZ9SJSXCzKd/abstract/?lang=en\n📷 Gabriel Fernandes (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Caatinga"
+      }
+    },
+    {
+      "categoria": "cultura",
+      "curto": "No sertão, os frutos rosados são comidos frescos, e a planta vira doce, bolo e biscoito.",
+      "longo": "Em Poço Redondo (SE), o doce de coroa-de-frade é feito com água, açúcar, canela e cravo. O fruto, pequeno e rosado, é comido ao natural.",
+      "fontes": [
+        {
+          "titulo": "Cerratinga (ISPN)",
+          "url": "https://www.cerratinga.org.br/especies/coroa-de-frade/"
+        },
+        {
+          "titulo": "J Ethnobiol Ethnomed (Lucena et al., 2013)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/23981911/"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Cerratinga (Melocactus spp.): fruto rosa comestível; planta inteira usada em bolos, doces e biscoitos; doce com água, açúcar, canela e cravo, popular em Poço Redondo (SE); Lucena 2013: fruto in natura de M. bahiensis"
+      },
+      "id": "coroa-de-frade-11",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/299679644/large.jpeg",
+          "alt": "Uma touceira de coroa-de-frade com duas cabeças sobre uma laje de pedra avermelhada. Cada cabeça tem um cefálio branco e vermelho, e ao pé da planta há folhas secas e um fruto rosado caído.\n\nFoto: Joey Santore (CC BY), via iNaturalist: https://www.inaturalist.org/observations/172612410"
+        },
+        "bluesky": {
+          "principal": "🌵 Coroa-de-frade\n🔬 Melocactus bahiensis\n🌳 Caatinga\n\n💡 No sertão, os frutos rosados são comidos frescos, e a planta vira doce, bolo e biscoito.",
+          "resposta": "📚 Fonte: Cerratinga (ISPN)\nhttps://www.cerratinga.org.br/especies/coroa-de-frade/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/440343\n📷 Joey Santore (CC BY)"
+        },
+        "x": "🌵 Coroa-de-frade (Melocactus bahiensis)\n\n💡 No sertão, os frutos rosados são comidos frescos, e a planta vira doce, bolo e biscoito.",
+        "threads": "🌵 Coroa-de-frade\n🔬 Melocactus bahiensis\n🌳 Caatinga\n\n💡 Em Poço Redondo (SE), o doce de coroa-de-frade é feito com água, açúcar, canela e cravo. O fruto, pequeno e rosado, é comido ao natural.",
+        "mastodon": "🌵 Coroa-de-frade\n🔬 Melocactus bahiensis\n🌳 Caatinga\n\n💡 Em Poço Redondo (SE), o doce de coroa-de-frade é feito com água, açúcar, canela e cravo. O fruto, pequeno e rosado, é comido ao natural.\n\n#BiodiversidadeBrasileira #Plantas #Caatinga",
+        "instagram": "🌵 Coroa-de-frade\n🔬 Melocactus bahiensis\n🌳 Caatinga\n\n💡 Em Poço Redondo (SE), o doce de coroa-de-frade é feito com água, açúcar, canela e cravo. O fruto, pequeno e rosado, é comido ao natural.\n\n📚 Fontes:\nCerratinga (ISPN): https://www.cerratinga.org.br/especies/coroa-de-frade/\nJ Ethnobiol Ethnomed (Lucena et al., 2013): https://pubmed.ncbi.nlm.nih.gov/23981911/\n📷 Joey Santore (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Caatinga"
+      }
+    },
+    {
+      "categoria": "ciencia",
+      "curto": "Sementes guardadas por sete anos em câmara fria germinaram melhor do que sementes recém-colhidas.",
+      "longo": "A Embrapa Semiárido testou sementes colhidas em 2010 e em 2017. As antigas, em pote de vidro a cerca de 10 °C, chegaram a 29% de germinação; as novas, a 18%. Mesmo assim, a germinação é baixa, e a temperatura ideal ainda não foi definida.",
+      "fontes": [
+        {
+          "titulo": "Informativo Abrates (Embrapa Semiárido)",
+          "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1109064/1/Influencia-da-temperatura-e-do-tempo-de-armazenamento-na-germinacao.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Silva, Amariz e Kiill, Informativo Abrates 28(1), 2018: sementes de 2010 em vidro, câmara fria a 10 °C ±2 por 7 anos; máxima 29,33% (35 °C) contra 18% das de 2017 (25 °C); conclusão: armazenamento manteve a qualidade, temperatura ideal indefinida"
+      },
+      "id": "coroa-de-frade-12",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/312006130/large.jpg",
+          "alt": "Uma coroa-de-frade redonda e verde, com gomos fundos e espinhos acinzentados, no meio de capim seco e cascalho. No topo, o cefálio é baixo, esbranquiçado no centro e marrom-avermelhado nas bordas.\n\nFoto: Rosario Douglas (CC BY), via iNaturalist: https://www.inaturalist.org/observations/179231388"
+        },
+        "bluesky": {
+          "principal": "🌵 Coroa-de-frade\n🔬 Melocactus bahiensis\n🌳 Caatinga\n\n💡 Sementes guardadas por sete anos em câmara fria germinaram melhor do que sementes recém-colhidas.",
+          "resposta": "📚 Fonte: Informativo Abrates (Embrapa Semiárido)\nhttps://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1109064/1/Influencia-da-temperatura-e-do-tempo-de-armazenamento-na-germinacao.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/440343\n📷 Rosario Douglas (CC BY)"
+        },
+        "x": "🌵 Coroa-de-frade (Melocactus bahiensis)\n\n💡 Sementes guardadas por sete anos em câmara fria germinaram melhor do que sementes recém-colhidas.",
+        "threads": "🌵 Coroa-de-frade\n🔬 Melocactus bahiensis\n🌳 Caatinga\n\n💡 A Embrapa Semiárido testou sementes colhidas em 2010 e em 2017. As antigas, em pote de vidro a cerca de 10 °C, chegaram a 29% de germinação; as novas, a 18%. Mesmo assim, a germinação é baixa, e a temperatura ideal ainda não foi definida.",
+        "mastodon": "🌵 Coroa-de-frade\n🔬 Melocactus bahiensis\n🌳 Caatinga\n\n💡 A Embrapa Semiárido testou sementes colhidas em 2010 e em 2017. As antigas, em pote de vidro a cerca de 10 °C, chegaram a 29% de germinação; as novas, a 18%. Mesmo assim, a germinação é baixa, e a temperatura ideal ainda não foi definida.\n\n#BiodiversidadeBrasileira #Plantas #Caatinga",
+        "instagram": "🌵 Coroa-de-frade\n🔬 Melocactus bahiensis\n🌳 Caatinga\n\n💡 A Embrapa Semiárido testou sementes colhidas em 2010 e em 2017. As antigas, em pote de vidro a cerca de 10 °C, chegaram a 29% de germinação; as novas, a 18%. Mesmo assim, a germinação é baixa, e a temperatura ideal ainda não foi definida.\n\n📚 Fontes:\nInformativo Abrates (Embrapa Semiárido): https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1109064/1/Influencia-da-temperatura-e-do-tempo-de-armazenamento-na-germinacao.pdf\n📷 Rosario Douglas (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Caatinga"
+      }
+    },
+    {
+      "categoria": "curiosidade",
+      "curto": "Na seca, criadores queimam ou cortam a planta para dar ao gado, que aproveita a água guardada nela.",
+      "longo": "No estudo de Cabaceiras (PB), forragem foi o uso mais citado dos cactos, e a coroa-de-frade entra nele: a planta inteira é queimada ou cortada antes de ir para os animais. O Cerratinga cita esse uso como reforço na estiagem.",
+      "fontes": [
+        {
+          "titulo": "J Ethnobiol Ethnomed (Lucena et al., 2013)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/23981911/"
+        },
+        {
+          "titulo": "Cerratinga (ISPN)",
+          "url": "https://www.cerratinga.org.br/especies/coroa-de-frade/"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Lucena 2013: M. bahiensis como forragem, planta inteira queimada ou cortada; forragem foi a categoria mais citada (448 citações, 40%); Cerratinga: suplemento para o gado nas secas por armazenar água e proteína"
+      },
+      "id": "coroa-de-frade-13",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/516227249/large.jpg",
+          "alt": "Uma coroa-de-frade vista de cima, sobre chão de pedra clara e folhas secas. O corpo verde-acinzentado, com gomos e espinhos longos e avermelhados, termina num cefálio vermelho e felpudo, salpicado de pontinhos cor-de-rosa.\n\nFoto: Estela Spinelli (CC0), via iNaturalist: https://www.inaturalist.org/observations/287115302"
+        },
+        "bluesky": {
+          "principal": "🌵 Coroa-de-frade\n🔬 Melocactus bahiensis\n🌳 Caatinga\n\n💡 Na seca, criadores queimam ou cortam a planta para dar ao gado, que aproveita a água guardada nela.",
+          "resposta": "📚 Fonte: J Ethnobiol Ethnomed (Lucena et al., 2013)\nhttps://pubmed.ncbi.nlm.nih.gov/23981911/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/440343\n📷 Estela Spinelli (CC0)"
+        },
+        "x": "🌵 Coroa-de-frade (Melocactus bahiensis)\n\n💡 Na seca, criadores queimam ou cortam a planta para dar ao gado, que aproveita a água guardada nela.",
+        "threads": "🌵 Coroa-de-frade\n🔬 Melocactus bahiensis\n🌳 Caatinga\n\n💡 No estudo de Cabaceiras (PB), forragem foi o uso mais citado dos cactos, e a coroa-de-frade entra nele: a planta inteira é queimada ou cortada antes de ir para os animais. O Cerratinga cita esse uso como reforço na estiagem.",
+        "mastodon": "🌵 Coroa-de-frade\n🔬 Melocactus bahiensis\n🌳 Caatinga\n\n💡 No estudo de Cabaceiras (PB), forragem foi o uso mais citado dos cactos, e a coroa-de-frade entra nele: a planta inteira é queimada ou cortada antes de ir para os animais. O Cerratinga cita esse uso como reforço na estiagem.\n\n#BiodiversidadeBrasileira #Plantas #Caatinga",
+        "instagram": "🌵 Coroa-de-frade\n🔬 Melocactus bahiensis\n🌳 Caatinga\n\n💡 No estudo de Cabaceiras (PB), forragem foi o uso mais citado dos cactos, e a coroa-de-frade entra nele: a planta inteira é queimada ou cortada antes de ir para os animais. O Cerratinga cita esse uso como reforço na estiagem.\n\n📚 Fontes:\nJ Ethnobiol Ethnomed (Lucena et al., 2013): https://pubmed.ncbi.nlm.nih.gov/23981911/\nCerratinga (ISPN): https://www.cerratinga.org.br/especies/coroa-de-frade/\n📷 Estela Spinelli (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Caatinga"
+      }
+    },
+    {
+      "categoria": "conservacao",
+      "curto": "Nove parentes dela estão na lista nacional de plantas ameaçadas, dois deles Criticamente em Perigo.",
+      "longo": "A Portaria MMA 1.783/2026 lista nove espécies de coroa-de-frade (e uma subespécie) como ameaçadas, entre elas M. conoideus e M. deinacanthus, Criticamente em Perigo. A M. bahiensis não está na lista, mas também não tem avaliação nacional publicada.",
+      "fontes": [
+        {
+          "titulo": "Portaria GM/MMA 1.783/2026",
+          "url": "https://dados.mma.gov.br/dataset/41a79b71-445f-4a6a-8c70-d46af991292a/resource/c724ad59-cf6d-4cf8-a513-997e927260e2/download/portaria_gm_mma_1783_2026_dou.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "texto da portaria (pdftotext): Melocactus azureus EN, conoideus CR, deinacanthus CR, ferreophilus EN, glaucescens EN, lanssensianus EN, pachyacanthus EN, paucispinus VU, violaceus VU, violaceus subsp. ritteri EN; M. bahiensis ausente. 'Sem avaliação nacional publicada' = não achei a ficha CNCFlora aberta"
+      },
+      "id": "coroa-de-frade-14",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/625230912/large.jpg",
+          "alt": "Uma coroa-de-frade inclinada entre galhos e plantinhas verdes. O corpo verde tem fileiras de espinhos claros, e o cefálio alto e avermelhado, com faixas, tem uma pequena flor cor-de-rosa aberta perto do topo.\n\nFoto: Gabriel Fernandes (CC BY), via iNaturalist: https://www.inaturalist.org/observations/343258580"
+        },
+        "bluesky": {
+          "principal": "🌵 Coroa-de-frade\n🔬 Melocactus bahiensis\n🌳 Caatinga\n\n💡 Nove parentes dela estão na lista nacional de plantas ameaçadas, dois deles Criticamente em Perigo.",
+          "resposta": "📚 Fonte: Portaria GM/MMA 1.783/2026\nhttps://dados.mma.gov.br/dataset/41a79b71-445f-4a6a-8c70-d46af991292a/resource/c724ad59-cf6d-4cf8-a513-997e927260e2/download/portaria_gm_mma_1783_2026_dou.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/440343\n📷 Gabriel Fernandes (CC BY)"
+        },
+        "x": "🌵 Coroa-de-frade (Melocactus bahiensis)\n\n💡 Nove parentes dela estão na lista nacional de plantas ameaçadas, dois deles Criticamente em Perigo.",
+        "threads": "🌵 Coroa-de-frade\n🔬 Melocactus bahiensis\n🌳 Caatinga\n\n💡 A Portaria MMA 1.783/2026 lista nove espécies de coroa-de-frade (e uma subespécie) como ameaçadas, entre elas M. conoideus e M. deinacanthus, Criticamente em Perigo. A M. bahiensis não está na lista, mas também não tem avaliação nacional publicada.",
+        "mastodon": "🌵 Coroa-de-frade\n🔬 Melocactus bahiensis\n🌳 Caatinga\n\n💡 A Portaria MMA 1.783/2026 lista nove espécies de coroa-de-frade (e uma subespécie) como ameaçadas, entre elas M. conoideus e M. deinacanthus, Criticamente em Perigo. A M. bahiensis não está na lista, mas também não tem avaliação nacional publicada.\n\n#BiodiversidadeBrasileira #Plantas #Caatinga",
+        "instagram": "🌵 Coroa-de-frade\n🔬 Melocactus bahiensis\n🌳 Caatinga\n\n💡 A Portaria MMA 1.783/2026 lista nove espécies de coroa-de-frade (e uma subespécie) como ameaçadas, entre elas M. conoideus e M. deinacanthus, Criticamente em Perigo. A M. bahiensis não está na lista, mas também não tem avaliação nacional publicada.\n\n📚 Fontes:\nPortaria GM/MMA 1.783/2026: https://dados.mma.gov.br/dataset/41a79b71-445f-4a6a-8c70-d46af991292a/resource/c724ad59-cf6d-4cf8-a513-997e927260e2/download/portaria_gm_mma_1783_2026_dou.pdf\n📷 Gabriel Fernandes (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Caatinga"
+      }
+    },
+    {
+      "categoria": "aparencia",
+      "curto": "É um cacto pequeno, redondo e meio achatado, de uns 12 cm de altura, com espinhos grossos e finos misturados.",
+      "longo": "O corpo é verde-acinzentado e coberto de espinhos. O tamanho baixo e o corpo suculento são adaptações dos cactos da Caatinga ao sol forte e à falta de chuva.",
+      "fontes": [
+        {
+          "titulo": "Cerratinga (ISPN)",
+          "url": "https://www.cerratinga.org.br/especies/coroa-de-frade/"
+        },
+        {
+          "titulo": "J Ethnobiol Ethnomed (Lucena et al., 2013)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/23981911/"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Cerratinga (Melocactus spp.): ~12 cm, arredondado e levemente achatado, verde-acinzentado, espinhos grossos e finos; Lucena 2013 (introdução): caule suculento que guarda água e porte baixo são adaptações dos cactos da Caatinga"
+      },
+      "id": "coroa-de-frade-15",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/299679644/large.jpeg",
+          "alt": "Uma touceira de coroa-de-frade com duas cabeças sobre uma laje de pedra avermelhada. Cada cabeça tem um cefálio branco e vermelho, e ao pé da planta há folhas secas e um fruto rosado caído.\n\nFoto: Joey Santore (CC BY), via iNaturalist: https://www.inaturalist.org/observations/172612410"
+        },
+        "bluesky": {
+          "principal": "🌵 Coroa-de-frade\n🔬 Melocactus bahiensis\n🌳 Caatinga\n\n💡 É um cacto pequeno, redondo e meio achatado, de uns 12 cm de altura, com espinhos grossos e finos misturados.",
+          "resposta": "📚 Fonte: Cerratinga (ISPN)\nhttps://www.cerratinga.org.br/especies/coroa-de-frade/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/440343\n📷 Joey Santore (CC BY)"
+        },
+        "x": "🌵 Coroa-de-frade (Melocactus bahiensis)\n\n💡 É um cacto pequeno, redondo e meio achatado, de uns 12 cm de altura, com espinhos grossos e finos misturados.",
+        "threads": "🌵 Coroa-de-frade\n🔬 Melocactus bahiensis\n🌳 Caatinga\n\n💡 O corpo é verde-acinzentado e coberto de espinhos. O tamanho baixo e o corpo suculento são adaptações dos cactos da Caatinga ao sol forte e à falta de chuva.",
+        "mastodon": "🌵 Coroa-de-frade\n🔬 Melocactus bahiensis\n🌳 Caatinga\n\n💡 O corpo é verde-acinzentado e coberto de espinhos. O tamanho baixo e o corpo suculento são adaptações dos cactos da Caatinga ao sol forte e à falta de chuva.\n\n#BiodiversidadeBrasileira #Plantas #Caatinga",
+        "instagram": "🌵 Coroa-de-frade\n🔬 Melocactus bahiensis\n🌳 Caatinga\n\n💡 O corpo é verde-acinzentado e coberto de espinhos. O tamanho baixo e o corpo suculento são adaptações dos cactos da Caatinga ao sol forte e à falta de chuva.\n\n📚 Fontes:\nCerratinga (ISPN): https://www.cerratinga.org.br/especies/coroa-de-frade/\nJ Ethnobiol Ethnomed (Lucena et al., 2013): https://pubmed.ncbi.nlm.nih.gov/23981911/\n📷 Joey Santore (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Caatinga"
+      }
+    },
+    {
+      "categoria": "reproducao",
+      "curto": "As flores, rosadas e vermelhas, brotam do cefálio na época mais quente do ano.",
+      "longo": "Elas nascem no cefálio, que ano após ano produz flores e depois frutos carnosos, rosados ou vermelhos e cheios de sementes. O Cerratinga registra abelhas visitando as flores dessas plantas.",
+      "fontes": [
+        {
+          "titulo": "Cerratinga (ISPN)",
+          "url": "https://www.cerratinga.org.br/especies/coroa-de-frade/"
+        },
+        {
+          "titulo": "J Agric Food Chem (Sutor e Wybraniec, 2020)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/32931695/"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Cerratinga (Melocactus spp.): flores rosas e vermelhas na estação mais quente, atraem abelhas; Sutor e Wybraniec (texto completo): cefálios produzem flores e frutos a cada estação; frutos são bagas cônicas carnosas, magenta ou vermelhas, com muitas sementes. Polinizador específico de M. bahiensis não foi estudado: conferir"
+      },
+      "id": "coroa-de-frade-16",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/312006130/large.jpg",
+          "alt": "Uma coroa-de-frade redonda e verde, com gomos fundos e espinhos acinzentados, no meio de capim seco e cascalho. No topo, o cefálio é baixo, esbranquiçado no centro e marrom-avermelhado nas bordas.\n\nFoto: Rosario Douglas (CC BY), via iNaturalist: https://www.inaturalist.org/observations/179231388"
+        },
+        "bluesky": {
+          "principal": "🌵 Coroa-de-frade\n🔬 Melocactus bahiensis\n🌳 Caatinga\n\n💡 As flores, rosadas e vermelhas, brotam do cefálio na época mais quente do ano.",
+          "resposta": "📚 Fonte: Cerratinga (ISPN)\nhttps://www.cerratinga.org.br/especies/coroa-de-frade/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/440343\n📷 Rosario Douglas (CC BY)"
+        },
+        "x": "🌵 Coroa-de-frade (Melocactus bahiensis)\n\n💡 As flores, rosadas e vermelhas, brotam do cefálio na época mais quente do ano.",
+        "threads": "🌵 Coroa-de-frade\n🔬 Melocactus bahiensis\n🌳 Caatinga\n\n💡 Elas nascem no cefálio, que ano após ano produz flores e depois frutos carnosos, rosados ou vermelhos e cheios de sementes. O Cerratinga registra abelhas visitando as flores dessas plantas.",
+        "mastodon": "🌵 Coroa-de-frade\n🔬 Melocactus bahiensis\n🌳 Caatinga\n\n💡 Elas nascem no cefálio, que ano após ano produz flores e depois frutos carnosos, rosados ou vermelhos e cheios de sementes. O Cerratinga registra abelhas visitando as flores dessas plantas.\n\n#BiodiversidadeBrasileira #Plantas #Caatinga",
+        "instagram": "🌵 Coroa-de-frade\n🔬 Melocactus bahiensis\n🌳 Caatinga\n\n💡 Elas nascem no cefálio, que ano após ano produz flores e depois frutos carnosos, rosados ou vermelhos e cheios de sementes. O Cerratinga registra abelhas visitando as flores dessas plantas.\n\n📚 Fontes:\nCerratinga (ISPN): https://www.cerratinga.org.br/especies/coroa-de-frade/\nJ Agric Food Chem (Sutor e Wybraniec, 2020): https://pubmed.ncbi.nlm.nih.gov/32931695/\n📷 Rosario Douglas (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Caatinga"
+      }
+    },
+    {
+      "categoria": "curiosidade",
+      "curto": "Os frutos saem do cefálio sozinhos, empurrados pela pressão das fibras que os envolvem.",
+      "longo": "Em coroas-de-frade da Chapada Diamantina, pesquisadores viram que o crescimento do fruto tensiona a massa de fibras do cefálio, que o expulsa para fora, sobretudo de manhã. Ali ele fica exposto para os animais que espalham as sementes.",
+      "fontes": [
+        {
+          "titulo": "Acta Bot Bras (Fonseca et al., 2012)",
+          "url": "https://www.scielo.br/j/abb/a/X78zv9bcWtGvyZ9SJSXCzKd/abstract/?lang=en"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo no SciELO: a expulsão do fruto se deve à tensão do desenvolvimento do fruto na massa de fibras do cefálio; pico de emergência e extrusão de manhã; sem correlação com a temperatura do cefálio. Estudo com M. glaucescens e M. paucispinus (dado do gênero)"
+      },
+      "id": "coroa-de-frade-17",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/516227249/large.jpg",
+          "alt": "Uma coroa-de-frade vista de cima, sobre chão de pedra clara e folhas secas. O corpo verde-acinzentado, com gomos e espinhos longos e avermelhados, termina num cefálio vermelho e felpudo, salpicado de pontinhos cor-de-rosa.\n\nFoto: Estela Spinelli (CC0), via iNaturalist: https://www.inaturalist.org/observations/287115302"
+        },
+        "bluesky": {
+          "principal": "🌵 Coroa-de-frade\n🔬 Melocactus bahiensis\n🌳 Caatinga\n\n💡 Os frutos saem do cefálio sozinhos, empurrados pela pressão das fibras que os envolvem.",
+          "resposta": "📚 Fonte: Acta Bot Bras (Fonseca et al., 2012)\nhttps://www.scielo.br/j/abb/a/X78zv9bcWtGvyZ9SJSXCzKd/abstract/?lang=en\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/440343\n📷 Estela Spinelli (CC0)"
+        },
+        "x": "🌵 Coroa-de-frade (Melocactus bahiensis)\n\n💡 Os frutos saem do cefálio sozinhos, empurrados pela pressão das fibras que os envolvem.",
+        "threads": "🌵 Coroa-de-frade\n🔬 Melocactus bahiensis\n🌳 Caatinga\n\n💡 Em coroas-de-frade da Chapada Diamantina, pesquisadores viram que o crescimento do fruto tensiona a massa de fibras do cefálio, que o expulsa para fora, sobretudo de manhã. Ali ele fica exposto para os animais que espalham as sementes.",
+        "mastodon": "🌵 Coroa-de-frade\n🔬 Melocactus bahiensis\n🌳 Caatinga\n\n💡 Em coroas-de-frade da Chapada Diamantina, pesquisadores viram que o crescimento do fruto tensiona a massa de fibras do cefálio, que o expulsa para fora, sobretudo de manhã. Ali ele fica exposto para os animais que espalham as sementes.\n\n#BiodiversidadeBrasileira #Plantas #Caatinga",
+        "instagram": "🌵 Coroa-de-frade\n🔬 Melocactus bahiensis\n🌳 Caatinga\n\n💡 Em coroas-de-frade da Chapada Diamantina, pesquisadores viram que o crescimento do fruto tensiona a massa de fibras do cefálio, que o expulsa para fora, sobretudo de manhã. Ali ele fica exposto para os animais que espalham as sementes.\n\n📚 Fontes:\nActa Bot Bras (Fonseca et al., 2012): https://www.scielo.br/j/abb/a/X78zv9bcWtGvyZ9SJSXCzKd/abstract/?lang=en\n📷 Estela Spinelli (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Caatinga"
+      }
+    },
+    {
+      "categoria": "ciencia",
+      "curto": "Faz parte de um grupo de coroas-de-frade tão parecidas entre si que os botânicos ainda discutem onde termina cada espécie.",
+      "longo": "O chamado grupo Melocactus oreas reúne M. bahiensis, M. conoideus, M. ernestii, M. oreas e outras. Segundo especialistas do Jardim Botânico de Kew, é a parte menos resolvida do gênero no Brasil.",
+      "fontes": [
+        {
+          "titulo": "Bradleya (Taylor et al., 2014)",
+          "url": "https://www.ufs.br/uploads/content_attach/path/8329/eronides_artigo.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Taylor, Meiado, Bravo Filho e Zappi, Bradleya 32 (2014): com exceção do complexo M. oreas (M. bahiensis, M. conoideus, M. brederooianus, M. braunii, M. inconcinnus, M. ernestii e M. oreas), o gênero no Brasil é relativamente bem compreendido"
+      },
+      "id": "coroa-de-frade-18",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/625230912/large.jpg",
+          "alt": "Uma coroa-de-frade inclinada entre galhos e plantinhas verdes. O corpo verde tem fileiras de espinhos claros, e o cefálio alto e avermelhado, com faixas, tem uma pequena flor cor-de-rosa aberta perto do topo.\n\nFoto: Gabriel Fernandes (CC BY), via iNaturalist: https://www.inaturalist.org/observations/343258580"
+        },
+        "bluesky": {
+          "principal": "🌵 Coroa-de-frade\n🔬 Melocactus bahiensis\n🌳 Caatinga\n\n💡 Faz parte de um grupo de coroas-de-frade tão parecidas entre si que os botânicos ainda discutem onde termina cada espécie.",
+          "resposta": "📚 Fonte: Bradleya (Taylor et al., 2014)\nhttps://www.ufs.br/uploads/content_attach/path/8329/eronides_artigo.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/440343\n📷 Gabriel Fernandes (CC BY)"
+        },
+        "x": "🌵 Coroa-de-frade (Melocactus bahiensis)\n\n💡 Faz parte de um grupo de coroas-de-frade tão parecidas entre si que os botânicos ainda discutem onde termina cada espécie.",
+        "threads": "🌵 Coroa-de-frade\n🔬 Melocactus bahiensis\n🌳 Caatinga\n\n💡 O chamado grupo Melocactus oreas reúne M. bahiensis, M. conoideus, M. ernestii, M. oreas e outras. Segundo especialistas do Jardim Botânico de Kew, é a parte menos resolvida do gênero no Brasil.",
+        "mastodon": "🌵 Coroa-de-frade\n🔬 Melocactus bahiensis\n🌳 Caatinga\n\n💡 O chamado grupo Melocactus oreas reúne M. bahiensis, M. conoideus, M. ernestii, M. oreas e outras. Segundo especialistas do Jardim Botânico de Kew, é a parte menos resolvida do gênero no Brasil.\n\n#BiodiversidadeBrasileira #Plantas #Caatinga",
+        "instagram": "🌵 Coroa-de-frade\n🔬 Melocactus bahiensis\n🌳 Caatinga\n\n💡 O chamado grupo Melocactus oreas reúne M. bahiensis, M. conoideus, M. ernestii, M. oreas e outras. Segundo especialistas do Jardim Botânico de Kew, é a parte menos resolvida do gênero no Brasil.\n\n📚 Fontes:\nBradleya (Taylor et al., 2014): https://www.ufs.br/uploads/content_attach/path/8329/eronides_artigo.pdf\n📷 Gabriel Fernandes (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Caatinga"
+      }
+    },
+    {
+      "categoria": "como-ajudar",
+      "curto": "Não arranque nem compre coroas-de-frade tiradas da natureza: cada planta leva anos para formar a coroa.",
+      "longo": "Elas crescem devagar, não fazem brotos e só se renovam por sementes. Em viveiro, com adubo e irrigação, uma parente levou cerca de quatro anos para começar o cefálio. Quem quiser uma em casa deve procurar mudas produzidas a partir de sementes.",
+      "fontes": [
+        {
+          "titulo": "Embrapa Agroindústria Tropical",
+          "url": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1098254/1/BPD18021.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Embrapa BPD 172: crescimento lento, sem ramificações, propagação só por sementes; cefálio de M. zehntneri a partir de 4 anos após o plantio no viveiro da Embrapa; coleta predatória como ameaça. A recomendação de comprar mudas de semente é conclusão do agente a partir disso"
+      },
+      "id": "coroa-de-frade-19",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/299679644/large.jpeg",
+          "alt": "Uma touceira de coroa-de-frade com duas cabeças sobre uma laje de pedra avermelhada. Cada cabeça tem um cefálio branco e vermelho, e ao pé da planta há folhas secas e um fruto rosado caído.\n\nFoto: Joey Santore (CC BY), via iNaturalist: https://www.inaturalist.org/observations/172612410"
+        },
+        "bluesky": {
+          "principal": "🌵 Coroa-de-frade\n🔬 Melocactus bahiensis\n🌳 Caatinga\n\n💡 Não arranque nem compre coroas-de-frade tiradas da natureza: cada planta leva anos para formar a coroa.",
+          "resposta": "📚 Fonte: Embrapa Agroindústria Tropical\nhttps://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1098254/1/BPD18021.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/440343\n📷 Joey Santore (CC BY)"
+        },
+        "x": "🌵 Coroa-de-frade (Melocactus bahiensis)\n\n💡 Não arranque nem compre coroas-de-frade tiradas da natureza: cada planta leva anos para formar a coroa.",
+        "threads": "🌵 Coroa-de-frade\n🔬 Melocactus bahiensis\n🌳 Caatinga\n\n💡 Elas crescem devagar, não fazem brotos e só se renovam por sementes. Em viveiro, com adubo e irrigação, uma parente levou cerca de quatro anos para começar o cefálio. Quem quiser uma em casa deve procurar mudas produzidas a partir de sementes.",
+        "mastodon": "🌵 Coroa-de-frade\n🔬 Melocactus bahiensis\n🌳 Caatinga\n\n💡 Elas crescem devagar, não fazem brotos e só se renovam por sementes. Em viveiro, com adubo e irrigação, uma parente levou cerca de quatro anos para começar o cefálio. Quem quiser uma em casa deve procurar mudas produzidas a partir de sementes.\n\n#BiodiversidadeBrasileira #Plantas #Caatinga",
+        "instagram": "🌵 Coroa-de-frade\n🔬 Melocactus bahiensis\n🌳 Caatinga\n\n💡 Elas crescem devagar, não fazem brotos e só se renovam por sementes. Em viveiro, com adubo e irrigação, uma parente levou cerca de quatro anos para começar o cefálio. Quem quiser uma em casa deve procurar mudas produzidas a partir de sementes.\n\n📚 Fontes:\nEmbrapa Agroindústria Tropical: https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1098254/1/BPD18021.pdf\n📷 Joey Santore (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Caatinga"
+      }
+    }
+  ],
+  "atualizado_em": "2026-12-09",
+  "inaturalist_taxon_id": 440343,
+  "ids": {
+    "jbrj": "1562",
+    "inaturalist": 440343,
+    "wikidata": "Q290609"
+  }
+}

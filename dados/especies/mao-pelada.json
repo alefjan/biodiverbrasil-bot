@@ -1,0 +1,784 @@
+{
+  "id": "mao-pelada",
+  "nome": "mão-pelada",
+  "artigo": "o",
+  "cientifico": "Procyon cancrivorus",
+  "grupo": "mamifero",
+  "emoji": "🦝",
+  "tipo": "conhecida",
+  "outros_nomes": [
+    "guaxinim",
+    "guaxinim-sul-americano",
+    "mascarado"
+  ],
+  "biomas": [
+    "Amazônia",
+    "Caatinga",
+    "Cerrado",
+    "Mata Atlântica",
+    "Pampa",
+    "Pantanal"
+  ],
+  "endemica_brasil": false,
+  "status_brasil": {
+    "sigla": "LC",
+    "fonte": {
+      "titulo": "ICMBio – Livro Vermelho (via SiBBr)",
+      "url": "https://specieslist.sibbr.gov.br/speciesListItem/list/drt1572557301581"
+    },
+    "nota": "Pouco Preocupante (LC) na avaliação nacional do ICMBio de 2012, registrada no Livro Vermelho da Fauna Brasileira Ameaçada de Extinção (2018), conferida pela API da lista do SiBBr (drt1572557301581) em 09/12/2026. Não consta da lista nacional de ameaçadas vigente (Portaria MMA 1.704/2026, conferida no PDF). A Lista de Mamíferos do Brasil (SBMz, v2025-1) também traz LC no MMA 2023 e dá os seis biomas terrestres; nome aceito e UFs pelo Catálogo Taxonômico da Fauna do Brasil (cópia local do DwC-A). A ficha da avaliação de 2013 (Cheida et al., Biodiversidade Brasileira) não abriu (403)."
+  },
+  "fotos": [
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/137111242/large.jpeg",
+      "autor": "Mark Bolnik",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/83479821",
+      "largura": 2048,
+      "altura": 1365,
+      "descricao": "Um mão-pelada de perfil fareja o chão entre galhos secos e capim, à noite. A cauda grossa tem anéis escuros, e atrás dele aparece parte de outro animal da mesma espécie."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/140948898/large.jpg",
+      "autor": "João Vitor Oliveira de Souza",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/85648069",
+      "largura": 2048,
+      "altura": 1536,
+      "descricao": "Um mão-pelada parado num gramado à noite, de frente para a câmera, com a boca entreaberta e o corpo abaixado. A pelagem é cinza-escura, com máscara preta nos olhos, focinho escuro e orelhas de borda clara."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/429870162/large.jpeg",
+      "autor": "Carlos Otávio Gussoni",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/241216489",
+      "largura": 2048,
+      "altura": 1536,
+      "descricao": "Um mão-pelada caminha de frente num chão de areia clara com folhas secas, iluminado por lanterna. A máscara escura em volta dos olhos contrasta com as faixas brancas acima deles e no focinho."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/730677440/large.jpg",
+      "autor": "Thomaz de Carvalho Callado",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/398319746",
+      "largura": 2048,
+      "altura": 1365,
+      "descricao": "Um mão-pelada anda sobre a borda de uma caçamba de metal à noite, olhando para a câmera. Dá para ver as patas de dedos longos agarradas à borda e a cauda com anéis claros e escuros."
+    }
+  ],
+  "fatos": [
+    {
+      "id": "mao-pelada-01",
+      "categoria": "alimentacao",
+      "curto": "Num manguezal do Espírito Santo, havia restos de caranguejo em todas as 47 fezes de mão-pelada analisadas.",
+      "longo": "O estudo, no Parque Municipal de Jacarenema (Vila Velha), achou caranguejos da família Ocypodidae em 100% das amostras. Frutos do coqueiro-guriri também foram muito comuns, e pequenos vertebrados apareceram pouco.",
+      "fontes": [
+        {
+          "titulo": "Natureza on line (2010)",
+          "url": "https://naturezaonline.com.br/revista/article/download/386/367/709"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "PDF de Martinelli & Volpi 2010: 47 fezes, Ocypodidae em 100% das amostras (tabela 1); Allagoptera arenaria em 91,5% das fezes pela tabela (o resumo diz 50,75%, por isso o texto não dá número) | validador 09/12: conferido na fonte"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/137111242/large.jpeg",
+          "alt": "Um mão-pelada de perfil fareja o chão entre galhos secos e capim, à noite. A cauda grossa tem anéis escuros, e atrás dele aparece parte de outro animal da mesma espécie.\n\nFoto: Mark Bolnik (CC BY), via iNaturalist: https://www.inaturalist.org/observations/83479821"
+        },
+        "bluesky": {
+          "principal": "🦝 Mão-pelada\n🔬 Procyon cancrivorus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Num manguezal do Espírito Santo, havia restos de caranguejo em todas as 47 fezes de mão-pelada analisadas.",
+          "resposta": "📚 Fonte: Natureza on line (2010)\nhttps://naturezaonline.com.br/revista/article/download/386/367/709\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/41667\n📷 Mark Bolnik (CC BY)"
+        },
+        "x": "🦝 Mão-pelada (Procyon cancrivorus)\n\n💡 Num manguezal do Espírito Santo, havia restos de caranguejo em todas as 47 fezes de mão-pelada analisadas.",
+        "threads": "🦝 Mão-pelada\n🔬 Procyon cancrivorus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O estudo, no Parque Municipal de Jacarenema (Vila Velha), achou caranguejos da família Ocypodidae em 100% das amostras. Frutos do coqueiro-guriri também foram muito comuns, e pequenos vertebrados apareceram pouco.",
+        "mastodon": "🦝 Mão-pelada\n🔬 Procyon cancrivorus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O estudo, no Parque Municipal de Jacarenema (Vila Velha), achou caranguejos da família Ocypodidae em 100% das amostras. Frutos do coqueiro-guriri também foram muito comuns, e pequenos vertebrados apareceram pouco.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🦝 Mão-pelada\n🔬 Procyon cancrivorus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O estudo, no Parque Municipal de Jacarenema (Vila Velha), achou caranguejos da família Ocypodidae em 100% das amostras. Frutos do coqueiro-guriri também foram muito comuns, e pequenos vertebrados apareceram pouco.\n\n📚 Fontes:\nNatureza on line (2010): https://naturezaonline.com.br/revista/article/download/386/367/709\n📷 Mark Bolnik (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "mao-pelada-02",
+      "categoria": "comportamento",
+      "curto": "Costuma pegar e manipular a comida com as mãos antes de levá-la à boca, de um jeito parecido com o dos macacos.",
+      "longo": "O tato é muito desenvolvido na espécie, e as mãos de dedos longos são usadas o tempo todo para explorar e segurar alimentos.",
+      "fontes": [
+        {
+          "titulo": "Instituto Pró-Carnívoros",
+          "url": "https://procarnivoros.org.br/animais/mao-pelada/"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "página da espécie na Pró-Carnívoros: tato desenvolvido, usa as mãos como os macacos, manipula o alimento antes de comer | validador 09/12: conferido na fonte"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/140948898/large.jpg",
+          "alt": "Um mão-pelada parado num gramado à noite, de frente para a câmera, com a boca entreaberta e o corpo abaixado. A pelagem é cinza-escura, com máscara preta nos olhos, focinho escuro e orelhas de borda clara.\n\nFoto: João Vitor Oliveira de Souza (CC BY), via iNaturalist: https://www.inaturalist.org/observations/85648069"
+        },
+        "bluesky": {
+          "principal": "🦝 Mão-pelada\n🔬 Procyon cancrivorus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Costuma pegar e manipular a comida com as mãos antes de levá-la à boca, de um jeito parecido com o dos macacos.",
+          "resposta": "📚 Fonte: Instituto Pró-Carnívoros\nhttps://procarnivoros.org.br/animais/mao-pelada/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/41667\n📷 João Vitor Oliveira de Souza (CC BY)"
+        },
+        "x": "🦝 Mão-pelada (Procyon cancrivorus)\n\n💡 Costuma pegar e manipular a comida com as mãos antes de levá-la à boca, de um jeito parecido com o dos macacos.",
+        "threads": "🦝 Mão-pelada\n🔬 Procyon cancrivorus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O tato é muito desenvolvido na espécie, e as mãos de dedos longos são usadas o tempo todo para explorar e segurar alimentos.",
+        "mastodon": "🦝 Mão-pelada\n🔬 Procyon cancrivorus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O tato é muito desenvolvido na espécie, e as mãos de dedos longos são usadas o tempo todo para explorar e segurar alimentos.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🦝 Mão-pelada\n🔬 Procyon cancrivorus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O tato é muito desenvolvido na espécie, e as mãos de dedos longos são usadas o tempo todo para explorar e segurar alimentos.\n\n📚 Fontes:\nInstituto Pró-Carnívoros: https://procarnivoros.org.br/animais/mao-pelada/\n📷 João Vitor Oliveira de Souza (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "mao-pelada-03",
+      "categoria": "ciencia",
+      "curto": "Num estudo no Pantanal, nenhum mão-pelada caiu em 2.198 armadilhas-dia: todos os 14 foram pegos à mão, à noite.",
+      "longo": "Pesquisadores da UFMG e da Embrapa Pantanal só conseguiram capturar os animais em buscas noturnas, com lanternas e puçás. Essa dificuldade ajuda a explicar por que ele é um dos carnívoros menos estudados.",
+      "fontes": [
+        {
+          "titulo": "Embrapa Pantanal (Cheida et al., 2012)",
+          "url": "https://ainfo.cnptia.embrapa.br/digital/bitstream/item/61675/1/OS-28-2-6-CAR-ECO.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo do 6º Congresso Brasileiro de Mastozoologia (2012): 2.198 armadilhas-dia; 14 indivíduos capturados apenas por método ativo (lanternas e puçás); espécie pouco estudada por ser dificilmente capturada | validador 09/12: conferido na fonte"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/429870162/large.jpeg",
+          "alt": "Um mão-pelada caminha de frente num chão de areia clara com folhas secas, iluminado por lanterna. A máscara escura em volta dos olhos contrasta com as faixas brancas acima deles e no focinho.\n\nFoto: Carlos Otávio Gussoni (CC BY), via iNaturalist: https://www.inaturalist.org/observations/241216489"
+        },
+        "bluesky": {
+          "principal": "🦝 Mão-pelada\n🔬 Procyon cancrivorus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Num estudo no Pantanal, nenhum mão-pelada caiu em 2.198 armadilhas-dia: todos os 14 foram pegos à mão, à noite.",
+          "resposta": "📚 Fonte: Embrapa Pantanal (Cheida et al., 2012)\nhttps://ainfo.cnptia.embrapa.br/digital/bitstream/item/61675/1/OS-28-2-6-CAR-ECO.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/41667\n📷 Carlos Otávio Gussoni (CC BY)"
+        },
+        "x": "🦝 Mão-pelada (Procyon cancrivorus)\n\n💡 Num estudo no Pantanal, nenhum mão-pelada caiu em 2.198 armadilhas-dia: todos os 14 foram pegos à mão, à noite.",
+        "threads": "🦝 Mão-pelada\n🔬 Procyon cancrivorus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Pesquisadores da UFMG e da Embrapa Pantanal só conseguiram capturar os animais em buscas noturnas, com lanternas e puçás. Essa dificuldade ajuda a explicar por que ele é um dos carnívoros menos estudados.",
+        "mastodon": "🦝 Mão-pelada\n🔬 Procyon cancrivorus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Pesquisadores da UFMG e da Embrapa Pantanal só conseguiram capturar os animais em buscas noturnas, com lanternas e puçás. Essa dificuldade ajuda a explicar por que ele é um dos carnívoros menos estudados.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🦝 Mão-pelada\n🔬 Procyon cancrivorus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Pesquisadores da UFMG e da Embrapa Pantanal só conseguiram capturar os animais em buscas noturnas, com lanternas e puçás. Essa dificuldade ajuda a explicar por que ele é um dos carnívoros menos estudados.\n\n📚 Fontes:\nEmbrapa Pantanal (Cheida et al., 2012): https://ainfo.cnptia.embrapa.br/digital/bitstream/item/61675/1/OS-28-2-6-CAR-ECO.pdf\n📷 Carlos Otávio Gussoni (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "mao-pelada-04",
+      "categoria": "habitat",
+      "curto": "No Pantanal, passa o dia escondido em touceiras de bromélias e de capim, na borda das matas e nos campos alagáveis.",
+      "longo": "Dos abrigos registrados por rádio-colar, cerca de 47% ficavam em grupos de bromélias na borda de matas e 38% em touceiras de capim rabo-de-burro em campos que inundam. Alguns ficavam no cerrado.",
+      "fontes": [
+        {
+          "titulo": "Embrapa Pantanal (Cheida et al., 2012)",
+          "url": "https://ainfo.cnptia.embrapa.br/digital/bitstream/item/61675/1/OS-28-2-6-CAR-ECO.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resultados: abrigos em bromélias na borda de fragmentos (47,3%) e touceiras de capim rabo-de-burro em campo sazonalmente inundável (38,4%), além de cerrado"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/730677440/large.jpg",
+          "alt": "Um mão-pelada anda sobre a borda de uma caçamba de metal à noite, olhando para a câmera. Dá para ver as patas de dedos longos agarradas à borda e a cauda com anéis claros e escuros.\n\nFoto: Thomaz de Carvalho Callado (CC BY), via iNaturalist: https://www.inaturalist.org/observations/398319746"
+        },
+        "bluesky": {
+          "principal": "🦝 Mão-pelada\n🔬 Procyon cancrivorus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 No Pantanal, passa o dia escondido em touceiras de bromélias e de capim, na borda das matas e nos campos alagáveis.",
+          "resposta": "📚 Fonte: Embrapa Pantanal (Cheida et al., 2012)\nhttps://ainfo.cnptia.embrapa.br/digital/bitstream/item/61675/1/OS-28-2-6-CAR-ECO.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/41667\n📷 Thomaz de Carvalho Callado (CC BY)"
+        },
+        "x": "🦝 Mão-pelada (Procyon cancrivorus)\n\n💡 No Pantanal, passa o dia escondido em touceiras de bromélias e de capim, na borda das matas e nos campos alagáveis.",
+        "threads": "🦝 Mão-pelada\n🔬 Procyon cancrivorus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Dos abrigos registrados por rádio-colar, cerca de 47% ficavam em grupos de bromélias na borda de matas e 38% em touceiras de capim rabo-de-burro em campos que inundam. Alguns ficavam no cerrado.",
+        "mastodon": "🦝 Mão-pelada\n🔬 Procyon cancrivorus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Dos abrigos registrados por rádio-colar, cerca de 47% ficavam em grupos de bromélias na borda de matas e 38% em touceiras de capim rabo-de-burro em campos que inundam. Alguns ficavam no cerrado.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🦝 Mão-pelada\n🔬 Procyon cancrivorus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Dos abrigos registrados por rádio-colar, cerca de 47% ficavam em grupos de bromélias na borda de matas e 38% em touceiras de capim rabo-de-burro em campos que inundam. Alguns ficavam no cerrado.\n\n📚 Fontes:\nEmbrapa Pantanal (Cheida et al., 2012): https://ainfo.cnptia.embrapa.br/digital/bitstream/item/61675/1/OS-28-2-6-CAR-ECO.pdf\n📷 Thomaz de Carvalho Callado (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "mao-pelada-05",
+      "categoria": "alimentacao",
+      "curto": "Apesar do nome, no Parque de Itapuã (RS) a comida mais importante dele era um coquinho: o fruto do jerivá.",
+      "longo": "Em 203 amostras de fezes coletadas em 2002, os pesquisadores acharam 41 tipos de alimento, 53% deles frutas. O jerivá foi o recurso-chave, e o butiá ganhou importância na sua época de frutos.",
+      "fontes": [
+        {
+          "titulo": "Neotropical Biology and Conservation (UFRGS)",
+          "url": "https://www.revistas.unisinos.br/index.php/neotropical/article/download/4760/1988/15494"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo de Pellanda et al. 2010: 203 amostras fecais em 2002, 41 itens (53% frutas, 47% animais), Syagrus romanzoffiana recurso-chave, Butia capitata recurso sazonal"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/137111242/large.jpeg",
+          "alt": "Um mão-pelada de perfil fareja o chão entre galhos secos e capim, à noite. A cauda grossa tem anéis escuros, e atrás dele aparece parte de outro animal da mesma espécie.\n\nFoto: Mark Bolnik (CC BY), via iNaturalist: https://www.inaturalist.org/observations/83479821"
+        },
+        "bluesky": {
+          "principal": "🦝 Mão-pelada\n🔬 Procyon cancrivorus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Apesar do nome, no Parque de Itapuã (RS) a comida mais importante dele era um coquinho: o fruto do jerivá.",
+          "resposta": "📚 Fonte: Neotropical Biology and Conservation (UFRGS)\nhttps://www.revistas.unisinos.br/index.php/neotropical/article/download/4760/1988/15494\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/41667\n📷 Mark Bolnik (CC BY)"
+        },
+        "x": "🦝 Mão-pelada (Procyon cancrivorus)\n\n💡 Apesar do nome, no Parque de Itapuã (RS) a comida mais importante dele era um coquinho: o fruto do jerivá.",
+        "threads": "🦝 Mão-pelada\n🔬 Procyon cancrivorus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Em 203 amostras de fezes coletadas em 2002, os pesquisadores acharam 41 tipos de alimento, 53% deles frutas. O jerivá foi o recurso-chave, e o butiá ganhou importância na sua época de frutos.",
+        "mastodon": "🦝 Mão-pelada\n🔬 Procyon cancrivorus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Em 203 amostras de fezes coletadas em 2002, os pesquisadores acharam 41 tipos de alimento, 53% deles frutas. O jerivá foi o recurso-chave, e o butiá ganhou importância na sua época de frutos.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🦝 Mão-pelada\n🔬 Procyon cancrivorus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Em 203 amostras de fezes coletadas em 2002, os pesquisadores acharam 41 tipos de alimento, 53% deles frutas. O jerivá foi o recurso-chave, e o butiá ganhou importância na sua época de frutos.\n\n📚 Fontes:\nNeotropical Biology and Conservation (UFRGS): https://www.revistas.unisinos.br/index.php/neotropical/article/download/4760/1988/15494\n📷 Mark Bolnik (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "mao-pelada-06",
+      "categoria": "curiosidade",
+      "curto": "O nome científico cancrivorus quer dizer 'comedor de caranguejo', e em inglês ele é o 'crab-eating raccoon'.",
+      "longo": "O caranguejo está entre os alimentos preferidos da espécie, daí o nome. Mas o cardápio é amplo: frutas, invertebrados e pequenos vertebrados também entram.",
+      "fontes": [
+        {
+          "titulo": "Biotemas (UFG, 2012)",
+          "url": "https://periodicos.ufsc.br/index.php/biotemas/article/download/2175-7925.2012v25n2p139/21818/80168"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "introdução de Barcelos et al. 2012: cancro = caranguejo, vorus = comedor; crab-eating raccoon; dieta de frutas, invertebrados e pequenos vertebrados"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/140948898/large.jpg",
+          "alt": "Um mão-pelada parado num gramado à noite, de frente para a câmera, com a boca entreaberta e o corpo abaixado. A pelagem é cinza-escura, com máscara preta nos olhos, focinho escuro e orelhas de borda clara.\n\nFoto: João Vitor Oliveira de Souza (CC BY), via iNaturalist: https://www.inaturalist.org/observations/85648069"
+        },
+        "bluesky": {
+          "principal": "🦝 Mão-pelada\n🔬 Procyon cancrivorus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O nome científico cancrivorus quer dizer 'comedor de caranguejo', e em inglês ele é o 'crab-eating raccoon'.",
+          "resposta": "📚 Fonte: Biotemas (UFG, 2012)\nhttps://periodicos.ufsc.br/index.php/biotemas/article/download/2175-7925.2012v25n2p139/21818/80168\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/41667\n📷 João Vitor Oliveira de Souza (CC BY)"
+        },
+        "x": "🦝 Mão-pelada (Procyon cancrivorus)\n\n💡 O nome científico cancrivorus quer dizer 'comedor de caranguejo', e em inglês ele é o 'crab-eating raccoon'.",
+        "threads": "🦝 Mão-pelada\n🔬 Procyon cancrivorus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O caranguejo está entre os alimentos preferidos da espécie, daí o nome. Mas o cardápio é amplo: frutas, invertebrados e pequenos vertebrados também entram.",
+        "mastodon": "🦝 Mão-pelada\n🔬 Procyon cancrivorus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O caranguejo está entre os alimentos preferidos da espécie, daí o nome. Mas o cardápio é amplo: frutas, invertebrados e pequenos vertebrados também entram.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🦝 Mão-pelada\n🔬 Procyon cancrivorus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O caranguejo está entre os alimentos preferidos da espécie, daí o nome. Mas o cardápio é amplo: frutas, invertebrados e pequenos vertebrados também entram.\n\n📚 Fontes:\nBiotemas (UFG, 2012): https://periodicos.ufsc.br/index.php/biotemas/article/download/2175-7925.2012v25n2p139/21818/80168\n📷 João Vitor Oliveira de Souza (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "mao-pelada-07",
+      "categoria": "comportamento",
+      "curto": "Tido como solitário, no Pantanal ele surpreendeu: uma dupla de machos com vínculo social dividia quase a mesma área.",
+      "longo": "As áreas de vida variaram de 0,3 a 6,6 km². Dois pares de animais sobrepuseram muito as suas áreas, sobretudo na cheia, e um deles era formado por dois machos com vínculo social.",
+      "fontes": [
+        {
+          "titulo": "Embrapa Pantanal (Cheida et al., 2012)",
+          "url": "https://ainfo.cnptia.embrapa.br/digital/bitstream/item/61675/1/OS-28-2-6-CAR-ECO.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resultados: áreas de vida 0,3–6,6 km² (MPC 100%); dois pares sobrepuseram áreas de vida e núcleo, especialmente na cheia, e um par de machos com vínculo social; a Pró-Carnívoros descreve a espécie como solitária"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/429870162/large.jpeg",
+          "alt": "Um mão-pelada caminha de frente num chão de areia clara com folhas secas, iluminado por lanterna. A máscara escura em volta dos olhos contrasta com as faixas brancas acima deles e no focinho.\n\nFoto: Carlos Otávio Gussoni (CC BY), via iNaturalist: https://www.inaturalist.org/observations/241216489"
+        },
+        "bluesky": {
+          "principal": "🦝 Mão-pelada\n🔬 Procyon cancrivorus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Tido como solitário, no Pantanal ele surpreendeu: uma dupla de machos com vínculo social dividia quase a mesma área.",
+          "resposta": "📚 Fonte: Embrapa Pantanal (Cheida et al., 2012)\nhttps://ainfo.cnptia.embrapa.br/digital/bitstream/item/61675/1/OS-28-2-6-CAR-ECO.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/41667\n📷 Carlos Otávio Gussoni (CC BY)"
+        },
+        "x": "🦝 Mão-pelada (Procyon cancrivorus)\n\n💡 Tido como solitário, no Pantanal ele surpreendeu: uma dupla de machos com vínculo social dividia quase a mesma área.",
+        "threads": "🦝 Mão-pelada\n🔬 Procyon cancrivorus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 As áreas de vida variaram de 0,3 a 6,6 km². Dois pares de animais sobrepuseram muito as suas áreas, sobretudo na cheia, e um deles era formado por dois machos com vínculo social.",
+        "mastodon": "🦝 Mão-pelada\n🔬 Procyon cancrivorus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 As áreas de vida variaram de 0,3 a 6,6 km². Dois pares de animais sobrepuseram muito as suas áreas, sobretudo na cheia, e um deles era formado por dois machos com vínculo social.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🦝 Mão-pelada\n🔬 Procyon cancrivorus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 As áreas de vida variaram de 0,3 a 6,6 km². Dois pares de animais sobrepuseram muito as suas áreas, sobretudo na cheia, e um deles era formado por dois machos com vínculo social.\n\n📚 Fontes:\nEmbrapa Pantanal (Cheida et al., 2012): https://ainfo.cnptia.embrapa.br/digital/bitstream/item/61675/1/OS-28-2-6-CAR-ECO.pdf\n📷 Carlos Otávio Gussoni (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "mao-pelada-08",
+      "categoria": "aparencia",
+      "curto": "Um detalhe para reconhecê-lo: o pelo da nuca cresce inclinado para a frente, na direção da cabeça.",
+      "longo": "Ele também não tem subpelo, por isso parece mais magro que o guaxinim norte-americano. E a máscara preta some logo atrás dos olhos, em vez de chegar perto das orelhas.",
+      "fontes": [
+        {
+          "titulo": "Animal Diversity Web",
+          "url": "https://animaldiversity.org/accounts/Procyon_cancrivorus/"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "ADW, Physical Description: pelo do pescoço inclinado para a cabeça, sem subpelo, máscara que some atrás dos olhos (no P. lotor chega quase às orelhas)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/730677440/large.jpg",
+          "alt": "Um mão-pelada anda sobre a borda de uma caçamba de metal à noite, olhando para a câmera. Dá para ver as patas de dedos longos agarradas à borda e a cauda com anéis claros e escuros.\n\nFoto: Thomaz de Carvalho Callado (CC BY), via iNaturalist: https://www.inaturalist.org/observations/398319746"
+        },
+        "bluesky": {
+          "principal": "🦝 Mão-pelada\n🔬 Procyon cancrivorus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Um detalhe para reconhecê-lo: o pelo da nuca cresce inclinado para a frente, na direção da cabeça.",
+          "resposta": "📚 Fonte: Animal Diversity Web\nhttps://animaldiversity.org/accounts/Procyon_cancrivorus/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/41667\n📷 Thomaz de Carvalho Callado (CC BY)"
+        },
+        "x": "🦝 Mão-pelada (Procyon cancrivorus)\n\n💡 Um detalhe para reconhecê-lo: o pelo da nuca cresce inclinado para a frente, na direção da cabeça.",
+        "threads": "🦝 Mão-pelada\n🔬 Procyon cancrivorus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Ele também não tem subpelo, por isso parece mais magro que o guaxinim norte-americano. E a máscara preta some logo atrás dos olhos, em vez de chegar perto das orelhas.",
+        "mastodon": "🦝 Mão-pelada\n🔬 Procyon cancrivorus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Ele também não tem subpelo, por isso parece mais magro que o guaxinim norte-americano. E a máscara preta some logo atrás dos olhos, em vez de chegar perto das orelhas.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🦝 Mão-pelada\n🔬 Procyon cancrivorus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Ele também não tem subpelo, por isso parece mais magro que o guaxinim norte-americano. E a máscara preta some logo atrás dos olhos, em vez de chegar perto das orelhas.\n\n📚 Fontes:\nAnimal Diversity Web: https://animaldiversity.org/accounts/Procyon_cancrivorus/\n📷 Thomaz de Carvalho Callado (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "mao-pelada-09",
+      "categoria": "papel-ecologico",
+      "curto": "Ao comer frutos e soltar as sementes nas fezes, pode ajudar a espalhar plantas no litoral do Sul do Brasil.",
+      "longo": "Num estudo no extremo sul do país, frutos de jerivá, de bromélia, de araçá (Psidium) e de outras plantas apareceram nas fezes. Os autores concluíram que a espécie pode ter papel importante como dispersora de sementes na costa.",
+      "fontes": [
+        {
+          "titulo": "Iheringia (Quintela et al., 2014)",
+          "url": "https://www.scielo.br/j/isz/a/VckqzcTDTDvRg8vSSFcvjvJ/?lang=en"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo na SciELO: frutos de Syagrus romanzoffiana, Bromelia antiacantha, Solanum, Psidium, Smilax e Diospyros; 'may play an important role as seed disperser on coastal environments'"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/137111242/large.jpeg",
+          "alt": "Um mão-pelada de perfil fareja o chão entre galhos secos e capim, à noite. A cauda grossa tem anéis escuros, e atrás dele aparece parte de outro animal da mesma espécie.\n\nFoto: Mark Bolnik (CC BY), via iNaturalist: https://www.inaturalist.org/observations/83479821"
+        },
+        "bluesky": {
+          "principal": "🦝 Mão-pelada\n🔬 Procyon cancrivorus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Ao comer frutos e soltar as sementes nas fezes, pode ajudar a espalhar plantas no litoral do Sul do Brasil.",
+          "resposta": "📚 Fonte: Iheringia (Quintela et al., 2014)\nhttps://www.scielo.br/j/isz/a/VckqzcTDTDvRg8vSSFcvjvJ/?lang=en\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/41667\n📷 Mark Bolnik (CC BY)"
+        },
+        "x": "🦝 Mão-pelada (Procyon cancrivorus)\n\n💡 Ao comer frutos e soltar as sementes nas fezes, pode ajudar a espalhar plantas no litoral do Sul do Brasil.",
+        "threads": "🦝 Mão-pelada\n🔬 Procyon cancrivorus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Num estudo no extremo sul do país, frutos de jerivá, de bromélia, de araçá (Psidium) e de outras plantas apareceram nas fezes. Os autores concluíram que a espécie pode ter papel importante como dispersora de sementes na costa.",
+        "mastodon": "🦝 Mão-pelada\n🔬 Procyon cancrivorus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Num estudo no extremo sul do país, frutos de jerivá, de bromélia, de araçá (Psidium) e de outras plantas apareceram nas fezes. Os autores concluíram que a espécie pode ter papel importante como dispersora de sementes na costa.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🦝 Mão-pelada\n🔬 Procyon cancrivorus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Num estudo no extremo sul do país, frutos de jerivá, de bromélia, de araçá (Psidium) e de outras plantas apareceram nas fezes. Os autores concluíram que a espécie pode ter papel importante como dispersora de sementes na costa.\n\n📚 Fontes:\nIheringia (Quintela et al., 2014): https://www.scielo.br/j/isz/a/VckqzcTDTDvRg8vSSFcvjvJ/?lang=en\n📷 Mark Bolnik (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "mao-pelada-10",
+      "categoria": "conservacao",
+      "curto": "Em rodovias de Santa Catarina, foi o 3º mamífero mais encontrado atropelado, com 21 registros em cinco anos.",
+      "longo": "Num levantamento de 2000 a 2005, com 257 mamíferos mortos nas estradas, só o cachorro-do-mato e o gambá-de-orelha-branca apareceram mais. Os autores defendem túneis e cercas que guiem a travessia dos animais.",
+      "fontes": [
+        {
+          "titulo": "Biotemas (Cherem et al., 2007)",
+          "url": "https://periodicos.ufsc.br/index.php/biotemas/article/download/20675/18831/65800"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo: 257 indivíduos de 20 espécies (ago/2000 a nov/2005); Procyon cancrivorus n=21 (8,2%), terceiro depois de Cerdocyon thous e Didelphis albiventris; sugestão de túneis e cercas direcionadoras | validador 09/12: conferido na fonte"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/140948898/large.jpg",
+          "alt": "Um mão-pelada parado num gramado à noite, de frente para a câmera, com a boca entreaberta e o corpo abaixado. A pelagem é cinza-escura, com máscara preta nos olhos, focinho escuro e orelhas de borda clara.\n\nFoto: João Vitor Oliveira de Souza (CC BY), via iNaturalist: https://www.inaturalist.org/observations/85648069"
+        },
+        "bluesky": {
+          "principal": "🦝 Mão-pelada\n🔬 Procyon cancrivorus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Em rodovias de Santa Catarina, foi o 3º mamífero mais encontrado atropelado, com 21 registros em cinco anos.",
+          "resposta": "📚 Fonte: Biotemas (Cherem et al., 2007)\nhttps://periodicos.ufsc.br/index.php/biotemas/article/download/20675/18831/65800\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/41667\n📷 João Vitor Oliveira de Souza (CC BY)"
+        },
+        "x": "🦝 Mão-pelada (Procyon cancrivorus)\n\n💡 Em rodovias de Santa Catarina, foi o 3º mamífero mais encontrado atropelado, com 21 registros em cinco anos.",
+        "threads": "🦝 Mão-pelada\n🔬 Procyon cancrivorus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Num levantamento de 2000 a 2005, com 257 mamíferos mortos nas estradas, só o cachorro-do-mato e o gambá-de-orelha-branca apareceram mais. Os autores defendem túneis e cercas que guiem a travessia dos animais.",
+        "mastodon": "🦝 Mão-pelada\n🔬 Procyon cancrivorus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Num levantamento de 2000 a 2005, com 257 mamíferos mortos nas estradas, só o cachorro-do-mato e o gambá-de-orelha-branca apareceram mais. Os autores defendem túneis e cercas que guiem a travessia dos animais.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🦝 Mão-pelada\n🔬 Procyon cancrivorus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Num levantamento de 2000 a 2005, com 257 mamíferos mortos nas estradas, só o cachorro-do-mato e o gambá-de-orelha-branca apareceram mais. Os autores defendem túneis e cercas que guiem a travessia dos animais.\n\n📚 Fontes:\nBiotemas (Cherem et al., 2007): https://periodicos.ufsc.br/index.php/biotemas/article/download/20675/18831/65800\n📷 João Vitor Oliveira de Souza (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "mao-pelada-11",
+      "categoria": "alimentacao",
+      "curto": "Numa ilha de estuário no Rio Grande do Sul, as fezes dele tinham até restos de teiú, cobras, tatu e ratão-do-banhado.",
+      "longo": "Ali os itens mais frequentes foram pequenos mamíferos, frutos de bromélia e caranguejos. Em menor quantidade apareceram escorpiões, peixes, sapos e aves, sinal de uma dieta bem variada.",
+      "fontes": [
+        {
+          "titulo": "Iheringia (Quintela et al., 2014)",
+          "url": "https://www.scielo.br/j/isz/a/VckqzcTDTDvRg8vSSFcvjvJ/?lang=en"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo: na ilha estuarina, pequenos mamíferos, Bromelia antiacantha e crustáceos braquiúros os mais frequentes; em menor frequência escorpiões, peixes, anuros, teiú, serpentes, aves, gambá, tatu e ratão-do-banhado"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/429870162/large.jpeg",
+          "alt": "Um mão-pelada caminha de frente num chão de areia clara com folhas secas, iluminado por lanterna. A máscara escura em volta dos olhos contrasta com as faixas brancas acima deles e no focinho.\n\nFoto: Carlos Otávio Gussoni (CC BY), via iNaturalist: https://www.inaturalist.org/observations/241216489"
+        },
+        "bluesky": {
+          "principal": "🦝 Mão-pelada\n🔬 Procyon cancrivorus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Numa ilha de estuário no Rio Grande do Sul, as fezes dele tinham até restos de teiú, cobras, tatu e ratão-do-banhado.",
+          "resposta": "📚 Fonte: Iheringia (Quintela et al., 2014)\nhttps://www.scielo.br/j/isz/a/VckqzcTDTDvRg8vSSFcvjvJ/?lang=en\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/41667\n📷 Carlos Otávio Gussoni (CC BY)"
+        },
+        "x": "🦝 Mão-pelada (Procyon cancrivorus)\n\n💡 Numa ilha de estuário no Rio Grande do Sul, as fezes dele tinham até restos de teiú, cobras, tatu e ratão-do-banhado.",
+        "threads": "🦝 Mão-pelada\n🔬 Procyon cancrivorus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Ali os itens mais frequentes foram pequenos mamíferos, frutos de bromélia e caranguejos. Em menor quantidade apareceram escorpiões, peixes, sapos e aves, sinal de uma dieta bem variada.",
+        "mastodon": "🦝 Mão-pelada\n🔬 Procyon cancrivorus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Ali os itens mais frequentes foram pequenos mamíferos, frutos de bromélia e caranguejos. Em menor quantidade apareceram escorpiões, peixes, sapos e aves, sinal de uma dieta bem variada.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🦝 Mão-pelada\n🔬 Procyon cancrivorus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Ali os itens mais frequentes foram pequenos mamíferos, frutos de bromélia e caranguejos. Em menor quantidade apareceram escorpiões, peixes, sapos e aves, sinal de uma dieta bem variada.\n\n📚 Fontes:\nIheringia (Quintela et al., 2014): https://www.scielo.br/j/isz/a/VckqzcTDTDvRg8vSSFcvjvJ/?lang=en\n📷 Carlos Otávio Gussoni (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "mao-pelada-12",
+      "categoria": "aparencia",
+      "curto": "O nome mão-pelada vem das patas de pelo bem curto, que deixam à mostra dedos longos, quase como mãos nuas.",
+      "longo": "O corpo tem pelagem densa e acinzentada, às vezes com tons castanhos, máscara preta em volta dos olhos e cauda anelada. Nas patas, o pelo é tão curto que elas parecem peladas.",
+      "fontes": [
+        {
+          "titulo": "Instituto Pró-Carnívoros",
+          "url": "https://procarnivoros.org.br/animais/mao-pelada/"
+        },
+        {
+          "titulo": "Biotemas (UFG, 2012)",
+          "url": "https://periodicos.ufsc.br/index.php/biotemas/article/download/2175-7925.2012v25n2p139/21818/80168"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Pró-Carnívoros: dedos longos e pelagem das patas bem curta deram origem ao nome; Biotemas: chamado mão-pelada pelas patas desprovidas de pelos"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/730677440/large.jpg",
+          "alt": "Um mão-pelada anda sobre a borda de uma caçamba de metal à noite, olhando para a câmera. Dá para ver as patas de dedos longos agarradas à borda e a cauda com anéis claros e escuros.\n\nFoto: Thomaz de Carvalho Callado (CC BY), via iNaturalist: https://www.inaturalist.org/observations/398319746"
+        },
+        "bluesky": {
+          "principal": "🦝 Mão-pelada\n🔬 Procyon cancrivorus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O nome mão-pelada vem das patas de pelo bem curto, que deixam à mostra dedos longos, quase como mãos nuas.",
+          "resposta": "📚 Fonte: Instituto Pró-Carnívoros\nhttps://procarnivoros.org.br/animais/mao-pelada/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/41667\n📷 Thomaz de Carvalho Callado (CC BY)"
+        },
+        "x": "🦝 Mão-pelada (Procyon cancrivorus)\n\n💡 O nome mão-pelada vem das patas de pelo bem curto, que deixam à mostra dedos longos, quase como mãos nuas.",
+        "threads": "🦝 Mão-pelada\n🔬 Procyon cancrivorus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O corpo tem pelagem densa e acinzentada, às vezes com tons castanhos, máscara preta em volta dos olhos e cauda anelada. Nas patas, o pelo é tão curto que elas parecem peladas.",
+        "mastodon": "🦝 Mão-pelada\n🔬 Procyon cancrivorus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O corpo tem pelagem densa e acinzentada, às vezes com tons castanhos, máscara preta em volta dos olhos e cauda anelada. Nas patas, o pelo é tão curto que elas parecem peladas.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🦝 Mão-pelada\n🔬 Procyon cancrivorus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O corpo tem pelagem densa e acinzentada, às vezes com tons castanhos, máscara preta em volta dos olhos e cauda anelada. Nas patas, o pelo é tão curto que elas parecem peladas.\n\n📚 Fontes:\nInstituto Pró-Carnívoros: https://procarnivoros.org.br/animais/mao-pelada/\nBiotemas (UFG, 2012): https://periodicos.ufsc.br/index.php/biotemas/article/download/2175-7925.2012v25n2p139/21818/80168\n📷 Thomaz de Carvalho Callado (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "mao-pelada-13",
+      "categoria": "reproducao",
+      "curto": "Nascem de 3 a 7 filhotes, que ficam com a mãe num oco de árvore até as 7 a 9 semanas de vida.",
+      "longo": "A gestação dura cerca de 60 a 63 dias. Depois da fase no ninho, os filhotes começam a sair em pequenas excursões com a mãe e deixam o ninho após cerca de 12 semanas.",
+      "fontes": [
+        {
+          "titulo": "Instituto Pró-Carnívoros",
+          "url": "https://procarnivoros.org.br/animais/mao-pelada/"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Pró-Carnívoros, reprodução: 3 a 7 filhotes, gestação de 60 a 63 dias, oco de árvore até 7–9 semanas, deixam o ninho após 12 semanas"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/137111242/large.jpeg",
+          "alt": "Um mão-pelada de perfil fareja o chão entre galhos secos e capim, à noite. A cauda grossa tem anéis escuros, e atrás dele aparece parte de outro animal da mesma espécie.\n\nFoto: Mark Bolnik (CC BY), via iNaturalist: https://www.inaturalist.org/observations/83479821"
+        },
+        "bluesky": {
+          "principal": "🦝 Mão-pelada\n🔬 Procyon cancrivorus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Nascem de 3 a 7 filhotes, que ficam com a mãe num oco de árvore até as 7 a 9 semanas de vida.",
+          "resposta": "📚 Fonte: Instituto Pró-Carnívoros\nhttps://procarnivoros.org.br/animais/mao-pelada/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/41667\n📷 Mark Bolnik (CC BY)"
+        },
+        "x": "🦝 Mão-pelada (Procyon cancrivorus)\n\n💡 Nascem de 3 a 7 filhotes, que ficam com a mãe num oco de árvore até as 7 a 9 semanas de vida.",
+        "threads": "🦝 Mão-pelada\n🔬 Procyon cancrivorus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A gestação dura cerca de 60 a 63 dias. Depois da fase no ninho, os filhotes começam a sair em pequenas excursões com a mãe e deixam o ninho após cerca de 12 semanas.",
+        "mastodon": "🦝 Mão-pelada\n🔬 Procyon cancrivorus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A gestação dura cerca de 60 a 63 dias. Depois da fase no ninho, os filhotes começam a sair em pequenas excursões com a mãe e deixam o ninho após cerca de 12 semanas.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🦝 Mão-pelada\n🔬 Procyon cancrivorus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A gestação dura cerca de 60 a 63 dias. Depois da fase no ninho, os filhotes começam a sair em pequenas excursões com a mãe e deixam o ninho após cerca de 12 semanas.\n\n📚 Fontes:\nInstituto Pró-Carnívoros: https://procarnivoros.org.br/animais/mao-pelada/\n📷 Mark Bolnik (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "mao-pelada-14",
+      "categoria": "comportamento",
+      "curto": "É bicho da noite: no Pantanal, ficou ativo das 18h às 6h, com pico entre 19h e 1h da manhã.",
+      "longo": "Nos crepúsculos, os animais seguidos por rádio andavam por campos e matas, saindo ou voltando do abrigo. À noite, procuravam comida sobretudo nas baías, as lagoas pantaneiras.",
+      "fontes": [
+        {
+          "titulo": "Embrapa Pantanal (Cheida et al., 2012)",
+          "url": "https://ainfo.cnptia.embrapa.br/digital/bitstream/item/61675/1/OS-28-2-6-CAR-ECO.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resultados: ativos das 18 às 6 h, máximo das 19 à 1 h, sem diferença entre sexos; forragearam principalmente em baías a partir das 19 h"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/140948898/large.jpg",
+          "alt": "Um mão-pelada parado num gramado à noite, de frente para a câmera, com a boca entreaberta e o corpo abaixado. A pelagem é cinza-escura, com máscara preta nos olhos, focinho escuro e orelhas de borda clara.\n\nFoto: João Vitor Oliveira de Souza (CC BY), via iNaturalist: https://www.inaturalist.org/observations/85648069"
+        },
+        "bluesky": {
+          "principal": "🦝 Mão-pelada\n🔬 Procyon cancrivorus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 É bicho da noite: no Pantanal, ficou ativo das 18h às 6h, com pico entre 19h e 1h da manhã.",
+          "resposta": "📚 Fonte: Embrapa Pantanal (Cheida et al., 2012)\nhttps://ainfo.cnptia.embrapa.br/digital/bitstream/item/61675/1/OS-28-2-6-CAR-ECO.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/41667\n📷 João Vitor Oliveira de Souza (CC BY)"
+        },
+        "x": "🦝 Mão-pelada (Procyon cancrivorus)\n\n💡 É bicho da noite: no Pantanal, ficou ativo das 18h às 6h, com pico entre 19h e 1h da manhã.",
+        "threads": "🦝 Mão-pelada\n🔬 Procyon cancrivorus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Nos crepúsculos, os animais seguidos por rádio andavam por campos e matas, saindo ou voltando do abrigo. À noite, procuravam comida sobretudo nas baías, as lagoas pantaneiras.",
+        "mastodon": "🦝 Mão-pelada\n🔬 Procyon cancrivorus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Nos crepúsculos, os animais seguidos por rádio andavam por campos e matas, saindo ou voltando do abrigo. À noite, procuravam comida sobretudo nas baías, as lagoas pantaneiras.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🦝 Mão-pelada\n🔬 Procyon cancrivorus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Nos crepúsculos, os animais seguidos por rádio andavam por campos e matas, saindo ou voltando do abrigo. À noite, procuravam comida sobretudo nas baías, as lagoas pantaneiras.\n\n📚 Fontes:\nEmbrapa Pantanal (Cheida et al., 2012): https://ainfo.cnptia.embrapa.br/digital/bitstream/item/61675/1/OS-28-2-6-CAR-ECO.pdf\n📷 João Vitor Oliveira de Souza (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "mao-pelada-15",
+      "categoria": "habitat",
+      "curto": "Vive da Costa Rica ao Uruguai, e onde encontra o guaxinim do norte, fica nas margens dos rios do interior.",
+      "longo": "Na Costa Rica e no Panamá as duas espécies se encontram. Em toda a sua área, o mão-pelada prefere ambientes perto da água, como pântanos, lagoas, rios e manguezais.",
+      "fontes": [
+        {
+          "titulo": "Animal Diversity Web",
+          "url": "https://animaldiversity.org/accounts/Procyon_cancrivorus/"
+        },
+        {
+          "titulo": "Instituto Pró-Carnívoros",
+          "url": "https://procarnivoros.org.br/animais/mao-pelada/"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "ADW, Habitat: sobreposição com P. lotor na Costa Rica e no Panamá, onde ocupa terras ao longo de rios do interior; prefere áreas perto da água. Pró-Carnívoros: do leste da Costa Rica ao Uruguai, manguezais como habitat relevante"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/429870162/large.jpeg",
+          "alt": "Um mão-pelada caminha de frente num chão de areia clara com folhas secas, iluminado por lanterna. A máscara escura em volta dos olhos contrasta com as faixas brancas acima deles e no focinho.\n\nFoto: Carlos Otávio Gussoni (CC BY), via iNaturalist: https://www.inaturalist.org/observations/241216489"
+        },
+        "bluesky": {
+          "principal": "🦝 Mão-pelada\n🔬 Procyon cancrivorus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Vive da Costa Rica ao Uruguai, e onde encontra o guaxinim do norte, fica nas margens dos rios do interior.",
+          "resposta": "📚 Fonte: Animal Diversity Web\nhttps://animaldiversity.org/accounts/Procyon_cancrivorus/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/41667\n📷 Carlos Otávio Gussoni (CC BY)"
+        },
+        "x": "🦝 Mão-pelada (Procyon cancrivorus)\n\n💡 Vive da Costa Rica ao Uruguai, e onde encontra o guaxinim do norte, fica nas margens dos rios do interior.",
+        "threads": "🦝 Mão-pelada\n🔬 Procyon cancrivorus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Na Costa Rica e no Panamá as duas espécies se encontram. Em toda a sua área, o mão-pelada prefere ambientes perto da água, como pântanos, lagoas, rios e manguezais.",
+        "mastodon": "🦝 Mão-pelada\n🔬 Procyon cancrivorus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Na Costa Rica e no Panamá as duas espécies se encontram. Em toda a sua área, o mão-pelada prefere ambientes perto da água, como pântanos, lagoas, rios e manguezais.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🦝 Mão-pelada\n🔬 Procyon cancrivorus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Na Costa Rica e no Panamá as duas espécies se encontram. Em toda a sua área, o mão-pelada prefere ambientes perto da água, como pântanos, lagoas, rios e manguezais.\n\n📚 Fontes:\nAnimal Diversity Web: https://animaldiversity.org/accounts/Procyon_cancrivorus/\nInstituto Pró-Carnívoros: https://procarnivoros.org.br/animais/mao-pelada/\n📷 Carlos Otávio Gussoni (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "mao-pelada-16",
+      "categoria": "aparencia",
+      "curto": "A cauda longa, de quase metade do tamanho do corpo, tem de cinco a dez anéis escuros e amarelados.",
+      "longo": "Ele pode medir cerca de 60 cm de corpo, mais uns 40 cm de cauda, e pesar até 10 kg. É muito parecido com o guaxinim norte-americano, seu parente próximo.",
+      "fontes": [
+        {
+          "titulo": "Biotemas (UFG, 2012)",
+          "url": "https://periodicos.ufsc.br/index.php/biotemas/article/download/2175-7925.2012v25n2p139/21818/80168"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "introdução de Barcelos et al. 2012 (citando Teixeira & Ambrósio 2007 e Reis et al. 2006): cauda quase 50% do corpo com 5 a 10 anéis; 60 cm + 40 cm de cauda; até 10 kg; semelhante a Procyon lotor"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/730677440/large.jpg",
+          "alt": "Um mão-pelada anda sobre a borda de uma caçamba de metal à noite, olhando para a câmera. Dá para ver as patas de dedos longos agarradas à borda e a cauda com anéis claros e escuros.\n\nFoto: Thomaz de Carvalho Callado (CC BY), via iNaturalist: https://www.inaturalist.org/observations/398319746"
+        },
+        "bluesky": {
+          "principal": "🦝 Mão-pelada\n🔬 Procyon cancrivorus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A cauda longa, de quase metade do tamanho do corpo, tem de cinco a dez anéis escuros e amarelados.",
+          "resposta": "📚 Fonte: Biotemas (UFG, 2012)\nhttps://periodicos.ufsc.br/index.php/biotemas/article/download/2175-7925.2012v25n2p139/21818/80168\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/41667\n📷 Thomaz de Carvalho Callado (CC BY)"
+        },
+        "x": "🦝 Mão-pelada (Procyon cancrivorus)\n\n💡 A cauda longa, de quase metade do tamanho do corpo, tem de cinco a dez anéis escuros e amarelados.",
+        "threads": "🦝 Mão-pelada\n🔬 Procyon cancrivorus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Ele pode medir cerca de 60 cm de corpo, mais uns 40 cm de cauda, e pesar até 10 kg. É muito parecido com o guaxinim norte-americano, seu parente próximo.",
+        "mastodon": "🦝 Mão-pelada\n🔬 Procyon cancrivorus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Ele pode medir cerca de 60 cm de corpo, mais uns 40 cm de cauda, e pesar até 10 kg. É muito parecido com o guaxinim norte-americano, seu parente próximo.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🦝 Mão-pelada\n🔬 Procyon cancrivorus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Ele pode medir cerca de 60 cm de corpo, mais uns 40 cm de cauda, e pesar até 10 kg. É muito parecido com o guaxinim norte-americano, seu parente próximo.\n\n📚 Fontes:\nBiotemas (UFG, 2012): https://periodicos.ufsc.br/index.php/biotemas/article/download/2175-7925.2012v25n2p139/21818/80168\n📷 Thomaz de Carvalho Callado (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "mao-pelada-17",
+      "categoria": "alimentacao",
+      "curto": "No Sul, ele come mais aves e roedores no inverno e na primavera, época de frio e de filhotes.",
+      "longo": "Em Itapuã, as frutas dominam o ano todo, mas a parte animal cresce nos meses frios. Os autores ligam essa busca por proteína, provavelmente, às baixas temperaturas e ao cuidado com os filhotes.",
+      "fontes": [
+        {
+          "titulo": "Neotropical Biology and Conservation (UFRGS)",
+          "url": "https://www.revistas.unisinos.br/index.php/neotropical/article/download/4760/1988/15494"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo de Pellanda et al. 2010: maiores frequências de aves, roedores e outros mamíferos no inverno e na primavera, 'relacionada, provavelmente, às baixas temperaturas e aos cuidados dos filhotes'"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/137111242/large.jpeg",
+          "alt": "Um mão-pelada de perfil fareja o chão entre galhos secos e capim, à noite. A cauda grossa tem anéis escuros, e atrás dele aparece parte de outro animal da mesma espécie.\n\nFoto: Mark Bolnik (CC BY), via iNaturalist: https://www.inaturalist.org/observations/83479821"
+        },
+        "bluesky": {
+          "principal": "🦝 Mão-pelada\n🔬 Procyon cancrivorus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 No Sul, ele come mais aves e roedores no inverno e na primavera, época de frio e de filhotes.",
+          "resposta": "📚 Fonte: Neotropical Biology and Conservation (UFRGS)\nhttps://www.revistas.unisinos.br/index.php/neotropical/article/download/4760/1988/15494\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/41667\n📷 Mark Bolnik (CC BY)"
+        },
+        "x": "🦝 Mão-pelada (Procyon cancrivorus)\n\n💡 No Sul, ele come mais aves e roedores no inverno e na primavera, época de frio e de filhotes.",
+        "threads": "🦝 Mão-pelada\n🔬 Procyon cancrivorus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Em Itapuã, as frutas dominam o ano todo, mas a parte animal cresce nos meses frios. Os autores ligam essa busca por proteína, provavelmente, às baixas temperaturas e ao cuidado com os filhotes.",
+        "mastodon": "🦝 Mão-pelada\n🔬 Procyon cancrivorus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Em Itapuã, as frutas dominam o ano todo, mas a parte animal cresce nos meses frios. Os autores ligam essa busca por proteína, provavelmente, às baixas temperaturas e ao cuidado com os filhotes.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🦝 Mão-pelada\n🔬 Procyon cancrivorus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Em Itapuã, as frutas dominam o ano todo, mas a parte animal cresce nos meses frios. Os autores ligam essa busca por proteína, provavelmente, às baixas temperaturas e ao cuidado com os filhotes.\n\n📚 Fontes:\nNeotropical Biology and Conservation (UFRGS): https://www.revistas.unisinos.br/index.php/neotropical/article/download/4760/1988/15494\n📷 Mark Bolnik (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "mao-pelada-18",
+      "categoria": "reproducao",
+      "curto": "Só a mãe cuida dos filhotes, e se ela perder a ninhada no começo da estação pode ovular outra vez.",
+      "longo": "Os machos acasalam com várias fêmeas e não participam da criação. Em geral há uma ninhada por ano, e os jovens ficam independentes por volta dos 8 meses.",
+      "fontes": [
+        {
+          "titulo": "Animal Diversity Web",
+          "url": "https://animaldiversity.org/accounts/Procyon_cancrivorus/"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "ADW, Reproduction/Parental investment: poligínico, uma reprodução por ano, fêmea que perde a ninhada pode ovular de novo, cuidado só da fêmea, independência por volta de 8 meses"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/140948898/large.jpg",
+          "alt": "Um mão-pelada parado num gramado à noite, de frente para a câmera, com a boca entreaberta e o corpo abaixado. A pelagem é cinza-escura, com máscara preta nos olhos, focinho escuro e orelhas de borda clara.\n\nFoto: João Vitor Oliveira de Souza (CC BY), via iNaturalist: https://www.inaturalist.org/observations/85648069"
+        },
+        "bluesky": {
+          "principal": "🦝 Mão-pelada\n🔬 Procyon cancrivorus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Só a mãe cuida dos filhotes, e se ela perder a ninhada no começo da estação pode ovular outra vez.",
+          "resposta": "📚 Fonte: Animal Diversity Web\nhttps://animaldiversity.org/accounts/Procyon_cancrivorus/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/41667\n📷 João Vitor Oliveira de Souza (CC BY)"
+        },
+        "x": "🦝 Mão-pelada (Procyon cancrivorus)\n\n💡 Só a mãe cuida dos filhotes, e se ela perder a ninhada no começo da estação pode ovular outra vez.",
+        "threads": "🦝 Mão-pelada\n🔬 Procyon cancrivorus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Os machos acasalam com várias fêmeas e não participam da criação. Em geral há uma ninhada por ano, e os jovens ficam independentes por volta dos 8 meses.",
+        "mastodon": "🦝 Mão-pelada\n🔬 Procyon cancrivorus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Os machos acasalam com várias fêmeas e não participam da criação. Em geral há uma ninhada por ano, e os jovens ficam independentes por volta dos 8 meses.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🦝 Mão-pelada\n🔬 Procyon cancrivorus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Os machos acasalam com várias fêmeas e não participam da criação. Em geral há uma ninhada por ano, e os jovens ficam independentes por volta dos 8 meses.\n\n📚 Fontes:\nAnimal Diversity Web: https://animaldiversity.org/accounts/Procyon_cancrivorus/\n📷 João Vitor Oliveira de Souza (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "mao-pelada-19",
+      "categoria": "conservacao",
+      "curto": "Mesmo fora das listas de ameaça, sofre com a destruição de manguezais, a caça pela pele e o uso como alvo de tiro.",
+      "longo": "A Pró-Carnívoros cita também obras no litoral e diz que as populações estão em declínio. No Brasil, a avaliação nacional do ICMBio classificou a espécie como Pouco Preocupante.",
+      "fontes": [
+        {
+          "titulo": "Instituto Pró-Carnívoros",
+          "url": "https://procarnivoros.org.br/animais/mao-pelada/"
+        },
+        {
+          "titulo": "ICMBio – Livro Vermelho (via SiBBr)",
+          "url": "https://specieslist.sibbr.gov.br/speciesListItem/list/drt1572557301581"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Pró-Carnívoros, ameaças: caça para peles, uso como 'prática de alvo', destruição de habitat, desenvolvimento costeiro e de manguezais; populações em declínio. SiBBr: LC (2012)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/429870162/large.jpeg",
+          "alt": "Um mão-pelada caminha de frente num chão de areia clara com folhas secas, iluminado por lanterna. A máscara escura em volta dos olhos contrasta com as faixas brancas acima deles e no focinho.\n\nFoto: Carlos Otávio Gussoni (CC BY), via iNaturalist: https://www.inaturalist.org/observations/241216489"
+        },
+        "bluesky": {
+          "principal": "🦝 Mão-pelada\n🔬 Procyon cancrivorus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Mesmo fora das listas de ameaça, sofre com a destruição de manguezais, a caça pela pele e o uso como alvo de tiro.",
+          "resposta": "📚 Fonte: Instituto Pró-Carnívoros\nhttps://procarnivoros.org.br/animais/mao-pelada/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/41667\n📷 Carlos Otávio Gussoni (CC BY)"
+        },
+        "x": "🦝 Mão-pelada (Procyon cancrivorus)\n\n💡 Mesmo fora das listas de ameaça, sofre com a destruição de manguezais, a caça pela pele e o uso como alvo de tiro.",
+        "threads": "🦝 Mão-pelada\n🔬 Procyon cancrivorus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A Pró-Carnívoros cita também obras no litoral e diz que as populações estão em declínio. No Brasil, a avaliação nacional do ICMBio classificou a espécie como Pouco Preocupante.",
+        "mastodon": "🦝 Mão-pelada\n🔬 Procyon cancrivorus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A Pró-Carnívoros cita também obras no litoral e diz que as populações estão em declínio. No Brasil, a avaliação nacional do ICMBio classificou a espécie como Pouco Preocupante.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🦝 Mão-pelada\n🔬 Procyon cancrivorus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A Pró-Carnívoros cita também obras no litoral e diz que as populações estão em declínio. No Brasil, a avaliação nacional do ICMBio classificou a espécie como Pouco Preocupante.\n\n📚 Fontes:\nInstituto Pró-Carnívoros: https://procarnivoros.org.br/animais/mao-pelada/\nICMBio – Livro Vermelho (via SiBBr): https://specieslist.sibbr.gov.br/speciesListItem/list/drt1572557301581\n📷 Carlos Otávio Gussoni (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "mao-pelada-20",
+      "categoria": "como-ajudar",
+      "curto": "Viu um mão-pelada? Fotografe de longe e registre no iNaturalist: ele é um dos carnívoros menos estudados.",
+      "longo": "Registros com foto, data e local ajudam a mapear onde a espécie vive. Pouco se sabe da ecologia dele, em parte porque é difícil de capturar e de observar.",
+      "fontes": [
+        {
+          "titulo": "iNaturalist",
+          "url": "https://www.inaturalist.org/taxa/41667"
+        },
+        {
+          "titulo": "Instituto Pró-Carnívoros",
+          "url": "https://procarnivoros.org.br/animais/mao-pelada/"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Pró-Carnívoros: 'um dos carnívoros neotropicais menos estudados'; Cheida et al. 2012: pouco estudado por ser dificilmente capturado; táxon 41667 no iNaturalist (base visao.jsonl)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/730677440/large.jpg",
+          "alt": "Um mão-pelada anda sobre a borda de uma caçamba de metal à noite, olhando para a câmera. Dá para ver as patas de dedos longos agarradas à borda e a cauda com anéis claros e escuros.\n\nFoto: Thomaz de Carvalho Callado (CC BY), via iNaturalist: https://www.inaturalist.org/observations/398319746"
+        },
+        "bluesky": {
+          "principal": "🦝 Mão-pelada\n🔬 Procyon cancrivorus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Viu um mão-pelada? Fotografe de longe e registre no iNaturalist: ele é um dos carnívoros menos estudados.",
+          "resposta": "📚 Fonte: iNaturalist\nhttps://www.inaturalist.org/taxa/41667\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/41667\n📷 Thomaz de Carvalho Callado (CC BY)"
+        },
+        "x": "🦝 Mão-pelada (Procyon cancrivorus)\n\n💡 Viu um mão-pelada? Fotografe de longe e registre no iNaturalist: ele é um dos carnívoros menos estudados.",
+        "threads": "🦝 Mão-pelada\n🔬 Procyon cancrivorus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Registros com foto, data e local ajudam a mapear onde a espécie vive. Pouco se sabe da ecologia dele, em parte porque é difícil de capturar e de observar.",
+        "mastodon": "🦝 Mão-pelada\n🔬 Procyon cancrivorus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Registros com foto, data e local ajudam a mapear onde a espécie vive. Pouco se sabe da ecologia dele, em parte porque é difícil de capturar e de observar.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🦝 Mão-pelada\n🔬 Procyon cancrivorus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Registros com foto, data e local ajudam a mapear onde a espécie vive. Pouco se sabe da ecologia dele, em parte porque é difícil de capturar e de observar.\n\n📚 Fontes:\niNaturalist: https://www.inaturalist.org/taxa/41667\nInstituto Pró-Carnívoros: https://procarnivoros.org.br/animais/mao-pelada/\n📷 Thomaz de Carvalho Callado (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    }
+  ],
+  "atualizado_em": "2026-12-09",
+  "inaturalist_taxon_id": 41667,
+  "ids": {
+    "jbrj": "76407",
+    "inaturalist": 41667,
+    "wikidata": "Q405403"
+  },
+  "ficha": {
+    "medidas": [
+      {
+        "atributo": "peso",
+        "valor": 6.27,
+        "unidade": "kg",
+        "fontes": [
+          {
+            "titulo": "AnAge",
+            "url": "https://genomics.senescence.info/species/dataset.zip",
+            "licenca": "CC BY 3.0 (termos do HAGR: livre para qualquer fim, citando o HAGR)",
+            "versao": "Build 15 (03/07/2023)"
+          }
+        ],
+        "origem": "base"
+      },
+      {
+        "atributo": "longevidade",
+        "valor": 19,
+        "unidade": "anos",
+        "nota": "origem do registro: cativeiro; qualidade dos dados aceitável; amostra pequena",
+        "fontes": [
+          {
+            "titulo": "AnAge",
+            "url": "https://genomics.senescence.info/species/dataset.zip",
+            "licenca": "CC BY 3.0 (termos do HAGR: livre para qualquer fim, citando o HAGR)",
+            "versao": "Build 15 (03/07/2023)"
+          }
+        ],
+        "origem": "base"
+      },
+      {
+        "atributo": "gestacao",
+        "valor": 63,
+        "unidade": "dias",
+        "fontes": [
+          {
+            "titulo": "AnAge",
+            "url": "https://genomics.senescence.info/species/dataset.zip",
+            "licenca": "CC BY 3.0 (termos do HAGR: livre para qualquer fim, citando o HAGR)",
+            "versao": "Build 15 (03/07/2023)"
+          }
+        ],
+        "origem": "base"
+      },
+      {
+        "atributo": "filhotes_por_ninhada",
+        "valor": 3,
+        "unidade": "filhotes ou ovos por ninhada",
+        "fontes": [
+          {
+            "titulo": "AnAge",
+            "url": "https://genomics.senescence.info/species/dataset.zip",
+            "licenca": "CC BY 3.0 (termos do HAGR: livre para qualquer fim, citando o HAGR)",
+            "versao": "Build 15 (03/07/2023)"
+          }
+        ],
+        "origem": "base"
+      }
+    ],
+    "dieta": {
+      "valor": "frugívoro, onívoro",
+      "fontes": [
+        {
+          "titulo": "Lista de Mamíferos do Brasil (SBMz)",
+          "url": "https://doi.org/10.5281/zenodo.18378485",
+          "licenca": "CC BY 4.0",
+          "versao": "v2025-1 (31/12/2025, publicada em jan/2026)"
+        }
+      ],
+      "origem": "base"
+    },
+    "atividade": {
+      "valor": "noturna",
+      "fontes": [
+        {
+          "titulo": "EltonTraits 1.0",
+          "url": "https://doi.org/10.6084/m9.figshare.c.3306933.v1",
+          "licenca": "CC0 1.0 (registro do figshare)",
+          "versao": "1.0 (2014; figshare 2016)"
+        }
+      ],
+      "origem": "base"
+    },
+    "verificacao": {
+      "status": "pendente",
+      "nota": "Preenchida por script (lotes/enriquecer.mjs) a partir de fontes/base/atributos.jsonl; valores das bases citadas, ainda não conferidos.",
+      "origem": "base"
+    }
+  }
+}

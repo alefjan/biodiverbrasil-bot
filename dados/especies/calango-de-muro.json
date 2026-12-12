@@ -1,0 +1,806 @@
+{
+  "id": "calango-de-muro",
+  "nome": "calango-de-muro",
+  "artigo": "o",
+  "cientifico": "Tropidurus torquatus",
+  "grupo": "reptil",
+  "emoji": "🦎",
+  "tipo": "conhecida",
+  "outros_nomes": [
+    "calango",
+    "calango-urbano",
+    "calango-do-cerrado",
+    "lagarto-de-parede",
+    "lagarto-da-pedra",
+    "lagartixa-preta",
+    "taraguira",
+    "trauíra",
+    "labigó",
+    "tropiduro-comum"
+  ],
+  "biomas": [
+    "Mata Atlântica",
+    "Cerrado"
+  ],
+  "endemica_brasil": false,
+  "status_brasil": {
+    "sigla": "LC",
+    "fonte": {
+      "titulo": "ICMBio – Livro Vermelho (via SiBBr)",
+      "url": "https://specieslist.sibbr.gov.br/speciesListItem/list/drt1572557301581"
+    },
+    "nota": "Pouco Preocupante (LC) na avaliação nacional do ICMBio de 2014, registrada no Livro Vermelho da Fauna Brasileira Ameaçada de Extinção (2018), conferida no cache da lista do SiBBr (drt1572557301581) em 10/12/2026. Não consta da lista nacional de ameaçadas vigente (Portaria MMA 1.704/2026); as listas NT/DD 2026 do ICMBio não foram conferidas. Não é endêmica: há populações na Argentina (Ortiz et al., 2014; Freitas et al., 2023). Biomas: só Mata Atlântica (restingas e costões do RJ, estudos da UERJ/UFRRJ) e Cerrado (Reptile Database: GO, MT, MG, DF; estudos no Cerrado central) foram confirmados em fonte lida; o Reptile Database lista também PE, BA e RS, o que pode incluir Caatinga e Pampa, sem confirmação."
+  },
+  "fotos": [
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/76878834/large.jpg",
+      "autor": "Peter Chen 2.0",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/48450973",
+      "largura": 1200,
+      "altura": 900,
+      "descricao": "Um calango-de-muro de perfil sobre uma pedra cinza, com a cabeça erguida. O corpo é marrom-escuro com pintas creme, e há uma faixa preta no pescoço; o fundo é de vegetação verde desfocada."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/613942446/large.jpg",
+      "autor": "Paulo Nogueira",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/337693931",
+      "largura": 2048,
+      "altura": 1536,
+      "descricao": "Um calango-de-muro agarrado a um cacto espinhoso, com o corpo na vertical e a cabeça para cima. Tem o dorso marrom com manchas e o colar escuro no pescoço; atrás há outros cactos e mato verde."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/26894731/large.jpeg",
+      "autor": "Alexandre S. Michelotto",
+      "licenca": "cc-by-sa",
+      "link": "https://www.inaturalist.org/observations/17652462",
+      "largura": 2048,
+      "altura": 1152,
+      "descricao": "Um calango-de-muro esverdeado com manchas marrons e um colar preto no pescoço, deitado sobre um tronco seco no chão de terra e pedrinhas."
+    }
+  ],
+  "fatos": [
+    {
+      "categoria": "papel-ecologico",
+      "curto": "Num costão rochoso de Niterói, cerca de 70% dos calangos tinham comido frutinhos de um cacto, cujas sementes podem espalhar.",
+      "longo": "No Costão de Itacoatiara (RJ), a dieta incluiu frutos, sementes e flores de dois cactos, Rhipsalis cereoides e Coleocephalocereus fluminensis. O primeiro, de frutos com cerca de 6 mm, foi comido por cerca de 70% dos lagartos. A autora sugere que o calango é um provável dispersor dessas sementes.",
+      "fontes": [
+        {
+          "titulo": "Dissertação UERJ (Cunha, 2011)",
+          "url": "https://www.bdtd.uerj.br:8443/bitstream/1/5819/1/Fernanda%20Cunha_.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "texto extraído da dissertação de F. C. G. Cunha (UERJ, 2011): resumo cita frutos, sementes e flores de R. cereoides e C. fluminensis e T. torquatus como potencial dispersor; discussão: R. cereoides com frutos de cerca de 6 mm, consumido por cerca de 70% dos lagartos; dispersão por T. torquatus já demonstrada para Erythroxylum ovalifolium, Melocactus violaceus e Solanum thomasiifolium"
+      },
+      "id": "calango-de-muro-01",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/76878834/large.jpg",
+          "alt": "Um calango-de-muro de perfil sobre uma pedra cinza, com a cabeça erguida. O corpo é marrom-escuro com pintas creme, e há uma faixa preta no pescoço; o fundo é de vegetação verde desfocada.\n\nFoto: Peter Chen 2.0 (CC BY), via iNaturalist: https://www.inaturalist.org/observations/48450973"
+        },
+        "bluesky": {
+          "principal": "🦎 Calango-de-muro\n🔬 Tropidurus torquatus\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Num costão rochoso de Niterói, cerca de 70% dos calangos tinham comido frutinhos de um cacto, cujas sementes podem espalhar.",
+          "resposta": "📚 Fonte: Dissertação UERJ (Cunha, 2011)\nhttps://www.bdtd.uerj.br:8443/bitstream/1/5819/1/Fernanda%20Cunha_.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/38961\n📷 Peter Chen 2.0 (CC BY)"
+        },
+        "x": "🦎 Calango-de-muro (Tropidurus torquatus)\n\n💡 Num costão rochoso de Niterói, cerca de 70% dos calangos tinham comido frutinhos de um cacto, cujas sementes podem espalhar.",
+        "threads": "🦎 Calango-de-muro\n🔬 Tropidurus torquatus\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 No Costão de Itacoatiara (RJ), a dieta incluiu frutos, sementes e flores de dois cactos, Rhipsalis cereoides e Coleocephalocereus fluminensis. O primeiro, de frutos com cerca de 6 mm, foi comido por cerca de 70% dos lagartos. A autora sugere que o calango é um provável dispersor dessas sementes.",
+        "mastodon": "🦎 Calango-de-muro\n🔬 Tropidurus torquatus\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 No Costão de Itacoatiara (RJ), a dieta incluiu frutos, sementes e flores de dois cactos, Rhipsalis cereoides e Coleocephalocereus fluminensis. O primeiro, de frutos com cerca de 6 mm, foi comido por cerca de 70% dos lagartos. A autora sugere que o calango é um provável dispersor dessas sementes.\n\n#BiodiversidadeBrasileira #Répteis #MataAtlântica",
+        "instagram": "🦎 Calango-de-muro\n🔬 Tropidurus torquatus\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 No Costão de Itacoatiara (RJ), a dieta incluiu frutos, sementes e flores de dois cactos, Rhipsalis cereoides e Coleocephalocereus fluminensis. O primeiro, de frutos com cerca de 6 mm, foi comido por cerca de 70% dos lagartos. A autora sugere que o calango é um provável dispersor dessas sementes.\n\n📚 Fontes:\nDissertação UERJ (Cunha, 2011): https://www.bdtd.uerj.br:8443/bitstream/1/5819/1/Fernanda%20Cunha_.pdf\n📷 Peter Chen 2.0 (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Répteis #MataAtlântica"
+      }
+    },
+    {
+      "categoria": "alimentacao",
+      "curto": "Come muita formiga: dependendo do lugar, elas são de 10% a 80% da dieta.",
+      "longo": "O calango-de-muro é onívoro e oportunista. Formigas costumam ser a presa mais numerosa, mas, em volume, besouros e material vegetal pesam mais. Na Ilha da Marambaia (RJ), formigas foram as presas mais frequentes nas duas áreas estudadas.",
+      "fontes": [
+        {
+          "titulo": "The Reptile Database",
+          "url": "https://reptile-database.reptarium.cz/species?genus=Tropidurus&species=torquatus"
+        },
+        {
+          "titulo": "Revista Brasileira de Zoologia (Carvalho et al., 2007)",
+          "url": "https://scielo.br/j/rbzool/a/VcxBFShjDQR3xWpTv3JmNjn/?lang=en"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Reptile Database: dieta onívora, formigas de 10 a 80% da dieta. Carvalho et al. (2007), resumo na SciELO: formigas as presas mais frequentes e numerosas nas duas áreas da Marambaia; material vegetal e besouros os mais importantes em volume"
+      },
+      "id": "calango-de-muro-02",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/613942446/large.jpg",
+          "alt": "Um calango-de-muro agarrado a um cacto espinhoso, com o corpo na vertical e a cabeça para cima. Tem o dorso marrom com manchas e o colar escuro no pescoço; atrás há outros cactos e mato verde.\n\nFoto: Paulo Nogueira (CC BY), via iNaturalist: https://www.inaturalist.org/observations/337693931"
+        },
+        "bluesky": {
+          "principal": "🦎 Calango-de-muro\n🔬 Tropidurus torquatus\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Come muita formiga: dependendo do lugar, elas são de 10% a 80% da dieta.",
+          "resposta": "📚 Fonte: The Reptile Database\nhttps://reptile-database.reptarium.cz/species?genus=Tropidurus&species=torquatus\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/38961\n📷 Paulo Nogueira (CC BY)"
+        },
+        "x": "🦎 Calango-de-muro (Tropidurus torquatus)\n\n💡 Come muita formiga: dependendo do lugar, elas são de 10% a 80% da dieta.",
+        "threads": "🦎 Calango-de-muro\n🔬 Tropidurus torquatus\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 O calango-de-muro é onívoro e oportunista. Formigas costumam ser a presa mais numerosa, mas, em volume, besouros e material vegetal pesam mais. Na Ilha da Marambaia (RJ), formigas foram as presas mais frequentes nas duas áreas estudadas.",
+        "mastodon": "🦎 Calango-de-muro\n🔬 Tropidurus torquatus\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 O calango-de-muro é onívoro e oportunista. Formigas costumam ser a presa mais numerosa, mas, em volume, besouros e material vegetal pesam mais. Na Ilha da Marambaia (RJ), formigas foram as presas mais frequentes nas duas áreas estudadas.\n\n#BiodiversidadeBrasileira #Répteis #MataAtlântica",
+        "instagram": "🦎 Calango-de-muro\n🔬 Tropidurus torquatus\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 O calango-de-muro é onívoro e oportunista. Formigas costumam ser a presa mais numerosa, mas, em volume, besouros e material vegetal pesam mais. Na Ilha da Marambaia (RJ), formigas foram as presas mais frequentes nas duas áreas estudadas.\n\n📚 Fontes:\nThe Reptile Database: https://reptile-database.reptarium.cz/species?genus=Tropidurus&species=torquatus\nRevista Brasileira de Zoologia (Carvalho et al., 2007): https://scielo.br/j/rbzool/a/VcxBFShjDQR3xWpTv3JmNjn/?lang=en\n📷 Paulo Nogueira (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Répteis #MataAtlântica"
+      }
+    },
+    {
+      "categoria": "alimentacao",
+      "curto": "Quanto mais velho, mais planta ele come; os jovens comem menos frutos e folhas.",
+      "longo": "Em Itacoatiara (RJ), a proporção de material vegetal na dieta aumentou com o tamanho dos lagartos. Na restinga de Grussaí (RJ), os jovens também comeram menos plantas e tiveram dieta menos variada que os adultos.",
+      "fontes": [
+        {
+          "titulo": "Dissertação UERJ (Cunha, 2011)",
+          "url": "https://www.bdtd.uerj.br:8443/bitstream/1/5819/1/Fernanda%20Cunha_.pdf"
+        },
+        {
+          "titulo": "Dissertação UERJ (Maia, 2017)",
+          "url": "https://www.bdtd.uerj.br:8443/bitstream/1/5898/1/Parcial_Marina%20C%20P%20Maia_PPGEE.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Cunha (2011), resumo: o consumo de material vegetal aumentou proporcionalmente nos indivíduos mais velhos. Maia (2017), resumo: material vegetal menos consumido pelos jovens; jovens com menor diversidade de itens (Simpson)."
+      },
+      "id": "calango-de-muro-03",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/26894731/large.jpeg",
+          "alt": "Um calango-de-muro esverdeado com manchas marrons e um colar preto no pescoço, deitado sobre um tronco seco no chão de terra e pedrinhas.\n\nFoto: Alexandre S. Michelotto (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/17652462"
+        },
+        "bluesky": {
+          "principal": "🦎 Calango-de-muro\n🔬 Tropidurus torquatus\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Quanto mais velho, mais planta ele come; os jovens comem menos frutos e folhas.",
+          "resposta": "📚 Fonte: Dissertação UERJ (Cunha, 2011)\nhttps://www.bdtd.uerj.br:8443/bitstream/1/5819/1/Fernanda%20Cunha_.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/38961\n📷 Alexandre S. Michelotto (CC BY-SA)"
+        },
+        "x": "🦎 Calango-de-muro (Tropidurus torquatus)\n\n💡 Quanto mais velho, mais planta ele come; os jovens comem menos frutos e folhas.",
+        "threads": "🦎 Calango-de-muro\n🔬 Tropidurus torquatus\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Em Itacoatiara (RJ), a proporção de material vegetal na dieta aumentou com o tamanho dos lagartos. Na restinga de Grussaí (RJ), os jovens também comeram menos plantas e tiveram dieta menos variada que os adultos.",
+        "mastodon": "🦎 Calango-de-muro\n🔬 Tropidurus torquatus\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Em Itacoatiara (RJ), a proporção de material vegetal na dieta aumentou com o tamanho dos lagartos. Na restinga de Grussaí (RJ), os jovens também comeram menos plantas e tiveram dieta menos variada que os adultos.\n\n#BiodiversidadeBrasileira #Répteis #MataAtlântica",
+        "instagram": "🦎 Calango-de-muro\n🔬 Tropidurus torquatus\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Em Itacoatiara (RJ), a proporção de material vegetal na dieta aumentou com o tamanho dos lagartos. Na restinga de Grussaí (RJ), os jovens também comeram menos plantas e tiveram dieta menos variada que os adultos.\n\n📚 Fontes:\nDissertação UERJ (Cunha, 2011): https://www.bdtd.uerj.br:8443/bitstream/1/5819/1/Fernanda%20Cunha_.pdf\nDissertação UERJ (Maia, 2017): https://www.bdtd.uerj.br:8443/bitstream/1/5898/1/Parcial_Marina%20C%20P%20Maia_PPGEE.pdf\n📷 Alexandre S. Michelotto (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Répteis #MataAtlântica"
+      }
+    },
+    {
+      "categoria": "aparencia",
+      "curto": "O nome torquatus quer dizer \"de colar\": muitos têm uma faixa escura com borda clara no pescoço.",
+      "longo": "O Reptile Database explica que o nome da espécie se refere a esse colar preto contornado de claro, embora nem todos os indivíduos o tenham. A espécie faz parte do grupo torquatus, com 13 espécies de Tropidurus.",
+      "fontes": [
+        {
+          "titulo": "The Reptile Database",
+          "url": "https://reptile-database.reptarium.cz/species?genus=Tropidurus&species=torquatus"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Reptile Database, comentários e etimologia: o nome se refere ao colar preto com borda clara, ausente em parte dos espécimes; grupo de espécies torquatus com 13 espécies"
+      },
+      "id": "calango-de-muro-04",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/76878834/large.jpg",
+          "alt": "Um calango-de-muro de perfil sobre uma pedra cinza, com a cabeça erguida. O corpo é marrom-escuro com pintas creme, e há uma faixa preta no pescoço; o fundo é de vegetação verde desfocada.\n\nFoto: Peter Chen 2.0 (CC BY), via iNaturalist: https://www.inaturalist.org/observations/48450973"
+        },
+        "bluesky": {
+          "principal": "🦎 Calango-de-muro\n🔬 Tropidurus torquatus\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 O nome torquatus quer dizer \"de colar\": muitos têm uma faixa escura com borda clara no pescoço.",
+          "resposta": "📚 Fonte: The Reptile Database\nhttps://reptile-database.reptarium.cz/species?genus=Tropidurus&species=torquatus\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/38961\n📷 Peter Chen 2.0 (CC BY)"
+        },
+        "x": "🦎 Calango-de-muro (Tropidurus torquatus)\n\n💡 O nome torquatus quer dizer \"de colar\": muitos têm uma faixa escura com borda clara no pescoço.",
+        "threads": "🦎 Calango-de-muro\n🔬 Tropidurus torquatus\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 O Reptile Database explica que o nome da espécie se refere a esse colar preto contornado de claro, embora nem todos os indivíduos o tenham. A espécie faz parte do grupo torquatus, com 13 espécies de Tropidurus.",
+        "mastodon": "🦎 Calango-de-muro\n🔬 Tropidurus torquatus\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 O Reptile Database explica que o nome da espécie se refere a esse colar preto contornado de claro, embora nem todos os indivíduos o tenham. A espécie faz parte do grupo torquatus, com 13 espécies de Tropidurus.\n\n#BiodiversidadeBrasileira #Répteis #MataAtlântica",
+        "instagram": "🦎 Calango-de-muro\n🔬 Tropidurus torquatus\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 O Reptile Database explica que o nome da espécie se refere a esse colar preto contornado de claro, embora nem todos os indivíduos o tenham. A espécie faz parte do grupo torquatus, com 13 espécies de Tropidurus.\n\n📚 Fontes:\nThe Reptile Database: https://reptile-database.reptarium.cz/species?genus=Tropidurus&species=torquatus\n📷 Peter Chen 2.0 (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Répteis #MataAtlântica"
+      }
+    },
+    {
+      "categoria": "comportamento",
+      "curto": "Na seca, o pico de atividade é no calor do meio-dia; nas chuvas, ele prefere o começo da manhã e o fim da tarde.",
+      "longo": "Em Itacoatiara (RJ), os calangos ficaram ativos de 12 a 14 horas por dia. Na estação seca, o pico foi entre 9h e 13h; na chuvosa, houve dois picos, entre 8h e 9h e entre 16h e 17h, nas horas de temperatura mais amena.",
+      "fontes": [
+        {
+          "titulo": "Dissertação UERJ (Cunha, 2011)",
+          "url": "https://www.bdtd.uerj.br:8443/bitstream/1/5819/1/Fernanda%20Cunha_.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo de Cunha (2011): período de atividade de 12 a 14 horas; unimodal na seca com pico entre 09:00 e 13:00; bimodal na chuvosa com picos entre 8:00–9:00 e 16:00–17:00, associados a temperaturas mais amenas"
+      },
+      "id": "calango-de-muro-05",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/613942446/large.jpg",
+          "alt": "Um calango-de-muro agarrado a um cacto espinhoso, com o corpo na vertical e a cabeça para cima. Tem o dorso marrom com manchas e o colar escuro no pescoço; atrás há outros cactos e mato verde.\n\nFoto: Paulo Nogueira (CC BY), via iNaturalist: https://www.inaturalist.org/observations/337693931"
+        },
+        "bluesky": {
+          "principal": "🦎 Calango-de-muro\n🔬 Tropidurus torquatus\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Na seca, o pico de atividade é no calor do meio-dia; nas chuvas, ele prefere o começo da manhã e o fim da tarde.",
+          "resposta": "📚 Fonte: Dissertação UERJ (Cunha, 2011)\nhttps://www.bdtd.uerj.br:8443/bitstream/1/5819/1/Fernanda%20Cunha_.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/38961\n📷 Paulo Nogueira (CC BY)"
+        },
+        "x": "🦎 Calango-de-muro (Tropidurus torquatus)\n\n💡 Na seca, o pico de atividade é no calor do meio-dia; nas chuvas, ele prefere o começo da manhã e o fim da tarde.",
+        "threads": "🦎 Calango-de-muro\n🔬 Tropidurus torquatus\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Em Itacoatiara (RJ), os calangos ficaram ativos de 12 a 14 horas por dia. Na estação seca, o pico foi entre 9h e 13h; na chuvosa, houve dois picos, entre 8h e 9h e entre 16h e 17h, nas horas de temperatura mais amena.",
+        "mastodon": "🦎 Calango-de-muro\n🔬 Tropidurus torquatus\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Em Itacoatiara (RJ), os calangos ficaram ativos de 12 a 14 horas por dia. Na estação seca, o pico foi entre 9h e 13h; na chuvosa, houve dois picos, entre 8h e 9h e entre 16h e 17h, nas horas de temperatura mais amena.\n\n#BiodiversidadeBrasileira #Répteis #MataAtlântica",
+        "instagram": "🦎 Calango-de-muro\n🔬 Tropidurus torquatus\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Em Itacoatiara (RJ), os calangos ficaram ativos de 12 a 14 horas por dia. Na estação seca, o pico foi entre 9h e 13h; na chuvosa, houve dois picos, entre 8h e 9h e entre 16h e 17h, nas horas de temperatura mais amena.\n\n📚 Fontes:\nDissertação UERJ (Cunha, 2011): https://www.bdtd.uerj.br:8443/bitstream/1/5819/1/Fernanda%20Cunha_.pdf\n📷 Paulo Nogueira (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Répteis #MataAtlântica"
+      }
+    },
+    {
+      "categoria": "habitat",
+      "curto": "Mantém o corpo a uns 34 °C quando ativo, esquentando-se mais na pedra quente do que no ar.",
+      "longo": "No Costão de Itacoatiara, a temperatura média dos calangos em atividade foi de 34,3 °C. Na seca, a temperatura do substrato explicou cerca de 48% da variação da temperatura do corpo: eles se aquecem sobretudo em contato com a rocha.",
+      "fontes": [
+        {
+          "titulo": "Dissertação UERJ (Cunha, 2011)",
+          "url": "https://www.bdtd.uerj.br:8443/bitstream/1/5819/1/Fernanda%20Cunha_.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo de Cunha (2011): temperatura média em atividade 34,3 ± 2,5 °C; substrato a fonte de calor de maior importância relativa na seca, explicando cerca de 48% da variação da temperatura corpórea; termorregulação passiva em relação ao substrato"
+      },
+      "id": "calango-de-muro-06",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/26894731/large.jpeg",
+          "alt": "Um calango-de-muro esverdeado com manchas marrons e um colar preto no pescoço, deitado sobre um tronco seco no chão de terra e pedrinhas.\n\nFoto: Alexandre S. Michelotto (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/17652462"
+        },
+        "bluesky": {
+          "principal": "🦎 Calango-de-muro\n🔬 Tropidurus torquatus\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Mantém o corpo a uns 34 °C quando ativo, esquentando-se mais na pedra quente do que no ar.",
+          "resposta": "📚 Fonte: Dissertação UERJ (Cunha, 2011)\nhttps://www.bdtd.uerj.br:8443/bitstream/1/5819/1/Fernanda%20Cunha_.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/38961\n📷 Alexandre S. Michelotto (CC BY-SA)"
+        },
+        "x": "🦎 Calango-de-muro (Tropidurus torquatus)\n\n💡 Mantém o corpo a uns 34 °C quando ativo, esquentando-se mais na pedra quente do que no ar.",
+        "threads": "🦎 Calango-de-muro\n🔬 Tropidurus torquatus\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 No Costão de Itacoatiara, a temperatura média dos calangos em atividade foi de 34,3 °C. Na seca, a temperatura do substrato explicou cerca de 48% da variação da temperatura do corpo: eles se aquecem sobretudo em contato com a rocha.",
+        "mastodon": "🦎 Calango-de-muro\n🔬 Tropidurus torquatus\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 No Costão de Itacoatiara, a temperatura média dos calangos em atividade foi de 34,3 °C. Na seca, a temperatura do substrato explicou cerca de 48% da variação da temperatura do corpo: eles se aquecem sobretudo em contato com a rocha.\n\n#BiodiversidadeBrasileira #Répteis #MataAtlântica",
+        "instagram": "🦎 Calango-de-muro\n🔬 Tropidurus torquatus\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 No Costão de Itacoatiara, a temperatura média dos calangos em atividade foi de 34,3 °C. Na seca, a temperatura do substrato explicou cerca de 48% da variação da temperatura do corpo: eles se aquecem sobretudo em contato com a rocha.\n\n📚 Fontes:\nDissertação UERJ (Cunha, 2011): https://www.bdtd.uerj.br:8443/bitstream/1/5819/1/Fernanda%20Cunha_.pdf\n📷 Alexandre S. Michelotto (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Répteis #MataAtlântica"
+      }
+    },
+    {
+      "categoria": "alimentacao",
+      "curto": "Ao longo da costa, o cardápio muda: no Norte comem mais cupins, no Sul mais besouros, lagartas e frutos.",
+      "longo": "Um estudo em 10 áreas de restinga do litoral brasileiro achou três padrões de dieta: um com muitos cupins, um com muito material vegetal e outro dominado por formigas. Os autores atribuem as diferenças sobretudo ao alimento disponível em cada lugar.",
+      "fontes": [
+        {
+          "titulo": "Biota Neotropica (Siqueira et al., 2013)",
+          "url": "https://www.redalyc.org/pdf/1991/199128991012.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo de Siqueira et al. (Biota Neotropica 13(3), 2013), texto extraído do PDF: 10 áreas costeiras; três grupos (Isoptera, material vegetal, Formicidae); populações do norte com mais itens pequenos como cupins; do sul com mais Coleoptera, larvas de Lepidoptera e frutos; variação dada principalmente pela disponibilidade de alimento"
+      },
+      "id": "calango-de-muro-07",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/76878834/large.jpg",
+          "alt": "Um calango-de-muro de perfil sobre uma pedra cinza, com a cabeça erguida. O corpo é marrom-escuro com pintas creme, e há uma faixa preta no pescoço; o fundo é de vegetação verde desfocada.\n\nFoto: Peter Chen 2.0 (CC BY), via iNaturalist: https://www.inaturalist.org/observations/48450973"
+        },
+        "bluesky": {
+          "principal": "🦎 Calango-de-muro\n🔬 Tropidurus torquatus\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Ao longo da costa, o cardápio muda: no Norte comem mais cupins, no Sul mais besouros, lagartas e frutos.",
+          "resposta": "📚 Fonte: Biota Neotropica (Siqueira et al., 2013)\nhttps://www.redalyc.org/pdf/1991/199128991012.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/38961\n📷 Peter Chen 2.0 (CC BY)"
+        },
+        "x": "🦎 Calango-de-muro (Tropidurus torquatus)\n\n💡 Ao longo da costa, o cardápio muda: no Norte comem mais cupins, no Sul mais besouros, lagartas e frutos.",
+        "threads": "🦎 Calango-de-muro\n🔬 Tropidurus torquatus\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Um estudo em 10 áreas de restinga do litoral brasileiro achou três padrões de dieta: um com muitos cupins, um com muito material vegetal e outro dominado por formigas. Os autores atribuem as diferenças sobretudo ao alimento disponível em cada lugar.",
+        "mastodon": "🦎 Calango-de-muro\n🔬 Tropidurus torquatus\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Um estudo em 10 áreas de restinga do litoral brasileiro achou três padrões de dieta: um com muitos cupins, um com muito material vegetal e outro dominado por formigas. Os autores atribuem as diferenças sobretudo ao alimento disponível em cada lugar.\n\n#BiodiversidadeBrasileira #Répteis #MataAtlântica",
+        "instagram": "🦎 Calango-de-muro\n🔬 Tropidurus torquatus\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Um estudo em 10 áreas de restinga do litoral brasileiro achou três padrões de dieta: um com muitos cupins, um com muito material vegetal e outro dominado por formigas. Os autores atribuem as diferenças sobretudo ao alimento disponível em cada lugar.\n\n📚 Fontes:\nBiota Neotropica (Siqueira et al., 2013): https://www.redalyc.org/pdf/1991/199128991012.pdf\n📷 Peter Chen 2.0 (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Répteis #MataAtlântica"
+      }
+    },
+    {
+      "categoria": "cultura",
+      "curto": "Tem mais de dez nomes populares: calango-urbano, lagarto-de-parede, taraguira, trauíra, labigó…",
+      "longo": "O Reptile Database reúne nomes usados em português para a espécie, como calango, calango-de-muro, calango-do-cerrado, calango-urbano, lagartixa-preta, lagarto-da-pedra, lagarto-de-parede, taraguira, trauíra e labigó. Muitos falam de onde ele vive: muros, paredes e pedras.",
+      "fontes": [
+        {
+          "titulo": "The Reptile Database",
+          "url": "https://reptile-database.reptarium.cz/species?genus=Tropidurus&species=torquatus"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Reptile Database, nomes comuns em português: Calango, Calango-de-Muro, Calango-do-Cerrado, Calango-Urbano, Labigó, Lagartixa, Lagartixa-Preta, Lagarto, Lagarto-da-Pedra, Lagarto-de-Parede, Taraguira, Trauíra. Em inglês: Amazon Lava Lizard"
+      },
+      "id": "calango-de-muro-08",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/613942446/large.jpg",
+          "alt": "Um calango-de-muro agarrado a um cacto espinhoso, com o corpo na vertical e a cabeça para cima. Tem o dorso marrom com manchas e o colar escuro no pescoço; atrás há outros cactos e mato verde.\n\nFoto: Paulo Nogueira (CC BY), via iNaturalist: https://www.inaturalist.org/observations/337693931"
+        },
+        "bluesky": {
+          "principal": "🦎 Calango-de-muro\n🔬 Tropidurus torquatus\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Tem mais de dez nomes populares: calango-urbano, lagarto-de-parede, taraguira, trauíra, labigó…",
+          "resposta": "📚 Fonte: The Reptile Database\nhttps://reptile-database.reptarium.cz/species?genus=Tropidurus&species=torquatus\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/38961\n📷 Paulo Nogueira (CC BY)"
+        },
+        "x": "🦎 Calango-de-muro (Tropidurus torquatus)\n\n💡 Tem mais de dez nomes populares: calango-urbano, lagarto-de-parede, taraguira, trauíra, labigó…",
+        "threads": "🦎 Calango-de-muro\n🔬 Tropidurus torquatus\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 O Reptile Database reúne nomes usados em português para a espécie, como calango, calango-de-muro, calango-do-cerrado, calango-urbano, lagartixa-preta, lagarto-da-pedra, lagarto-de-parede, taraguira, trauíra e labigó. Muitos falam de onde ele vive: muros, paredes e pedras.",
+        "mastodon": "🦎 Calango-de-muro\n🔬 Tropidurus torquatus\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 O Reptile Database reúne nomes usados em português para a espécie, como calango, calango-de-muro, calango-do-cerrado, calango-urbano, lagartixa-preta, lagarto-da-pedra, lagarto-de-parede, taraguira, trauíra e labigó. Muitos falam de onde ele vive: muros, paredes e pedras.\n\n#BiodiversidadeBrasileira #Répteis #MataAtlântica",
+        "instagram": "🦎 Calango-de-muro\n🔬 Tropidurus torquatus\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 O Reptile Database reúne nomes usados em português para a espécie, como calango, calango-de-muro, calango-do-cerrado, calango-urbano, lagartixa-preta, lagarto-da-pedra, lagarto-de-parede, taraguira, trauíra e labigó. Muitos falam de onde ele vive: muros, paredes e pedras.\n\n📚 Fontes:\nThe Reptile Database: https://reptile-database.reptarium.cz/species?genus=Tropidurus&species=torquatus\n📷 Paulo Nogueira (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Répteis #MataAtlântica"
+      }
+    },
+    {
+      "categoria": "comportamento",
+      "curto": "Caça de tocaia: passa mais tempo parado esperando a presa do que andando atrás dela.",
+      "longo": "Em Itacoatiara, o tempo médio parado foi maior que o tempo em deslocamento, e nenhum dos lagartos analisados estava de estômago vazio. Para a autora, isso combina com caçadores de espera, que comem com frequência gastando pouca energia.",
+      "fontes": [
+        {
+          "titulo": "Dissertação UERJ (Cunha, 2011)",
+          "url": "https://www.bdtd.uerj.br:8443/bitstream/1/5819/1/Fernanda%20Cunha_.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Cunha (2011): resumo, tempo médio parado maior que em deslocamento; discussão, nenhum estômago vazio, compatível com forrageadores de espreita (Huey et al., 2001). Maia (2017) também descreve estratégia intermediária com tendência a emboscada"
+      },
+      "id": "calango-de-muro-09",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/26894731/large.jpeg",
+          "alt": "Um calango-de-muro esverdeado com manchas marrons e um colar preto no pescoço, deitado sobre um tronco seco no chão de terra e pedrinhas.\n\nFoto: Alexandre S. Michelotto (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/17652462"
+        },
+        "bluesky": {
+          "principal": "🦎 Calango-de-muro\n🔬 Tropidurus torquatus\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Caça de tocaia: passa mais tempo parado esperando a presa do que andando atrás dela.",
+          "resposta": "📚 Fonte: Dissertação UERJ (Cunha, 2011)\nhttps://www.bdtd.uerj.br:8443/bitstream/1/5819/1/Fernanda%20Cunha_.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/38961\n📷 Alexandre S. Michelotto (CC BY-SA)"
+        },
+        "x": "🦎 Calango-de-muro (Tropidurus torquatus)\n\n💡 Caça de tocaia: passa mais tempo parado esperando a presa do que andando atrás dela.",
+        "threads": "🦎 Calango-de-muro\n🔬 Tropidurus torquatus\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Em Itacoatiara, o tempo médio parado foi maior que o tempo em deslocamento, e nenhum dos lagartos analisados estava de estômago vazio. Para a autora, isso combina com caçadores de espera, que comem com frequência gastando pouca energia.",
+        "mastodon": "🦎 Calango-de-muro\n🔬 Tropidurus torquatus\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Em Itacoatiara, o tempo médio parado foi maior que o tempo em deslocamento, e nenhum dos lagartos analisados estava de estômago vazio. Para a autora, isso combina com caçadores de espera, que comem com frequência gastando pouca energia.\n\n#BiodiversidadeBrasileira #Répteis #MataAtlântica",
+        "instagram": "🦎 Calango-de-muro\n🔬 Tropidurus torquatus\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Em Itacoatiara, o tempo médio parado foi maior que o tempo em deslocamento, e nenhum dos lagartos analisados estava de estômago vazio. Para a autora, isso combina com caçadores de espera, que comem com frequência gastando pouca energia.\n\n📚 Fontes:\nDissertação UERJ (Cunha, 2011): https://www.bdtd.uerj.br:8443/bitstream/1/5819/1/Fernanda%20Cunha_.pdf\n📷 Alexandre S. Michelotto (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Répteis #MataAtlântica"
+      }
+    },
+    {
+      "categoria": "alimentacao",
+      "curto": "Quanto maior a boca, maior a presa: os machos, maiores, engolem os bichos mais graúdos.",
+      "longo": "Na restinga de Grussaí (RJ), a largura da boca dos calangos teve relação positiva com o tamanho da maior presa ingerida, e os machos consumiram as maiores presas. Na espécie, os machos são maiores que as fêmeas.",
+      "fontes": [
+        {
+          "titulo": "Dissertação UERJ (Maia, 2017)",
+          "url": "https://www.bdtd.uerj.br:8443/bitstream/1/5898/1/Parcial_Marina%20C%20P%20Maia_PPGEE.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo de M. C. P. Maia (UERJ, 2017), texto extraído do PDF: 69 lagartos; regressão exponencial com relação positiva entre largura da boca e maior presa ingerida, machos consumindo as maiores presas; dimorfismo sexual em tamanho, machos maiores"
+      },
+      "id": "calango-de-muro-10",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/76878834/large.jpg",
+          "alt": "Um calango-de-muro de perfil sobre uma pedra cinza, com a cabeça erguida. O corpo é marrom-escuro com pintas creme, e há uma faixa preta no pescoço; o fundo é de vegetação verde desfocada.\n\nFoto: Peter Chen 2.0 (CC BY), via iNaturalist: https://www.inaturalist.org/observations/48450973"
+        },
+        "bluesky": {
+          "principal": "🦎 Calango-de-muro\n🔬 Tropidurus torquatus\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Quanto maior a boca, maior a presa: os machos, maiores, engolem os bichos mais graúdos.",
+          "resposta": "📚 Fonte: Dissertação UERJ (Maia, 2017)\nhttps://www.bdtd.uerj.br:8443/bitstream/1/5898/1/Parcial_Marina%20C%20P%20Maia_PPGEE.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/38961\n📷 Peter Chen 2.0 (CC BY)"
+        },
+        "x": "🦎 Calango-de-muro (Tropidurus torquatus)\n\n💡 Quanto maior a boca, maior a presa: os machos, maiores, engolem os bichos mais graúdos.",
+        "threads": "🦎 Calango-de-muro\n🔬 Tropidurus torquatus\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Na restinga de Grussaí (RJ), a largura da boca dos calangos teve relação positiva com o tamanho da maior presa ingerida, e os machos consumiram as maiores presas. Na espécie, os machos são maiores que as fêmeas.",
+        "mastodon": "🦎 Calango-de-muro\n🔬 Tropidurus torquatus\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Na restinga de Grussaí (RJ), a largura da boca dos calangos teve relação positiva com o tamanho da maior presa ingerida, e os machos consumiram as maiores presas. Na espécie, os machos são maiores que as fêmeas.\n\n#BiodiversidadeBrasileira #Répteis #MataAtlântica",
+        "instagram": "🦎 Calango-de-muro\n🔬 Tropidurus torquatus\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Na restinga de Grussaí (RJ), a largura da boca dos calangos teve relação positiva com o tamanho da maior presa ingerida, e os machos consumiram as maiores presas. Na espécie, os machos são maiores que as fêmeas.\n\n📚 Fontes:\nDissertação UERJ (Maia, 2017): https://www.bdtd.uerj.br:8443/bitstream/1/5898/1/Parcial_Marina%20C%20P%20Maia_PPGEE.pdf\n📷 Peter Chen 2.0 (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Répteis #MataAtlântica"
+      }
+    },
+    {
+      "categoria": "habitat",
+      "curto": "Vive do Brasil à Argentina, sempre em lugares abertos e ensolarados.",
+      "longo": "É um lagarto diurno, muito abundante, que prefere ambientes abertos: restingas, costões rochosos, cerrados e também muros e construções. Come invertebrados, flores e frutos.",
+      "fontes": [
+        {
+          "titulo": "Ciência Animal Brasileira (Freitas et al., 2023)",
+          "url": "https://www.scielo.br/j/cab/a/6xxqLKGtKSt4bmcj5xHhVyH/?lang=en"
+        },
+        {
+          "titulo": "The Reptile Database",
+          "url": "https://reptile-database.reptarium.cz/species?genus=Tropidurus&species=torquatus"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Freitas et al. (2023), introdução: muito abundante, do Brasil à Argentina, diurno, prefere ambientes abertos, come invertebrados, flores e frutos. Reptile Database: áreas abertas, afloramentos rochosos, areia, semiarborícola; nomes como calango-de-muro e lagarto-de-parede. Restingas e costões vêm dos estudos da UERJ"
+      },
+      "id": "calango-de-muro-11",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/613942446/large.jpg",
+          "alt": "Um calango-de-muro agarrado a um cacto espinhoso, com o corpo na vertical e a cabeça para cima. Tem o dorso marrom com manchas e o colar escuro no pescoço; atrás há outros cactos e mato verde.\n\nFoto: Paulo Nogueira (CC BY), via iNaturalist: https://www.inaturalist.org/observations/337693931"
+        },
+        "bluesky": {
+          "principal": "🦎 Calango-de-muro\n🔬 Tropidurus torquatus\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Vive do Brasil à Argentina, sempre em lugares abertos e ensolarados.",
+          "resposta": "📚 Fonte: Ciência Animal Brasileira (Freitas et al., 2023)\nhttps://www.scielo.br/j/cab/a/6xxqLKGtKSt4bmcj5xHhVyH/?lang=en\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/38961\n📷 Paulo Nogueira (CC BY)"
+        },
+        "x": "🦎 Calango-de-muro (Tropidurus torquatus)\n\n💡 Vive do Brasil à Argentina, sempre em lugares abertos e ensolarados.",
+        "threads": "🦎 Calango-de-muro\n🔬 Tropidurus torquatus\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 É um lagarto diurno, muito abundante, que prefere ambientes abertos: restingas, costões rochosos, cerrados e também muros e construções. Come invertebrados, flores e frutos.",
+        "mastodon": "🦎 Calango-de-muro\n🔬 Tropidurus torquatus\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 É um lagarto diurno, muito abundante, que prefere ambientes abertos: restingas, costões rochosos, cerrados e também muros e construções. Come invertebrados, flores e frutos.\n\n#BiodiversidadeBrasileira #Répteis #MataAtlântica",
+        "instagram": "🦎 Calango-de-muro\n🔬 Tropidurus torquatus\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 É um lagarto diurno, muito abundante, que prefere ambientes abertos: restingas, costões rochosos, cerrados e também muros e construções. Come invertebrados, flores e frutos.\n\n📚 Fontes:\nCiência Animal Brasileira (Freitas et al., 2023): https://www.scielo.br/j/cab/a/6xxqLKGtKSt4bmcj5xHhVyH/?lang=en\nThe Reptile Database: https://reptile-database.reptarium.cz/species?genus=Tropidurus&species=torquatus\n📷 Paulo Nogueira (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Répteis #MataAtlântica"
+      }
+    },
+    {
+      "categoria": "reproducao",
+      "curto": "Na Argentina, as fêmeas põem ao menos duas ninhadas por estação, com cerca de seis ovos cada.",
+      "longo": "Num estudo no Chaco úmido de Corrientes, as fêmeas só se reproduziram de julho a fevereiro, e os ovos foram os maiores já registrados para a espécie. Os machos, por outro lado, produziram esperma o ano inteiro. As populações variam muito no tamanho dos ovos e no tempo de incubação.",
+      "fontes": [
+        {
+          "titulo": "Canadian Journal of Zoology (Ortiz et al., 2014)",
+          "url": "https://agris.fao.org/search/en/records/67050d61b1dfe472e1450bca"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo no AGRIS/FAO de Ortiz et al. (2014): população de Corrientes; fêmeas reprodutivas só de julho a fevereiro, pelo menos duas ninhadas de cerca de seis ovos por estação; massa relativa da ninhada e tamanho dos ovos os maiores relatados para a espécie; ciclo masculino contínuo; populações diferem em volume dos ovos, incubação e tamanho mínimo de maturidade"
+      },
+      "id": "calango-de-muro-12",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/26894731/large.jpeg",
+          "alt": "Um calango-de-muro esverdeado com manchas marrons e um colar preto no pescoço, deitado sobre um tronco seco no chão de terra e pedrinhas.\n\nFoto: Alexandre S. Michelotto (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/17652462"
+        },
+        "bluesky": {
+          "principal": "🦎 Calango-de-muro\n🔬 Tropidurus torquatus\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Na Argentina, as fêmeas põem ao menos duas ninhadas por estação, com cerca de seis ovos cada.",
+          "resposta": "📚 Fonte: Canadian Journal of Zoology (Ortiz et al., 2014)\nhttps://agris.fao.org/search/en/records/67050d61b1dfe472e1450bca\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/38961\n📷 Alexandre S. Michelotto (CC BY-SA)"
+        },
+        "x": "🦎 Calango-de-muro (Tropidurus torquatus)\n\n💡 Na Argentina, as fêmeas põem ao menos duas ninhadas por estação, com cerca de seis ovos cada.",
+        "threads": "🦎 Calango-de-muro\n🔬 Tropidurus torquatus\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Num estudo no Chaco úmido de Corrientes, as fêmeas só se reproduziram de julho a fevereiro, e os ovos foram os maiores já registrados para a espécie. Os machos, por outro lado, produziram esperma o ano inteiro. As populações variam muito no tamanho dos ovos e no tempo de incubação.",
+        "mastodon": "🦎 Calango-de-muro\n🔬 Tropidurus torquatus\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Num estudo no Chaco úmido de Corrientes, as fêmeas só se reproduziram de julho a fevereiro, e os ovos foram os maiores já registrados para a espécie. Os machos, por outro lado, produziram esperma o ano inteiro. As populações variam muito no tamanho dos ovos e no tempo de incubação.\n\n#BiodiversidadeBrasileira #Répteis #MataAtlântica",
+        "instagram": "🦎 Calango-de-muro\n🔬 Tropidurus torquatus\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Num estudo no Chaco úmido de Corrientes, as fêmeas só se reproduziram de julho a fevereiro, e os ovos foram os maiores já registrados para a espécie. Os machos, por outro lado, produziram esperma o ano inteiro. As populações variam muito no tamanho dos ovos e no tempo de incubação.\n\n📚 Fontes:\nCanadian Journal of Zoology (Ortiz et al., 2014): https://agris.fao.org/search/en/records/67050d61b1dfe472e1450bca\n📷 Alexandre S. Michelotto (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Répteis #MataAtlântica"
+      }
+    },
+    {
+      "categoria": "aparencia",
+      "curto": "Machos e fêmeas diferem no tamanho do corpo, da cabeça e da cauda, e os machos costumam ser maiores.",
+      "longo": "Na população argentina estudada, machos e fêmeas diferiram no comprimento do corpo, no tamanho da cabeça, na distância entre as patas e no comprimento da cauda. No Rio de Janeiro, os machos também são maiores que as fêmeas.",
+      "fontes": [
+        {
+          "titulo": "Canadian Journal of Zoology (Ortiz et al., 2014)",
+          "url": "https://agris.fao.org/search/en/records/67050d61b1dfe472e1450bca"
+        },
+        {
+          "titulo": "Dissertação UERJ (Maia, 2017)",
+          "url": "https://www.bdtd.uerj.br:8443/bitstream/1/5898/1/Parcial_Marina%20C%20P%20Maia_PPGEE.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Ortiz et al. (2014), resumo: machos diferem das fêmeas em comprimento rostro-cloacal, tamanho da cabeça, distância entre membros e comprimento da cauda. Maia (2017): dimorfismo sexual em tamanho, machos maiores. O resumo de Ortiz não diz a direção de cada diferença; a de tamanho (machos maiores) vem de Maia (2017)"
+      },
+      "id": "calango-de-muro-13",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/76878834/large.jpg",
+          "alt": "Um calango-de-muro de perfil sobre uma pedra cinza, com a cabeça erguida. O corpo é marrom-escuro com pintas creme, e há uma faixa preta no pescoço; o fundo é de vegetação verde desfocada.\n\nFoto: Peter Chen 2.0 (CC BY), via iNaturalist: https://www.inaturalist.org/observations/48450973"
+        },
+        "bluesky": {
+          "principal": "🦎 Calango-de-muro\n🔬 Tropidurus torquatus\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Machos e fêmeas diferem no tamanho do corpo, da cabeça e da cauda, e os machos costumam ser maiores.",
+          "resposta": "📚 Fonte: Canadian Journal of Zoology (Ortiz et al., 2014)\nhttps://agris.fao.org/search/en/records/67050d61b1dfe472e1450bca\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/38961\n📷 Peter Chen 2.0 (CC BY)"
+        },
+        "x": "🦎 Calango-de-muro (Tropidurus torquatus)\n\n💡 Machos e fêmeas diferem no tamanho do corpo, da cabeça e da cauda, e os machos costumam ser maiores.",
+        "threads": "🦎 Calango-de-muro\n🔬 Tropidurus torquatus\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Na população argentina estudada, machos e fêmeas diferiram no comprimento do corpo, no tamanho da cabeça, na distância entre as patas e no comprimento da cauda. No Rio de Janeiro, os machos também são maiores que as fêmeas.",
+        "mastodon": "🦎 Calango-de-muro\n🔬 Tropidurus torquatus\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Na população argentina estudada, machos e fêmeas diferiram no comprimento do corpo, no tamanho da cabeça, na distância entre as patas e no comprimento da cauda. No Rio de Janeiro, os machos também são maiores que as fêmeas.\n\n#BiodiversidadeBrasileira #Répteis #MataAtlântica",
+        "instagram": "🦎 Calango-de-muro\n🔬 Tropidurus torquatus\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Na população argentina estudada, machos e fêmeas diferiram no comprimento do corpo, no tamanho da cabeça, na distância entre as patas e no comprimento da cauda. No Rio de Janeiro, os machos também são maiores que as fêmeas.\n\n📚 Fontes:\nCanadian Journal of Zoology (Ortiz et al., 2014): https://agris.fao.org/search/en/records/67050d61b1dfe472e1450bca\nDissertação UERJ (Maia, 2017): https://www.bdtd.uerj.br:8443/bitstream/1/5898/1/Parcial_Marina%20C%20P%20Maia_PPGEE.pdf\n📷 Peter Chen 2.0 (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Répteis #MataAtlântica"
+      }
+    },
+    {
+      "categoria": "papel-ecologico",
+      "curto": "Numa área degradada da Ilha da Marambaia, os calangos comiam uma variedade maior de presas.",
+      "longo": "Pesquisadores da UFRRJ compararam duas populações na restinga da Marambaia (RJ). A da área mais alterada teve nicho alimentar mais amplo e menos material vegetal na dieta, mudança que os autores ligam às transformações do ambiente.",
+      "fontes": [
+        {
+          "titulo": "Revista Brasileira de Zoologia (Carvalho et al., 2007)",
+          "url": "https://scielo.br/j/rbzool/a/VcxBFShjDQR3xWpTv3JmNjn/?lang=en"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Carvalho et al. (2007), SciELO: 69 lagartos (37 Heliporto, área perturbada; 32 Bravo-meia, preservada); amplitude de nicho maior no Heliporto (número 3,06 x 2,44; volume 2,98 x 1,52); menos material vegetal no Heliporto; diferenças atribuídas a mudanças ambientais"
+      },
+      "id": "calango-de-muro-14",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/613942446/large.jpg",
+          "alt": "Um calango-de-muro agarrado a um cacto espinhoso, com o corpo na vertical e a cabeça para cima. Tem o dorso marrom com manchas e o colar escuro no pescoço; atrás há outros cactos e mato verde.\n\nFoto: Paulo Nogueira (CC BY), via iNaturalist: https://www.inaturalist.org/observations/337693931"
+        },
+        "bluesky": {
+          "principal": "🦎 Calango-de-muro\n🔬 Tropidurus torquatus\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Numa área degradada da Ilha da Marambaia, os calangos comiam uma variedade maior de presas.",
+          "resposta": "📚 Fonte: Revista Brasileira de Zoologia (Carvalho et al., 2007)\nhttps://scielo.br/j/rbzool/a/VcxBFShjDQR3xWpTv3JmNjn/?lang=en\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/38961\n📷 Paulo Nogueira (CC BY)"
+        },
+        "x": "🦎 Calango-de-muro (Tropidurus torquatus)\n\n💡 Numa área degradada da Ilha da Marambaia, os calangos comiam uma variedade maior de presas.",
+        "threads": "🦎 Calango-de-muro\n🔬 Tropidurus torquatus\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Pesquisadores da UFRRJ compararam duas populações na restinga da Marambaia (RJ). A da área mais alterada teve nicho alimentar mais amplo e menos material vegetal na dieta, mudança que os autores ligam às transformações do ambiente.",
+        "mastodon": "🦎 Calango-de-muro\n🔬 Tropidurus torquatus\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Pesquisadores da UFRRJ compararam duas populações na restinga da Marambaia (RJ). A da área mais alterada teve nicho alimentar mais amplo e menos material vegetal na dieta, mudança que os autores ligam às transformações do ambiente.\n\n#BiodiversidadeBrasileira #Répteis #MataAtlântica",
+        "instagram": "🦎 Calango-de-muro\n🔬 Tropidurus torquatus\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Pesquisadores da UFRRJ compararam duas populações na restinga da Marambaia (RJ). A da área mais alterada teve nicho alimentar mais amplo e menos material vegetal na dieta, mudança que os autores ligam às transformações do ambiente.\n\n📚 Fontes:\nRevista Brasileira de Zoologia (Carvalho et al., 2007): https://scielo.br/j/rbzool/a/VcxBFShjDQR3xWpTv3JmNjn/?lang=en\n📷 Paulo Nogueira (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Répteis #MataAtlântica"
+      }
+    },
+    {
+      "categoria": "ciencia",
+      "curto": "Os frutos que ele come podem servir também para matar a sede em costões rochosos.",
+      "longo": "Em Itacoatiara, a autora sugere que os frutos de cacto, suculentos, sejam uma fonte de água para os calangos, ideia já levantada em outra população da espécie. As bromélias do costão também podem guardar água para eles.",
+      "fontes": [
+        {
+          "titulo": "Dissertação UERJ (Cunha, 2011)",
+          "url": "https://www.bdtd.uerj.br:8443/bitstream/1/5819/1/Fernanda%20Cunha_.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "discussão de Cunha (2011): frutos consumidos possivelmente servindo como fonte de água (cita Fialho et al., 2000, para T. torquatus); bromélias Alcantarea glaziouana como possível fonte de água livre. É hipótese dos autores, e o texto do fato diz 'podem'"
+      },
+      "id": "calango-de-muro-15",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/26894731/large.jpeg",
+          "alt": "Um calango-de-muro esverdeado com manchas marrons e um colar preto no pescoço, deitado sobre um tronco seco no chão de terra e pedrinhas.\n\nFoto: Alexandre S. Michelotto (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/17652462"
+        },
+        "bluesky": {
+          "principal": "🦎 Calango-de-muro\n🔬 Tropidurus torquatus\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Os frutos que ele come podem servir também para matar a sede em costões rochosos.",
+          "resposta": "📚 Fonte: Dissertação UERJ (Cunha, 2011)\nhttps://www.bdtd.uerj.br:8443/bitstream/1/5819/1/Fernanda%20Cunha_.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/38961\n📷 Alexandre S. Michelotto (CC BY-SA)"
+        },
+        "x": "🦎 Calango-de-muro (Tropidurus torquatus)\n\n💡 Os frutos que ele come podem servir também para matar a sede em costões rochosos.",
+        "threads": "🦎 Calango-de-muro\n🔬 Tropidurus torquatus\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Em Itacoatiara, a autora sugere que os frutos de cacto, suculentos, sejam uma fonte de água para os calangos, ideia já levantada em outra população da espécie. As bromélias do costão também podem guardar água para eles.",
+        "mastodon": "🦎 Calango-de-muro\n🔬 Tropidurus torquatus\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Em Itacoatiara, a autora sugere que os frutos de cacto, suculentos, sejam uma fonte de água para os calangos, ideia já levantada em outra população da espécie. As bromélias do costão também podem guardar água para eles.\n\n#BiodiversidadeBrasileira #Répteis #MataAtlântica",
+        "instagram": "🦎 Calango-de-muro\n🔬 Tropidurus torquatus\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Em Itacoatiara, a autora sugere que os frutos de cacto, suculentos, sejam uma fonte de água para os calangos, ideia já levantada em outra população da espécie. As bromélias do costão também podem guardar água para eles.\n\n📚 Fontes:\nDissertação UERJ (Cunha, 2011): https://www.bdtd.uerj.br:8443/bitstream/1/5819/1/Fernanda%20Cunha_.pdf\n📷 Alexandre S. Michelotto (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Répteis #MataAtlântica"
+      }
+    },
+    {
+      "categoria": "habitat",
+      "curto": "Num costão do RJ, seus lugares preferidos eram a rocha nua e as bromélias.",
+      "longo": "No Costão de Itacoatiara, no Parque Estadual da Serra da Tiririca, os microhabitats mais usados foram o substrato rochoso e as bromélias, refletindo o que havia disponível. Em outras áreas, ocupa muros, paredes, troncos e chão arenoso.",
+      "fontes": [
+        {
+          "titulo": "Dissertação UERJ (Cunha, 2011)",
+          "url": "https://www.bdtd.uerj.br:8443/bitstream/1/5819/1/Fernanda%20Cunha_.pdf"
+        },
+        {
+          "titulo": "The Reptile Database",
+          "url": "https://reptile-database.reptarium.cz/species?genus=Tropidurus&species=torquatus"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo de Cunha (2011): microhabitats mais usados foram o substrato rochoso do costão e a bromélia. Reptile Database: áreas abertas, afloramentos rochosos, areia, semiarborícola; nomes populares ligados a muros e paredes"
+      },
+      "id": "calango-de-muro-16",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/76878834/large.jpg",
+          "alt": "Um calango-de-muro de perfil sobre uma pedra cinza, com a cabeça erguida. O corpo é marrom-escuro com pintas creme, e há uma faixa preta no pescoço; o fundo é de vegetação verde desfocada.\n\nFoto: Peter Chen 2.0 (CC BY), via iNaturalist: https://www.inaturalist.org/observations/48450973"
+        },
+        "bluesky": {
+          "principal": "🦎 Calango-de-muro\n🔬 Tropidurus torquatus\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Num costão do RJ, seus lugares preferidos eram a rocha nua e as bromélias.",
+          "resposta": "📚 Fonte: Dissertação UERJ (Cunha, 2011)\nhttps://www.bdtd.uerj.br:8443/bitstream/1/5819/1/Fernanda%20Cunha_.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/38961\n📷 Peter Chen 2.0 (CC BY)"
+        },
+        "x": "🦎 Calango-de-muro (Tropidurus torquatus)\n\n💡 Num costão do RJ, seus lugares preferidos eram a rocha nua e as bromélias.",
+        "threads": "🦎 Calango-de-muro\n🔬 Tropidurus torquatus\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 No Costão de Itacoatiara, no Parque Estadual da Serra da Tiririca, os microhabitats mais usados foram o substrato rochoso e as bromélias, refletindo o que havia disponível. Em outras áreas, ocupa muros, paredes, troncos e chão arenoso.",
+        "mastodon": "🦎 Calango-de-muro\n🔬 Tropidurus torquatus\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 No Costão de Itacoatiara, no Parque Estadual da Serra da Tiririca, os microhabitats mais usados foram o substrato rochoso e as bromélias, refletindo o que havia disponível. Em outras áreas, ocupa muros, paredes, troncos e chão arenoso.\n\n#BiodiversidadeBrasileira #Répteis #MataAtlântica",
+        "instagram": "🦎 Calango-de-muro\n🔬 Tropidurus torquatus\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 No Costão de Itacoatiara, no Parque Estadual da Serra da Tiririca, os microhabitats mais usados foram o substrato rochoso e as bromélias, refletindo o que havia disponível. Em outras áreas, ocupa muros, paredes, troncos e chão arenoso.\n\n📚 Fontes:\nDissertação UERJ (Cunha, 2011): https://www.bdtd.uerj.br:8443/bitstream/1/5819/1/Fernanda%20Cunha_.pdf\nThe Reptile Database: https://reptile-database.reptarium.cz/species?genus=Tropidurus&species=torquatus\n📷 Peter Chen 2.0 (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Répteis #MataAtlântica"
+      }
+    },
+    {
+      "categoria": "reproducao",
+      "curto": "A reprodução acompanha as chuvas: o ciclo é sazonal, ligado à estação chuvosa.",
+      "longo": "Segundo a revisão na introdução de um estudo da UFJ (GO), o calango-de-muro tem ciclo reprodutivo sazonal associado à estação chuvosa. É ovíparo: as fêmeas põem ovos.",
+      "fontes": [
+        {
+          "titulo": "Ciência Animal Brasileira (Freitas et al., 2023)",
+          "url": "https://www.scielo.br/j/cab/a/6xxqLKGtKSt4bmcj5xHhVyH/?lang=en"
+        },
+        {
+          "titulo": "The Reptile Database",
+          "url": "https://reptile-database.reptarium.cz/species?genus=Tropidurus&species=torquatus"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Freitas et al. (2023), introdução: ciclo reprodutivo sazonal ligado à estação chuvosa. Reptile Database: ovíparo. Na Argentina (Ortiz et al., 2014) as fêmeas se reproduzem de julho a fevereiro"
+      },
+      "id": "calango-de-muro-17",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/613942446/large.jpg",
+          "alt": "Um calango-de-muro agarrado a um cacto espinhoso, com o corpo na vertical e a cabeça para cima. Tem o dorso marrom com manchas e o colar escuro no pescoço; atrás há outros cactos e mato verde.\n\nFoto: Paulo Nogueira (CC BY), via iNaturalist: https://www.inaturalist.org/observations/337693931"
+        },
+        "bluesky": {
+          "principal": "🦎 Calango-de-muro\n🔬 Tropidurus torquatus\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 A reprodução acompanha as chuvas: o ciclo é sazonal, ligado à estação chuvosa.",
+          "resposta": "📚 Fonte: Ciência Animal Brasileira (Freitas et al., 2023)\nhttps://www.scielo.br/j/cab/a/6xxqLKGtKSt4bmcj5xHhVyH/?lang=en\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/38961\n📷 Paulo Nogueira (CC BY)"
+        },
+        "x": "🦎 Calango-de-muro (Tropidurus torquatus)\n\n💡 A reprodução acompanha as chuvas: o ciclo é sazonal, ligado à estação chuvosa.",
+        "threads": "🦎 Calango-de-muro\n🔬 Tropidurus torquatus\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Segundo a revisão na introdução de um estudo da UFJ (GO), o calango-de-muro tem ciclo reprodutivo sazonal associado à estação chuvosa. É ovíparo: as fêmeas põem ovos.",
+        "mastodon": "🦎 Calango-de-muro\n🔬 Tropidurus torquatus\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Segundo a revisão na introdução de um estudo da UFJ (GO), o calango-de-muro tem ciclo reprodutivo sazonal associado à estação chuvosa. É ovíparo: as fêmeas põem ovos.\n\n#BiodiversidadeBrasileira #Répteis #MataAtlântica",
+        "instagram": "🦎 Calango-de-muro\n🔬 Tropidurus torquatus\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Segundo a revisão na introdução de um estudo da UFJ (GO), o calango-de-muro tem ciclo reprodutivo sazonal associado à estação chuvosa. É ovíparo: as fêmeas põem ovos.\n\n📚 Fontes:\nCiência Animal Brasileira (Freitas et al., 2023): https://www.scielo.br/j/cab/a/6xxqLKGtKSt4bmcj5xHhVyH/?lang=en\nThe Reptile Database: https://reptile-database.reptarium.cz/species?genus=Tropidurus&species=torquatus\n📷 Paulo Nogueira (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Répteis #MataAtlântica"
+      }
+    },
+    {
+      "categoria": "ciencia",
+      "curto": "O cérebro dele foi descrito em 2023: a região ligada à visão tem 14 camadas de células.",
+      "longo": "Pesquisadores da Universidade Federal de Jataí (GO) estudaram o cérebro de 15 calangos. O tecto óptico, área que processa informações visuais, tem 14 camadas, e o bulbo olfatório tem seis. O cérebro lembra o de outros lagartos, com adaptações próprias.",
+      "fontes": [
+        {
+          "titulo": "Ciência Animal Brasileira (Freitas et al., 2023)",
+          "url": "https://www.scielo.br/j/cab/a/6xxqLKGtKSt4bmcj5xHhVyH/?lang=en"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo de Freitas et al. (2023) na SciELO: 15 espécimes dissecados, oito cérebros corados; bulbos olfatórios com seis camadas; tecto óptico com 14 camadas; semelhante a outros lagartos com adaptações próprias. A função visual do tecto óptico é conhecimento geral de anatomia"
+      },
+      "id": "calango-de-muro-18",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/26894731/large.jpeg",
+          "alt": "Um calango-de-muro esverdeado com manchas marrons e um colar preto no pescoço, deitado sobre um tronco seco no chão de terra e pedrinhas.\n\nFoto: Alexandre S. Michelotto (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/17652462"
+        },
+        "bluesky": {
+          "principal": "🦎 Calango-de-muro\n🔬 Tropidurus torquatus\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 O cérebro dele foi descrito em 2023: a região ligada à visão tem 14 camadas de células.",
+          "resposta": "📚 Fonte: Ciência Animal Brasileira (Freitas et al., 2023)\nhttps://www.scielo.br/j/cab/a/6xxqLKGtKSt4bmcj5xHhVyH/?lang=en\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/38961\n📷 Alexandre S. Michelotto (CC BY-SA)"
+        },
+        "x": "🦎 Calango-de-muro (Tropidurus torquatus)\n\n💡 O cérebro dele foi descrito em 2023: a região ligada à visão tem 14 camadas de células.",
+        "threads": "🦎 Calango-de-muro\n🔬 Tropidurus torquatus\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Pesquisadores da Universidade Federal de Jataí (GO) estudaram o cérebro de 15 calangos. O tecto óptico, área que processa informações visuais, tem 14 camadas, e o bulbo olfatório tem seis. O cérebro lembra o de outros lagartos, com adaptações próprias.",
+        "mastodon": "🦎 Calango-de-muro\n🔬 Tropidurus torquatus\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Pesquisadores da Universidade Federal de Jataí (GO) estudaram o cérebro de 15 calangos. O tecto óptico, área que processa informações visuais, tem 14 camadas, e o bulbo olfatório tem seis. O cérebro lembra o de outros lagartos, com adaptações próprias.\n\n#BiodiversidadeBrasileira #Répteis #MataAtlântica",
+        "instagram": "🦎 Calango-de-muro\n🔬 Tropidurus torquatus\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Pesquisadores da Universidade Federal de Jataí (GO) estudaram o cérebro de 15 calangos. O tecto óptico, área que processa informações visuais, tem 14 camadas, e o bulbo olfatório tem seis. O cérebro lembra o de outros lagartos, com adaptações próprias.\n\n📚 Fontes:\nCiência Animal Brasileira (Freitas et al., 2023): https://www.scielo.br/j/cab/a/6xxqLKGtKSt4bmcj5xHhVyH/?lang=en\n📷 Alexandre S. Michelotto (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Répteis #MataAtlântica"
+      }
+    },
+    {
+      "categoria": "curiosidade",
+      "curto": "Descrito em 1820 sem local de origem, só ganhou um \"exemplar de referência\" muito depois, de uma lagoa no RJ.",
+      "longo": "A descrição original de 1820 não indicava a localidade-tipo. Por isso foi escolhido um neótipo, um novo exemplar de referência para o nome científico, vindo da Lagoa do Paulista, no Rio de Janeiro.",
+      "fontes": [
+        {
+          "titulo": "The Reptile Database",
+          "url": "https://reptile-database.reptarium.cz/species?genus=Tropidurus&species=torquatus"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Reptile Database: localidade-tipo não dada na descrição original de 1820; neótipo da Lagoa do Paulista, Rio de Janeiro. O ano em que o neótipo foi designado não foi conferido, por isso o texto diz 'muito depois'"
+      },
+      "id": "calango-de-muro-19",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/76878834/large.jpg",
+          "alt": "Um calango-de-muro de perfil sobre uma pedra cinza, com a cabeça erguida. O corpo é marrom-escuro com pintas creme, e há uma faixa preta no pescoço; o fundo é de vegetação verde desfocada.\n\nFoto: Peter Chen 2.0 (CC BY), via iNaturalist: https://www.inaturalist.org/observations/48450973"
+        },
+        "bluesky": {
+          "principal": "🦎 Calango-de-muro\n🔬 Tropidurus torquatus\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Descrito em 1820 sem local de origem, só ganhou um \"exemplar de referência\" muito depois, de uma lagoa no RJ.",
+          "resposta": "📚 Fonte: The Reptile Database\nhttps://reptile-database.reptarium.cz/species?genus=Tropidurus&species=torquatus\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/38961\n📷 Peter Chen 2.0 (CC BY)"
+        },
+        "x": "🦎 Calango-de-muro (Tropidurus torquatus)\n\n💡 Descrito em 1820 sem local de origem, só ganhou um \"exemplar de referência\" muito depois, de uma lagoa no RJ.",
+        "threads": "🦎 Calango-de-muro\n🔬 Tropidurus torquatus\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 A descrição original de 1820 não indicava a localidade-tipo. Por isso foi escolhido um neótipo, um novo exemplar de referência para o nome científico, vindo da Lagoa do Paulista, no Rio de Janeiro.",
+        "mastodon": "🦎 Calango-de-muro\n🔬 Tropidurus torquatus\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 A descrição original de 1820 não indicava a localidade-tipo. Por isso foi escolhido um neótipo, um novo exemplar de referência para o nome científico, vindo da Lagoa do Paulista, no Rio de Janeiro.\n\n#BiodiversidadeBrasileira #Répteis #MataAtlântica",
+        "instagram": "🦎 Calango-de-muro\n🔬 Tropidurus torquatus\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 A descrição original de 1820 não indicava a localidade-tipo. Por isso foi escolhido um neótipo, um novo exemplar de referência para o nome científico, vindo da Lagoa do Paulista, no Rio de Janeiro.\n\n📚 Fontes:\nThe Reptile Database: https://reptile-database.reptarium.cz/species?genus=Tropidurus&species=torquatus\n📷 Peter Chen 2.0 (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Répteis #MataAtlântica"
+      }
+    },
+    {
+      "categoria": "conservacao",
+      "curto": "Não está ameaçado e vive bem até em cidades, muros e áreas alteradas pelo ser humano.",
+      "longo": "A avaliação nacional do ICMBio classifica a espécie como Pouco Preocupante. Os nomes calango-urbano e calango-de-muro mostram como ele ocupa construções, e estudos na Marambaia acharam populações tanto em área preservada quanto degradada.",
+      "fontes": [
+        {
+          "titulo": "ICMBio – Livro Vermelho (via SiBBr)",
+          "url": "https://specieslist.sibbr.gov.br/speciesListItem/list/drt1572557301581"
+        },
+        {
+          "titulo": "The Reptile Database",
+          "url": "https://reptile-database.reptarium.cz/species?genus=Tropidurus&species=torquatus"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "lista do SiBBr (cache local drt1572557301581): Tropidurus torquatus LC, 2014. Reptile Database: nomes calango-urbano e calango-de-muro. Carvalho et al. (2007): populações em área preservada e perturbada."
+      },
+      "id": "calango-de-muro-20",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/613942446/large.jpg",
+          "alt": "Um calango-de-muro agarrado a um cacto espinhoso, com o corpo na vertical e a cabeça para cima. Tem o dorso marrom com manchas e o colar escuro no pescoço; atrás há outros cactos e mato verde.\n\nFoto: Paulo Nogueira (CC BY), via iNaturalist: https://www.inaturalist.org/observations/337693931"
+        },
+        "bluesky": {
+          "principal": "🦎 Calango-de-muro\n🔬 Tropidurus torquatus\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Não está ameaçado e vive bem até em cidades, muros e áreas alteradas pelo ser humano.",
+          "resposta": "📚 Fonte: ICMBio – Livro Vermelho (via SiBBr)\nhttps://specieslist.sibbr.gov.br/speciesListItem/list/drt1572557301581\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/38961\n📷 Paulo Nogueira (CC BY)"
+        },
+        "x": "🦎 Calango-de-muro (Tropidurus torquatus)\n\n💡 Não está ameaçado e vive bem até em cidades, muros e áreas alteradas pelo ser humano.",
+        "threads": "🦎 Calango-de-muro\n🔬 Tropidurus torquatus\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 A avaliação nacional do ICMBio classifica a espécie como Pouco Preocupante. Os nomes calango-urbano e calango-de-muro mostram como ele ocupa construções, e estudos na Marambaia acharam populações tanto em área preservada quanto degradada.",
+        "mastodon": "🦎 Calango-de-muro\n🔬 Tropidurus torquatus\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 A avaliação nacional do ICMBio classifica a espécie como Pouco Preocupante. Os nomes calango-urbano e calango-de-muro mostram como ele ocupa construções, e estudos na Marambaia acharam populações tanto em área preservada quanto degradada.\n\n#BiodiversidadeBrasileira #Répteis #MataAtlântica",
+        "instagram": "🦎 Calango-de-muro\n🔬 Tropidurus torquatus\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 A avaliação nacional do ICMBio classifica a espécie como Pouco Preocupante. Os nomes calango-urbano e calango-de-muro mostram como ele ocupa construções, e estudos na Marambaia acharam populações tanto em área preservada quanto degradada.\n\n📚 Fontes:\nICMBio – Livro Vermelho (via SiBBr): https://specieslist.sibbr.gov.br/speciesListItem/list/drt1572557301581\nThe Reptile Database: https://reptile-database.reptarium.cz/species?genus=Tropidurus&species=torquatus\n📷 Paulo Nogueira (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Répteis #MataAtlântica"
+      }
+    }
+  ],
+  "atualizado_em": "2026-12-10",
+  "inaturalist_taxon_id": 38961,
+  "ids": {
+    "jbrj": "65847",
+    "inaturalist": 38961,
+    "wikidata": "Q3540759"
+  },
+  "ficha": {
+    "medidas": [
+      {
+        "atributo": "peso_maximo",
+        "valor": 79.4,
+        "unidade": "g",
+        "nota": "estimada por equação alométrica comprimento→massa (Feldman et al. 2016, equação de Tropiduridae (Sensu stricto)); não é pesagem",
+        "fontes": [
+          {
+            "titulo": "SquamBase",
+            "url": "https://doi.org/10.5061/dryad.76hdr7t3b",
+            "licenca": "CC0 1.0 (Dryad/Zenodo)",
+            "versao": "1.0 (Dryad, 31/01/2024; cópia no Zenodo 10602503)"
+          }
+        ],
+        "origem": "base"
+      },
+      {
+        "atributo": "comprimento_rostro_cloaca",
+        "valor": 13.4,
+        "unidade": "cm",
+        "nota": "convertido de mm",
+        "fontes": [
+          {
+            "titulo": "SquamBase",
+            "url": "https://doi.org/10.5061/dryad.76hdr7t3b",
+            "licenca": "CC0 1.0 (Dryad/Zenodo)",
+            "versao": "1.0 (Dryad, 31/01/2024; cópia no Zenodo 10602503)"
+          }
+        ],
+        "origem": "base"
+      },
+      {
+        "atributo": "longevidade",
+        "valor": 20,
+        "unidade": "anos",
+        "nota": "origem do registro: natureza (Nature (Piantoni et al. 2019)); fonte: \"Wiederhecker et al. 2003 (3), Piantoni et al. 2019 (7 years to mature! Max 20)\"",
+        "fontes": [
+          {
+            "titulo": "SquamBase",
+            "url": "https://doi.org/10.5061/dryad.76hdr7t3b",
+            "licenca": "CC0 1.0 (Dryad/Zenodo)",
+            "versao": "1.0 (Dryad, 31/01/2024; cópia no Zenodo 10602503)"
+          }
+        ],
+        "origem": "base"
+      },
+      {
+        "atributo": "filhotes_por_ninhada",
+        "valor": 4.72,
+        "unidade": "ovos ou filhotes por ninhada",
+        "nota": "média da faixa 2.04–7.4 da fonte",
+        "fontes": [
+          {
+            "titulo": "SquamBase",
+            "url": "https://doi.org/10.5061/dryad.76hdr7t3b",
+            "licenca": "CC0 1.0 (Dryad/Zenodo)",
+            "versao": "1.0 (Dryad, 31/01/2024; cópia no Zenodo 10602503)"
+          }
+        ],
+        "origem": "base"
+      }
+    ],
+    "dieta": {
+      "valor": "onívoro",
+      "fontes": [
+        {
+          "titulo": "SquamBase",
+          "url": "https://doi.org/10.5061/dryad.76hdr7t3b",
+          "licenca": "CC0 1.0 (Dryad/Zenodo)",
+          "versao": "1.0 (Dryad, 31/01/2024; cópia no Zenodo 10602503)"
+        }
+      ],
+      "origem": "base"
+    },
+    "habitat": {
+      "valor": "arborícola, saxícola (rochas), terrestre",
+      "fontes": [
+        {
+          "titulo": "SquamBase",
+          "url": "https://doi.org/10.5061/dryad.76hdr7t3b",
+          "licenca": "CC0 1.0 (Dryad/Zenodo)",
+          "versao": "1.0 (Dryad, 31/01/2024; cópia no Zenodo 10602503)"
+        }
+      ],
+      "origem": "base"
+    },
+    "atividade": {
+      "valor": "diurna",
+      "fontes": [
+        {
+          "titulo": "SquamBase",
+          "url": "https://doi.org/10.5061/dryad.76hdr7t3b",
+          "licenca": "CC0 1.0 (Dryad/Zenodo)",
+          "versao": "1.0 (Dryad, 31/01/2024; cópia no Zenodo 10602503)"
+        }
+      ],
+      "nota": "categoria única da fonte (Diurnal/Nocturnal/Cathemeral/Crepuscular): falso = não é a principal",
+      "origem": "base"
+    },
+    "verificacao": {
+      "status": "pendente",
+      "nota": "Preenchida por script (lotes/enriquecer.mjs) a partir de fontes/base/atributos.jsonl; valores das bases citadas, ainda não conferidos.",
+      "origem": "base"
+    }
+  }
+}

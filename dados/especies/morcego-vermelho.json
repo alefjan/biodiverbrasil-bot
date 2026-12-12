@@ -1,0 +1,609 @@
+{
+  "id": "morcego-vermelho",
+  "nome": "morcego-vermelho",
+  "artigo": "o",
+  "cientifico": "Myotis ruber",
+  "grupo": "mamifero",
+  "emoji": "🦇",
+  "tipo": "surpresa",
+  "outros_nomes": [
+    "morcego-borboleta-vermelho",
+    "morcego-borboleta-avermelhado"
+  ],
+  "biomas": [
+    "Caatinga",
+    "Cerrado",
+    "Mata Atlântica",
+    "Pampa"
+  ],
+  "endemica_brasil": false,
+  "status_brasil": {
+    "sigla": "LC",
+    "fonte": {
+      "titulo": "ICMBio – Livro Vermelho (via SiBBr)",
+      "url": "https://specieslist.sibbr.gov.br/speciesListItem/list/drt1572557301581"
+    },
+    "nota": "Pouco Preocupante (LC) na avaliação nacional do ICMBio de 2013, conferida na cópia local da lista do SiBBr (fontes/sibbr-cache/drt1572557301581.json: 'Myotis ruber (É. Geoffroy, 1806)', LC, 2013) em 10/12/2026. Não consta do Anexo I da Portaria MMA 1.704/2026 (conferido no texto do PDF: os únicos Chiroptera são Furipterus horrens, Natalus macrourus, Lonchophylla bokermanni e L. dekeyseri). A Lista de Mamíferos do Brasil da SBMz (v2025-1, cópia local em fontes/base/atributos.jsonl) também dá 'status_mma_2023' LC. ATENÇÃO: a pista 'EN' do SiBBr vem de uma lista regional (fauna ameaçada da bacia do rio Doce após o rompimento da barragem de Fundão), não da lista nacional; já foi Vulnerável na lista do Ibama/Livro Vermelho de 2008 e no Rio Grande do Sul (2003). Na IUCN é NT. Nome 'morcego-vermelho' e biomas (Caatinga, Cerrado, Mata Atlântica, Pampa) da lista da SBMz (cópia local, não aberta on-line); o nome da lista da base, 'morcego-borboleta-vermelho', ficou em outros_nomes. Não é endêmica: ocorre também no Paraguai, na Argentina e no Uruguai."
+  },
+  "inaturalist_taxon_id": 40330,
+  "fotos": [
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/60186417/large.jpeg",
+      "autor": "Carlos Otávio Gussoni",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/37918607",
+      "largura": 2048,
+      "altura": 1463,
+      "descricao": "Um morcego-vermelho seguro pelas mãos de uma pessoa, com as asas cinza-escuras abertas e esticadas. O corpo é coberto de pelo alaranjado e farto, e as membranas das asas mostram finas nervuras."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/184964899/large.jpeg",
+      "autor": "William G. Borges",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/109718430",
+      "largura": 2048,
+      "altura": 1365,
+      "descricao": "Um morcego-vermelho de pelo alaranjado seguro entre dedos com luvas brancas, de boca aberta mostrando os dentes pequenos e pontudos. As asas estão dobradas junto ao corpo."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/233836411/large.jpeg",
+      "autor": "Carlos Henrique Russi",
+      "licenca": "cc0",
+      "link": "https://www.inaturalist.org/observations/136964780",
+      "largura": 1790,
+      "altura": 1771,
+      "descricao": "Close de um morcego-vermelho seguro por uma luva de tecido, com pelagem densa em tons de laranja e ferrugem. Aparecem as orelhas pontudas, os dentes e as patas com garras finas, contra um fundo preto."
+    }
+  ],
+  "fatos": [
+    {
+      "id": "morcego-vermelho-01",
+      "categoria": "reproducao",
+      "curto": "Uma mesma fêmea foi recapturada grávida quatro vezes entre 2004 e 2007, num caso com seis meses de intervalo.",
+      "longo": "Marcada no Rio Grande do Sul, ela estava grávida em outubro de 2004, 2005 e 2006 e em abril de 2007. Para os autores, a gravidez com seis meses de diferença sugere que a espécie pode ter mais de uma gestação por ano.",
+      "fontes": [
+        {
+          "titulo": "Mammalia (Bernardi et al., 2014)",
+          "url": "https://repositorio.unesp.br/bitstreams/5a9e8526-8791-4d81-8aae-ffdc6e8d3fd5/download",
+          "trecho": "The single recaptured female was pregnant in October 2004 and also in October 2005, October 2006 and April 2007.",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "PDF do artigo (repositório da UNESP): fêmea recapturada grávida em out/2004, out/2005, out/2006 e abr/2007; 'the pregnancy of one female at a 6-month interval suggests polyestry'"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/60186417/large.jpeg",
+          "alt": "Um morcego-vermelho seguro pelas mãos de uma pessoa, com as asas cinza-escuras abertas e esticadas. O corpo é coberto de pelo alaranjado e farto, e as membranas das asas mostram finas nervuras.\n\nFoto: Carlos Otávio Gussoni (CC BY), via iNaturalist: https://www.inaturalist.org/observations/37918607"
+        },
+        "bluesky": {
+          "principal": "🦇 Morcego-vermelho\n🔬 Myotis ruber\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Uma mesma fêmea foi recapturada grávida quatro vezes entre 2004 e 2007, num caso com seis meses de intervalo.",
+          "resposta": "📚 Fonte: Mammalia (Bernardi et al., 2014)\nhttps://repositorio.unesp.br/bitstreams/5a9e8526-8791-4d81-8aae-ffdc6e8d3fd5/download\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/40330\n📷 Carlos Otávio Gussoni (CC BY)"
+        },
+        "x": "🦇 Morcego-vermelho (Myotis ruber)\n\n💡 Uma mesma fêmea foi recapturada grávida quatro vezes entre 2004 e 2007, num caso com seis meses de intervalo.",
+        "threads": "🦇 Morcego-vermelho\n🔬 Myotis ruber\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Marcada no Rio Grande do Sul, ela estava grávida em outubro de 2004, 2005 e 2006 e em abril de 2007. Para os autores, a gravidez com seis meses de diferença sugere que a espécie pode ter mais de uma gestação por ano.",
+        "mastodon": "🦇 Morcego-vermelho\n🔬 Myotis ruber\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Marcada no Rio Grande do Sul, ela estava grávida em outubro de 2004, 2005 e 2006 e em abril de 2007. Para os autores, a gravidez com seis meses de diferença sugere que a espécie pode ter mais de uma gestação por ano.\n\n#BiodiversidadeBrasileira #Mamíferos #Caatinga",
+        "instagram": "🦇 Morcego-vermelho\n🔬 Myotis ruber\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Marcada no Rio Grande do Sul, ela estava grávida em outubro de 2004, 2005 e 2006 e em abril de 2007. Para os autores, a gravidez com seis meses de diferença sugere que a espécie pode ter mais de uma gestação por ano.\n\n📚 Fontes:\nMammalia (Bernardi et al., 2014): https://repositorio.unesp.br/bitstreams/5a9e8526-8791-4d81-8aae-ffdc6e8d3fd5/download\n📷 Carlos Otávio Gussoni (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Caatinga"
+      }
+    },
+    {
+      "id": "morcego-vermelho-02",
+      "categoria": "ciencia",
+      "curto": "Num estudo no Rio Grande do Sul, os 40 morcegos-vermelhos capturados vieram de só uma das 11 áreas amostradas.",
+      "longo": "Era um fragmento de floresta secundária de cerca de 35 hectares, ao longo do arroio Tunas, em Frederico Westphalen. Para os autores, isso mostra como a espécie é rara na paisagem.",
+      "fontes": [
+        {
+          "titulo": "Mammalia (Bernardi et al., 2014)",
+          "url": "https://repositorio.unesp.br/bitstreams/5a9e8526-8791-4d81-8aae-ffdc6e8d3fd5/download",
+          "trecho": "All captures were obtained in just one of the 11 sampled areas (a secondary forest fragment of approximately 35 ha covering the Tunas stream), which highlights the rarity of this species",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "PDF do artigo: 40 indivíduos capturados entre out/2004 e abr/2007 em 11 locais de Frederico Westphalen (RS), todos num único fragmento de ~35 ha"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/184964899/large.jpeg",
+          "alt": "Um morcego-vermelho de pelo alaranjado seguro entre dedos com luvas brancas, de boca aberta mostrando os dentes pequenos e pontudos. As asas estão dobradas junto ao corpo.\n\nFoto: William G. Borges (CC BY), via iNaturalist: https://www.inaturalist.org/observations/109718430"
+        },
+        "bluesky": {
+          "principal": "🦇 Morcego-vermelho\n🔬 Myotis ruber\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Num estudo no Rio Grande do Sul, os 40 morcegos-vermelhos capturados vieram de só uma das 11 áreas amostradas.",
+          "resposta": "📚 Fonte: Mammalia (Bernardi et al., 2014)\nhttps://repositorio.unesp.br/bitstreams/5a9e8526-8791-4d81-8aae-ffdc6e8d3fd5/download\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/40330\n📷 William G. Borges (CC BY)"
+        },
+        "x": "🦇 Morcego-vermelho (Myotis ruber)\n\n💡 Num estudo no Rio Grande do Sul, os 40 morcegos-vermelhos capturados vieram de só uma das 11 áreas amostradas.",
+        "threads": "🦇 Morcego-vermelho\n🔬 Myotis ruber\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Era um fragmento de floresta secundária de cerca de 35 hectares, ao longo do arroio Tunas, em Frederico Westphalen. Para os autores, isso mostra como a espécie é rara na paisagem.",
+        "mastodon": "🦇 Morcego-vermelho\n🔬 Myotis ruber\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Era um fragmento de floresta secundária de cerca de 35 hectares, ao longo do arroio Tunas, em Frederico Westphalen. Para os autores, isso mostra como a espécie é rara na paisagem.\n\n#BiodiversidadeBrasileira #Mamíferos #Caatinga",
+        "instagram": "🦇 Morcego-vermelho\n🔬 Myotis ruber\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Era um fragmento de floresta secundária de cerca de 35 hectares, ao longo do arroio Tunas, em Frederico Westphalen. Para os autores, isso mostra como a espécie é rara na paisagem.\n\n📚 Fontes:\nMammalia (Bernardi et al., 2014): https://repositorio.unesp.br/bitstreams/5a9e8526-8791-4d81-8aae-ffdc6e8d3fd5/download\n📷 William G. Borges (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Caatinga"
+      }
+    },
+    {
+      "id": "morcego-vermelho-03",
+      "categoria": "ciencia",
+      "curto": "Seus chamados de ecolocalização duram uns 5 milésimos de segundo e ficam entre 58 e 65 kHz.",
+      "longo": "Cada chamado começa com uma varredura rápida de frequência e termina com um trecho curto de frequência constante.",
+      "fontes": [
+        {
+          "titulo": "Handbook of the Mammals of the World, v. 9 (via Zenodo)",
+          "url": "https://zenodo.org/records/6402935",
+          "trecho": "lowest frequency of 58 kHz, highest frequency of 65 kHz, and call duration of 5 milliseconds",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "conta da espécie no HMW vol. 9 (Wilson & Mittermeier, 2019), lida pelo Zenodo/Plazi com a ferramenta de leitura de páginas (trecho citado por ela, não copiado do PDF): chamados com componente de FM forte e final curto de frequência constante, médias de 58–65 kHz e 5 ms"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/233836411/large.jpeg",
+          "alt": "Close de um morcego-vermelho seguro por uma luva de tecido, com pelagem densa em tons de laranja e ferrugem. Aparecem as orelhas pontudas, os dentes e as patas com garras finas, contra um fundo preto.\n\nFoto: Carlos Henrique Russi (CC0), via iNaturalist: https://www.inaturalist.org/observations/136964780"
+        },
+        "bluesky": {
+          "principal": "🦇 Morcego-vermelho\n🔬 Myotis ruber\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Seus chamados de ecolocalização duram uns 5 milésimos de segundo e ficam entre 58 e 65 kHz.",
+          "resposta": "📚 Fonte: Handbook of the Mammals of the World, v. 9 (via Zenodo)\nhttps://zenodo.org/records/6402935\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/40330\n📷 Carlos Henrique Russi (CC0)"
+        },
+        "x": "🦇 Morcego-vermelho (Myotis ruber)\n\n💡 Seus chamados de ecolocalização duram uns 5 milésimos de segundo e ficam entre 58 e 65 kHz.",
+        "threads": "🦇 Morcego-vermelho\n🔬 Myotis ruber\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Cada chamado começa com uma varredura rápida de frequência e termina com um trecho curto de frequência constante.",
+        "mastodon": "🦇 Morcego-vermelho\n🔬 Myotis ruber\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Cada chamado começa com uma varredura rápida de frequência e termina com um trecho curto de frequência constante.\n\n#BiodiversidadeBrasileira #Mamíferos #Caatinga",
+        "instagram": "🦇 Morcego-vermelho\n🔬 Myotis ruber\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Cada chamado começa com uma varredura rápida de frequência e termina com um trecho curto de frequência constante.\n\n📚 Fontes:\nHandbook of the Mammals of the World, v. 9 (via Zenodo): https://zenodo.org/records/6402935\n📷 Carlos Henrique Russi (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Caatinga"
+      }
+    },
+    {
+      "id": "morcego-vermelho-04",
+      "categoria": "alimentacao",
+      "curto": "Caça insetos em pleno voo, sobretudo besouros e moscas, sobre a mata e sobre a água.",
+      "longo": "Os dados de dieta são do sul do Brasil. A espécie forrageia em áreas de floresta e sobre corpos d'água.",
+      "fontes": [
+        {
+          "titulo": "Handbook of the Mammals of the World, v. 9 (via Zenodo)",
+          "url": "https://zenodo.org/records/6402935",
+          "trecho": "In southern Brazil, diets include various insects, particularly Coleoptera and Diptera, caught in flight.",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "HMW vol. 9 pelo Zenodo, seção Food and Feeding: 'Red Myotis forage in forested areas and over water'; besouros (Coleoptera) e moscas (Diptera) capturados em voo no sul do Brasil"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/60186417/large.jpeg",
+          "alt": "Um morcego-vermelho seguro pelas mãos de uma pessoa, com as asas cinza-escuras abertas e esticadas. O corpo é coberto de pelo alaranjado e farto, e as membranas das asas mostram finas nervuras.\n\nFoto: Carlos Otávio Gussoni (CC BY), via iNaturalist: https://www.inaturalist.org/observations/37918607"
+        },
+        "bluesky": {
+          "principal": "🦇 Morcego-vermelho\n🔬 Myotis ruber\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Caça insetos em pleno voo, sobretudo besouros e moscas, sobre a mata e sobre a água.",
+          "resposta": "📚 Fonte: Handbook of the Mammals of the World, v. 9 (via Zenodo)\nhttps://zenodo.org/records/6402935\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/40330\n📷 Carlos Otávio Gussoni (CC BY)"
+        },
+        "x": "🦇 Morcego-vermelho (Myotis ruber)\n\n💡 Caça insetos em pleno voo, sobretudo besouros e moscas, sobre a mata e sobre a água.",
+        "threads": "🦇 Morcego-vermelho\n🔬 Myotis ruber\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Os dados de dieta são do sul do Brasil. A espécie forrageia em áreas de floresta e sobre corpos d'água.",
+        "mastodon": "🦇 Morcego-vermelho\n🔬 Myotis ruber\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Os dados de dieta são do sul do Brasil. A espécie forrageia em áreas de floresta e sobre corpos d'água.\n\n#BiodiversidadeBrasileira #Mamíferos #Caatinga",
+        "instagram": "🦇 Morcego-vermelho\n🔬 Myotis ruber\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Os dados de dieta são do sul do Brasil. A espécie forrageia em áreas de floresta e sobre corpos d'água.\n\n📚 Fontes:\nHandbook of the Mammals of the World, v. 9 (via Zenodo): https://zenodo.org/records/6402935\n📷 Carlos Otávio Gussoni (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Caatinga"
+      }
+    },
+    {
+      "id": "morcego-vermelho-05",
+      "categoria": "aparencia",
+      "curto": "O pelo das costas tem a base cor de ferrugem, e as membranas das asas são castanho-canela.",
+      "longo": "Os pelos do dorso têm dois tons sutis: a base ruiva ocupa cerca de dois terços do comprimento, e a ponta é só um pouco mais clara. Em inglês, a espécie se chama Red Myotis.",
+      "fontes": [
+        {
+          "titulo": "Handbook of the Mammals of the World, v. 9 (via Zenodo)",
+          "url": "https://zenodo.org/records/6402935",
+          "trecho": "Dorsal hairs are subtly bicolored, with russet bases (two-thirds total length) and only slightly lighter tips. (...) Membranes are cinnamon-brown",
+          "acessado_em": "2026-12-10"
+        },
+        {
+          "titulo": "Mammal Diversity Database",
+          "url": "https://www.mammaldiversity.org/taxon/1005464",
+          "trecho": "Myotis ruber (É. Geoffroy Saint-Hilaire, 1806) Red Myotis",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "HMW vol. 9 pelo Zenodo, seção Descriptive notes; nome inglês no MDD"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/184964899/large.jpeg",
+          "alt": "Um morcego-vermelho de pelo alaranjado seguro entre dedos com luvas brancas, de boca aberta mostrando os dentes pequenos e pontudos. As asas estão dobradas junto ao corpo.\n\nFoto: William G. Borges (CC BY), via iNaturalist: https://www.inaturalist.org/observations/109718430"
+        },
+        "bluesky": {
+          "principal": "🦇 Morcego-vermelho\n🔬 Myotis ruber\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 O pelo das costas tem a base cor de ferrugem, e as membranas das asas são castanho-canela.",
+          "resposta": "📚 Fonte: Handbook of the Mammals of the World, v. 9 (via Zenodo)\nhttps://zenodo.org/records/6402935\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/40330\n📷 William G. Borges (CC BY)"
+        },
+        "x": "🦇 Morcego-vermelho (Myotis ruber)\n\n💡 O pelo das costas tem a base cor de ferrugem, e as membranas das asas são castanho-canela.",
+        "threads": "🦇 Morcego-vermelho\n🔬 Myotis ruber\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Os pelos do dorso têm dois tons sutis: a base ruiva ocupa cerca de dois terços do comprimento, e a ponta é só um pouco mais clara. Em inglês, a espécie se chama Red Myotis.",
+        "mastodon": "🦇 Morcego-vermelho\n🔬 Myotis ruber\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Os pelos do dorso têm dois tons sutis: a base ruiva ocupa cerca de dois terços do comprimento, e a ponta é só um pouco mais clara. Em inglês, a espécie se chama Red Myotis.\n\n#BiodiversidadeBrasileira #Mamíferos #Caatinga",
+        "instagram": "🦇 Morcego-vermelho\n🔬 Myotis ruber\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Os pelos do dorso têm dois tons sutis: a base ruiva ocupa cerca de dois terços do comprimento, e a ponta é só um pouco mais clara. Em inglês, a espécie se chama Red Myotis.\n\n📚 Fontes:\nHandbook of the Mammals of the World, v. 9 (via Zenodo): https://zenodo.org/records/6402935\nMammal Diversity Database: https://www.mammaldiversity.org/taxon/1005464\n📷 William G. Borges (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Caatinga"
+      }
+    },
+    {
+      "id": "morcego-vermelho-06",
+      "categoria": "conservacao",
+      "curto": "Na lista global da IUCN é Quase Ameaçado: depende de habitats frágeis, que vêm sendo convertidos pelo ser humano.",
+      "longo": "Entre as medidas recomendadas para conservá-lo estão proteger o habitat e pesquisar mais sobre a biologia, a ecologia e a distribuição da espécie.",
+      "fontes": [
+        {
+          "titulo": "Handbook of the Mammals of the World, v. 9 (via Zenodo)",
+          "url": "https://zenodo.org/records/6402935",
+          "trecho": "it is dependent on highly fragile habitat and is in significant decline due to habitat conversion by humans",
+          "acessado_em": "2026-12-10"
+        },
+        {
+          "titulo": "Mammalia (Bernardi et al., 2014)",
+          "url": "https://repositorio.unesp.br/bitstreams/5a9e8526-8791-4d81-8aae-ffdc6e8d3fd5/download",
+          "trecho": "Among the recommended measures for its conservation are the protection of its habitat and research involving biology, ecology and geographic distribution",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "HMW vol. 9 (Status and Conservation: Near Threatened na IUCN, habitat frágil, declínio pela conversão do habitat); Bernardi et al. 2014, medidas recomendadas"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/233836411/large.jpeg",
+          "alt": "Close de um morcego-vermelho seguro por uma luva de tecido, com pelagem densa em tons de laranja e ferrugem. Aparecem as orelhas pontudas, os dentes e as patas com garras finas, contra um fundo preto.\n\nFoto: Carlos Henrique Russi (CC0), via iNaturalist: https://www.inaturalist.org/observations/136964780"
+        },
+        "bluesky": {
+          "principal": "🦇 Morcego-vermelho\n🔬 Myotis ruber\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Na lista global da IUCN é Quase Ameaçado: depende de habitats frágeis, que vêm sendo convertidos pelo ser humano.",
+          "resposta": "📚 Fonte: Handbook of the Mammals of the World, v. 9 (via Zenodo)\nhttps://zenodo.org/records/6402935\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/40330\n📷 Carlos Henrique Russi (CC0)"
+        },
+        "x": "🦇 Morcego-vermelho (Myotis ruber)\n\n💡 Na lista global da IUCN é Quase Ameaçado: depende de habitats frágeis, que vêm sendo convertidos pelo ser humano.",
+        "threads": "🦇 Morcego-vermelho\n🔬 Myotis ruber\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Entre as medidas recomendadas para conservá-lo estão proteger o habitat e pesquisar mais sobre a biologia, a ecologia e a distribuição da espécie.",
+        "mastodon": "🦇 Morcego-vermelho\n🔬 Myotis ruber\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Entre as medidas recomendadas para conservá-lo estão proteger o habitat e pesquisar mais sobre a biologia, a ecologia e a distribuição da espécie.\n\n#BiodiversidadeBrasileira #Mamíferos #Caatinga",
+        "instagram": "🦇 Morcego-vermelho\n🔬 Myotis ruber\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Entre as medidas recomendadas para conservá-lo estão proteger o habitat e pesquisar mais sobre a biologia, a ecologia e a distribuição da espécie.\n\n📚 Fontes:\nHandbook of the Mammals of the World, v. 9 (via Zenodo): https://zenodo.org/records/6402935\nMammalia (Bernardi et al., 2014): https://repositorio.unesp.br/bitstreams/5a9e8526-8791-4d81-8aae-ffdc6e8d3fd5/download\n📷 Carlos Henrique Russi (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Caatinga"
+      }
+    },
+    {
+      "id": "morcego-vermelho-07",
+      "categoria": "reproducao",
+      "curto": "Num estudo no Rio Grande do Sul, 17 fêmeas grávidas foram capturadas, a maioria no mês de outubro.",
+      "longo": "Antes desse trabalho, o dado mais relevante sobre a reprodução era uma fêmea amamentando no norte do Paraná, no começo de novembro. Mesmo assim, os autores dizem que os dados não bastam para definir o padrão reprodutivo da espécie.",
+      "fontes": [
+        {
+          "titulo": "Mammalia (Bernardi et al., 2014)",
+          "url": "https://repositorio.unesp.br/bitstreams/5a9e8526-8791-4d81-8aae-ffdc6e8d3fd5/download",
+          "trecho": "Pregnant females (n = 17) were observed mainly in October in different years.",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "PDF: 17 grávidas (out/2004: 4, out/2005: 6, nov/2005: 1, jun/2006: 1, set/2006: 2, out/2006: 3); registro anterior de fêmea lactante em novembro no Parque Estadual Mata dos Godoy (Reis et al. 2003); 'our data do not allow us to assign conclusive reproductive patterns'"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/60186417/large.jpeg",
+          "alt": "Um morcego-vermelho seguro pelas mãos de uma pessoa, com as asas cinza-escuras abertas e esticadas. O corpo é coberto de pelo alaranjado e farto, e as membranas das asas mostram finas nervuras.\n\nFoto: Carlos Otávio Gussoni (CC BY), via iNaturalist: https://www.inaturalist.org/observations/37918607"
+        },
+        "bluesky": {
+          "principal": "🦇 Morcego-vermelho\n🔬 Myotis ruber\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Num estudo no Rio Grande do Sul, 17 fêmeas grávidas foram capturadas, a maioria no mês de outubro.",
+          "resposta": "📚 Fonte: Mammalia (Bernardi et al., 2014)\nhttps://repositorio.unesp.br/bitstreams/5a9e8526-8791-4d81-8aae-ffdc6e8d3fd5/download\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/40330\n📷 Carlos Otávio Gussoni (CC BY)"
+        },
+        "x": "🦇 Morcego-vermelho (Myotis ruber)\n\n💡 Num estudo no Rio Grande do Sul, 17 fêmeas grávidas foram capturadas, a maioria no mês de outubro.",
+        "threads": "🦇 Morcego-vermelho\n🔬 Myotis ruber\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Antes desse trabalho, o dado mais relevante sobre a reprodução era uma fêmea amamentando no norte do Paraná, no começo de novembro. Mesmo assim, os autores dizem que os dados não bastam para definir o padrão reprodutivo da espécie.",
+        "mastodon": "🦇 Morcego-vermelho\n🔬 Myotis ruber\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Antes desse trabalho, o dado mais relevante sobre a reprodução era uma fêmea amamentando no norte do Paraná, no começo de novembro. Mesmo assim, os autores dizem que os dados não bastam para definir o padrão reprodutivo da espécie.\n\n#BiodiversidadeBrasileira #Mamíferos #Caatinga",
+        "instagram": "🦇 Morcego-vermelho\n🔬 Myotis ruber\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Antes desse trabalho, o dado mais relevante sobre a reprodução era uma fêmea amamentando no norte do Paraná, no começo de novembro. Mesmo assim, os autores dizem que os dados não bastam para definir o padrão reprodutivo da espécie.\n\n📚 Fontes:\nMammalia (Bernardi et al., 2014): https://repositorio.unesp.br/bitstreams/5a9e8526-8791-4d81-8aae-ffdc6e8d3fd5/download\n📷 Carlos Otávio Gussoni (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Caatinga"
+      }
+    },
+    {
+      "id": "morcego-vermelho-08",
+      "categoria": "habitat",
+      "curto": "Abriga-se em ocos de árvores, frestas de rochas e até em construções humanas, como telhados de casas.",
+      "longo": "Os registros indicam que a espécie tem forte ligação com ambientes subtropicais.",
+      "fontes": [
+        {
+          "titulo": "Handbook of the Mammals of the World, v. 9 (via Zenodo)",
+          "url": "https://zenodo.org/records/6402935",
+          "trecho": "Roosts include hollow trees, cracks in rocks, and human structures (e.g. house roofs).",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "HMW vol. 9 pelo Zenodo: abrigos e 'Records indicate that the Red Myotis has strong association with subtropical habitats'"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/184964899/large.jpeg",
+          "alt": "Um morcego-vermelho de pelo alaranjado seguro entre dedos com luvas brancas, de boca aberta mostrando os dentes pequenos e pontudos. As asas estão dobradas junto ao corpo.\n\nFoto: William G. Borges (CC BY), via iNaturalist: https://www.inaturalist.org/observations/109718430"
+        },
+        "bluesky": {
+          "principal": "🦇 Morcego-vermelho\n🔬 Myotis ruber\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Abriga-se em ocos de árvores, frestas de rochas e até em construções humanas, como telhados de casas.",
+          "resposta": "📚 Fonte: Handbook of the Mammals of the World, v. 9 (via Zenodo)\nhttps://zenodo.org/records/6402935\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/40330\n📷 William G. Borges (CC BY)"
+        },
+        "x": "🦇 Morcego-vermelho (Myotis ruber)\n\n💡 Abriga-se em ocos de árvores, frestas de rochas e até em construções humanas, como telhados de casas.",
+        "threads": "🦇 Morcego-vermelho\n🔬 Myotis ruber\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Os registros indicam que a espécie tem forte ligação com ambientes subtropicais.",
+        "mastodon": "🦇 Morcego-vermelho\n🔬 Myotis ruber\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Os registros indicam que a espécie tem forte ligação com ambientes subtropicais.\n\n#BiodiversidadeBrasileira #Mamíferos #Caatinga",
+        "instagram": "🦇 Morcego-vermelho\n🔬 Myotis ruber\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Os registros indicam que a espécie tem forte ligação com ambientes subtropicais.\n\n📚 Fontes:\nHandbook of the Mammals of the World, v. 9 (via Zenodo): https://zenodo.org/records/6402935\n📷 William G. Borges (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Caatinga"
+      }
+    },
+    {
+      "id": "morcego-vermelho-09",
+      "categoria": "aparencia",
+      "curto": "É um morcego pequeno: um adulto pesa de 5 a 9 gramas, e a cauda mede de 3,3 a 4,4 cm.",
+      "longo": "A orelha mede de 11 a 14 mm, e o pé, de 7 a 10 mm.",
+      "fontes": [
+        {
+          "titulo": "Handbook of the Mammals of the World, v. 9 (via Zenodo)",
+          "url": "https://zenodo.org/records/6402935",
+          "trecho": "tail 33-44 mm, ear 11-14 mm, hindfoot 7-10 mm (...) weight 5-9 g",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "HMW vol. 9 pelo Zenodo, medidas; o comprimento de cabeça-corpo e o do antebraço vieram com erro de OCR e ficaram de fora"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/233836411/large.jpeg",
+          "alt": "Close de um morcego-vermelho seguro por uma luva de tecido, com pelagem densa em tons de laranja e ferrugem. Aparecem as orelhas pontudas, os dentes e as patas com garras finas, contra um fundo preto.\n\nFoto: Carlos Henrique Russi (CC0), via iNaturalist: https://www.inaturalist.org/observations/136964780"
+        },
+        "bluesky": {
+          "principal": "🦇 Morcego-vermelho\n🔬 Myotis ruber\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 É um morcego pequeno: um adulto pesa de 5 a 9 gramas, e a cauda mede de 3,3 a 4,4 cm.",
+          "resposta": "📚 Fonte: Handbook of the Mammals of the World, v. 9 (via Zenodo)\nhttps://zenodo.org/records/6402935\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/40330\n📷 Carlos Henrique Russi (CC0)"
+        },
+        "x": "🦇 Morcego-vermelho (Myotis ruber)\n\n💡 É um morcego pequeno: um adulto pesa de 5 a 9 gramas, e a cauda mede de 3,3 a 4,4 cm.",
+        "threads": "🦇 Morcego-vermelho\n🔬 Myotis ruber\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 A orelha mede de 11 a 14 mm, e o pé, de 7 a 10 mm.",
+        "mastodon": "🦇 Morcego-vermelho\n🔬 Myotis ruber\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 A orelha mede de 11 a 14 mm, e o pé, de 7 a 10 mm.\n\n#BiodiversidadeBrasileira #Mamíferos #Caatinga",
+        "instagram": "🦇 Morcego-vermelho\n🔬 Myotis ruber\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 A orelha mede de 11 a 14 mm, e o pé, de 7 a 10 mm.\n\n📚 Fontes:\nHandbook of the Mammals of the World, v. 9 (via Zenodo): https://zenodo.org/records/6402935\n📷 Carlos Henrique Russi (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Caatinga"
+      }
+    },
+    {
+      "id": "morcego-vermelho-10",
+      "categoria": "comportamento",
+      "curto": "No Uruguai, uma colônia de morcegos-vermelhos foi encontrada abrigada num galpão na periferia de uma cidade.",
+      "longo": "O registro está no Handbook of the Mammals of the World, no volume dedicado aos morcegos.",
+      "fontes": [
+        {
+          "titulo": "Handbook of the Mammals of the World, v. 9 (via Zenodo)",
+          "url": "https://zenodo.org/records/6402935",
+          "trecho": "A colony of Red Myotis roosted in a peri-urban shed in Uruguay",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "HMW vol. 9 pelo Zenodo, seção Movements, Home range and Social organization. A ferramenta de leitura também disse que o galpão era dividido com outras duas espécies de morcego; ficou de fora por falta de trecho literal"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/60186417/large.jpeg",
+          "alt": "Um morcego-vermelho seguro pelas mãos de uma pessoa, com as asas cinza-escuras abertas e esticadas. O corpo é coberto de pelo alaranjado e farto, e as membranas das asas mostram finas nervuras.\n\nFoto: Carlos Otávio Gussoni (CC BY), via iNaturalist: https://www.inaturalist.org/observations/37918607"
+        },
+        "bluesky": {
+          "principal": "🦇 Morcego-vermelho\n🔬 Myotis ruber\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 No Uruguai, uma colônia de morcegos-vermelhos foi encontrada abrigada num galpão na periferia de uma cidade.",
+          "resposta": "📚 Fonte: Handbook of the Mammals of the World, v. 9 (via Zenodo)\nhttps://zenodo.org/records/6402935\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/40330\n📷 Carlos Otávio Gussoni (CC BY)"
+        },
+        "x": "🦇 Morcego-vermelho (Myotis ruber)\n\n💡 No Uruguai, uma colônia de morcegos-vermelhos foi encontrada abrigada num galpão na periferia de uma cidade.",
+        "threads": "🦇 Morcego-vermelho\n🔬 Myotis ruber\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 O registro está no Handbook of the Mammals of the World, no volume dedicado aos morcegos.",
+        "mastodon": "🦇 Morcego-vermelho\n🔬 Myotis ruber\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 O registro está no Handbook of the Mammals of the World, no volume dedicado aos morcegos.\n\n#BiodiversidadeBrasileira #Mamíferos #Caatinga",
+        "instagram": "🦇 Morcego-vermelho\n🔬 Myotis ruber\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 O registro está no Handbook of the Mammals of the World, no volume dedicado aos morcegos.\n\n📚 Fontes:\nHandbook of the Mammals of the World, v. 9 (via Zenodo): https://zenodo.org/records/6402935\n📷 Carlos Otávio Gussoni (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Caatinga"
+      }
+    },
+    {
+      "id": "morcego-vermelho-11",
+      "categoria": "habitat",
+      "curto": "Vive no Nordeste, Sudeste e Sul do Brasil, no leste do Paraguai, no nordeste da Argentina e no Uruguai.",
+      "longo": "No Brasil, a Lista de Mamíferos da SBMz registra a espécie da Paraíba e de Pernambuco até o Rio Grande do Sul.",
+      "fontes": [
+        {
+          "titulo": "Handbook of the Mammals of the World, v. 9 (via Zenodo)",
+          "url": "https://zenodo.org/records/6402935",
+          "trecho": "NE, SE & S Brazil, E Paraguay, NE Argentina, and Uruguay.",
+          "acessado_em": "2026-12-10"
+        },
+        {
+          "titulo": "Mammalia (Bernardi et al., 2014)",
+          "url": "https://repositorio.unesp.br/bitstreams/5a9e8526-8791-4d81-8aae-ffdc6e8d3fd5/download",
+          "trecho": "Myotis ruber (É. Geoffroy, 1806) is distributed across southeastern Paraguay, northeastern Argentina, west Uruguay and southern, southeastern and northeastern Brazil",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "HMW (Distribution) e Bernardi et al. 2014; UFs (BA, ES, MG, PB, PE, PR, RJ, RS, SC, SP) da Lista de Mamíferos do Brasil da SBMz, cópia local em fontes/base/atributos.jsonl, não aberta on-line"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/184964899/large.jpeg",
+          "alt": "Um morcego-vermelho de pelo alaranjado seguro entre dedos com luvas brancas, de boca aberta mostrando os dentes pequenos e pontudos. As asas estão dobradas junto ao corpo.\n\nFoto: William G. Borges (CC BY), via iNaturalist: https://www.inaturalist.org/observations/109718430"
+        },
+        "bluesky": {
+          "principal": "🦇 Morcego-vermelho\n🔬 Myotis ruber\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Vive no Nordeste, Sudeste e Sul do Brasil, no leste do Paraguai, no nordeste da Argentina e no Uruguai.",
+          "resposta": "📚 Fonte: Handbook of the Mammals of the World, v. 9 (via Zenodo)\nhttps://zenodo.org/records/6402935\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/40330\n📷 William G. Borges (CC BY)"
+        },
+        "x": "🦇 Morcego-vermelho (Myotis ruber)\n\n💡 Vive no Nordeste, Sudeste e Sul do Brasil, no leste do Paraguai, no nordeste da Argentina e no Uruguai.",
+        "threads": "🦇 Morcego-vermelho\n🔬 Myotis ruber\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 No Brasil, a Lista de Mamíferos da SBMz registra a espécie da Paraíba e de Pernambuco até o Rio Grande do Sul.",
+        "mastodon": "🦇 Morcego-vermelho\n🔬 Myotis ruber\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 No Brasil, a Lista de Mamíferos da SBMz registra a espécie da Paraíba e de Pernambuco até o Rio Grande do Sul.\n\n#BiodiversidadeBrasileira #Mamíferos #Caatinga",
+        "instagram": "🦇 Morcego-vermelho\n🔬 Myotis ruber\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 No Brasil, a Lista de Mamíferos da SBMz registra a espécie da Paraíba e de Pernambuco até o Rio Grande do Sul.\n\n📚 Fontes:\nHandbook of the Mammals of the World, v. 9 (via Zenodo): https://zenodo.org/records/6402935\nMammalia (Bernardi et al., 2014): https://repositorio.unesp.br/bitstreams/5a9e8526-8791-4d81-8aae-ffdc6e8d3fd5/download\n📷 William G. Borges (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Caatinga"
+      }
+    },
+    {
+      "id": "morcego-vermelho-12",
+      "categoria": "curiosidade",
+      "curto": "Embora ocorra numa área grande da América do Sul, é raro, e sua biologia e ecologia são praticamente desconhecidas.",
+      "longo": "Nos inventários de morcegos, a espécie costuma aparecer com poucos exemplares.",
+      "fontes": [
+        {
+          "titulo": "Mammalia (Bernardi et al., 2014)",
+          "url": "https://repositorio.unesp.br/bitstreams/5a9e8526-8791-4d81-8aae-ffdc6e8d3fd5/download",
+          "trecho": "it seems to be a rare species (...) usually represented in inventories by only a few specimens (...) the biology and ecology of this species are virtually unknown",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "PDF, introdução: distribuição relativamente ampla, espécie rara, poucos exemplares em inventários, biologia e ecologia praticamente desconhecidas"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/233836411/large.jpeg",
+          "alt": "Close de um morcego-vermelho seguro por uma luva de tecido, com pelagem densa em tons de laranja e ferrugem. Aparecem as orelhas pontudas, os dentes e as patas com garras finas, contra um fundo preto.\n\nFoto: Carlos Henrique Russi (CC0), via iNaturalist: https://www.inaturalist.org/observations/136964780"
+        },
+        "bluesky": {
+          "principal": "🦇 Morcego-vermelho\n🔬 Myotis ruber\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Embora ocorra numa área grande da América do Sul, é raro, e sua biologia e ecologia são praticamente desconhecidas.",
+          "resposta": "📚 Fonte: Mammalia (Bernardi et al., 2014)\nhttps://repositorio.unesp.br/bitstreams/5a9e8526-8791-4d81-8aae-ffdc6e8d3fd5/download\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/40330\n📷 Carlos Henrique Russi (CC0)"
+        },
+        "x": "🦇 Morcego-vermelho (Myotis ruber)\n\n💡 Embora ocorra numa área grande da América do Sul, é raro, e sua biologia e ecologia são praticamente desconhecidas.",
+        "threads": "🦇 Morcego-vermelho\n🔬 Myotis ruber\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Nos inventários de morcegos, a espécie costuma aparecer com poucos exemplares.",
+        "mastodon": "🦇 Morcego-vermelho\n🔬 Myotis ruber\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Nos inventários de morcegos, a espécie costuma aparecer com poucos exemplares.\n\n#BiodiversidadeBrasileira #Mamíferos #Caatinga",
+        "instagram": "🦇 Morcego-vermelho\n🔬 Myotis ruber\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Nos inventários de morcegos, a espécie costuma aparecer com poucos exemplares.\n\n📚 Fontes:\nMammalia (Bernardi et al., 2014): https://repositorio.unesp.br/bitstreams/5a9e8526-8791-4d81-8aae-ffdc6e8d3fd5/download\n📷 Carlos Henrique Russi (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Caatinga"
+      }
+    },
+    {
+      "id": "morcego-vermelho-13",
+      "categoria": "comportamento",
+      "curto": "Sai do abrigo pouco antes do pôr do sol, segundo o Handbook of the Mammals of the World.",
+      "longo": "O volume 9 dessa obra, de 2019, é dedicado aos morcegos.",
+      "fontes": [
+        {
+          "titulo": "Handbook of the Mammals of the World, v. 9 (via Zenodo)",
+          "url": "https://zenodo.org/records/6402935",
+          "trecho": "Red Myotis emerge just before sunset.",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "HMW vol. 9 (Wilson & Mittermeier, 2019) pelo Zenodo, seção Activity patterns"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/60186417/large.jpeg",
+          "alt": "Um morcego-vermelho seguro pelas mãos de uma pessoa, com as asas cinza-escuras abertas e esticadas. O corpo é coberto de pelo alaranjado e farto, e as membranas das asas mostram finas nervuras.\n\nFoto: Carlos Otávio Gussoni (CC BY), via iNaturalist: https://www.inaturalist.org/observations/37918607"
+        },
+        "bluesky": {
+          "principal": "🦇 Morcego-vermelho\n🔬 Myotis ruber\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Sai do abrigo pouco antes do pôr do sol, segundo o Handbook of the Mammals of the World.",
+          "resposta": "📚 Fonte: Handbook of the Mammals of the World, v. 9 (via Zenodo)\nhttps://zenodo.org/records/6402935\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/40330\n📷 Carlos Otávio Gussoni (CC BY)"
+        },
+        "x": "🦇 Morcego-vermelho (Myotis ruber)\n\n💡 Sai do abrigo pouco antes do pôr do sol, segundo o Handbook of the Mammals of the World.",
+        "threads": "🦇 Morcego-vermelho\n🔬 Myotis ruber\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 O volume 9 dessa obra, de 2019, é dedicado aos morcegos.",
+        "mastodon": "🦇 Morcego-vermelho\n🔬 Myotis ruber\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 O volume 9 dessa obra, de 2019, é dedicado aos morcegos.\n\n#BiodiversidadeBrasileira #Mamíferos #Caatinga",
+        "instagram": "🦇 Morcego-vermelho\n🔬 Myotis ruber\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 O volume 9 dessa obra, de 2019, é dedicado aos morcegos.\n\n📚 Fontes:\nHandbook of the Mammals of the World, v. 9 (via Zenodo): https://zenodo.org/records/6402935\n📷 Carlos Otávio Gussoni (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Caatinga"
+      }
+    },
+    {
+      "id": "morcego-vermelho-14",
+      "categoria": "ciencia",
+      "curto": "A espécie foi descrita em 1806 com o nome Vespertilio ruber, e \"ruber\" segue no nome científico até hoje.",
+      "longo": "A localidade-tipo, dada só como \"Paraguai\", foi restrita depois a Sapucay, no Paraguai. Hoje a espécie fica no gênero Myotis, subgênero Pizonyx.",
+      "fontes": [
+        {
+          "titulo": "Mammal Diversity Database",
+          "url": "https://www.mammaldiversity.org/taxon/1005464",
+          "trecho": "Original name: Vespertilio ruber (...) Type locality: Paraguay. Restricted by LaVal (1973b) to Sapucay",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "MDD (American Society of Mammalogists): nome original, autoria É. Geoffroy Saint-Hilaire 1806, localidade-tipo e subgênero Pizonyx"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/184964899/large.jpeg",
+          "alt": "Um morcego-vermelho de pelo alaranjado seguro entre dedos com luvas brancas, de boca aberta mostrando os dentes pequenos e pontudos. As asas estão dobradas junto ao corpo.\n\nFoto: William G. Borges (CC BY), via iNaturalist: https://www.inaturalist.org/observations/109718430"
+        },
+        "bluesky": {
+          "principal": "🦇 Morcego-vermelho\n🔬 Myotis ruber\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 A espécie foi descrita em 1806 com o nome Vespertilio ruber, e \"ruber\" segue no nome científico até hoje.",
+          "resposta": "📚 Fonte: Mammal Diversity Database\nhttps://www.mammaldiversity.org/taxon/1005464\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/40330\n📷 William G. Borges (CC BY)"
+        },
+        "x": "🦇 Morcego-vermelho (Myotis ruber)\n\n💡 A espécie foi descrita em 1806 com o nome Vespertilio ruber, e \"ruber\" segue no nome científico até hoje.",
+        "threads": "🦇 Morcego-vermelho\n🔬 Myotis ruber\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 A localidade-tipo, dada só como \"Paraguai\", foi restrita depois a Sapucay, no Paraguai. Hoje a espécie fica no gênero Myotis, subgênero Pizonyx.",
+        "mastodon": "🦇 Morcego-vermelho\n🔬 Myotis ruber\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 A localidade-tipo, dada só como \"Paraguai\", foi restrita depois a Sapucay, no Paraguai. Hoje a espécie fica no gênero Myotis, subgênero Pizonyx.\n\n#BiodiversidadeBrasileira #Mamíferos #Caatinga",
+        "instagram": "🦇 Morcego-vermelho\n🔬 Myotis ruber\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 A localidade-tipo, dada só como \"Paraguai\", foi restrita depois a Sapucay, no Paraguai. Hoje a espécie fica no gênero Myotis, subgênero Pizonyx.\n\n📚 Fontes:\nMammal Diversity Database: https://www.mammaldiversity.org/taxon/1005464\n📷 William G. Borges (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Caatinga"
+      }
+    },
+    {
+      "id": "morcego-vermelho-15",
+      "categoria": "curiosidade",
+      "curto": "Pertence ao Myotis, gênero com 103 espécies no mundo; 14 vivem na América do Sul e 9 no Brasil.",
+      "longo": "Os números vêm de levantamentos citados num artigo de 2014. Os autores descrevem o Myotis como o gênero mais complexo entre os morcegos.",
+      "fontes": [
+        {
+          "titulo": "Mammalia (Bernardi et al., 2014)",
+          "url": "https://repositorio.unesp.br/bitstreams/5a9e8526-8791-4d81-8aae-ffdc6e8d3fd5/download",
+          "trecho": "Among the genera of bats, Myotis Kaup, 1829 is the most complex, with 103 species worldwide according to Simmons (2005); of these species, 14 are found in South America",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "PDF, introdução: 103 espécies (Simmons 2005), 14 na América do Sul (Wilson 2008; Moratelli et al. 2011), 9 no Brasil (Paglia et al. 2012). Números podem estar desatualizados"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/233836411/large.jpeg",
+          "alt": "Close de um morcego-vermelho seguro por uma luva de tecido, com pelagem densa em tons de laranja e ferrugem. Aparecem as orelhas pontudas, os dentes e as patas com garras finas, contra um fundo preto.\n\nFoto: Carlos Henrique Russi (CC0), via iNaturalist: https://www.inaturalist.org/observations/136964780"
+        },
+        "bluesky": {
+          "principal": "🦇 Morcego-vermelho\n🔬 Myotis ruber\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Pertence ao Myotis, gênero com 103 espécies no mundo; 14 vivem na América do Sul e 9 no Brasil.",
+          "resposta": "📚 Fonte: Mammalia (Bernardi et al., 2014)\nhttps://repositorio.unesp.br/bitstreams/5a9e8526-8791-4d81-8aae-ffdc6e8d3fd5/download\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/40330\n📷 Carlos Henrique Russi (CC0)"
+        },
+        "x": "🦇 Morcego-vermelho (Myotis ruber)\n\n💡 Pertence ao Myotis, gênero com 103 espécies no mundo; 14 vivem na América do Sul e 9 no Brasil.",
+        "threads": "🦇 Morcego-vermelho\n🔬 Myotis ruber\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Os números vêm de levantamentos citados num artigo de 2014. Os autores descrevem o Myotis como o gênero mais complexo entre os morcegos.",
+        "mastodon": "🦇 Morcego-vermelho\n🔬 Myotis ruber\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Os números vêm de levantamentos citados num artigo de 2014. Os autores descrevem o Myotis como o gênero mais complexo entre os morcegos.\n\n#BiodiversidadeBrasileira #Mamíferos #Caatinga",
+        "instagram": "🦇 Morcego-vermelho\n🔬 Myotis ruber\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Os números vêm de levantamentos citados num artigo de 2014. Os autores descrevem o Myotis como o gênero mais complexo entre os morcegos.\n\n📚 Fontes:\nMammalia (Bernardi et al., 2014): https://repositorio.unesp.br/bitstreams/5a9e8526-8791-4d81-8aae-ffdc6e8d3fd5/download\n📷 Carlos Henrique Russi (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Caatinga"
+      }
+    },
+    {
+      "id": "morcego-vermelho-16",
+      "categoria": "conservacao",
+      "curto": "Já foi listado como Vulnerável no Brasil e no Rio Grande do Sul; na avaliação nacional de 2013, ficou como Pouco Preocupante.",
+      "longo": "O Livro Vermelho de 2008 o tinha como Vulnerável, assim como a lista gaúcha de 2003. Ele não está na lista oficial da fauna ameaçada de 2026.",
+      "fontes": [
+        {
+          "titulo": "Mammalia (Bernardi et al., 2014)",
+          "url": "https://repositorio.unesp.br/bitstreams/5a9e8526-8791-4d81-8aae-ffdc6e8d3fd5/download",
+          "trecho": "Myotis ruber is listed as 'vulnerable' according to the Brazilian Institute of Environment and Renewable Natural Resources (IBAMA) (Chiarello et al. 2008)",
+          "acessado_em": "2026-12-10"
+        },
+        {
+          "titulo": "Biota Neotropica (Bernardi et al., 2009)",
+          "url": "https://www.redalyc.org/pdf/1991/199114283029.pdf",
+          "trecho": "Considerada rara por Silva (1984) e ameaçada de extinção sob a categoria \"Vulnerável\" no Rio Grande do Sul por Pacheco & Freitas (2003)",
+          "acessado_em": "2026-12-10"
+        },
+        {
+          "titulo": "ICMBio – Livro Vermelho (via SiBBr)",
+          "url": "https://specieslist.sibbr.gov.br/speciesListItem/list/drt1572557301581",
+          "trecho": "Myotis ruber (É. Geoffroy, 1806) status LC Pouco Preocupante year 2013",
+          "acessado_em": "2026-12-10"
+        },
+        {
+          "titulo": "Portaria MMA 1.704/2026",
+          "url": "https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/saiba-mais/documentos-e-downloads/10-portaria-mma-no-1-704-de-16-de-junho-de-2026.pdf",
+          "trecho": "(ausência conferida: nenhum Myotis entre os Chiroptera do Anexo I)",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Bernardi et al. 2014 (Vulnerável pelo Ibama, Chiarello et al. 2008); Bernardi et al. 2009 (Vulnerável no RS, 2003); SiBBr cópia local (LC, 2013); PDF da Portaria 1.704/2026"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/60186417/large.jpeg",
+          "alt": "Um morcego-vermelho seguro pelas mãos de uma pessoa, com as asas cinza-escuras abertas e esticadas. O corpo é coberto de pelo alaranjado e farto, e as membranas das asas mostram finas nervuras.\n\nFoto: Carlos Otávio Gussoni (CC BY), via iNaturalist: https://www.inaturalist.org/observations/37918607"
+        },
+        "bluesky": {
+          "principal": "🦇 Morcego-vermelho\n🔬 Myotis ruber\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Já foi listado como Vulnerável no Brasil e no Rio Grande do Sul; na avaliação nacional de 2013, ficou como Pouco Preocupante.",
+          "resposta": "📚 Fonte: Mammalia (Bernardi et al., 2014)\nhttps://repositorio.unesp.br/bitstreams/5a9e8526-8791-4d81-8aae-ffdc6e8d3fd5/download\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/40330\n📷 Carlos Otávio Gussoni (CC BY)"
+        },
+        "x": "🦇 Morcego-vermelho (Myotis ruber)\n\n💡 Já foi listado como Vulnerável no Brasil e no Rio Grande do Sul; na avaliação nacional de 2013, ficou como Pouco Preocupante.",
+        "threads": "🦇 Morcego-vermelho\n🔬 Myotis ruber\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 O Livro Vermelho de 2008 o tinha como Vulnerável, assim como a lista gaúcha de 2003. Ele não está na lista oficial da fauna ameaçada de 2026.",
+        "mastodon": "🦇 Morcego-vermelho\n🔬 Myotis ruber\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 O Livro Vermelho de 2008 o tinha como Vulnerável, assim como a lista gaúcha de 2003. Ele não está na lista oficial da fauna ameaçada de 2026.\n\n#BiodiversidadeBrasileira #Mamíferos #Caatinga",
+        "instagram": "🦇 Morcego-vermelho\n🔬 Myotis ruber\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 O Livro Vermelho de 2008 o tinha como Vulnerável, assim como a lista gaúcha de 2003. Ele não está na lista oficial da fauna ameaçada de 2026.\n\n📚 Fontes:\nMammalia (Bernardi et al., 2014): https://repositorio.unesp.br/bitstreams/5a9e8526-8791-4d81-8aae-ffdc6e8d3fd5/download\nBiota Neotropica (Bernardi et al., 2009): https://www.redalyc.org/pdf/1991/199114283029.pdf\nICMBio – Livro Vermelho (via SiBBr): https://specieslist.sibbr.gov.br/speciesListItem/list/drt1572557301581\nPortaria MMA 1.704/2026: https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/saiba-mais/documentos-e-downloads/10-portaria-mma-no-1-704-de-16-de-junho-de-2026.pdf\n📷 Carlos Otávio Gussoni (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Caatinga"
+      }
+    }
+  ],
+  "atualizado_em": "2026-12-10"
+}

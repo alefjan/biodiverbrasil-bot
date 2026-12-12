@@ -1,0 +1,632 @@
+{
+  "id": "salsa-de-praia",
+  "nome": "salsa-de-praia",
+  "artigo": "a",
+  "cientifico": "Ipomoea pes-caprae",
+  "grupo": "planta",
+  "emoji": "🌸",
+  "tipo": "conhecida",
+  "outros_nomes": [
+    "salsa",
+    "salsa-brava",
+    "salsa-pé-de-cabra",
+    "salsa-da-praia"
+  ],
+  "biomas": [
+    "Amazônia",
+    "Mata Atlântica",
+    "Pampa",
+    "Marinho-costeiro"
+  ],
+  "endemica_brasil": false,
+  "status_brasil": {
+    "sigla": "NE",
+    "fonte": {
+      "titulo": "Portaria GM/MMA 1.783/2026",
+      "url": "https://dados.mma.gov.br/dataset/41a79b71-445f-4a6a-8c70-d46af991292a/resource/c724ad59-cf6d-4cf8-a513-997e927260e2/download/portaria_gm_mma_1783_2026_dou.pdf"
+    },
+    "nota": "Não consta da lista nacional da flora ameaçada vigente (Portaria GM/MMA 1.783/2026, texto extraído conferido em 10/12/2026: das Ipomoea só entram I. carajasensis, I. cavalcantei, I. daturiflora, I. macedoi e I. subrevoluta). Sem avaliação LC do CNCFlora encontrada, por isso NE. Nome aceito Ipomoea pes-caprae (L.) R.Br. (Convolvulaceae), nativa, não endêmica, em 16 UFs do litoral (AL, BA, CE, ES, MA, PA, PB, PE, PI, PR, RJ, RN, RS, SC, SE, SP), domínios Amazônia, Mata Atlântica e Pampa, vegetação de restinga, pela API da Flora e Funga do Brasil (FB7051). 'Marinho-costeiro' foi acrescentado porque ela vive na praia, até a linha da maré alta (UF/IFAS): conferir. Nome: a lista trazia 'salsa'; o arquivo usa 'salsa-de-praia', grafia do artigo da Univali (J. Ethnopharmacol. 2017); a Flora registra salsa, salsa-brava e salsa-pé-de-cabra."
+  },
+  "fotos": [
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/497744464/large.jpg",
+      "autor": "Tomás Carranza Perales",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/277197334",
+      "largura": 2048,
+      "altura": 1365,
+      "descricao": "Um ramo rasteiro se estende sobre a areia branca, com folhas verdes arredondadas e fendidas na ponta, presas por talos avermelhados. No meio há um botão de flor lilás ainda fechado."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/178442509/large.jpeg",
+      "autor": "JG",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/106242796",
+      "largura": 1153,
+      "altura": 2048,
+      "descricao": "Uma muda pequena, de caule vermelho e folhas verdes arredondadas, brota na areia entre capim seco. Ao lado, frutos secos abertos, marrons, pendem de hastes finas."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/433469672/large.jpeg",
+      "autor": "Lucas Rodrigues",
+      "licenca": "cc0",
+      "link": "https://www.inaturalist.org/observations/243114436",
+      "largura": 1542,
+      "altura": 2048,
+      "descricao": "Uma mão segura uma folha da planta, que cresce rente à areia da praia. As folhas são grossas, largas e arredondadas, verdes e algumas amareladas."
+    }
+  ],
+  "fatos": [
+    {
+      "id": "salsa-de-praia-01",
+      "categoria": "reproducao",
+      "curto": "As sementes atravessam oceanos: boiam na água do mar por mais de 90 dias e são levadas pelas correntes.",
+      "longo": "Um estudo genético com 272 amostras de 34 populações pelo mundo achou sinais de troca recente de sementes entre continentes nos oceanos Atlântico, Pacífico e Índico. É essa viagem pelo mar que mantém a espécie em praias tropicais de todo o planeta.",
+      "fontes": [
+        {
+          "titulo": "PLOS ONE (Miryeganeh et al., 2014)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3995641/"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "artigo no PMC: sementes 'can float on seawater for more than 90 days' (cita Nakanishi 1988); 272 amostras, 34 populações; 'strong evidence for recent trans-oceanic seed dispersal by ocean currents in all three oceanic regions'"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/497744464/large.jpg",
+          "alt": "Um ramo rasteiro se estende sobre a areia branca, com folhas verdes arredondadas e fendidas na ponta, presas por talos avermelhados. No meio há um botão de flor lilás ainda fechado.\n\nFoto: Tomás Carranza Perales (CC BY), via iNaturalist: https://www.inaturalist.org/observations/277197334"
+        },
+        "bluesky": {
+          "principal": "🌸 Salsa-de-praia\n🔬 Ipomoea pes-caprae\n🌳 Amazônia · Mata Atlântica · Pampa · Marinho-costeiro\n\n💡 As sementes atravessam oceanos: boiam na água do mar por mais de 90 dias e são levadas pelas correntes.",
+          "resposta": "📚 Fonte: PLOS ONE (Miryeganeh et al., 2014)\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC3995641/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/60879\n📷 Tomás Carranza Perales (CC BY)"
+        },
+        "x": "🌸 Salsa-de-praia (Ipomoea pes-caprae)\n\n💡 As sementes atravessam oceanos: boiam na água do mar por mais de 90 dias e são levadas pelas correntes.",
+        "threads": "🌸 Salsa-de-praia\n🔬 Ipomoea pes-caprae\n🌳 Amazônia · Mata Atlântica · Pampa · Marinho-costeiro\n\n💡 Um estudo genético com 272 amostras de 34 populações pelo mundo achou sinais de troca recente de sementes entre continentes nos oceanos Atlântico, Pacífico e Índico. É essa viagem pelo mar que mantém a espécie em praias tropicais de todo o planeta.",
+        "mastodon": "🌸 Salsa-de-praia\n🔬 Ipomoea pes-caprae\n🌳 Amazônia · Mata Atlântica · Pampa · Marinho-costeiro\n\n💡 Um estudo genético com 272 amostras de 34 populações pelo mundo achou sinais de troca recente de sementes entre continentes nos oceanos Atlântico, Pacífico e Índico. É essa viagem pelo mar que mantém a espécie em praias tropicais de todo o planeta.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌸 Salsa-de-praia\n🔬 Ipomoea pes-caprae\n🌳 Amazônia · Mata Atlântica · Pampa · Marinho-costeiro\n\n💡 Um estudo genético com 272 amostras de 34 populações pelo mundo achou sinais de troca recente de sementes entre continentes nos oceanos Atlântico, Pacífico e Índico. É essa viagem pelo mar que mantém a espécie em praias tropicais de todo o planeta.\n\n📚 Fontes:\nPLOS ONE (Miryeganeh et al., 2014): https://pmc.ncbi.nlm.nih.gov/articles/PMC3995641/\n📷 Tomás Carranza Perales (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "salsa-de-praia-02",
+      "categoria": "curiosidade",
+      "curto": "A forma que cresce no nosso litoral se chama brasiliensis e está em praias tropicais do mundo inteiro.",
+      "longo": "A espécie tem duas subespécies. A pes-caprae fica restrita ao norte do oceano Índico, da Península Arábica à Indonésia. A brasiliensis ocupa as áreas tropicais e subtropicais de todo o resto do planeta.",
+      "fontes": [
+        {
+          "titulo": "PLOS ONE (Miryeganeh et al., 2014)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3995641/"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "artigo no PMC, Introdução: subsp. pes-caprae limitada ao norte do Índico (Arábia à Indonésia); subsp. brasiliensis no resto dos trópicos e subtrópicos"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/178442509/large.jpeg",
+          "alt": "Uma muda pequena, de caule vermelho e folhas verdes arredondadas, brota na areia entre capim seco. Ao lado, frutos secos abertos, marrons, pendem de hastes finas.\n\nFoto: JG (CC BY), via iNaturalist: https://www.inaturalist.org/observations/106242796"
+        },
+        "bluesky": {
+          "principal": "🌸 Salsa-de-praia\n🔬 Ipomoea pes-caprae\n🌳 Amazônia · Mata Atlântica · Pampa · Marinho-costeiro\n\n💡 A forma que cresce no nosso litoral se chama brasiliensis e está em praias tropicais do mundo inteiro.",
+          "resposta": "📚 Fonte: PLOS ONE (Miryeganeh et al., 2014)\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC3995641/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/60879\n📷 JG (CC BY)"
+        },
+        "x": "🌸 Salsa-de-praia (Ipomoea pes-caprae)\n\n💡 A forma que cresce no nosso litoral se chama brasiliensis e está em praias tropicais do mundo inteiro.",
+        "threads": "🌸 Salsa-de-praia\n🔬 Ipomoea pes-caprae\n🌳 Amazônia · Mata Atlântica · Pampa · Marinho-costeiro\n\n💡 A espécie tem duas subespécies. A pes-caprae fica restrita ao norte do oceano Índico, da Península Arábica à Indonésia. A brasiliensis ocupa as áreas tropicais e subtropicais de todo o resto do planeta.",
+        "mastodon": "🌸 Salsa-de-praia\n🔬 Ipomoea pes-caprae\n🌳 Amazônia · Mata Atlântica · Pampa · Marinho-costeiro\n\n💡 A espécie tem duas subespécies. A pes-caprae fica restrita ao norte do oceano Índico, da Península Arábica à Indonésia. A brasiliensis ocupa as áreas tropicais e subtropicais de todo o resto do planeta.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌸 Salsa-de-praia\n🔬 Ipomoea pes-caprae\n🌳 Amazônia · Mata Atlântica · Pampa · Marinho-costeiro\n\n💡 A espécie tem duas subespécies. A pes-caprae fica restrita ao norte do oceano Índico, da Península Arábica à Indonésia. A brasiliensis ocupa as áreas tropicais e subtropicais de todo o resto do planeta.\n\n📚 Fontes:\nPLOS ONE (Miryeganeh et al., 2014): https://pmc.ncbi.nlm.nih.gov/articles/PMC3995641/\n📷 JG (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "salsa-de-praia-03",
+      "categoria": "papel-ecologico",
+      "curto": "Seus ramos rasteiros seguram a areia e ajudam a formar e firmar as dunas da frente da praia.",
+      "longo": "É uma planta pioneira, típica das dunas frontais, e uma das que mais retêm sedimento no litoral centro-norte de Santa Catarina. As plantas barram a areia soprada pelo vento, e as raízes e estolões fixam o monte.",
+      "fontes": [
+        {
+          "titulo": "Notas Técnicas Facimar (Univali, 2004)",
+          "url": "https://periodicos.univali.br/index.php/bjast/article/view/2556/1770"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "PDF de Gomes-Neto et al. 2004, Introdução: pioneira típica de dunas, pantropical, ramificações fixam o pacote arenoso, uma das retentoras de sedimento mais comuns no litoral centro-norte de SC; plantas barram sedimento e raízes, rizomas e estolões fixam a areia"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/433469672/large.jpeg",
+          "alt": "Uma mão segura uma folha da planta, que cresce rente à areia da praia. As folhas são grossas, largas e arredondadas, verdes e algumas amareladas.\n\nFoto: Lucas Rodrigues (CC0), via iNaturalist: https://www.inaturalist.org/observations/243114436"
+        },
+        "bluesky": {
+          "principal": "🌸 Salsa-de-praia\n🔬 Ipomoea pes-caprae\n🌳 Amazônia · Mata Atlântica · Pampa · Marinho-costeiro\n\n💡 Seus ramos rasteiros seguram a areia e ajudam a formar e firmar as dunas da frente da praia.",
+          "resposta": "📚 Fonte: Notas Técnicas Facimar (Univali, 2004)\nhttps://periodicos.univali.br/index.php/bjast/article/view/2556/1770\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/60879\n📷 Lucas Rodrigues (CC0)"
+        },
+        "x": "🌸 Salsa-de-praia (Ipomoea pes-caprae)\n\n💡 Seus ramos rasteiros seguram a areia e ajudam a formar e firmar as dunas da frente da praia.",
+        "threads": "🌸 Salsa-de-praia\n🔬 Ipomoea pes-caprae\n🌳 Amazônia · Mata Atlântica · Pampa · Marinho-costeiro\n\n💡 É uma planta pioneira, típica das dunas frontais, e uma das que mais retêm sedimento no litoral centro-norte de Santa Catarina. As plantas barram a areia soprada pelo vento, e as raízes e estolões fixam o monte.",
+        "mastodon": "🌸 Salsa-de-praia\n🔬 Ipomoea pes-caprae\n🌳 Amazônia · Mata Atlântica · Pampa · Marinho-costeiro\n\n💡 É uma planta pioneira, típica das dunas frontais, e uma das que mais retêm sedimento no litoral centro-norte de Santa Catarina. As plantas barram a areia soprada pelo vento, e as raízes e estolões fixam o monte.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌸 Salsa-de-praia\n🔬 Ipomoea pes-caprae\n🌳 Amazônia · Mata Atlântica · Pampa · Marinho-costeiro\n\n💡 É uma planta pioneira, típica das dunas frontais, e uma das que mais retêm sedimento no litoral centro-norte de Santa Catarina. As plantas barram a areia soprada pelo vento, e as raízes e estolões fixam o monte.\n\n📚 Fontes:\nNotas Técnicas Facimar (Univali, 2004): https://periodicos.univali.br/index.php/bjast/article/view/2556/1770\n📷 Lucas Rodrigues (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "salsa-de-praia-04",
+      "categoria": "aparencia",
+      "curto": "A folha, com duas pontas arredondadas, lembra a pegada de uma cabra: daí o nome pes-caprae, 'pé de cabra'.",
+      "longo": "As folhas são grossas, lisas e com dois lobos, de 6 a 10 cm. O nome salsa-pé-de-cabra, registrado pela Flora e Funga do Brasil, segue a mesma ideia.",
+      "fontes": [
+        {
+          "titulo": "UF/IFAS Extension",
+          "url": "https://edis.ifas.ufl.edu/publication/FP283"
+        },
+        {
+          "titulo": "Flora e Funga do Brasil",
+          "url": "http://reflora.jbrj.gov.br/reflora/listaBrasil/FichaPublicaTaxonUC/FichaPublicaTaxonUC.do?id=FB7051"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "UF/IFAS FPS-283 (PDF lido): folhas de 2,5 a 4 polegadas (≈6 a 10 cm), grossas, lisas, bilobadas, 'reminds one of a goat's footprint'; Flora e Funga (cópia local): nome salsa-pé-de-cabra; 'goat's foot' também no resumo de Barth et al. 2017"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/497744464/large.jpg",
+          "alt": "Um ramo rasteiro se estende sobre a areia branca, com folhas verdes arredondadas e fendidas na ponta, presas por talos avermelhados. No meio há um botão de flor lilás ainda fechado.\n\nFoto: Tomás Carranza Perales (CC BY), via iNaturalist: https://www.inaturalist.org/observations/277197334"
+        },
+        "bluesky": {
+          "principal": "🌸 Salsa-de-praia\n🔬 Ipomoea pes-caprae\n🌳 Amazônia · Mata Atlântica · Pampa · Marinho-costeiro\n\n💡 A folha, com duas pontas arredondadas, lembra a pegada de uma cabra: daí o nome pes-caprae, 'pé de cabra'.",
+          "resposta": "📚 Fonte: UF/IFAS Extension\nhttps://edis.ifas.ufl.edu/publication/FP283\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/60879\n📷 Tomás Carranza Perales (CC BY)"
+        },
+        "x": "🌸 Salsa-de-praia (Ipomoea pes-caprae)\n\n💡 A folha, com duas pontas arredondadas, lembra a pegada de uma cabra: daí o nome pes-caprae, 'pé de cabra'.",
+        "threads": "🌸 Salsa-de-praia\n🔬 Ipomoea pes-caprae\n🌳 Amazônia · Mata Atlântica · Pampa · Marinho-costeiro\n\n💡 As folhas são grossas, lisas e com dois lobos, de 6 a 10 cm. O nome salsa-pé-de-cabra, registrado pela Flora e Funga do Brasil, segue a mesma ideia.",
+        "mastodon": "🌸 Salsa-de-praia\n🔬 Ipomoea pes-caprae\n🌳 Amazônia · Mata Atlântica · Pampa · Marinho-costeiro\n\n💡 As folhas são grossas, lisas e com dois lobos, de 6 a 10 cm. O nome salsa-pé-de-cabra, registrado pela Flora e Funga do Brasil, segue a mesma ideia.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌸 Salsa-de-praia\n🔬 Ipomoea pes-caprae\n🌳 Amazônia · Mata Atlântica · Pampa · Marinho-costeiro\n\n💡 As folhas são grossas, lisas e com dois lobos, de 6 a 10 cm. O nome salsa-pé-de-cabra, registrado pela Flora e Funga do Brasil, segue a mesma ideia.\n\n📚 Fontes:\nUF/IFAS Extension: https://edis.ifas.ufl.edu/publication/FP283\nFlora e Funga do Brasil: http://reflora.jbrj.gov.br/reflora/listaBrasil/FichaPublicaTaxonUC/FichaPublicaTaxonUC.do?id=FB7051\n📷 Tomás Carranza Perales (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "salsa-de-praia-05",
+      "categoria": "reproducao",
+      "curto": "Cada flor dura um único dia: em Ubatuba (SP), ficam abertas de 8 a 10 horas e depois murcham.",
+      "longo": "As flores, em forma de funil, são rosa-lilás com o fundo roxo-avermelhado. Na Flórida, a planta floresce o ano inteiro, mas cada flor tem só algumas horas para receber os polinizadores.",
+      "fontes": [
+        {
+          "titulo": "Congresso PIBIC Unicamp (Oliveira & Sazima, 2014)",
+          "url": "https://sisprp.unicamp.br/pibic/congressos/xxiicongresso/resumos/776.pdf"
+        },
+        {
+          "titulo": "UF/IFAS Extension",
+          "url": "https://edis.ifas.ufl.edu/publication/SG173"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo Unicamp (Núcleo Picinguaba): antese de 8 a 10 horas; UF/IFAS SG173: 'railroad vine flowers only last one day', flores o ano todo na Flórida; FPS-283: rosa-lilás com garganta roxo-avermelhada"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/178442509/large.jpeg",
+          "alt": "Uma muda pequena, de caule vermelho e folhas verdes arredondadas, brota na areia entre capim seco. Ao lado, frutos secos abertos, marrons, pendem de hastes finas.\n\nFoto: JG (CC BY), via iNaturalist: https://www.inaturalist.org/observations/106242796"
+        },
+        "bluesky": {
+          "principal": "🌸 Salsa-de-praia\n🔬 Ipomoea pes-caprae\n🌳 Amazônia · Mata Atlântica · Pampa · Marinho-costeiro\n\n💡 Cada flor dura um único dia: em Ubatuba (SP), ficam abertas de 8 a 10 horas e depois murcham.",
+          "resposta": "📚 Fonte: Congresso PIBIC Unicamp (Oliveira & Sazima, 2014)\nhttps://sisprp.unicamp.br/pibic/congressos/xxiicongresso/resumos/776.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/60879\n📷 JG (CC BY)"
+        },
+        "x": "🌸 Salsa-de-praia (Ipomoea pes-caprae)\n\n💡 Cada flor dura um único dia: em Ubatuba (SP), ficam abertas de 8 a 10 horas e depois murcham.",
+        "threads": "🌸 Salsa-de-praia\n🔬 Ipomoea pes-caprae\n🌳 Amazônia · Mata Atlântica · Pampa · Marinho-costeiro\n\n💡 As flores, em forma de funil, são rosa-lilás com o fundo roxo-avermelhado. Na Flórida, a planta floresce o ano inteiro, mas cada flor tem só algumas horas para receber os polinizadores.",
+        "mastodon": "🌸 Salsa-de-praia\n🔬 Ipomoea pes-caprae\n🌳 Amazônia · Mata Atlântica · Pampa · Marinho-costeiro\n\n💡 As flores, em forma de funil, são rosa-lilás com o fundo roxo-avermelhado. Na Flórida, a planta floresce o ano inteiro, mas cada flor tem só algumas horas para receber os polinizadores.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌸 Salsa-de-praia\n🔬 Ipomoea pes-caprae\n🌳 Amazônia · Mata Atlântica · Pampa · Marinho-costeiro\n\n💡 As flores, em forma de funil, são rosa-lilás com o fundo roxo-avermelhado. Na Flórida, a planta floresce o ano inteiro, mas cada flor tem só algumas horas para receber os polinizadores.\n\n📚 Fontes:\nCongresso PIBIC Unicamp (Oliveira & Sazima, 2014): https://sisprp.unicamp.br/pibic/congressos/xxiicongresso/resumos/776.pdf\nUF/IFAS Extension: https://edis.ifas.ufl.edu/publication/SG173\n📷 JG (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "salsa-de-praia-06",
+      "categoria": "papel-ecologico",
+      "curto": "Numa restinga de Ubatuba, quase todas as visitas às flores foram de uma mamangava, a Bombus morio.",
+      "longo": "A mamangava fez 97,1% das visitas, e a abelha sem ferrão Trigona spinipes, só 2,9%. Pelo tamanho do corpo e pelo jeito de visitar, a mamangava encosta no estigma e nas anteras e é a polinizadora da planta.",
+      "fontes": [
+        {
+          "titulo": "Congresso PIBIC Unicamp (Oliveira & Sazima, 2014)",
+          "url": "https://sisprp.unicamp.br/pibic/congressos/xxiicongresso/resumos/776.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo de Camila da Silva Oliveira e Marlies Sazima (Unicamp, 2014): B. morio 97,1% das visitas, T. spinipes 2,9%; B. morio é o polinizador por tamanho e comportamento."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/433469672/large.jpeg",
+          "alt": "Uma mão segura uma folha da planta, que cresce rente à areia da praia. As folhas são grossas, largas e arredondadas, verdes e algumas amareladas.\n\nFoto: Lucas Rodrigues (CC0), via iNaturalist: https://www.inaturalist.org/observations/243114436"
+        },
+        "bluesky": {
+          "principal": "🌸 Salsa-de-praia\n🔬 Ipomoea pes-caprae\n🌳 Amazônia · Mata Atlântica · Pampa · Marinho-costeiro\n\n💡 Numa restinga de Ubatuba, quase todas as visitas às flores foram de uma mamangava, a Bombus morio.",
+          "resposta": "📚 Fonte: Congresso PIBIC Unicamp (Oliveira & Sazima, 2014)\nhttps://sisprp.unicamp.br/pibic/congressos/xxiicongresso/resumos/776.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/60879\n📷 Lucas Rodrigues (CC0)"
+        },
+        "x": "🌸 Salsa-de-praia (Ipomoea pes-caprae)\n\n💡 Numa restinga de Ubatuba, quase todas as visitas às flores foram de uma mamangava, a Bombus morio.",
+        "threads": "🌸 Salsa-de-praia\n🔬 Ipomoea pes-caprae\n🌳 Amazônia · Mata Atlântica · Pampa · Marinho-costeiro\n\n💡 A mamangava fez 97,1% das visitas, e a abelha sem ferrão Trigona spinipes, só 2,9%. Pelo tamanho do corpo e pelo jeito de visitar, a mamangava encosta no estigma e nas anteras e é a polinizadora da planta.",
+        "mastodon": "🌸 Salsa-de-praia\n🔬 Ipomoea pes-caprae\n🌳 Amazônia · Mata Atlântica · Pampa · Marinho-costeiro\n\n💡 A mamangava fez 97,1% das visitas, e a abelha sem ferrão Trigona spinipes, só 2,9%. Pelo tamanho do corpo e pelo jeito de visitar, a mamangava encosta no estigma e nas anteras e é a polinizadora da planta.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌸 Salsa-de-praia\n🔬 Ipomoea pes-caprae\n🌳 Amazônia · Mata Atlântica · Pampa · Marinho-costeiro\n\n💡 A mamangava fez 97,1% das visitas, e a abelha sem ferrão Trigona spinipes, só 2,9%. Pelo tamanho do corpo e pelo jeito de visitar, a mamangava encosta no estigma e nas anteras e é a polinizadora da planta.\n\n📚 Fontes:\nCongresso PIBIC Unicamp (Oliveira & Sazima, 2014): https://sisprp.unicamp.br/pibic/congressos/xxiicongresso/resumos/776.pdf\n📷 Lucas Rodrigues (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "salsa-de-praia-07",
+      "categoria": "cultura",
+      "curto": "Em várias partes do mundo, as folhas são usadas na medicina popular contra queimaduras de água-viva.",
+      "longo": "No Brasil, ela é conhecida como salsa-de-praia; em inglês, como beach morning glory ou goat's foot. O uso tradicional contra o contato com cnidários, como águas-vivas e caravelas, motivou estudos de laboratório.",
+      "fontes": [
+        {
+          "titulo": "J. Ethnopharmacology (Barth et al., 2017)",
+          "url": "https://doi.org/10.1016/j.jep.2017.02.014"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo no PubMed (PMID 28196712), relevância etnofarmacológica: 'in Brazil as salsa-de-praia'; folhas usadas na medicina popular mundial para aliviar sintomas de queimadura de água-viva"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/497744464/large.jpg",
+          "alt": "Um ramo rasteiro se estende sobre a areia branca, com folhas verdes arredondadas e fendidas na ponta, presas por talos avermelhados. No meio há um botão de flor lilás ainda fechado.\n\nFoto: Tomás Carranza Perales (CC BY), via iNaturalist: https://www.inaturalist.org/observations/277197334"
+        },
+        "bluesky": {
+          "principal": "🌸 Salsa-de-praia\n🔬 Ipomoea pes-caprae\n🌳 Amazônia · Mata Atlântica · Pampa · Marinho-costeiro\n\n💡 Em várias partes do mundo, as folhas são usadas na medicina popular contra queimaduras de água-viva.",
+          "resposta": "📚 Fonte: J. Ethnopharmacology (Barth et al., 2017)\nhttps://doi.org/10.1016/j.jep.2017.02.014\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/60879\n📷 Tomás Carranza Perales (CC BY)"
+        },
+        "x": "🌸 Salsa-de-praia (Ipomoea pes-caprae)\n\n💡 Em várias partes do mundo, as folhas são usadas na medicina popular contra queimaduras de água-viva.",
+        "threads": "🌸 Salsa-de-praia\n🔬 Ipomoea pes-caprae\n🌳 Amazônia · Mata Atlântica · Pampa · Marinho-costeiro\n\n💡 No Brasil, ela é conhecida como salsa-de-praia; em inglês, como beach morning glory ou goat's foot. O uso tradicional contra o contato com cnidários, como águas-vivas e caravelas, motivou estudos de laboratório.",
+        "mastodon": "🌸 Salsa-de-praia\n🔬 Ipomoea pes-caprae\n🌳 Amazônia · Mata Atlântica · Pampa · Marinho-costeiro\n\n💡 No Brasil, ela é conhecida como salsa-de-praia; em inglês, como beach morning glory ou goat's foot. O uso tradicional contra o contato com cnidários, como águas-vivas e caravelas, motivou estudos de laboratório.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌸 Salsa-de-praia\n🔬 Ipomoea pes-caprae\n🌳 Amazônia · Mata Atlântica · Pampa · Marinho-costeiro\n\n💡 No Brasil, ela é conhecida como salsa-de-praia; em inglês, como beach morning glory ou goat's foot. O uso tradicional contra o contato com cnidários, como águas-vivas e caravelas, motivou estudos de laboratório.\n\n📚 Fontes:\nJ. Ethnopharmacology (Barth et al., 2017): https://doi.org/10.1016/j.jep.2017.02.014\n📷 Tomás Carranza Perales (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "salsa-de-praia-08",
+      "categoria": "ciencia",
+      "curto": "Um creme com extrato da planta reduziu a dor causada pelo veneno da caravela em testes com camundongos.",
+      "longo": "Pesquisadores da Univali (SC) aplicaram o creme antes de injetar veneno de caravela (Physalia physalis) e viram menos sensibilidade à dor e menos inchaço. Em 1991, um extrato já tinha neutralizado venenos de águas-vivas em laboratório. Não substitui atendimento médico.",
+      "fontes": [
+        {
+          "titulo": "J. Ethnopharmacology (Barth et al., 2017)",
+          "url": "https://doi.org/10.1016/j.jep.2017.02.014"
+        },
+        {
+          "titulo": "J. Ethnopharmacology (Pongprayoon et al., 1991)",
+          "url": "https://doi.org/10.1016/0378-8741(91)90133-x"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumos no PubMed: PMID 28196712 (Univali; semissólido com extrato hidroetanólico reduziu hipersensibilidade mecânica induzida por veneno de P. physalis e edemas) e PMID 1684405 (extrato IPA inibiu ações proteolítica e hemolítica de todos os venenos de águas-vivas testados)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/178442509/large.jpeg",
+          "alt": "Uma muda pequena, de caule vermelho e folhas verdes arredondadas, brota na areia entre capim seco. Ao lado, frutos secos abertos, marrons, pendem de hastes finas.\n\nFoto: JG (CC BY), via iNaturalist: https://www.inaturalist.org/observations/106242796"
+        },
+        "bluesky": {
+          "principal": "🌸 Salsa-de-praia\n🔬 Ipomoea pes-caprae\n🌳 Amazônia · Mata Atlântica · Pampa · Marinho-costeiro\n\n💡 Um creme com extrato da planta reduziu a dor causada pelo veneno da caravela em testes com camundongos.",
+          "resposta": "📚 Fonte: J. Ethnopharmacology (Barth et al., 2017)\nhttps://doi.org/10.1016/j.jep.2017.02.014\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/60879\n📷 JG (CC BY)"
+        },
+        "x": "🌸 Salsa-de-praia (Ipomoea pes-caprae)\n\n💡 Um creme com extrato da planta reduziu a dor causada pelo veneno da caravela em testes com camundongos.",
+        "threads": "🌸 Salsa-de-praia\n🔬 Ipomoea pes-caprae\n🌳 Amazônia · Mata Atlântica · Pampa · Marinho-costeiro\n\n💡 Pesquisadores da Univali (SC) aplicaram o creme antes de injetar veneno de caravela (Physalia physalis) e viram menos sensibilidade à dor e menos inchaço. Em 1991, um extrato já tinha neutralizado venenos de águas-vivas em laboratório. Não substitui atendimento médico.",
+        "mastodon": "🌸 Salsa-de-praia\n🔬 Ipomoea pes-caprae\n🌳 Amazônia · Mata Atlântica · Pampa · Marinho-costeiro\n\n💡 Pesquisadores da Univali (SC) aplicaram o creme antes de injetar veneno de caravela (Physalia physalis) e viram menos sensibilidade à dor e menos inchaço. Em 1991, um extrato já tinha neutralizado venenos de águas-vivas em laboratório. Não substitui atendimento médico.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌸 Salsa-de-praia\n🔬 Ipomoea pes-caprae\n🌳 Amazônia · Mata Atlântica · Pampa · Marinho-costeiro\n\n💡 Pesquisadores da Univali (SC) aplicaram o creme antes de injetar veneno de caravela (Physalia physalis) e viram menos sensibilidade à dor e menos inchaço. Em 1991, um extrato já tinha neutralizado venenos de águas-vivas em laboratório. Não substitui atendimento médico.\n\n📚 Fontes:\nJ. Ethnopharmacology (Barth et al., 2017): https://doi.org/10.1016/j.jep.2017.02.014\nJ. Ethnopharmacology (Pongprayoon et al., 1991): https://doi.org/10.1016/0378-8741(91)90133-x\n📷 JG (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "salsa-de-praia-09",
+      "categoria": "recorde",
+      "curto": "Um só pé pode lançar ramos de até 20 metros sobre a areia, enraizando nos nós pelo caminho.",
+      "longo": "Os caules rasteiros criam raízes nos nós e se espalham sobre o chão nu. Na Flórida, há registros de ramos ainda mais longos, e a planta forma uma raiz grossa e cheia de amido.",
+      "fontes": [
+        {
+          "titulo": "Frontiers in Plant Science (Ye et al., 2023)",
+          "url": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2023.1074935/full"
+        },
+        {
+          "titulo": "UF/IFAS Extension",
+          "url": "https://edis.ifas.ufl.edu/publication/FP283"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Frontiers 2023: ramos podem chegar a 20 m em solo arenoso, estolões que rastejam por solo nu; UF/IFAS FPS-283: caules até 75 pés, enraízam nos nós, raiz longa, grossa e amilácea"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/433469672/large.jpeg",
+          "alt": "Uma mão segura uma folha da planta, que cresce rente à areia da praia. As folhas são grossas, largas e arredondadas, verdes e algumas amareladas.\n\nFoto: Lucas Rodrigues (CC0), via iNaturalist: https://www.inaturalist.org/observations/243114436"
+        },
+        "bluesky": {
+          "principal": "🌸 Salsa-de-praia\n🔬 Ipomoea pes-caprae\n🌳 Amazônia · Mata Atlântica · Pampa · Marinho-costeiro\n\n💡 Um só pé pode lançar ramos de até 20 metros sobre a areia, enraizando nos nós pelo caminho.",
+          "resposta": "📚 Fonte: Frontiers in Plant Science (Ye et al., 2023)\nhttps://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2023.1074935/full\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/60879\n📷 Lucas Rodrigues (CC0)"
+        },
+        "x": "🌸 Salsa-de-praia (Ipomoea pes-caprae)\n\n💡 Um só pé pode lançar ramos de até 20 metros sobre a areia, enraizando nos nós pelo caminho.",
+        "threads": "🌸 Salsa-de-praia\n🔬 Ipomoea pes-caprae\n🌳 Amazônia · Mata Atlântica · Pampa · Marinho-costeiro\n\n💡 Os caules rasteiros criam raízes nos nós e se espalham sobre o chão nu. Na Flórida, há registros de ramos ainda mais longos, e a planta forma uma raiz grossa e cheia de amido.",
+        "mastodon": "🌸 Salsa-de-praia\n🔬 Ipomoea pes-caprae\n🌳 Amazônia · Mata Atlântica · Pampa · Marinho-costeiro\n\n💡 Os caules rasteiros criam raízes nos nós e se espalham sobre o chão nu. Na Flórida, há registros de ramos ainda mais longos, e a planta forma uma raiz grossa e cheia de amido.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌸 Salsa-de-praia\n🔬 Ipomoea pes-caprae\n🌳 Amazônia · Mata Atlântica · Pampa · Marinho-costeiro\n\n💡 Os caules rasteiros criam raízes nos nós e se espalham sobre o chão nu. Na Flórida, há registros de ramos ainda mais longos, e a planta forma uma raiz grossa e cheia de amido.\n\n📚 Fontes:\nFrontiers in Plant Science (Ye et al., 2023): https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2023.1074935/full\nUF/IFAS Extension: https://edis.ifas.ufl.edu/publication/FP283\n📷 Lucas Rodrigues (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "salsa-de-praia-10",
+      "categoria": "ciencia",
+      "curto": "A semente é feita para boiar: tem uma câmara de ar por dentro e uma penugem que repele a água.",
+      "longo": "Em testes, todas as sementes secas flutuaram, com cerca de dois terços fora da água. A cavidade interna e os pelos em espiral da casca dão a flutuação e deixam a superfície hidrofóbica.",
+      "fontes": [
+        {
+          "titulo": "Frontiers in Plant Science (Ye et al., 2023)",
+          "url": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2023.1074935/full"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Frontiers 2023 (artigo completo): todas as sementes secas flutuaram, ~2/3 acima da água; cavidade interna + tomento denso; pelos em espiral, superfície hidrofóbica"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/497744464/large.jpg",
+          "alt": "Um ramo rasteiro se estende sobre a areia branca, com folhas verdes arredondadas e fendidas na ponta, presas por talos avermelhados. No meio há um botão de flor lilás ainda fechado.\n\nFoto: Tomás Carranza Perales (CC BY), via iNaturalist: https://www.inaturalist.org/observations/277197334"
+        },
+        "bluesky": {
+          "principal": "🌸 Salsa-de-praia\n🔬 Ipomoea pes-caprae\n🌳 Amazônia · Mata Atlântica · Pampa · Marinho-costeiro\n\n💡 A semente é feita para boiar: tem uma câmara de ar por dentro e uma penugem que repele a água.",
+          "resposta": "📚 Fonte: Frontiers in Plant Science (Ye et al., 2023)\nhttps://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2023.1074935/full\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/60879\n📷 Tomás Carranza Perales (CC BY)"
+        },
+        "x": "🌸 Salsa-de-praia (Ipomoea pes-caprae)\n\n💡 A semente é feita para boiar: tem uma câmara de ar por dentro e uma penugem que repele a água.",
+        "threads": "🌸 Salsa-de-praia\n🔬 Ipomoea pes-caprae\n🌳 Amazônia · Mata Atlântica · Pampa · Marinho-costeiro\n\n💡 Em testes, todas as sementes secas flutuaram, com cerca de dois terços fora da água. A cavidade interna e os pelos em espiral da casca dão a flutuação e deixam a superfície hidrofóbica.",
+        "mastodon": "🌸 Salsa-de-praia\n🔬 Ipomoea pes-caprae\n🌳 Amazônia · Mata Atlântica · Pampa · Marinho-costeiro\n\n💡 Em testes, todas as sementes secas flutuaram, com cerca de dois terços fora da água. A cavidade interna e os pelos em espiral da casca dão a flutuação e deixam a superfície hidrofóbica.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌸 Salsa-de-praia\n🔬 Ipomoea pes-caprae\n🌳 Amazônia · Mata Atlântica · Pampa · Marinho-costeiro\n\n💡 Em testes, todas as sementes secas flutuaram, com cerca de dois terços fora da água. A cavidade interna e os pelos em espiral da casca dão a flutuação e deixam a superfície hidrofóbica.\n\n📚 Fontes:\nFrontiers in Plant Science (Ye et al., 2023): https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2023.1074935/full\n📷 Tomás Carranza Perales (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "salsa-de-praia-11",
+      "categoria": "ciencia",
+      "curto": "Sementes inteiras ficaram mais de seis meses de molho sem absorver água: a casca dura trava a germinação.",
+      "longo": "Só 0,67% das sementes frescas inteiras incharam, contra quase 100% das que tiveram a casca raspada. Essa casca impermeável impede que a semente germine no meio da viagem pelo mar.",
+      "fontes": [
+        {
+          "titulo": "Frontiers in Plant Science (Ye et al., 2023)",
+          "url": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2023.1074935/full"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Frontiers 2023: sementes intactas frescas 0,67% incharam, escarificadas 99,78%; intactas sem inchar após mais de seis meses de embebição; casca dura impede germinação durante a dispersão"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/178442509/large.jpeg",
+          "alt": "Uma muda pequena, de caule vermelho e folhas verdes arredondadas, brota na areia entre capim seco. Ao lado, frutos secos abertos, marrons, pendem de hastes finas.\n\nFoto: JG (CC BY), via iNaturalist: https://www.inaturalist.org/observations/106242796"
+        },
+        "bluesky": {
+          "principal": "🌸 Salsa-de-praia\n🔬 Ipomoea pes-caprae\n🌳 Amazônia · Mata Atlântica · Pampa · Marinho-costeiro\n\n💡 Sementes inteiras ficaram mais de seis meses de molho sem absorver água: a casca dura trava a germinação.",
+          "resposta": "📚 Fonte: Frontiers in Plant Science (Ye et al., 2023)\nhttps://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2023.1074935/full\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/60879\n📷 JG (CC BY)"
+        },
+        "x": "🌸 Salsa-de-praia (Ipomoea pes-caprae)\n\n💡 Sementes inteiras ficaram mais de seis meses de molho sem absorver água: a casca dura trava a germinação.",
+        "threads": "🌸 Salsa-de-praia\n🔬 Ipomoea pes-caprae\n🌳 Amazônia · Mata Atlântica · Pampa · Marinho-costeiro\n\n💡 Só 0,67% das sementes frescas inteiras incharam, contra quase 100% das que tiveram a casca raspada. Essa casca impermeável impede que a semente germine no meio da viagem pelo mar.",
+        "mastodon": "🌸 Salsa-de-praia\n🔬 Ipomoea pes-caprae\n🌳 Amazônia · Mata Atlântica · Pampa · Marinho-costeiro\n\n💡 Só 0,67% das sementes frescas inteiras incharam, contra quase 100% das que tiveram a casca raspada. Essa casca impermeável impede que a semente germine no meio da viagem pelo mar.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌸 Salsa-de-praia\n🔬 Ipomoea pes-caprae\n🌳 Amazônia · Mata Atlântica · Pampa · Marinho-costeiro\n\n💡 Só 0,67% das sementes frescas inteiras incharam, contra quase 100% das que tiveram a casca raspada. Essa casca impermeável impede que a semente germine no meio da viagem pelo mar.\n\n📚 Fontes:\nFrontiers in Plant Science (Ye et al., 2023): https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2023.1074935/full\n📷 JG (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "salsa-de-praia-12",
+      "categoria": "conservacao",
+      "curto": "Pedaços de ramo de 30 cm replantados numa duna de Itajaí (SC) tiveram até 74% de sobrevivência.",
+      "longo": "O teste comparou estacas plantadas direto na areia com mudas enraizadas antes em viveiro. As mudas de 30 cm foram melhor (74% vivas após 60 dias, contra 62% das estacas), e a técnica serve para recuperar dunas degradadas.",
+      "fontes": [
+        {
+          "titulo": "Notas Técnicas Facimar (Univali, 2004)",
+          "url": "https://periodicos.univali.br/index.php/bjast/article/view/2556/1770"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "PDF de Gomes-Neto et al. 2004: Praia Brava (Itajaí, SC), fragmentos de 30 cm com 74% (mudas) e 62% (estacas) de sobrevivência aos 60 dias; 20 cm com 41% e 44%; conclusão sobre uso em reabilitação de dunas"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/433469672/large.jpeg",
+          "alt": "Uma mão segura uma folha da planta, que cresce rente à areia da praia. As folhas são grossas, largas e arredondadas, verdes e algumas amareladas.\n\nFoto: Lucas Rodrigues (CC0), via iNaturalist: https://www.inaturalist.org/observations/243114436"
+        },
+        "bluesky": {
+          "principal": "🌸 Salsa-de-praia\n🔬 Ipomoea pes-caprae\n🌳 Amazônia · Mata Atlântica · Pampa · Marinho-costeiro\n\n💡 Pedaços de ramo de 30 cm replantados numa duna de Itajaí (SC) tiveram até 74% de sobrevivência.",
+          "resposta": "📚 Fonte: Notas Técnicas Facimar (Univali, 2004)\nhttps://periodicos.univali.br/index.php/bjast/article/view/2556/1770\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/60879\n📷 Lucas Rodrigues (CC0)"
+        },
+        "x": "🌸 Salsa-de-praia (Ipomoea pes-caprae)\n\n💡 Pedaços de ramo de 30 cm replantados numa duna de Itajaí (SC) tiveram até 74% de sobrevivência.",
+        "threads": "🌸 Salsa-de-praia\n🔬 Ipomoea pes-caprae\n🌳 Amazônia · Mata Atlântica · Pampa · Marinho-costeiro\n\n💡 O teste comparou estacas plantadas direto na areia com mudas enraizadas antes em viveiro. As mudas de 30 cm foram melhor (74% vivas após 60 dias, contra 62% das estacas), e a técnica serve para recuperar dunas degradadas.",
+        "mastodon": "🌸 Salsa-de-praia\n🔬 Ipomoea pes-caprae\n🌳 Amazônia · Mata Atlântica · Pampa · Marinho-costeiro\n\n💡 O teste comparou estacas plantadas direto na areia com mudas enraizadas antes em viveiro. As mudas de 30 cm foram melhor (74% vivas após 60 dias, contra 62% das estacas), e a técnica serve para recuperar dunas degradadas.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌸 Salsa-de-praia\n🔬 Ipomoea pes-caprae\n🌳 Amazônia · Mata Atlântica · Pampa · Marinho-costeiro\n\n💡 O teste comparou estacas plantadas direto na areia com mudas enraizadas antes em viveiro. As mudas de 30 cm foram melhor (74% vivas após 60 dias, contra 62% das estacas), e a técnica serve para recuperar dunas degradadas.\n\n📚 Fontes:\nNotas Técnicas Facimar (Univali, 2004): https://periodicos.univali.br/index.php/bjast/article/view/2556/1770\n📷 Lucas Rodrigues (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "salsa-de-praia-13",
+      "categoria": "habitat",
+      "curto": "Cresce até a linha da maré alta e aguenta níveis muito altos de borrifo de água salgada.",
+      "longo": "Em testes, tolerou solo com até 225 mM de cloreto de sódio. Ela suporta muito sal, mas é mais sensível à seca e não aguenta excesso de rega.",
+      "fontes": [
+        {
+          "titulo": "UF/IFAS Extension",
+          "url": "https://edis.ifas.ufl.edu/publication/FP283"
+        },
+        {
+          "titulo": "Frontiers in Plant Science (Ye et al., 2023)",
+          "url": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2023.1074935/full"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "UF/IFAS FPS-283: cresce até a marca da maré alta, tolera níveis muito altos de borrifo salino, não tolera excesso de rega; Frontiers 2023: tolera até 225 mM NaCl (cita Suarez 2011), mais sensível à seca."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/497744464/large.jpg",
+          "alt": "Um ramo rasteiro se estende sobre a areia branca, com folhas verdes arredondadas e fendidas na ponta, presas por talos avermelhados. No meio há um botão de flor lilás ainda fechado.\n\nFoto: Tomás Carranza Perales (CC BY), via iNaturalist: https://www.inaturalist.org/observations/277197334"
+        },
+        "bluesky": {
+          "principal": "🌸 Salsa-de-praia\n🔬 Ipomoea pes-caprae\n🌳 Amazônia · Mata Atlântica · Pampa · Marinho-costeiro\n\n💡 Cresce até a linha da maré alta e aguenta níveis muito altos de borrifo de água salgada.",
+          "resposta": "📚 Fonte: UF/IFAS Extension\nhttps://edis.ifas.ufl.edu/publication/FP283\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/60879\n📷 Tomás Carranza Perales (CC BY)"
+        },
+        "x": "🌸 Salsa-de-praia (Ipomoea pes-caprae)\n\n💡 Cresce até a linha da maré alta e aguenta níveis muito altos de borrifo de água salgada.",
+        "threads": "🌸 Salsa-de-praia\n🔬 Ipomoea pes-caprae\n🌳 Amazônia · Mata Atlântica · Pampa · Marinho-costeiro\n\n💡 Em testes, tolerou solo com até 225 mM de cloreto de sódio. Ela suporta muito sal, mas é mais sensível à seca e não aguenta excesso de rega.",
+        "mastodon": "🌸 Salsa-de-praia\n🔬 Ipomoea pes-caprae\n🌳 Amazônia · Mata Atlântica · Pampa · Marinho-costeiro\n\n💡 Em testes, tolerou solo com até 225 mM de cloreto de sódio. Ela suporta muito sal, mas é mais sensível à seca e não aguenta excesso de rega.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌸 Salsa-de-praia\n🔬 Ipomoea pes-caprae\n🌳 Amazônia · Mata Atlântica · Pampa · Marinho-costeiro\n\n💡 Em testes, tolerou solo com até 225 mM de cloreto de sódio. Ela suporta muito sal, mas é mais sensível à seca e não aguenta excesso de rega.\n\n📚 Fontes:\nUF/IFAS Extension: https://edis.ifas.ufl.edu/publication/FP283\nFrontiers in Plant Science (Ye et al., 2023): https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2023.1074935/full\n📷 Tomás Carranza Perales (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "salsa-de-praia-14",
+      "categoria": "ciencia",
+      "curto": "Ela consegue absorver metais pesados do solo salgado e guardá-los nas folhas, nas flores e nos caules.",
+      "longo": "Por isso a salsa-de-praia é estudada como planta pioneira para fixar areia, recuperar ambientes costeiros e esverdear ilhas. Os dados sobre metais vêm de trabalhos citados num estudo chinês de 2023.",
+      "fontes": [
+        {
+          "titulo": "Frontiers in Plant Science (Ye et al., 2023)",
+          "url": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2023.1074935/full"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Frontiers 2023, Introdução: absorve metais pesados de solo salino e os armazena em flores, folhas e caules (cita Baker 1981 e Kozak et al. 2015); potencial pioneira para fixação de areia, esverdeamento de ilhas e restauração costeira"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/178442509/large.jpeg",
+          "alt": "Uma muda pequena, de caule vermelho e folhas verdes arredondadas, brota na areia entre capim seco. Ao lado, frutos secos abertos, marrons, pendem de hastes finas.\n\nFoto: JG (CC BY), via iNaturalist: https://www.inaturalist.org/observations/106242796"
+        },
+        "bluesky": {
+          "principal": "🌸 Salsa-de-praia\n🔬 Ipomoea pes-caprae\n🌳 Amazônia · Mata Atlântica · Pampa · Marinho-costeiro\n\n💡 Ela consegue absorver metais pesados do solo salgado e guardá-los nas folhas, nas flores e nos caules.",
+          "resposta": "📚 Fonte: Frontiers in Plant Science (Ye et al., 2023)\nhttps://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2023.1074935/full\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/60879\n📷 JG (CC BY)"
+        },
+        "x": "🌸 Salsa-de-praia (Ipomoea pes-caprae)\n\n💡 Ela consegue absorver metais pesados do solo salgado e guardá-los nas folhas, nas flores e nos caules.",
+        "threads": "🌸 Salsa-de-praia\n🔬 Ipomoea pes-caprae\n🌳 Amazônia · Mata Atlântica · Pampa · Marinho-costeiro\n\n💡 Por isso a salsa-de-praia é estudada como planta pioneira para fixar areia, recuperar ambientes costeiros e esverdear ilhas. Os dados sobre metais vêm de trabalhos citados num estudo chinês de 2023.",
+        "mastodon": "🌸 Salsa-de-praia\n🔬 Ipomoea pes-caprae\n🌳 Amazônia · Mata Atlântica · Pampa · Marinho-costeiro\n\n💡 Por isso a salsa-de-praia é estudada como planta pioneira para fixar areia, recuperar ambientes costeiros e esverdear ilhas. Os dados sobre metais vêm de trabalhos citados num estudo chinês de 2023.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌸 Salsa-de-praia\n🔬 Ipomoea pes-caprae\n🌳 Amazônia · Mata Atlântica · Pampa · Marinho-costeiro\n\n💡 Por isso a salsa-de-praia é estudada como planta pioneira para fixar areia, recuperar ambientes costeiros e esverdear ilhas. Os dados sobre metais vêm de trabalhos citados num estudo chinês de 2023.\n\n📚 Fontes:\nFrontiers in Plant Science (Ye et al., 2023): https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2023.1074935/full\n📷 JG (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "salsa-de-praia-15",
+      "categoria": "habitat",
+      "curto": "Nativa do Brasil, cobre as restingas de 16 estados, do Pará ao Rio Grande do Sul.",
+      "longo": "É uma erva rasteira de areia, registrada na Amazônia costeira, na Mata Atlântica e no Pampa. Costuma ocupar a parte da frente das dunas, a mais exposta ao vento e ao mar.",
+      "fontes": [
+        {
+          "titulo": "Flora e Funga do Brasil",
+          "url": "http://reflora.jbrj.gov.br/reflora/listaBrasil/FichaPublicaTaxonUC/FichaPublicaTaxonUC.do?id=FB7051"
+        },
+        {
+          "titulo": "Notas Técnicas Facimar (Univali, 2004)",
+          "url": "https://periodicos.univali.br/index.php/bjast/article/view/2556/1770"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "API da Flora e Funga (FB7051) e cópia local fontes/base/jbrj.jsonl: nativa, não endêmica, 16 UFs (AL a SP, de PA a RS), domínios Amazônia, Mata Atlântica e Pampa, restinga, erva terrícola; Gomes-Neto 2004: geralmente na porção frontal das dunas"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/433469672/large.jpeg",
+          "alt": "Uma mão segura uma folha da planta, que cresce rente à areia da praia. As folhas são grossas, largas e arredondadas, verdes e algumas amareladas.\n\nFoto: Lucas Rodrigues (CC0), via iNaturalist: https://www.inaturalist.org/observations/243114436"
+        },
+        "bluesky": {
+          "principal": "🌸 Salsa-de-praia\n🔬 Ipomoea pes-caprae\n🌳 Amazônia · Mata Atlântica · Pampa · Marinho-costeiro\n\n💡 Nativa do Brasil, cobre as restingas de 16 estados, do Pará ao Rio Grande do Sul.",
+          "resposta": "📚 Fonte: Flora e Funga do Brasil\nhttp://reflora.jbrj.gov.br/reflora/listaBrasil/FichaPublicaTaxonUC/FichaPublicaTaxonUC.do?id=FB7051\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/60879\n📷 Lucas Rodrigues (CC0)"
+        },
+        "x": "🌸 Salsa-de-praia (Ipomoea pes-caprae)\n\n💡 Nativa do Brasil, cobre as restingas de 16 estados, do Pará ao Rio Grande do Sul.",
+        "threads": "🌸 Salsa-de-praia\n🔬 Ipomoea pes-caprae\n🌳 Amazônia · Mata Atlântica · Pampa · Marinho-costeiro\n\n💡 É uma erva rasteira de areia, registrada na Amazônia costeira, na Mata Atlântica e no Pampa. Costuma ocupar a parte da frente das dunas, a mais exposta ao vento e ao mar.",
+        "mastodon": "🌸 Salsa-de-praia\n🔬 Ipomoea pes-caprae\n🌳 Amazônia · Mata Atlântica · Pampa · Marinho-costeiro\n\n💡 É uma erva rasteira de areia, registrada na Amazônia costeira, na Mata Atlântica e no Pampa. Costuma ocupar a parte da frente das dunas, a mais exposta ao vento e ao mar.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌸 Salsa-de-praia\n🔬 Ipomoea pes-caprae\n🌳 Amazônia · Mata Atlântica · Pampa · Marinho-costeiro\n\n💡 É uma erva rasteira de areia, registrada na Amazônia costeira, na Mata Atlântica e no Pampa. Costuma ocupar a parte da frente das dunas, a mais exposta ao vento e ao mar.\n\n📚 Fontes:\nFlora e Funga do Brasil: http://reflora.jbrj.gov.br/reflora/listaBrasil/FichaPublicaTaxonUC/FichaPublicaTaxonUC.do?id=FB7051\nNotas Técnicas Facimar (Univali, 2004): https://periodicos.univali.br/index.php/bjast/article/view/2556/1770\n📷 Lucas Rodrigues (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "salsa-de-praia-16",
+      "categoria": "conservacao",
+      "curto": "Sem plantas como ela, praias e dunas ficam mais expostas à erosão do vento e das ondas.",
+      "longo": "As dunas guardam areia que repõe a praia depois de ressacas e protegem o que fica atrás delas. Por isso, replantar vegetação nativa é apontado como o primeiro passo para recuperar dunas degradadas.",
+      "fontes": [
+        {
+          "titulo": "Notas Técnicas Facimar (Univali, 2004)",
+          "url": "https://periodicos.univali.br/index.php/bjast/article/view/2556/1770"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Gomes-Neto et al. 2004, Introdução: dunas como fonte de sedimento para a praia em eventos de alta energia e proteção contra erosão; perda da vegetação torna praia e duna mais suscetíveis; plantio de nativas como primeira providência na reabilitação"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/497744464/large.jpg",
+          "alt": "Um ramo rasteiro se estende sobre a areia branca, com folhas verdes arredondadas e fendidas na ponta, presas por talos avermelhados. No meio há um botão de flor lilás ainda fechado.\n\nFoto: Tomás Carranza Perales (CC BY), via iNaturalist: https://www.inaturalist.org/observations/277197334"
+        },
+        "bluesky": {
+          "principal": "🌸 Salsa-de-praia\n🔬 Ipomoea pes-caprae\n🌳 Amazônia · Mata Atlântica · Pampa · Marinho-costeiro\n\n💡 Sem plantas como ela, praias e dunas ficam mais expostas à erosão do vento e das ondas.",
+          "resposta": "📚 Fonte: Notas Técnicas Facimar (Univali, 2004)\nhttps://periodicos.univali.br/index.php/bjast/article/view/2556/1770\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/60879\n📷 Tomás Carranza Perales (CC BY)"
+        },
+        "x": "🌸 Salsa-de-praia (Ipomoea pes-caprae)\n\n💡 Sem plantas como ela, praias e dunas ficam mais expostas à erosão do vento e das ondas.",
+        "threads": "🌸 Salsa-de-praia\n🔬 Ipomoea pes-caprae\n🌳 Amazônia · Mata Atlântica · Pampa · Marinho-costeiro\n\n💡 As dunas guardam areia que repõe a praia depois de ressacas e protegem o que fica atrás delas. Por isso, replantar vegetação nativa é apontado como o primeiro passo para recuperar dunas degradadas.",
+        "mastodon": "🌸 Salsa-de-praia\n🔬 Ipomoea pes-caprae\n🌳 Amazônia · Mata Atlântica · Pampa · Marinho-costeiro\n\n💡 As dunas guardam areia que repõe a praia depois de ressacas e protegem o que fica atrás delas. Por isso, replantar vegetação nativa é apontado como o primeiro passo para recuperar dunas degradadas.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌸 Salsa-de-praia\n🔬 Ipomoea pes-caprae\n🌳 Amazônia · Mata Atlântica · Pampa · Marinho-costeiro\n\n💡 As dunas guardam areia que repõe a praia depois de ressacas e protegem o que fica atrás delas. Por isso, replantar vegetação nativa é apontado como o primeiro passo para recuperar dunas degradadas.\n\n📚 Fontes:\nNotas Técnicas Facimar (Univali, 2004): https://periodicos.univali.br/index.php/bjast/article/view/2556/1770\n📷 Tomás Carranza Perales (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "salsa-de-praia-17",
+      "categoria": "como-ajudar",
+      "curto": "Na praia, use as passagens e não pise na vegetação das dunas: o pisoteio atrapalha plantas que seguram a areia.",
+      "longo": "Até em experimentos de recuperação, a área plantada com salsa-de-praia precisou ser cercada para evitar o pisoteio. Respeitar cercas e trilhas nas dunas ajuda essas plantas a se firmarem.",
+      "fontes": [
+        {
+          "titulo": "Notas Técnicas Facimar (Univali, 2004)",
+          "url": "https://periodicos.univali.br/index.php/bjast/article/view/2556/1770"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Gomes-Neto et al. 2004, Metodologia: mudas plantadas 'em uma área cercada para evitar o pisoteamento'. A recomendação de usar passagens é a ação derivada dessa fonte"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/178442509/large.jpeg",
+          "alt": "Uma muda pequena, de caule vermelho e folhas verdes arredondadas, brota na areia entre capim seco. Ao lado, frutos secos abertos, marrons, pendem de hastes finas.\n\nFoto: JG (CC BY), via iNaturalist: https://www.inaturalist.org/observations/106242796"
+        },
+        "bluesky": {
+          "principal": "🌸 Salsa-de-praia\n🔬 Ipomoea pes-caprae\n🌳 Amazônia · Mata Atlântica · Pampa · Marinho-costeiro\n\n💡 Na praia, use as passagens e não pise na vegetação das dunas: o pisoteio atrapalha plantas que seguram a areia.",
+          "resposta": "📚 Fonte: Notas Técnicas Facimar (Univali, 2004)\nhttps://periodicos.univali.br/index.php/bjast/article/view/2556/1770\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/60879\n📷 JG (CC BY)"
+        },
+        "x": "🌸 Salsa-de-praia (Ipomoea pes-caprae)\n\n💡 Na praia, use as passagens e não pise na vegetação das dunas: o pisoteio atrapalha plantas que seguram a areia.",
+        "threads": "🌸 Salsa-de-praia\n🔬 Ipomoea pes-caprae\n🌳 Amazônia · Mata Atlântica · Pampa · Marinho-costeiro\n\n💡 Até em experimentos de recuperação, a área plantada com salsa-de-praia precisou ser cercada para evitar o pisoteio. Respeitar cercas e trilhas nas dunas ajuda essas plantas a se firmarem.",
+        "mastodon": "🌸 Salsa-de-praia\n🔬 Ipomoea pes-caprae\n🌳 Amazônia · Mata Atlântica · Pampa · Marinho-costeiro\n\n💡 Até em experimentos de recuperação, a área plantada com salsa-de-praia precisou ser cercada para evitar o pisoteio. Respeitar cercas e trilhas nas dunas ajuda essas plantas a se firmarem.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌸 Salsa-de-praia\n🔬 Ipomoea pes-caprae\n🌳 Amazônia · Mata Atlântica · Pampa · Marinho-costeiro\n\n💡 Até em experimentos de recuperação, a área plantada com salsa-de-praia precisou ser cercada para evitar o pisoteio. Respeitar cercas e trilhas nas dunas ajuda essas plantas a se firmarem.\n\n📚 Fontes:\nNotas Técnicas Facimar (Univali, 2004): https://periodicos.univali.br/index.php/bjast/article/view/2556/1770\n📷 JG (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "salsa-de-praia-18",
+      "categoria": "aparencia",
+      "curto": "As flores em funil têm de 6 a 7,5 cm, são rosa-lilás e escurecem para um roxo-avermelhado no centro.",
+      "longo": "Depois da flor vêm cápsulas pequenas e redondas, cada uma com quatro sementes grandes, aveludadas e marrom-escuras.",
+      "fontes": [
+        {
+          "titulo": "UF/IFAS Extension",
+          "url": "https://edis.ifas.ufl.edu/publication/FP283"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "UF/IFAS FPS-283: flores em funil de 2½ a 3 polegadas (≈6,4 a 7,6 cm), rosa-lavanda com garganta roxo-avermelhada; cápsulas redondas com quatro sementes aveludadas marrom-escuras (SG173: 4 sementes grandes)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/433469672/large.jpeg",
+          "alt": "Uma mão segura uma folha da planta, que cresce rente à areia da praia. As folhas são grossas, largas e arredondadas, verdes e algumas amareladas.\n\nFoto: Lucas Rodrigues (CC0), via iNaturalist: https://www.inaturalist.org/observations/243114436"
+        },
+        "bluesky": {
+          "principal": "🌸 Salsa-de-praia\n🔬 Ipomoea pes-caprae\n🌳 Amazônia · Mata Atlântica · Pampa · Marinho-costeiro\n\n💡 As flores em funil têm de 6 a 7,5 cm, são rosa-lilás e escurecem para um roxo-avermelhado no centro.",
+          "resposta": "📚 Fonte: UF/IFAS Extension\nhttps://edis.ifas.ufl.edu/publication/FP283\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/60879\n📷 Lucas Rodrigues (CC0)"
+        },
+        "x": "🌸 Salsa-de-praia (Ipomoea pes-caprae)\n\n💡 As flores em funil têm de 6 a 7,5 cm, são rosa-lilás e escurecem para um roxo-avermelhado no centro.",
+        "threads": "🌸 Salsa-de-praia\n🔬 Ipomoea pes-caprae\n🌳 Amazônia · Mata Atlântica · Pampa · Marinho-costeiro\n\n💡 Depois da flor vêm cápsulas pequenas e redondas, cada uma com quatro sementes grandes, aveludadas e marrom-escuras.",
+        "mastodon": "🌸 Salsa-de-praia\n🔬 Ipomoea pes-caprae\n🌳 Amazônia · Mata Atlântica · Pampa · Marinho-costeiro\n\n💡 Depois da flor vêm cápsulas pequenas e redondas, cada uma com quatro sementes grandes, aveludadas e marrom-escuras.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌸 Salsa-de-praia\n🔬 Ipomoea pes-caprae\n🌳 Amazônia · Mata Atlântica · Pampa · Marinho-costeiro\n\n💡 Depois da flor vêm cápsulas pequenas e redondas, cada uma com quatro sementes grandes, aveludadas e marrom-escuras.\n\n📚 Fontes:\nUF/IFAS Extension: https://edis.ifas.ufl.edu/publication/FP283\n📷 Lucas Rodrigues (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    }
+  ],
+  "atualizado_em": "2026-12-10",
+  "inaturalist_taxon_id": 60879,
+  "ids": {
+    "jbrj": "7051",
+    "inaturalist": 60879,
+    "wikidata": "Q198794"
+  }
+}

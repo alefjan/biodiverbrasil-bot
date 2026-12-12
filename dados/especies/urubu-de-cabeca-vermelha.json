@@ -1,0 +1,785 @@
+{
+  "id": "urubu-de-cabeca-vermelha",
+  "nome": "urubu-de-cabeça-vermelha",
+  "artigo": "o",
+  "cientifico": "Cathartes aura",
+  "grupo": "ave",
+  "emoji": "🦅",
+  "tipo": "conhecida",
+  "outros_nomes": [
+    "urubu-real",
+    "urubu-caçador",
+    "urubu-de-cobra",
+    "camiranga"
+  ],
+  "biomas": [
+    "Amazônia",
+    "Caatinga",
+    "Cerrado",
+    "Mata Atlântica",
+    "Pampa",
+    "Pantanal"
+  ],
+  "endemica_brasil": false,
+  "status_brasil": {
+    "sigla": "LC",
+    "fonte": {
+      "titulo": "ICMBio – Livro Vermelho (via SiBBr)",
+      "url": "https://specieslist.sibbr.gov.br/speciesListItem/list/drt1572557301581"
+    },
+    "nota": "Pouco Preocupante (LC) na avaliação nacional do ICMBio de 2014, registrada no Livro Vermelho da Fauna Brasileira Ameaçada de Extinção (2018), conferida na cópia local da lista do SiBBr (drt1572557301581, item 'Cathartes aura (Linnaeus, 1758)', status LC, statusSource 'Pouco Preocupante', ano 2014) em 10/12/2026. Não aparece no texto do Anexo I da Portaria MMA 1.704/2026 (busca por 'Cathartes' na cópia extraída do PDF: 0 ocorrências). Também LC na lista do Paraná de 2025 (SiBBr drt1781792743629). Biomas: o WikiAves diz que a subespécie ruficollis ocorre 'em todo o Brasil' e que a espécie habita campos, matas e bosques; não achei fonte textual por bioma, por isso pus os seis biomas terrestres e deixei o Marinho-costeiro de fora. Ocorre do Canadá à Terra do Fogo (Dodge et al. 2014), por isso não é endêmica. Nomes: urubu-real, urubu-caçador, urubu-de-cobra e camiranga (Ceará) no WikiAves."
+  },
+  "fotos": [
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/545082383/large.jpg",
+      "autor": "Frank Thomas Sautter",
+      "licenca": "cc0",
+      "link": "https://www.inaturalist.org/observations/302454840",
+      "largura": 2048,
+      "altura": 1365,
+      "descricao": "Urubu-de-cabeça-vermelha pousado no alto de um mourão, de costas, com a cabeça virada para o lado. A cabeça nua é vermelha com o bico claro, e as penas das asas e da cauda são marrom-escuras. O fundo é de vegetação verde desfocada."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/472828777/large.jpg",
+      "autor": "Luciano Silveira",
+      "licenca": "cc-by-sa",
+      "link": "https://www.inaturalist.org/observations/263219238",
+      "largura": 2048,
+      "altura": 1366,
+      "descricao": "Urubu-de-cabeça-vermelha planando num céu azul limpo, com as asas abertas e as pontas das penas separadas como dedos. Por baixo, a parte de trás das asas aparece mais clara que o corpo escuro."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/458561488/large.jpeg",
+      "autor": "Bruno R. Giozza",
+      "licenca": "cc0",
+      "link": "https://www.inaturalist.org/observations/255833087",
+      "largura": 1400,
+      "altura": 1400,
+      "descricao": "Urubu-de-cabeça-vermelha em pé sobre areia molhada, de perfil, com a cabeça vermelha sem penas e a plumagem escura. No canto de cima aparece parte de outra ave escura."
+    }
+  ],
+  "fatos": [
+    {
+      "id": "urubu-de-cabeca-vermelha-01",
+      "categoria": "ciencia",
+      "curto": "Os bulbos olfativos do cérebro dele são 4 vezes maiores que os do urubu-preto, mesmo com o cérebro 20% menor.",
+      "longo": "Um estudo de 2017 fez as primeiras medidas do cérebro dessa espécie. Em média, os bulbos olfativos tinham o dobro de células mitrais, as principais saídas do sinal desses bulbos, em relação ao urubu-preto.",
+      "fontes": [
+        {
+          "titulo": "Scientific Reports (Grigg et al., 2017)",
+          "url": "https://www.nature.com/articles/s41598-017-17794-0",
+          "trecho": "On average, the olfactory bulbs of turkey vultures are 4× larger with twice as many mitral cells as those of black vultures, despite having brains that are 20% smaller.",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Lido no texto completo do artigo (cópia salva hoje em lotes/fotos-tmp/_ag_onda02_prum/grigg.txt; o site da Nature redireciona o WebFetch para login): resumo ('first measurements of turkey vulture brains'; mitral cells 'provide the primary output of the olfactory bulbs') e resultados (4× maiores, dobro de células mitrais, cérebro 20% menor)."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/545082383/large.jpg",
+          "alt": "Urubu-de-cabeça-vermelha pousado no alto de um mourão, de costas, com a cabeça virada para o lado. A cabeça nua é vermelha com o bico claro, e as penas das asas e da cauda são marrom-escuras. O fundo é de vegetação verde desfocada.\n\nFoto: Frank Thomas Sautter (CC0), via iNaturalist: https://www.inaturalist.org/observations/302454840"
+        },
+        "bluesky": {
+          "principal": "🦅 Urubu-de-cabeça-vermelha\n🔬 Cathartes aura\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Os bulbos olfativos do cérebro dele são 4 vezes maiores que os do urubu-preto, mesmo com o cérebro 20% menor.",
+          "resposta": "📚 Fonte: Scientific Reports (Grigg et al., 2017)\nhttps://www.nature.com/articles/s41598-017-17794-0\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/4756\n📷 Frank Thomas Sautter (CC0)"
+        },
+        "x": "🦅 Urubu-de-cabeça-vermelha (Cathartes aura)\n\n💡 Os bulbos olfativos do cérebro dele são 4 vezes maiores que os do urubu-preto, mesmo com o cérebro 20% menor.",
+        "threads": "🦅 Urubu-de-cabeça-vermelha\n🔬 Cathartes aura\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Um estudo de 2017 fez as primeiras medidas do cérebro dessa espécie. Em média, os bulbos olfativos tinham o dobro de células mitrais, as principais saídas do sinal desses bulbos, em relação ao urubu-preto.",
+        "mastodon": "🦅 Urubu-de-cabeça-vermelha\n🔬 Cathartes aura\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Um estudo de 2017 fez as primeiras medidas do cérebro dessa espécie. Em média, os bulbos olfativos tinham o dobro de células mitrais, as principais saídas do sinal desses bulbos, em relação ao urubu-preto.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🦅 Urubu-de-cabeça-vermelha\n🔬 Cathartes aura\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Um estudo de 2017 fez as primeiras medidas do cérebro dessa espécie. Em média, os bulbos olfativos tinham o dobro de células mitrais, as principais saídas do sinal desses bulbos, em relação ao urubu-preto.\n\n📚 Fontes:\nScientific Reports (Grigg et al., 2017): https://www.nature.com/articles/s41598-017-17794-0\n📷 Frank Thomas Sautter (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "urubu-de-cabeca-vermelha-02",
+      "categoria": "comportamento",
+      "curto": "O urubu-preto, que não tem olfato apurado, muitas vezes segue o urubu-de-cabeça-vermelha até a carniça.",
+      "longo": "O de cabeça vermelha acha comida pelo cheiro e pela visão. Por isso consegue localizar carcaças no chão da floresta, debaixo de copas fechadas. Outros urubus, como o preto, costumam ir atrás dele.",
+      "fontes": [
+        {
+          "titulo": "Hawk Mountain Sanctuary",
+          "url": "https://www.hawkmountain.org/raptors/turkey-vulture",
+          "trecho": "Other vultures, such as Black Vultures, lack a keen sense of smell and often follow Turkey Vultures to carcasses.",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Página da espécie no Hawk Mountain (baixada com curl): olfato e visão; 'able to locate carcasses on the forest floor beneath dense forest canopies'; urubus-pretos sem olfato apurado seguem o de cabeça vermelha."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/472828777/large.jpg",
+          "alt": "Urubu-de-cabeça-vermelha planando num céu azul limpo, com as asas abertas e as pontas das penas separadas como dedos. Por baixo, a parte de trás das asas aparece mais clara que o corpo escuro.\n\nFoto: Luciano Silveira (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/263219238"
+        },
+        "bluesky": {
+          "principal": "🦅 Urubu-de-cabeça-vermelha\n🔬 Cathartes aura\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O urubu-preto, que não tem olfato apurado, muitas vezes segue o urubu-de-cabeça-vermelha até a carniça.",
+          "resposta": "📚 Fonte: Hawk Mountain Sanctuary\nhttps://www.hawkmountain.org/raptors/turkey-vulture\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/4756\n📷 Luciano Silveira (CC BY-SA)"
+        },
+        "x": "🦅 Urubu-de-cabeça-vermelha (Cathartes aura)\n\n💡 O urubu-preto, que não tem olfato apurado, muitas vezes segue o urubu-de-cabeça-vermelha até a carniça.",
+        "threads": "🦅 Urubu-de-cabeça-vermelha\n🔬 Cathartes aura\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O de cabeça vermelha acha comida pelo cheiro e pela visão. Por isso consegue localizar carcaças no chão da floresta, debaixo de copas fechadas. Outros urubus, como o preto, costumam ir atrás dele.",
+        "mastodon": "🦅 Urubu-de-cabeça-vermelha\n🔬 Cathartes aura\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O de cabeça vermelha acha comida pelo cheiro e pela visão. Por isso consegue localizar carcaças no chão da floresta, debaixo de copas fechadas. Outros urubus, como o preto, costumam ir atrás dele.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🦅 Urubu-de-cabeça-vermelha\n🔬 Cathartes aura\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O de cabeça vermelha acha comida pelo cheiro e pela visão. Por isso consegue localizar carcaças no chão da floresta, debaixo de copas fechadas. Outros urubus, como o preto, costumam ir atrás dele.\n\n📚 Fontes:\nHawk Mountain Sanctuary: https://www.hawkmountain.org/raptors/turkey-vulture\n📷 Luciano Silveira (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "urubu-de-cabeca-vermelha-03",
+      "categoria": "ciencia",
+      "curto": "Num estudo com esta espécie e o urubu-preto, o rosto tinha em média 528 tipos de bactérias e o intestino, só 76.",
+      "longo": "Foram analisados 24 urubus-de-cabeça-vermelha e 26 urubus-pretos, coletados nos EUA. O DNA dos animais comidos aparecia no rosto, mas estava totalmente degradado no intestino da maioria das aves, sinal de um tubo digestivo muito seletivo.",
+      "fontes": [
+        {
+          "titulo": "Nature Communications (Roggenbuck et al., 2014)",
+          "url": "https://www.nature.com/articles/ncomms6498",
+          "trecho": "The gut samples contained an average of 76 operational taxonomic units (OTUs) per specimen, compared with 528 OTUs on the facial skin.",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Resumo (Europe PMC) e texto da Nature (curl): 50 urubus de duas espécies, Coragyps atratus n=26 e Cathartes aura n=24, 'both collected in Nashville, USA'; 76 OTUs no intestino vs 528 na pele do rosto; DNA das presas 'completely degraded in the gut samples from most vultures', trato 'extremely selective'. Os números de OTUs são da amostra das duas espécies juntas, como diz o curto."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/458561488/large.jpeg",
+          "alt": "Urubu-de-cabeça-vermelha em pé sobre areia molhada, de perfil, com a cabeça vermelha sem penas e a plumagem escura. No canto de cima aparece parte de outra ave escura.\n\nFoto: Bruno R. Giozza (CC0), via iNaturalist: https://www.inaturalist.org/observations/255833087"
+        },
+        "bluesky": {
+          "principal": "🦅 Urubu-de-cabeça-vermelha\n🔬 Cathartes aura\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Num estudo com esta espécie e o urubu-preto, o rosto tinha em média 528 tipos de bactérias e o intestino, só 76.",
+          "resposta": "📚 Fonte: Nature Communications (Roggenbuck et al., 2014)\nhttps://www.nature.com/articles/ncomms6498\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/4756\n📷 Bruno R. Giozza (CC0)"
+        },
+        "x": "🦅 Urubu-de-cabeça-vermelha (Cathartes aura)\n\n💡 Num estudo com esta espécie e o urubu-preto, o rosto tinha em média 528 tipos de bactérias e o intestino, só 76.",
+        "threads": "🦅 Urubu-de-cabeça-vermelha\n🔬 Cathartes aura\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Foram analisados 24 urubus-de-cabeça-vermelha e 26 urubus-pretos, coletados nos EUA. O DNA dos animais comidos aparecia no rosto, mas estava totalmente degradado no intestino da maioria das aves, sinal de um tubo digestivo muito seletivo.",
+        "mastodon": "🦅 Urubu-de-cabeça-vermelha\n🔬 Cathartes aura\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Foram analisados 24 urubus-de-cabeça-vermelha e 26 urubus-pretos, coletados nos EUA. O DNA dos animais comidos aparecia no rosto, mas estava totalmente degradado no intestino da maioria das aves, sinal de um tubo digestivo muito seletivo.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🦅 Urubu-de-cabeça-vermelha\n🔬 Cathartes aura\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Foram analisados 24 urubus-de-cabeça-vermelha e 26 urubus-pretos, coletados nos EUA. O DNA dos animais comidos aparecia no rosto, mas estava totalmente degradado no intestino da maioria das aves, sinal de um tubo digestivo muito seletivo.\n\n📚 Fontes:\nNature Communications (Roggenbuck et al., 2014): https://www.nature.com/articles/ncomms6498\n📷 Bruno R. Giozza (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "urubu-de-cabeca-vermelha-04",
+      "categoria": "recorde",
+      "curto": "É a ave que vive de carniça mais abundante e espalhada do mundo: são mais de 5 milhões, do Canadá à Terra do Fogo.",
+      "longo": "A área de ocorrência passa de 27 milhões de km², de 53° de latitude norte, no oeste do Canadá, a 55° sul, na Terra do Fogo, e inclui a maior parte das Antilhas e as Malvinas. A população mundial parece estar crescendo.",
+      "fontes": [
+        {
+          "titulo": "Phil. Trans. R. Soc. B (Dodge et al., 2014)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3983930/",
+          "trecho": "The turkey vulture is the world's most abundant and widely distributed obligate avian scavenger",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Texto completo do artigo (cópia salva em lotes/fotos-tmp/_ag_onda02_prum/dodge.txt, o PMC bloqueia o WebFetch): 'global population, which exceeds five million individuals, appears to be increasing'; área de mais de 27 milhões de km², de 53° N no oeste do Canadá a 55° S na Terra do Fogo, 'most of the West Indies and the Falkland Islands'."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/545082383/large.jpg",
+          "alt": "Urubu-de-cabeça-vermelha pousado no alto de um mourão, de costas, com a cabeça virada para o lado. A cabeça nua é vermelha com o bico claro, e as penas das asas e da cauda são marrom-escuras. O fundo é de vegetação verde desfocada.\n\nFoto: Frank Thomas Sautter (CC0), via iNaturalist: https://www.inaturalist.org/observations/302454840"
+        },
+        "bluesky": {
+          "principal": "🦅 Urubu-de-cabeça-vermelha\n🔬 Cathartes aura\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 É a ave que vive de carniça mais abundante e espalhada do mundo: são mais de 5 milhões, do Canadá à Terra do Fogo.",
+          "resposta": "📚 Fonte: Phil. Trans. R. Soc. B (Dodge et al., 2014)\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC3983930/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/4756\n📷 Frank Thomas Sautter (CC0)"
+        },
+        "x": "🦅 Urubu-de-cabeça-vermelha (Cathartes aura)\n\n💡 É a ave que vive de carniça mais abundante e espalhada do mundo: são mais de 5 milhões, do Canadá à Terra do Fogo.",
+        "threads": "🦅 Urubu-de-cabeça-vermelha\n🔬 Cathartes aura\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A área de ocorrência passa de 27 milhões de km², de 53° de latitude norte, no oeste do Canadá, a 55° sul, na Terra do Fogo, e inclui a maior parte das Antilhas e as Malvinas. A população mundial parece estar crescendo.",
+        "mastodon": "🦅 Urubu-de-cabeça-vermelha\n🔬 Cathartes aura\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A área de ocorrência passa de 27 milhões de km², de 53° de latitude norte, no oeste do Canadá, a 55° sul, na Terra do Fogo, e inclui a maior parte das Antilhas e as Malvinas. A população mundial parece estar crescendo.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🦅 Urubu-de-cabeça-vermelha\n🔬 Cathartes aura\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A área de ocorrência passa de 27 milhões de km², de 53° de latitude norte, no oeste do Canadá, a 55° sul, na Terra do Fogo, e inclui a maior parte das Antilhas e as Malvinas. A população mundial parece estar crescendo.\n\n📚 Fontes:\nPhil. Trans. R. Soc. B (Dodge et al., 2014): https://pmc.ncbi.nlm.nih.gov/articles/PMC3983930/\n📷 Frank Thomas Sautter (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "urubu-de-cabeca-vermelha-05",
+      "categoria": "alimentacao",
+      "curto": "Costuma ser o primeiro urubu a chegar à carniça e, às vezes, caça pequenos vertebrados em voos rasantes.",
+      "longo": "Acha as carcaças pelo olfato, um sentido apurado em poucas aves. Não tem pés fortes para carregar a comida, por isso come quase sempre onde a encontra.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/urubu-de-cabeca-vermelha",
+          "trecho": "costuma ser o primeiro urubu a chegar na carniça",
+          "acessado_em": "2026-12-10"
+        },
+        {
+          "titulo": "Hawk Mountain Sanctuary",
+          "url": "https://www.hawkmountain.org/raptors/turkey-vulture",
+          "trecho": "The species lacks powerful feet to carry its food, and most carrion is consumed where it is found.",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves: primeiro urubu na carniça; 'De forma ocasional, pode capturar e matar pequenos vertebrados, apanhados nos voos rasantes'; 'localiza as carcaças pelo olfato, sendo uma das poucas aves em que esse sentido é apurado'. Hawk Mountain: sem pés fortes, come onde acha."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/472828777/large.jpg",
+          "alt": "Urubu-de-cabeça-vermelha planando num céu azul limpo, com as asas abertas e as pontas das penas separadas como dedos. Por baixo, a parte de trás das asas aparece mais clara que o corpo escuro.\n\nFoto: Luciano Silveira (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/263219238"
+        },
+        "bluesky": {
+          "principal": "🦅 Urubu-de-cabeça-vermelha\n🔬 Cathartes aura\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Costuma ser o primeiro urubu a chegar à carniça e, às vezes, caça pequenos vertebrados em voos rasantes.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/urubu-de-cabeca-vermelha\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/4756\n📷 Luciano Silveira (CC BY-SA)"
+        },
+        "x": "🦅 Urubu-de-cabeça-vermelha (Cathartes aura)\n\n💡 Costuma ser o primeiro urubu a chegar à carniça e, às vezes, caça pequenos vertebrados em voos rasantes.",
+        "threads": "🦅 Urubu-de-cabeça-vermelha\n🔬 Cathartes aura\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Acha as carcaças pelo olfato, um sentido apurado em poucas aves. Não tem pés fortes para carregar a comida, por isso come quase sempre onde a encontra.",
+        "mastodon": "🦅 Urubu-de-cabeça-vermelha\n🔬 Cathartes aura\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Acha as carcaças pelo olfato, um sentido apurado em poucas aves. Não tem pés fortes para carregar a comida, por isso come quase sempre onde a encontra.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🦅 Urubu-de-cabeça-vermelha\n🔬 Cathartes aura\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Acha as carcaças pelo olfato, um sentido apurado em poucas aves. Não tem pés fortes para carregar a comida, por isso come quase sempre onde a encontra.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/urubu-de-cabeca-vermelha\nHawk Mountain Sanctuary: https://www.hawkmountain.org/raptors/turkey-vulture\n📷 Luciano Silveira (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "urubu-de-cabeca-vermelha-06",
+      "categoria": "recorde",
+      "curto": "É o mais migratório dos urubus: pelo menos 2 milhões viajam todo ano da América do Norte para a Central e a do Sul.",
+      "longo": "As populações que se reproduzem ao norte de 30° norte e ao sul de cerca de 30° sul tendem a migrar rumo ao equador no inverno. As das latitudes do meio migram pouco ou nada.",
+      "fontes": [
+        {
+          "titulo": "Phil. Trans. R. Soc. B (Dodge et al., 2014)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3983930/",
+          "trecho": "At least two million turkey vultures migrate annually between high-latitude breeding areas in North America and tropical wintering grounds in Central and South America",
+          "acessado_em": "2026-12-10"
+        },
+        {
+          "titulo": "Hawk Mountain Sanctuary",
+          "url": "https://www.hawkmountain.org/raptors/turkey-vulture",
+          "trecho": "Are the most migratory of all vultures.",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Dodge et al. 2014 (introdução): migrante parcial; populações acima de 30° N e abaixo de ~30° S migram rumo ao equador; as equatoriais são 'largely or entirely non-migratory'; 2 milhões migram. Hawk Mountain: 'most migratory of all vultures'."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/458561488/large.jpeg",
+          "alt": "Urubu-de-cabeça-vermelha em pé sobre areia molhada, de perfil, com a cabeça vermelha sem penas e a plumagem escura. No canto de cima aparece parte de outra ave escura.\n\nFoto: Bruno R. Giozza (CC0), via iNaturalist: https://www.inaturalist.org/observations/255833087"
+        },
+        "bluesky": {
+          "principal": "🦅 Urubu-de-cabeça-vermelha\n🔬 Cathartes aura\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 É o mais migratório dos urubus: pelo menos 2 milhões viajam todo ano da América do Norte para a Central e a do Sul.",
+          "resposta": "📚 Fonte: Phil. Trans. R. Soc. B (Dodge et al., 2014)\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC3983930/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/4756\n📷 Bruno R. Giozza (CC0)"
+        },
+        "x": "🦅 Urubu-de-cabeça-vermelha (Cathartes aura)\n\n💡 É o mais migratório dos urubus: pelo menos 2 milhões viajam todo ano da América do Norte para a Central e a do Sul.",
+        "threads": "🦅 Urubu-de-cabeça-vermelha\n🔬 Cathartes aura\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 As populações que se reproduzem ao norte de 30° norte e ao sul de cerca de 30° sul tendem a migrar rumo ao equador no inverno. As das latitudes do meio migram pouco ou nada.",
+        "mastodon": "🦅 Urubu-de-cabeça-vermelha\n🔬 Cathartes aura\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 As populações que se reproduzem ao norte de 30° norte e ao sul de cerca de 30° sul tendem a migrar rumo ao equador no inverno. As das latitudes do meio migram pouco ou nada.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🦅 Urubu-de-cabeça-vermelha\n🔬 Cathartes aura\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 As populações que se reproduzem ao norte de 30° norte e ao sul de cerca de 30° sul tendem a migrar rumo ao equador no inverno. As das latitudes do meio migram pouco ou nada.\n\n📚 Fontes:\nPhil. Trans. R. Soc. B (Dodge et al., 2014): https://pmc.ncbi.nlm.nih.gov/articles/PMC3983930/\nHawk Mountain Sanctuary: https://www.hawkmountain.org/raptors/turkey-vulture\n📷 Bruno R. Giozza (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "urubu-de-cabeca-vermelha-07",
+      "categoria": "aparencia",
+      "curto": "Voa com as asas erguidas em V e quase não as bate: às vezes parece parado no ar.",
+      "longo": "Esse ângulo das asas deixa o voo mais estável em ar turbulento. A ave costuma ser vista voando sobre picos de morros e regiões altas.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/urubu-de-cabeca-vermelha",
+          "trecho": "Muito raramente bate as asas",
+          "acessado_em": "2026-12-10"
+        },
+        {
+          "titulo": "Hawk Mountain Sanctuary",
+          "url": "https://www.hawkmountain.org/raptors/turkey-vulture",
+          "trecho": "hold their wings in a “V” above their backs, creating a slight dihedral that stabilizes their flight in turbulance.",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves: asas em 'formato de V', 'Muito raramente bate as asas', 'voa tão lentamente que parece parar no ar', 'Geralmente é visto voando sobre os picos de morros e regiões altas'. Hawk Mountain: asas em V estabilizam o voo na turbulência."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/545082383/large.jpg",
+          "alt": "Urubu-de-cabeça-vermelha pousado no alto de um mourão, de costas, com a cabeça virada para o lado. A cabeça nua é vermelha com o bico claro, e as penas das asas e da cauda são marrom-escuras. O fundo é de vegetação verde desfocada.\n\nFoto: Frank Thomas Sautter (CC0), via iNaturalist: https://www.inaturalist.org/observations/302454840"
+        },
+        "bluesky": {
+          "principal": "🦅 Urubu-de-cabeça-vermelha\n🔬 Cathartes aura\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Voa com as asas erguidas em V e quase não as bate: às vezes parece parado no ar.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/urubu-de-cabeca-vermelha\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/4756\n📷 Frank Thomas Sautter (CC0)"
+        },
+        "x": "🦅 Urubu-de-cabeça-vermelha (Cathartes aura)\n\n💡 Voa com as asas erguidas em V e quase não as bate: às vezes parece parado no ar.",
+        "threads": "🦅 Urubu-de-cabeça-vermelha\n🔬 Cathartes aura\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Esse ângulo das asas deixa o voo mais estável em ar turbulento. A ave costuma ser vista voando sobre picos de morros e regiões altas.",
+        "mastodon": "🦅 Urubu-de-cabeça-vermelha\n🔬 Cathartes aura\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Esse ângulo das asas deixa o voo mais estável em ar turbulento. A ave costuma ser vista voando sobre picos de morros e regiões altas.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🦅 Urubu-de-cabeça-vermelha\n🔬 Cathartes aura\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Esse ângulo das asas deixa o voo mais estável em ar turbulento. A ave costuma ser vista voando sobre picos de morros e regiões altas.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/urubu-de-cabeca-vermelha\nHawk Mountain Sanctuary: https://www.hawkmountain.org/raptors/turkey-vulture\n📷 Frank Thomas Sautter (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "urubu-de-cabeca-vermelha-08",
+      "categoria": "comportamento",
+      "curto": "Quando ameaçados, os filhotes se defendem vomitando; adultos no ninho podem vomitar no intruso, fugir ou se fingir de mortos.",
+      "longo": "Vomitar carne meio digerida é um mecanismo de defesa conhecido da espécie.",
+      "fontes": [
+        {
+          "titulo": "Hawk Mountain Sanctuary",
+          "url": "https://www.hawkmountain.org/raptors/turkey-vulture",
+          "trecho": "Nestling Turkey Vultures projectile vomit to defend themselves.",
+          "acessado_em": "2026-12-10"
+        },
+        {
+          "titulo": "Animal Diversity Web",
+          "url": "https://animaldiversity.org/accounts/Cathartes_aura/",
+          "trecho": "might flee, regurgitate on the intruder, or play dead",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Hawk Mountain: filhotes vomitam para se defender. ADW: 'known for their defense mechanism of regurgitating semi-digested meat'; adultos ameaçados no ninho 'might flee, regurgitate on the intruder, or play dead'."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/472828777/large.jpg",
+          "alt": "Urubu-de-cabeça-vermelha planando num céu azul limpo, com as asas abertas e as pontas das penas separadas como dedos. Por baixo, a parte de trás das asas aparece mais clara que o corpo escuro.\n\nFoto: Luciano Silveira (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/263219238"
+        },
+        "bluesky": {
+          "principal": "🦅 Urubu-de-cabeça-vermelha\n🔬 Cathartes aura\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Quando ameaçados, os filhotes se defendem vomitando; adultos no ninho podem vomitar no intruso, fugir ou se fingir de mortos.",
+          "resposta": "📚 Fonte: Hawk Mountain Sanctuary\nhttps://www.hawkmountain.org/raptors/turkey-vulture\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/4756\n📷 Luciano Silveira (CC BY-SA)"
+        },
+        "x": "🦅 Urubu-de-cabeça-vermelha (Cathartes aura)\n\n💡 Quando ameaçados, os filhotes se defendem vomitando; adultos no ninho podem vomitar no intruso, fugir ou se fingir de mortos.",
+        "threads": "🦅 Urubu-de-cabeça-vermelha\n🔬 Cathartes aura\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Vomitar carne meio digerida é um mecanismo de defesa conhecido da espécie.",
+        "mastodon": "🦅 Urubu-de-cabeça-vermelha\n🔬 Cathartes aura\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Vomitar carne meio digerida é um mecanismo de defesa conhecido da espécie.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🦅 Urubu-de-cabeça-vermelha\n🔬 Cathartes aura\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Vomitar carne meio digerida é um mecanismo de defesa conhecido da espécie.\n\n📚 Fontes:\nHawk Mountain Sanctuary: https://www.hawkmountain.org/raptors/turkey-vulture\nAnimal Diversity Web: https://animaldiversity.org/accounts/Cathartes_aura/\n📷 Luciano Silveira (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "urubu-de-cabeca-vermelha-09",
+      "categoria": "conservacao",
+      "curto": "Ainda há urubus envenenados por iscas de carcaça deixadas para outros animais e por chumbo, mercúrio e inseticidas.",
+      "longo": "No passado, a espécie foi caçada a tiros por quem achava, sem provas, que espalhava doenças, e foi culpada por perdas de gado que não causava. Hoje a maioria das populações parece ir bem.",
+      "fontes": [
+        {
+          "titulo": "Hawk Mountain Sanctuary",
+          "url": "https://www.hawkmountain.org/raptors/turkey-vulture",
+          "trecho": "Environmental contaminants including lead, mercury, and insecticides can poison these Vultures.",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Hawk Mountain, seção de conservação: 'sometimes mistakenly poisoned at baited carcasses'; chumbo, mercúrio e inseticidas; no passado 'were shot because ranchers and farmers mistakenly believed that they spread diseases... although there is no evidence'; culpados por perdas de gado; 'Most populations of this adaptable species appear to be thriving'."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/458561488/large.jpeg",
+          "alt": "Urubu-de-cabeça-vermelha em pé sobre areia molhada, de perfil, com a cabeça vermelha sem penas e a plumagem escura. No canto de cima aparece parte de outra ave escura.\n\nFoto: Bruno R. Giozza (CC0), via iNaturalist: https://www.inaturalist.org/observations/255833087"
+        },
+        "bluesky": {
+          "principal": "🦅 Urubu-de-cabeça-vermelha\n🔬 Cathartes aura\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Ainda há urubus envenenados por iscas de carcaça deixadas para outros animais e por chumbo, mercúrio e inseticidas.",
+          "resposta": "📚 Fonte: Hawk Mountain Sanctuary\nhttps://www.hawkmountain.org/raptors/turkey-vulture\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/4756\n📷 Bruno R. Giozza (CC0)"
+        },
+        "x": "🦅 Urubu-de-cabeça-vermelha (Cathartes aura)\n\n💡 Ainda há urubus envenenados por iscas de carcaça deixadas para outros animais e por chumbo, mercúrio e inseticidas.",
+        "threads": "🦅 Urubu-de-cabeça-vermelha\n🔬 Cathartes aura\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 No passado, a espécie foi caçada a tiros por quem achava, sem provas, que espalhava doenças, e foi culpada por perdas de gado que não causava. Hoje a maioria das populações parece ir bem.",
+        "mastodon": "🦅 Urubu-de-cabeça-vermelha\n🔬 Cathartes aura\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 No passado, a espécie foi caçada a tiros por quem achava, sem provas, que espalhava doenças, e foi culpada por perdas de gado que não causava. Hoje a maioria das populações parece ir bem.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🦅 Urubu-de-cabeça-vermelha\n🔬 Cathartes aura\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 No passado, a espécie foi caçada a tiros por quem achava, sem provas, que espalhava doenças, e foi culpada por perdas de gado que não causava. Hoje a maioria das populações parece ir bem.\n\n📚 Fontes:\nHawk Mountain Sanctuary: https://www.hawkmountain.org/raptors/turkey-vulture\n📷 Bruno R. Giozza (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "urubu-de-cabeca-vermelha-10",
+      "categoria": "aparencia",
+      "curto": "A cabeça só fica vermelha na fase adulta: o urubu jovem tem a cabeça negra.",
+      "longo": "Nos adultos, a pele nua da cabeça e do pescoço é vermelha, e a plumagem é marrom-escura, não preta. Em inglês ele se chama turkey vulture porque a cabeça lembra a do peru-selvagem.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/urubu-de-cabeca-vermelha",
+          "trecho": "tem a cabeça negra",
+          "acessado_em": "2026-12-10"
+        },
+        {
+          "titulo": "Hawk Mountain Sanctuary",
+          "url": "https://www.hawkmountain.org/raptors/turkey-vulture",
+          "trecho": "Are so named because their red, featherless heads resemble those of Wild Turkeys (Meleagris gallopavo).",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves: adulto com 'pele nua da cabeça e pescoço vermelhos'; juvenil 'tem a cabeça negra'. Hawk Mountain: 'Their plumage is dark brown, not black' e a origem do nome em inglês."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/545082383/large.jpg",
+          "alt": "Urubu-de-cabeça-vermelha pousado no alto de um mourão, de costas, com a cabeça virada para o lado. A cabeça nua é vermelha com o bico claro, e as penas das asas e da cauda são marrom-escuras. O fundo é de vegetação verde desfocada.\n\nFoto: Frank Thomas Sautter (CC0), via iNaturalist: https://www.inaturalist.org/observations/302454840"
+        },
+        "bluesky": {
+          "principal": "🦅 Urubu-de-cabeça-vermelha\n🔬 Cathartes aura\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A cabeça só fica vermelha na fase adulta: o urubu jovem tem a cabeça negra.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/urubu-de-cabeca-vermelha\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/4756\n📷 Frank Thomas Sautter (CC0)"
+        },
+        "x": "🦅 Urubu-de-cabeça-vermelha (Cathartes aura)\n\n💡 A cabeça só fica vermelha na fase adulta: o urubu jovem tem a cabeça negra.",
+        "threads": "🦅 Urubu-de-cabeça-vermelha\n🔬 Cathartes aura\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Nos adultos, a pele nua da cabeça e do pescoço é vermelha, e a plumagem é marrom-escura, não preta. Em inglês ele se chama turkey vulture porque a cabeça lembra a do peru-selvagem.",
+        "mastodon": "🦅 Urubu-de-cabeça-vermelha\n🔬 Cathartes aura\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Nos adultos, a pele nua da cabeça e do pescoço é vermelha, e a plumagem é marrom-escura, não preta. Em inglês ele se chama turkey vulture porque a cabeça lembra a do peru-selvagem.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🦅 Urubu-de-cabeça-vermelha\n🔬 Cathartes aura\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Nos adultos, a pele nua da cabeça e do pescoço é vermelha, e a plumagem é marrom-escura, não preta. Em inglês ele se chama turkey vulture porque a cabeça lembra a do peru-selvagem.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/urubu-de-cabeca-vermelha\nHawk Mountain Sanctuary: https://www.hawkmountain.org/raptors/turkey-vulture\n📷 Frank Thomas Sautter (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "urubu-de-cabeca-vermelha-11",
+      "categoria": "curiosidade",
+      "curto": "Na migração, os bandos muitas vezes passam de 10 mil aves no México e na América Central.",
+      "longo": "Como depende de correntes de ar quente e do vento que sobe pelas montanhas para planar, a ave costuma evitar travessias de grandes extensões de água. Também não costuma migrar em dias de chuva ou totalmente nublados, quando essas correntes não se formam.",
+      "fontes": [
+        {
+          "titulo": "Hawk Mountain Sanctuary",
+          "url": "https://www.hawkmountain.org/raptors/turkey-vulture",
+          "trecho": "In Mexico and Central America, for example, flock size often exceeds 10,000 birds.",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Hawk Mountain, seção de migração: bandos de algumas a milhares de aves, maiores nos trópicos, muitas vezes acima de 10.000 no México e na América Central; depende de 'thermals and mountain updrafts', evita 'crossing large bodies of water', 'usually does not migrate on rainy or completely overcast days when thermals do not form'."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/472828777/large.jpg",
+          "alt": "Urubu-de-cabeça-vermelha planando num céu azul limpo, com as asas abertas e as pontas das penas separadas como dedos. Por baixo, a parte de trás das asas aparece mais clara que o corpo escuro.\n\nFoto: Luciano Silveira (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/263219238"
+        },
+        "bluesky": {
+          "principal": "🦅 Urubu-de-cabeça-vermelha\n🔬 Cathartes aura\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Na migração, os bandos muitas vezes passam de 10 mil aves no México e na América Central.",
+          "resposta": "📚 Fonte: Hawk Mountain Sanctuary\nhttps://www.hawkmountain.org/raptors/turkey-vulture\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/4756\n📷 Luciano Silveira (CC BY-SA)"
+        },
+        "x": "🦅 Urubu-de-cabeça-vermelha (Cathartes aura)\n\n💡 Na migração, os bandos muitas vezes passam de 10 mil aves no México e na América Central.",
+        "threads": "🦅 Urubu-de-cabeça-vermelha\n🔬 Cathartes aura\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Como depende de correntes de ar quente e do vento que sobe pelas montanhas para planar, a ave costuma evitar travessias de grandes extensões de água. Também não costuma migrar em dias de chuva ou totalmente nublados, quando essas correntes não se formam.",
+        "mastodon": "🦅 Urubu-de-cabeça-vermelha\n🔬 Cathartes aura\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Como depende de correntes de ar quente e do vento que sobe pelas montanhas para planar, a ave costuma evitar travessias de grandes extensões de água. Também não costuma migrar em dias de chuva ou totalmente nublados, quando essas correntes não se formam.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🦅 Urubu-de-cabeça-vermelha\n🔬 Cathartes aura\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Como depende de correntes de ar quente e do vento que sobe pelas montanhas para planar, a ave costuma evitar travessias de grandes extensões de água. Também não costuma migrar em dias de chuva ou totalmente nublados, quando essas correntes não se formam.\n\n📚 Fontes:\nHawk Mountain Sanctuary: https://www.hawkmountain.org/raptors/turkey-vulture\n📷 Luciano Silveira (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "urubu-de-cabeca-vermelha-12",
+      "categoria": "reproducao",
+      "curto": "Quase não constrói ninho: põe dois ovos no chão ou, mais raramente, em ocos de árvores, em lugar coberto pela vegetação.",
+      "longo": "A incubação dura de 38 a 41 dias. Os filhotes comem alimento regurgitado pelos pais e começam a voar a partir dos 70 dias de vida.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/urubu-de-cabeca-vermelha",
+          "trecho": "no solo ou, mais raramente, em ocos de árvores.",
+          "acessado_em": "2026-12-10"
+        },
+        {
+          "titulo": "Animal Diversity Web",
+          "url": "https://animaldiversity.org/accounts/Cathartes_aura/",
+          "trecho": "Little or no nest is actually built in these sites.",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves: nidifica no solo ou em ocos, local 'bem coberto por vegetação e protegido', 'Coloca dois ovos', incubação 'de 38 a 41 dias', filhotes 'alimentados com alimento regurgitado pelos pais', 'A partir dos 70 dias de vida, inicia seus voos'. ADW: pouco ou nenhum ninho construído."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/458561488/large.jpeg",
+          "alt": "Urubu-de-cabeça-vermelha em pé sobre areia molhada, de perfil, com a cabeça vermelha sem penas e a plumagem escura. No canto de cima aparece parte de outra ave escura.\n\nFoto: Bruno R. Giozza (CC0), via iNaturalist: https://www.inaturalist.org/observations/255833087"
+        },
+        "bluesky": {
+          "principal": "🦅 Urubu-de-cabeça-vermelha\n🔬 Cathartes aura\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Quase não constrói ninho: põe dois ovos no chão ou, mais raramente, em ocos de árvores, em lugar coberto pela vegetação.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/urubu-de-cabeca-vermelha\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/4756\n📷 Bruno R. Giozza (CC0)"
+        },
+        "x": "🦅 Urubu-de-cabeça-vermelha (Cathartes aura)\n\n💡 Quase não constrói ninho: põe dois ovos no chão ou, mais raramente, em ocos de árvores, em lugar coberto pela vegetação.",
+        "threads": "🦅 Urubu-de-cabeça-vermelha\n🔬 Cathartes aura\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A incubação dura de 38 a 41 dias. Os filhotes comem alimento regurgitado pelos pais e começam a voar a partir dos 70 dias de vida.",
+        "mastodon": "🦅 Urubu-de-cabeça-vermelha\n🔬 Cathartes aura\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A incubação dura de 38 a 41 dias. Os filhotes comem alimento regurgitado pelos pais e começam a voar a partir dos 70 dias de vida.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🦅 Urubu-de-cabeça-vermelha\n🔬 Cathartes aura\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A incubação dura de 38 a 41 dias. Os filhotes comem alimento regurgitado pelos pais e começam a voar a partir dos 70 dias de vida.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/urubu-de-cabeca-vermelha\nAnimal Diversity Web: https://animaldiversity.org/accounts/Cathartes_aura/\n📷 Bruno R. Giozza (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "urubu-de-cabeca-vermelha-13",
+      "categoria": "comportamento",
+      "curto": "À noite, vai para dormitórios coletivos tradicionais, às vezes divididos com urubus de outras espécies.",
+      "longo": "Nesses pousos podem se juntar 20 ou 30 urubus de várias espécies. Fora da época de reprodução, há grupos de centenas de aves dormindo junto com urubus-pretos. De dia, cada um procura comida por conta própria.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/urubu-de-cabeca-vermelha",
+          "trecho": "dirige-se para pousos tradicionais",
+          "acessado_em": "2026-12-10"
+        },
+        {
+          "titulo": "Hawk Mountain Sanctuary",
+          "url": "https://www.hawkmountain.org/raptors/turkey-vulture",
+          "trecho": "Outside the breeding season, Turkey Vultures often roost together with Black Vultures at communal roosts, sometimes by the hundreds.",
+          "acessado_em": "2026-12-10"
+        },
+        {
+          "titulo": "Animal Diversity Web",
+          "url": "https://animaldiversity.org/accounts/Cathartes_aura/",
+          "trecho": "Turkey vultures usually roost in large community groups, but search for food independently during daylight hours.",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves: à noite, pousos tradicionais e comunais, às vezes com '20 ou 30 urubus de várias espécies'. Hawk Mountain: centenas com urubus-pretos fora da reprodução. ADW: buscam comida sozinhos de dia."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/545082383/large.jpg",
+          "alt": "Urubu-de-cabeça-vermelha pousado no alto de um mourão, de costas, com a cabeça virada para o lado. A cabeça nua é vermelha com o bico claro, e as penas das asas e da cauda são marrom-escuras. O fundo é de vegetação verde desfocada.\n\nFoto: Frank Thomas Sautter (CC0), via iNaturalist: https://www.inaturalist.org/observations/302454840"
+        },
+        "bluesky": {
+          "principal": "🦅 Urubu-de-cabeça-vermelha\n🔬 Cathartes aura\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 À noite, vai para dormitórios coletivos tradicionais, às vezes divididos com urubus de outras espécies.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/urubu-de-cabeca-vermelha\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/4756\n📷 Frank Thomas Sautter (CC0)"
+        },
+        "x": "🦅 Urubu-de-cabeça-vermelha (Cathartes aura)\n\n💡 À noite, vai para dormitórios coletivos tradicionais, às vezes divididos com urubus de outras espécies.",
+        "threads": "🦅 Urubu-de-cabeça-vermelha\n🔬 Cathartes aura\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Nesses pousos podem se juntar 20 ou 30 urubus de várias espécies. Fora da época de reprodução, há grupos de centenas de aves dormindo junto com urubus-pretos. De dia, cada um procura comida por conta própria.",
+        "mastodon": "🦅 Urubu-de-cabeça-vermelha\n🔬 Cathartes aura\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Nesses pousos podem se juntar 20 ou 30 urubus de várias espécies. Fora da época de reprodução, há grupos de centenas de aves dormindo junto com urubus-pretos. De dia, cada um procura comida por conta própria.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🦅 Urubu-de-cabeça-vermelha\n🔬 Cathartes aura\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Nesses pousos podem se juntar 20 ou 30 urubus de várias espécies. Fora da época de reprodução, há grupos de centenas de aves dormindo junto com urubus-pretos. De dia, cada um procura comida por conta própria.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/urubu-de-cabeca-vermelha\nHawk Mountain Sanctuary: https://www.hawkmountain.org/raptors/turkey-vulture\nAnimal Diversity Web: https://animaldiversity.org/accounts/Cathartes_aura/\n📷 Frank Thomas Sautter (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "urubu-de-cabeca-vermelha-14",
+      "categoria": "curiosidade",
+      "curto": "Na Venezuela, urubus migrantes vindos da América do Norte expulsam os residentes, menores, dos melhores pontos de comida.",
+      "longo": "Nas Américas Central e do Sul, a espécie disputa carniça com o urubu-preto, os urubus-de-cabeça-amarela, o urubu-rei e o condor-dos-andes.",
+      "fontes": [
+        {
+          "titulo": "Hawk Mountain Sanctuary",
+          "url": "https://www.hawkmountain.org/raptors/turkey-vulture",
+          "trecho": "On their wintering grounds in Venezuela, migrant Turkey Vultures from North America displace smaller, resident Turkey Vultures from preferred feeding sites.",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Hawk Mountain: competição com Black Vultures, Lesser e Greater Yellow-headed Vultures, King Vultures e Andean Condors 'in Latin America'; migrantes deslocam residentes menores na Venezuela."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/472828777/large.jpg",
+          "alt": "Urubu-de-cabeça-vermelha planando num céu azul limpo, com as asas abertas e as pontas das penas separadas como dedos. Por baixo, a parte de trás das asas aparece mais clara que o corpo escuro.\n\nFoto: Luciano Silveira (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/263219238"
+        },
+        "bluesky": {
+          "principal": "🦅 Urubu-de-cabeça-vermelha\n🔬 Cathartes aura\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Na Venezuela, urubus migrantes vindos da América do Norte expulsam os residentes, menores, dos melhores pontos de comida.",
+          "resposta": "📚 Fonte: Hawk Mountain Sanctuary\nhttps://www.hawkmountain.org/raptors/turkey-vulture\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/4756\n📷 Luciano Silveira (CC BY-SA)"
+        },
+        "x": "🦅 Urubu-de-cabeça-vermelha (Cathartes aura)\n\n💡 Na Venezuela, urubus migrantes vindos da América do Norte expulsam os residentes, menores, dos melhores pontos de comida.",
+        "threads": "🦅 Urubu-de-cabeça-vermelha\n🔬 Cathartes aura\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Nas Américas Central e do Sul, a espécie disputa carniça com o urubu-preto, os urubus-de-cabeça-amarela, o urubu-rei e o condor-dos-andes.",
+        "mastodon": "🦅 Urubu-de-cabeça-vermelha\n🔬 Cathartes aura\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Nas Américas Central e do Sul, a espécie disputa carniça com o urubu-preto, os urubus-de-cabeça-amarela, o urubu-rei e o condor-dos-andes.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🦅 Urubu-de-cabeça-vermelha\n🔬 Cathartes aura\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Nas Américas Central e do Sul, a espécie disputa carniça com o urubu-preto, os urubus-de-cabeça-amarela, o urubu-rei e o condor-dos-andes.\n\n📚 Fontes:\nHawk Mountain Sanctuary: https://www.hawkmountain.org/raptors/turkey-vulture\n📷 Luciano Silveira (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "urubu-de-cabeca-vermelha-15",
+      "categoria": "papel-ecologico",
+      "curto": "Por comer muita carniça, tem papel importante na biodegradação, a decomposição dos animais mortos.",
+      "longo": "O urubu-de-cabeça-vermelha é um grande consumidor de carcaças, e por isso tem papel importante na biodegradação.",
+      "fontes": [
+        {
+          "titulo": "Animal Diversity Web",
+          "url": "https://animaldiversity.org/accounts/Cathartes_aura/",
+          "trecho": "Because turkey vultures are major consumer of carrion, they play an important role in biodegradation.",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "ADW, seção de papel no ecossistema. Longo deixado curto, sem acréscimos (regra 3a)."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/458561488/large.jpeg",
+          "alt": "Urubu-de-cabeça-vermelha em pé sobre areia molhada, de perfil, com a cabeça vermelha sem penas e a plumagem escura. No canto de cima aparece parte de outra ave escura.\n\nFoto: Bruno R. Giozza (CC0), via iNaturalist: https://www.inaturalist.org/observations/255833087"
+        },
+        "bluesky": {
+          "principal": "🦅 Urubu-de-cabeça-vermelha\n🔬 Cathartes aura\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Por comer muita carniça, tem papel importante na biodegradação, a decomposição dos animais mortos.",
+          "resposta": "📚 Fonte: Animal Diversity Web\nhttps://animaldiversity.org/accounts/Cathartes_aura/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/4756\n📷 Bruno R. Giozza (CC0)"
+        },
+        "x": "🦅 Urubu-de-cabeça-vermelha (Cathartes aura)\n\n💡 Por comer muita carniça, tem papel importante na biodegradação, a decomposição dos animais mortos.",
+        "threads": "🦅 Urubu-de-cabeça-vermelha\n🔬 Cathartes aura\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O urubu-de-cabeça-vermelha é um grande consumidor de carcaças, e por isso tem papel importante na biodegradação.",
+        "mastodon": "🦅 Urubu-de-cabeça-vermelha\n🔬 Cathartes aura\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O urubu-de-cabeça-vermelha é um grande consumidor de carcaças, e por isso tem papel importante na biodegradação.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🦅 Urubu-de-cabeça-vermelha\n🔬 Cathartes aura\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O urubu-de-cabeça-vermelha é um grande consumidor de carcaças, e por isso tem papel importante na biodegradação.\n\n📚 Fontes:\nAnimal Diversity Web: https://animaldiversity.org/accounts/Cathartes_aura/\n📷 Bruno R. Giozza (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "urubu-de-cabeca-vermelha-16",
+      "categoria": "reproducao",
+      "curto": "No namoro, um voa atrás do outro e imita com precisão o caminho do parceiro no ar.",
+      "longo": "Os casais são monogâmicos, e há indícios de que ficam juntos até um deles morrer. Voltam ao mesmo local de ninho ano após ano e, antes da postura, passam de dias a semanas pousados juntos ali.",
+      "fontes": [
+        {
+          "titulo": "Hawk Mountain Sanctuary",
+          "url": "https://www.hawkmountain.org/raptors/turkey-vulture",
+          "trecho": "Vultures perform aerial courtship displays during which one bird follows the other and precisely mimics the lead bird’s flight path.",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Hawk Mountain, seção de reprodução: monogâmicos, 'evidence suggests that pairs remain together until one member dies', reusam o local, 'For several days to several weeks prior to egg-laying, the pair spends time sitting together at the nest', exibição aérea."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/545082383/large.jpg",
+          "alt": "Urubu-de-cabeça-vermelha pousado no alto de um mourão, de costas, com a cabeça virada para o lado. A cabeça nua é vermelha com o bico claro, e as penas das asas e da cauda são marrom-escuras. O fundo é de vegetação verde desfocada.\n\nFoto: Frank Thomas Sautter (CC0), via iNaturalist: https://www.inaturalist.org/observations/302454840"
+        },
+        "bluesky": {
+          "principal": "🦅 Urubu-de-cabeça-vermelha\n🔬 Cathartes aura\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 No namoro, um voa atrás do outro e imita com precisão o caminho do parceiro no ar.",
+          "resposta": "📚 Fonte: Hawk Mountain Sanctuary\nhttps://www.hawkmountain.org/raptors/turkey-vulture\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/4756\n📷 Frank Thomas Sautter (CC0)"
+        },
+        "x": "🦅 Urubu-de-cabeça-vermelha (Cathartes aura)\n\n💡 No namoro, um voa atrás do outro e imita com precisão o caminho do parceiro no ar.",
+        "threads": "🦅 Urubu-de-cabeça-vermelha\n🔬 Cathartes aura\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Os casais são monogâmicos, e há indícios de que ficam juntos até um deles morrer. Voltam ao mesmo local de ninho ano após ano e, antes da postura, passam de dias a semanas pousados juntos ali.",
+        "mastodon": "🦅 Urubu-de-cabeça-vermelha\n🔬 Cathartes aura\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Os casais são monogâmicos, e há indícios de que ficam juntos até um deles morrer. Voltam ao mesmo local de ninho ano após ano e, antes da postura, passam de dias a semanas pousados juntos ali.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🦅 Urubu-de-cabeça-vermelha\n🔬 Cathartes aura\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Os casais são monogâmicos, e há indícios de que ficam juntos até um deles morrer. Voltam ao mesmo local de ninho ano após ano e, antes da postura, passam de dias a semanas pousados juntos ali.\n\n📚 Fontes:\nHawk Mountain Sanctuary: https://www.hawkmountain.org/raptors/turkey-vulture\n📷 Frank Thomas Sautter (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "urubu-de-cabeca-vermelha-17",
+      "categoria": "aparencia",
+      "curto": "As asas abertas chegam a 1,82 m de ponta a ponta, mas a ave pesa de 850 g a 2 kg.",
+      "longo": "O corpo mede de 62 a 81 cm de comprimento.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/urubu-de-cabeca-vermelha",
+          "trecho": "Mede de 62-81 cm de comprimento e seu peso varia de 850 até 2000 g.",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves: 62–81 cm, 850–2000 g, envergadura de até 1,82 m."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/472828777/large.jpg",
+          "alt": "Urubu-de-cabeça-vermelha planando num céu azul limpo, com as asas abertas e as pontas das penas separadas como dedos. Por baixo, a parte de trás das asas aparece mais clara que o corpo escuro.\n\nFoto: Luciano Silveira (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/263219238"
+        },
+        "bluesky": {
+          "principal": "🦅 Urubu-de-cabeça-vermelha\n🔬 Cathartes aura\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 As asas abertas chegam a 1,82 m de ponta a ponta, mas a ave pesa de 850 g a 2 kg.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/urubu-de-cabeca-vermelha\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/4756\n📷 Luciano Silveira (CC BY-SA)"
+        },
+        "x": "🦅 Urubu-de-cabeça-vermelha (Cathartes aura)\n\n💡 As asas abertas chegam a 1,82 m de ponta a ponta, mas a ave pesa de 850 g a 2 kg.",
+        "threads": "🦅 Urubu-de-cabeça-vermelha\n🔬 Cathartes aura\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O corpo mede de 62 a 81 cm de comprimento.",
+        "mastodon": "🦅 Urubu-de-cabeça-vermelha\n🔬 Cathartes aura\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O corpo mede de 62 a 81 cm de comprimento.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🦅 Urubu-de-cabeça-vermelha\n🔬 Cathartes aura\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O corpo mede de 62 a 81 cm de comprimento.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/urubu-de-cabeca-vermelha\n📷 Luciano Silveira (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "urubu-de-cabeca-vermelha-18",
+      "categoria": "conservacao",
+      "curto": "No Brasil, é proibido por lei matar urubus ou criá-los em cativeiro sem autorização do Ibama.",
+      "longo": "A regra vale para qualquer urubu, não só para esta espécie.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/urubu-de-cabeca-vermelha",
+          "trecho": "No Brasil é proibido por lei matar algum urubu ou criá-lo em cativeiro sem o consentimento do IBAMA.",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves, seção Aspectos legais. A página não cita qual lei; não acrescentei."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/458561488/large.jpeg",
+          "alt": "Urubu-de-cabeça-vermelha em pé sobre areia molhada, de perfil, com a cabeça vermelha sem penas e a plumagem escura. No canto de cima aparece parte de outra ave escura.\n\nFoto: Bruno R. Giozza (CC0), via iNaturalist: https://www.inaturalist.org/observations/255833087"
+        },
+        "bluesky": {
+          "principal": "🦅 Urubu-de-cabeça-vermelha\n🔬 Cathartes aura\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 No Brasil, é proibido por lei matar urubus ou criá-los em cativeiro sem autorização do Ibama.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/urubu-de-cabeca-vermelha\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/4756\n📷 Bruno R. Giozza (CC0)"
+        },
+        "x": "🦅 Urubu-de-cabeça-vermelha (Cathartes aura)\n\n💡 No Brasil, é proibido por lei matar urubus ou criá-los em cativeiro sem autorização do Ibama.",
+        "threads": "🦅 Urubu-de-cabeça-vermelha\n🔬 Cathartes aura\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A regra vale para qualquer urubu, não só para esta espécie.",
+        "mastodon": "🦅 Urubu-de-cabeça-vermelha\n🔬 Cathartes aura\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A regra vale para qualquer urubu, não só para esta espécie.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🦅 Urubu-de-cabeça-vermelha\n🔬 Cathartes aura\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A regra vale para qualquer urubu, não só para esta espécie.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/urubu-de-cabeca-vermelha\n📷 Bruno R. Giozza (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "urubu-de-cabeca-vermelha-19",
+      "categoria": "curiosidade",
+      "curto": "São cinco subespécies: a que vive em todo o Brasil é a ruficollis, e duas da América do Norte passam o inverno na América do Sul.",
+      "longo": "A subespécie aura, do oeste da América do Norte, chega no inverno ao centro-sul da América do Sul. A meridionalis, do sul do Canadá ao norte do México, também migra para a América do Sul. O período migratório vai de julho a novembro.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/urubu-de-cabeca-vermelha",
+          "trecho": "ocorre no sul da América Central desde a Costa Rica até a Argentina e Uruguai, além de todo o Brasil",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves, seção Subespécies: aura, septentrionalis, ruficollis, jota e meridionalis; ruficollis em todo o Brasil; aura 'no inverno, atinge o centro-sul da América do Sul'; meridionalis 'no inverno migra para a América do Sul'; 'Seu período migratório vai de julho a novembro'."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/545082383/large.jpg",
+          "alt": "Urubu-de-cabeça-vermelha pousado no alto de um mourão, de costas, com a cabeça virada para o lado. A cabeça nua é vermelha com o bico claro, e as penas das asas e da cauda são marrom-escuras. O fundo é de vegetação verde desfocada.\n\nFoto: Frank Thomas Sautter (CC0), via iNaturalist: https://www.inaturalist.org/observations/302454840"
+        },
+        "bluesky": {
+          "principal": "🦅 Urubu-de-cabeça-vermelha\n🔬 Cathartes aura\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 São cinco subespécies: a que vive em todo o Brasil é a ruficollis, e duas da América do Norte passam o inverno na América do Sul.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/urubu-de-cabeca-vermelha\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/4756\n📷 Frank Thomas Sautter (CC0)"
+        },
+        "x": "🦅 Urubu-de-cabeça-vermelha (Cathartes aura)\n\n💡 São cinco subespécies: a que vive em todo o Brasil é a ruficollis, e duas da América do Norte passam o inverno na América do Sul.",
+        "threads": "🦅 Urubu-de-cabeça-vermelha\n🔬 Cathartes aura\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A subespécie aura, do oeste da América do Norte, chega no inverno ao centro-sul da América do Sul. A meridionalis, do sul do Canadá ao norte do México, também migra para a América do Sul. O período migratório vai de julho a novembro.",
+        "mastodon": "🦅 Urubu-de-cabeça-vermelha\n🔬 Cathartes aura\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A subespécie aura, do oeste da América do Norte, chega no inverno ao centro-sul da América do Sul. A meridionalis, do sul do Canadá ao norte do México, também migra para a América do Sul. O período migratório vai de julho a novembro.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🦅 Urubu-de-cabeça-vermelha\n🔬 Cathartes aura\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A subespécie aura, do oeste da América do Norte, chega no inverno ao centro-sul da América do Sul. A meridionalis, do sul do Canadá ao norte do México, também migra para a América do Sul. O período migratório vai de julho a novembro.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/urubu-de-cabeca-vermelha\n📷 Frank Thomas Sautter (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "urubu-de-cabeca-vermelha-20",
+      "categoria": "ciencia",
+      "curto": "Urubus rastreados por satélite em quatro populações das Américas mostraram como comida e clima moldam suas viagens.",
+      "longo": "Em quase 10 anos, 24 aves foram seguidas, uma das populações no interior da América do Sul. A distância percorrida se ligou à oferta de comida, medida pelo verde da vegetação, e a velocidade, às correntes de ar quente e à temperatura.",
+      "fontes": [
+        {
+          "titulo": "Phil. Trans. R. Soc. B (Dodge et al., 2014)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3983930/",
+          "trecho": "Using nearly 10 years of data from 24 satellite-tracked vultures in four distinct populations, we describe an enormous amount of variation in their movement patterns.",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Resumo e métodos de Dodge et al. 2014: 24 aves, quatro populações, P4 'interior South America (ruficollis)'; distância ligada ao NDVI (índice de vegetação) como indicador de comida; velocidade ligada a térmicas e temperatura."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/472828777/large.jpg",
+          "alt": "Urubu-de-cabeça-vermelha planando num céu azul limpo, com as asas abertas e as pontas das penas separadas como dedos. Por baixo, a parte de trás das asas aparece mais clara que o corpo escuro.\n\nFoto: Luciano Silveira (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/263219238"
+        },
+        "bluesky": {
+          "principal": "🦅 Urubu-de-cabeça-vermelha\n🔬 Cathartes aura\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Urubus rastreados por satélite em quatro populações das Américas mostraram como comida e clima moldam suas viagens.",
+          "resposta": "📚 Fonte: Phil. Trans. R. Soc. B (Dodge et al., 2014)\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC3983930/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/4756\n📷 Luciano Silveira (CC BY-SA)"
+        },
+        "x": "🦅 Urubu-de-cabeça-vermelha (Cathartes aura)\n\n💡 Urubus rastreados por satélite em quatro populações das Américas mostraram como comida e clima moldam suas viagens.",
+        "threads": "🦅 Urubu-de-cabeça-vermelha\n🔬 Cathartes aura\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Em quase 10 anos, 24 aves foram seguidas, uma das populações no interior da América do Sul. A distância percorrida se ligou à oferta de comida, medida pelo verde da vegetação, e a velocidade, às correntes de ar quente e à temperatura.",
+        "mastodon": "🦅 Urubu-de-cabeça-vermelha\n🔬 Cathartes aura\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Em quase 10 anos, 24 aves foram seguidas, uma das populações no interior da América do Sul. A distância percorrida se ligou à oferta de comida, medida pelo verde da vegetação, e a velocidade, às correntes de ar quente e à temperatura.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🦅 Urubu-de-cabeça-vermelha\n🔬 Cathartes aura\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Em quase 10 anos, 24 aves foram seguidas, uma das populações no interior da América do Sul. A distância percorrida se ligou à oferta de comida, medida pelo verde da vegetação, e a velocidade, às correntes de ar quente e à temperatura.\n\n📚 Fontes:\nPhil. Trans. R. Soc. B (Dodge et al., 2014): https://pmc.ncbi.nlm.nih.gov/articles/PMC3983930/\n📷 Luciano Silveira (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "urubu-de-cabeca-vermelha-21",
+      "categoria": "cultura",
+      "curto": "Também é chamado de urubu-caçador, urubu-real e urubu-de-cobra; no Ceará, de camiranga.",
+      "longo": "Os nomes urubu-real, urubu-caçador e urubu-de-cobra aparecem no WikiAves; camiranga é o nome usado no Ceará.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/urubu-de-cabeca-vermelha",
+          "trecho": "É também conhecido como urubu-real, urubu-caçador, urubu-de-cobra",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves: nomes urubu-real, urubu-caçador, urubu-de-cobra; 'No Ceará, é conhecido como camiranga'."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/458561488/large.jpeg",
+          "alt": "Urubu-de-cabeça-vermelha em pé sobre areia molhada, de perfil, com a cabeça vermelha sem penas e a plumagem escura. No canto de cima aparece parte de outra ave escura.\n\nFoto: Bruno R. Giozza (CC0), via iNaturalist: https://www.inaturalist.org/observations/255833087"
+        },
+        "bluesky": {
+          "principal": "🦅 Urubu-de-cabeça-vermelha\n🔬 Cathartes aura\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Também é chamado de urubu-caçador, urubu-real e urubu-de-cobra; no Ceará, de camiranga.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/urubu-de-cabeca-vermelha\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/4756\n📷 Bruno R. Giozza (CC0)"
+        },
+        "x": "🦅 Urubu-de-cabeça-vermelha (Cathartes aura)\n\n💡 Também é chamado de urubu-caçador, urubu-real e urubu-de-cobra; no Ceará, de camiranga.",
+        "threads": "🦅 Urubu-de-cabeça-vermelha\n🔬 Cathartes aura\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Os nomes urubu-real, urubu-caçador e urubu-de-cobra aparecem no WikiAves; camiranga é o nome usado no Ceará.",
+        "mastodon": "🦅 Urubu-de-cabeça-vermelha\n🔬 Cathartes aura\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Os nomes urubu-real, urubu-caçador e urubu-de-cobra aparecem no WikiAves; camiranga é o nome usado no Ceará.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🦅 Urubu-de-cabeça-vermelha\n🔬 Cathartes aura\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Os nomes urubu-real, urubu-caçador e urubu-de-cobra aparecem no WikiAves; camiranga é o nome usado no Ceará.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/urubu-de-cabeca-vermelha\n📷 Bruno R. Giozza (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    }
+  ],
+  "atualizado_em": "2026-12-10",
+  "inaturalist_taxon_id": 4756
+}

@@ -1,0 +1,633 @@
+{
+  "id": "barriguda",
+  "nome": "barriguda",
+  "artigo": "a",
+  "cientifico": "Ceiba glaziovii",
+  "grupo": "arvore",
+  "emoji": "🌳",
+  "tipo": "surpresa",
+  "outros_nomes": [
+    "paineira-branca",
+    "barriguda-branca",
+    "paineira"
+  ],
+  "biomas": [
+    "Caatinga"
+  ],
+  "endemica_brasil": true,
+  "status_brasil": {
+    "sigla": "NE",
+    "fonte": {
+      "titulo": "Portaria GM/MMA 1.783/2026",
+      "url": "https://dados.mma.gov.br/dataset/41a79b71-445f-4a6a-8c70-d46af991292a/resource/c724ad59-cf6d-4cf8-a513-997e927260e2/download/portaria_gm_mma_1783_2026_dou.pdf"
+    },
+    "nota": "Não consta da lista nacional da flora ameaçada (Portaria GM/MMA 1.783/2026, de 26/10/2026, que revogou a 148/2022; conferido no PDF: do gênero só C. crispiflora EN, C. jasminodora VU e C. rubriflora EN). Não achei avaliação do CNCFlora para a espécie, por isso NE. Nome aceito, endemismo (Endêmica) e domínio (Caatinga) pelo recorte local da Flora e Funga do Brasil (FB9035, fontes/jbrj-cache), que lista BA, CE, PB, PE, RN, SE e também RJ e SP (provável cultivo). O artigo do Bioscience Journal (2024) cita registros também na Mata Atlântica e em transições."
+  },
+  "fotos": [
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/737897159/large.jpg",
+      "autor": "Marcello Mastroianni Albuquerque Araújo",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/401989585",
+      "largura": 1536,
+      "altura": 2048,
+      "descricao": "Barrigudas na vegetação seca da Caatinga, com três troncos acinzentados e inchados no meio, em forma de garrafa, que se abrem em galhos finos quase sem folhas. O céu está azul e o chão tem capim seco."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/593828200/large.jpg",
+      "autor": "Taize Santos",
+      "licenca": "cc0",
+      "link": "https://www.inaturalist.org/observations/327758207",
+      "largura": 945,
+      "altura": 2048,
+      "descricao": "Flor branca da barriguda presa a um galho, com cinco pétalas largas que têm riscas roxas perto do centro e estames longos de pontas alaranjadas. Gotas de água cobrem as pétalas, e ao fundo há galhos e folhas verdes desfocados."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/323599440/large.jpeg",
+      "autor": "Gustavo Sandres",
+      "licenca": "cc-by-sa",
+      "link": "https://www.inaturalist.org/observations/185301988",
+      "largura": 2048,
+      "altura": 1674,
+      "descricao": "Flor aberta de barriguda, de pétalas brancas com manchas roxas na base, num galho fino. Ao lado há um cacho de botões verdes e redondos, e o fundo é verde e desfocado."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/766513793/large.jpg",
+      "autor": "Thomaz de Carvalho Callado",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/416221565",
+      "largura": 2048,
+      "altura": 1991,
+      "descricao": "Galhos finos e sem folhas de uma barriguda contra o céu azul, com várias flores brancas abertas e botões verdes arredondados."
+    }
+  ],
+  "fatos": [
+    {
+      "id": "barriguda-01",
+      "categoria": "curiosidade",
+      "curto": "O tronco da barriguda incha no meio, como uma barriga de cerca de 1 m de diâmetro, onde ela guarda água.",
+      "longo": "A água fica armazenada em células da casca e do interior do tronco e é usada nas longas secas da Caatinga. É desse 'barrigão' que vem o nome popular da árvore.",
+      "fontes": [
+        {
+          "titulo": "Bioscience Journal (2024)",
+          "url": "https://seer.ufu.br/index.php/biosciencejournal/article/download/72663/39737/351840"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Almeida et al. 2024, Bioscience Journal 40:e40051, introdução e discussão: protuberância no meio do tronco com ~1 m de diâmetro, origem do nome, água armazenada nas células corticais e usada na seca | validador 09/12: conferido na fonte"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/737897159/large.jpg",
+          "alt": "Barrigudas na vegetação seca da Caatinga, com três troncos acinzentados e inchados no meio, em forma de garrafa, que se abrem em galhos finos quase sem folhas. O céu está azul e o chão tem capim seco.\n\nFoto: Marcello Mastroianni Albuquerque Araújo (CC BY), via iNaturalist: https://www.inaturalist.org/observations/401989585"
+        },
+        "bluesky": {
+          "principal": "🌳 Barriguda\n🔬 Ceiba glaziovii\n🌳 Caatinga\n\n💡 O tronco da barriguda incha no meio, como uma barriga de cerca de 1 m de diâmetro, onde ela guarda água.",
+          "resposta": "📚 Fonte: Bioscience Journal (2024)\nhttps://seer.ufu.br/index.php/biosciencejournal/article/download/72663/39737/351840\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/701388\n📷 Marcello Mastroianni Albuquerque Araújo (CC BY)"
+        },
+        "x": "🌳 Barriguda (Ceiba glaziovii)\n\n💡 O tronco da barriguda incha no meio, como uma barriga de cerca de 1 m de diâmetro, onde ela guarda água.",
+        "threads": "🌳 Barriguda\n🔬 Ceiba glaziovii\n🌳 Caatinga\n\n💡 A água fica armazenada em células da casca e do interior do tronco e é usada nas longas secas da Caatinga. É desse 'barrigão' que vem o nome popular da árvore.",
+        "mastodon": "🌳 Barriguda\n🔬 Ceiba glaziovii\n🌳 Caatinga\n\n💡 A água fica armazenada em células da casca e do interior do tronco e é usada nas longas secas da Caatinga. É desse 'barrigão' que vem o nome popular da árvore.\n\n#BiodiversidadeBrasileira #Árvores #Caatinga",
+        "instagram": "🌳 Barriguda\n🔬 Ceiba glaziovii\n🌳 Caatinga\n\n💡 A água fica armazenada em células da casca e do interior do tronco e é usada nas longas secas da Caatinga. É desse 'barrigão' que vem o nome popular da árvore.\n\n📚 Fontes:\nBioscience Journal (2024): https://seer.ufu.br/index.php/biosciencejournal/article/download/72663/39737/351840\n📷 Marcello Mastroianni Albuquerque Araújo (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Caatinga"
+      }
+    },
+    {
+      "id": "barriguda-02",
+      "categoria": "aparencia",
+      "curto": "A casca cinza-clara é coberta de acúleos em forma de cone, que podem ter até 5 cm.",
+      "longo": "Além do tronco, os galhos também são armados com espinhos rígidos. O tronco inchado e cheio de acúleos é um dos traços usados pelos botânicos para reconhecer a espécie.",
+      "fontes": [
+        {
+          "titulo": "Bioscience Journal (2024)",
+          "url": "https://seer.ufu.br/index.php/biosciencejournal/article/download/72663/39737/351840"
+        },
+        {
+          "titulo": "Acta Botanica Brasilica (2002)",
+          "url": "https://www.scielo.br/scielo.php?script=sci_arttext&pid=S0102-33062002000200001"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Bioscience Journal 2024: casca cinza-clara com acúleos cônicos de até 5 cm, ramos com espinhos rígidos; Acta Bot. Bras. 2002 (Bombacaceae de Pernambuco): tronco intumescido e aculeado como caráter diagnóstico | validador 09/12: conferido na fonte"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/593828200/large.jpg",
+          "alt": "Flor branca da barriguda presa a um galho, com cinco pétalas largas que têm riscas roxas perto do centro e estames longos de pontas alaranjadas. Gotas de água cobrem as pétalas, e ao fundo há galhos e folhas verdes desfocados.\n\nFoto: Taize Santos (CC0), via iNaturalist: https://www.inaturalist.org/observations/327758207"
+        },
+        "bluesky": {
+          "principal": "🌳 Barriguda\n🔬 Ceiba glaziovii\n🌳 Caatinga\n\n💡 A casca cinza-clara é coberta de acúleos em forma de cone, que podem ter até 5 cm.",
+          "resposta": "📚 Fonte: Bioscience Journal (2024)\nhttps://seer.ufu.br/index.php/biosciencejournal/article/download/72663/39737/351840\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/701388\n📷 Taize Santos (CC0)"
+        },
+        "x": "🌳 Barriguda (Ceiba glaziovii)\n\n💡 A casca cinza-clara é coberta de acúleos em forma de cone, que podem ter até 5 cm.",
+        "threads": "🌳 Barriguda\n🔬 Ceiba glaziovii\n🌳 Caatinga\n\n💡 Além do tronco, os galhos também são armados com espinhos rígidos. O tronco inchado e cheio de acúleos é um dos traços usados pelos botânicos para reconhecer a espécie.",
+        "mastodon": "🌳 Barriguda\n🔬 Ceiba glaziovii\n🌳 Caatinga\n\n💡 Além do tronco, os galhos também são armados com espinhos rígidos. O tronco inchado e cheio de acúleos é um dos traços usados pelos botânicos para reconhecer a espécie.\n\n#BiodiversidadeBrasileira #Árvores #Caatinga",
+        "instagram": "🌳 Barriguda\n🔬 Ceiba glaziovii\n🌳 Caatinga\n\n💡 Além do tronco, os galhos também são armados com espinhos rígidos. O tronco inchado e cheio de acúleos é um dos traços usados pelos botânicos para reconhecer a espécie.\n\n📚 Fontes:\nBioscience Journal (2024): https://seer.ufu.br/index.php/biosciencejournal/article/download/72663/39737/351840\nActa Botanica Brasilica (2002): https://www.scielo.br/scielo.php?script=sci_arttext&pid=S0102-33062002000200001\n📷 Taize Santos (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Caatinga"
+      }
+    },
+    {
+      "id": "barriguda-03",
+      "categoria": "ciencia",
+      "curto": "Da raiz às folhas, a barriguda é percorrida por canais de mucilagem, uma substância viscosa ligada à retenção de água.",
+      "longo": "O caule tem um tecido especializado em guardar água, o parênquima aquífero. Junto com os canais de mucilagem, ele ajuda a explicar como a árvore atravessa a estação seca.",
+      "fontes": [
+        {
+          "titulo": "Scientia Plena (2020)",
+          "url": "https://scientiaplena.emnuvens.com.br/sp/article/download/5207/2248"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Santos Júnior, Oliveira & Silva 2020, Scientia Plena 16(1): canais de mucilagem por toda a estrutura, das raízes às folhas; caule com grande retenção hídrica pelo parênquima aquífero | validador 09/12: conferido na fonte"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/323599440/large.jpeg",
+          "alt": "Flor aberta de barriguda, de pétalas brancas com manchas roxas na base, num galho fino. Ao lado há um cacho de botões verdes e redondos, e o fundo é verde e desfocado.\n\nFoto: Gustavo Sandres (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/185301988"
+        },
+        "bluesky": {
+          "principal": "🌳 Barriguda\n🔬 Ceiba glaziovii\n🌳 Caatinga\n\n💡 Da raiz às folhas, a barriguda é percorrida por canais de mucilagem, uma substância viscosa ligada à retenção de água.",
+          "resposta": "📚 Fonte: Scientia Plena (2020)\nhttps://scientiaplena.emnuvens.com.br/sp/article/download/5207/2248\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/701388\n📷 Gustavo Sandres (CC BY-SA)"
+        },
+        "x": "🌳 Barriguda (Ceiba glaziovii)\n\n💡 Da raiz às folhas, a barriguda é percorrida por canais de mucilagem, uma substância viscosa ligada à retenção de água.",
+        "threads": "🌳 Barriguda\n🔬 Ceiba glaziovii\n🌳 Caatinga\n\n💡 O caule tem um tecido especializado em guardar água, o parênquima aquífero. Junto com os canais de mucilagem, ele ajuda a explicar como a árvore atravessa a estação seca.",
+        "mastodon": "🌳 Barriguda\n🔬 Ceiba glaziovii\n🌳 Caatinga\n\n💡 O caule tem um tecido especializado em guardar água, o parênquima aquífero. Junto com os canais de mucilagem, ele ajuda a explicar como a árvore atravessa a estação seca.\n\n#BiodiversidadeBrasileira #Árvores #Caatinga",
+        "instagram": "🌳 Barriguda\n🔬 Ceiba glaziovii\n🌳 Caatinga\n\n💡 O caule tem um tecido especializado em guardar água, o parênquima aquífero. Junto com os canais de mucilagem, ele ajuda a explicar como a árvore atravessa a estação seca.\n\n📚 Fontes:\nScientia Plena (2020): https://scientiaplena.emnuvens.com.br/sp/article/download/5207/2248\n📷 Gustavo Sandres (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Caatinga"
+      }
+    },
+    {
+      "id": "barriguda-04",
+      "categoria": "cultura",
+      "curto": "A fibra macia que envolve as sementes, uma espécie de lã, é usada para estofar móveis.",
+      "longo": "As sementes ficam dentro de uma cápsula e são cercadas por essa estrutura fibrosa. A indústria de estofados aproveita a fibra como enchimento.",
+      "fontes": [
+        {
+          "titulo": "Bioscience Journal (2024)",
+          "url": "https://seer.ufu.br/index.php/biosciencejournal/article/download/72663/39737/351840"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Bioscience Journal 2024, introdução: 'fibrous structure (wool) that covers the seeds is used as stuffing in the upholstery industry' (Nascimento 2012)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/766513793/large.jpg",
+          "alt": "Galhos finos e sem folhas de uma barriguda contra o céu azul, com várias flores brancas abertas e botões verdes arredondados.\n\nFoto: Thomaz de Carvalho Callado (CC BY), via iNaturalist: https://www.inaturalist.org/observations/416221565"
+        },
+        "bluesky": {
+          "principal": "🌳 Barriguda\n🔬 Ceiba glaziovii\n🌳 Caatinga\n\n💡 A fibra macia que envolve as sementes, uma espécie de lã, é usada para estofar móveis.",
+          "resposta": "📚 Fonte: Bioscience Journal (2024)\nhttps://seer.ufu.br/index.php/biosciencejournal/article/download/72663/39737/351840\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/701388\n📷 Thomaz de Carvalho Callado (CC BY)"
+        },
+        "x": "🌳 Barriguda (Ceiba glaziovii)\n\n💡 A fibra macia que envolve as sementes, uma espécie de lã, é usada para estofar móveis.",
+        "threads": "🌳 Barriguda\n🔬 Ceiba glaziovii\n🌳 Caatinga\n\n💡 As sementes ficam dentro de uma cápsula e são cercadas por essa estrutura fibrosa. A indústria de estofados aproveita a fibra como enchimento.",
+        "mastodon": "🌳 Barriguda\n🔬 Ceiba glaziovii\n🌳 Caatinga\n\n💡 As sementes ficam dentro de uma cápsula e são cercadas por essa estrutura fibrosa. A indústria de estofados aproveita a fibra como enchimento.\n\n#BiodiversidadeBrasileira #Árvores #Caatinga",
+        "instagram": "🌳 Barriguda\n🔬 Ceiba glaziovii\n🌳 Caatinga\n\n💡 As sementes ficam dentro de uma cápsula e são cercadas por essa estrutura fibrosa. A indústria de estofados aproveita a fibra como enchimento.\n\n📚 Fontes:\nBioscience Journal (2024): https://seer.ufu.br/index.php/biosciencejournal/article/download/72663/39737/351840\n📷 Thomaz de Carvalho Callado (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Caatinga"
+      }
+    },
+    {
+      "id": "barriguda-05",
+      "categoria": "conservacao",
+      "curto": "No pior cenário climático, todas as áreas muito favoráveis à barriguda somem até o fim do século.",
+      "longo": "Um estudo de 2024 modelou a distribuição da espécie com quatro modelos climáticos. Em todos eles, a área com bom clima para a barriguda encolhe até 2081-2100, mesmo no cenário otimista.",
+      "fontes": [
+        {
+          "titulo": "Bioscience Journal (2024)",
+          "url": "https://seer.ufu.br/index.php/biosciencejournal/article/download/72663/39737/351840"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Bioscience Journal 2024, resumo e resultados: MaxEnt com 4 GCMs do CMIP6; redução em todos os cenários; no SSP5-8.5 todas as áreas de alta adequabilidade desaparecem"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/737897159/large.jpg",
+          "alt": "Barrigudas na vegetação seca da Caatinga, com três troncos acinzentados e inchados no meio, em forma de garrafa, que se abrem em galhos finos quase sem folhas. O céu está azul e o chão tem capim seco.\n\nFoto: Marcello Mastroianni Albuquerque Araújo (CC BY), via iNaturalist: https://www.inaturalist.org/observations/401989585"
+        },
+        "bluesky": {
+          "principal": "🌳 Barriguda\n🔬 Ceiba glaziovii\n🌳 Caatinga\n\n💡 No pior cenário climático, todas as áreas muito favoráveis à barriguda somem até o fim do século.",
+          "resposta": "📚 Fonte: Bioscience Journal (2024)\nhttps://seer.ufu.br/index.php/biosciencejournal/article/download/72663/39737/351840\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/701388\n📷 Marcello Mastroianni Albuquerque Araújo (CC BY)"
+        },
+        "x": "🌳 Barriguda (Ceiba glaziovii)\n\n💡 No pior cenário climático, todas as áreas muito favoráveis à barriguda somem até o fim do século.",
+        "threads": "🌳 Barriguda\n🔬 Ceiba glaziovii\n🌳 Caatinga\n\n💡 Um estudo de 2024 modelou a distribuição da espécie com quatro modelos climáticos. Em todos eles, a área com bom clima para a barriguda encolhe até 2081-2100, mesmo no cenário otimista.",
+        "mastodon": "🌳 Barriguda\n🔬 Ceiba glaziovii\n🌳 Caatinga\n\n💡 Um estudo de 2024 modelou a distribuição da espécie com quatro modelos climáticos. Em todos eles, a área com bom clima para a barriguda encolhe até 2081-2100, mesmo no cenário otimista.\n\n#BiodiversidadeBrasileira #Árvores #Caatinga",
+        "instagram": "🌳 Barriguda\n🔬 Ceiba glaziovii\n🌳 Caatinga\n\n💡 Um estudo de 2024 modelou a distribuição da espécie com quatro modelos climáticos. Em todos eles, a área com bom clima para a barriguda encolhe até 2081-2100, mesmo no cenário otimista.\n\n📚 Fontes:\nBioscience Journal (2024): https://seer.ufu.br/index.php/biosciencejournal/article/download/72663/39737/351840\n📷 Marcello Mastroianni Albuquerque Araújo (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Caatinga"
+      }
+    },
+    {
+      "id": "barriguda-06",
+      "categoria": "reproducao",
+      "curto": "As flores são brancas, com pétalas de 5 a 7 cm, e têm riscas roxas a magenta na base das pétalas.",
+      "longo": "Em Pernambuco, a barriguda floresce de julho a outubro e frutifica de setembro a novembro. As flores aparecem isoladas ou em grupos de até três.",
+      "fontes": [
+        {
+          "titulo": "Acta Botanica Brasilica (2002)",
+          "url": "https://www.scielo.br/scielo.php?script=sci_arttext&pid=S0102-33062002000200001"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Acta Bot. Bras. 2002 (Bombacaceae de Pernambuco): flores de 6,5-7,8 cm, brancas com estrias púrpura a magenta na base; cimeiras de até 3 flores ou solitárias; floração de julho a outubro e frutificação de setembro a novembro | validador: a Acta Bot. Bras. 2002 dá pétalas de 5,4–7,2 cm | validador 09/12: conferido na fonte"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/593828200/large.jpg",
+          "alt": "Flor branca da barriguda presa a um galho, com cinco pétalas largas que têm riscas roxas perto do centro e estames longos de pontas alaranjadas. Gotas de água cobrem as pétalas, e ao fundo há galhos e folhas verdes desfocados.\n\nFoto: Taize Santos (CC0), via iNaturalist: https://www.inaturalist.org/observations/327758207"
+        },
+        "bluesky": {
+          "principal": "🌳 Barriguda\n🔬 Ceiba glaziovii\n🌳 Caatinga\n\n💡 As flores são brancas, com pétalas de 5 a 7 cm, e têm riscas roxas a magenta na base das pétalas.",
+          "resposta": "📚 Fonte: Acta Botanica Brasilica (2002)\nhttps://www.scielo.br/scielo.php?script=sci_arttext&pid=S0102-33062002000200001\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/701388\n📷 Taize Santos (CC0)"
+        },
+        "x": "🌳 Barriguda (Ceiba glaziovii)\n\n💡 As flores são brancas, com pétalas de 5 a 7 cm, e têm riscas roxas a magenta na base das pétalas.",
+        "threads": "🌳 Barriguda\n🔬 Ceiba glaziovii\n🌳 Caatinga\n\n💡 Em Pernambuco, a barriguda floresce de julho a outubro e frutifica de setembro a novembro. As flores aparecem isoladas ou em grupos de até três.",
+        "mastodon": "🌳 Barriguda\n🔬 Ceiba glaziovii\n🌳 Caatinga\n\n💡 Em Pernambuco, a barriguda floresce de julho a outubro e frutifica de setembro a novembro. As flores aparecem isoladas ou em grupos de até três.\n\n#BiodiversidadeBrasileira #Árvores #Caatinga",
+        "instagram": "🌳 Barriguda\n🔬 Ceiba glaziovii\n🌳 Caatinga\n\n💡 Em Pernambuco, a barriguda floresce de julho a outubro e frutifica de setembro a novembro. As flores aparecem isoladas ou em grupos de até três.\n\n📚 Fontes:\nActa Botanica Brasilica (2002): https://www.scielo.br/scielo.php?script=sci_arttext&pid=S0102-33062002000200001\n📷 Taize Santos (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Caatinga"
+      }
+    },
+    {
+      "id": "barriguda-07",
+      "categoria": "papel-ecologico",
+      "curto": "As flores têm néctar e se abrem ao entardecer, e aves como beija-flores e cambacicas as visitam.",
+      "longo": "A abertura das flores no fim da tarde foi descrita em estudos sobre o gênero. Observações reunidas pela Unicentro registram aves se alimentando do néctar da barriguda.",
+      "fontes": [
+        {
+          "titulo": "Anais do Conidis (2016)",
+          "url": "https://www.editorarealize.com.br/editora/anais/conidis/2016/TRABALHO_EV064_MD4_SA10_ID232_21102016145110.pdf"
+        },
+        {
+          "titulo": "Unicentro – Compêndio Online",
+          "url": "https://sites.unicentro.br/wp/manejoflorestal/paineira-branca/"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Silva et al. 2016 (Conidis), citando Gibbs & Semir 2003: flores nectaríferas com antese crepuscular; Compêndio Online (Unicentro): polinização provavelmente por pássaros, visitada por beija-flores, fotos de cambacica no néctar"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/323599440/large.jpeg",
+          "alt": "Flor aberta de barriguda, de pétalas brancas com manchas roxas na base, num galho fino. Ao lado há um cacho de botões verdes e redondos, e o fundo é verde e desfocado.\n\nFoto: Gustavo Sandres (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/185301988"
+        },
+        "bluesky": {
+          "principal": "🌳 Barriguda\n🔬 Ceiba glaziovii\n🌳 Caatinga\n\n💡 As flores têm néctar e se abrem ao entardecer, e aves como beija-flores e cambacicas as visitam.",
+          "resposta": "📚 Fonte: Anais do Conidis (2016)\nhttps://www.editorarealize.com.br/editora/anais/conidis/2016/TRABALHO_EV064_MD4_SA10_ID232_21102016145110.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/701388\n📷 Gustavo Sandres (CC BY-SA)"
+        },
+        "x": "🌳 Barriguda (Ceiba glaziovii)\n\n💡 As flores têm néctar e se abrem ao entardecer, e aves como beija-flores e cambacicas as visitam.",
+        "threads": "🌳 Barriguda\n🔬 Ceiba glaziovii\n🌳 Caatinga\n\n💡 A abertura das flores no fim da tarde foi descrita em estudos sobre o gênero. Observações reunidas pela Unicentro registram aves se alimentando do néctar da barriguda.",
+        "mastodon": "🌳 Barriguda\n🔬 Ceiba glaziovii\n🌳 Caatinga\n\n💡 A abertura das flores no fim da tarde foi descrita em estudos sobre o gênero. Observações reunidas pela Unicentro registram aves se alimentando do néctar da barriguda.\n\n#BiodiversidadeBrasileira #Árvores #Caatinga",
+        "instagram": "🌳 Barriguda\n🔬 Ceiba glaziovii\n🌳 Caatinga\n\n💡 A abertura das flores no fim da tarde foi descrita em estudos sobre o gênero. Observações reunidas pela Unicentro registram aves se alimentando do néctar da barriguda.\n\n📚 Fontes:\nAnais do Conidis (2016): https://www.editorarealize.com.br/editora/anais/conidis/2016/TRABALHO_EV064_MD4_SA10_ID232_21102016145110.pdf\nUnicentro – Compêndio Online: https://sites.unicentro.br/wp/manejoflorestal/paineira-branca/\n📷 Gustavo Sandres (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Caatinga"
+      }
+    },
+    {
+      "id": "barriguda-08",
+      "categoria": "habitat",
+      "curto": "Só existe no Brasil, quase toda na Caatinga do Nordeste, e costuma aparecer em densidades muito baixas.",
+      "longo": "Há registros na Bahia, Ceará, Paraíba, Pernambuco, Rio Grande do Norte e Sergipe. Ela é típica das florestas tropicais sazonalmente secas, sobretudo no Agreste, em áreas de serra.",
+      "fontes": [
+        {
+          "titulo": "Bioscience Journal (2024)",
+          "url": "https://seer.ufu.br/index.php/biosciencejournal/article/download/72663/39737/351840"
+        },
+        {
+          "titulo": "Flora e Funga do Brasil",
+          "url": "https://floradobrasil.jbrj.gov.br/FB9035"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Bioscience Journal 2024: endêmica do Brasil, domínio Caatinga em BA, CE, PB, PE, RN e SE, densidades muito baixas, Caatinga hipoxerófila (Agreste) em áreas de serra; Flora e Funga (recorte local FB9035): Endêmica, domínio Caatinga"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/766513793/large.jpg",
+          "alt": "Galhos finos e sem folhas de uma barriguda contra o céu azul, com várias flores brancas abertas e botões verdes arredondados.\n\nFoto: Thomaz de Carvalho Callado (CC BY), via iNaturalist: https://www.inaturalist.org/observations/416221565"
+        },
+        "bluesky": {
+          "principal": "🌳 Barriguda\n🔬 Ceiba glaziovii\n🌳 Caatinga\n\n💡 Só existe no Brasil, quase toda na Caatinga do Nordeste, e costuma aparecer em densidades muito baixas.",
+          "resposta": "📚 Fonte: Bioscience Journal (2024)\nhttps://seer.ufu.br/index.php/biosciencejournal/article/download/72663/39737/351840\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/701388\n📷 Thomaz de Carvalho Callado (CC BY)"
+        },
+        "x": "🌳 Barriguda (Ceiba glaziovii)\n\n💡 Só existe no Brasil, quase toda na Caatinga do Nordeste, e costuma aparecer em densidades muito baixas.",
+        "threads": "🌳 Barriguda\n🔬 Ceiba glaziovii\n🌳 Caatinga\n\n💡 Há registros na Bahia, Ceará, Paraíba, Pernambuco, Rio Grande do Norte e Sergipe. Ela é típica das florestas tropicais sazonalmente secas, sobretudo no Agreste, em áreas de serra.",
+        "mastodon": "🌳 Barriguda\n🔬 Ceiba glaziovii\n🌳 Caatinga\n\n💡 Há registros na Bahia, Ceará, Paraíba, Pernambuco, Rio Grande do Norte e Sergipe. Ela é típica das florestas tropicais sazonalmente secas, sobretudo no Agreste, em áreas de serra.\n\n#BiodiversidadeBrasileira #Árvores #Caatinga",
+        "instagram": "🌳 Barriguda\n🔬 Ceiba glaziovii\n🌳 Caatinga\n\n💡 Há registros na Bahia, Ceará, Paraíba, Pernambuco, Rio Grande do Norte e Sergipe. Ela é típica das florestas tropicais sazonalmente secas, sobretudo no Agreste, em áreas de serra.\n\n📚 Fontes:\nBioscience Journal (2024): https://seer.ufu.br/index.php/biosciencejournal/article/download/72663/39737/351840\nFlora e Funga do Brasil: https://floradobrasil.jbrj.gov.br/FB9035\n📷 Thomaz de Carvalho Callado (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Caatinga"
+      }
+    },
+    {
+      "id": "barriguda-09",
+      "categoria": "habitat",
+      "curto": "Na seca, a barriguda perde as folhas, uma das estratégias para economizar água na Caatinga.",
+      "longo": "Além de ser decídua, a espécie usa a água com eficiência e protege as folhas do excesso de luz quando falta água. O tronco funciona como reserva para os meses mais duros.",
+      "fontes": [
+        {
+          "titulo": "Bioscience Journal (2024)",
+          "url": "https://seer.ufu.br/index.php/biosciencejournal/article/download/72663/39737/351840"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Bioscience Journal 2024, discussão: deciduidade, eficiência fotossintética, mecanismos fotoprotetores, alta eficiência no uso da água e armazenamento de água no tronco"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/737897159/large.jpg",
+          "alt": "Barrigudas na vegetação seca da Caatinga, com três troncos acinzentados e inchados no meio, em forma de garrafa, que se abrem em galhos finos quase sem folhas. O céu está azul e o chão tem capim seco.\n\nFoto: Marcello Mastroianni Albuquerque Araújo (CC BY), via iNaturalist: https://www.inaturalist.org/observations/401989585"
+        },
+        "bluesky": {
+          "principal": "🌳 Barriguda\n🔬 Ceiba glaziovii\n🌳 Caatinga\n\n💡 Na seca, a barriguda perde as folhas, uma das estratégias para economizar água na Caatinga.",
+          "resposta": "📚 Fonte: Bioscience Journal (2024)\nhttps://seer.ufu.br/index.php/biosciencejournal/article/download/72663/39737/351840\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/701388\n📷 Marcello Mastroianni Albuquerque Araújo (CC BY)"
+        },
+        "x": "🌳 Barriguda (Ceiba glaziovii)\n\n💡 Na seca, a barriguda perde as folhas, uma das estratégias para economizar água na Caatinga.",
+        "threads": "🌳 Barriguda\n🔬 Ceiba glaziovii\n🌳 Caatinga\n\n💡 Além de ser decídua, a espécie usa a água com eficiência e protege as folhas do excesso de luz quando falta água. O tronco funciona como reserva para os meses mais duros.",
+        "mastodon": "🌳 Barriguda\n🔬 Ceiba glaziovii\n🌳 Caatinga\n\n💡 Além de ser decídua, a espécie usa a água com eficiência e protege as folhas do excesso de luz quando falta água. O tronco funciona como reserva para os meses mais duros.\n\n#BiodiversidadeBrasileira #Árvores #Caatinga",
+        "instagram": "🌳 Barriguda\n🔬 Ceiba glaziovii\n🌳 Caatinga\n\n💡 Além de ser decídua, a espécie usa a água com eficiência e protege as folhas do excesso de luz quando falta água. O tronco funciona como reserva para os meses mais duros.\n\n📚 Fontes:\nBioscience Journal (2024): https://seer.ufu.br/index.php/biosciencejournal/article/download/72663/39737/351840\n📷 Marcello Mastroianni Albuquerque Araújo (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Caatinga"
+      }
+    },
+    {
+      "id": "barriguda-10",
+      "categoria": "ciencia",
+      "curto": "Mudas de barriguda mantêm as folhas hidratadas mesmo sob seca intermitente, mas param de crescer.",
+      "longo": "Num experimento, as mudas regadas só de tempos em tempos mantiveram o teor de água das folhas parecido com o das regadas todo dia. Em troca, cresceram menos em altura e em diâmetro do caule.",
+      "fontes": [
+        {
+          "titulo": "Scientia Plena (2020)",
+          "url": "https://scientiaplena.emnuvens.com.br/sp/article/download/5207/2248"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Scientia Plena 2020: teor relativo de água foliar mantido sob seca intermitente; redução ou paralisação do crescimento em altura e diâmetro"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/593828200/large.jpg",
+          "alt": "Flor branca da barriguda presa a um galho, com cinco pétalas largas que têm riscas roxas perto do centro e estames longos de pontas alaranjadas. Gotas de água cobrem as pétalas, e ao fundo há galhos e folhas verdes desfocados.\n\nFoto: Taize Santos (CC0), via iNaturalist: https://www.inaturalist.org/observations/327758207"
+        },
+        "bluesky": {
+          "principal": "🌳 Barriguda\n🔬 Ceiba glaziovii\n🌳 Caatinga\n\n💡 Mudas de barriguda mantêm as folhas hidratadas mesmo sob seca intermitente, mas param de crescer.",
+          "resposta": "📚 Fonte: Scientia Plena (2020)\nhttps://scientiaplena.emnuvens.com.br/sp/article/download/5207/2248\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/701388\n📷 Taize Santos (CC0)"
+        },
+        "x": "🌳 Barriguda (Ceiba glaziovii)\n\n💡 Mudas de barriguda mantêm as folhas hidratadas mesmo sob seca intermitente, mas param de crescer.",
+        "threads": "🌳 Barriguda\n🔬 Ceiba glaziovii\n🌳 Caatinga\n\n💡 Num experimento, as mudas regadas só de tempos em tempos mantiveram o teor de água das folhas parecido com o das regadas todo dia. Em troca, cresceram menos em altura e em diâmetro do caule.",
+        "mastodon": "🌳 Barriguda\n🔬 Ceiba glaziovii\n🌳 Caatinga\n\n💡 Num experimento, as mudas regadas só de tempos em tempos mantiveram o teor de água das folhas parecido com o das regadas todo dia. Em troca, cresceram menos em altura e em diâmetro do caule.\n\n#BiodiversidadeBrasileira #Árvores #Caatinga",
+        "instagram": "🌳 Barriguda\n🔬 Ceiba glaziovii\n🌳 Caatinga\n\n💡 Num experimento, as mudas regadas só de tempos em tempos mantiveram o teor de água das folhas parecido com o das regadas todo dia. Em troca, cresceram menos em altura e em diâmetro do caule.\n\n📚 Fontes:\nScientia Plena (2020): https://scientiaplena.emnuvens.com.br/sp/article/download/5207/2248\n📷 Taize Santos (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Caatinga"
+      }
+    },
+    {
+      "id": "barriguda-11",
+      "categoria": "ciencia",
+      "curto": "Apesar de viver no sol da Caatinga, a muda de barriguda cresceu melhor com mais de 70% de sombra.",
+      "longo": "Num estudo com mudas de Campina Grande (PB), o sombreamento aumentou a taxa de crescimento e a área das folhas. Os autores recomendam sombra acima de 70% para produzir mudas de qualidade.",
+      "fontes": [
+        {
+          "titulo": "Research, Society and Development (2020)",
+          "url": "https://rsdjournal.org/index.php/rsd/article/download/5736/4771"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Research, Society and Development 9(8):e257985736 (2020): sombreamento favoreceu crescimento e área foliar; conclusão: sombreamento acima de 70% favorável à produção de mudas"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/323599440/large.jpeg",
+          "alt": "Flor aberta de barriguda, de pétalas brancas com manchas roxas na base, num galho fino. Ao lado há um cacho de botões verdes e redondos, e o fundo é verde e desfocado.\n\nFoto: Gustavo Sandres (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/185301988"
+        },
+        "bluesky": {
+          "principal": "🌳 Barriguda\n🔬 Ceiba glaziovii\n🌳 Caatinga\n\n💡 Apesar de viver no sol da Caatinga, a muda de barriguda cresceu melhor com mais de 70% de sombra.",
+          "resposta": "📚 Fonte: Research, Society and Development (2020)\nhttps://rsdjournal.org/index.php/rsd/article/download/5736/4771\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/701388\n📷 Gustavo Sandres (CC BY-SA)"
+        },
+        "x": "🌳 Barriguda (Ceiba glaziovii)\n\n💡 Apesar de viver no sol da Caatinga, a muda de barriguda cresceu melhor com mais de 70% de sombra.",
+        "threads": "🌳 Barriguda\n🔬 Ceiba glaziovii\n🌳 Caatinga\n\n💡 Num estudo com mudas de Campina Grande (PB), o sombreamento aumentou a taxa de crescimento e a área das folhas. Os autores recomendam sombra acima de 70% para produzir mudas de qualidade.",
+        "mastodon": "🌳 Barriguda\n🔬 Ceiba glaziovii\n🌳 Caatinga\n\n💡 Num estudo com mudas de Campina Grande (PB), o sombreamento aumentou a taxa de crescimento e a área das folhas. Os autores recomendam sombra acima de 70% para produzir mudas de qualidade.\n\n#BiodiversidadeBrasileira #Árvores #Caatinga",
+        "instagram": "🌳 Barriguda\n🔬 Ceiba glaziovii\n🌳 Caatinga\n\n💡 Num estudo com mudas de Campina Grande (PB), o sombreamento aumentou a taxa de crescimento e a área das folhas. Os autores recomendam sombra acima de 70% para produzir mudas de qualidade.\n\n📚 Fontes:\nResearch, Society and Development (2020): https://rsdjournal.org/index.php/rsd/article/download/5736/4771\n📷 Gustavo Sandres (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Caatinga"
+      }
+    },
+    {
+      "id": "barriguda-12",
+      "categoria": "cultura",
+      "curto": "No Nordeste, agricultores associam a floração e a frutificação da barriguda à chegada das chuvas.",
+      "longo": "O ciclo da árvore serve como sinal para quem vive no semiárido. A observação de agricultores foi registrada em estudos sobre a espécie.",
+      "fontes": [
+        {
+          "titulo": "Anais do Conidis (2016)",
+          "url": "https://www.editorarealize.com.br/editora/anais/conidis/2016/TRABALHO_EV064_MD4_SA10_ID232_21102016145110.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Silva et al. 2016 (Conidis), citando Bastos & Fuentes 2015: período de floração e frutificação associado pelos agricultores ao aparecimento de chuvas"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/766513793/large.jpg",
+          "alt": "Galhos finos e sem folhas de uma barriguda contra o céu azul, com várias flores brancas abertas e botões verdes arredondados.\n\nFoto: Thomaz de Carvalho Callado (CC BY), via iNaturalist: https://www.inaturalist.org/observations/416221565"
+        },
+        "bluesky": {
+          "principal": "🌳 Barriguda\n🔬 Ceiba glaziovii\n🌳 Caatinga\n\n💡 No Nordeste, agricultores associam a floração e a frutificação da barriguda à chegada das chuvas.",
+          "resposta": "📚 Fonte: Anais do Conidis (2016)\nhttps://www.editorarealize.com.br/editora/anais/conidis/2016/TRABALHO_EV064_MD4_SA10_ID232_21102016145110.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/701388\n📷 Thomaz de Carvalho Callado (CC BY)"
+        },
+        "x": "🌳 Barriguda (Ceiba glaziovii)\n\n💡 No Nordeste, agricultores associam a floração e a frutificação da barriguda à chegada das chuvas.",
+        "threads": "🌳 Barriguda\n🔬 Ceiba glaziovii\n🌳 Caatinga\n\n💡 O ciclo da árvore serve como sinal para quem vive no semiárido. A observação de agricultores foi registrada em estudos sobre a espécie.",
+        "mastodon": "🌳 Barriguda\n🔬 Ceiba glaziovii\n🌳 Caatinga\n\n💡 O ciclo da árvore serve como sinal para quem vive no semiárido. A observação de agricultores foi registrada em estudos sobre a espécie.\n\n#BiodiversidadeBrasileira #Árvores #Caatinga",
+        "instagram": "🌳 Barriguda\n🔬 Ceiba glaziovii\n🌳 Caatinga\n\n💡 O ciclo da árvore serve como sinal para quem vive no semiárido. A observação de agricultores foi registrada em estudos sobre a espécie.\n\n📚 Fontes:\nAnais do Conidis (2016): https://www.editorarealize.com.br/editora/anais/conidis/2016/TRABALHO_EV064_MD4_SA10_ID232_21102016145110.pdf\n📷 Thomaz de Carvalho Callado (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Caatinga"
+      }
+    },
+    {
+      "id": "barriguda-13",
+      "categoria": "cultura",
+      "curto": "A casca e as folhas da barriguda são usadas na medicina popular do semiárido.",
+      "longo": "Levantamentos de plantas medicinais registram o uso popular contra inflamações, tosse, catarro, sinusite e reumatismo, entre outros males. São usos tradicionais, não tratamentos comprovados.",
+      "fontes": [
+        {
+          "titulo": "Anais do Conidis (2016)",
+          "url": "https://www.editorarealize.com.br/editora/anais/conidis/2016/TRABALHO_EV064_MD4_SA10_ID232_21102016145110.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Silva et al. 2016 (Conidis), citando Agra et al. 2007 e outros: casca do caule ou folha usadas na medicina popular para inflamações, diabetes, tosse, catarro, sinusite, problemas cardíacos, hipertensão, reumatismo e edemas"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/737897159/large.jpg",
+          "alt": "Barrigudas na vegetação seca da Caatinga, com três troncos acinzentados e inchados no meio, em forma de garrafa, que se abrem em galhos finos quase sem folhas. O céu está azul e o chão tem capim seco.\n\nFoto: Marcello Mastroianni Albuquerque Araújo (CC BY), via iNaturalist: https://www.inaturalist.org/observations/401989585"
+        },
+        "bluesky": {
+          "principal": "🌳 Barriguda\n🔬 Ceiba glaziovii\n🌳 Caatinga\n\n💡 A casca e as folhas da barriguda são usadas na medicina popular do semiárido.",
+          "resposta": "📚 Fonte: Anais do Conidis (2016)\nhttps://www.editorarealize.com.br/editora/anais/conidis/2016/TRABALHO_EV064_MD4_SA10_ID232_21102016145110.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/701388\n📷 Marcello Mastroianni Albuquerque Araújo (CC BY)"
+        },
+        "x": "🌳 Barriguda (Ceiba glaziovii)\n\n💡 A casca e as folhas da barriguda são usadas na medicina popular do semiárido.",
+        "threads": "🌳 Barriguda\n🔬 Ceiba glaziovii\n🌳 Caatinga\n\n💡 Levantamentos de plantas medicinais registram o uso popular contra inflamações, tosse, catarro, sinusite e reumatismo, entre outros males. São usos tradicionais, não tratamentos comprovados.",
+        "mastodon": "🌳 Barriguda\n🔬 Ceiba glaziovii\n🌳 Caatinga\n\n💡 Levantamentos de plantas medicinais registram o uso popular contra inflamações, tosse, catarro, sinusite e reumatismo, entre outros males. São usos tradicionais, não tratamentos comprovados.\n\n#BiodiversidadeBrasileira #Árvores #Caatinga",
+        "instagram": "🌳 Barriguda\n🔬 Ceiba glaziovii\n🌳 Caatinga\n\n💡 Levantamentos de plantas medicinais registram o uso popular contra inflamações, tosse, catarro, sinusite e reumatismo, entre outros males. São usos tradicionais, não tratamentos comprovados.\n\n📚 Fontes:\nAnais do Conidis (2016): https://www.editorarealize.com.br/editora/anais/conidis/2016/TRABALHO_EV064_MD4_SA10_ID232_21102016145110.pdf\n📷 Marcello Mastroianni Albuquerque Araújo (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Caatinga"
+      }
+    },
+    {
+      "id": "barriguda-14",
+      "categoria": "curiosidade",
+      "curto": "O gênero da barriguda, Ceiba, tem cerca de 17 espécies nas Américas, e 11 delas ocorrem no Brasil.",
+      "longo": "Das espécies de Ceiba registradas no país, oito estão no Nordeste. A barriguda é uma delas, e também é chamada de paineira-branca.",
+      "fontes": [
+        {
+          "titulo": "Anais do Conidis (2016)",
+          "url": "https://www.editorarealize.com.br/editora/anais/conidis/2016/TRABALHO_EV064_MD4_SA10_ID232_21102016145110.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Silva et al. 2016 (Conidis): Ceiba com cerca de 17 espécies neotropicais (Gibbs & Semir 2003); 11 no Brasil e 8 no Nordeste (Flora do Brasil 2020). 'Paineiras' pelo nome popular paineira citado no artigo"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/593828200/large.jpg",
+          "alt": "Flor branca da barriguda presa a um galho, com cinco pétalas largas que têm riscas roxas perto do centro e estames longos de pontas alaranjadas. Gotas de água cobrem as pétalas, e ao fundo há galhos e folhas verdes desfocados.\n\nFoto: Taize Santos (CC0), via iNaturalist: https://www.inaturalist.org/observations/327758207"
+        },
+        "bluesky": {
+          "principal": "🌳 Barriguda\n🔬 Ceiba glaziovii\n🌳 Caatinga\n\n💡 O gênero da barriguda, Ceiba, tem cerca de 17 espécies nas Américas, e 11 delas ocorrem no Brasil.",
+          "resposta": "📚 Fonte: Anais do Conidis (2016)\nhttps://www.editorarealize.com.br/editora/anais/conidis/2016/TRABALHO_EV064_MD4_SA10_ID232_21102016145110.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/701388\n📷 Taize Santos (CC0)"
+        },
+        "x": "🌳 Barriguda (Ceiba glaziovii)\n\n💡 O gênero da barriguda, Ceiba, tem cerca de 17 espécies nas Américas, e 11 delas ocorrem no Brasil.",
+        "threads": "🌳 Barriguda\n🔬 Ceiba glaziovii\n🌳 Caatinga\n\n💡 Das espécies de Ceiba registradas no país, oito estão no Nordeste. A barriguda é uma delas, e também é chamada de paineira-branca.",
+        "mastodon": "🌳 Barriguda\n🔬 Ceiba glaziovii\n🌳 Caatinga\n\n💡 Das espécies de Ceiba registradas no país, oito estão no Nordeste. A barriguda é uma delas, e também é chamada de paineira-branca.\n\n#BiodiversidadeBrasileira #Árvores #Caatinga",
+        "instagram": "🌳 Barriguda\n🔬 Ceiba glaziovii\n🌳 Caatinga\n\n💡 Das espécies de Ceiba registradas no país, oito estão no Nordeste. A barriguda é uma delas, e também é chamada de paineira-branca.\n\n📚 Fontes:\nAnais do Conidis (2016): https://www.editorarealize.com.br/editora/anais/conidis/2016/TRABALHO_EV064_MD4_SA10_ID232_21102016145110.pdf\n📷 Taize Santos (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Caatinga"
+      }
+    },
+    {
+      "id": "barriguda-15",
+      "categoria": "aparencia",
+      "curto": "O fruto é uma cápsula de couro em forma de pera, com 8 a 12 cm, cheia de sementes marrom-escuras.",
+      "longo": "Cada semente mede cerca de 6 a 7 mm. Quando o fruto se abre, as sementes são espalhadas pelo vento.",
+      "fontes": [
+        {
+          "titulo": "Acta Botanica Brasilica (2002)",
+          "url": "https://www.scielo.br/scielo.php?script=sci_arttext&pid=S0102-33062002000200001"
+        },
+        {
+          "titulo": "Unicentro – Compêndio Online",
+          "url": "https://sites.unicentro.br/wp/manejoflorestal/paineira-branca/"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Acta Bot. Bras. 2002: cápsula 8-11,8 x 5,2-8,5 cm, piriforme, coriácea; sementes 6-7 x 4-6 mm, marrom-escuras; Compêndio Unicentro: cápsula deiscente, dispersão pelo vento (anemocoria)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/323599440/large.jpeg",
+          "alt": "Flor aberta de barriguda, de pétalas brancas com manchas roxas na base, num galho fino. Ao lado há um cacho de botões verdes e redondos, e o fundo é verde e desfocado.\n\nFoto: Gustavo Sandres (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/185301988"
+        },
+        "bluesky": {
+          "principal": "🌳 Barriguda\n🔬 Ceiba glaziovii\n🌳 Caatinga\n\n💡 O fruto é uma cápsula de couro em forma de pera, com 8 a 12 cm, cheia de sementes marrom-escuras.",
+          "resposta": "📚 Fonte: Acta Botanica Brasilica (2002)\nhttps://www.scielo.br/scielo.php?script=sci_arttext&pid=S0102-33062002000200001\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/701388\n📷 Gustavo Sandres (CC BY-SA)"
+        },
+        "x": "🌳 Barriguda (Ceiba glaziovii)\n\n💡 O fruto é uma cápsula de couro em forma de pera, com 8 a 12 cm, cheia de sementes marrom-escuras.",
+        "threads": "🌳 Barriguda\n🔬 Ceiba glaziovii\n🌳 Caatinga\n\n💡 Cada semente mede cerca de 6 a 7 mm. Quando o fruto se abre, as sementes são espalhadas pelo vento.",
+        "mastodon": "🌳 Barriguda\n🔬 Ceiba glaziovii\n🌳 Caatinga\n\n💡 Cada semente mede cerca de 6 a 7 mm. Quando o fruto se abre, as sementes são espalhadas pelo vento.\n\n#BiodiversidadeBrasileira #Árvores #Caatinga",
+        "instagram": "🌳 Barriguda\n🔬 Ceiba glaziovii\n🌳 Caatinga\n\n💡 Cada semente mede cerca de 6 a 7 mm. Quando o fruto se abre, as sementes são espalhadas pelo vento.\n\n📚 Fontes:\nActa Botanica Brasilica (2002): https://www.scielo.br/scielo.php?script=sci_arttext&pid=S0102-33062002000200001\nUnicentro – Compêndio Online: https://sites.unicentro.br/wp/manejoflorestal/paineira-branca/\n📷 Gustavo Sandres (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Caatinga"
+      }
+    },
+    {
+      "id": "barriguda-16",
+      "categoria": "aparencia",
+      "curto": "É uma árvore de 6 a 15 m, de copa larga, com folhas divididas em 4 a 7 folíolos, como os dedos de uma mão.",
+      "longo": "As folhas são compostas e digitadas, com folíolos lisos de 4,5 a 13,5 cm. A copa é ampla e muito ramificada.",
+      "fontes": [
+        {
+          "titulo": "Acta Botanica Brasilica (2002)",
+          "url": "https://www.scielo.br/scielo.php?script=sci_arttext&pid=S0102-33062002000200001"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Acta Bot. Bras. 2002: árvore de 6-15 m, copa ampla e ramificada, folhas compostas digitadas com 4-7 folíolos de 4,5-13,5 x 3-6,3 cm, glabros"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/766513793/large.jpg",
+          "alt": "Galhos finos e sem folhas de uma barriguda contra o céu azul, com várias flores brancas abertas e botões verdes arredondados.\n\nFoto: Thomaz de Carvalho Callado (CC BY), via iNaturalist: https://www.inaturalist.org/observations/416221565"
+        },
+        "bluesky": {
+          "principal": "🌳 Barriguda\n🔬 Ceiba glaziovii\n🌳 Caatinga\n\n💡 É uma árvore de 6 a 15 m, de copa larga, com folhas divididas em 4 a 7 folíolos, como os dedos de uma mão.",
+          "resposta": "📚 Fonte: Acta Botanica Brasilica (2002)\nhttps://www.scielo.br/scielo.php?script=sci_arttext&pid=S0102-33062002000200001\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/701388\n📷 Thomaz de Carvalho Callado (CC BY)"
+        },
+        "x": "🌳 Barriguda (Ceiba glaziovii)\n\n💡 É uma árvore de 6 a 15 m, de copa larga, com folhas divididas em 4 a 7 folíolos, como os dedos de uma mão.",
+        "threads": "🌳 Barriguda\n🔬 Ceiba glaziovii\n🌳 Caatinga\n\n💡 As folhas são compostas e digitadas, com folíolos lisos de 4,5 a 13,5 cm. A copa é ampla e muito ramificada.",
+        "mastodon": "🌳 Barriguda\n🔬 Ceiba glaziovii\n🌳 Caatinga\n\n💡 As folhas são compostas e digitadas, com folíolos lisos de 4,5 a 13,5 cm. A copa é ampla e muito ramificada.\n\n#BiodiversidadeBrasileira #Árvores #Caatinga",
+        "instagram": "🌳 Barriguda\n🔬 Ceiba glaziovii\n🌳 Caatinga\n\n💡 As folhas são compostas e digitadas, com folíolos lisos de 4,5 a 13,5 cm. A copa é ampla e muito ramificada.\n\n📚 Fontes:\nActa Botanica Brasilica (2002): https://www.scielo.br/scielo.php?script=sci_arttext&pid=S0102-33062002000200001\n📷 Thomaz de Carvalho Callado (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Caatinga"
+      }
+    },
+    {
+      "id": "barriguda-17",
+      "categoria": "conservacao",
+      "curto": "Depois de filtrar os registros de herbários e bancos de dados, os cientistas acharam só 138 pontos naturais da barriguda.",
+      "longo": "Registros duplicados, sem coordenadas, fora do lugar ou de árvores cultivadas foram descartados. Poucos pontos e baixa densidade natural tornam a espécie mais sensível à perda da Caatinga.",
+      "fontes": [
+        {
+          "titulo": "Bioscience Journal (2024)",
+          "url": "https://seer.ufu.br/index.php/biosciencejournal/article/download/72663/39737/351840"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Bioscience Journal 2024, Data acquisition: 138 pontos naturais após filtragem (speciesLink e GBIF); densidades muito baixas (Domingos-Melo et al. 2021). A frase sobre sensibilidade é inferência do agente a partir desses dois dados"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/737897159/large.jpg",
+          "alt": "Barrigudas na vegetação seca da Caatinga, com três troncos acinzentados e inchados no meio, em forma de garrafa, que se abrem em galhos finos quase sem folhas. O céu está azul e o chão tem capim seco.\n\nFoto: Marcello Mastroianni Albuquerque Araújo (CC BY), via iNaturalist: https://www.inaturalist.org/observations/401989585"
+        },
+        "bluesky": {
+          "principal": "🌳 Barriguda\n🔬 Ceiba glaziovii\n🌳 Caatinga\n\n💡 Depois de filtrar os registros de herbários e bancos de dados, os cientistas acharam só 138 pontos naturais da barriguda.",
+          "resposta": "📚 Fonte: Bioscience Journal (2024)\nhttps://seer.ufu.br/index.php/biosciencejournal/article/download/72663/39737/351840\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/701388\n📷 Marcello Mastroianni Albuquerque Araújo (CC BY)"
+        },
+        "x": "🌳 Barriguda (Ceiba glaziovii)\n\n💡 Depois de filtrar os registros de herbários e bancos de dados, os cientistas acharam só 138 pontos naturais da barriguda.",
+        "threads": "🌳 Barriguda\n🔬 Ceiba glaziovii\n🌳 Caatinga\n\n💡 Registros duplicados, sem coordenadas, fora do lugar ou de árvores cultivadas foram descartados. Poucos pontos e baixa densidade natural tornam a espécie mais sensível à perda da Caatinga.",
+        "mastodon": "🌳 Barriguda\n🔬 Ceiba glaziovii\n🌳 Caatinga\n\n💡 Registros duplicados, sem coordenadas, fora do lugar ou de árvores cultivadas foram descartados. Poucos pontos e baixa densidade natural tornam a espécie mais sensível à perda da Caatinga.\n\n#BiodiversidadeBrasileira #Árvores #Caatinga",
+        "instagram": "🌳 Barriguda\n🔬 Ceiba glaziovii\n🌳 Caatinga\n\n💡 Registros duplicados, sem coordenadas, fora do lugar ou de árvores cultivadas foram descartados. Poucos pontos e baixa densidade natural tornam a espécie mais sensível à perda da Caatinga.\n\n📚 Fontes:\nBioscience Journal (2024): https://seer.ufu.br/index.php/biosciencejournal/article/download/72663/39737/351840\n📷 Marcello Mastroianni Albuquerque Araújo (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Caatinga"
+      }
+    },
+    {
+      "id": "barriguda-18",
+      "categoria": "como-ajudar",
+      "curto": "Quem vive no semiárido pode plantar barrigudas em praças, quintais e áreas a recuperar: é nativa e cresce rápido.",
+      "longo": "A espécie é recomendada para paisagismo e para reflorestar áreas degradadas, justamente por crescer rápido. Mudas de boa qualidade ajudam a restaurar a vegetação nativa.",
+      "fontes": [
+        {
+          "titulo": "Bioscience Journal (2024)",
+          "url": "https://seer.ufu.br/index.php/biosciencejournal/article/download/72663/39737/351840"
+        },
+        {
+          "titulo": "Research, Society and Development (2020)",
+          "url": "https://rsdjournal.org/index.php/rsd/article/download/5736/4771"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Bioscience Journal 2024: paisagismo e reflorestamento de áreas degradadas recomendados; RSD 2020: usada na recuperação de áreas degradadas"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/593828200/large.jpg",
+          "alt": "Flor branca da barriguda presa a um galho, com cinco pétalas largas que têm riscas roxas perto do centro e estames longos de pontas alaranjadas. Gotas de água cobrem as pétalas, e ao fundo há galhos e folhas verdes desfocados.\n\nFoto: Taize Santos (CC0), via iNaturalist: https://www.inaturalist.org/observations/327758207"
+        },
+        "bluesky": {
+          "principal": "🌳 Barriguda\n🔬 Ceiba glaziovii\n🌳 Caatinga\n\n💡 Quem vive no semiárido pode plantar barrigudas em praças, quintais e áreas a recuperar: é nativa e cresce rápido.",
+          "resposta": "📚 Fonte: Bioscience Journal (2024)\nhttps://seer.ufu.br/index.php/biosciencejournal/article/download/72663/39737/351840\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/701388\n📷 Taize Santos (CC0)"
+        },
+        "x": "🌳 Barriguda (Ceiba glaziovii)\n\n💡 Quem vive no semiárido pode plantar barrigudas em praças, quintais e áreas a recuperar: é nativa e cresce rápido.",
+        "threads": "🌳 Barriguda\n🔬 Ceiba glaziovii\n🌳 Caatinga\n\n💡 A espécie é recomendada para paisagismo e para reflorestar áreas degradadas, justamente por crescer rápido. Mudas de boa qualidade ajudam a restaurar a vegetação nativa.",
+        "mastodon": "🌳 Barriguda\n🔬 Ceiba glaziovii\n🌳 Caatinga\n\n💡 A espécie é recomendada para paisagismo e para reflorestar áreas degradadas, justamente por crescer rápido. Mudas de boa qualidade ajudam a restaurar a vegetação nativa.\n\n#BiodiversidadeBrasileira #Árvores #Caatinga",
+        "instagram": "🌳 Barriguda\n🔬 Ceiba glaziovii\n🌳 Caatinga\n\n💡 A espécie é recomendada para paisagismo e para reflorestar áreas degradadas, justamente por crescer rápido. Mudas de boa qualidade ajudam a restaurar a vegetação nativa.\n\n📚 Fontes:\nBioscience Journal (2024): https://seer.ufu.br/index.php/biosciencejournal/article/download/72663/39737/351840\nResearch, Society and Development (2020): https://rsdjournal.org/index.php/rsd/article/download/5736/4771\n📷 Taize Santos (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Caatinga"
+      }
+    }
+  ],
+  "atualizado_em": "2026-12-09",
+  "inaturalist_taxon_id": 701388,
+  "ids": {
+    "jbrj": "9035",
+    "inaturalist": 701388,
+    "wikidata": "Q15360318"
+  }
+}

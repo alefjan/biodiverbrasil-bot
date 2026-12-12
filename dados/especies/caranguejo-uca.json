@@ -674,5 +674,73 @@
     }
   ],
   "atualizado_em": "2026-11-27",
-  "inaturalist_taxon_id": 295362
+  "inaturalist_taxon_id": 295362,
+  "ids": {
+    "jbrj": "100977",
+    "inaturalist": 295362,
+    "wikidata": "Q138002"
+  },
+  "ficha": {
+    "medidas": [
+      {
+        "atributo": "comprimento",
+        "valor": 10,
+        "unidade": "cm",
+        "nota": "tipo de medida: CW",
+        "fontes": [
+          {
+            "titulo": "SeaLifeBase",
+            "url": "https://huggingface.co/datasets/cboettig/fishbase",
+            "licenca": "CC BY-NC 4.0 (uso não comercial; FishBase.org Team / SeaLifeBase)",
+            "versao": "v24.07 (instantâneo de jul/2024, CSV do rfishbase no Hugging Face; a v25.04 só existe em parquet)"
+          }
+        ],
+        "origem": "base"
+      },
+      {
+        "atributo": "longevidade",
+        "valor": 10,
+        "unidade": "anos",
+        "nota": "origem do registro: natureza",
+        "fontes": [
+          {
+            "titulo": "SeaLifeBase",
+            "url": "https://huggingface.co/datasets/cboettig/fishbase",
+            "licenca": "CC BY-NC 4.0 (uso não comercial; FishBase.org Team / SeaLifeBase)",
+            "versao": "v24.07 (instantâneo de jul/2024, CSV do rfishbase no Hugging Face; a v25.04 só existe em parquet)"
+          }
+        ],
+        "origem": "base"
+      }
+    ],
+    "dieta": {
+      "valor": "principalmente plantas ou detritos",
+      "fontes": [
+        {
+          "titulo": "SeaLifeBase",
+          "url": "https://huggingface.co/datasets/cboettig/fishbase",
+          "licenca": "CC BY-NC 4.0 (uso não comercial; FishBase.org Team / SeaLifeBase)",
+          "versao": "v24.07 (instantâneo de jul/2024, CSV do rfishbase no Hugging Face; a v25.04 só existe em parquet)"
+        }
+      ],
+      "origem": "base"
+    },
+    "habitat": {
+      "valor": "bentônico (vive no fundo)",
+      "fontes": [
+        {
+          "titulo": "SeaLifeBase",
+          "url": "https://huggingface.co/datasets/cboettig/fishbase",
+          "licenca": "CC BY-NC 4.0 (uso não comercial; FishBase.org Team / SeaLifeBase)",
+          "versao": "v24.07 (instantâneo de jul/2024, CSV do rfishbase no Hugging Face; a v25.04 só existe em parquet)"
+        }
+      ],
+      "origem": "base"
+    },
+    "verificacao": {
+      "status": "pendente",
+      "nota": "Preenchida por script (lotes/enriquecer.mjs) a partir de fontes/base/atributos.jsonl; valores das bases citadas, ainda não conferidos.",
+      "origem": "base"
+    }
+  }
 }

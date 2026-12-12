@@ -1,0 +1,623 @@
+{
+  "id": "cravo-do-mato",
+  "nome": "cravo-do-mato",
+  "artigo": "o",
+  "cientifico": "Tillandsia recurvata",
+  "grupo": "planta",
+  "emoji": "🌸",
+  "tipo": "conhecida",
+  "outros_nomes": [],
+  "biomas": [
+    "Caatinga",
+    "Cerrado",
+    "Mata Atlântica",
+    "Pampa"
+  ],
+  "endemica_brasil": false,
+  "status_brasil": {
+    "sigla": "NE",
+    "fonte": {
+      "titulo": "Portaria GM/MMA 1.783/2026",
+      "url": "https://dados.mma.gov.br/dataset/41a79b71-445f-4a6a-8c70-d46af991292a/resource/c724ad59-cf6d-4cf8-a513-997e927260e2/download/portaria_gm_mma_1783_2026_dou.pdf"
+    },
+    "nota": "Não consta da lista nacional da flora ameaçada vigente (Portaria GM/MMA 1.783/2026; busca por 'Tillandsia recurvata' no texto extraído do PDF, lotes/fotos-tmp/_scripts_agente_onda01_c/p1783.txt, em 10/12/2026: só outras Tillandsia aparecem). Sem avaliação nacional LC aberta (o CNCFlora e a Flora e Funga do Brasil bloqueiam acesso automático), por isso NE. Biomas e estados pela nota de Martins & Koch 2023 (Hoehnea), que cita a Flora e Funga do Brasil: Caatinga, Cerrado, Mata Atlântica e Pampa; a base local (jbrj) dá os mesmos domínios. Não é endêmica: vai dos Estados Unidos à Argentina. Nome: 'cravo-do-mato' vem da base; atenção, o mesmo nome popular é usado para outras Tillandsia (ex.: T. aeranthos, T. stricta), segundo busca na web (não conferido em fonte forte)."
+  },
+  "fotos": [
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/577324685/large.jpg",
+      "autor": "Rafael Rosa",
+      "licenca": "cc-by-sa",
+      "link": "https://www.inaturalist.org/observations/319383734",
+      "largura": 2048,
+      "altura": 1385,
+      "descricao": "Um tufo pequeno de cravo-do-mato preso à casca escura e rachada de um tronco. As folhas são finas, curvas e verde-acinzentadas, cobertas por uma penugem clara."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/374787556/large.jpeg",
+      "autor": "Ana Cristina Almeida",
+      "licenca": "cc-by-sa",
+      "link": "https://www.inaturalist.org/observations/212111934",
+      "largura": 2048,
+      "altura": 1536,
+      "descricao": "Um cravo-do-mato preso a um tronco coberto de musgo e liquens, com folhas finas, compridas e retorcidas, de cor verde-acinzentada. Ao fundo, desfocados, aparecem uma rua, um carro escuro e árvores."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/326518784/large.jpeg",
+      "autor": "Rafael Silva",
+      "licenca": "cc-by-sa",
+      "link": "https://www.inaturalist.org/observations/186796842",
+      "largura": 921,
+      "altura": 2048,
+      "descricao": "Vista de baixo da copa de uma árvore com folhas verdes largas, com vários tufos arredondados de cravo-do-mato presos aos galhos. As bolinhas são acinzentadas e amarronzadas, contra o céu claro."
+    }
+  ],
+  "fatos": [
+    {
+      "id": "cravo-do-mato-01",
+      "categoria": "curiosidade",
+      "curto": "Cresce até em fio elétrico: só precisa de um apoio, porque tira água e nutrientes do próprio ar.",
+      "longo": "É uma bromélia atmosférica, que depende só da atmosfera para conseguir água e nutrientes. Por isso consegue viver em galhos, cactos e até em cabos de energia, como já foi descrito num estudo na Baixa Califórnia, no México.",
+      "fontes": [
+        {
+          "titulo": "Canadian Journal of Botany (Puente & Bashan, 1994)",
+          "url": "https://doi.org/10.1139/b94-054"
+        },
+        {
+          "titulo": "Scientia Plena (Santos et al., 2013)",
+          "url": "https://scientiaplena.emnuvens.com.br/sp/article/download/1570/846/5459"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo de Puente & Bashan 1994 (via OpenAlex): cresce em cabos elétricos e cactos colunares na Baixa Califórnia; Scientia Plena (PDF lido): bromélias atmosféricas dependem exclusivamente da atmosfera para nutrientes e água | validador: conferido na fonte"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/577324685/large.jpg",
+          "alt": "Um tufo pequeno de cravo-do-mato preso à casca escura e rachada de um tronco. As folhas são finas, curvas e verde-acinzentadas, cobertas por uma penugem clara.\n\nFoto: Rafael Rosa (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/319383734"
+        },
+        "bluesky": {
+          "principal": "🌸 Cravo-do-mato\n🔬 Tillandsia recurvata\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n\n💡 Cresce até em fio elétrico: só precisa de um apoio, porque tira água e nutrientes do próprio ar.",
+          "resposta": "📚 Fonte: Canadian Journal of Botany (Puente & Bashan, 1994)\nhttps://doi.org/10.1139/b94-054\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/84002\n📷 Rafael Rosa (CC BY-SA)"
+        },
+        "x": "🌸 Cravo-do-mato (Tillandsia recurvata)\n\n💡 Cresce até em fio elétrico: só precisa de um apoio, porque tira água e nutrientes do próprio ar.",
+        "threads": "🌸 Cravo-do-mato\n🔬 Tillandsia recurvata\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n\n💡 É uma bromélia atmosférica, que depende só da atmosfera para conseguir água e nutrientes. Por isso consegue viver em galhos, cactos e até em cabos de energia, como já foi descrito num estudo na Baixa Califórnia, no México.",
+        "mastodon": "🌸 Cravo-do-mato\n🔬 Tillandsia recurvata\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n\n💡 É uma bromélia atmosférica, que depende só da atmosfera para conseguir água e nutrientes. Por isso consegue viver em galhos, cactos e até em cabos de energia, como já foi descrito num estudo na Baixa Califórnia, no México.\n\n#BiodiversidadeBrasileira #Plantas #Caatinga",
+        "instagram": "🌸 Cravo-do-mato\n🔬 Tillandsia recurvata\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n\n💡 É uma bromélia atmosférica, que depende só da atmosfera para conseguir água e nutrientes. Por isso consegue viver em galhos, cactos e até em cabos de energia, como já foi descrito num estudo na Baixa Califórnia, no México.\n\n📚 Fontes:\nCanadian Journal of Botany (Puente & Bashan, 1994): https://doi.org/10.1139/b94-054\nScientia Plena (Santos et al., 2013): https://scientiaplena.emnuvens.com.br/sp/article/download/1570/846/5459\n📷 Rafael Rosa (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Caatinga"
+      }
+    },
+    {
+      "id": "cravo-do-mato-02",
+      "categoria": "ciencia",
+      "curto": "Vira sensor de poluição: no Recife, tufos postos à beira de avenidas movimentadas acumularam até 6 vezes mais cobre.",
+      "longo": "Pesquisadores levaram tufos de uma área limpa do Agreste para 11 pontos da Região Metropolitana do Recife e os deixaram lá por dois meses. Perto das vias de tráfego pesado, a planta acumulou mais níquel, cobre, chumbo e cádmio; o cobre chegou a 14,8 mg/kg, contra 2,5 mg/kg em ruas residenciais.",
+      "fontes": [
+        {
+          "titulo": "Scientia Plena (Santos et al., 2013)",
+          "url": "https://scientiaplena.emnuvens.com.br/sp/article/download/1570/846/5459"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "PDF lido (texto extraído): coleta em Gravatá (PE), 11 pontos, exposição de 2 meses, ICP-MS; Cu 14,8 ± 0,5 mg/kg (BR-101) vs 2,5 ± 0,6 mg/kg (residencial) ≈ 5,9 vezes | validador: conferido na fonte"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/374787556/large.jpeg",
+          "alt": "Um cravo-do-mato preso a um tronco coberto de musgo e liquens, com folhas finas, compridas e retorcidas, de cor verde-acinzentada. Ao fundo, desfocados, aparecem uma rua, um carro escuro e árvores.\n\nFoto: Ana Cristina Almeida (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/212111934"
+        },
+        "bluesky": {
+          "principal": "🌸 Cravo-do-mato\n🔬 Tillandsia recurvata\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n\n💡 Vira sensor de poluição: no Recife, tufos postos à beira de avenidas movimentadas acumularam até 6 vezes mais cobre.",
+          "resposta": "📚 Fonte: Scientia Plena (Santos et al., 2013)\nhttps://scientiaplena.emnuvens.com.br/sp/article/download/1570/846/5459\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/84002\n📷 Ana Cristina Almeida (CC BY-SA)"
+        },
+        "x": "🌸 Cravo-do-mato (Tillandsia recurvata)\n\n💡 Vira sensor de poluição: no Recife, tufos postos à beira de avenidas movimentadas acumularam até 6 vezes mais cobre.",
+        "threads": "🌸 Cravo-do-mato\n🔬 Tillandsia recurvata\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n\n💡 Pesquisadores levaram tufos de uma área limpa do Agreste para 11 pontos da Região Metropolitana do Recife e os deixaram lá por dois meses. Perto das vias de tráfego pesado, a planta acumulou mais níquel, cobre, chumbo e cádmio; o cobre chegou a 14,8 mg/kg, contra 2,5 mg/kg em ruas residenciais.",
+        "mastodon": "🌸 Cravo-do-mato\n🔬 Tillandsia recurvata\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n\n💡 Pesquisadores levaram tufos de uma área limpa do Agreste para 11 pontos da Região Metropolitana do Recife e os deixaram lá por dois meses. Perto das vias de tráfego pesado, a planta acumulou mais níquel, cobre, chumbo e cádmio; o cobre chegou a 14,8 mg/kg, contra 2,5 mg/kg em ruas residenciais.\n\n#BiodiversidadeBrasileira #Plantas #Caatinga",
+        "instagram": "🌸 Cravo-do-mato\n🔬 Tillandsia recurvata\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n\n💡 Pesquisadores levaram tufos de uma área limpa do Agreste para 11 pontos da Região Metropolitana do Recife e os deixaram lá por dois meses. Perto das vias de tráfego pesado, a planta acumulou mais níquel, cobre, chumbo e cádmio; o cobre chegou a 14,8 mg/kg, contra 2,5 mg/kg em ruas residenciais.\n\n📚 Fontes:\nScientia Plena (Santos et al., 2013): https://scientiaplena.emnuvens.com.br/sp/article/download/1570/846/5459\n📷 Ana Cristina Almeida (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Caatinga"
+      }
+    },
+    {
+      "id": "cravo-do-mato-03",
+      "categoria": "aparencia",
+      "curto": "As folhas são cobertas por escamas microscópicas, cerca de 35 por milímetro quadrado, que bebem a água do ar.",
+      "longo": "As tillandsias atmosféricas absorvem água pelas folhas, graças a escamas em forma de guarda-chuva. Num estudo com plantas de Uberlândia (MG), o cravo-do-mato teve a maior densidade dessas escamas entre as três espécies comparadas.",
+      "fontes": [
+        {
+          "titulo": "Frontiers in Plant Science (Santos et al., 2026)",
+          "url": "https://www.frontiersin.org/articles/10.3389/fpls.2026.1756403/full"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "artigo lido: 35,56 ± 7,68 escamas/mm² na face abaxial, a maior das três espécies (diferença para T. loliacea não significativa); escamas peltadas permitem absorção de água pelas folhas; coleta no campus Umuarama da UFU. 'Guarda-chuva' é descrição do formato peltado"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/326518784/large.jpeg",
+          "alt": "Vista de baixo da copa de uma árvore com folhas verdes largas, com vários tufos arredondados de cravo-do-mato presos aos galhos. As bolinhas são acinzentadas e amarronzadas, contra o céu claro.\n\nFoto: Rafael Silva (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/186796842"
+        },
+        "bluesky": {
+          "principal": "🌸 Cravo-do-mato\n🔬 Tillandsia recurvata\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n\n💡 As folhas são cobertas por escamas microscópicas, cerca de 35 por milímetro quadrado, que bebem a água do ar.",
+          "resposta": "📚 Fonte: Frontiers in Plant Science (Santos et al., 2026)\nhttps://www.frontiersin.org/articles/10.3389/fpls.2026.1756403/full\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/84002\n📷 Rafael Silva (CC BY-SA)"
+        },
+        "x": "🌸 Cravo-do-mato (Tillandsia recurvata)\n\n💡 As folhas são cobertas por escamas microscópicas, cerca de 35 por milímetro quadrado, que bebem a água do ar.",
+        "threads": "🌸 Cravo-do-mato\n🔬 Tillandsia recurvata\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n\n💡 As tillandsias atmosféricas absorvem água pelas folhas, graças a escamas em forma de guarda-chuva. Num estudo com plantas de Uberlândia (MG), o cravo-do-mato teve a maior densidade dessas escamas entre as três espécies comparadas.",
+        "mastodon": "🌸 Cravo-do-mato\n🔬 Tillandsia recurvata\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n\n💡 As tillandsias atmosféricas absorvem água pelas folhas, graças a escamas em forma de guarda-chuva. Num estudo com plantas de Uberlândia (MG), o cravo-do-mato teve a maior densidade dessas escamas entre as três espécies comparadas.\n\n#BiodiversidadeBrasileira #Plantas #Caatinga",
+        "instagram": "🌸 Cravo-do-mato\n🔬 Tillandsia recurvata\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n\n💡 As tillandsias atmosféricas absorvem água pelas folhas, graças a escamas em forma de guarda-chuva. Num estudo com plantas de Uberlândia (MG), o cravo-do-mato teve a maior densidade dessas escamas entre as três espécies comparadas.\n\n📚 Fontes:\nFrontiers in Plant Science (Santos et al., 2026): https://www.frontiersin.org/articles/10.3389/fpls.2026.1756403/full\n📷 Rafael Silva (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Caatinga"
+      }
+    },
+    {
+      "id": "cravo-do-mato-04",
+      "categoria": "recorde",
+      "curto": "Num estudo com bromélias e líquen na Argentina, foi a espécie que mais acumulou metais pesados.",
+      "longo": "Uma comparação de três tillandsias e um líquen em ambientes rural, urbano e industrial apontou o cravo-do-mato como o mais eficiente em acumular metais pesados. É uma das razões para ele ser usado no monitoramento da qualidade do ar.",
+      "fontes": [
+        {
+          "titulo": "Scientia Plena (Santos et al., 2013)",
+          "url": "https://scientiaplena.emnuvens.com.br/sp/article/download/1570/846/5459"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Scientia Plena, introdução, citando Bermudez (2008): três espécies de Tillandsia e um líquen em ambientes rural, urbano e industrial na Argentina; T. recurvata foi a mais eficiente em acumular metais pesados. Artigo original não aberto | validador: conferido na fonte"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/577324685/large.jpg",
+          "alt": "Um tufo pequeno de cravo-do-mato preso à casca escura e rachada de um tronco. As folhas são finas, curvas e verde-acinzentadas, cobertas por uma penugem clara.\n\nFoto: Rafael Rosa (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/319383734"
+        },
+        "bluesky": {
+          "principal": "🌸 Cravo-do-mato\n🔬 Tillandsia recurvata\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n\n💡 Num estudo com bromélias e líquen na Argentina, foi a espécie que mais acumulou metais pesados.",
+          "resposta": "📚 Fonte: Scientia Plena (Santos et al., 2013)\nhttps://scientiaplena.emnuvens.com.br/sp/article/download/1570/846/5459\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/84002\n📷 Rafael Rosa (CC BY-SA)"
+        },
+        "x": "🌸 Cravo-do-mato (Tillandsia recurvata)\n\n💡 Num estudo com bromélias e líquen na Argentina, foi a espécie que mais acumulou metais pesados.",
+        "threads": "🌸 Cravo-do-mato\n🔬 Tillandsia recurvata\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n\n💡 Uma comparação de três tillandsias e um líquen em ambientes rural, urbano e industrial apontou o cravo-do-mato como o mais eficiente em acumular metais pesados. É uma das razões para ele ser usado no monitoramento da qualidade do ar.",
+        "mastodon": "🌸 Cravo-do-mato\n🔬 Tillandsia recurvata\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n\n💡 Uma comparação de três tillandsias e um líquen em ambientes rural, urbano e industrial apontou o cravo-do-mato como o mais eficiente em acumular metais pesados. É uma das razões para ele ser usado no monitoramento da qualidade do ar.\n\n#BiodiversidadeBrasileira #Plantas #Caatinga",
+        "instagram": "🌸 Cravo-do-mato\n🔬 Tillandsia recurvata\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n\n💡 Uma comparação de três tillandsias e um líquen em ambientes rural, urbano e industrial apontou o cravo-do-mato como o mais eficiente em acumular metais pesados. É uma das razões para ele ser usado no monitoramento da qualidade do ar.\n\n📚 Fontes:\nScientia Plena (Santos et al., 2013): https://scientiaplena.emnuvens.com.br/sp/article/download/1570/846/5459\n📷 Rafael Rosa (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Caatinga"
+      }
+    },
+    {
+      "id": "cravo-do-mato-05",
+      "categoria": "papel-ecologico",
+      "curto": "Dentro dela vive uma bactéria capaz de fixar nitrogênio do ar, um nutriente escasso para quem não tem solo.",
+      "longo": "Pesquisadores isolaram a bactéria Pseudomonas stutzeri do interior de plantas de cravo-do-mato no México. Foi apresentada como a primeira evidência de uma possível associação íntima entre bromélias e bactérias fixadoras de nitrogênio.",
+      "fontes": [
+        {
+          "titulo": "Canadian Journal of Botany (Puente & Bashan, 1994)",
+          "url": "https://doi.org/10.1139/b94-054"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo (via OpenAlex): bactéria fixadora de N, Pseudomonas stutzeri, isolada de dentro de T. recurvata; primeira evidência de possível associação próxima. 'Nutriente escasso para quem não tem solo' é contexto meu: conferir | validador: conferido na fonte"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/374787556/large.jpeg",
+          "alt": "Um cravo-do-mato preso a um tronco coberto de musgo e liquens, com folhas finas, compridas e retorcidas, de cor verde-acinzentada. Ao fundo, desfocados, aparecem uma rua, um carro escuro e árvores.\n\nFoto: Ana Cristina Almeida (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/212111934"
+        },
+        "bluesky": {
+          "principal": "🌸 Cravo-do-mato\n🔬 Tillandsia recurvata\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n\n💡 Dentro dela vive uma bactéria capaz de fixar nitrogênio do ar, um nutriente escasso para quem não tem solo.",
+          "resposta": "📚 Fonte: Canadian Journal of Botany (Puente & Bashan, 1994)\nhttps://doi.org/10.1139/b94-054\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/84002\n📷 Ana Cristina Almeida (CC BY-SA)"
+        },
+        "x": "🌸 Cravo-do-mato (Tillandsia recurvata)\n\n💡 Dentro dela vive uma bactéria capaz de fixar nitrogênio do ar, um nutriente escasso para quem não tem solo.",
+        "threads": "🌸 Cravo-do-mato\n🔬 Tillandsia recurvata\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n\n💡 Pesquisadores isolaram a bactéria Pseudomonas stutzeri do interior de plantas de cravo-do-mato no México. Foi apresentada como a primeira evidência de uma possível associação íntima entre bromélias e bactérias fixadoras de nitrogênio.",
+        "mastodon": "🌸 Cravo-do-mato\n🔬 Tillandsia recurvata\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n\n💡 Pesquisadores isolaram a bactéria Pseudomonas stutzeri do interior de plantas de cravo-do-mato no México. Foi apresentada como a primeira evidência de uma possível associação íntima entre bromélias e bactérias fixadoras de nitrogênio.\n\n#BiodiversidadeBrasileira #Plantas #Caatinga",
+        "instagram": "🌸 Cravo-do-mato\n🔬 Tillandsia recurvata\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n\n💡 Pesquisadores isolaram a bactéria Pseudomonas stutzeri do interior de plantas de cravo-do-mato no México. Foi apresentada como a primeira evidência de uma possível associação íntima entre bromélias e bactérias fixadoras de nitrogênio.\n\n📚 Fontes:\nCanadian Journal of Botany (Puente & Bashan, 1994): https://doi.org/10.1139/b94-054\n📷 Ana Cristina Almeida (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Caatinga"
+      }
+    },
+    {
+      "id": "cravo-do-mato-06",
+      "categoria": "ciencia",
+      "curto": "Respira à noite: abre os poros das folhas no escuro para captar gás carbônico e perder menos água.",
+      "longo": "O cravo-do-mato faz o metabolismo CAM, um jeito de fazer fotossíntese que economiza água. Um estudo mostrou que seus estômatos reagem diretamente à umidade do ar: com ar seco, fecham mais e a planta perde menos água durante a noite.",
+      "fontes": [
+        {
+          "titulo": "Oecologia (Lange & Medina, 1979)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28309618/"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo no PubMed (PMID 28309618): todas as características do CAM; estômatos respondem à umidade durante a fixação noturna de CO2; perda de água noturna menor com ar seco. 'Mesmo de cactos e abacaxi' é conhecimento geral sobre CAM, não está na fonte: conferir ou cortar | validador: tirei \"o mesmo de cactos e abacaxi\", que não está na fonte"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/326518784/large.jpeg",
+          "alt": "Vista de baixo da copa de uma árvore com folhas verdes largas, com vários tufos arredondados de cravo-do-mato presos aos galhos. As bolinhas são acinzentadas e amarronzadas, contra o céu claro.\n\nFoto: Rafael Silva (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/186796842"
+        },
+        "bluesky": {
+          "principal": "🌸 Cravo-do-mato\n🔬 Tillandsia recurvata\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n\n💡 Respira à noite: abre os poros das folhas no escuro para captar gás carbônico e perder menos água.",
+          "resposta": "📚 Fonte: Oecologia (Lange & Medina, 1979)\nhttps://pubmed.ncbi.nlm.nih.gov/28309618/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/84002\n📷 Rafael Silva (CC BY-SA)"
+        },
+        "x": "🌸 Cravo-do-mato (Tillandsia recurvata)\n\n💡 Respira à noite: abre os poros das folhas no escuro para captar gás carbônico e perder menos água.",
+        "threads": "🌸 Cravo-do-mato\n🔬 Tillandsia recurvata\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n\n💡 O cravo-do-mato faz o metabolismo CAM, um jeito de fazer fotossíntese que economiza água. Um estudo mostrou que seus estômatos reagem diretamente à umidade do ar: com ar seco, fecham mais e a planta perde menos água durante a noite.",
+        "mastodon": "🌸 Cravo-do-mato\n🔬 Tillandsia recurvata\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n\n💡 O cravo-do-mato faz o metabolismo CAM, um jeito de fazer fotossíntese que economiza água. Um estudo mostrou que seus estômatos reagem diretamente à umidade do ar: com ar seco, fecham mais e a planta perde menos água durante a noite.\n\n#BiodiversidadeBrasileira #Plantas #Caatinga",
+        "instagram": "🌸 Cravo-do-mato\n🔬 Tillandsia recurvata\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n\n💡 O cravo-do-mato faz o metabolismo CAM, um jeito de fazer fotossíntese que economiza água. Um estudo mostrou que seus estômatos reagem diretamente à umidade do ar: com ar seco, fecham mais e a planta perde menos água durante a noite.\n\n📚 Fontes:\nOecologia (Lange & Medina, 1979): https://pubmed.ncbi.nlm.nih.gov/28309618/\n📷 Rafael Silva (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Caatinga"
+      }
+    },
+    {
+      "id": "cravo-do-mato-07",
+      "categoria": "papel-ecologico",
+      "curto": "Não é parasita no sentido clássico, mas pode atrapalhar a árvore: galhos com ela tiveram 43% menos sucesso.",
+      "longo": "Num experimento no México, os galhos do copal Bursera copallifera cobertos pelo cravo-do-mato produziram menos brotos, e o desempenho reprodutivo relativo foi 43% menor. Os autores o chamam de parasita estrutural dessa árvore: ele não tira seiva, mas prejudica o galho onde se instala.",
+      "fontes": [
+        {
+          "titulo": "Journal of Tropical Ecology (Vergara-Torres et al., 2024)",
+          "url": "https://cambridge.org/core/journals/journal-of-tropical-ecology/article/do-epiphytes-affect-the-fitness-of-their-phorophytes-the-case-of-tillandsia-recurvata-on-bursera-copallifera/592F1DAB4037EC1F63CB32B192648D3A"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo lido: aptidão relativa 43% menor em galhos com T. recurvata; menos brotos novos; 'structural parasite of B. copallifera'. 'Pesa e sombreia' e 'em outras árvores pode não aparecer' vieram de snippets de busca (García-García et al., Plant Biology), não da fonte aberta: conferir ou cortar | validador: tirei \"pesa e sombreia\" e \"em outras árvores pode não aparecer\", que vinham de snippets de busca e não da fonte aberta"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/577324685/large.jpg",
+          "alt": "Um tufo pequeno de cravo-do-mato preso à casca escura e rachada de um tronco. As folhas são finas, curvas e verde-acinzentadas, cobertas por uma penugem clara.\n\nFoto: Rafael Rosa (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/319383734"
+        },
+        "bluesky": {
+          "principal": "🌸 Cravo-do-mato\n🔬 Tillandsia recurvata\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n\n💡 Não é parasita no sentido clássico, mas pode atrapalhar a árvore: galhos com ela tiveram 43% menos sucesso.",
+          "resposta": "📚 Fonte: Journal of Tropical Ecology (Vergara-Torres et al., 2024)\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/84002\n📷 Rafael Rosa (CC BY-SA)"
+        },
+        "x": "🌸 Cravo-do-mato (Tillandsia recurvata)\n\n💡 Não é parasita no sentido clássico, mas pode atrapalhar a árvore: galhos com ela tiveram 43% menos sucesso.",
+        "threads": "🌸 Cravo-do-mato\n🔬 Tillandsia recurvata\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n\n💡 Num experimento no México, os galhos do copal Bursera copallifera cobertos pelo cravo-do-mato produziram menos brotos, e o desempenho reprodutivo relativo foi 43% menor. Os autores o chamam de parasita estrutural dessa árvore: ele não tira seiva, mas prejudica o galho onde se instala.",
+        "mastodon": "🌸 Cravo-do-mato\n🔬 Tillandsia recurvata\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n\n💡 Num experimento no México, os galhos do copal Bursera copallifera cobertos pelo cravo-do-mato produziram menos brotos, e o desempenho reprodutivo relativo foi 43% menor. Os autores o chamam de parasita estrutural dessa árvore: ele não tira seiva, mas prejudica o galho onde se instala.\n\n#BiodiversidadeBrasileira #Plantas #Caatinga",
+        "instagram": "🌸 Cravo-do-mato\n🔬 Tillandsia recurvata\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n\n💡 Num experimento no México, os galhos do copal Bursera copallifera cobertos pelo cravo-do-mato produziram menos brotos, e o desempenho reprodutivo relativo foi 43% menor. Os autores o chamam de parasita estrutural dessa árvore: ele não tira seiva, mas prejudica o galho onde se instala.\n\n📚 Fontes:\nJournal of Tropical Ecology (Vergara-Torres et al., 2024): https://cambridge.org/core/journals/journal-of-tropical-ecology/article/do-epiphytes-affect-the-fitness-of-their-phorophytes-the-case-of-tillandsia-recurvata-on-bursera-copallifera/592F1DAB4037EC1F63CB32B192648D3A\n📷 Rafael Rosa (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Caatinga"
+      }
+    },
+    {
+      "id": "cravo-do-mato-08",
+      "categoria": "reproducao",
+      "curto": "As sementes têm uns 2 mm e carregam um penacho de até 1 cm, que as leva pelo vento.",
+      "longo": "Os frutos são cápsulas verdes que se abrem e soltam sementes com apêndices plumosos. Esses pelos ajudam a semente a voar, a grudar na casca das árvores e a absorver água na germinação.",
+      "fontes": [
+        {
+          "titulo": "Hoehnea (Martins & Koch, 2023)",
+          "url": "https://www.scielo.br/j/hoehnea/a/zd8vJ3XrN3zsmXVmSfrrt5v/?lang=en"
+        },
+        {
+          "titulo": "PLOS ONE (Victoriano-Romero et al., 2017)",
+          "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0171614"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Hoehnea: cápsula verde 0,8–1,3 cm; sementes ~2 mm com apêndices plumosos de 0,8–1 cm. PLOS ONE: apêndices comosos de Tillandsioideae ajudam a dispersão pelo vento, a aderência à casca, a ancoragem e a absorção de água"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/374787556/large.jpeg",
+          "alt": "Um cravo-do-mato preso a um tronco coberto de musgo e liquens, com folhas finas, compridas e retorcidas, de cor verde-acinzentada. Ao fundo, desfocados, aparecem uma rua, um carro escuro e árvores.\n\nFoto: Ana Cristina Almeida (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/212111934"
+        },
+        "bluesky": {
+          "principal": "🌸 Cravo-do-mato\n🔬 Tillandsia recurvata\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n\n💡 As sementes têm uns 2 mm e carregam um penacho de até 1 cm, que as leva pelo vento.",
+          "resposta": "📚 Fonte: Hoehnea (Martins & Koch, 2023)\nhttps://www.scielo.br/j/hoehnea/a/zd8vJ3XrN3zsmXVmSfrrt5v/?lang=en\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/84002\n📷 Ana Cristina Almeida (CC BY-SA)"
+        },
+        "x": "🌸 Cravo-do-mato (Tillandsia recurvata)\n\n💡 As sementes têm uns 2 mm e carregam um penacho de até 1 cm, que as leva pelo vento.",
+        "threads": "🌸 Cravo-do-mato\n🔬 Tillandsia recurvata\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n\n💡 Os frutos são cápsulas verdes que se abrem e soltam sementes com apêndices plumosos. Esses pelos ajudam a semente a voar, a grudar na casca das árvores e a absorver água na germinação.",
+        "mastodon": "🌸 Cravo-do-mato\n🔬 Tillandsia recurvata\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n\n💡 Os frutos são cápsulas verdes que se abrem e soltam sementes com apêndices plumosos. Esses pelos ajudam a semente a voar, a grudar na casca das árvores e a absorver água na germinação.\n\n#BiodiversidadeBrasileira #Plantas #Caatinga",
+        "instagram": "🌸 Cravo-do-mato\n🔬 Tillandsia recurvata\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n\n💡 Os frutos são cápsulas verdes que se abrem e soltam sementes com apêndices plumosos. Esses pelos ajudam a semente a voar, a grudar na casca das árvores e a absorver água na germinação.\n\n📚 Fontes:\nHoehnea (Martins & Koch, 2023): https://www.scielo.br/j/hoehnea/a/zd8vJ3XrN3zsmXVmSfrrt5v/?lang=en\nPLOS ONE (Victoriano-Romero et al., 2017): https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0171614\n📷 Ana Cristina Almeida (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Caatinga"
+      }
+    },
+    {
+      "id": "cravo-do-mato-09",
+      "categoria": "reproducao",
+      "curto": "Num experimento no México, as sementes voaram em média de 5 a 12 metros, e as mais longe chegaram a 37 m.",
+      "longo": "A maioria das sementes soltas no teste, mais de 60%, nem foi reencontrada. As que caíram perto ficaram presas na copa da própria árvore ou nas vizinhas, e chuvas fora de hora podem grudar as sementes ainda dentro do fruto.",
+      "fontes": [
+        {
+          "titulo": "PLOS ONE (Victoriano-Romero et al., 2017)",
+          "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0171614"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "artigo lido: distâncias médias 5–12 m, máximos 10–37 m; >60% das sementes não reencontradas; retenção na copa; chuvas precoces imobilizam sementes (Morelos, México)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/326518784/large.jpeg",
+          "alt": "Vista de baixo da copa de uma árvore com folhas verdes largas, com vários tufos arredondados de cravo-do-mato presos aos galhos. As bolinhas são acinzentadas e amarronzadas, contra o céu claro.\n\nFoto: Rafael Silva (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/186796842"
+        },
+        "bluesky": {
+          "principal": "🌸 Cravo-do-mato\n🔬 Tillandsia recurvata\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n\n💡 Num experimento no México, as sementes voaram em média de 5 a 12 metros, e as mais longe chegaram a 37 m.",
+          "resposta": "📚 Fonte: PLOS ONE (Victoriano-Romero et al., 2017)\nhttps://journals.plos.org/plosone/article?id=10.1371/journal.pone.0171614\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/84002\n📷 Rafael Silva (CC BY-SA)"
+        },
+        "x": "🌸 Cravo-do-mato (Tillandsia recurvata)\n\n💡 Num experimento no México, as sementes voaram em média de 5 a 12 metros, e as mais longe chegaram a 37 m.",
+        "threads": "🌸 Cravo-do-mato\n🔬 Tillandsia recurvata\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n\n💡 A maioria das sementes soltas no teste, mais de 60%, nem foi reencontrada. As que caíram perto ficaram presas na copa da própria árvore ou nas vizinhas, e chuvas fora de hora podem grudar as sementes ainda dentro do fruto.",
+        "mastodon": "🌸 Cravo-do-mato\n🔬 Tillandsia recurvata\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n\n💡 A maioria das sementes soltas no teste, mais de 60%, nem foi reencontrada. As que caíram perto ficaram presas na copa da própria árvore ou nas vizinhas, e chuvas fora de hora podem grudar as sementes ainda dentro do fruto.\n\n#BiodiversidadeBrasileira #Plantas #Caatinga",
+        "instagram": "🌸 Cravo-do-mato\n🔬 Tillandsia recurvata\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n\n💡 A maioria das sementes soltas no teste, mais de 60%, nem foi reencontrada. As que caíram perto ficaram presas na copa da própria árvore ou nas vizinhas, e chuvas fora de hora podem grudar as sementes ainda dentro do fruto.\n\n📚 Fontes:\nPLOS ONE (Victoriano-Romero et al., 2017): https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0171614\n📷 Rafael Silva (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Caatinga"
+      }
+    },
+    {
+      "id": "cravo-do-mato-10",
+      "categoria": "aparencia",
+      "curto": "É uma bromélia nanica: florida, mede só de 5 a 12,5 cm, com folhas finas e acinzentadas.",
+      "longo": "Tem de 7 a 10 folhas estreitas e levemente curvas, verdes mas cobertas por escamas branco-acinzentadas. As folhas ficam dispostas em duas fileiras, uma de cada lado.",
+      "fontes": [
+        {
+          "titulo": "Hoehnea (Martins & Koch, 2023)",
+          "url": "https://www.scielo.br/j/hoehnea/a/zd8vJ3XrN3zsmXVmSfrrt5v/?lang=en"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Hoehnea, descrição: 5,0–12,5 cm florida; 7–10 folhas dísticas, levemente curvas, lâmina 4–8 × 0,4–0,5 cm, densamente lepidota branco-acinzentada. 'Tufos que formam bolas' vem da Wikipédia (EN): conferir | validador: tirei \"tufos que se juntam em bolas\", que vinha da Wikipédia; folhas dísticas = duas fileiras, pela Hoehnea"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/577324685/large.jpg",
+          "alt": "Um tufo pequeno de cravo-do-mato preso à casca escura e rachada de um tronco. As folhas são finas, curvas e verde-acinzentadas, cobertas por uma penugem clara.\n\nFoto: Rafael Rosa (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/319383734"
+        },
+        "bluesky": {
+          "principal": "🌸 Cravo-do-mato\n🔬 Tillandsia recurvata\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n\n💡 É uma bromélia nanica: florida, mede só de 5 a 12,5 cm, com folhas finas e acinzentadas.",
+          "resposta": "📚 Fonte: Hoehnea (Martins & Koch, 2023)\nhttps://www.scielo.br/j/hoehnea/a/zd8vJ3XrN3zsmXVmSfrrt5v/?lang=en\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/84002\n📷 Rafael Rosa (CC BY-SA)"
+        },
+        "x": "🌸 Cravo-do-mato (Tillandsia recurvata)\n\n💡 É uma bromélia nanica: florida, mede só de 5 a 12,5 cm, com folhas finas e acinzentadas.",
+        "threads": "🌸 Cravo-do-mato\n🔬 Tillandsia recurvata\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n\n💡 Tem de 7 a 10 folhas estreitas e levemente curvas, verdes mas cobertas por escamas branco-acinzentadas. As folhas ficam dispostas em duas fileiras, uma de cada lado.",
+        "mastodon": "🌸 Cravo-do-mato\n🔬 Tillandsia recurvata\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n\n💡 Tem de 7 a 10 folhas estreitas e levemente curvas, verdes mas cobertas por escamas branco-acinzentadas. As folhas ficam dispostas em duas fileiras, uma de cada lado.\n\n#BiodiversidadeBrasileira #Plantas #Caatinga",
+        "instagram": "🌸 Cravo-do-mato\n🔬 Tillandsia recurvata\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n\n💡 Tem de 7 a 10 folhas estreitas e levemente curvas, verdes mas cobertas por escamas branco-acinzentadas. As folhas ficam dispostas em duas fileiras, uma de cada lado.\n\n📚 Fontes:\nHoehnea (Martins & Koch, 2023): https://www.scielo.br/j/hoehnea/a/zd8vJ3XrN3zsmXVmSfrrt5v/?lang=en\n📷 Rafael Rosa (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Caatinga"
+      }
+    },
+    {
+      "id": "cravo-do-mato-11",
+      "categoria": "aparencia",
+      "curto": "As flores são pequenas, uma ou duas por haste, com pétalas lilases bem viradas para trás.",
+      "longo": "A inflorescência fica no alto de um pedúnculo verde de 4,5 a 8 cm. As pétalas, lilases e estreitas, medem menos de 1 cm e são fortemente recurvadas.",
+      "fontes": [
+        {
+          "titulo": "Hoehnea (Martins & Koch, 2023)",
+          "url": "https://www.scielo.br/j/hoehnea/a/zd8vJ3XrN3zsmXVmSfrrt5v/?lang=en"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Hoehnea, descrição: 1–2 flores por inflorescência; pétalas 7–10 × 1–1,5 mm, lineares, lilases, fortemente recurvadas; pedúnculo 4,5–8 cm"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/374787556/large.jpeg",
+          "alt": "Um cravo-do-mato preso a um tronco coberto de musgo e liquens, com folhas finas, compridas e retorcidas, de cor verde-acinzentada. Ao fundo, desfocados, aparecem uma rua, um carro escuro e árvores.\n\nFoto: Ana Cristina Almeida (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/212111934"
+        },
+        "bluesky": {
+          "principal": "🌸 Cravo-do-mato\n🔬 Tillandsia recurvata\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n\n💡 As flores são pequenas, uma ou duas por haste, com pétalas lilases bem viradas para trás.",
+          "resposta": "📚 Fonte: Hoehnea (Martins & Koch, 2023)\nhttps://www.scielo.br/j/hoehnea/a/zd8vJ3XrN3zsmXVmSfrrt5v/?lang=en\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/84002\n📷 Ana Cristina Almeida (CC BY-SA)"
+        },
+        "x": "🌸 Cravo-do-mato (Tillandsia recurvata)\n\n💡 As flores são pequenas, uma ou duas por haste, com pétalas lilases bem viradas para trás.",
+        "threads": "🌸 Cravo-do-mato\n🔬 Tillandsia recurvata\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n\n💡 A inflorescência fica no alto de um pedúnculo verde de 4,5 a 8 cm. As pétalas, lilases e estreitas, medem menos de 1 cm e são fortemente recurvadas.",
+        "mastodon": "🌸 Cravo-do-mato\n🔬 Tillandsia recurvata\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n\n💡 A inflorescência fica no alto de um pedúnculo verde de 4,5 a 8 cm. As pétalas, lilases e estreitas, medem menos de 1 cm e são fortemente recurvadas.\n\n#BiodiversidadeBrasileira #Plantas #Caatinga",
+        "instagram": "🌸 Cravo-do-mato\n🔬 Tillandsia recurvata\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n\n💡 A inflorescência fica no alto de um pedúnculo verde de 4,5 a 8 cm. As pétalas, lilases e estreitas, medem menos de 1 cm e são fortemente recurvadas.\n\n📚 Fontes:\nHoehnea (Martins & Koch, 2023): https://www.scielo.br/j/hoehnea/a/zd8vJ3XrN3zsmXVmSfrrt5v/?lang=en\n📷 Ana Cristina Almeida (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Caatinga"
+      }
+    },
+    {
+      "id": "cravo-do-mato-12",
+      "categoria": "curiosidade",
+      "curto": "Só em 2022 foi registrada pela primeira vez em Mato Grosso, escondida numa praça no centro de Chapada dos Guimarães.",
+      "longo": "A planta crescia nas árvores da praça Dom Wunibaldo, o lugar mais movimentado da cidade, cercado de lojas, bares e bancos. Um registro antigo atribuído ao estado era, na verdade, de Minas Gerais.",
+      "fontes": [
+        {
+          "titulo": "Hoehnea (Martins & Koch, 2023)",
+          "url": "https://www.scielo.br/j/hoehnea/a/zd8vJ3XrN3zsmXVmSfrrt5v/?lang=en"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Hoehnea, nota científica 'Hidden in the town square': coleta de 04/02/2022 na praça Dom Wunibaldo (~1,7 ha); exsicata de Jangada (MT) era de MG"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/326518784/large.jpeg",
+          "alt": "Vista de baixo da copa de uma árvore com folhas verdes largas, com vários tufos arredondados de cravo-do-mato presos aos galhos. As bolinhas são acinzentadas e amarronzadas, contra o céu claro.\n\nFoto: Rafael Silva (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/186796842"
+        },
+        "bluesky": {
+          "principal": "🌸 Cravo-do-mato\n🔬 Tillandsia recurvata\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n\n💡 Só em 2022 foi registrada pela primeira vez em Mato Grosso, escondida numa praça no centro de Chapada dos Guimarães.",
+          "resposta": "📚 Fonte: Hoehnea (Martins & Koch, 2023)\nhttps://www.scielo.br/j/hoehnea/a/zd8vJ3XrN3zsmXVmSfrrt5v/?lang=en\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/84002\n📷 Rafael Silva (CC BY-SA)"
+        },
+        "x": "🌸 Cravo-do-mato (Tillandsia recurvata)\n\n💡 Só em 2022 foi registrada pela primeira vez em Mato Grosso, escondida numa praça no centro de Chapada dos Guimarães.",
+        "threads": "🌸 Cravo-do-mato\n🔬 Tillandsia recurvata\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n\n💡 A planta crescia nas árvores da praça Dom Wunibaldo, o lugar mais movimentado da cidade, cercado de lojas, bares e bancos. Um registro antigo atribuído ao estado era, na verdade, de Minas Gerais.",
+        "mastodon": "🌸 Cravo-do-mato\n🔬 Tillandsia recurvata\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n\n💡 A planta crescia nas árvores da praça Dom Wunibaldo, o lugar mais movimentado da cidade, cercado de lojas, bares e bancos. Um registro antigo atribuído ao estado era, na verdade, de Minas Gerais.\n\n#BiodiversidadeBrasileira #Plantas #Caatinga",
+        "instagram": "🌸 Cravo-do-mato\n🔬 Tillandsia recurvata\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n\n💡 A planta crescia nas árvores da praça Dom Wunibaldo, o lugar mais movimentado da cidade, cercado de lojas, bares e bancos. Um registro antigo atribuído ao estado era, na verdade, de Minas Gerais.\n\n📚 Fontes:\nHoehnea (Martins & Koch, 2023): https://www.scielo.br/j/hoehnea/a/zd8vJ3XrN3zsmXVmSfrrt5v/?lang=en\n📷 Rafael Silva (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Caatinga"
+      }
+    },
+    {
+      "id": "cravo-do-mato-13",
+      "categoria": "habitat",
+      "curto": "Vai dos Estados Unidos à Argentina e, no Brasil, aparece na Caatinga, no Cerrado, na Mata Atlântica e no Pampa.",
+      "longo": "É uma das bromélias de distribuição mais ampla nas Américas. No Brasil há registros em quase 20 estados, do Ceará ao Rio Grande do Sul, também no Pará e, mais recentemente, no Maranhão e em Mato Grosso.",
+      "fontes": [
+        {
+          "titulo": "Hoehnea (Martins & Koch, 2023)",
+          "url": "https://www.scielo.br/j/hoehnea/a/zd8vJ3XrN3zsmXVmSfrrt5v/?lang=en"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Hoehnea: amplamente distribuída na América tropical, dos EUA à Argentina; no Brasil em Caatinga, Cerrado, Mata Atlântica e Pampa, com 19 UFs listadas, MA (Guarçoni et al. 2018) e o novo registro em MT. 'Uma das de distribuição mais ampla' é paráfrase de 'widespread': conferir"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/577324685/large.jpg",
+          "alt": "Um tufo pequeno de cravo-do-mato preso à casca escura e rachada de um tronco. As folhas são finas, curvas e verde-acinzentadas, cobertas por uma penugem clara.\n\nFoto: Rafael Rosa (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/319383734"
+        },
+        "bluesky": {
+          "principal": "🌸 Cravo-do-mato\n🔬 Tillandsia recurvata\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n\n💡 Vai dos Estados Unidos à Argentina e, no Brasil, aparece na Caatinga, no Cerrado, na Mata Atlântica e no Pampa.",
+          "resposta": "📚 Fonte: Hoehnea (Martins & Koch, 2023)\nhttps://www.scielo.br/j/hoehnea/a/zd8vJ3XrN3zsmXVmSfrrt5v/?lang=en\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/84002\n📷 Rafael Rosa (CC BY-SA)"
+        },
+        "x": "🌸 Cravo-do-mato (Tillandsia recurvata)\n\n💡 Vai dos Estados Unidos à Argentina e, no Brasil, aparece na Caatinga, no Cerrado, na Mata Atlântica e no Pampa.",
+        "threads": "🌸 Cravo-do-mato\n🔬 Tillandsia recurvata\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n\n💡 É uma das bromélias de distribuição mais ampla nas Américas. No Brasil há registros em quase 20 estados, do Ceará ao Rio Grande do Sul, também no Pará e, mais recentemente, no Maranhão e em Mato Grosso.",
+        "mastodon": "🌸 Cravo-do-mato\n🔬 Tillandsia recurvata\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n\n💡 É uma das bromélias de distribuição mais ampla nas Américas. No Brasil há registros em quase 20 estados, do Ceará ao Rio Grande do Sul, também no Pará e, mais recentemente, no Maranhão e em Mato Grosso.\n\n#BiodiversidadeBrasileira #Plantas #Caatinga",
+        "instagram": "🌸 Cravo-do-mato\n🔬 Tillandsia recurvata\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n\n💡 É uma das bromélias de distribuição mais ampla nas Américas. No Brasil há registros em quase 20 estados, do Ceará ao Rio Grande do Sul, também no Pará e, mais recentemente, no Maranhão e em Mato Grosso.\n\n📚 Fontes:\nHoehnea (Martins & Koch, 2023): https://www.scielo.br/j/hoehnea/a/zd8vJ3XrN3zsmXVmSfrrt5v/?lang=en\n📷 Rafael Rosa (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Caatinga"
+      }
+    },
+    {
+      "id": "cravo-do-mato-14",
+      "categoria": "habitat",
+      "curto": "Gosta de cidade: na praça de Chapada dos Guimarães crescia em paineiras, sibipirunas, murtas e figueiras.",
+      "longo": "Como não depende do solo, o cravo-do-mato se instala em árvores de praças e ruas. Na praça mato-grossense dividia os galhos com outras duas tillandsias, T. loliacea e T. tenuifolia.",
+      "fontes": [
+        {
+          "titulo": "Hoehnea (Martins & Koch, 2023)",
+          "url": "https://www.scielo.br/j/hoehnea/a/zd8vJ3XrN3zsmXVmSfrrt5v/?lang=en"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Hoehnea: forófitos Ceiba speciosa (paineiras), Cenostigma pluviosum (sibipirunas), Murraya paniculata (murtas) e Ficus sp. (figueiras); junto com T. loliacea e T. tenuifolia"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/374787556/large.jpeg",
+          "alt": "Um cravo-do-mato preso a um tronco coberto de musgo e liquens, com folhas finas, compridas e retorcidas, de cor verde-acinzentada. Ao fundo, desfocados, aparecem uma rua, um carro escuro e árvores.\n\nFoto: Ana Cristina Almeida (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/212111934"
+        },
+        "bluesky": {
+          "principal": "🌸 Cravo-do-mato\n🔬 Tillandsia recurvata\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n\n💡 Gosta de cidade: na praça de Chapada dos Guimarães crescia em paineiras, sibipirunas, murtas e figueiras.",
+          "resposta": "📚 Fonte: Hoehnea (Martins & Koch, 2023)\nhttps://www.scielo.br/j/hoehnea/a/zd8vJ3XrN3zsmXVmSfrrt5v/?lang=en\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/84002\n📷 Ana Cristina Almeida (CC BY-SA)"
+        },
+        "x": "🌸 Cravo-do-mato (Tillandsia recurvata)\n\n💡 Gosta de cidade: na praça de Chapada dos Guimarães crescia em paineiras, sibipirunas, murtas e figueiras.",
+        "threads": "🌸 Cravo-do-mato\n🔬 Tillandsia recurvata\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n\n💡 Como não depende do solo, o cravo-do-mato se instala em árvores de praças e ruas. Na praça mato-grossense dividia os galhos com outras duas tillandsias, T. loliacea e T. tenuifolia.",
+        "mastodon": "🌸 Cravo-do-mato\n🔬 Tillandsia recurvata\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n\n💡 Como não depende do solo, o cravo-do-mato se instala em árvores de praças e ruas. Na praça mato-grossense dividia os galhos com outras duas tillandsias, T. loliacea e T. tenuifolia.\n\n#BiodiversidadeBrasileira #Plantas #Caatinga",
+        "instagram": "🌸 Cravo-do-mato\n🔬 Tillandsia recurvata\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n\n💡 Como não depende do solo, o cravo-do-mato se instala em árvores de praças e ruas. Na praça mato-grossense dividia os galhos com outras duas tillandsias, T. loliacea e T. tenuifolia.\n\n📚 Fontes:\nHoehnea (Martins & Koch, 2023): https://www.scielo.br/j/hoehnea/a/zd8vJ3XrN3zsmXVmSfrrt5v/?lang=en\n📷 Ana Cristina Almeida (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Caatinga"
+      }
+    },
+    {
+      "id": "cravo-do-mato-15",
+      "categoria": "recorde",
+      "curto": "Pode dominar a paisagem: numa mata seca do México, 72% das epífitas eram cravos-do-mato.",
+      "longo": "Num morro de floresta tropical seca em Morelos, no México, a espécie respondia por 72% das plantas epífitas da área estudada, muito à frente das outras tillandsias.",
+      "fontes": [
+        {
+          "titulo": "PLOS ONE (Victoriano-Romero et al., 2017)",
+          "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0171614"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "artigo lido: T. recurvata = 72% das epífitas do Cerro de la Cal, Tepoztlán, Morelos. 'Muito à frente das outras' é inferência do número: conferir"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/326518784/large.jpeg",
+          "alt": "Vista de baixo da copa de uma árvore com folhas verdes largas, com vários tufos arredondados de cravo-do-mato presos aos galhos. As bolinhas são acinzentadas e amarronzadas, contra o céu claro.\n\nFoto: Rafael Silva (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/186796842"
+        },
+        "bluesky": {
+          "principal": "🌸 Cravo-do-mato\n🔬 Tillandsia recurvata\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n\n💡 Pode dominar a paisagem: numa mata seca do México, 72% das epífitas eram cravos-do-mato.",
+          "resposta": "📚 Fonte: PLOS ONE (Victoriano-Romero et al., 2017)\nhttps://journals.plos.org/plosone/article?id=10.1371/journal.pone.0171614\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/84002\n📷 Rafael Silva (CC BY-SA)"
+        },
+        "x": "🌸 Cravo-do-mato (Tillandsia recurvata)\n\n💡 Pode dominar a paisagem: numa mata seca do México, 72% das epífitas eram cravos-do-mato.",
+        "threads": "🌸 Cravo-do-mato\n🔬 Tillandsia recurvata\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n\n💡 Num morro de floresta tropical seca em Morelos, no México, a espécie respondia por 72% das plantas epífitas da área estudada, muito à frente das outras tillandsias.",
+        "mastodon": "🌸 Cravo-do-mato\n🔬 Tillandsia recurvata\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n\n💡 Num morro de floresta tropical seca em Morelos, no México, a espécie respondia por 72% das plantas epífitas da área estudada, muito à frente das outras tillandsias.\n\n#BiodiversidadeBrasileira #Plantas #Caatinga",
+        "instagram": "🌸 Cravo-do-mato\n🔬 Tillandsia recurvata\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n\n💡 Num morro de floresta tropical seca em Morelos, no México, a espécie respondia por 72% das plantas epífitas da área estudada, muito à frente das outras tillandsias.\n\n📚 Fontes:\nPLOS ONE (Victoriano-Romero et al., 2017): https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0171614\n📷 Rafael Silva (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Caatinga"
+      }
+    },
+    {
+      "id": "cravo-do-mato-16",
+      "categoria": "aparencia",
+      "curto": "É quase sem raiz: as poucas raízes que tem são rígidas e servem só para se prender.",
+      "longo": "Água e nutrientes entram pelas folhas, não pelas raízes. Por isso os cientistas a descrevem como uma epífita quase sem raízes, que usa o que tem só como âncora.",
+      "fontes": [
+        {
+          "titulo": "Oecologia (Lange & Medina, 1979)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28309618/"
+        },
+        {
+          "titulo": "Hoehnea (Martins & Koch, 2023)",
+          "url": "https://www.scielo.br/j/hoehnea/a/zd8vJ3XrN3zsmXVmSfrrt5v/?lang=en"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "PubMed (Lange & Medina): 'nearly rootless epiphyte'; Hoehnea: raízes rígidas; PLOS ONE: apêndices das sementes ancoram as plântulas. 'Servem só para se prender' é síntese: conferir"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/577324685/large.jpg",
+          "alt": "Um tufo pequeno de cravo-do-mato preso à casca escura e rachada de um tronco. As folhas são finas, curvas e verde-acinzentadas, cobertas por uma penugem clara.\n\nFoto: Rafael Rosa (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/319383734"
+        },
+        "bluesky": {
+          "principal": "🌸 Cravo-do-mato\n🔬 Tillandsia recurvata\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n\n💡 É quase sem raiz: as poucas raízes que tem são rígidas e servem só para se prender.",
+          "resposta": "📚 Fonte: Oecologia (Lange & Medina, 1979)\nhttps://pubmed.ncbi.nlm.nih.gov/28309618/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/84002\n📷 Rafael Rosa (CC BY-SA)"
+        },
+        "x": "🌸 Cravo-do-mato (Tillandsia recurvata)\n\n💡 É quase sem raiz: as poucas raízes que tem são rígidas e servem só para se prender.",
+        "threads": "🌸 Cravo-do-mato\n🔬 Tillandsia recurvata\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n\n💡 Água e nutrientes entram pelas folhas, não pelas raízes. Por isso os cientistas a descrevem como uma epífita quase sem raízes, que usa o que tem só como âncora.",
+        "mastodon": "🌸 Cravo-do-mato\n🔬 Tillandsia recurvata\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n\n💡 Água e nutrientes entram pelas folhas, não pelas raízes. Por isso os cientistas a descrevem como uma epífita quase sem raízes, que usa o que tem só como âncora.\n\n#BiodiversidadeBrasileira #Plantas #Caatinga",
+        "instagram": "🌸 Cravo-do-mato\n🔬 Tillandsia recurvata\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n\n💡 Água e nutrientes entram pelas folhas, não pelas raízes. Por isso os cientistas a descrevem como uma epífita quase sem raízes, que usa o que tem só como âncora.\n\n📚 Fontes:\nOecologia (Lange & Medina, 1979): https://pubmed.ncbi.nlm.nih.gov/28309618/\nHoehnea (Martins & Koch, 2023): https://www.scielo.br/j/hoehnea/a/zd8vJ3XrN3zsmXVmSfrrt5v/?lang=en\n📷 Rafael Rosa (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Caatinga"
+      }
+    },
+    {
+      "id": "cravo-do-mato-17",
+      "categoria": "conservacao",
+      "curto": "Não está ameaçado e é tão resistente que serve de termômetro da poluição nas cidades.",
+      "longo": "O cravo-do-mato não aparece na lista nacional de plantas ameaçadas. Por viver bem em ambientes urbanos e acumular o que está no ar, é usado como monitor barato da qualidade do ar, em vez de aparelhos caros.",
+      "fontes": [
+        {
+          "titulo": "Portaria GM/MMA 1.783/2026",
+          "url": "https://dados.mma.gov.br/dataset/41a79b71-445f-4a6a-8c70-d46af991292a/resource/c724ad59-cf6d-4cf8-a513-997e927260e2/download/portaria_gm_mma_1783_2026_dou.pdf"
+        },
+        {
+          "titulo": "Scientia Plena (Santos et al., 2013)",
+          "url": "https://scientiaplena.emnuvens.com.br/sp/article/download/1570/846/5459"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "busca no texto extraído da Portaria 1.783/2026: T. recurvata ausente; Scientia Plena, conclusão: método de baixo custo comparado a monitores mecânicos. 'Termômetro' é metáfora"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/374787556/large.jpeg",
+          "alt": "Um cravo-do-mato preso a um tronco coberto de musgo e liquens, com folhas finas, compridas e retorcidas, de cor verde-acinzentada. Ao fundo, desfocados, aparecem uma rua, um carro escuro e árvores.\n\nFoto: Ana Cristina Almeida (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/212111934"
+        },
+        "bluesky": {
+          "principal": "🌸 Cravo-do-mato\n🔬 Tillandsia recurvata\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n\n💡 Não está ameaçado e é tão resistente que serve de termômetro da poluição nas cidades.",
+          "resposta": "📚 Fonte: Portaria GM/MMA 1.783/2026\nhttps://dados.mma.gov.br/dataset/41a79b71-445f-4a6a-8c70-d46af991292a/resource/c724ad59-cf6d-4cf8-a513-997e927260e2/download/portaria_gm_mma_1783_2026_dou.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/84002\n📷 Ana Cristina Almeida (CC BY-SA)"
+        },
+        "x": "🌸 Cravo-do-mato (Tillandsia recurvata)\n\n💡 Não está ameaçado e é tão resistente que serve de termômetro da poluição nas cidades.",
+        "threads": "🌸 Cravo-do-mato\n🔬 Tillandsia recurvata\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n\n💡 O cravo-do-mato não aparece na lista nacional de plantas ameaçadas. Por viver bem em ambientes urbanos e acumular o que está no ar, é usado como monitor barato da qualidade do ar, em vez de aparelhos caros.",
+        "mastodon": "🌸 Cravo-do-mato\n🔬 Tillandsia recurvata\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n\n💡 O cravo-do-mato não aparece na lista nacional de plantas ameaçadas. Por viver bem em ambientes urbanos e acumular o que está no ar, é usado como monitor barato da qualidade do ar, em vez de aparelhos caros.\n\n#BiodiversidadeBrasileira #Plantas #Caatinga",
+        "instagram": "🌸 Cravo-do-mato\n🔬 Tillandsia recurvata\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n\n💡 O cravo-do-mato não aparece na lista nacional de plantas ameaçadas. Por viver bem em ambientes urbanos e acumular o que está no ar, é usado como monitor barato da qualidade do ar, em vez de aparelhos caros.\n\n📚 Fontes:\nPortaria GM/MMA 1.783/2026: https://dados.mma.gov.br/dataset/41a79b71-445f-4a6a-8c70-d46af991292a/resource/c724ad59-cf6d-4cf8-a513-997e927260e2/download/portaria_gm_mma_1783_2026_dou.pdf\nScientia Plena (Santos et al., 2013): https://scientiaplena.emnuvens.com.br/sp/article/download/1570/846/5459\n📷 Ana Cristina Almeida (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Caatinga"
+      }
+    },
+    {
+      "id": "cravo-do-mato-18",
+      "categoria": "como-ajudar",
+      "curto": "Viu bolinhas cinzentas num galho ou num fio? Fotografe e registre no iNaturalist para ajudar a mapear a espécie.",
+      "longo": "Até 2022 não havia registro confirmado do cravo-do-mato em Mato Grosso, e ele estava numa praça movimentada. Registros de qualquer pessoa ajudam a preencher lacunas como essa nos mapas.",
+      "fontes": [
+        {
+          "titulo": "iNaturalist",
+          "url": "https://www.inaturalist.org/taxa/84002"
+        },
+        {
+          "titulo": "Hoehnea (Martins & Koch, 2023)",
+          "url": "https://www.scielo.br/j/hoehnea/a/zd8vJ3XrN3zsmXVmSfrrt5v/?lang=en"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "táxon 84002 no iNaturalist (o script de fotos confirmou o id); Hoehnea: primeiro registro em MT só em 2022, numa praça"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/326518784/large.jpeg",
+          "alt": "Vista de baixo da copa de uma árvore com folhas verdes largas, com vários tufos arredondados de cravo-do-mato presos aos galhos. As bolinhas são acinzentadas e amarronzadas, contra o céu claro.\n\nFoto: Rafael Silva (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/186796842"
+        },
+        "bluesky": {
+          "principal": "🌸 Cravo-do-mato\n🔬 Tillandsia recurvata\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n\n💡 Viu bolinhas cinzentas num galho ou num fio? Fotografe e registre no iNaturalist para ajudar a mapear a espécie.",
+          "resposta": "📚 Fonte: iNaturalist\nhttps://www.inaturalist.org/taxa/84002\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/84002\n📷 Rafael Silva (CC BY-SA)"
+        },
+        "x": "🌸 Cravo-do-mato (Tillandsia recurvata)\n\n💡 Viu bolinhas cinzentas num galho ou num fio? Fotografe e registre no iNaturalist para ajudar a mapear a espécie.",
+        "threads": "🌸 Cravo-do-mato\n🔬 Tillandsia recurvata\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n\n💡 Até 2022 não havia registro confirmado do cravo-do-mato em Mato Grosso, e ele estava numa praça movimentada. Registros de qualquer pessoa ajudam a preencher lacunas como essa nos mapas.",
+        "mastodon": "🌸 Cravo-do-mato\n🔬 Tillandsia recurvata\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n\n💡 Até 2022 não havia registro confirmado do cravo-do-mato em Mato Grosso, e ele estava numa praça movimentada. Registros de qualquer pessoa ajudam a preencher lacunas como essa nos mapas.\n\n#BiodiversidadeBrasileira #Plantas #Caatinga",
+        "instagram": "🌸 Cravo-do-mato\n🔬 Tillandsia recurvata\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n\n💡 Até 2022 não havia registro confirmado do cravo-do-mato em Mato Grosso, e ele estava numa praça movimentada. Registros de qualquer pessoa ajudam a preencher lacunas como essa nos mapas.\n\n📚 Fontes:\niNaturalist: https://www.inaturalist.org/taxa/84002\nHoehnea (Martins & Koch, 2023): https://www.scielo.br/j/hoehnea/a/zd8vJ3XrN3zsmXVmSfrrt5v/?lang=en\n📷 Rafael Silva (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Caatinga"
+      }
+    }
+  ],
+  "atualizado_em": "2026-12-10",
+  "inaturalist_taxon_id": 84002,
+  "ids": {
+    "jbrj": "6399",
+    "inaturalist": 84002,
+    "wikidata": "Q2709996"
+  }
+}

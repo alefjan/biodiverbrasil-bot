@@ -1,0 +1,766 @@
+{
+  "id": "quati",
+  "nome": "quati",
+  "artigo": "o",
+  "cientifico": "Nasua nasua",
+  "grupo": "mamifero",
+  "emoji": "🦝",
+  "tipo": "conhecida",
+  "outros_nomes": [
+    "quati-de-cauda-anelada",
+    "quati-de-bando",
+    "quati sul-americano"
+  ],
+  "biomas": [
+    "Amazônia",
+    "Caatinga",
+    "Cerrado",
+    "Mata Atlântica",
+    "Pampa",
+    "Pantanal"
+  ],
+  "endemica_brasil": false,
+  "status_brasil": {
+    "sigla": "LC",
+    "fonte": {
+      "titulo": "ICMBio – Livro Vermelho (via SiBBr)",
+      "url": "https://specieslist.sibbr.gov.br/speciesListItem/list/drt1572557301581"
+    },
+    "nota": "Pouco Preocupante (LC) na avaliação nacional do ICMBio de 2012, registrada no Livro Vermelho da Fauna Brasileira Ameaçada de Extinção (2018), conferida no cache local da lista do SiBBr (fontes/sibbr-cache/drt1572557301581.json) em 09/12/2026; o site do SiBBr devolveu 403 hoje. A Lista de Mamíferos do Brasil (SBMz v2025-1) também traz LC no MMA 2023. Não consta da Portaria MMA 1.704/2026 (busca no texto do PDF em 09/12/2026). Ameaçado em listas estaduais (pista da base: CE CR, RS VU; não conferido na fonte). Biomas pela Lista de Mamíferos do Brasil (SBMz, v2025-1, https://doi.org/10.5281/zenodo.18378485), via fontes/base/atributos.jsonl."
+  },
+  "nomes_indigenas": [
+    {
+      "nome": "akwa'tim",
+      "lingua": "tupi",
+      "significado": "nariz pontudo",
+      "fontes": [
+        {
+          "titulo": "((o))eco",
+          "url": "https://www.oeco.org.br/wp-content/uploads/wp-post-to-pdf-enhanced-cache/1/27582-o-narigudo-quati-de-cauda-anelada.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "((o))eco: quati deriva do tupi akwa'tim, 'nariz pontudo'; grafia copiada da fonte (imprensa, convém confirmar num dicionário de tupi)"
+      }
+    }
+  ],
+  "fotos": [
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/246452345/large.jpeg",
+      "autor": "Rodrigo Paiva Lázaro",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/143679941",
+      "largura": 1200,
+      "altura": 801,
+      "descricao": "Close de um quati de pelagem marrom-dourada, com o focinho comprido e escuro apontado para a esquerda. Ao redor dos olhos há manchas claras, e as orelhas pequenas e arredondadas têm a borda clara; o chão é de terra com folhas secas."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/58347084/large.jpeg",
+      "autor": "Rafael Bernhard",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/36866385",
+      "largura": 2048,
+      "altura": 1362,
+      "descricao": "Um quati fareja o gramado com o focinho encostado no chão. A pelagem é avermelhada na frente e mais escura atrás, e a cauda listrada de anéis claros e escuros está erguida e curvada."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/757114060/large.jpg",
+      "autor": "Donald Davesne",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/411554504",
+      "largura": 2048,
+      "altura": 1536,
+      "descricao": "Um quati caminha sobre folhas secas no chão da mata, com o focinho comprido e escuro perto do solo. A pelagem é marrom-oliva, as patas são escuras e a cauda peluda está levantada; ao fundo há plantas verdes."
+    }
+  ],
+  "fatos": [
+    {
+      "id": "quati-01",
+      "categoria": "aparencia",
+      "curto": "Consegue girar as articulações dos tornozelos para trás e descer das árvores de cabeça para baixo.",
+      "longo": "Essa flexibilidade nas patas traseiras, junto com garras fortes, faz do quati um ótimo escalador. Ele vive mais no chão, mas dorme, acasala e dá à luz no alto das árvores.",
+      "fontes": [
+        {
+          "titulo": "Animal Diversity Web",
+          "url": "https://animaldiversity.org/accounts/Nasua_nasua/"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "ADW (Univ. Michigan): reverte as articulações do tornozelo para descer de cabeça; garras fortes; terrestre, mas dorme, acasala e pare em árvores | validador 09/12: conferido na fonte"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/246452345/large.jpeg",
+          "alt": "Close de um quati de pelagem marrom-dourada, com o focinho comprido e escuro apontado para a esquerda. Ao redor dos olhos há manchas claras, e as orelhas pequenas e arredondadas têm a borda clara; o chão é de terra com folhas secas.\n\nFoto: Rodrigo Paiva Lázaro (CC BY), via iNaturalist: https://www.inaturalist.org/observations/143679941"
+        },
+        "bluesky": {
+          "principal": "🦝 Quati\n🔬 Nasua nasua\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Consegue girar as articulações dos tornozelos para trás e descer das árvores de cabeça para baixo.",
+          "resposta": "📚 Fonte: Animal Diversity Web\nhttps://animaldiversity.org/accounts/Nasua_nasua/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/41670\n📷 Rodrigo Paiva Lázaro (CC BY)"
+        },
+        "x": "🦝 Quati (Nasua nasua)\n\n💡 Consegue girar as articulações dos tornozelos para trás e descer das árvores de cabeça para baixo.",
+        "threads": "🦝 Quati\n🔬 Nasua nasua\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Essa flexibilidade nas patas traseiras, junto com garras fortes, faz do quati um ótimo escalador. Ele vive mais no chão, mas dorme, acasala e dá à luz no alto das árvores.",
+        "mastodon": "🦝 Quati\n🔬 Nasua nasua\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Essa flexibilidade nas patas traseiras, junto com garras fortes, faz do quati um ótimo escalador. Ele vive mais no chão, mas dorme, acasala e dá à luz no alto das árvores.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🦝 Quati\n🔬 Nasua nasua\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Essa flexibilidade nas patas traseiras, junto com garras fortes, faz do quati um ótimo escalador. Ele vive mais no chão, mas dorme, acasala e dá à luz no alto das árvores.\n\n📚 Fontes:\nAnimal Diversity Web: https://animaldiversity.org/accounts/Nasua_nasua/\n📷 Rodrigo Paiva Lázaro (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "quati-02",
+      "categoria": "conservacao",
+      "curto": "Um quati selvagem do Parque Nacional do Iguaçu teve sinais de diabetes tipo 2, ligados à comida dada por gente.",
+      "longo": "Num exame de 17 quatis de vida livre, um macho de 9,6 kg tinha glicose alta no sangue e na urina. Os autores ligam o quadro ao contato com turistas, que oferecem alimentos industrializados.",
+      "fontes": [
+        {
+          "titulo": "Rev. Multidisc. Educ. e Meio Ambiente (2024)",
+          "url": "https://ime.events/conbiv2024/pdf/32947"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Braz et al. 2024 (UFFS com ICMBio, SISBIO 72893): 17 quatis capturados, macho de 9,6 kg com hiperglicemia e glicosúria, diabetes tipo II atribuída à interação antrópica | validador 09/12: conferido na fonte"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/58347084/large.jpeg",
+          "alt": "Um quati fareja o gramado com o focinho encostado no chão. A pelagem é avermelhada na frente e mais escura atrás, e a cauda listrada de anéis claros e escuros está erguida e curvada.\n\nFoto: Rafael Bernhard (CC BY), via iNaturalist: https://www.inaturalist.org/observations/36866385"
+        },
+        "bluesky": {
+          "principal": "🦝 Quati\n🔬 Nasua nasua\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Um quati selvagem do Parque Nacional do Iguaçu teve sinais de diabetes tipo 2, ligados à comida dada por gente.",
+          "resposta": "📚 Fonte: Rev. Multidisc. Educ. e Meio Ambiente (2024)\nhttps://ime.events/conbiv2024/pdf/32947\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/41670\n📷 Rafael Bernhard (CC BY)"
+        },
+        "x": "🦝 Quati (Nasua nasua)\n\n💡 Um quati selvagem do Parque Nacional do Iguaçu teve sinais de diabetes tipo 2, ligados à comida dada por gente.",
+        "threads": "🦝 Quati\n🔬 Nasua nasua\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Num exame de 17 quatis de vida livre, um macho de 9,6 kg tinha glicose alta no sangue e na urina. Os autores ligam o quadro ao contato com turistas, que oferecem alimentos industrializados.",
+        "mastodon": "🦝 Quati\n🔬 Nasua nasua\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Num exame de 17 quatis de vida livre, um macho de 9,6 kg tinha glicose alta no sangue e na urina. Os autores ligam o quadro ao contato com turistas, que oferecem alimentos industrializados.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🦝 Quati\n🔬 Nasua nasua\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Num exame de 17 quatis de vida livre, um macho de 9,6 kg tinha glicose alta no sangue e na urina. Os autores ligam o quadro ao contato com turistas, que oferecem alimentos industrializados.\n\n📚 Fontes:\nRev. Multidisc. Educ. e Meio Ambiente (2024): https://ime.events/conbiv2024/pdf/32947\n📷 Rafael Bernhard (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "quati-03",
+      "categoria": "curiosidade",
+      "curto": "O nome vem do tupi akwa'tim, “nariz pontudo”, e o científico, Nasua, também vem da palavra latina para nariz.",
+      "longo": "Os dois nomes apontam para o mesmo traço: o focinho comprido, estreito e móvel. O gênero Nasua tem três espécies nas Américas, e só esta vive na América do Sul.",
+      "fontes": [
+        {
+          "titulo": "((o))eco",
+          "url": "https://www.oeco.org.br/wp-content/uploads/wp-post-to-pdf-enhanced-cache/1/27582-o-narigudo-quati-de-cauda-anelada.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "((o))eco: tupi akwa'tim = nariz pontudo; latim nasus; três espécies (N. narica, N. nelsoni, N. nasua) | validador 09/12: conferido na fonte"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/757114060/large.jpg",
+          "alt": "Um quati caminha sobre folhas secas no chão da mata, com o focinho comprido e escuro perto do solo. A pelagem é marrom-oliva, as patas são escuras e a cauda peluda está levantada; ao fundo há plantas verdes.\n\nFoto: Donald Davesne (CC BY), via iNaturalist: https://www.inaturalist.org/observations/411554504"
+        },
+        "bluesky": {
+          "principal": "🦝 Quati\n🔬 Nasua nasua\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O nome vem do tupi akwa'tim, “nariz pontudo”, e o científico, Nasua, também vem da palavra latina para nariz.",
+          "resposta": "📚 Fonte: ((o))eco\nhttps://www.oeco.org.br/wp-content/uploads/wp-post-to-pdf-enhanced-cache/1/27582-o-narigudo-quati-de-cauda-anelada.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/41670\n📷 Donald Davesne (CC BY)"
+        },
+        "x": "🦝 Quati (Nasua nasua)\n\n💡 O nome vem do tupi akwa'tim, “nariz pontudo”, e o científico, Nasua, também vem da palavra latina para nariz.",
+        "threads": "🦝 Quati\n🔬 Nasua nasua\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Os dois nomes apontam para o mesmo traço: o focinho comprido, estreito e móvel. O gênero Nasua tem três espécies nas Américas, e só esta vive na América do Sul.",
+        "mastodon": "🦝 Quati\n🔬 Nasua nasua\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Os dois nomes apontam para o mesmo traço: o focinho comprido, estreito e móvel. O gênero Nasua tem três espécies nas Américas, e só esta vive na América do Sul.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🦝 Quati\n🔬 Nasua nasua\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Os dois nomes apontam para o mesmo traço: o focinho comprido, estreito e móvel. O gênero Nasua tem três espécies nas Américas, e só esta vive na América do Sul.\n\n📚 Fontes:\n((o))eco: https://www.oeco.org.br/wp-content/uploads/wp-post-to-pdf-enhanced-cache/1/27582-o-narigudo-quati-de-cauda-anelada.pdf\n📷 Donald Davesne (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "quati-04",
+      "categoria": "comportamento",
+      "curto": "Fêmeas e filhotes andam em bandos de até 30, enquanto os machos adultos vivem quase sempre sozinhos.",
+      "longo": "Na época de acasalamento, em geral um macho é aceito no bando. Depois, ele volta à vida solitária. As fêmeas jovens saem do grupo de origem, e os machos tendem a ficar na região onde nasceram.",
+      "fontes": [
+        {
+          "titulo": "Animal Diversity Web",
+          "url": "https://animaldiversity.org/accounts/Nasua_nasua/"
+        },
+        {
+          "titulo": "((o))eco",
+          "url": "https://www.oeco.org.br/wp-content/uploads/wp-post-to-pdf-enhanced-cache/1/27582-o-narigudo-quati-de-cauda-anelada.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "ADW: bandos de fêmeas e jovens de até 30, um macho aceito no início da estação reprodutiva, depois solitário; fêmeas dispersam, machos filopátricos; ((o))eco: macho com mais de 2 anos pode ser solitário | validador 09/12: conferido na fonte"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/246452345/large.jpeg",
+          "alt": "Close de um quati de pelagem marrom-dourada, com o focinho comprido e escuro apontado para a esquerda. Ao redor dos olhos há manchas claras, e as orelhas pequenas e arredondadas têm a borda clara; o chão é de terra com folhas secas.\n\nFoto: Rodrigo Paiva Lázaro (CC BY), via iNaturalist: https://www.inaturalist.org/observations/143679941"
+        },
+        "bluesky": {
+          "principal": "🦝 Quati\n🔬 Nasua nasua\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Fêmeas e filhotes andam em bandos de até 30, enquanto os machos adultos vivem quase sempre sozinhos.",
+          "resposta": "📚 Fonte: Animal Diversity Web\nhttps://animaldiversity.org/accounts/Nasua_nasua/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/41670\n📷 Rodrigo Paiva Lázaro (CC BY)"
+        },
+        "x": "🦝 Quati (Nasua nasua)\n\n💡 Fêmeas e filhotes andam em bandos de até 30, enquanto os machos adultos vivem quase sempre sozinhos.",
+        "threads": "🦝 Quati\n🔬 Nasua nasua\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Na época de acasalamento, em geral um macho é aceito no bando. Depois, ele volta à vida solitária. As fêmeas jovens saem do grupo de origem, e os machos tendem a ficar na região onde nasceram.",
+        "mastodon": "🦝 Quati\n🔬 Nasua nasua\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Na época de acasalamento, em geral um macho é aceito no bando. Depois, ele volta à vida solitária. As fêmeas jovens saem do grupo de origem, e os machos tendem a ficar na região onde nasceram.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🦝 Quati\n🔬 Nasua nasua\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Na época de acasalamento, em geral um macho é aceito no bando. Depois, ele volta à vida solitária. As fêmeas jovens saem do grupo de origem, e os machos tendem a ficar na região onde nasceram.\n\n📚 Fontes:\nAnimal Diversity Web: https://animaldiversity.org/accounts/Nasua_nasua/\n((o))eco: https://www.oeco.org.br/wp-content/uploads/wp-post-to-pdf-enhanced-cache/1/27582-o-narigudo-quati-de-cauda-anelada.pdf\n📷 Rodrigo Paiva Lázaro (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "quati-05",
+      "categoria": "comportamento",
+      "curto": "Conversa com sons suaves, parecidos com lamúrias, e troca por cliques e rosnados quando se sente ameaçado.",
+      "longo": "Ao ouvir o alarme, o bando sobe depressa nas árvores, com a ajuda das garras, e depois salta para o chão e se espalha. Para ficar longe de predadores, os quatis dormem no alto das copas.",
+      "fontes": [
+        {
+          "titulo": "((o))eco",
+          "url": "https://www.oeco.org.br/wp-content/uploads/wp-post-to-pdf-enhanced-cache/1/27582-o-narigudo-quati-de-cauda-anelada.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "((o))eco: sons suaves como lamúrias; cliques e rugidos quando ameaçados; alarme faz escalar e depois pular e dispersar; dormem no alto das árvores"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/58347084/large.jpeg",
+          "alt": "Um quati fareja o gramado com o focinho encostado no chão. A pelagem é avermelhada na frente e mais escura atrás, e a cauda listrada de anéis claros e escuros está erguida e curvada.\n\nFoto: Rafael Bernhard (CC BY), via iNaturalist: https://www.inaturalist.org/observations/36866385"
+        },
+        "bluesky": {
+          "principal": "🦝 Quati\n🔬 Nasua nasua\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Conversa com sons suaves, parecidos com lamúrias, e troca por cliques e rosnados quando se sente ameaçado.",
+          "resposta": "📚 Fonte: ((o))eco\nhttps://www.oeco.org.br/wp-content/uploads/wp-post-to-pdf-enhanced-cache/1/27582-o-narigudo-quati-de-cauda-anelada.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/41670\n📷 Rafael Bernhard (CC BY)"
+        },
+        "x": "🦝 Quati (Nasua nasua)\n\n💡 Conversa com sons suaves, parecidos com lamúrias, e troca por cliques e rosnados quando se sente ameaçado.",
+        "threads": "🦝 Quati\n🔬 Nasua nasua\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Ao ouvir o alarme, o bando sobe depressa nas árvores, com a ajuda das garras, e depois salta para o chão e se espalha. Para ficar longe de predadores, os quatis dormem no alto das copas.",
+        "mastodon": "🦝 Quati\n🔬 Nasua nasua\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Ao ouvir o alarme, o bando sobe depressa nas árvores, com a ajuda das garras, e depois salta para o chão e se espalha. Para ficar longe de predadores, os quatis dormem no alto das copas.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🦝 Quati\n🔬 Nasua nasua\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Ao ouvir o alarme, o bando sobe depressa nas árvores, com a ajuda das garras, e depois salta para o chão e se espalha. Para ficar longe de predadores, os quatis dormem no alto das copas.\n\n📚 Fontes:\n((o))eco: https://www.oeco.org.br/wp-content/uploads/wp-post-to-pdf-enhanced-cache/1/27582-o-narigudo-quati-de-cauda-anelada.pdf\n📷 Rafael Bernhard (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "quati-06",
+      "categoria": "aparencia",
+      "curto": "O focinho é longo, estreito, um pouco virado para cima e muito flexível, perfeito para fuçar o folhiço.",
+      "longo": "Com o focinho e as garras fortes das patas da frente, o quati revira folhas secas e troncos podres atrás de larvas e outros bichos escondidos.",
+      "fontes": [
+        {
+          "titulo": "Animal Diversity Web",
+          "url": "https://animaldiversity.org/accounts/Nasua_nasua/"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "ADW: focinho estreito, alongado, levemente virado e muito flexível, usado para buscar comida no folhiço; garras e membros anteriores para cavar sob troncos podres"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/757114060/large.jpg",
+          "alt": "Um quati caminha sobre folhas secas no chão da mata, com o focinho comprido e escuro perto do solo. A pelagem é marrom-oliva, as patas são escuras e a cauda peluda está levantada; ao fundo há plantas verdes.\n\nFoto: Donald Davesne (CC BY), via iNaturalist: https://www.inaturalist.org/observations/411554504"
+        },
+        "bluesky": {
+          "principal": "🦝 Quati\n🔬 Nasua nasua\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O focinho é longo, estreito, um pouco virado para cima e muito flexível, perfeito para fuçar o folhiço.",
+          "resposta": "📚 Fonte: Animal Diversity Web\nhttps://animaldiversity.org/accounts/Nasua_nasua/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/41670\n📷 Donald Davesne (CC BY)"
+        },
+        "x": "🦝 Quati (Nasua nasua)\n\n💡 O focinho é longo, estreito, um pouco virado para cima e muito flexível, perfeito para fuçar o folhiço.",
+        "threads": "🦝 Quati\n🔬 Nasua nasua\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Com o focinho e as garras fortes das patas da frente, o quati revira folhas secas e troncos podres atrás de larvas e outros bichos escondidos.",
+        "mastodon": "🦝 Quati\n🔬 Nasua nasua\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Com o focinho e as garras fortes das patas da frente, o quati revira folhas secas e troncos podres atrás de larvas e outros bichos escondidos.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🦝 Quati\n🔬 Nasua nasua\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Com o focinho e as garras fortes das patas da frente, o quati revira folhas secas e troncos podres atrás de larvas e outros bichos escondidos.\n\n📚 Fontes:\nAnimal Diversity Web: https://animaldiversity.org/accounts/Nasua_nasua/\n📷 Donald Davesne (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "quati-07",
+      "categoria": "habitat",
+      "curto": "Vive em quase toda a América do Sul: o Chile é o único país do continente onde ele não ocorre.",
+      "longo": "O quati-de-cauda-anelada ocupa áreas de floresta tropical e subtropical, da Colômbia e das Guianas até o Uruguai e o norte da Argentina, sobretudo a leste dos Andes.",
+      "fontes": [
+        {
+          "titulo": "((o))eco",
+          "url": "https://www.oeco.org.br/wp-content/uploads/wp-post-to-pdf-enhanced-cache/1/27582-o-narigudo-quati-de-cauda-anelada.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "((o))eco: distribuição da Colômbia e Guianas ao Uruguai e norte da Argentina, exceto o Chile, único país da América do Sul sem a espécie"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/246452345/large.jpeg",
+          "alt": "Close de um quati de pelagem marrom-dourada, com o focinho comprido e escuro apontado para a esquerda. Ao redor dos olhos há manchas claras, e as orelhas pequenas e arredondadas têm a borda clara; o chão é de terra com folhas secas.\n\nFoto: Rodrigo Paiva Lázaro (CC BY), via iNaturalist: https://www.inaturalist.org/observations/143679941"
+        },
+        "bluesky": {
+          "principal": "🦝 Quati\n🔬 Nasua nasua\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Vive em quase toda a América do Sul: o Chile é o único país do continente onde ele não ocorre.",
+          "resposta": "📚 Fonte: ((o))eco\nhttps://www.oeco.org.br/wp-content/uploads/wp-post-to-pdf-enhanced-cache/1/27582-o-narigudo-quati-de-cauda-anelada.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/41670\n📷 Rodrigo Paiva Lázaro (CC BY)"
+        },
+        "x": "🦝 Quati (Nasua nasua)\n\n💡 Vive em quase toda a América do Sul: o Chile é o único país do continente onde ele não ocorre.",
+        "threads": "🦝 Quati\n🔬 Nasua nasua\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O quati-de-cauda-anelada ocupa áreas de floresta tropical e subtropical, da Colômbia e das Guianas até o Uruguai e o norte da Argentina, sobretudo a leste dos Andes.",
+        "mastodon": "🦝 Quati\n🔬 Nasua nasua\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O quati-de-cauda-anelada ocupa áreas de floresta tropical e subtropical, da Colômbia e das Guianas até o Uruguai e o norte da Argentina, sobretudo a leste dos Andes.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🦝 Quati\n🔬 Nasua nasua\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O quati-de-cauda-anelada ocupa áreas de floresta tropical e subtropical, da Colômbia e das Guianas até o Uruguai e o norte da Argentina, sobretudo a leste dos Andes.\n\n📚 Fontes:\n((o))eco: https://www.oeco.org.br/wp-content/uploads/wp-post-to-pdf-enhanced-cache/1/27582-o-narigudo-quati-de-cauda-anelada.pdf\n📷 Rodrigo Paiva Lázaro (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "quati-08",
+      "categoria": "alimentacao",
+      "curto": "Come de tudo, mas prefere frutas e bichinhos do chão, como escorpiões, centopeias, aranhas e larvas de besouro.",
+      "longo": "O cardápio também inclui cupins, formigas, ovos, lagartos, pequenos roedores e frutos de palmeiras. Quando há carcaça disponível, ele também aproveita.",
+      "fontes": [
+        {
+          "titulo": "Animal Diversity Web",
+          "url": "https://animaldiversity.org/accounts/Nasua_nasua/"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "ADW, Food Habits: onívoro com preferência por frutos e invertebrados; lista escorpiões, centopeias, aranhas, larvas de besouro, cupins, formigas, ovos, lagartos, roedores, palmeiras, carniça"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/58347084/large.jpeg",
+          "alt": "Um quati fareja o gramado com o focinho encostado no chão. A pelagem é avermelhada na frente e mais escura atrás, e a cauda listrada de anéis claros e escuros está erguida e curvada.\n\nFoto: Rafael Bernhard (CC BY), via iNaturalist: https://www.inaturalist.org/observations/36866385"
+        },
+        "bluesky": {
+          "principal": "🦝 Quati\n🔬 Nasua nasua\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Come de tudo, mas prefere frutas e bichinhos do chão, como escorpiões, centopeias, aranhas e larvas de besouro.",
+          "resposta": "📚 Fonte: Animal Diversity Web\nhttps://animaldiversity.org/accounts/Nasua_nasua/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/41670\n📷 Rafael Bernhard (CC BY)"
+        },
+        "x": "🦝 Quati (Nasua nasua)\n\n💡 Come de tudo, mas prefere frutas e bichinhos do chão, como escorpiões, centopeias, aranhas e larvas de besouro.",
+        "threads": "🦝 Quati\n🔬 Nasua nasua\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O cardápio também inclui cupins, formigas, ovos, lagartos, pequenos roedores e frutos de palmeiras. Quando há carcaça disponível, ele também aproveita.",
+        "mastodon": "🦝 Quati\n🔬 Nasua nasua\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O cardápio também inclui cupins, formigas, ovos, lagartos, pequenos roedores e frutos de palmeiras. Quando há carcaça disponível, ele também aproveita.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🦝 Quati\n🔬 Nasua nasua\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O cardápio também inclui cupins, formigas, ovos, lagartos, pequenos roedores e frutos de palmeiras. Quando há carcaça disponível, ele também aproveita.\n\n📚 Fontes:\nAnimal Diversity Web: https://animaldiversity.org/accounts/Nasua_nasua/\n📷 Rafael Bernhard (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "quati-09",
+      "categoria": "recorde",
+      "curto": "Um quati nascido na natureza viveu cerca de 23,7 anos em cativeiro, o recorde de longevidade da espécie.",
+      "longo": "A base de dados AnAge, que reúne registros de envelhecimento de animais, traz esse valor como a longevidade máxima conhecida. Na natureza, a vida costuma ser bem mais curta.",
+      "fontes": [
+        {
+          "titulo": "AnAge",
+          "url": "https://genomics.senescence.info/species/entry.php?species=Nasua_nasua"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "AnAge: longevidade máxima 23,7 anos (cativeiro), um exemplar nascido livre que morreu com ~23,7 anos (Weigl 2005); ADW fala em 7 a 8 anos na natureza"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/757114060/large.jpg",
+          "alt": "Um quati caminha sobre folhas secas no chão da mata, com o focinho comprido e escuro perto do solo. A pelagem é marrom-oliva, as patas são escuras e a cauda peluda está levantada; ao fundo há plantas verdes.\n\nFoto: Donald Davesne (CC BY), via iNaturalist: https://www.inaturalist.org/observations/411554504"
+        },
+        "bluesky": {
+          "principal": "🦝 Quati\n🔬 Nasua nasua\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Um quati nascido na natureza viveu cerca de 23,7 anos em cativeiro, o recorde de longevidade da espécie.",
+          "resposta": "📚 Fonte: AnAge\nhttps://genomics.senescence.info/species/entry.php?species=Nasua_nasua\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/41670\n📷 Donald Davesne (CC BY)"
+        },
+        "x": "🦝 Quati (Nasua nasua)\n\n💡 Um quati nascido na natureza viveu cerca de 23,7 anos em cativeiro, o recorde de longevidade da espécie.",
+        "threads": "🦝 Quati\n🔬 Nasua nasua\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A base de dados AnAge, que reúne registros de envelhecimento de animais, traz esse valor como a longevidade máxima conhecida. Na natureza, a vida costuma ser bem mais curta.",
+        "mastodon": "🦝 Quati\n🔬 Nasua nasua\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A base de dados AnAge, que reúne registros de envelhecimento de animais, traz esse valor como a longevidade máxima conhecida. Na natureza, a vida costuma ser bem mais curta.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🦝 Quati\n🔬 Nasua nasua\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A base de dados AnAge, que reúne registros de envelhecimento de animais, traz esse valor como a longevidade máxima conhecida. Na natureza, a vida costuma ser bem mais curta.\n\n📚 Fontes:\nAnAge: https://genomics.senescence.info/species/entry.php?species=Nasua_nasua\n📷 Donald Davesne (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "quati-10",
+      "categoria": "reproducao",
+      "curto": "Antes de parir, a fêmea se afasta do bando e constrói um ninho no alto de uma árvore.",
+      "longo": "A gestação dura cerca de 74 a 77 dias, e nascem de 3 a 7 filhotes, em média 4. Umas cinco a seis semanas depois, mãe e filhotes voltam a se juntar ao grupo.",
+      "fontes": [
+        {
+          "titulo": "Animal Diversity Web",
+          "url": "https://animaldiversity.org/accounts/Nasua_nasua/"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "ADW, Reproduction: ninhos em árvores para gestação e parto, gestação 74-77 dias, 3 a 7 filhotes (média 4), retorno ao bando 5-6 semanas após o parto"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/246452345/large.jpeg",
+          "alt": "Close de um quati de pelagem marrom-dourada, com o focinho comprido e escuro apontado para a esquerda. Ao redor dos olhos há manchas claras, e as orelhas pequenas e arredondadas têm a borda clara; o chão é de terra com folhas secas.\n\nFoto: Rodrigo Paiva Lázaro (CC BY), via iNaturalist: https://www.inaturalist.org/observations/143679941"
+        },
+        "bluesky": {
+          "principal": "🦝 Quati\n🔬 Nasua nasua\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Antes de parir, a fêmea se afasta do bando e constrói um ninho no alto de uma árvore.",
+          "resposta": "📚 Fonte: Animal Diversity Web\nhttps://animaldiversity.org/accounts/Nasua_nasua/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/41670\n📷 Rodrigo Paiva Lázaro (CC BY)"
+        },
+        "x": "🦝 Quati (Nasua nasua)\n\n💡 Antes de parir, a fêmea se afasta do bando e constrói um ninho no alto de uma árvore.",
+        "threads": "🦝 Quati\n🔬 Nasua nasua\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A gestação dura cerca de 74 a 77 dias, e nascem de 3 a 7 filhotes, em média 4. Umas cinco a seis semanas depois, mãe e filhotes voltam a se juntar ao grupo.",
+        "mastodon": "🦝 Quati\n🔬 Nasua nasua\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A gestação dura cerca de 74 a 77 dias, e nascem de 3 a 7 filhotes, em média 4. Umas cinco a seis semanas depois, mãe e filhotes voltam a se juntar ao grupo.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🦝 Quati\n🔬 Nasua nasua\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A gestação dura cerca de 74 a 77 dias, e nascem de 3 a 7 filhotes, em média 4. Umas cinco a seis semanas depois, mãe e filhotes voltam a se juntar ao grupo.\n\n📚 Fontes:\nAnimal Diversity Web: https://animaldiversity.org/accounts/Nasua_nasua/\n📷 Rodrigo Paiva Lázaro (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "quati-11",
+      "categoria": "aparencia",
+      "curto": "A cauda anelada pode medir de 32 a 69 cm, quase metade do comprimento total, e ajuda no equilíbrio.",
+      "longo": "Os anéis claros alternam com faixas escuras. Além de servir de contrapeso quando o quati anda pelos galhos, a cauda também é usada para fazer sinais.",
+      "fontes": [
+        {
+          "titulo": "Animal Diversity Web",
+          "url": "https://animaldiversity.org/accounts/Nasua_nasua/"
+        },
+        {
+          "titulo": "((o))eco",
+          "url": "https://www.oeco.org.br/wp-content/uploads/wp-post-to-pdf-enhanced-cache/1/27582-o-narigudo-quati-de-cauda-anelada.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "ADW: cauda de 32 a 69 cm com anéis amarelados, usada para equilíbrio; ((o))eco: metade do comprimento total corresponde à cauda, usada para equilibrar e fazer sinais"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/58347084/large.jpeg",
+          "alt": "Um quati fareja o gramado com o focinho encostado no chão. A pelagem é avermelhada na frente e mais escura atrás, e a cauda listrada de anéis claros e escuros está erguida e curvada.\n\nFoto: Rafael Bernhard (CC BY), via iNaturalist: https://www.inaturalist.org/observations/36866385"
+        },
+        "bluesky": {
+          "principal": "🦝 Quati\n🔬 Nasua nasua\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A cauda anelada pode medir de 32 a 69 cm, quase metade do comprimento total, e ajuda no equilíbrio.",
+          "resposta": "📚 Fonte: Animal Diversity Web\nhttps://animaldiversity.org/accounts/Nasua_nasua/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/41670\n📷 Rafael Bernhard (CC BY)"
+        },
+        "x": "🦝 Quati (Nasua nasua)\n\n💡 A cauda anelada pode medir de 32 a 69 cm, quase metade do comprimento total, e ajuda no equilíbrio.",
+        "threads": "🦝 Quati\n🔬 Nasua nasua\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Os anéis claros alternam com faixas escuras. Além de servir de contrapeso quando o quati anda pelos galhos, a cauda também é usada para fazer sinais.",
+        "mastodon": "🦝 Quati\n🔬 Nasua nasua\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Os anéis claros alternam com faixas escuras. Além de servir de contrapeso quando o quati anda pelos galhos, a cauda também é usada para fazer sinais.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🦝 Quati\n🔬 Nasua nasua\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Os anéis claros alternam com faixas escuras. Além de servir de contrapeso quando o quati anda pelos galhos, a cauda também é usada para fazer sinais.\n\n📚 Fontes:\nAnimal Diversity Web: https://animaldiversity.org/accounts/Nasua_nasua/\n((o))eco: https://www.oeco.org.br/wp-content/uploads/wp-post-to-pdf-enhanced-cache/1/27582-o-narigudo-quati-de-cauda-anelada.pdf\n📷 Rafael Bernhard (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "quati-12",
+      "categoria": "papel-ecologico",
+      "curto": "Ao comer frutas e engolir sementes, o quati provavelmente ajuda a espalhar plantas pela mata.",
+      "longo": "Ele também controla populações de invertebrados ao fuçar o chão. E serve de alimento para onças, onças-pardas, jaguatiricas, gatos-mouriscos, grandes aves de rapina e jiboias.",
+      "fontes": [
+        {
+          "titulo": "Animal Diversity Web",
+          "url": "https://animaldiversity.org/accounts/Nasua_nasua/"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "ADW, Ecosystem Roles e Predation: provável dispersor de sementes, controla pragas, predadores (aves de rapina, jiboias, onça-pintada, onça-parda, jaguatirica, gato-mourisco)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/757114060/large.jpg",
+          "alt": "Um quati caminha sobre folhas secas no chão da mata, com o focinho comprido e escuro perto do solo. A pelagem é marrom-oliva, as patas são escuras e a cauda peluda está levantada; ao fundo há plantas verdes.\n\nFoto: Donald Davesne (CC BY), via iNaturalist: https://www.inaturalist.org/observations/411554504"
+        },
+        "bluesky": {
+          "principal": "🦝 Quati\n🔬 Nasua nasua\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Ao comer frutas e engolir sementes, o quati provavelmente ajuda a espalhar plantas pela mata.",
+          "resposta": "📚 Fonte: Animal Diversity Web\nhttps://animaldiversity.org/accounts/Nasua_nasua/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/41670\n📷 Donald Davesne (CC BY)"
+        },
+        "x": "🦝 Quati (Nasua nasua)\n\n💡 Ao comer frutas e engolir sementes, o quati provavelmente ajuda a espalhar plantas pela mata.",
+        "threads": "🦝 Quati\n🔬 Nasua nasua\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Ele também controla populações de invertebrados ao fuçar o chão. E serve de alimento para onças, onças-pardas, jaguatiricas, gatos-mouriscos, grandes aves de rapina e jiboias.",
+        "mastodon": "🦝 Quati\n🔬 Nasua nasua\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Ele também controla populações de invertebrados ao fuçar o chão. E serve de alimento para onças, onças-pardas, jaguatiricas, gatos-mouriscos, grandes aves de rapina e jiboias.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🦝 Quati\n🔬 Nasua nasua\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Ele também controla populações de invertebrados ao fuçar o chão. E serve de alimento para onças, onças-pardas, jaguatiricas, gatos-mouriscos, grandes aves de rapina e jiboias.\n\n📚 Fontes:\nAnimal Diversity Web: https://animaldiversity.org/accounts/Nasua_nasua/\n📷 Donald Davesne (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "quati-13",
+      "categoria": "reproducao",
+      "curto": "Os filhotes abrem os olhos com uns 10 dias e já sobem em árvores com menos de um mês de vida.",
+      "longo": "Eles começam a andar por volta dos 24 dias e a escalar com cerca de 26. O desmame acontece perto dos 4 meses, quando já comem alimento sólido.",
+      "fontes": [
+        {
+          "titulo": "Animal Diversity Web",
+          "url": "https://animaldiversity.org/accounts/Nasua_nasua/"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "ADW: olhos abrem aos 10 dias, andam aos 24, escalam aos 26, desmame por volta dos 4 meses"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/246452345/large.jpeg",
+          "alt": "Close de um quati de pelagem marrom-dourada, com o focinho comprido e escuro apontado para a esquerda. Ao redor dos olhos há manchas claras, e as orelhas pequenas e arredondadas têm a borda clara; o chão é de terra com folhas secas.\n\nFoto: Rodrigo Paiva Lázaro (CC BY), via iNaturalist: https://www.inaturalist.org/observations/143679941"
+        },
+        "bluesky": {
+          "principal": "🦝 Quati\n🔬 Nasua nasua\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Os filhotes abrem os olhos com uns 10 dias e já sobem em árvores com menos de um mês de vida.",
+          "resposta": "📚 Fonte: Animal Diversity Web\nhttps://animaldiversity.org/accounts/Nasua_nasua/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/41670\n📷 Rodrigo Paiva Lázaro (CC BY)"
+        },
+        "x": "🦝 Quati (Nasua nasua)\n\n💡 Os filhotes abrem os olhos com uns 10 dias e já sobem em árvores com menos de um mês de vida.",
+        "threads": "🦝 Quati\n🔬 Nasua nasua\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Eles começam a andar por volta dos 24 dias e a escalar com cerca de 26. O desmame acontece perto dos 4 meses, quando já comem alimento sólido.",
+        "mastodon": "🦝 Quati\n🔬 Nasua nasua\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Eles começam a andar por volta dos 24 dias e a escalar com cerca de 26. O desmame acontece perto dos 4 meses, quando já comem alimento sólido.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🦝 Quati\n🔬 Nasua nasua\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Eles começam a andar por volta dos 24 dias e a escalar com cerca de 26. O desmame acontece perto dos 4 meses, quando já comem alimento sólido.\n\n📚 Fontes:\nAnimal Diversity Web: https://animaldiversity.org/accounts/Nasua_nasua/\n📷 Rodrigo Paiva Lázaro (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "quati-14",
+      "categoria": "comportamento",
+      "curto": "É ativo de dia e passa boa parte do tempo procurando comida, mas também é um ótimo nadador.",
+      "longo": "Nas copas, prefere ir até a ponta dos galhos e saltar para a árvore vizinha em vez de descer pelo tronco. Quando perturbado, desce e foge pelo chão.",
+      "fontes": [
+        {
+          "titulo": "Animal Diversity Web",
+          "url": "https://animaldiversity.org/accounts/Nasua_nasua/"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "ADW, Behavior: diurno, forrageia a maior parte do dia, bom escalador e nadador, salta de ponta de galho para árvore vizinha, foge pelo chão quando perturbado"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/58347084/large.jpeg",
+          "alt": "Um quati fareja o gramado com o focinho encostado no chão. A pelagem é avermelhada na frente e mais escura atrás, e a cauda listrada de anéis claros e escuros está erguida e curvada.\n\nFoto: Rafael Bernhard (CC BY), via iNaturalist: https://www.inaturalist.org/observations/36866385"
+        },
+        "bluesky": {
+          "principal": "🦝 Quati\n🔬 Nasua nasua\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 É ativo de dia e passa boa parte do tempo procurando comida, mas também é um ótimo nadador.",
+          "resposta": "📚 Fonte: Animal Diversity Web\nhttps://animaldiversity.org/accounts/Nasua_nasua/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/41670\n📷 Rafael Bernhard (CC BY)"
+        },
+        "x": "🦝 Quati (Nasua nasua)\n\n💡 É ativo de dia e passa boa parte do tempo procurando comida, mas também é um ótimo nadador.",
+        "threads": "🦝 Quati\n🔬 Nasua nasua\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Nas copas, prefere ir até a ponta dos galhos e saltar para a árvore vizinha em vez de descer pelo tronco. Quando perturbado, desce e foge pelo chão.",
+        "mastodon": "🦝 Quati\n🔬 Nasua nasua\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Nas copas, prefere ir até a ponta dos galhos e saltar para a árvore vizinha em vez de descer pelo tronco. Quando perturbado, desce e foge pelo chão.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🦝 Quati\n🔬 Nasua nasua\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Nas copas, prefere ir até a ponta dos galhos e saltar para a árvore vizinha em vez de descer pelo tronco. Quando perturbado, desce e foge pelo chão.\n\n📚 Fontes:\nAnimal Diversity Web: https://animaldiversity.org/accounts/Nasua_nasua/\n📷 Rafael Bernhard (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "quati-15",
+      "categoria": "ciencia",
+      "curto": "Experimentos com quatis em cativeiro mostraram que eles sabem diferenciar e reconhecer formas.",
+      "longo": "Esses testes indicam habilidades cognitivas que ajudam a entender como o animal explora o ambiente e acha comida. O quati é parente próximo do guaxinim, da família dos procionídeos.",
+      "fontes": [
+        {
+          "titulo": "Animal Diversity Web",
+          "url": "https://animaldiversity.org/accounts/Nasua_nasua/"
+        },
+        {
+          "titulo": "((o))eco",
+          "url": "https://www.oeco.org.br/wp-content/uploads/wp-post-to-pdf-enhanced-cache/1/27582-o-narigudo-quati-de-cauda-anelada.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "ADW, Communication and Perception: experimentos em cativeiro indicam diferenciação e reconhecimento de formas; ((o))eco: gênero aparentado ao guaxinim"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/757114060/large.jpg",
+          "alt": "Um quati caminha sobre folhas secas no chão da mata, com o focinho comprido e escuro perto do solo. A pelagem é marrom-oliva, as patas são escuras e a cauda peluda está levantada; ao fundo há plantas verdes.\n\nFoto: Donald Davesne (CC BY), via iNaturalist: https://www.inaturalist.org/observations/411554504"
+        },
+        "bluesky": {
+          "principal": "🦝 Quati\n🔬 Nasua nasua\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Experimentos com quatis em cativeiro mostraram que eles sabem diferenciar e reconhecer formas.",
+          "resposta": "📚 Fonte: Animal Diversity Web\nhttps://animaldiversity.org/accounts/Nasua_nasua/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/41670\n📷 Donald Davesne (CC BY)"
+        },
+        "x": "🦝 Quati (Nasua nasua)\n\n💡 Experimentos com quatis em cativeiro mostraram que eles sabem diferenciar e reconhecer formas.",
+        "threads": "🦝 Quati\n🔬 Nasua nasua\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Esses testes indicam habilidades cognitivas que ajudam a entender como o animal explora o ambiente e acha comida. O quati é parente próximo do guaxinim, da família dos procionídeos.",
+        "mastodon": "🦝 Quati\n🔬 Nasua nasua\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Esses testes indicam habilidades cognitivas que ajudam a entender como o animal explora o ambiente e acha comida. O quati é parente próximo do guaxinim, da família dos procionídeos.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🦝 Quati\n🔬 Nasua nasua\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Esses testes indicam habilidades cognitivas que ajudam a entender como o animal explora o ambiente e acha comida. O quati é parente próximo do guaxinim, da família dos procionídeos.\n\n📚 Fontes:\nAnimal Diversity Web: https://animaldiversity.org/accounts/Nasua_nasua/\n((o))eco: https://www.oeco.org.br/wp-content/uploads/wp-post-to-pdf-enhanced-cache/1/27582-o-narigudo-quati-de-cauda-anelada.pdf\n📷 Donald Davesne (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "quati-16",
+      "categoria": "conservacao",
+      "curto": "Ainda é comum, mas perde espaço com o desmatamento e sofre com a caça em várias regiões.",
+      "longo": "A densidade de quatis varia muito de um lugar para outro. A espécie é avaliada como Pouco Preocupante no Brasil e no mundo, mas as populações caem onde a floresta some.",
+      "fontes": [
+        {
+          "titulo": "((o))eco",
+          "url": "https://www.oeco.org.br/wp-content/uploads/wp-post-to-pdf-enhanced-cache/1/27582-o-narigudo-quati-de-cauda-anelada.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "((o))eco: abundante, densidade variável, queda por perda de habitat e caça, LC na IUCN; LC nacional conferido no cache do SiBBr (ver status_brasil)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/246452345/large.jpeg",
+          "alt": "Close de um quati de pelagem marrom-dourada, com o focinho comprido e escuro apontado para a esquerda. Ao redor dos olhos há manchas claras, e as orelhas pequenas e arredondadas têm a borda clara; o chão é de terra com folhas secas.\n\nFoto: Rodrigo Paiva Lázaro (CC BY), via iNaturalist: https://www.inaturalist.org/observations/143679941"
+        },
+        "bluesky": {
+          "principal": "🦝 Quati\n🔬 Nasua nasua\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Ainda é comum, mas perde espaço com o desmatamento e sofre com a caça em várias regiões.",
+          "resposta": "📚 Fonte: ((o))eco\nhttps://www.oeco.org.br/wp-content/uploads/wp-post-to-pdf-enhanced-cache/1/27582-o-narigudo-quati-de-cauda-anelada.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/41670\n📷 Rodrigo Paiva Lázaro (CC BY)"
+        },
+        "x": "🦝 Quati (Nasua nasua)\n\n💡 Ainda é comum, mas perde espaço com o desmatamento e sofre com a caça em várias regiões.",
+        "threads": "🦝 Quati\n🔬 Nasua nasua\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A densidade de quatis varia muito de um lugar para outro. A espécie é avaliada como Pouco Preocupante no Brasil e no mundo, mas as populações caem onde a floresta some.",
+        "mastodon": "🦝 Quati\n🔬 Nasua nasua\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A densidade de quatis varia muito de um lugar para outro. A espécie é avaliada como Pouco Preocupante no Brasil e no mundo, mas as populações caem onde a floresta some.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🦝 Quati\n🔬 Nasua nasua\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A densidade de quatis varia muito de um lugar para outro. A espécie é avaliada como Pouco Preocupante no Brasil e no mundo, mas as populações caem onde a floresta some.\n\n📚 Fontes:\n((o))eco: https://www.oeco.org.br/wp-content/uploads/wp-post-to-pdf-enhanced-cache/1/27582-o-narigudo-quati-de-cauda-anelada.pdf\n📷 Rodrigo Paiva Lázaro (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "quati-17",
+      "categoria": "reproducao",
+      "curto": "No bando, as fêmeas entram no cio quase ao mesmo tempo, e os nascimentos coincidem com a fartura de frutas.",
+      "longo": "A época de acasalamento varia com a região e acompanha o pico de frutos. Assim, os filhotes nascem quando há mais comida disponível para as mães.",
+      "fontes": [
+        {
+          "titulo": "((o))eco",
+          "url": "https://www.oeco.org.br/wp-content/uploads/wp-post-to-pdf-enhanced-cache/1/27582-o-narigudo-quati-de-cauda-anelada.pdf"
+        },
+        {
+          "titulo": "Animal Diversity Web",
+          "url": "https://animaldiversity.org/accounts/Nasua_nasua/"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "((o))eco: fêmeas do grupo entram no cio ao mesmo tempo, período reprodutivo no pico de frutas; ADW: época varia por local e acompanha o pico de frutos"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/58347084/large.jpeg",
+          "alt": "Um quati fareja o gramado com o focinho encostado no chão. A pelagem é avermelhada na frente e mais escura atrás, e a cauda listrada de anéis claros e escuros está erguida e curvada.\n\nFoto: Rafael Bernhard (CC BY), via iNaturalist: https://www.inaturalist.org/observations/36866385"
+        },
+        "bluesky": {
+          "principal": "🦝 Quati\n🔬 Nasua nasua\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 No bando, as fêmeas entram no cio quase ao mesmo tempo, e os nascimentos coincidem com a fartura de frutas.",
+          "resposta": "📚 Fonte: ((o))eco\nhttps://www.oeco.org.br/wp-content/uploads/wp-post-to-pdf-enhanced-cache/1/27582-o-narigudo-quati-de-cauda-anelada.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/41670\n📷 Rafael Bernhard (CC BY)"
+        },
+        "x": "🦝 Quati (Nasua nasua)\n\n💡 No bando, as fêmeas entram no cio quase ao mesmo tempo, e os nascimentos coincidem com a fartura de frutas.",
+        "threads": "🦝 Quati\n🔬 Nasua nasua\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A época de acasalamento varia com a região e acompanha o pico de frutos. Assim, os filhotes nascem quando há mais comida disponível para as mães.",
+        "mastodon": "🦝 Quati\n🔬 Nasua nasua\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A época de acasalamento varia com a região e acompanha o pico de frutos. Assim, os filhotes nascem quando há mais comida disponível para as mães.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🦝 Quati\n🔬 Nasua nasua\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A época de acasalamento varia com a região e acompanha o pico de frutos. Assim, os filhotes nascem quando há mais comida disponível para as mães.\n\n📚 Fontes:\n((o))eco: https://www.oeco.org.br/wp-content/uploads/wp-post-to-pdf-enhanced-cache/1/27582-o-narigudo-quati-de-cauda-anelada.pdf\nAnimal Diversity Web: https://animaldiversity.org/accounts/Nasua_nasua/\n📷 Rafael Bernhard (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "quati-18",
+      "categoria": "aparencia",
+      "curto": "Pesa em geral de 3 a 6 kg, e os machos costumam ser maiores que as fêmeas.",
+      "longo": "Do focinho à ponta da cauda, um adulto pode passar de 1 m. A pelagem varia do marrom-claro ao quase preto, com a barriga mais clara e pintas claras no focinho.",
+      "fontes": [
+        {
+          "titulo": "Animal Diversity Web",
+          "url": "https://animaldiversity.org/accounts/Nasua_nasua/"
+        },
+        {
+          "titulo": "((o))eco",
+          "url": "https://www.oeco.org.br/wp-content/uploads/wp-post-to-pdf-enhanced-cache/1/27582-o-narigudo-quati-de-cauda-anelada.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "ADW: 3 a 6 kg, comprimento total 73 a 136 cm, pelagem e pintas no focinho; ((o))eco: 2 a 7,2 kg, 85 a 113 cm, machos maiores"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/757114060/large.jpg",
+          "alt": "Um quati caminha sobre folhas secas no chão da mata, com o focinho comprido e escuro perto do solo. A pelagem é marrom-oliva, as patas são escuras e a cauda peluda está levantada; ao fundo há plantas verdes.\n\nFoto: Donald Davesne (CC BY), via iNaturalist: https://www.inaturalist.org/observations/411554504"
+        },
+        "bluesky": {
+          "principal": "🦝 Quati\n🔬 Nasua nasua\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Pesa em geral de 3 a 6 kg, e os machos costumam ser maiores que as fêmeas.",
+          "resposta": "📚 Fonte: Animal Diversity Web\nhttps://animaldiversity.org/accounts/Nasua_nasua/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/41670\n📷 Donald Davesne (CC BY)"
+        },
+        "x": "🦝 Quati (Nasua nasua)\n\n💡 Pesa em geral de 3 a 6 kg, e os machos costumam ser maiores que as fêmeas.",
+        "threads": "🦝 Quati\n🔬 Nasua nasua\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Do focinho à ponta da cauda, um adulto pode passar de 1 m. A pelagem varia do marrom-claro ao quase preto, com a barriga mais clara e pintas claras no focinho.",
+        "mastodon": "🦝 Quati\n🔬 Nasua nasua\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Do focinho à ponta da cauda, um adulto pode passar de 1 m. A pelagem varia do marrom-claro ao quase preto, com a barriga mais clara e pintas claras no focinho.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🦝 Quati\n🔬 Nasua nasua\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Do focinho à ponta da cauda, um adulto pode passar de 1 m. A pelagem varia do marrom-claro ao quase preto, com a barriga mais clara e pintas claras no focinho.\n\n📚 Fontes:\nAnimal Diversity Web: https://animaldiversity.org/accounts/Nasua_nasua/\n((o))eco: https://www.oeco.org.br/wp-content/uploads/wp-post-to-pdf-enhanced-cache/1/27582-o-narigudo-quati-de-cauda-anelada.pdf\n📷 Donald Davesne (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "quati-19",
+      "categoria": "como-ajudar",
+      "curto": "Em parques, não dê comida aos quatis: alimentos industrializados podem causar obesidade e diabetes neles.",
+      "longo": "A comida oferecida por visitantes muda a dieta e o comportamento dos bandos e pode trazer doenças nutricionais e metabólicas. Guarde lanches e jogue o lixo nos lugares certos.",
+      "fontes": [
+        {
+          "titulo": "Rev. Multidisc. Educ. e Meio Ambiente (2024)",
+          "url": "https://ime.events/conbiv2024/pdf/32947"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Braz et al. 2024: alimentos industrializados dados por pessoas podem causar mudanças de hábitos, obesidade e diabetes; recomendam conscientização dos visitantes"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/246452345/large.jpeg",
+          "alt": "Close de um quati de pelagem marrom-dourada, com o focinho comprido e escuro apontado para a esquerda. Ao redor dos olhos há manchas claras, e as orelhas pequenas e arredondadas têm a borda clara; o chão é de terra com folhas secas.\n\nFoto: Rodrigo Paiva Lázaro (CC BY), via iNaturalist: https://www.inaturalist.org/observations/143679941"
+        },
+        "bluesky": {
+          "principal": "🦝 Quati\n🔬 Nasua nasua\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Em parques, não dê comida aos quatis: alimentos industrializados podem causar obesidade e diabetes neles.",
+          "resposta": "📚 Fonte: Rev. Multidisc. Educ. e Meio Ambiente (2024)\nhttps://ime.events/conbiv2024/pdf/32947\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/41670\n📷 Rodrigo Paiva Lázaro (CC BY)"
+        },
+        "x": "🦝 Quati (Nasua nasua)\n\n💡 Em parques, não dê comida aos quatis: alimentos industrializados podem causar obesidade e diabetes neles.",
+        "threads": "🦝 Quati\n🔬 Nasua nasua\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A comida oferecida por visitantes muda a dieta e o comportamento dos bandos e pode trazer doenças nutricionais e metabólicas. Guarde lanches e jogue o lixo nos lugares certos.",
+        "mastodon": "🦝 Quati\n🔬 Nasua nasua\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A comida oferecida por visitantes muda a dieta e o comportamento dos bandos e pode trazer doenças nutricionais e metabólicas. Guarde lanches e jogue o lixo nos lugares certos.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🦝 Quati\n🔬 Nasua nasua\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A comida oferecida por visitantes muda a dieta e o comportamento dos bandos e pode trazer doenças nutricionais e metabólicas. Guarde lanches e jogue o lixo nos lugares certos.\n\n📚 Fontes:\nRev. Multidisc. Educ. e Meio Ambiente (2024): https://ime.events/conbiv2024/pdf/32947\n📷 Rodrigo Paiva Lázaro (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    }
+  ],
+  "atualizado_em": "2026-12-09",
+  "inaturalist_taxon_id": 41670,
+  "ids": {
+    "jbrj": "75435",
+    "inaturalist": 41670,
+    "wikidata": "Q148462"
+  },
+  "ficha": {
+    "medidas": [
+      {
+        "atributo": "peso",
+        "valor": 4.75,
+        "unidade": "kg",
+        "fontes": [
+          {
+            "titulo": "AnAge",
+            "url": "https://genomics.senescence.info/species/dataset.zip",
+            "licenca": "CC BY 3.0 (termos do HAGR: livre para qualquer fim, citando o HAGR)",
+            "versao": "Build 15 (03/07/2023)"
+          }
+        ],
+        "origem": "base"
+      },
+      {
+        "atributo": "longevidade",
+        "valor": 23.7,
+        "unidade": "anos",
+        "nota": "origem do registro: cativeiro; qualidade dos dados alta; amostra grande",
+        "fontes": [
+          {
+            "titulo": "AnAge",
+            "url": "https://genomics.senescence.info/species/dataset.zip",
+            "licenca": "CC BY 3.0 (termos do HAGR: livre para qualquer fim, citando o HAGR)",
+            "versao": "Build 15 (03/07/2023)"
+          }
+        ],
+        "origem": "base"
+      },
+      {
+        "atributo": "gestacao",
+        "valor": 73,
+        "unidade": "dias",
+        "fontes": [
+          {
+            "titulo": "AnAge",
+            "url": "https://genomics.senescence.info/species/dataset.zip",
+            "licenca": "CC BY 3.0 (termos do HAGR: livre para qualquer fim, citando o HAGR)",
+            "versao": "Build 15 (03/07/2023)"
+          }
+        ],
+        "origem": "base"
+      },
+      {
+        "atributo": "filhotes_por_ninhada",
+        "valor": 4,
+        "unidade": "filhotes ou ovos por ninhada",
+        "fontes": [
+          {
+            "titulo": "AnAge",
+            "url": "https://genomics.senescence.info/species/dataset.zip",
+            "licenca": "CC BY 3.0 (termos do HAGR: livre para qualquer fim, citando o HAGR)",
+            "versao": "Build 15 (03/07/2023)"
+          }
+        ],
+        "origem": "base"
+      }
+    ],
+    "dieta": {
+      "valor": "frugívoro, onívoro",
+      "fontes": [
+        {
+          "titulo": "Lista de Mamíferos do Brasil (SBMz)",
+          "url": "https://doi.org/10.5281/zenodo.18378485",
+          "licenca": "CC BY 4.0",
+          "versao": "v2025-1 (31/12/2025, publicada em jan/2026)"
+        }
+      ],
+      "origem": "base"
+    },
+    "atividade": {
+      "valor": "diurna",
+      "fontes": [
+        {
+          "titulo": "EltonTraits 1.0",
+          "url": "https://doi.org/10.6084/m9.figshare.c.3306933.v1",
+          "licenca": "CC0 1.0 (registro do figshare)",
+          "versao": "1.0 (2014; figshare 2016)"
+        }
+      ],
+      "origem": "base"
+    },
+    "verificacao": {
+      "status": "pendente",
+      "nota": "Preenchida por script (lotes/enriquecer.mjs) a partir de fontes/base/atributos.jsonl; valores das bases citadas, ainda não conferidos.",
+      "origem": "base"
+    }
+  }
+}

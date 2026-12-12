@@ -1,0 +1,683 @@
+{
+  "id": "bem-te-vi-rajado",
+  "nome": "bem-te-vi-rajado",
+  "artigo": "o",
+  "cientifico": "Myiodynastes maculatus",
+  "grupo": "ave",
+  "emoji": "🐦",
+  "tipo": "conhecida",
+  "outros_nomes": [
+    "siriritinga",
+    "bem-te-vi-preto",
+    "soluço",
+    "rajada (sul do Piauí)"
+  ],
+  "biomas": [
+    "Amazônia",
+    "Cerrado",
+    "Mata Atlântica",
+    "Pantanal"
+  ],
+  "endemica_brasil": false,
+  "status_brasil": {
+    "sigla": "LC",
+    "fonte": {
+      "titulo": "ICMBio – Livro Vermelho (via SiBBr)",
+      "url": "https://specieslist.sibbr.gov.br/speciesListItem/list/drt1572557301581"
+    },
+    "nota": "Pouco Preocupante (LC) na avaliação nacional do ICMBio de 2014, registrada na Lista Vermelha do Livro Vermelho da Fauna Brasileira Ameaçada de Extinção (2018), conferida na lista do SiBBr drt1572557301581 (cópia local em fontes/sibbr-cache, item 444174). Não consta do Anexo I da Portaria MMA 1.704/2026 (busca no texto extraído do PDF em 10/12/2026). Na IUCN é LC (WikiAves). Biomas: Amazônia (subespécie maculatus no norte da Amazônia e área de invernada, WikiAves e Barbosa et al. 2023), Mata Atlântica (reprodução no Sudeste, Barbosa et al. 2023), Cerrado (cerradões, WikiAves; habitats florestais e de cerrado na tabela da Embrapa Pantanal) e Pantanal (Embrapa Pantanal). Não achei fonte para Caatinga nem Pampa; a WikiAves cita o nome popular 'rajada' no sul do Piauí, sem dizer o bioma. Ocorre do México à Argentina, logo não é endêmica."
+  },
+  "fotos": [
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/744810892/large.jpg",
+      "autor": "Wallace Carneiro Almeida",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/405491215",
+      "largura": 2048,
+      "altura": 1365,
+      "descricao": "Um pássaro de peito claro todo listrado de escuro está pousado num galho fino, entre ramos sem folhas e o tronco de uma árvore coberto de liquens. A cabeça tem uma faixa escura no olho e o fundo é de folhagem verde clara."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/588391339/large.jpg",
+      "autor": "Tom Field",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/325019924",
+      "largura": 1517,
+      "altura": 1013,
+      "descricao": "De perfil e de bico aberto, um pássaro rajado de marrom e creme está pousado em cima de uma luminária de metal. Tem bico grosso, faixa escura no olho, sobrancelha clara e cauda de tom ferrugem; ao fundo, verde desfocado."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/471015932/large.jpeg",
+      "autor": "Cajá-manga",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/262137495",
+      "largura": 447,
+      "altura": 365,
+      "descricao": "Na sombra de uma mata, um pássaro rajado de marrom e branco está pousado num galho quebrado junto a um tronco claro, com a cauda ferrugem voltada para baixo. Ao redor há folhas verdes e cipós finos."
+    }
+  ],
+  "fatos": [
+    {
+      "id": "bem-te-vi-rajado-01",
+      "categoria": "comportamento",
+      "curto": "Com GPS, um bem-te-vi-rajado de um parque de São Paulo foi rastreado voando cerca de 3.400 km até Roraima.",
+      "longo": "A viagem até a Floresta Nacional de Roraima levou cerca de 40 dias, de março a abril, e lá ele ficou pelo menos até 19 de maio, quando o aparelho parou de registrar. O GPS de GPS pesava 1,2 g, menos de 3% do peso da ave.",
+      "fontes": [
+        {
+          "titulo": "Frontiers in Bird Science (Barbosa et al., 2023)",
+          "url": "https://www.frontiersin.org/journals/bird-science/articles/10.3389/fbirs.2023.1214432/full",
+          "trecho": "arrived at Roraima National Forest (state of Roraima) in the northern Amazon Basin by April 19th (~40 days on fall migration). The traveled distance between breeding and wintering sites was ~3,400 km.",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Barbosa et al. 2023, itens 3.3 (ave G133167: saiu de parque urbano em São Paulo até 10/3, chegou à Flona de Roraima até 19/4, ~40 dias, ~3.400 km) e 2.2 (etiquetas GPS de 1,2 g, menos de 3% da massa)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/744810892/large.jpg",
+          "alt": "Um pássaro de peito claro todo listrado de escuro está pousado num galho fino, entre ramos sem folhas e o tronco de uma árvore coberto de liquens. A cabeça tem uma faixa escura no olho e o fundo é de folhagem verde clara.\n\nFoto: Wallace Carneiro Almeida (CC BY), via iNaturalist: https://www.inaturalist.org/observations/405491215"
+        },
+        "bluesky": {
+          "principal": "🐦 Bem-te-vi-rajado\n🔬 Myiodynastes maculatus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Com GPS, um bem-te-vi-rajado de um parque de São Paulo foi rastreado voando cerca de 3.400 km até Roraima.",
+          "resposta": "📚 Fonte: Frontiers in Bird Science (Barbosa et al., 2023)\nhttps://www.frontiersin.org/journals/bird-science/articles/10.3389/fbirs.2023.1214432/full\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/16063\n📷 Wallace Carneiro Almeida (CC BY)"
+        },
+        "x": "🐦 Bem-te-vi-rajado (Myiodynastes maculatus)\n\n💡 Com GPS, um bem-te-vi-rajado de um parque de São Paulo foi rastreado voando cerca de 3.400 km até Roraima.",
+        "threads": "🐦 Bem-te-vi-rajado\n🔬 Myiodynastes maculatus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A viagem até a Floresta Nacional de Roraima levou cerca de 40 dias, de março a abril, e lá ele ficou pelo menos até 19 de maio, quando o aparelho parou de registrar. O GPS de GPS pesava 1,2 g, menos de 3% do peso da ave.",
+        "mastodon": "🐦 Bem-te-vi-rajado\n🔬 Myiodynastes maculatus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A viagem até a Floresta Nacional de Roraima levou cerca de 40 dias, de março a abril, e lá ele ficou pelo menos até 19 de maio, quando o aparelho parou de registrar. O GPS de GPS pesava 1,2 g, menos de 3% do peso da ave.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Bem-te-vi-rajado\n🔬 Myiodynastes maculatus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A viagem até a Floresta Nacional de Roraima levou cerca de 40 dias, de março a abril, e lá ele ficou pelo menos até 19 de maio, quando o aparelho parou de registrar. O GPS de GPS pesava 1,2 g, menos de 3% do peso da ave.\n\n📚 Fontes:\nFrontiers in Bird Science (Barbosa et al., 2023): https://www.frontiersin.org/journals/bird-science/articles/10.3389/fbirs.2023.1214432/full\n📷 Wallace Carneiro Almeida (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "bem-te-vi-rajado-02",
+      "categoria": "alimentacao",
+      "curto": "Para comer uma cigarra, pega o inseto no ar e bate com ele num galho várias vezes, até as asas caírem.",
+      "longo": "Depois, joga o corpo da cigarra para cima e o engole. Caça insetos em voo, saindo de um poleiro, e também come frutos pequenos.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/bem-te-vi-rajado",
+          "trecho": "primeiro ele as apanha em pleno voo, em seguida bate a cigarra repetidas vezes em um galho até suas asas caírem, depois joga o corpo da cigarra para cima e o engole.",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves, seção Alimentação: insetos apanhados em voo a partir do poleiro, pequenos frutos e o modo de comer cigarras"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/588391339/large.jpg",
+          "alt": "De perfil e de bico aberto, um pássaro rajado de marrom e creme está pousado em cima de uma luminária de metal. Tem bico grosso, faixa escura no olho, sobrancelha clara e cauda de tom ferrugem; ao fundo, verde desfocado.\n\nFoto: Tom Field (CC BY), via iNaturalist: https://www.inaturalist.org/observations/325019924"
+        },
+        "bluesky": {
+          "principal": "🐦 Bem-te-vi-rajado\n🔬 Myiodynastes maculatus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Para comer uma cigarra, pega o inseto no ar e bate com ele num galho várias vezes, até as asas caírem.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/bem-te-vi-rajado\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/16063\n📷 Tom Field (CC BY)"
+        },
+        "x": "🐦 Bem-te-vi-rajado (Myiodynastes maculatus)\n\n💡 Para comer uma cigarra, pega o inseto no ar e bate com ele num galho várias vezes, até as asas caírem.",
+        "threads": "🐦 Bem-te-vi-rajado\n🔬 Myiodynastes maculatus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Depois, joga o corpo da cigarra para cima e o engole. Caça insetos em voo, saindo de um poleiro, e também come frutos pequenos.",
+        "mastodon": "🐦 Bem-te-vi-rajado\n🔬 Myiodynastes maculatus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Depois, joga o corpo da cigarra para cima e o engole. Caça insetos em voo, saindo de um poleiro, e também come frutos pequenos.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Bem-te-vi-rajado\n🔬 Myiodynastes maculatus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Depois, joga o corpo da cigarra para cima e o engole. Caça insetos em voo, saindo de um poleiro, e também come frutos pequenos.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/bem-te-vi-rajado\n📷 Tom Field (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "bem-te-vi-rajado-03",
+      "categoria": "comportamento",
+      "curto": "Mais da metade dos bem-te-vis-rajados anilhados em SP e MG voltou, em anos seguintes, ao mesmo lugar para se reproduzir.",
+      "longo": "Dos 61 anilhados, 32 (52%) voltaram. Foi a primeira prova, no Brasil, de fidelidade ao local de reprodução entre aves que migram para o norte no inverno. Num estudo na Argentina, sete espécies migrantes tiveram taxas de retorno abaixo de 10%.",
+      "fontes": [
+        {
+          "titulo": "Frontiers in Bird Science (Barbosa et al., 2023)",
+          "url": "https://www.frontiersin.org/journals/bird-science/articles/10.3389/fbirs.2023.1214432/full",
+          "trecho": "Among 61 banded flycatchers, 32 (52%) returned in subsequent years to the breeding sites where they were first captured",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Barbosa et al. 2023, item 3.1 (61 anilhados em SP e MG, 32 voltaram) e Discussão (primeira evidência de fidelidade entre migrantes austrais neotropicais reprodutores no Brasil; Argentina, sete espécies com <10%, Jahn et al. 2009)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/471015932/large.jpeg",
+          "alt": "Na sombra de uma mata, um pássaro rajado de marrom e branco está pousado num galho quebrado junto a um tronco claro, com a cauda ferrugem voltada para baixo. Ao redor há folhas verdes e cipós finos.\n\nFoto: Cajá-manga (CC BY), via iNaturalist: https://www.inaturalist.org/observations/262137495"
+        },
+        "bluesky": {
+          "principal": "🐦 Bem-te-vi-rajado\n🔬 Myiodynastes maculatus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Mais da metade dos bem-te-vis-rajados anilhados em SP e MG voltou, em anos seguintes, ao mesmo lugar para se reproduzir.",
+          "resposta": "📚 Fonte: Frontiers in Bird Science (Barbosa et al., 2023)\nhttps://www.frontiersin.org/journals/bird-science/articles/10.3389/fbirs.2023.1214432/full\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/16063\n📷 Cajá-manga (CC BY)"
+        },
+        "x": "🐦 Bem-te-vi-rajado (Myiodynastes maculatus)\n\n💡 Mais da metade dos bem-te-vis-rajados anilhados em SP e MG voltou, em anos seguintes, ao mesmo lugar para se reproduzir.",
+        "threads": "🐦 Bem-te-vi-rajado\n🔬 Myiodynastes maculatus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Dos 61 anilhados, 32 (52%) voltaram. Foi a primeira prova, no Brasil, de fidelidade ao local de reprodução entre aves que migram para o norte no inverno. Num estudo na Argentina, sete espécies migrantes tiveram taxas de retorno abaixo de 10%.",
+        "mastodon": "🐦 Bem-te-vi-rajado\n🔬 Myiodynastes maculatus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Dos 61 anilhados, 32 (52%) voltaram. Foi a primeira prova, no Brasil, de fidelidade ao local de reprodução entre aves que migram para o norte no inverno. Num estudo na Argentina, sete espécies migrantes tiveram taxas de retorno abaixo de 10%.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Bem-te-vi-rajado\n🔬 Myiodynastes maculatus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Dos 61 anilhados, 32 (52%) voltaram. Foi a primeira prova, no Brasil, de fidelidade ao local de reprodução entre aves que migram para o norte no inverno. Num estudo na Argentina, sete espécies migrantes tiveram taxas de retorno abaixo de 10%.\n\n📚 Fontes:\nFrontiers in Bird Science (Barbosa et al., 2023): https://www.frontiersin.org/journals/bird-science/articles/10.3389/fbirs.2023.1214432/full\n📷 Cajá-manga (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "bem-te-vi-rajado-04",
+      "categoria": "reproducao",
+      "curto": "É um dos poucos da família dos bem-te-vis que fazem ninho em ocos de árvore, em geral abertos por pica-paus.",
+      "longo": "Também usa buracos em cupinzeiros nas árvores, abertos por surucuás e outras aves, e leva folhas e capins para dentro da cavidade. Na cidade, já foi visto procriando em postes, em caixas de medidor com o vidro quebrado.",
+      "fontes": [
+        {
+          "titulo": "Frontiers in Bird Science (Barbosa et al., 2023)",
+          "url": "https://www.frontiersin.org/journals/bird-science/articles/10.3389/fbirs.2023.1214432/full",
+          "trecho": "is one of only a few flycatchers that breed in tree cavities",
+          "acessado_em": "2026-12-10"
+        },
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/bem-te-vi-rajado",
+          "trecho": "Ninho em ocos de árvore, geralmente feito por pica-paus. Também usa ninho com entradas laterais (de surucuá e outras aves) nos cupinzeiros arborícolas.",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Barbosa et al. 2023, Introdução (um dos poucos tiranídeos que nidificam em cavidades, Fitzpatrick et al. 2004); WikiAves, Reprodução (ocos de pica-pau, cupinzeiros arborícolas, folhas e capins, postes com medidores de vidro quebrado)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/744810892/large.jpg",
+          "alt": "Um pássaro de peito claro todo listrado de escuro está pousado num galho fino, entre ramos sem folhas e o tronco de uma árvore coberto de liquens. A cabeça tem uma faixa escura no olho e o fundo é de folhagem verde clara.\n\nFoto: Wallace Carneiro Almeida (CC BY), via iNaturalist: https://www.inaturalist.org/observations/405491215"
+        },
+        "bluesky": {
+          "principal": "🐦 Bem-te-vi-rajado\n🔬 Myiodynastes maculatus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 É um dos poucos da família dos bem-te-vis que fazem ninho em ocos de árvore, em geral abertos por pica-paus.",
+          "resposta": "📚 Fonte: Frontiers in Bird Science (Barbosa et al., 2023)\nhttps://www.frontiersin.org/journals/bird-science/articles/10.3389/fbirs.2023.1214432/full\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/16063\n📷 Wallace Carneiro Almeida (CC BY)"
+        },
+        "x": "🐦 Bem-te-vi-rajado (Myiodynastes maculatus)\n\n💡 É um dos poucos da família dos bem-te-vis que fazem ninho em ocos de árvore, em geral abertos por pica-paus.",
+        "threads": "🐦 Bem-te-vi-rajado\n🔬 Myiodynastes maculatus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Também usa buracos em cupinzeiros nas árvores, abertos por surucuás e outras aves, e leva folhas e capins para dentro da cavidade. Na cidade, já foi visto procriando em postes, em caixas de medidor com o vidro quebrado.",
+        "mastodon": "🐦 Bem-te-vi-rajado\n🔬 Myiodynastes maculatus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Também usa buracos em cupinzeiros nas árvores, abertos por surucuás e outras aves, e leva folhas e capins para dentro da cavidade. Na cidade, já foi visto procriando em postes, em caixas de medidor com o vidro quebrado.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Bem-te-vi-rajado\n🔬 Myiodynastes maculatus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Também usa buracos em cupinzeiros nas árvores, abertos por surucuás e outras aves, e leva folhas e capins para dentro da cavidade. Na cidade, já foi visto procriando em postes, em caixas de medidor com o vidro quebrado.\n\n📚 Fontes:\nFrontiers in Bird Science (Barbosa et al., 2023): https://www.frontiersin.org/journals/bird-science/articles/10.3389/fbirs.2023.1214432/full\nWikiAves: https://www.wikiaves.com.br/wiki/bem-te-vi-rajado\n📷 Wallace Carneiro Almeida (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "bem-te-vi-rajado-05",
+      "categoria": "curiosidade",
+      "curto": "Nenhum dos cinco casais anilhados num estudo em São Paulo e Minas continuou junto nas temporadas seguintes.",
+      "longo": "Uma fêmea foi reencontrada a 1 km de onde tinha sido capturada. O parceiro dela voltou ao local original por dois anos e foi visto acompanhando outras fêmeas.",
+      "fontes": [
+        {
+          "titulo": "Frontiers in Bird Science (Barbosa et al., 2023)",
+          "url": "https://www.frontiersin.org/journals/bird-science/articles/10.3389/fbirs.2023.1214432/full",
+          "trecho": "None of the five pairs of flycatchers we banded remained together in subsequent seasons.",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Barbosa et al. 2023, item 4.1 (cinco casais, nenhum junto depois) e 3.1 (fêmea a 1 km dois anos depois; parceiro voltou por dois anos, com outras fêmeas)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/588391339/large.jpg",
+          "alt": "De perfil e de bico aberto, um pássaro rajado de marrom e creme está pousado em cima de uma luminária de metal. Tem bico grosso, faixa escura no olho, sobrancelha clara e cauda de tom ferrugem; ao fundo, verde desfocado.\n\nFoto: Tom Field (CC BY), via iNaturalist: https://www.inaturalist.org/observations/325019924"
+        },
+        "bluesky": {
+          "principal": "🐦 Bem-te-vi-rajado\n🔬 Myiodynastes maculatus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Nenhum dos cinco casais anilhados num estudo em São Paulo e Minas continuou junto nas temporadas seguintes.",
+          "resposta": "📚 Fonte: Frontiers in Bird Science (Barbosa et al., 2023)\nhttps://www.frontiersin.org/journals/bird-science/articles/10.3389/fbirs.2023.1214432/full\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/16063\n📷 Tom Field (CC BY)"
+        },
+        "x": "🐦 Bem-te-vi-rajado (Myiodynastes maculatus)\n\n💡 Nenhum dos cinco casais anilhados num estudo em São Paulo e Minas continuou junto nas temporadas seguintes.",
+        "threads": "🐦 Bem-te-vi-rajado\n🔬 Myiodynastes maculatus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Uma fêmea foi reencontrada a 1 km de onde tinha sido capturada. O parceiro dela voltou ao local original por dois anos e foi visto acompanhando outras fêmeas.",
+        "mastodon": "🐦 Bem-te-vi-rajado\n🔬 Myiodynastes maculatus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Uma fêmea foi reencontrada a 1 km de onde tinha sido capturada. O parceiro dela voltou ao local original por dois anos e foi visto acompanhando outras fêmeas.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Bem-te-vi-rajado\n🔬 Myiodynastes maculatus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Uma fêmea foi reencontrada a 1 km de onde tinha sido capturada. O parceiro dela voltou ao local original por dois anos e foi visto acompanhando outras fêmeas.\n\n📚 Fontes:\nFrontiers in Bird Science (Barbosa et al., 2023): https://www.frontiersin.org/journals/bird-science/articles/10.3389/fbirs.2023.1214432/full\n📷 Tom Field (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "bem-te-vi-rajado-06",
+      "categoria": "habitat",
+      "curto": "No inverno, troca parques urbanos e matas do Sudeste por florestas contínuas da Amazônia.",
+      "longo": "Uma ave de Rio Claro (SP) voou cerca de 2.600 km em uns 20 dias até a Floresta Nacional de Mulata, no Pará. Outra, de Marília (SP), levou cerca de 15 dias para percorrer 1.760 km até o norte de Mato Grosso.",
+      "fontes": [
+        {
+          "titulo": "Frontiers in Bird Science (Barbosa et al., 2023)",
+          "url": "https://www.frontiersin.org/journals/bird-science/articles/10.3389/fbirs.2023.1214432/full",
+          "trecho": "using habitats drastically different than those they breed in (i.e., small urban parks and secondary Atlantic Forest fragments versus primary, continuous Amazon Forest)",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Barbosa et al. 2023, Conclusões (habitats diferentes) e item 3.3 (G133440: Rio Claro → Flona de Mulata, PA, ~20 dias, ~2.600 km; H11949: Marília → norte de MT, ~15 dias, ~1.760 km)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/471015932/large.jpeg",
+          "alt": "Na sombra de uma mata, um pássaro rajado de marrom e branco está pousado num galho quebrado junto a um tronco claro, com a cauda ferrugem voltada para baixo. Ao redor há folhas verdes e cipós finos.\n\nFoto: Cajá-manga (CC BY), via iNaturalist: https://www.inaturalist.org/observations/262137495"
+        },
+        "bluesky": {
+          "principal": "🐦 Bem-te-vi-rajado\n🔬 Myiodynastes maculatus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 No inverno, troca parques urbanos e matas do Sudeste por florestas contínuas da Amazônia.",
+          "resposta": "📚 Fonte: Frontiers in Bird Science (Barbosa et al., 2023)\nhttps://www.frontiersin.org/journals/bird-science/articles/10.3389/fbirs.2023.1214432/full\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/16063\n📷 Cajá-manga (CC BY)"
+        },
+        "x": "🐦 Bem-te-vi-rajado (Myiodynastes maculatus)\n\n💡 No inverno, troca parques urbanos e matas do Sudeste por florestas contínuas da Amazônia.",
+        "threads": "🐦 Bem-te-vi-rajado\n🔬 Myiodynastes maculatus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Uma ave de Rio Claro (SP) voou cerca de 2.600 km em uns 20 dias até a Floresta Nacional de Mulata, no Pará. Outra, de Marília (SP), levou cerca de 15 dias para percorrer 1.760 km até o norte de Mato Grosso.",
+        "mastodon": "🐦 Bem-te-vi-rajado\n🔬 Myiodynastes maculatus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Uma ave de Rio Claro (SP) voou cerca de 2.600 km em uns 20 dias até a Floresta Nacional de Mulata, no Pará. Outra, de Marília (SP), levou cerca de 15 dias para percorrer 1.760 km até o norte de Mato Grosso.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Bem-te-vi-rajado\n🔬 Myiodynastes maculatus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Uma ave de Rio Claro (SP) voou cerca de 2.600 km em uns 20 dias até a Floresta Nacional de Mulata, no Pará. Outra, de Marília (SP), levou cerca de 15 dias para percorrer 1.760 km até o norte de Mato Grosso.\n\n📚 Fontes:\nFrontiers in Bird Science (Barbosa et al., 2023): https://www.frontiersin.org/journals/bird-science/articles/10.3389/fbirs.2023.1214432/full\n📷 Cajá-manga (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "bem-te-vi-rajado-07",
+      "categoria": "comportamento",
+      "curto": "Apesar do tamanho, some na folhagem, aproveitando a luz e a sombra abaixo da copa das árvores.",
+      "longo": "Não costuma ficar em poleiros expostos e muitas vezes é difícil distingui-lo no meio das folhas.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/bem-te-vi-rajado",
+          "trecho": "Apesar do tamanho, confunde-se bem com a folhagem, usando as diferenças de luz e sombra da região abaixo da copa.",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves, seção Hábitos"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/744810892/large.jpg",
+          "alt": "Um pássaro de peito claro todo listrado de escuro está pousado num galho fino, entre ramos sem folhas e o tronco de uma árvore coberto de liquens. A cabeça tem uma faixa escura no olho e o fundo é de folhagem verde clara.\n\nFoto: Wallace Carneiro Almeida (CC BY), via iNaturalist: https://www.inaturalist.org/observations/405491215"
+        },
+        "bluesky": {
+          "principal": "🐦 Bem-te-vi-rajado\n🔬 Myiodynastes maculatus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Apesar do tamanho, some na folhagem, aproveitando a luz e a sombra abaixo da copa das árvores.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/bem-te-vi-rajado\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/16063\n📷 Wallace Carneiro Almeida (CC BY)"
+        },
+        "x": "🐦 Bem-te-vi-rajado (Myiodynastes maculatus)\n\n💡 Apesar do tamanho, some na folhagem, aproveitando a luz e a sombra abaixo da copa das árvores.",
+        "threads": "🐦 Bem-te-vi-rajado\n🔬 Myiodynastes maculatus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Não costuma ficar em poleiros expostos e muitas vezes é difícil distingui-lo no meio das folhas.",
+        "mastodon": "🐦 Bem-te-vi-rajado\n🔬 Myiodynastes maculatus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Não costuma ficar em poleiros expostos e muitas vezes é difícil distingui-lo no meio das folhas.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Bem-te-vi-rajado\n🔬 Myiodynastes maculatus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Não costuma ficar em poleiros expostos e muitas vezes é difícil distingui-lo no meio das folhas.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/bem-te-vi-rajado\n📷 Wallace Carneiro Almeida (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "bem-te-vi-rajado-08",
+      "categoria": "cultura",
+      "curto": "Também é chamado de siriritinga, bem-te-vi-preto, soluço e, no sul do Piauí, rajada.",
+      "longo": "O chamado de contato mais usado parece um soluço agudo, levemente anasalado, repetido várias vezes. Outras aves respondem, e o som pode encher a mata.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/bem-te-vi-rajado",
+          "trecho": "Também chamado de siriritinga, bem-te-vi-preto e rajada (sul do Piauí).",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves: nomes populares na introdução ('Também conhecido por soluço') e chamado de contato na seção Hábitos"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/588391339/large.jpg",
+          "alt": "De perfil e de bico aberto, um pássaro rajado de marrom e creme está pousado em cima de uma luminária de metal. Tem bico grosso, faixa escura no olho, sobrancelha clara e cauda de tom ferrugem; ao fundo, verde desfocado.\n\nFoto: Tom Field (CC BY), via iNaturalist: https://www.inaturalist.org/observations/325019924"
+        },
+        "bluesky": {
+          "principal": "🐦 Bem-te-vi-rajado\n🔬 Myiodynastes maculatus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Também é chamado de siriritinga, bem-te-vi-preto, soluço e, no sul do Piauí, rajada.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/bem-te-vi-rajado\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/16063\n📷 Tom Field (CC BY)"
+        },
+        "x": "🐦 Bem-te-vi-rajado (Myiodynastes maculatus)\n\n💡 Também é chamado de siriritinga, bem-te-vi-preto, soluço e, no sul do Piauí, rajada.",
+        "threads": "🐦 Bem-te-vi-rajado\n🔬 Myiodynastes maculatus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O chamado de contato mais usado parece um soluço agudo, levemente anasalado, repetido várias vezes. Outras aves respondem, e o som pode encher a mata.",
+        "mastodon": "🐦 Bem-te-vi-rajado\n🔬 Myiodynastes maculatus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O chamado de contato mais usado parece um soluço agudo, levemente anasalado, repetido várias vezes. Outras aves respondem, e o som pode encher a mata.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Bem-te-vi-rajado\n🔬 Myiodynastes maculatus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O chamado de contato mais usado parece um soluço agudo, levemente anasalado, repetido várias vezes. Outras aves respondem, e o som pode encher a mata.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/bem-te-vi-rajado\n📷 Tom Field (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "bem-te-vi-rajado-09",
+      "categoria": "comportamento",
+      "curto": "Das sete subespécies, só a mais ao sul, a solitarius, é conhecida por migrar.",
+      "longo": "Ela se reproduz no sul da América do Sul e passa o período não reprodutivo mais ao norte, especialmente na Amazônia.",
+      "fontes": [
+        {
+          "titulo": "Frontiers in Bird Science (Barbosa et al., 2023)",
+          "url": "https://www.frontiersin.org/journals/bird-science/articles/10.3389/fbirs.2023.1214432/full",
+          "trecho": "Among its seven subspecies, only the southernmost population, the Southern Streaked Flycatcher ( Myiodynastes maculatus solitarius ) is known to undergo migration",
+          "acessado_em": "2026-12-10"
+        },
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/bem-te-vi-rajado",
+          "trecho": "passando o período reprodutivo mais ao sul do continente sul-americano e migrando ao norte, especialmente para a Amazônia, no período não-reprodutivo",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Barbosa et al. 2023, Introdução (sete subespécies, só solitarius migra); WikiAves, Hábitos (migração austral para a Amazônia)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/471015932/large.jpeg",
+          "alt": "Na sombra de uma mata, um pássaro rajado de marrom e branco está pousado num galho quebrado junto a um tronco claro, com a cauda ferrugem voltada para baixo. Ao redor há folhas verdes e cipós finos.\n\nFoto: Cajá-manga (CC BY), via iNaturalist: https://www.inaturalist.org/observations/262137495"
+        },
+        "bluesky": {
+          "principal": "🐦 Bem-te-vi-rajado\n🔬 Myiodynastes maculatus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Das sete subespécies, só a mais ao sul, a solitarius, é conhecida por migrar.",
+          "resposta": "📚 Fonte: Frontiers in Bird Science (Barbosa et al., 2023)\nhttps://www.frontiersin.org/journals/bird-science/articles/10.3389/fbirs.2023.1214432/full\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/16063\n📷 Cajá-manga (CC BY)"
+        },
+        "x": "🐦 Bem-te-vi-rajado (Myiodynastes maculatus)\n\n💡 Das sete subespécies, só a mais ao sul, a solitarius, é conhecida por migrar.",
+        "threads": "🐦 Bem-te-vi-rajado\n🔬 Myiodynastes maculatus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Ela se reproduz no sul da América do Sul e passa o período não reprodutivo mais ao norte, especialmente na Amazônia.",
+        "mastodon": "🐦 Bem-te-vi-rajado\n🔬 Myiodynastes maculatus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Ela se reproduz no sul da América do Sul e passa o período não reprodutivo mais ao norte, especialmente na Amazônia.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Bem-te-vi-rajado\n🔬 Myiodynastes maculatus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Ela se reproduz no sul da América do Sul e passa o período não reprodutivo mais ao norte, especialmente na Amazônia.\n\n📚 Fontes:\nFrontiers in Bird Science (Barbosa et al., 2023): https://www.frontiersin.org/journals/bird-science/articles/10.3389/fbirs.2023.1214432/full\nWikiAves: https://www.wikiaves.com.br/wiki/bem-te-vi-rajado\n📷 Cajá-manga (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "bem-te-vi-rajado-10",
+      "categoria": "habitat",
+      "curto": "No Pantanal, chega no fim de julho para se reproduzir e, a partir de março, parte rumo ao norte da Amazônia.",
+      "longo": "O livro da Embrapa Pantanal sobre aves migratórias e nômades da região o lista entre os migrantes que se deslocam dentro do continente.",
+      "fontes": [
+        {
+          "titulo": "Embrapa Pantanal",
+          "url": "https://www.alice.cnptia.embrapa.br/bitstream/doc/784607/1/Livro033.pdf",
+          "trecho": "O bem-te-vi-rajado (Myiodinastes maculatus) é migratório no Pantanal, chegando ao final de julho, quando aí se reproduz. A partir de março começam a migrar para o norte da Amazônia",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Nunes e Tomas 2008, Aves migratórias e nômades ocorrentes no Pantanal (Embrapa Pantanal), texto extraído do PDF (cópia em lotes/fotos-tmp): parágrafo sobre o bem-te-vi-rajado (Antas e Palo Jr. 2004) e tabela com deslocamento INTRA"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/744810892/large.jpg",
+          "alt": "Um pássaro de peito claro todo listrado de escuro está pousado num galho fino, entre ramos sem folhas e o tronco de uma árvore coberto de liquens. A cabeça tem uma faixa escura no olho e o fundo é de folhagem verde clara.\n\nFoto: Wallace Carneiro Almeida (CC BY), via iNaturalist: https://www.inaturalist.org/observations/405491215"
+        },
+        "bluesky": {
+          "principal": "🐦 Bem-te-vi-rajado\n🔬 Myiodynastes maculatus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 No Pantanal, chega no fim de julho para se reproduzir e, a partir de março, parte rumo ao norte da Amazônia.",
+          "resposta": "📚 Fonte: Embrapa Pantanal\nhttps://www.alice.cnptia.embrapa.br/bitstream/doc/784607/1/Livro033.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/16063\n📷 Wallace Carneiro Almeida (CC BY)"
+        },
+        "x": "🐦 Bem-te-vi-rajado (Myiodynastes maculatus)\n\n💡 No Pantanal, chega no fim de julho para se reproduzir e, a partir de março, parte rumo ao norte da Amazônia.",
+        "threads": "🐦 Bem-te-vi-rajado\n🔬 Myiodynastes maculatus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O livro da Embrapa Pantanal sobre aves migratórias e nômades da região o lista entre os migrantes que se deslocam dentro do continente.",
+        "mastodon": "🐦 Bem-te-vi-rajado\n🔬 Myiodynastes maculatus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O livro da Embrapa Pantanal sobre aves migratórias e nômades da região o lista entre os migrantes que se deslocam dentro do continente.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Bem-te-vi-rajado\n🔬 Myiodynastes maculatus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O livro da Embrapa Pantanal sobre aves migratórias e nômades da região o lista entre os migrantes que se deslocam dentro do continente.\n\n📚 Fontes:\nEmbrapa Pantanal: https://www.alice.cnptia.embrapa.br/bitstream/doc/784607/1/Livro033.pdf\n📷 Wallace Carneiro Almeida (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "bem-te-vi-rajado-11",
+      "categoria": "aparencia",
+      "curto": "É o maior dos tiranídeos rajados: mede de 19 a 23 cm e tem bico enorme e cabeça desproporcional ao corpo.",
+      "longo": "Tem o tamanho do bem-te-vi comum, e machos e fêmeas têm a mesma plumagem.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/bem-te-vi-rajado",
+          "trecho": "A maior das espécies rajadas da família, destaca-se pelo enorme bico e cabeça desproporcional ao corpo. É do tamanho do bem-te-vi.",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves, Características (19 a 23 cm; maior das rajadas da família Tyrannidae; tamanho do bem-te-vi; sem dimorfismo sexual)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/588391339/large.jpg",
+          "alt": "De perfil e de bico aberto, um pássaro rajado de marrom e creme está pousado em cima de uma luminária de metal. Tem bico grosso, faixa escura no olho, sobrancelha clara e cauda de tom ferrugem; ao fundo, verde desfocado.\n\nFoto: Tom Field (CC BY), via iNaturalist: https://www.inaturalist.org/observations/325019924"
+        },
+        "bluesky": {
+          "principal": "🐦 Bem-te-vi-rajado\n🔬 Myiodynastes maculatus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 É o maior dos tiranídeos rajados: mede de 19 a 23 cm e tem bico enorme e cabeça desproporcional ao corpo.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/bem-te-vi-rajado\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/16063\n📷 Tom Field (CC BY)"
+        },
+        "x": "🐦 Bem-te-vi-rajado (Myiodynastes maculatus)\n\n💡 É o maior dos tiranídeos rajados: mede de 19 a 23 cm e tem bico enorme e cabeça desproporcional ao corpo.",
+        "threads": "🐦 Bem-te-vi-rajado\n🔬 Myiodynastes maculatus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Tem o tamanho do bem-te-vi comum, e machos e fêmeas têm a mesma plumagem.",
+        "mastodon": "🐦 Bem-te-vi-rajado\n🔬 Myiodynastes maculatus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Tem o tamanho do bem-te-vi comum, e machos e fêmeas têm a mesma plumagem.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Bem-te-vi-rajado\n🔬 Myiodynastes maculatus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Tem o tamanho do bem-te-vi comum, e machos e fêmeas têm a mesma plumagem.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/bem-te-vi-rajado\n📷 Tom Field (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "bem-te-vi-rajado-12",
+      "categoria": "papel-ecologico",
+      "curto": "Além de insetos, come frutos pequenos, como os da canela-amarela, e é um provável dispersor de sementes.",
+      "longo": "Também come as 'bananas' maduras da embaúba e os frutos e sementes da aroeira-do-campo.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/bem-te-vi-rajado",
+          "trecho": "também de pequenos frutos como o da canela-amarela, sendo um provável dispersor de sementes. Gosta muito também das bananas maduras da embaúba.",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves, Alimentação (canela-amarela, embaúba, aroeira-do-campo Schinus lentiscifolius)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/471015932/large.jpeg",
+          "alt": "Na sombra de uma mata, um pássaro rajado de marrom e branco está pousado num galho quebrado junto a um tronco claro, com a cauda ferrugem voltada para baixo. Ao redor há folhas verdes e cipós finos.\n\nFoto: Cajá-manga (CC BY), via iNaturalist: https://www.inaturalist.org/observations/262137495"
+        },
+        "bluesky": {
+          "principal": "🐦 Bem-te-vi-rajado\n🔬 Myiodynastes maculatus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Além de insetos, come frutos pequenos, como os da canela-amarela, e é um provável dispersor de sementes.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/bem-te-vi-rajado\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/16063\n📷 Cajá-manga (CC BY)"
+        },
+        "x": "🐦 Bem-te-vi-rajado (Myiodynastes maculatus)\n\n💡 Além de insetos, come frutos pequenos, como os da canela-amarela, e é um provável dispersor de sementes.",
+        "threads": "🐦 Bem-te-vi-rajado\n🔬 Myiodynastes maculatus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Também come as 'bananas' maduras da embaúba e os frutos e sementes da aroeira-do-campo.",
+        "mastodon": "🐦 Bem-te-vi-rajado\n🔬 Myiodynastes maculatus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Também come as 'bananas' maduras da embaúba e os frutos e sementes da aroeira-do-campo.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Bem-te-vi-rajado\n🔬 Myiodynastes maculatus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Também come as 'bananas' maduras da embaúba e os frutos e sementes da aroeira-do-campo.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/bem-te-vi-rajado\n📷 Cajá-manga (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "bem-te-vi-rajado-13",
+      "categoria": "reproducao",
+      "curto": "A fêmea constrói o ninho e choca os ovos por 16 ou 17 dias; depois, o casal se reveza para alimentar os filhotes.",
+      "longo": "Os filhotes deixam o ninho de 18 a 21 dias depois de nascer. O casal afasta predadores do ninho de forma agressiva.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/bem-te-vi-rajado",
+          "trecho": "A fêmea é encarregada tanto da construção do ninho quanto da incubação, que leva 16 ou 17 dias. O casal se reveza na alimentação dos filhotes",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves, Reprodução (incubação de 16 ou 17 dias; filhotes saem com 18 a 21 dias; casal afasta predadores agressivamente)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/744810892/large.jpg",
+          "alt": "Um pássaro de peito claro todo listrado de escuro está pousado num galho fino, entre ramos sem folhas e o tronco de uma árvore coberto de liquens. A cabeça tem uma faixa escura no olho e o fundo é de folhagem verde clara.\n\nFoto: Wallace Carneiro Almeida (CC BY), via iNaturalist: https://www.inaturalist.org/observations/405491215"
+        },
+        "bluesky": {
+          "principal": "🐦 Bem-te-vi-rajado\n🔬 Myiodynastes maculatus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A fêmea constrói o ninho e choca os ovos por 16 ou 17 dias; depois, o casal se reveza para alimentar os filhotes.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/bem-te-vi-rajado\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/16063\n📷 Wallace Carneiro Almeida (CC BY)"
+        },
+        "x": "🐦 Bem-te-vi-rajado (Myiodynastes maculatus)\n\n💡 A fêmea constrói o ninho e choca os ovos por 16 ou 17 dias; depois, o casal se reveza para alimentar os filhotes.",
+        "threads": "🐦 Bem-te-vi-rajado\n🔬 Myiodynastes maculatus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Os filhotes deixam o ninho de 18 a 21 dias depois de nascer. O casal afasta predadores do ninho de forma agressiva.",
+        "mastodon": "🐦 Bem-te-vi-rajado\n🔬 Myiodynastes maculatus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Os filhotes deixam o ninho de 18 a 21 dias depois de nascer. O casal afasta predadores do ninho de forma agressiva.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Bem-te-vi-rajado\n🔬 Myiodynastes maculatus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Os filhotes deixam o ninho de 18 a 21 dias depois de nascer. O casal afasta predadores do ninho de forma agressiva.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/bem-te-vi-rajado\n📷 Wallace Carneiro Almeida (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "bem-te-vi-rajado-14",
+      "categoria": "habitat",
+      "curto": "Num parque urbano de São Paulo, cada bem-te-vi-rajado usou em média cerca de 5,4 hectares na época de reprodução.",
+      "longo": "O estudo acompanhou três adultos anilhados no Parque Ecológico do Tietê, na temporada 2017–2018. Eles ficaram mais na copa e no estrato médio e preferiram áreas de mata a árvores isoladas.",
+      "fontes": [
+        {
+          "titulo": "Revista Brasileira de Ornitologia (Vitorio et al., 2019)",
+          "url": "https://repositorio.unesp.br/entities/publication/be3d35d3-75b5-4300-accc-9926140777d2/full",
+          "trecho": "Home range size was 5.40 +/- 2.45 ha (95% kernel density) and 2.46 +/- 1.70 ha (50% kernel density).",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo de Vitorio, Frenedozo e Barbosa 2019 (Rev. Bras. Ornitol. 27(2): 115-121) no repositório da Unesp: três adultos anilhados, temporada reprodutiva 2017–2018, Parque Ecológico do Tietê; área de vida 5,40 ± 2,45 ha (kernel 95%); uso de copa e estrato médio; preferência por áreas florestadas"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/588391339/large.jpg",
+          "alt": "De perfil e de bico aberto, um pássaro rajado de marrom e creme está pousado em cima de uma luminária de metal. Tem bico grosso, faixa escura no olho, sobrancelha clara e cauda de tom ferrugem; ao fundo, verde desfocado.\n\nFoto: Tom Field (CC BY), via iNaturalist: https://www.inaturalist.org/observations/325019924"
+        },
+        "bluesky": {
+          "principal": "🐦 Bem-te-vi-rajado\n🔬 Myiodynastes maculatus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Num parque urbano de São Paulo, cada bem-te-vi-rajado usou em média cerca de 5,4 hectares na época de reprodução.",
+          "resposta": "📚 Fonte: Revista Brasileira de Ornitologia (Vitorio et al., 2019)\nhttps://repositorio.unesp.br/entities/publication/be3d35d3-75b5-4300-accc-9926140777d2/full\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/16063\n📷 Tom Field (CC BY)"
+        },
+        "x": "🐦 Bem-te-vi-rajado (Myiodynastes maculatus)\n\n💡 Num parque urbano de São Paulo, cada bem-te-vi-rajado usou em média cerca de 5,4 hectares na época de reprodução.",
+        "threads": "🐦 Bem-te-vi-rajado\n🔬 Myiodynastes maculatus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O estudo acompanhou três adultos anilhados no Parque Ecológico do Tietê, na temporada 2017–2018. Eles ficaram mais na copa e no estrato médio e preferiram áreas de mata a árvores isoladas.",
+        "mastodon": "🐦 Bem-te-vi-rajado\n🔬 Myiodynastes maculatus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O estudo acompanhou três adultos anilhados no Parque Ecológico do Tietê, na temporada 2017–2018. Eles ficaram mais na copa e no estrato médio e preferiram áreas de mata a árvores isoladas.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Bem-te-vi-rajado\n🔬 Myiodynastes maculatus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O estudo acompanhou três adultos anilhados no Parque Ecológico do Tietê, na temporada 2017–2018. Eles ficaram mais na copa e no estrato médio e preferiram áreas de mata a árvores isoladas.\n\n📚 Fontes:\nRevista Brasileira de Ornitologia (Vitorio et al., 2019): https://repositorio.unesp.br/entities/publication/be3d35d3-75b5-4300-accc-9926140777d2/full\n📷 Tom Field (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "bem-te-vi-rajado-15",
+      "categoria": "conservacao",
+      "curto": "Parques urbanos pequenos costumam ter poucas árvores velhas ou mortas com ocos, o que pode limitar seus ninhos.",
+      "longo": "Mesmo assim, as áreas verdes urbanas parecem oferecer recursos suficientes para a espécie se reproduzir. Nesses parques, gatos domésticos e outros predadores invasores são comuns, o que pode afetar a volta das aves ao mesmo local.",
+      "fontes": [
+        {
+          "titulo": "Frontiers in Bird Science (Barbosa et al., 2023)",
+          "url": "https://www.frontiersin.org/journals/bird-science/articles/10.3389/fbirs.2023.1214432/full",
+          "trecho": "small urban parks usually have only a few old or dead trees that can provide nesting cavities, which could potentially decrease their breeding success",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Barbosa et al. 2023, item 4.2: poucas árvores velhas ou mortas com cavidades; áreas urbanas parecem ter recursos suficientes para reproduzir; gatos domésticos e predadores invasores prevalentes em parques pequenos"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/471015932/large.jpeg",
+          "alt": "Na sombra de uma mata, um pássaro rajado de marrom e branco está pousado num galho quebrado junto a um tronco claro, com a cauda ferrugem voltada para baixo. Ao redor há folhas verdes e cipós finos.\n\nFoto: Cajá-manga (CC BY), via iNaturalist: https://www.inaturalist.org/observations/262137495"
+        },
+        "bluesky": {
+          "principal": "🐦 Bem-te-vi-rajado\n🔬 Myiodynastes maculatus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Parques urbanos pequenos costumam ter poucas árvores velhas ou mortas com ocos, o que pode limitar seus ninhos.",
+          "resposta": "📚 Fonte: Frontiers in Bird Science (Barbosa et al., 2023)\nhttps://www.frontiersin.org/journals/bird-science/articles/10.3389/fbirs.2023.1214432/full\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/16063\n📷 Cajá-manga (CC BY)"
+        },
+        "x": "🐦 Bem-te-vi-rajado (Myiodynastes maculatus)\n\n💡 Parques urbanos pequenos costumam ter poucas árvores velhas ou mortas com ocos, o que pode limitar seus ninhos.",
+        "threads": "🐦 Bem-te-vi-rajado\n🔬 Myiodynastes maculatus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Mesmo assim, as áreas verdes urbanas parecem oferecer recursos suficientes para a espécie se reproduzir. Nesses parques, gatos domésticos e outros predadores invasores são comuns, o que pode afetar a volta das aves ao mesmo local.",
+        "mastodon": "🐦 Bem-te-vi-rajado\n🔬 Myiodynastes maculatus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Mesmo assim, as áreas verdes urbanas parecem oferecer recursos suficientes para a espécie se reproduzir. Nesses parques, gatos domésticos e outros predadores invasores são comuns, o que pode afetar a volta das aves ao mesmo local.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Bem-te-vi-rajado\n🔬 Myiodynastes maculatus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Mesmo assim, as áreas verdes urbanas parecem oferecer recursos suficientes para a espécie se reproduzir. Nesses parques, gatos domésticos e outros predadores invasores são comuns, o que pode afetar a volta das aves ao mesmo local.\n\n📚 Fontes:\nFrontiers in Bird Science (Barbosa et al., 2023): https://www.frontiersin.org/journals/bird-science/articles/10.3389/fbirs.2023.1214432/full\n📷 Cajá-manga (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "bem-te-vi-rajado-16",
+      "categoria": "ciencia",
+      "curto": "O nome científico significa algo como 'governante das moscas manchado'.",
+      "longo": "Myiodynastes junta as palavras gregas para mosca e governante, e maculatus vem do latim para manchado.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/bem-te-vi-rajado",
+          "trecho": "do grego muia = mosca; e de dunastës = governante; e do latim = maculatus, macula = manchado, com manchas, mancha. ⇒ Governante das moscas manchado",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves, seção Nome Científico"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/744810892/large.jpg",
+          "alt": "Um pássaro de peito claro todo listrado de escuro está pousado num galho fino, entre ramos sem folhas e o tronco de uma árvore coberto de liquens. A cabeça tem uma faixa escura no olho e o fundo é de folhagem verde clara.\n\nFoto: Wallace Carneiro Almeida (CC BY), via iNaturalist: https://www.inaturalist.org/observations/405491215"
+        },
+        "bluesky": {
+          "principal": "🐦 Bem-te-vi-rajado\n🔬 Myiodynastes maculatus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O nome científico significa algo como 'governante das moscas manchado'.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/bem-te-vi-rajado\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/16063\n📷 Wallace Carneiro Almeida (CC BY)"
+        },
+        "x": "🐦 Bem-te-vi-rajado (Myiodynastes maculatus)\n\n💡 O nome científico significa algo como 'governante das moscas manchado'.",
+        "threads": "🐦 Bem-te-vi-rajado\n🔬 Myiodynastes maculatus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Myiodynastes junta as palavras gregas para mosca e governante, e maculatus vem do latim para manchado.",
+        "mastodon": "🐦 Bem-te-vi-rajado\n🔬 Myiodynastes maculatus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Myiodynastes junta as palavras gregas para mosca e governante, e maculatus vem do latim para manchado.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Bem-te-vi-rajado\n🔬 Myiodynastes maculatus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Myiodynastes junta as palavras gregas para mosca e governante, e maculatus vem do latim para manchado.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/bem-te-vi-rajado\n📷 Wallace Carneiro Almeida (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "bem-te-vi-rajado-17",
+      "categoria": "ciencia",
+      "curto": "Observadores de aves ajudaram cientistas a reencontrar bem-te-vis-rajados anilhados em São Paulo e Guararema.",
+      "longo": "Os pesquisadores divulgaram o estudo num jornal local e nas redes sociais, porque a região tem o maior número de observadores de aves do Brasil. As aves levavam anilhas coloridas, que permitem identificar cada uma.",
+      "fontes": [
+        {
+          "titulo": "Frontiers in Bird Science (Barbosa et al., 2023)",
+          "url": "https://www.frontiersin.org/journals/bird-science/articles/10.3389/fbirs.2023.1214432/full",
+          "trecho": "Citizen scientists located and reported to us ringed birds in Guararema and São Paulo.",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Barbosa et al. 2023, itens 2.2 (anilhas coloridas para identificação individual; divulgação em jornal local e redes sociais; região com o maior número de observadores do Brasil) e 3.1 (cientistas cidadãos localizaram aves em Guararema e São Paulo)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/588391339/large.jpg",
+          "alt": "De perfil e de bico aberto, um pássaro rajado de marrom e creme está pousado em cima de uma luminária de metal. Tem bico grosso, faixa escura no olho, sobrancelha clara e cauda de tom ferrugem; ao fundo, verde desfocado.\n\nFoto: Tom Field (CC BY), via iNaturalist: https://www.inaturalist.org/observations/325019924"
+        },
+        "bluesky": {
+          "principal": "🐦 Bem-te-vi-rajado\n🔬 Myiodynastes maculatus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Observadores de aves ajudaram cientistas a reencontrar bem-te-vis-rajados anilhados em São Paulo e Guararema.",
+          "resposta": "📚 Fonte: Frontiers in Bird Science (Barbosa et al., 2023)\nhttps://www.frontiersin.org/journals/bird-science/articles/10.3389/fbirs.2023.1214432/full\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/16063\n📷 Tom Field (CC BY)"
+        },
+        "x": "🐦 Bem-te-vi-rajado (Myiodynastes maculatus)\n\n💡 Observadores de aves ajudaram cientistas a reencontrar bem-te-vis-rajados anilhados em São Paulo e Guararema.",
+        "threads": "🐦 Bem-te-vi-rajado\n🔬 Myiodynastes maculatus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Os pesquisadores divulgaram o estudo num jornal local e nas redes sociais, porque a região tem o maior número de observadores de aves do Brasil. As aves levavam anilhas coloridas, que permitem identificar cada uma.",
+        "mastodon": "🐦 Bem-te-vi-rajado\n🔬 Myiodynastes maculatus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Os pesquisadores divulgaram o estudo num jornal local e nas redes sociais, porque a região tem o maior número de observadores de aves do Brasil. As aves levavam anilhas coloridas, que permitem identificar cada uma.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Bem-te-vi-rajado\n🔬 Myiodynastes maculatus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Os pesquisadores divulgaram o estudo num jornal local e nas redes sociais, porque a região tem o maior número de observadores de aves do Brasil. As aves levavam anilhas coloridas, que permitem identificar cada uma.\n\n📚 Fontes:\nFrontiers in Bird Science (Barbosa et al., 2023): https://www.frontiersin.org/journals/bird-science/articles/10.3389/fbirs.2023.1214432/full\n📷 Tom Field (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "bem-te-vi-rajado-18",
+      "categoria": "comportamento",
+      "curto": "Vive em casais ou grupos familiares, que são muito agressivos com outros bem-te-vis-rajados.",
+      "longo": "Costuma ser solitário e quieto, e canta com mais intensidade ao entardecer ou nas primeiras horas do dia. A vocalização é uma série de guinchos repetidos.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/bem-te-vi-rajado",
+          "trecho": "Vive em casais ou grupos familiares, muito agressivos com outros bem-te-vis-rajados.",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves: introdução ('geralmente solitária e quieta, cantando com mais intensidade ao entardecer ou nas primeiras horas do dia') e Hábitos (casais ou grupos familiares agressivos; série de guinchos repetidos)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/471015932/large.jpeg",
+          "alt": "Na sombra de uma mata, um pássaro rajado de marrom e branco está pousado num galho quebrado junto a um tronco claro, com a cauda ferrugem voltada para baixo. Ao redor há folhas verdes e cipós finos.\n\nFoto: Cajá-manga (CC BY), via iNaturalist: https://www.inaturalist.org/observations/262137495"
+        },
+        "bluesky": {
+          "principal": "🐦 Bem-te-vi-rajado\n🔬 Myiodynastes maculatus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Vive em casais ou grupos familiares, que são muito agressivos com outros bem-te-vis-rajados.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/bem-te-vi-rajado\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/16063\n📷 Cajá-manga (CC BY)"
+        },
+        "x": "🐦 Bem-te-vi-rajado (Myiodynastes maculatus)\n\n💡 Vive em casais ou grupos familiares, que são muito agressivos com outros bem-te-vis-rajados.",
+        "threads": "🐦 Bem-te-vi-rajado\n🔬 Myiodynastes maculatus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Costuma ser solitário e quieto, e canta com mais intensidade ao entardecer ou nas primeiras horas do dia. A vocalização é uma série de guinchos repetidos.",
+        "mastodon": "🐦 Bem-te-vi-rajado\n🔬 Myiodynastes maculatus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Costuma ser solitário e quieto, e canta com mais intensidade ao entardecer ou nas primeiras horas do dia. A vocalização é uma série de guinchos repetidos.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Bem-te-vi-rajado\n🔬 Myiodynastes maculatus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Costuma ser solitário e quieto, e canta com mais intensidade ao entardecer ou nas primeiras horas do dia. A vocalização é uma série de guinchos repetidos.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/bem-te-vi-rajado\n📷 Cajá-manga (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "bem-te-vi-rajado-19",
+      "categoria": "habitat",
+      "curto": "Vive no interior de matas ciliares, cerradões, cambarazais e matas secas, e às vezes aparece no cerrado denso.",
+      "longo": "A espécie ocorre do México à Argentina, em todos os países da América do Sul, menos o Chile.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/bem-te-vi-rajado",
+          "trecho": "Habita a parte interna das matas ciliares, cerradões, cambarazais e matas secas. Ocasionalmente, aparece em áreas de cerrado denso.",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves, Hábitos e Distribuição Geográfica (do México à Argentina, todos os países sul-americanos exceto o Chile)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/744810892/large.jpg",
+          "alt": "Um pássaro de peito claro todo listrado de escuro está pousado num galho fino, entre ramos sem folhas e o tronco de uma árvore coberto de liquens. A cabeça tem uma faixa escura no olho e o fundo é de folhagem verde clara.\n\nFoto: Wallace Carneiro Almeida (CC BY), via iNaturalist: https://www.inaturalist.org/observations/405491215"
+        },
+        "bluesky": {
+          "principal": "🐦 Bem-te-vi-rajado\n🔬 Myiodynastes maculatus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Vive no interior de matas ciliares, cerradões, cambarazais e matas secas, e às vezes aparece no cerrado denso.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/bem-te-vi-rajado\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/16063\n📷 Wallace Carneiro Almeida (CC BY)"
+        },
+        "x": "🐦 Bem-te-vi-rajado (Myiodynastes maculatus)\n\n💡 Vive no interior de matas ciliares, cerradões, cambarazais e matas secas, e às vezes aparece no cerrado denso.",
+        "threads": "🐦 Bem-te-vi-rajado\n🔬 Myiodynastes maculatus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A espécie ocorre do México à Argentina, em todos os países da América do Sul, menos o Chile.",
+        "mastodon": "🐦 Bem-te-vi-rajado\n🔬 Myiodynastes maculatus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A espécie ocorre do México à Argentina, em todos os países da América do Sul, menos o Chile.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Bem-te-vi-rajado\n🔬 Myiodynastes maculatus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A espécie ocorre do México à Argentina, em todos os países da América do Sul, menos o Chile.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/bem-te-vi-rajado\n📷 Wallace Carneiro Almeida (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    }
+  ],
+  "atualizado_em": "2026-12-10",
+  "inaturalist_taxon_id": 16063
+}

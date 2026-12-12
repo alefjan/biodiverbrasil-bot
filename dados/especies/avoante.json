@@ -1,0 +1,719 @@
+{
+  "id": "avoante",
+  "nome": "avoante",
+  "artigo": "a",
+  "cientifico": "Zenaida auriculata",
+  "grupo": "ave",
+  "emoji": "🐦",
+  "tipo": "conhecida",
+  "outros_nomes": [
+    "pomba-de-bando",
+    "arribaçã",
+    "pomba-amargosa",
+    "pararé",
+    "bairari",
+    "avoete"
+  ],
+  "biomas": [
+    "Caatinga",
+    "Cerrado",
+    "Mata Atlântica",
+    "Amazônia",
+    "Pantanal",
+    "Pampa"
+  ],
+  "endemica_brasil": false,
+  "status_brasil": {
+    "sigla": "LC",
+    "fonte": {
+      "titulo": "ICMBio – Livro Vermelho (via SiBBr)",
+      "url": "https://specieslist.sibbr.gov.br/speciesListItem/list/drt1572557301581"
+    },
+    "nota": "Pouco Preocupante (LC) na avaliação nacional do ICMBio (ano 2012), conferida pela API do SiBBr (lista drt1572557301581, item 'Zenaida auriculata (Des Murs, 1847)', nome comum 'avoante', status LC) em 10/12/2026. Não consta do Anexo I da Portaria MMA 1.704/2026 (lista nacional da fauna ameaçada vigente, conferida no texto do PDF). Biomas: o WikiAves diz que ocorre em todo o Brasil, originalmente em caatinga, cerrado e campos, com subespécies no Pará (Marajó, Santarém), no Nordeste e no Centro-Sul; sem fonte textual por bioma: conferir Pantanal e Pampa."
+  },
+  "fotos": [
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/181530962/large.jpeg",
+      "autor": "Vinicius Augusto De Souza",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/107882052",
+      "largura": 2048,
+      "altura": 1536,
+      "descricao": "Uma avoante pousada num fio elétrico, de corpo rosado-bege e asas pardas com manchas pretas. Atrás do olho há uma pequena mancha escura, os pés são rosa-vivo e o fundo é de folhagem verde desfocada."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/537679146/large.jpg",
+      "autor": "Miguel A. Paixão",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/298499042",
+      "largura": 1150,
+      "altura": 2048,
+      "descricao": "Uma avoante vista de frente num galho seco, contra o céu azul, com o peito bege-rosado e a cauda comprida de pontas claras. Os pés vermelhos seguram o galho e as asas escuras aparecem dos lados."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/595925820/large.jpg",
+      "autor": "Luciano Silveira",
+      "licenca": "cc-by-sa",
+      "link": "https://www.inaturalist.org/observations/328821697",
+      "largura": 2048,
+      "altura": 1365,
+      "descricao": "Uma avoante de penas eriçadas, toda em tom rosado-acinzentado, pousada num galho grosso de casca clara. Ao fundo há ramos de folhas finas e algumas flores amarelas desfocadas."
+    }
+  ],
+  "fatos": [
+    {
+      "id": "avoante-01",
+      "categoria": "recorde",
+      "curto": "Na Caatinga, colônias de avoante chegam a reunir até 5 milhões de aves fazendo ninho no chão, numa faixa de uns 5 km.",
+      "longo": "Essas colônias temporárias ocupam áreas de cerca de 5 km por 1 km. Ali as avoantes fazem ninhos no próprio solo, todas mais ou menos ao mesmo tempo. A multidão ajuda a compensar as perdas para os predadores.",
+      "fontes": [
+        {
+          "titulo": "Animal Diversity Web",
+          "url": "https://animaldiversity.org/accounts/Zenaida_auriculata/"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "ADW (Houvener), Reproduction: colônias na caatinga brasileira de até 5 milhões de indivíduos, ~5 km × 1 km, ninhos no chão; alta densidade e sincronia compensam predação"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/181530962/large.jpeg",
+          "alt": "Uma avoante pousada num fio elétrico, de corpo rosado-bege e asas pardas com manchas pretas. Atrás do olho há uma pequena mancha escura, os pés são rosa-vivo e o fundo é de folhagem verde desfocada.\n\nFoto: Vinicius Augusto De Souza (CC BY), via iNaturalist: https://www.inaturalist.org/observations/107882052"
+        },
+        "bluesky": {
+          "principal": "🐦 Avoante\n🔬 Zenaida auriculata\n🌳 Caatinga · Cerrado · Mata Atlântica · Amazônia · Pantanal · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Na Caatinga, colônias de avoante chegam a reunir até 5 milhões de aves fazendo ninho no chão, numa faixa de uns 5 km.",
+          "resposta": "📚 Fonte: Animal Diversity Web\nhttps://animaldiversity.org/accounts/Zenaida_auriculata/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/3439\n📷 Vinicius Augusto De Souza (CC BY)"
+        },
+        "x": "🐦 Avoante (Zenaida auriculata)\n\n💡 Na Caatinga, colônias de avoante chegam a reunir até 5 milhões de aves fazendo ninho no chão, numa faixa de uns 5 km.",
+        "threads": "🐦 Avoante\n🔬 Zenaida auriculata\n🌳 Caatinga · Cerrado · Mata Atlântica · Amazônia · Pantanal · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Essas colônias temporárias ocupam áreas de cerca de 5 km por 1 km. Ali as avoantes fazem ninhos no próprio solo, todas mais ou menos ao mesmo tempo. A multidão ajuda a compensar as perdas para os predadores.",
+        "mastodon": "🐦 Avoante\n🔬 Zenaida auriculata\n🌳 Caatinga · Cerrado · Mata Atlântica · Amazônia · Pantanal · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Essas colônias temporárias ocupam áreas de cerca de 5 km por 1 km. Ali as avoantes fazem ninhos no próprio solo, todas mais ou menos ao mesmo tempo. A multidão ajuda a compensar as perdas para os predadores.\n\n#BiodiversidadeBrasileira #Aves #Caatinga",
+        "instagram": "🐦 Avoante\n🔬 Zenaida auriculata\n🌳 Caatinga · Cerrado · Mata Atlântica · Amazônia · Pantanal · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Essas colônias temporárias ocupam áreas de cerca de 5 km por 1 km. Ali as avoantes fazem ninhos no próprio solo, todas mais ou menos ao mesmo tempo. A multidão ajuda a compensar as perdas para os predadores.\n\n📚 Fontes:\nAnimal Diversity Web: https://animaldiversity.org/accounts/Zenaida_auriculata/\n📷 Vinicius Augusto De Souza (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Caatinga"
+      }
+    },
+    {
+      "id": "avoante-02",
+      "categoria": "comportamento",
+      "curto": "No sertão, a avoante viaja seguindo as chuvas: chega ao Ceará entre o fim de fevereiro e o começo de março.",
+      "longo": "Por isso é chamada de ave de arribação. A migração parte de Pernambuco e do Piauí e alcança os Inhamuns, no Ceará, onde as aves se reproduzem em encostas de serra e chapadas de difícil acesso. Depois que os filhotes voam, os bandos se dispersam.",
+      "fontes": [
+        {
+          "titulo": "Diário do Nordeste (2004)",
+          "url": "https://diariodonordeste.verdesmares.com.br/regiao/avoantes-completam-ciclo-no-ceara-1.650607"
+        },
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/avoante"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Diário do Nordeste (18/05/2004): migração começa em PE e PI, chega ao Ceará no fim de fevereiro/início de março, acompanha as chuvas, reprodução nos Inhamuns em áreas de difícil acesso, dispersão após os filhotes voarem; WikiAves: migratória no Nordeste conforme as secas"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/537679146/large.jpg",
+          "alt": "Uma avoante vista de frente num galho seco, contra o céu azul, com o peito bege-rosado e a cauda comprida de pontas claras. Os pés vermelhos seguram o galho e as asas escuras aparecem dos lados.\n\nFoto: Miguel A. Paixão (CC BY), via iNaturalist: https://www.inaturalist.org/observations/298499042"
+        },
+        "bluesky": {
+          "principal": "🐦 Avoante\n🔬 Zenaida auriculata\n🌳 Caatinga · Cerrado · Mata Atlântica · Amazônia · Pantanal · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 No sertão, a avoante viaja seguindo as chuvas: chega ao Ceará entre o fim de fevereiro e o começo de março.",
+          "resposta": "📚 Fonte: Diário do Nordeste (2004)\nhttps://diariodonordeste.verdesmares.com.br/regiao/avoantes-completam-ciclo-no-ceara-1.650607\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/3439\n📷 Miguel A. Paixão (CC BY)"
+        },
+        "x": "🐦 Avoante (Zenaida auriculata)\n\n💡 No sertão, a avoante viaja seguindo as chuvas: chega ao Ceará entre o fim de fevereiro e o começo de março.",
+        "threads": "🐦 Avoante\n🔬 Zenaida auriculata\n🌳 Caatinga · Cerrado · Mata Atlântica · Amazônia · Pantanal · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Por isso é chamada de ave de arribação. A migração parte de Pernambuco e do Piauí e alcança os Inhamuns, no Ceará, onde as aves se reproduzem em encostas de serra e chapadas de difícil acesso. Depois que os filhotes voam, os bandos se dispersam.",
+        "mastodon": "🐦 Avoante\n🔬 Zenaida auriculata\n🌳 Caatinga · Cerrado · Mata Atlântica · Amazônia · Pantanal · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Por isso é chamada de ave de arribação. A migração parte de Pernambuco e do Piauí e alcança os Inhamuns, no Ceará, onde as aves se reproduzem em encostas de serra e chapadas de difícil acesso. Depois que os filhotes voam, os bandos se dispersam.\n\n#BiodiversidadeBrasileira #Aves #Caatinga",
+        "instagram": "🐦 Avoante\n🔬 Zenaida auriculata\n🌳 Caatinga · Cerrado · Mata Atlântica · Amazônia · Pantanal · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Por isso é chamada de ave de arribação. A migração parte de Pernambuco e do Piauí e alcança os Inhamuns, no Ceará, onde as aves se reproduzem em encostas de serra e chapadas de difícil acesso. Depois que os filhotes voam, os bandos se dispersam.\n\n📚 Fontes:\nDiário do Nordeste (2004): https://diariodonordeste.verdesmares.com.br/regiao/avoantes-completam-ciclo-no-ceara-1.650607\nWikiAves: https://www.wikiaves.com.br/wiki/avoante\n📷 Miguel A. Paixão (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Caatinga"
+      }
+    },
+    {
+      "id": "avoante-03",
+      "categoria": "alimentacao",
+      "curto": "Os filhotes recebem “leite do papo”, um alimento nutritivo produzido no papo dos próprios pais.",
+      "longo": "Nos primeiros dias, os filhotes recebem esse alimento rico produzido no papo dos adultos. Depois passam a comer sementes. Macho e fêmea criam os filhotes juntos.",
+      "fontes": [
+        {
+          "titulo": "Animal Diversity Web",
+          "url": "https://animaldiversity.org/accounts/Zenaida_auriculata/"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "ADW, Reproduction: filhotes alimentados inicialmente com crop milk e depois com sementes; casais monogâmicos criam juntos."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/595925820/large.jpg",
+          "alt": "Uma avoante de penas eriçadas, toda em tom rosado-acinzentado, pousada num galho grosso de casca clara. Ao fundo há ramos de folhas finas e algumas flores amarelas desfocadas.\n\nFoto: Luciano Silveira (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/328821697"
+        },
+        "bluesky": {
+          "principal": "🐦 Avoante\n🔬 Zenaida auriculata\n🌳 Caatinga · Cerrado · Mata Atlântica · Amazônia · Pantanal · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Os filhotes recebem “leite do papo”, um alimento nutritivo produzido no papo dos próprios pais.",
+          "resposta": "📚 Fonte: Animal Diversity Web\nhttps://animaldiversity.org/accounts/Zenaida_auriculata/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/3439\n📷 Luciano Silveira (CC BY-SA)"
+        },
+        "x": "🐦 Avoante (Zenaida auriculata)\n\n💡 Os filhotes recebem “leite do papo”, um alimento nutritivo produzido no papo dos próprios pais.",
+        "threads": "🐦 Avoante\n🔬 Zenaida auriculata\n🌳 Caatinga · Cerrado · Mata Atlântica · Amazônia · Pantanal · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Nos primeiros dias, os filhotes recebem esse alimento rico produzido no papo dos adultos. Depois passam a comer sementes. Macho e fêmea criam os filhotes juntos.",
+        "mastodon": "🐦 Avoante\n🔬 Zenaida auriculata\n🌳 Caatinga · Cerrado · Mata Atlântica · Amazônia · Pantanal · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Nos primeiros dias, os filhotes recebem esse alimento rico produzido no papo dos adultos. Depois passam a comer sementes. Macho e fêmea criam os filhotes juntos.\n\n#BiodiversidadeBrasileira #Aves #Caatinga",
+        "instagram": "🐦 Avoante\n🔬 Zenaida auriculata\n🌳 Caatinga · Cerrado · Mata Atlântica · Amazônia · Pantanal · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Nos primeiros dias, os filhotes recebem esse alimento rico produzido no papo dos adultos. Depois passam a comer sementes. Macho e fêmea criam os filhotes juntos.\n\n📚 Fontes:\nAnimal Diversity Web: https://animaldiversity.org/accounts/Zenaida_auriculata/\n📷 Luciano Silveira (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Caatinga"
+      }
+    },
+    {
+      "id": "avoante-04",
+      "categoria": "reproducao",
+      "curto": "Nas grandes colônias da Caatinga, a reprodução é tão sincronizada que tudo termina em até 60 dias.",
+      "longo": "Milhares de casais botam quase ao mesmo tempo, e em cerca de dois meses a colônia se desfaz. Os ovos são chocados por cerca de 14 dias, e os filhotes deixam o ninho com 12 a 15 dias.",
+      "fontes": [
+        {
+          "titulo": "Animal Diversity Web",
+          "url": "https://animaldiversity.org/accounts/Zenaida_auriculata/"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "ADW, Reproduction: reprodução sincronizada nas colônias da caatinga, dispersão em até 60 dias; incubação ~14 dias; fledging 12–15 dias"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/181530962/large.jpeg",
+          "alt": "Uma avoante pousada num fio elétrico, de corpo rosado-bege e asas pardas com manchas pretas. Atrás do olho há uma pequena mancha escura, os pés são rosa-vivo e o fundo é de folhagem verde desfocada.\n\nFoto: Vinicius Augusto De Souza (CC BY), via iNaturalist: https://www.inaturalist.org/observations/107882052"
+        },
+        "bluesky": {
+          "principal": "🐦 Avoante\n🔬 Zenaida auriculata\n🌳 Caatinga · Cerrado · Mata Atlântica · Amazônia · Pantanal · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Nas grandes colônias da Caatinga, a reprodução é tão sincronizada que tudo termina em até 60 dias.",
+          "resposta": "📚 Fonte: Animal Diversity Web\nhttps://animaldiversity.org/accounts/Zenaida_auriculata/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/3439\n📷 Vinicius Augusto De Souza (CC BY)"
+        },
+        "x": "🐦 Avoante (Zenaida auriculata)\n\n💡 Nas grandes colônias da Caatinga, a reprodução é tão sincronizada que tudo termina em até 60 dias.",
+        "threads": "🐦 Avoante\n🔬 Zenaida auriculata\n🌳 Caatinga · Cerrado · Mata Atlântica · Amazônia · Pantanal · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Milhares de casais botam quase ao mesmo tempo, e em cerca de dois meses a colônia se desfaz. Os ovos são chocados por cerca de 14 dias, e os filhotes deixam o ninho com 12 a 15 dias.",
+        "mastodon": "🐦 Avoante\n🔬 Zenaida auriculata\n🌳 Caatinga · Cerrado · Mata Atlântica · Amazônia · Pantanal · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Milhares de casais botam quase ao mesmo tempo, e em cerca de dois meses a colônia se desfaz. Os ovos são chocados por cerca de 14 dias, e os filhotes deixam o ninho com 12 a 15 dias.\n\n#BiodiversidadeBrasileira #Aves #Caatinga",
+        "instagram": "🐦 Avoante\n🔬 Zenaida auriculata\n🌳 Caatinga · Cerrado · Mata Atlântica · Amazônia · Pantanal · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Milhares de casais botam quase ao mesmo tempo, e em cerca de dois meses a colônia se desfaz. Os ovos são chocados por cerca de 14 dias, e os filhotes deixam o ninho com 12 a 15 dias.\n\n📚 Fontes:\nAnimal Diversity Web: https://animaldiversity.org/accounts/Zenaida_auriculata/\n📷 Vinicius Augusto De Souza (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Caatinga"
+      }
+    },
+    {
+      "id": "avoante-05",
+      "categoria": "cultura",
+      "curto": "Arribaçã, pomba-de-bando, pararé, bairari, pomba-amargosa: a mesma ave tem dezenas de nomes pelo Brasil.",
+      "longo": "No Nordeste é avoante ou arribaçã; em São Paulo e no Paraná, pomba-amargosa. Há ainda pombinha, rolinha, avoete e outros nomes regionais. Avoante é o nome adotado pelo WikiAves.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/avoante"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves, Nomes: avoante, pomba-de-bando, pombinha, arribaçã, bairari, pararé, rolinha, avoete; pomba-amargosa em SP e PR"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/537679146/large.jpg",
+          "alt": "Uma avoante vista de frente num galho seco, contra o céu azul, com o peito bege-rosado e a cauda comprida de pontas claras. Os pés vermelhos seguram o galho e as asas escuras aparecem dos lados.\n\nFoto: Miguel A. Paixão (CC BY), via iNaturalist: https://www.inaturalist.org/observations/298499042"
+        },
+        "bluesky": {
+          "principal": "🐦 Avoante\n🔬 Zenaida auriculata\n🌳 Caatinga · Cerrado · Mata Atlântica · Amazônia · Pantanal · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Arribaçã, pomba-de-bando, pararé, bairari, pomba-amargosa: a mesma ave tem dezenas de nomes pelo Brasil.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/avoante\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/3439\n📷 Miguel A. Paixão (CC BY)"
+        },
+        "x": "🐦 Avoante (Zenaida auriculata)\n\n💡 Arribaçã, pomba-de-bando, pararé, bairari, pomba-amargosa: a mesma ave tem dezenas de nomes pelo Brasil.",
+        "threads": "🐦 Avoante\n🔬 Zenaida auriculata\n🌳 Caatinga · Cerrado · Mata Atlântica · Amazônia · Pantanal · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 No Nordeste é avoante ou arribaçã; em São Paulo e no Paraná, pomba-amargosa. Há ainda pombinha, rolinha, avoete e outros nomes regionais. Avoante é o nome adotado pelo WikiAves.",
+        "mastodon": "🐦 Avoante\n🔬 Zenaida auriculata\n🌳 Caatinga · Cerrado · Mata Atlântica · Amazônia · Pantanal · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 No Nordeste é avoante ou arribaçã; em São Paulo e no Paraná, pomba-amargosa. Há ainda pombinha, rolinha, avoete e outros nomes regionais. Avoante é o nome adotado pelo WikiAves.\n\n#BiodiversidadeBrasileira #Aves #Caatinga",
+        "instagram": "🐦 Avoante\n🔬 Zenaida auriculata\n🌳 Caatinga · Cerrado · Mata Atlântica · Amazônia · Pantanal · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 No Nordeste é avoante ou arribaçã; em São Paulo e no Paraná, pomba-amargosa. Há ainda pombinha, rolinha, avoete e outros nomes regionais. Avoante é o nome adotado pelo WikiAves.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/avoante\n📷 Miguel A. Paixão (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Caatinga"
+      }
+    },
+    {
+      "id": "avoante-06",
+      "categoria": "aparencia",
+      "curto": "O nome auriculata, “com orelhinhas”, vem das manchas escuras atrás dos olhos, que lembram pequenas orelhas.",
+      "longo": "A avoante tem dorso pardo, duas faixas escuras de cada lado da cabeça e manchas negras nas asas. Uma dessas manchas, logo atrás do olho, inspirou o nome científico em latim.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/avoante"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves, Etimologia e Características: auriculata do latim, pelas pequenas manchas escuras atrás dos olhos que lembram orelhas; dorso pardo, faixas escuras na cabeça, manchas negras nas asas"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/595925820/large.jpg",
+          "alt": "Uma avoante de penas eriçadas, toda em tom rosado-acinzentado, pousada num galho grosso de casca clara. Ao fundo há ramos de folhas finas e algumas flores amarelas desfocadas.\n\nFoto: Luciano Silveira (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/328821697"
+        },
+        "bluesky": {
+          "principal": "🐦 Avoante\n🔬 Zenaida auriculata\n🌳 Caatinga · Cerrado · Mata Atlântica · Amazônia · Pantanal · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 O nome auriculata, “com orelhinhas”, vem das manchas escuras atrás dos olhos, que lembram pequenas orelhas.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/avoante\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/3439\n📷 Luciano Silveira (CC BY-SA)"
+        },
+        "x": "🐦 Avoante (Zenaida auriculata)\n\n💡 O nome auriculata, “com orelhinhas”, vem das manchas escuras atrás dos olhos, que lembram pequenas orelhas.",
+        "threads": "🐦 Avoante\n🔬 Zenaida auriculata\n🌳 Caatinga · Cerrado · Mata Atlântica · Amazônia · Pantanal · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 A avoante tem dorso pardo, duas faixas escuras de cada lado da cabeça e manchas negras nas asas. Uma dessas manchas, logo atrás do olho, inspirou o nome científico em latim.",
+        "mastodon": "🐦 Avoante\n🔬 Zenaida auriculata\n🌳 Caatinga · Cerrado · Mata Atlântica · Amazônia · Pantanal · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 A avoante tem dorso pardo, duas faixas escuras de cada lado da cabeça e manchas negras nas asas. Uma dessas manchas, logo atrás do olho, inspirou o nome científico em latim.\n\n#BiodiversidadeBrasileira #Aves #Caatinga",
+        "instagram": "🐦 Avoante\n🔬 Zenaida auriculata\n🌳 Caatinga · Cerrado · Mata Atlântica · Amazônia · Pantanal · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 A avoante tem dorso pardo, duas faixas escuras de cada lado da cabeça e manchas negras nas asas. Uma dessas manchas, logo atrás do olho, inspirou o nome científico em latim.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/avoante\n📷 Luciano Silveira (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Caatinga"
+      }
+    },
+    {
+      "id": "avoante-07",
+      "categoria": "habitat",
+      "curto": "Era ave de caatinga e campo, mas o desmatamento abriu caminho e hoje ela vive até em grandes cidades como São Paulo.",
+      "longo": "Com a expansão da agricultura e da pecuária, a população cresceu muito a partir de 1970 no interior de São Paulo e do Paraná. Hoje é comum em praças, fios elétricos e telhados das metrópoles.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/avoante"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves, Hábitos: habitava caatinga, cerrado e campos; com desmatamento, agricultura e pecuária, população cresceu a partir de 1970 no interior de SP e PR; hoje em ambientes urbanos, inclusive São Paulo; aparece em fios elétricos"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/181530962/large.jpeg",
+          "alt": "Uma avoante pousada num fio elétrico, de corpo rosado-bege e asas pardas com manchas pretas. Atrás do olho há uma pequena mancha escura, os pés são rosa-vivo e o fundo é de folhagem verde desfocada.\n\nFoto: Vinicius Augusto De Souza (CC BY), via iNaturalist: https://www.inaturalist.org/observations/107882052"
+        },
+        "bluesky": {
+          "principal": "🐦 Avoante\n🔬 Zenaida auriculata\n🌳 Caatinga · Cerrado · Mata Atlântica · Amazônia · Pantanal · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Era ave de caatinga e campo, mas o desmatamento abriu caminho e hoje ela vive até em grandes cidades como São Paulo.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/avoante\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/3439\n📷 Vinicius Augusto De Souza (CC BY)"
+        },
+        "x": "🐦 Avoante (Zenaida auriculata)\n\n💡 Era ave de caatinga e campo, mas o desmatamento abriu caminho e hoje ela vive até em grandes cidades como São Paulo.",
+        "threads": "🐦 Avoante\n🔬 Zenaida auriculata\n🌳 Caatinga · Cerrado · Mata Atlântica · Amazônia · Pantanal · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Com a expansão da agricultura e da pecuária, a população cresceu muito a partir de 1970 no interior de São Paulo e do Paraná. Hoje é comum em praças, fios elétricos e telhados das metrópoles.",
+        "mastodon": "🐦 Avoante\n🔬 Zenaida auriculata\n🌳 Caatinga · Cerrado · Mata Atlântica · Amazônia · Pantanal · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Com a expansão da agricultura e da pecuária, a população cresceu muito a partir de 1970 no interior de São Paulo e do Paraná. Hoje é comum em praças, fios elétricos e telhados das metrópoles.\n\n#BiodiversidadeBrasileira #Aves #Caatinga",
+        "instagram": "🐦 Avoante\n🔬 Zenaida auriculata\n🌳 Caatinga · Cerrado · Mata Atlântica · Amazônia · Pantanal · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Com a expansão da agricultura e da pecuária, a população cresceu muito a partir de 1970 no interior de São Paulo e do Paraná. Hoje é comum em praças, fios elétricos e telhados das metrópoles.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/avoante\n📷 Vinicius Augusto De Souza (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Caatinga"
+      }
+    },
+    {
+      "id": "avoante-08",
+      "categoria": "comportamento",
+      "curto": "Na corte, o macho sobe até um ponto alto e desce planando em círculos, com o pescoço inflado.",
+      "longo": "No chão, ele também se curva, infla o pescoço, arrulha e abre a cauda para mostrar o desenho das penas. São sinais visuais e sonoros usados para atrair a fêmea.",
+      "fontes": [
+        {
+          "titulo": "Animal Diversity Web",
+          "url": "https://animaldiversity.org/accounts/Zenaida_auriculata/"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "ADW, Communication: voo de exibição (sobe e desce planando em círculos, pescoço inflado); na corte o macho se curva, infla o pescoço, canta e abre a cauda"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/537679146/large.jpg",
+          "alt": "Uma avoante vista de frente num galho seco, contra o céu azul, com o peito bege-rosado e a cauda comprida de pontas claras. Os pés vermelhos seguram o galho e as asas escuras aparecem dos lados.\n\nFoto: Miguel A. Paixão (CC BY), via iNaturalist: https://www.inaturalist.org/observations/298499042"
+        },
+        "bluesky": {
+          "principal": "🐦 Avoante\n🔬 Zenaida auriculata\n🌳 Caatinga · Cerrado · Mata Atlântica · Amazônia · Pantanal · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Na corte, o macho sobe até um ponto alto e desce planando em círculos, com o pescoço inflado.",
+          "resposta": "📚 Fonte: Animal Diversity Web\nhttps://animaldiversity.org/accounts/Zenaida_auriculata/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/3439\n📷 Miguel A. Paixão (CC BY)"
+        },
+        "x": "🐦 Avoante (Zenaida auriculata)\n\n💡 Na corte, o macho sobe até um ponto alto e desce planando em círculos, com o pescoço inflado.",
+        "threads": "🐦 Avoante\n🔬 Zenaida auriculata\n🌳 Caatinga · Cerrado · Mata Atlântica · Amazônia · Pantanal · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 No chão, ele também se curva, infla o pescoço, arrulha e abre a cauda para mostrar o desenho das penas. São sinais visuais e sonoros usados para atrair a fêmea.",
+        "mastodon": "🐦 Avoante\n🔬 Zenaida auriculata\n🌳 Caatinga · Cerrado · Mata Atlântica · Amazônia · Pantanal · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 No chão, ele também se curva, infla o pescoço, arrulha e abre a cauda para mostrar o desenho das penas. São sinais visuais e sonoros usados para atrair a fêmea.\n\n#BiodiversidadeBrasileira #Aves #Caatinga",
+        "instagram": "🐦 Avoante\n🔬 Zenaida auriculata\n🌳 Caatinga · Cerrado · Mata Atlântica · Amazônia · Pantanal · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 No chão, ele também se curva, infla o pescoço, arrulha e abre a cauda para mostrar o desenho das penas. São sinais visuais e sonoros usados para atrair a fêmea.\n\n📚 Fontes:\nAnimal Diversity Web: https://animaldiversity.org/accounts/Zenaida_auriculata/\n📷 Miguel A. Paixão (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Caatinga"
+      }
+    },
+    {
+      "id": "avoante-09",
+      "categoria": "habitat",
+      "curto": "É uma das poucas aves terrestres de Fernando de Noronha, onde vive uma subespécie própria do Nordeste.",
+      "longo": "Das 11 subespécies, cinco ocorrem no Brasil. A Zenaida auriculata noronha vive do Maranhão à Bahia e também no arquipélago de Fernando de Noronha, no meio do Atlântico.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/avoante"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves: uma das poucas aves terrestres de Fernando de Noronha; 11 subespécies, 5 no Brasil, noronha do MA à BA e Noronha."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/595925820/large.jpg",
+          "alt": "Uma avoante de penas eriçadas, toda em tom rosado-acinzentado, pousada num galho grosso de casca clara. Ao fundo há ramos de folhas finas e algumas flores amarelas desfocadas.\n\nFoto: Luciano Silveira (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/328821697"
+        },
+        "bluesky": {
+          "principal": "🐦 Avoante\n🔬 Zenaida auriculata\n🌳 Caatinga · Cerrado · Mata Atlântica · Amazônia · Pantanal · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 É uma das poucas aves terrestres de Fernando de Noronha, onde vive uma subespécie própria do Nordeste.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/avoante\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/3439\n📷 Luciano Silveira (CC BY-SA)"
+        },
+        "x": "🐦 Avoante (Zenaida auriculata)\n\n💡 É uma das poucas aves terrestres de Fernando de Noronha, onde vive uma subespécie própria do Nordeste.",
+        "threads": "🐦 Avoante\n🔬 Zenaida auriculata\n🌳 Caatinga · Cerrado · Mata Atlântica · Amazônia · Pantanal · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Das 11 subespécies, cinco ocorrem no Brasil. A Zenaida auriculata noronha vive do Maranhão à Bahia e também no arquipélago de Fernando de Noronha, no meio do Atlântico.",
+        "mastodon": "🐦 Avoante\n🔬 Zenaida auriculata\n🌳 Caatinga · Cerrado · Mata Atlântica · Amazônia · Pantanal · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Das 11 subespécies, cinco ocorrem no Brasil. A Zenaida auriculata noronha vive do Maranhão à Bahia e também no arquipélago de Fernando de Noronha, no meio do Atlântico.\n\n#BiodiversidadeBrasileira #Aves #Caatinga",
+        "instagram": "🐦 Avoante\n🔬 Zenaida auriculata\n🌳 Caatinga · Cerrado · Mata Atlântica · Amazônia · Pantanal · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Das 11 subespécies, cinco ocorrem no Brasil. A Zenaida auriculata noronha vive do Maranhão à Bahia e também no arquipélago de Fernando de Noronha, no meio do Atlântico.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/avoante\n📷 Luciano Silveira (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Caatinga"
+      }
+    },
+    {
+      "id": "avoante-10",
+      "categoria": "conservacao",
+      "curto": "Num só fim de semana, uma operação do Ibama e da PM no Ceará apreendeu mais de 2,5 mil avoantes abatidas.",
+      "longo": "A caça para venda segue forte no interior: as aves passam por atravessadores e acabam em feiras e mercados. Os principais pontos de reprodução no Ceará ficam nos Inhamuns, e a fiscalização se intensifica na época dos ninhos.",
+      "fontes": [
+        {
+          "titulo": "Diário do Nordeste (2011)",
+          "url": "https://diariodonordeste.verdesmares.com.br/regiao/avoante-iguaria-tradicional-e-proibida-do-ceara-1.863061"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Diário do Nordeste (22/08/2011): operação Ibama + PM apreendeu mais de 2,5 mil aves em Canindé, Caridade e Irauçuba; atravessadores, feiras e mercados; Inhamuns, Aiuaba, Tauá, Pedra Branca, Boa Viagem; fiscalização constante no período reprodutivo"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/181530962/large.jpeg",
+          "alt": "Uma avoante pousada num fio elétrico, de corpo rosado-bege e asas pardas com manchas pretas. Atrás do olho há uma pequena mancha escura, os pés são rosa-vivo e o fundo é de folhagem verde desfocada.\n\nFoto: Vinicius Augusto De Souza (CC BY), via iNaturalist: https://www.inaturalist.org/observations/107882052"
+        },
+        "bluesky": {
+          "principal": "🐦 Avoante\n🔬 Zenaida auriculata\n🌳 Caatinga · Cerrado · Mata Atlântica · Amazônia · Pantanal · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Num só fim de semana, uma operação do Ibama e da PM no Ceará apreendeu mais de 2,5 mil avoantes abatidas.",
+          "resposta": "📚 Fonte: Diário do Nordeste (2011)\nhttps://diariodonordeste.verdesmares.com.br/regiao/avoante-iguaria-tradicional-e-proibida-do-ceara-1.863061\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/3439\n📷 Vinicius Augusto De Souza (CC BY)"
+        },
+        "x": "🐦 Avoante (Zenaida auriculata)\n\n💡 Num só fim de semana, uma operação do Ibama e da PM no Ceará apreendeu mais de 2,5 mil avoantes abatidas.",
+        "threads": "🐦 Avoante\n🔬 Zenaida auriculata\n🌳 Caatinga · Cerrado · Mata Atlântica · Amazônia · Pantanal · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 A caça para venda segue forte no interior: as aves passam por atravessadores e acabam em feiras e mercados. Os principais pontos de reprodução no Ceará ficam nos Inhamuns, e a fiscalização se intensifica na época dos ninhos.",
+        "mastodon": "🐦 Avoante\n🔬 Zenaida auriculata\n🌳 Caatinga · Cerrado · Mata Atlântica · Amazônia · Pantanal · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 A caça para venda segue forte no interior: as aves passam por atravessadores e acabam em feiras e mercados. Os principais pontos de reprodução no Ceará ficam nos Inhamuns, e a fiscalização se intensifica na época dos ninhos.\n\n#BiodiversidadeBrasileira #Aves #Caatinga",
+        "instagram": "🐦 Avoante\n🔬 Zenaida auriculata\n🌳 Caatinga · Cerrado · Mata Atlântica · Amazônia · Pantanal · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 A caça para venda segue forte no interior: as aves passam por atravessadores e acabam em feiras e mercados. Os principais pontos de reprodução no Ceará ficam nos Inhamuns, e a fiscalização se intensifica na época dos ninhos.\n\n📚 Fontes:\nDiário do Nordeste (2011): https://diariodonordeste.verdesmares.com.br/regiao/avoante-iguaria-tradicional-e-proibida-do-ceara-1.863061\n📷 Vinicius Augusto De Souza (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Caatinga"
+      }
+    },
+    {
+      "id": "avoante-11",
+      "categoria": "aparencia",
+      "curto": "Na época de reprodução, o macho exibe manchas furta-cor rosa e azuis no pescoço; a fêmea tem a cabeça mais parda.",
+      "longo": "Ao redor dos olhos há uma pele azulada. Fora da época reprodutiva, machos e fêmeas ficam quase iguais. A avoante mede cerca de 25 cm, de porte entre o de uma rolinha e o de um pombo.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/avoante"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves, Características: manchas iridescentes rosa e azuis no pescoço dos machos no acasalamento, fêmeas com cabeça amarronzada, pele azulada ao redor dos olhos, sem dimorfismo evidente fora da época, ~25 cm, porte entre rolinha e pombo"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/537679146/large.jpg",
+          "alt": "Uma avoante vista de frente num galho seco, contra o céu azul, com o peito bege-rosado e a cauda comprida de pontas claras. Os pés vermelhos seguram o galho e as asas escuras aparecem dos lados.\n\nFoto: Miguel A. Paixão (CC BY), via iNaturalist: https://www.inaturalist.org/observations/298499042"
+        },
+        "bluesky": {
+          "principal": "🐦 Avoante\n🔬 Zenaida auriculata\n🌳 Caatinga · Cerrado · Mata Atlântica · Amazônia · Pantanal · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Na época de reprodução, o macho exibe manchas furta-cor rosa e azuis no pescoço; a fêmea tem a cabeça mais parda.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/avoante\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/3439\n📷 Miguel A. Paixão (CC BY)"
+        },
+        "x": "🐦 Avoante (Zenaida auriculata)\n\n💡 Na época de reprodução, o macho exibe manchas furta-cor rosa e azuis no pescoço; a fêmea tem a cabeça mais parda.",
+        "threads": "🐦 Avoante\n🔬 Zenaida auriculata\n🌳 Caatinga · Cerrado · Mata Atlântica · Amazônia · Pantanal · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Ao redor dos olhos há uma pele azulada. Fora da época reprodutiva, machos e fêmeas ficam quase iguais. A avoante mede cerca de 25 cm, de porte entre o de uma rolinha e o de um pombo.",
+        "mastodon": "🐦 Avoante\n🔬 Zenaida auriculata\n🌳 Caatinga · Cerrado · Mata Atlântica · Amazônia · Pantanal · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Ao redor dos olhos há uma pele azulada. Fora da época reprodutiva, machos e fêmeas ficam quase iguais. A avoante mede cerca de 25 cm, de porte entre o de uma rolinha e o de um pombo.\n\n#BiodiversidadeBrasileira #Aves #Caatinga",
+        "instagram": "🐦 Avoante\n🔬 Zenaida auriculata\n🌳 Caatinga · Cerrado · Mata Atlântica · Amazônia · Pantanal · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Ao redor dos olhos há uma pele azulada. Fora da época reprodutiva, machos e fêmeas ficam quase iguais. A avoante mede cerca de 25 cm, de porte entre o de uma rolinha e o de um pombo.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/avoante\n📷 Miguel A. Paixão (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Caatinga"
+      }
+    },
+    {
+      "id": "avoante-12",
+      "categoria": "papel-ecologico",
+      "curto": "É alimento de muitos predadores: gato-do-mato, irara, furão, gambá, gaviões, corujas, lagartos e serpentes.",
+      "longo": "Por ser tão numerosa, a avoante é uma presa importante para bichos do chão e do ar. Ao comer e espalhar sementes, também participa da dinâmica das plantas dos campos e da caatinga.",
+      "fontes": [
+        {
+          "titulo": "Animal Diversity Web",
+          "url": "https://animaldiversity.org/accounts/Zenaida_auriculata/"
+        },
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/avoante"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "ADW, Predation e Ecosystem Roles: Leopardus tigrinus, Galictis cuja, Eira barbara, Didelphis aurita, lagartos e serpentes; papel de predadora e dispersora de sementes e presa importante; WikiAves: gaviões, falcões, corujas"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/595925820/large.jpg",
+          "alt": "Uma avoante de penas eriçadas, toda em tom rosado-acinzentado, pousada num galho grosso de casca clara. Ao fundo há ramos de folhas finas e algumas flores amarelas desfocadas.\n\nFoto: Luciano Silveira (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/328821697"
+        },
+        "bluesky": {
+          "principal": "🐦 Avoante\n🔬 Zenaida auriculata\n🌳 Caatinga · Cerrado · Mata Atlântica · Amazônia · Pantanal · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 É alimento de muitos predadores: gato-do-mato, irara, furão, gambá, gaviões, corujas, lagartos e serpentes.",
+          "resposta": "📚 Fonte: Animal Diversity Web\nhttps://animaldiversity.org/accounts/Zenaida_auriculata/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/3439\n📷 Luciano Silveira (CC BY-SA)"
+        },
+        "x": "🐦 Avoante (Zenaida auriculata)\n\n💡 É alimento de muitos predadores: gato-do-mato, irara, furão, gambá, gaviões, corujas, lagartos e serpentes.",
+        "threads": "🐦 Avoante\n🔬 Zenaida auriculata\n🌳 Caatinga · Cerrado · Mata Atlântica · Amazônia · Pantanal · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Por ser tão numerosa, a avoante é uma presa importante para bichos do chão e do ar. Ao comer e espalhar sementes, também participa da dinâmica das plantas dos campos e da caatinga.",
+        "mastodon": "🐦 Avoante\n🔬 Zenaida auriculata\n🌳 Caatinga · Cerrado · Mata Atlântica · Amazônia · Pantanal · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Por ser tão numerosa, a avoante é uma presa importante para bichos do chão e do ar. Ao comer e espalhar sementes, também participa da dinâmica das plantas dos campos e da caatinga.\n\n#BiodiversidadeBrasileira #Aves #Caatinga",
+        "instagram": "🐦 Avoante\n🔬 Zenaida auriculata\n🌳 Caatinga · Cerrado · Mata Atlântica · Amazônia · Pantanal · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Por ser tão numerosa, a avoante é uma presa importante para bichos do chão e do ar. Ao comer e espalhar sementes, também participa da dinâmica das plantas dos campos e da caatinga.\n\n📚 Fontes:\nAnimal Diversity Web: https://animaldiversity.org/accounts/Zenaida_auriculata/\nWikiAves: https://www.wikiaves.com.br/wiki/avoante\n📷 Luciano Silveira (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Caatinga"
+      }
+    },
+    {
+      "id": "avoante-13",
+      "categoria": "alimentacao",
+      "curto": "Come sobretudo sementes catadas no chão e, quando as lavouras ainda estão sendo plantadas, depende das sementes nativas.",
+      "longo": "Na safra, grãos como trigo, arroz, sorgo, milho e soja podem dominar a dieta. Nos meses de plantio, ela volta às sementes de capins e ervas nativas. Também come insetos, larvas, pulgões e caracóis.",
+      "fontes": [
+        {
+          "titulo": "Animal Diversity Web",
+          "url": "https://animaldiversity.org/accounts/Zenaida_auriculata/"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "ADW, Food Habits: granívora, sementes do chão; grãos cultivados na safra; de dezembro a março (semeadura) depende da dieta nativa (Echinochloa colonum, Croton jacobinensis); complementa com insetos, larvas, pulgões e caracóis"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/181530962/large.jpeg",
+          "alt": "Uma avoante pousada num fio elétrico, de corpo rosado-bege e asas pardas com manchas pretas. Atrás do olho há uma pequena mancha escura, os pés são rosa-vivo e o fundo é de folhagem verde desfocada.\n\nFoto: Vinicius Augusto De Souza (CC BY), via iNaturalist: https://www.inaturalist.org/observations/107882052"
+        },
+        "bluesky": {
+          "principal": "🐦 Avoante\n🔬 Zenaida auriculata\n🌳 Caatinga · Cerrado · Mata Atlântica · Amazônia · Pantanal · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Come sobretudo sementes catadas no chão e, quando as lavouras ainda estão sendo plantadas, depende das sementes nativas.",
+          "resposta": "📚 Fonte: Animal Diversity Web\nhttps://animaldiversity.org/accounts/Zenaida_auriculata/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/3439\n📷 Vinicius Augusto De Souza (CC BY)"
+        },
+        "x": "🐦 Avoante (Zenaida auriculata)\n\n💡 Come sobretudo sementes catadas no chão e, quando as lavouras ainda estão sendo plantadas, depende das sementes nativas.",
+        "threads": "🐦 Avoante\n🔬 Zenaida auriculata\n🌳 Caatinga · Cerrado · Mata Atlântica · Amazônia · Pantanal · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Na safra, grãos como trigo, arroz, sorgo, milho e soja podem dominar a dieta. Nos meses de plantio, ela volta às sementes de capins e ervas nativas. Também come insetos, larvas, pulgões e caracóis.",
+        "mastodon": "🐦 Avoante\n🔬 Zenaida auriculata\n🌳 Caatinga · Cerrado · Mata Atlântica · Amazônia · Pantanal · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Na safra, grãos como trigo, arroz, sorgo, milho e soja podem dominar a dieta. Nos meses de plantio, ela volta às sementes de capins e ervas nativas. Também come insetos, larvas, pulgões e caracóis.\n\n#BiodiversidadeBrasileira #Aves #Caatinga",
+        "instagram": "🐦 Avoante\n🔬 Zenaida auriculata\n🌳 Caatinga · Cerrado · Mata Atlântica · Amazônia · Pantanal · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Na safra, grãos como trigo, arroz, sorgo, milho e soja podem dominar a dieta. Nos meses de plantio, ela volta às sementes de capins e ervas nativas. Também come insetos, larvas, pulgões e caracóis.\n\n📚 Fontes:\nAnimal Diversity Web: https://animaldiversity.org/accounts/Zenaida_auriculata/\n📷 Vinicius Augusto De Souza (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Caatinga"
+      }
+    },
+    {
+      "id": "avoante-14",
+      "categoria": "cultura",
+      "curto": "No sertão, a avoante faz parte da cozinha tradicional, e a lei só tolera o abate para matar a fome da família.",
+      "longo": "A caça de subsistência ajudou muitas famílias a atravessar as secas. A Lei de Crimes Ambientais diz que não é crime abater animal em estado de necessidade para saciar a fome; caçar para vender, porém, é crime.",
+      "fontes": [
+        {
+          "titulo": "Diário do Nordeste (2011)",
+          "url": "https://diariodonordeste.verdesmares.com.br/regiao/avoante-iguaria-tradicional-e-proibida-do-ceara-1.863061"
+        },
+        {
+          "titulo": "Lei 9.605/1998",
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l9605.htm"
+        },
+        {
+          "titulo": "Diário do Nordeste (2004)",
+          "url": "https://diariodonordeste.verdesmares.com.br/regiao/avoantes-completam-ciclo-no-ceara-1.650607"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Diário do Nordeste 2011: iguaria incorporada à culinária do Ceará, abate não é crime só para saciar a fome; 2004: caça de subsistência complementa a alimentação na seca; Lei 9.605, art. 37, I, e art. 29"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/537679146/large.jpg",
+          "alt": "Uma avoante vista de frente num galho seco, contra o céu azul, com o peito bege-rosado e a cauda comprida de pontas claras. Os pés vermelhos seguram o galho e as asas escuras aparecem dos lados.\n\nFoto: Miguel A. Paixão (CC BY), via iNaturalist: https://www.inaturalist.org/observations/298499042"
+        },
+        "bluesky": {
+          "principal": "🐦 Avoante\n🔬 Zenaida auriculata\n🌳 Caatinga · Cerrado · Mata Atlântica · Amazônia · Pantanal · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 No sertão, a avoante faz parte da cozinha tradicional, e a lei só tolera o abate para matar a fome da família.",
+          "resposta": "📚 Fonte: Diário do Nordeste (2011)\nhttps://diariodonordeste.verdesmares.com.br/regiao/avoante-iguaria-tradicional-e-proibida-do-ceara-1.863061\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/3439\n📷 Miguel A. Paixão (CC BY)"
+        },
+        "x": "🐦 Avoante (Zenaida auriculata)\n\n💡 No sertão, a avoante faz parte da cozinha tradicional, e a lei só tolera o abate para matar a fome da família.",
+        "threads": "🐦 Avoante\n🔬 Zenaida auriculata\n🌳 Caatinga · Cerrado · Mata Atlântica · Amazônia · Pantanal · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 A caça de subsistência ajudou muitas famílias a atravessar as secas. A Lei de Crimes Ambientais diz que não é crime abater animal em estado de necessidade para saciar a fome; caçar para vender, porém, é crime.",
+        "mastodon": "🐦 Avoante\n🔬 Zenaida auriculata\n🌳 Caatinga · Cerrado · Mata Atlântica · Amazônia · Pantanal · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 A caça de subsistência ajudou muitas famílias a atravessar as secas. A Lei de Crimes Ambientais diz que não é crime abater animal em estado de necessidade para saciar a fome; caçar para vender, porém, é crime.\n\n#BiodiversidadeBrasileira #Aves #Caatinga",
+        "instagram": "🐦 Avoante\n🔬 Zenaida auriculata\n🌳 Caatinga · Cerrado · Mata Atlântica · Amazônia · Pantanal · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 A caça de subsistência ajudou muitas famílias a atravessar as secas. A Lei de Crimes Ambientais diz que não é crime abater animal em estado de necessidade para saciar a fome; caçar para vender, porém, é crime.\n\n📚 Fontes:\nDiário do Nordeste (2011): https://diariodonordeste.verdesmares.com.br/regiao/avoante-iguaria-tradicional-e-proibida-do-ceara-1.863061\nLei 9.605/1998: https://www.planalto.gov.br/ccivil_03/leis/l9605.htm\nDiário do Nordeste (2004): https://diariodonordeste.verdesmares.com.br/regiao/avoantes-completam-ciclo-no-ceara-1.650607\n📷 Miguel A. Paixão (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Caatinga"
+      }
+    },
+    {
+      "id": "avoante-15",
+      "categoria": "conservacao",
+      "curto": "Não está ameaçada no Brasil, mas há sinais de que as enormes colônias do Nordeste estão diminuindo.",
+      "longo": "A avaliação nacional a considera Pouco Preocupante, e a espécie até se espalhou com o desmatamento. Mesmo assim, a caça intensa nas colônias preocupa, e pesquisadores já propuseram reservas para proteger as grandes migrações e ninhais.",
+      "fontes": [
+        {
+          "titulo": "Animal Diversity Web",
+          "url": "https://animaldiversity.org/accounts/Zenaida_auriculata/"
+        },
+        {
+          "titulo": "ICMBio – Livro Vermelho (via SiBBr)",
+          "url": "https://specieslist.sibbr.gov.br/speciesListItem/list/drt1572557301581"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "ADW, Conservation: muito caçada nas colônias de Argentina e Brasil, indícios de declínio das colônias no nordeste do Brasil, reservas propostas; SiBBr: LC (2012)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/595925820/large.jpg",
+          "alt": "Uma avoante de penas eriçadas, toda em tom rosado-acinzentado, pousada num galho grosso de casca clara. Ao fundo há ramos de folhas finas e algumas flores amarelas desfocadas.\n\nFoto: Luciano Silveira (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/328821697"
+        },
+        "bluesky": {
+          "principal": "🐦 Avoante\n🔬 Zenaida auriculata\n🌳 Caatinga · Cerrado · Mata Atlântica · Amazônia · Pantanal · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Não está ameaçada no Brasil, mas há sinais de que as enormes colônias do Nordeste estão diminuindo.",
+          "resposta": "📚 Fonte: Animal Diversity Web\nhttps://animaldiversity.org/accounts/Zenaida_auriculata/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/3439\n📷 Luciano Silveira (CC BY-SA)"
+        },
+        "x": "🐦 Avoante (Zenaida auriculata)\n\n💡 Não está ameaçada no Brasil, mas há sinais de que as enormes colônias do Nordeste estão diminuindo.",
+        "threads": "🐦 Avoante\n🔬 Zenaida auriculata\n🌳 Caatinga · Cerrado · Mata Atlântica · Amazônia · Pantanal · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 A avaliação nacional a considera Pouco Preocupante, e a espécie até se espalhou com o desmatamento. Mesmo assim, a caça intensa nas colônias preocupa, e pesquisadores já propuseram reservas para proteger as grandes migrações e ninhais.",
+        "mastodon": "🐦 Avoante\n🔬 Zenaida auriculata\n🌳 Caatinga · Cerrado · Mata Atlântica · Amazônia · Pantanal · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 A avaliação nacional a considera Pouco Preocupante, e a espécie até se espalhou com o desmatamento. Mesmo assim, a caça intensa nas colônias preocupa, e pesquisadores já propuseram reservas para proteger as grandes migrações e ninhais.\n\n#BiodiversidadeBrasileira #Aves #Caatinga",
+        "instagram": "🐦 Avoante\n🔬 Zenaida auriculata\n🌳 Caatinga · Cerrado · Mata Atlântica · Amazônia · Pantanal · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 A avaliação nacional a considera Pouco Preocupante, e a espécie até se espalhou com o desmatamento. Mesmo assim, a caça intensa nas colônias preocupa, e pesquisadores já propuseram reservas para proteger as grandes migrações e ninhais.\n\n📚 Fontes:\nAnimal Diversity Web: https://animaldiversity.org/accounts/Zenaida_auriculata/\nICMBio – Livro Vermelho (via SiBBr): https://specieslist.sibbr.gov.br/speciesListItem/list/drt1572557301581\n📷 Luciano Silveira (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Caatinga"
+      }
+    },
+    {
+      "id": "avoante-16",
+      "categoria": "comportamento",
+      "curto": "O canto é um arrulho grave e rouco, que começa com uma nota limpa e vai ficando mais baixo e áspero.",
+      "longo": "O som costuma ser descrito como melancólico. O arrulho faz parte da corte e da comunicação entre os casais, junto com sinais visuais como o pescoço inflado.",
+      "fontes": [
+        {
+          "titulo": "Animal Diversity Web",
+          "url": "https://animaldiversity.org/accounts/Zenaida_auriculata/"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "ADW, Communication: canto profundo, rouco e melancólico, começa com nota pura e fica mais grave e rouco; comunicação visual e acústica"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/181530962/large.jpeg",
+          "alt": "Uma avoante pousada num fio elétrico, de corpo rosado-bege e asas pardas com manchas pretas. Atrás do olho há uma pequena mancha escura, os pés são rosa-vivo e o fundo é de folhagem verde desfocada.\n\nFoto: Vinicius Augusto De Souza (CC BY), via iNaturalist: https://www.inaturalist.org/observations/107882052"
+        },
+        "bluesky": {
+          "principal": "🐦 Avoante\n🔬 Zenaida auriculata\n🌳 Caatinga · Cerrado · Mata Atlântica · Amazônia · Pantanal · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 O canto é um arrulho grave e rouco, que começa com uma nota limpa e vai ficando mais baixo e áspero.",
+          "resposta": "📚 Fonte: Animal Diversity Web\nhttps://animaldiversity.org/accounts/Zenaida_auriculata/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/3439\n📷 Vinicius Augusto De Souza (CC BY)"
+        },
+        "x": "🐦 Avoante (Zenaida auriculata)\n\n💡 O canto é um arrulho grave e rouco, que começa com uma nota limpa e vai ficando mais baixo e áspero.",
+        "threads": "🐦 Avoante\n🔬 Zenaida auriculata\n🌳 Caatinga · Cerrado · Mata Atlântica · Amazônia · Pantanal · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 O som costuma ser descrito como melancólico. O arrulho faz parte da corte e da comunicação entre os casais, junto com sinais visuais como o pescoço inflado.",
+        "mastodon": "🐦 Avoante\n🔬 Zenaida auriculata\n🌳 Caatinga · Cerrado · Mata Atlântica · Amazônia · Pantanal · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 O som costuma ser descrito como melancólico. O arrulho faz parte da corte e da comunicação entre os casais, junto com sinais visuais como o pescoço inflado.\n\n#BiodiversidadeBrasileira #Aves #Caatinga",
+        "instagram": "🐦 Avoante\n🔬 Zenaida auriculata\n🌳 Caatinga · Cerrado · Mata Atlântica · Amazônia · Pantanal · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 O som costuma ser descrito como melancólico. O arrulho faz parte da corte e da comunicação entre os casais, junto com sinais visuais como o pescoço inflado.\n\n📚 Fontes:\nAnimal Diversity Web: https://animaldiversity.org/accounts/Zenaida_auriculata/\n📷 Vinicius Augusto De Souza (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Caatinga"
+      }
+    },
+    {
+      "id": "avoante-17",
+      "categoria": "como-ajudar",
+      "curto": "Não compre avoante em feira: vender ou comprar ave silvestre sem autorização é crime ambiental no Brasil.",
+      "longo": "O comércio é o que sustenta a caça em massa nos ninhais. A Lei de Crimes Ambientais pune quem vende, expõe à venda ou adquire animais silvestres sem licença, e a pena aumenta quando há métodos de destruição em massa.",
+      "fontes": [
+        {
+          "titulo": "Lei 9.605/1998",
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l9605.htm"
+        },
+        {
+          "titulo": "Diário do Nordeste (2011)",
+          "url": "https://diariodonordeste.verdesmares.com.br/regiao/avoante-iguaria-tradicional-e-proibida-do-ceara-1.863061"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Lei 9.605/1998, art. 29, §1º, III (vende, expõe à venda, adquire...) e §4º, VI (métodos de destruição em massa); Diário do Nordeste 2011: aves revendidas em feiras e mercados por atravessadores"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/537679146/large.jpg",
+          "alt": "Uma avoante vista de frente num galho seco, contra o céu azul, com o peito bege-rosado e a cauda comprida de pontas claras. Os pés vermelhos seguram o galho e as asas escuras aparecem dos lados.\n\nFoto: Miguel A. Paixão (CC BY), via iNaturalist: https://www.inaturalist.org/observations/298499042"
+        },
+        "bluesky": {
+          "principal": "🐦 Avoante\n🔬 Zenaida auriculata\n🌳 Caatinga · Cerrado · Mata Atlântica · Amazônia · Pantanal · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Não compre avoante em feira: vender ou comprar ave silvestre sem autorização é crime ambiental no Brasil.",
+          "resposta": "📚 Fonte: Lei 9.605/1998\nhttps://www.planalto.gov.br/ccivil_03/leis/l9605.htm\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/3439\n📷 Miguel A. Paixão (CC BY)"
+        },
+        "x": "🐦 Avoante (Zenaida auriculata)\n\n💡 Não compre avoante em feira: vender ou comprar ave silvestre sem autorização é crime ambiental no Brasil.",
+        "threads": "🐦 Avoante\n🔬 Zenaida auriculata\n🌳 Caatinga · Cerrado · Mata Atlântica · Amazônia · Pantanal · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 O comércio é o que sustenta a caça em massa nos ninhais. A Lei de Crimes Ambientais pune quem vende, expõe à venda ou adquire animais silvestres sem licença, e a pena aumenta quando há métodos de destruição em massa.",
+        "mastodon": "🐦 Avoante\n🔬 Zenaida auriculata\n🌳 Caatinga · Cerrado · Mata Atlântica · Amazônia · Pantanal · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 O comércio é o que sustenta a caça em massa nos ninhais. A Lei de Crimes Ambientais pune quem vende, expõe à venda ou adquire animais silvestres sem licença, e a pena aumenta quando há métodos de destruição em massa.\n\n#BiodiversidadeBrasileira #Aves #Caatinga",
+        "instagram": "🐦 Avoante\n🔬 Zenaida auriculata\n🌳 Caatinga · Cerrado · Mata Atlântica · Amazônia · Pantanal · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 O comércio é o que sustenta a caça em massa nos ninhais. A Lei de Crimes Ambientais pune quem vende, expõe à venda ou adquire animais silvestres sem licença, e a pena aumenta quando há métodos de destruição em massa.\n\n📚 Fontes:\nLei 9.605/1998: https://www.planalto.gov.br/ccivil_03/leis/l9605.htm\nDiário do Nordeste (2011): https://diariodonordeste.verdesmares.com.br/regiao/avoante-iguaria-tradicional-e-proibida-do-ceara-1.863061\n📷 Miguel A. Paixão (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Caatinga"
+      }
+    },
+    {
+      "id": "avoante-18",
+      "categoria": "curiosidade",
+      "curto": "Já foram fotografadas avoantes quase brancas ou amareladas, por leucismo e flavismo, alterações genéticas da plumagem.",
+      "longo": "No leucismo, a pena perde a pigmentação e fica branca. No flavismo, a ave perde parte da melanina e os pigmentos amarelos aparecem mais. O WikiAves reúne fotos desses casos raros.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/avoante"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves, Características: registros de indivíduos com leucismo e flavismo, com fotos, e explicação dos dois fenômenos"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/595925820/large.jpg",
+          "alt": "Uma avoante de penas eriçadas, toda em tom rosado-acinzentado, pousada num galho grosso de casca clara. Ao fundo há ramos de folhas finas e algumas flores amarelas desfocadas.\n\nFoto: Luciano Silveira (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/328821697"
+        },
+        "bluesky": {
+          "principal": "🐦 Avoante\n🔬 Zenaida auriculata\n🌳 Caatinga · Cerrado · Mata Atlântica · Amazônia · Pantanal · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Já foram fotografadas avoantes quase brancas ou amareladas, por leucismo e flavismo, alterações genéticas da plumagem.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/avoante\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/3439\n📷 Luciano Silveira (CC BY-SA)"
+        },
+        "x": "🐦 Avoante (Zenaida auriculata)\n\n💡 Já foram fotografadas avoantes quase brancas ou amareladas, por leucismo e flavismo, alterações genéticas da plumagem.",
+        "threads": "🐦 Avoante\n🔬 Zenaida auriculata\n🌳 Caatinga · Cerrado · Mata Atlântica · Amazônia · Pantanal · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 No leucismo, a pena perde a pigmentação e fica branca. No flavismo, a ave perde parte da melanina e os pigmentos amarelos aparecem mais. O WikiAves reúne fotos desses casos raros.",
+        "mastodon": "🐦 Avoante\n🔬 Zenaida auriculata\n🌳 Caatinga · Cerrado · Mata Atlântica · Amazônia · Pantanal · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 No leucismo, a pena perde a pigmentação e fica branca. No flavismo, a ave perde parte da melanina e os pigmentos amarelos aparecem mais. O WikiAves reúne fotos desses casos raros.\n\n#BiodiversidadeBrasileira #Aves #Caatinga",
+        "instagram": "🐦 Avoante\n🔬 Zenaida auriculata\n🌳 Caatinga · Cerrado · Mata Atlântica · Amazônia · Pantanal · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 No leucismo, a pena perde a pigmentação e fica branca. No flavismo, a ave perde parte da melanina e os pigmentos amarelos aparecem mais. O WikiAves reúne fotos desses casos raros.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/avoante\n📷 Luciano Silveira (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Caatinga"
+      }
+    },
+    {
+      "id": "avoante-19",
+      "categoria": "habitat",
+      "curto": "Pode viver a até 4.400 metros de altitude, mas evita as florestas tropicais fechadas.",
+      "longo": "Prefere áreas abertas com árvores esparsas, campos, pastos, lavouras, parques e jardins. Ocorre do Caribe ao sul da Argentina, e em todo o Brasil.",
+      "fontes": [
+        {
+          "titulo": "Animal Diversity Web",
+          "url": "https://animaldiversity.org/accounts/Zenaida_auriculata/"
+        },
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/avoante"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "ADW, Habitat: até 4.400 m, campos abertos com árvores, parques, jardins, áreas agrícolas, evita florestas tropicais; Range: Caribe ao sul da Argentina; WikiAves: ocorre em todo o Brasil"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/181530962/large.jpeg",
+          "alt": "Uma avoante pousada num fio elétrico, de corpo rosado-bege e asas pardas com manchas pretas. Atrás do olho há uma pequena mancha escura, os pés são rosa-vivo e o fundo é de folhagem verde desfocada.\n\nFoto: Vinicius Augusto De Souza (CC BY), via iNaturalist: https://www.inaturalist.org/observations/107882052"
+        },
+        "bluesky": {
+          "principal": "🐦 Avoante\n🔬 Zenaida auriculata\n🌳 Caatinga · Cerrado · Mata Atlântica · Amazônia · Pantanal · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Pode viver a até 4.400 metros de altitude, mas evita as florestas tropicais fechadas.",
+          "resposta": "📚 Fonte: Animal Diversity Web\nhttps://animaldiversity.org/accounts/Zenaida_auriculata/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/3439\n📷 Vinicius Augusto De Souza (CC BY)"
+        },
+        "x": "🐦 Avoante (Zenaida auriculata)\n\n💡 Pode viver a até 4.400 metros de altitude, mas evita as florestas tropicais fechadas.",
+        "threads": "🐦 Avoante\n🔬 Zenaida auriculata\n🌳 Caatinga · Cerrado · Mata Atlântica · Amazônia · Pantanal · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Prefere áreas abertas com árvores esparsas, campos, pastos, lavouras, parques e jardins. Ocorre do Caribe ao sul da Argentina, e em todo o Brasil.",
+        "mastodon": "🐦 Avoante\n🔬 Zenaida auriculata\n🌳 Caatinga · Cerrado · Mata Atlântica · Amazônia · Pantanal · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Prefere áreas abertas com árvores esparsas, campos, pastos, lavouras, parques e jardins. Ocorre do Caribe ao sul da Argentina, e em todo o Brasil.\n\n#BiodiversidadeBrasileira #Aves #Caatinga",
+        "instagram": "🐦 Avoante\n🔬 Zenaida auriculata\n🌳 Caatinga · Cerrado · Mata Atlântica · Amazônia · Pantanal · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Prefere áreas abertas com árvores esparsas, campos, pastos, lavouras, parques e jardins. Ocorre do Caribe ao sul da Argentina, e em todo o Brasil.\n\n📚 Fontes:\nAnimal Diversity Web: https://animaldiversity.org/accounts/Zenaida_auriculata/\nWikiAves: https://www.wikiaves.com.br/wiki/avoante\n📷 Vinicius Augusto De Souza (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Caatinga"
+      }
+    }
+  ],
+  "atualizado_em": "2026-12-10",
+  "inaturalist_taxon_id": 3439,
+  "ids": {
+    "jbrj": "226268",
+    "inaturalist": 3439,
+    "wikidata": "Q1006452"
+  },
+  "ficha": {
+    "medidas": [
+      {
+        "atributo": "peso",
+        "valor": 110.2,
+        "unidade": "g",
+        "nota": "casado pelo cientifico (BirdLife v5 2020) (nome na fonte: Zenaida auriculata)",
+        "fontes": [
+          {
+            "titulo": "AVONET",
+            "url": "https://doi.org/10.6084/m9.figshare.16586228.v7",
+            "licenca": "CC BY 4.0 (declarada pelos autores; o registro do figshare não preenche o campo de licença)",
+            "versao": "figshare v7 (05/12/2022)"
+          }
+        ],
+        "origem": "base"
+      }
+    ],
+    "dieta": {
+      "valor": "plantas e sementes",
+      "fontes": [
+        {
+          "titulo": "EltonTraits 1.0",
+          "url": "https://doi.org/10.6084/m9.figshare.c.3306933.v1",
+          "licenca": "CC0 1.0 (registro do figshare)",
+          "versao": "1.0 (2014; figshare 2016)"
+        }
+      ],
+      "origem": "base"
+    },
+    "habitat": {
+      "valor": "área modificada pelo homem",
+      "fontes": [
+        {
+          "titulo": "AVONET",
+          "url": "https://doi.org/10.6084/m9.figshare.16586228.v7",
+          "licenca": "CC BY 4.0 (declarada pelos autores; o registro do figshare não preenche o campo de licença)",
+          "versao": "figshare v7 (05/12/2022)"
+        }
+      ],
+      "nota": "casado pelo cientifico (BirdLife v5 2020) (nome na fonte: Zenaida auriculata)",
+      "origem": "base"
+    },
+    "verificacao": {
+      "status": "pendente",
+      "nota": "Preenchida por script (lotes/enriquecer.mjs) a partir de fontes/base/atributos.jsonl; valores das bases citadas, ainda não conferidos.",
+      "origem": "base"
+    }
+  }
+}

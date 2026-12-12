@@ -1,0 +1,866 @@
+{
+  "id": "sucuri",
+  "nome": "sucuri",
+  "artigo": "a",
+  "cientifico": "Eunectes murinus",
+  "grupo": "reptil",
+  "emoji": "🐍",
+  "tipo": "conhecida",
+  "outros_nomes": [
+    "sucuri-verde",
+    "anaconda",
+    "sucuriju",
+    "sucurijuba",
+    "sucuri-preta",
+    "boiaçu"
+  ],
+  "biomas": [
+    "Amazônia",
+    "Cerrado",
+    "Caatinga"
+  ],
+  "endemica_brasil": false,
+  "status_brasil": {
+    "sigla": "LC",
+    "fonte": {
+      "titulo": "ICMBio – Livro Vermelho (via SiBBr)",
+      "url": "https://specieslist.sibbr.gov.br/speciesListItem/list/drt1572557301581"
+    },
+    "nota": "Pouco Preocupante (LC) na avaliação nacional do ICMBio de 2013, registrada no Livro Vermelho da Fauna Brasileira Ameaçada de Extinção (2018), conferida pela API da lista do SiBBr (drt1572557301581) em 09/12/2026. Não consta da lista nacional de ameaçadas vigente (Portaria MMA 1.704/2026, conferida no PDF); a base local aponta EN só na lista estadual do Ceará. Taxonomia: Rivas et al. (2024, Diversity) separaram a sucuri-verde do norte (E. akayima) e mantiveram E. murinus para a do sul, que inclui o Brasil; o Reptile Database ainda trata akayima como sinônimo. Biomas: UFs do Catálogo Taxonômico da Fauna do Brasil e distribuição do Reptile Database (GO, RR, BA, SE, CE, PI...) e estudo do IMASUL em Bonito (MS, Cerrado). Pantanal e Mata Atlântica ficaram de fora por falta de fonte lida que confirme E. murinus ali (no Pantanal a mais comum é a sucuri-amarela, E. notaeus): conferir."
+  },
+  "fotos": [
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/160176914/large.jpeg",
+      "autor": "Fábio Olmos",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/96418926",
+      "largura": 1575,
+      "altura": 1050,
+      "descricao": "Uma sucuri grande enrolada junto a um tronco, sobre uma pedra, com a cabeça descansando sobre as voltas do corpo. O dorso esverdeado tem grandes manchas pretas arredondadas."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/265377542/large.jpg",
+      "autor": "Conrado Pável de Oliveira",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/153635576",
+      "largura": 2048,
+      "altura": 1365,
+      "descricao": "Cabeça e parte do corpo de uma sucuri esticada sobre chão de terra seca com folhas caídas. As escamas são verde-oliva com manchas pretas no dorso e pintas amarelas nos lados, e uma faixa preta passa atrás do olho."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/429529718/large.jpg",
+      "autor": "NINA WENÓLI",
+      "licenca": "cc0",
+      "link": "https://www.inaturalist.org/observations/241039727",
+      "largura": 1024,
+      "altura": 683,
+      "descricao": "Uma sucuri estendida sobre um tronco caído na beira da água, com a cabeça pendendo pela lateral do tronco, ao sol. Ao lado há folhas largas de plantas aquáticas."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/561871675/large.jpg",
+      "autor": "Henrique Nogueira",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/311263619",
+      "largura": 2048,
+      "altura": 1365,
+      "descricao": "Uma sucuri enrolada sobre folhas e terra avermelhada, à noite, com a cabeça apoiada no próprio corpo. A pele brilhante é castanho-esverdeada, coberta de manchas pretas arredondadas, com uma faixa alaranjada atrás do olho."
+    }
+  ],
+  "fatos": [
+    {
+      "id": "sucuri-01",
+      "categoria": "reproducao",
+      "curto": "Em Bonito (MS), uma sucuri de 6 m foi vista acasalando com seis machos enrolados nela, num 'bolo' que durou 13 dias.",
+      "longo": "Esses bolos de reprodução foram registrados no Rio Formoso em 2017 e 2018, com 4 a 7 machos por fêmea. Segundo o estudo, foi o primeiro registro desse comportamento fora da Venezuela.",
+      "fontes": [
+        {
+          "titulo": "IMASUL (Terra, 2025)",
+          "url": "https://www.imasul.ms.gov.br/wp-content/uploads/2025/07/71.402641.2018-20.06.2018-AA-008.2018-ECOLOGIA-SUCURI-VERDE-SERRA-DA-BODOQUENA-Juliana-Terra.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "relatório ao IMASUL, seção 2.3 Reprodução: fêmea F6 (~6 m) em bolo com seis machos por 13 dias (out/2017); outros eventos com 4, 5 e 7 machos; 'primeiro registro de bolo de reprodução fora da Venezuela' | validador 09/12: conferido na fonte"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/160176914/large.jpeg",
+          "alt": "Uma sucuri grande enrolada junto a um tronco, sobre uma pedra, com a cabeça descansando sobre as voltas do corpo. O dorso esverdeado tem grandes manchas pretas arredondadas.\n\nFoto: Fábio Olmos (CC BY), via iNaturalist: https://www.inaturalist.org/observations/96418926"
+        },
+        "bluesky": {
+          "principal": "🐍 Sucuri\n🔬 Eunectes murinus\n🌳 Amazônia · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Em Bonito (MS), uma sucuri de 6 m foi vista acasalando com seis machos enrolados nela, num 'bolo' que durou 13 dias.",
+          "resposta": "📚 Fonte: IMASUL (Terra, 2025)\nhttps://www.imasul.ms.gov.br/wp-content/uploads/2025/07/71.402641.2018-20.06.2018-AA-008.2018-ECOLOGIA-SUCURI-VERDE-SERRA-DA-BODOQUENA-Juliana-Terra.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/32213\n📷 Fábio Olmos (CC BY)"
+        },
+        "x": "🐍 Sucuri (Eunectes murinus)\n\n💡 Em Bonito (MS), uma sucuri de 6 m foi vista acasalando com seis machos enrolados nela, num 'bolo' que durou 13 dias.",
+        "threads": "🐍 Sucuri\n🔬 Eunectes murinus\n🌳 Amazônia · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Esses bolos de reprodução foram registrados no Rio Formoso em 2017 e 2018, com 4 a 7 machos por fêmea. Segundo o estudo, foi o primeiro registro desse comportamento fora da Venezuela.",
+        "mastodon": "🐍 Sucuri\n🔬 Eunectes murinus\n🌳 Amazônia · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Esses bolos de reprodução foram registrados no Rio Formoso em 2017 e 2018, com 4 a 7 machos por fêmea. Segundo o estudo, foi o primeiro registro desse comportamento fora da Venezuela.\n\n#BiodiversidadeBrasileira #Répteis #Amazônia",
+        "instagram": "🐍 Sucuri\n🔬 Eunectes murinus\n🌳 Amazônia · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Esses bolos de reprodução foram registrados no Rio Formoso em 2017 e 2018, com 4 a 7 machos por fêmea. Segundo o estudo, foi o primeiro registro desse comportamento fora da Venezuela.\n\n📚 Fontes:\nIMASUL (Terra, 2025): https://www.imasul.ms.gov.br/wp-content/uploads/2025/07/71.402641.2018-20.06.2018-AA-008.2018-ECOLOGIA-SUCURI-VERDE-SERRA-DA-BODOQUENA-Juliana-Terra.pdf\n📷 Fábio Olmos (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Répteis #Amazônia"
+      }
+    },
+    {
+      "id": "sucuri-02",
+      "categoria": "recorde",
+      "curto": "A diferença de tamanho entre fêmeas e machos é maior que a de qualquer outro vertebrado terrestre conhecido.",
+      "longo": "Num estudo de sete anos na Venezuela, as fêmeas se mostraram muito maiores que os machos. Em Bonito (MS), as fêmeas medidas iam de 2,7 a 6,3 m, e os machos, de 1,5 a 3,7 m.",
+      "fontes": [
+        {
+          "titulo": "Univ. of Tennessee (Rivas, 2000)",
+          "url": "https://trace.tennessee.edu/utk_graddiss/8391"
+        },
+        {
+          "titulo": "IMASUL (Terra, 2025)",
+          "url": "https://www.imasul.ms.gov.br/wp-content/uploads/2025/07/71.402641.2018-20.06.2018-AA-008.2018-ECOLOGIA-SUCURI-VERDE-SERRA-DA-BODOQUENA-Juliana-Terra.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo da tese de Rivas (2000): dimorfismo sexual a favor das fêmeas maior que o de qualquer outro vertebrado terrestre relatado; IMASUL seção 2.4: fêmeas 274–632 cm, machos 145–372 cm (29 capturas) | validador 09/12: conferido na fonte"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/265377542/large.jpg",
+          "alt": "Cabeça e parte do corpo de uma sucuri esticada sobre chão de terra seca com folhas caídas. As escamas são verde-oliva com manchas pretas no dorso e pintas amarelas nos lados, e uma faixa preta passa atrás do olho.\n\nFoto: Conrado Pável de Oliveira (CC BY), via iNaturalist: https://www.inaturalist.org/observations/153635576"
+        },
+        "bluesky": {
+          "principal": "🐍 Sucuri\n🔬 Eunectes murinus\n🌳 Amazônia · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 A diferença de tamanho entre fêmeas e machos é maior que a de qualquer outro vertebrado terrestre conhecido.",
+          "resposta": "📚 Fonte: Univ. of Tennessee (Rivas, 2000)\nhttps://trace.tennessee.edu/utk_graddiss/8391\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/32213\n📷 Conrado Pável de Oliveira (CC BY)"
+        },
+        "x": "🐍 Sucuri (Eunectes murinus)\n\n💡 A diferença de tamanho entre fêmeas e machos é maior que a de qualquer outro vertebrado terrestre conhecido.",
+        "threads": "🐍 Sucuri\n🔬 Eunectes murinus\n🌳 Amazônia · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Num estudo de sete anos na Venezuela, as fêmeas se mostraram muito maiores que os machos. Em Bonito (MS), as fêmeas medidas iam de 2,7 a 6,3 m, e os machos, de 1,5 a 3,7 m.",
+        "mastodon": "🐍 Sucuri\n🔬 Eunectes murinus\n🌳 Amazônia · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Num estudo de sete anos na Venezuela, as fêmeas se mostraram muito maiores que os machos. Em Bonito (MS), as fêmeas medidas iam de 2,7 a 6,3 m, e os machos, de 1,5 a 3,7 m.\n\n#BiodiversidadeBrasileira #Répteis #Amazônia",
+        "instagram": "🐍 Sucuri\n🔬 Eunectes murinus\n🌳 Amazônia · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Num estudo de sete anos na Venezuela, as fêmeas se mostraram muito maiores que os machos. Em Bonito (MS), as fêmeas medidas iam de 2,7 a 6,3 m, e os machos, de 1,5 a 3,7 m.\n\n📚 Fontes:\nUniv. of Tennessee (Rivas, 2000): https://trace.tennessee.edu/utk_graddiss/8391\nIMASUL (Terra, 2025): https://www.imasul.ms.gov.br/wp-content/uploads/2025/07/71.402641.2018-20.06.2018-AA-008.2018-ECOLOGIA-SUCURI-VERDE-SERRA-DA-BODOQUENA-Juliana-Terra.pdf\n📷 Conrado Pável de Oliveira (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Répteis #Amazônia"
+      }
+    },
+    {
+      "id": "sucuri-03",
+      "categoria": "comportamento",
+      "curto": "No inverno de Bonito, quase metade das sucuris foi achada em árvores, tomando sol a mais de 2 m do chão.",
+      "longo": "Das 54 sucuris observadas no Rio Formoso, 26 estavam em árvores. Elas saíam da toca entre 10h e 13h, subiam em troncos inclinados sobre o rio e voltavam à água por volta das 16h, muitas vezes na mesma árvore todo dia.",
+      "fontes": [
+        {
+          "titulo": "IMASUL (Terra, 2025)",
+          "url": "https://www.imasul.ms.gov.br/wp-content/uploads/2025/07/71.402641.2018-20.06.2018-AA-008.2018-ECOLOGIA-SUCURI-VERDE-SERRA-DA-BODOQUENA-Juliana-Terra.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "seção 2.2: 26 de 54 (48%) em árvores, todas entre junho e agosto, sempre acima de 2 m; saída das tocas entre 10 e 13 h e retorno por volta das 16 h, mesma árvore dia após dia | validador 09/12: conferido na fonte"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/429529718/large.jpg",
+          "alt": "Uma sucuri estendida sobre um tronco caído na beira da água, com a cabeça pendendo pela lateral do tronco, ao sol. Ao lado há folhas largas de plantas aquáticas.\n\nFoto: NINA WENÓLI (CC0), via iNaturalist: https://www.inaturalist.org/observations/241039727"
+        },
+        "bluesky": {
+          "principal": "🐍 Sucuri\n🔬 Eunectes murinus\n🌳 Amazônia · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 No inverno de Bonito, quase metade das sucuris foi achada em árvores, tomando sol a mais de 2 m do chão.",
+          "resposta": "📚 Fonte: IMASUL (Terra, 2025)\nhttps://www.imasul.ms.gov.br/wp-content/uploads/2025/07/71.402641.2018-20.06.2018-AA-008.2018-ECOLOGIA-SUCURI-VERDE-SERRA-DA-BODOQUENA-Juliana-Terra.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/32213\n📷 NINA WENÓLI (CC0)"
+        },
+        "x": "🐍 Sucuri (Eunectes murinus)\n\n💡 No inverno de Bonito, quase metade das sucuris foi achada em árvores, tomando sol a mais de 2 m do chão.",
+        "threads": "🐍 Sucuri\n🔬 Eunectes murinus\n🌳 Amazônia · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Das 54 sucuris observadas no Rio Formoso, 26 estavam em árvores. Elas saíam da toca entre 10h e 13h, subiam em troncos inclinados sobre o rio e voltavam à água por volta das 16h, muitas vezes na mesma árvore todo dia.",
+        "mastodon": "🐍 Sucuri\n🔬 Eunectes murinus\n🌳 Amazônia · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Das 54 sucuris observadas no Rio Formoso, 26 estavam em árvores. Elas saíam da toca entre 10h e 13h, subiam em troncos inclinados sobre o rio e voltavam à água por volta das 16h, muitas vezes na mesma árvore todo dia.\n\n#BiodiversidadeBrasileira #Répteis #Amazônia",
+        "instagram": "🐍 Sucuri\n🔬 Eunectes murinus\n🌳 Amazônia · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Das 54 sucuris observadas no Rio Formoso, 26 estavam em árvores. Elas saíam da toca entre 10h e 13h, subiam em troncos inclinados sobre o rio e voltavam à água por volta das 16h, muitas vezes na mesma árvore todo dia.\n\n📚 Fontes:\nIMASUL (Terra, 2025): https://www.imasul.ms.gov.br/wp-content/uploads/2025/07/71.402641.2018-20.06.2018-AA-008.2018-ECOLOGIA-SUCURI-VERDE-SERRA-DA-BODOQUENA-Juliana-Terra.pdf\n📷 NINA WENÓLI (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Répteis #Amazônia"
+      }
+    },
+    {
+      "id": "sucuri-04",
+      "categoria": "habitat",
+      "curto": "Uma sucuri gigante ficou uns 40 minutos sem subir para respirar: a toca submersa dela tinha uma bolsa de ar.",
+      "longo": "Com lanterna e câmera à prova d'água, pesquisadores viram que o abrigo era um buraco grande sob a margem do Rio Formoso, em Bonito (MS). Lá dentro se forma ar, e a cobra respira sem sair da toca.",
+      "fontes": [
+        {
+          "titulo": "IMASUL (Terra, 2025)",
+          "url": "https://www.imasul.ms.gov.br/wp-content/uploads/2025/07/71.402641.2018-20.06.2018-AA-008.2018-ECOLOGIA-SUCURI-VERDE-SERRA-DA-BODOQUENA-Juliana-Terra.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "seção 2.1, fêmea F5 (~5,5 m): após cerca de 40 min sem emergir, a toca foi filmada; buraco grande sob o solo da margem onde se forma uma bolsa de ar | validador 09/12: conferido na fonte"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/561871675/large.jpg",
+          "alt": "Uma sucuri enrolada sobre folhas e terra avermelhada, à noite, com a cabeça apoiada no próprio corpo. A pele brilhante é castanho-esverdeada, coberta de manchas pretas arredondadas, com uma faixa alaranjada atrás do olho.\n\nFoto: Henrique Nogueira (CC BY), via iNaturalist: https://www.inaturalist.org/observations/311263619"
+        },
+        "bluesky": {
+          "principal": "🐍 Sucuri\n🔬 Eunectes murinus\n🌳 Amazônia · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Uma sucuri gigante ficou uns 40 minutos sem subir para respirar: a toca submersa dela tinha uma bolsa de ar.",
+          "resposta": "📚 Fonte: IMASUL (Terra, 2025)\nhttps://www.imasul.ms.gov.br/wp-content/uploads/2025/07/71.402641.2018-20.06.2018-AA-008.2018-ECOLOGIA-SUCURI-VERDE-SERRA-DA-BODOQUENA-Juliana-Terra.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/32213\n📷 Henrique Nogueira (CC BY)"
+        },
+        "x": "🐍 Sucuri (Eunectes murinus)\n\n💡 Uma sucuri gigante ficou uns 40 minutos sem subir para respirar: a toca submersa dela tinha uma bolsa de ar.",
+        "threads": "🐍 Sucuri\n🔬 Eunectes murinus\n🌳 Amazônia · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Com lanterna e câmera à prova d'água, pesquisadores viram que o abrigo era um buraco grande sob a margem do Rio Formoso, em Bonito (MS). Lá dentro se forma ar, e a cobra respira sem sair da toca.",
+        "mastodon": "🐍 Sucuri\n🔬 Eunectes murinus\n🌳 Amazônia · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Com lanterna e câmera à prova d'água, pesquisadores viram que o abrigo era um buraco grande sob a margem do Rio Formoso, em Bonito (MS). Lá dentro se forma ar, e a cobra respira sem sair da toca.\n\n#BiodiversidadeBrasileira #Répteis #Amazônia",
+        "instagram": "🐍 Sucuri\n🔬 Eunectes murinus\n🌳 Amazônia · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Com lanterna e câmera à prova d'água, pesquisadores viram que o abrigo era um buraco grande sob a margem do Rio Formoso, em Bonito (MS). Lá dentro se forma ar, e a cobra respira sem sair da toca.\n\n📚 Fontes:\nIMASUL (Terra, 2025): https://www.imasul.ms.gov.br/wp-content/uploads/2025/07/71.402641.2018-20.06.2018-AA-008.2018-ECOLOGIA-SUCURI-VERDE-SERRA-DA-BODOQUENA-Juliana-Terra.pdf\n📷 Henrique Nogueira (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Répteis #Amazônia"
+      }
+    },
+    {
+      "id": "sucuri-05",
+      "categoria": "alimentacao",
+      "curto": "Em Bonito, sucuris foram vistas comendo capivaras, porcos-do-mato e aves como o biguatinga.",
+      "longo": "Aves foram as presas mais citadas por guias e remadores, e a capivara veio em segundo. Todos os relatos de capivara envolviam fêmeas grandes, que depois sumiam por dias para digerir.",
+      "fontes": [
+        {
+          "titulo": "IMASUL (Terra, 2025)",
+          "url": "https://www.imasul.ms.gov.br/wp-content/uploads/2025/07/71.402641.2018-20.06.2018-AA-008.2018-ECOLOGIA-SUCURI-VERDE-SERRA-DA-BODOQUENA-Juliana-Terra.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "seção 2.5: nove predações (três capivaras, dois porcos, quatro aves), fêmea de ~5 m com porco-do-mato, fêmea de 2,5 m com biguatinga; aves as mais relatadas, capivara em segundo, sempre com fêmeas grandes"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/160176914/large.jpeg",
+          "alt": "Uma sucuri grande enrolada junto a um tronco, sobre uma pedra, com a cabeça descansando sobre as voltas do corpo. O dorso esverdeado tem grandes manchas pretas arredondadas.\n\nFoto: Fábio Olmos (CC BY), via iNaturalist: https://www.inaturalist.org/observations/96418926"
+        },
+        "bluesky": {
+          "principal": "🐍 Sucuri\n🔬 Eunectes murinus\n🌳 Amazônia · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Em Bonito, sucuris foram vistas comendo capivaras, porcos-do-mato e aves como o biguatinga.",
+          "resposta": "📚 Fonte: IMASUL (Terra, 2025)\nhttps://www.imasul.ms.gov.br/wp-content/uploads/2025/07/71.402641.2018-20.06.2018-AA-008.2018-ECOLOGIA-SUCURI-VERDE-SERRA-DA-BODOQUENA-Juliana-Terra.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/32213\n📷 Fábio Olmos (CC BY)"
+        },
+        "x": "🐍 Sucuri (Eunectes murinus)\n\n💡 Em Bonito, sucuris foram vistas comendo capivaras, porcos-do-mato e aves como o biguatinga.",
+        "threads": "🐍 Sucuri\n🔬 Eunectes murinus\n🌳 Amazônia · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Aves foram as presas mais citadas por guias e remadores, e a capivara veio em segundo. Todos os relatos de capivara envolviam fêmeas grandes, que depois sumiam por dias para digerir.",
+        "mastodon": "🐍 Sucuri\n🔬 Eunectes murinus\n🌳 Amazônia · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Aves foram as presas mais citadas por guias e remadores, e a capivara veio em segundo. Todos os relatos de capivara envolviam fêmeas grandes, que depois sumiam por dias para digerir.\n\n#BiodiversidadeBrasileira #Répteis #Amazônia",
+        "instagram": "🐍 Sucuri\n🔬 Eunectes murinus\n🌳 Amazônia · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Aves foram as presas mais citadas por guias e remadores, e a capivara veio em segundo. Todos os relatos de capivara envolviam fêmeas grandes, que depois sumiam por dias para digerir.\n\n📚 Fontes:\nIMASUL (Terra, 2025): https://www.imasul.ms.gov.br/wp-content/uploads/2025/07/71.402641.2018-20.06.2018-AA-008.2018-ECOLOGIA-SUCURI-VERDE-SERRA-DA-BODOQUENA-Juliana-Terra.pdf\n📷 Fábio Olmos (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Répteis #Amazônia"
+      }
+    },
+    {
+      "id": "sucuri-06",
+      "categoria": "ciencia",
+      "curto": "As manchas na lateral da cabeça são diferentes em cada sucuri e servem como uma 'impressão digital' para os cientistas.",
+      "longo": "No Rio Formoso, pesquisadores reconheciam fêmeas grandes sem precisar capturá-las, pelo desenho dessas manchas e pelo trecho do rio onde viviam.",
+      "fontes": [
+        {
+          "titulo": "IMASUL (Terra, 2025)",
+          "url": "https://www.imasul.ms.gov.br/wp-content/uploads/2025/07/71.402641.2018-20.06.2018-AA-008.2018-ECOLOGIA-SUCURI-VERDE-SERRA-DA-BODOQUENA-Juliana-Terra.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "seção 2.1 e 2.3: fêmeas individualizadas pelos desenhos na lateral da cabeça, 'bastante característicos e únicos para cada indivíduo', e pelo local de residência"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/265377542/large.jpg",
+          "alt": "Cabeça e parte do corpo de uma sucuri esticada sobre chão de terra seca com folhas caídas. As escamas são verde-oliva com manchas pretas no dorso e pintas amarelas nos lados, e uma faixa preta passa atrás do olho.\n\nFoto: Conrado Pável de Oliveira (CC BY), via iNaturalist: https://www.inaturalist.org/observations/153635576"
+        },
+        "bluesky": {
+          "principal": "🐍 Sucuri\n🔬 Eunectes murinus\n🌳 Amazônia · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 As manchas na lateral da cabeça são diferentes em cada sucuri e servem como uma 'impressão digital' para os cientistas.",
+          "resposta": "📚 Fonte: IMASUL (Terra, 2025)\nhttps://www.imasul.ms.gov.br/wp-content/uploads/2025/07/71.402641.2018-20.06.2018-AA-008.2018-ECOLOGIA-SUCURI-VERDE-SERRA-DA-BODOQUENA-Juliana-Terra.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/32213\n📷 Conrado Pável de Oliveira (CC BY)"
+        },
+        "x": "🐍 Sucuri (Eunectes murinus)\n\n💡 As manchas na lateral da cabeça são diferentes em cada sucuri e servem como uma 'impressão digital' para os cientistas.",
+        "threads": "🐍 Sucuri\n🔬 Eunectes murinus\n🌳 Amazônia · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 No Rio Formoso, pesquisadores reconheciam fêmeas grandes sem precisar capturá-las, pelo desenho dessas manchas e pelo trecho do rio onde viviam.",
+        "mastodon": "🐍 Sucuri\n🔬 Eunectes murinus\n🌳 Amazônia · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 No Rio Formoso, pesquisadores reconheciam fêmeas grandes sem precisar capturá-las, pelo desenho dessas manchas e pelo trecho do rio onde viviam.\n\n#BiodiversidadeBrasileira #Répteis #Amazônia",
+        "instagram": "🐍 Sucuri\n🔬 Eunectes murinus\n🌳 Amazônia · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 No Rio Formoso, pesquisadores reconheciam fêmeas grandes sem precisar capturá-las, pelo desenho dessas manchas e pelo trecho do rio onde viviam.\n\n📚 Fontes:\nIMASUL (Terra, 2025): https://www.imasul.ms.gov.br/wp-content/uploads/2025/07/71.402641.2018-20.06.2018-AA-008.2018-ECOLOGIA-SUCURI-VERDE-SERRA-DA-BODOQUENA-Juliana-Terra.pdf\n📷 Conrado Pável de Oliveira (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Répteis #Amazônia"
+      }
+    },
+    {
+      "id": "sucuri-07",
+      "categoria": "recorde",
+      "curto": "Uma fêmea achada morta em Bonito em 2024 media 6,32 m, uma das maiores sucuris-verdes já registradas.",
+      "longo": "Ela era acompanhada por pesquisadores no Rio Formoso desde 2017. A avaliação não achou sinais de ataque humano nem de presa no estômago, e a causa da morte ficou indefinida.",
+      "fontes": [
+        {
+          "titulo": "IMASUL (Terra, 2025)",
+          "url": "https://www.imasul.ms.gov.br/wp-content/uploads/2025/07/71.402641.2018-20.06.2018-AA-008.2018-ECOLOGIA-SUCURI-VERDE-SERRA-DA-BODOQUENA-Juliana-Terra.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "seção 2.4: fêmea F6 encontrada sem vida em março de 2024, 6,32 m, 'uma das maiores sucuri verde já registrada'; sem injúria humana nem presa, causa indeterminada"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/429529718/large.jpg",
+          "alt": "Uma sucuri estendida sobre um tronco caído na beira da água, com a cabeça pendendo pela lateral do tronco, ao sol. Ao lado há folhas largas de plantas aquáticas.\n\nFoto: NINA WENÓLI (CC0), via iNaturalist: https://www.inaturalist.org/observations/241039727"
+        },
+        "bluesky": {
+          "principal": "🐍 Sucuri\n🔬 Eunectes murinus\n🌳 Amazônia · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Uma fêmea achada morta em Bonito em 2024 media 6,32 m, uma das maiores sucuris-verdes já registradas.",
+          "resposta": "📚 Fonte: IMASUL (Terra, 2025)\nhttps://www.imasul.ms.gov.br/wp-content/uploads/2025/07/71.402641.2018-20.06.2018-AA-008.2018-ECOLOGIA-SUCURI-VERDE-SERRA-DA-BODOQUENA-Juliana-Terra.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/32213\n📷 NINA WENÓLI (CC0)"
+        },
+        "x": "🐍 Sucuri (Eunectes murinus)\n\n💡 Uma fêmea achada morta em Bonito em 2024 media 6,32 m, uma das maiores sucuris-verdes já registradas.",
+        "threads": "🐍 Sucuri\n🔬 Eunectes murinus\n🌳 Amazônia · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Ela era acompanhada por pesquisadores no Rio Formoso desde 2017. A avaliação não achou sinais de ataque humano nem de presa no estômago, e a causa da morte ficou indefinida.",
+        "mastodon": "🐍 Sucuri\n🔬 Eunectes murinus\n🌳 Amazônia · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Ela era acompanhada por pesquisadores no Rio Formoso desde 2017. A avaliação não achou sinais de ataque humano nem de presa no estômago, e a causa da morte ficou indefinida.\n\n#BiodiversidadeBrasileira #Répteis #Amazônia",
+        "instagram": "🐍 Sucuri\n🔬 Eunectes murinus\n🌳 Amazônia · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Ela era acompanhada por pesquisadores no Rio Formoso desde 2017. A avaliação não achou sinais de ataque humano nem de presa no estômago, e a causa da morte ficou indefinida.\n\n📚 Fontes:\nIMASUL (Terra, 2025): https://www.imasul.ms.gov.br/wp-content/uploads/2025/07/71.402641.2018-20.06.2018-AA-008.2018-ECOLOGIA-SUCURI-VERDE-SERRA-DA-BODOQUENA-Juliana-Terra.pdf\n📷 NINA WENÓLI (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Répteis #Amazônia"
+      }
+    },
+    {
+      "id": "sucuri-08",
+      "categoria": "como-ajudar",
+      "curto": "Viu uma sucuri de barriga cheia? Fique longe: se assustada, ela pode vomitar a presa, e isso já matou fêmeas grandes.",
+      "longo": "Sucuris perturbadas logo depois de comer tendem a regurgitar, o que causa muito estresse e desperdício de energia. Os pesquisadores recomendam manter distância e não interferir.",
+      "fontes": [
+        {
+          "titulo": "IMASUL (Terra, 2025)",
+          "url": "https://www.imasul.ms.gov.br/wp-content/uploads/2025/07/71.402641.2018-20.06.2018-AA-008.2018-ECOLOGIA-SUCURI-VERDE-SERRA-DA-BODOQUENA-Juliana-Terra.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "seção 2.1: animais com presa recente tendem a regurgitar quando perturbados; dois registros de fêmeas grandes que morreram ao regurgitar (Rivas et al. 2007); 'recomenda-se manter certa distância e não interferir'"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/561871675/large.jpg",
+          "alt": "Uma sucuri enrolada sobre folhas e terra avermelhada, à noite, com a cabeça apoiada no próprio corpo. A pele brilhante é castanho-esverdeada, coberta de manchas pretas arredondadas, com uma faixa alaranjada atrás do olho.\n\nFoto: Henrique Nogueira (CC BY), via iNaturalist: https://www.inaturalist.org/observations/311263619"
+        },
+        "bluesky": {
+          "principal": "🐍 Sucuri\n🔬 Eunectes murinus\n🌳 Amazônia · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Viu uma sucuri de barriga cheia? Fique longe: se assustada, ela pode vomitar a presa, e isso já matou fêmeas grandes.",
+          "resposta": "📚 Fonte: IMASUL (Terra, 2025)\nhttps://www.imasul.ms.gov.br/wp-content/uploads/2025/07/71.402641.2018-20.06.2018-AA-008.2018-ECOLOGIA-SUCURI-VERDE-SERRA-DA-BODOQUENA-Juliana-Terra.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/32213\n📷 Henrique Nogueira (CC BY)"
+        },
+        "x": "🐍 Sucuri (Eunectes murinus)\n\n💡 Viu uma sucuri de barriga cheia? Fique longe: se assustada, ela pode vomitar a presa, e isso já matou fêmeas grandes.",
+        "threads": "🐍 Sucuri\n🔬 Eunectes murinus\n🌳 Amazônia · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Sucuris perturbadas logo depois de comer tendem a regurgitar, o que causa muito estresse e desperdício de energia. Os pesquisadores recomendam manter distância e não interferir.",
+        "mastodon": "🐍 Sucuri\n🔬 Eunectes murinus\n🌳 Amazônia · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Sucuris perturbadas logo depois de comer tendem a regurgitar, o que causa muito estresse e desperdício de energia. Os pesquisadores recomendam manter distância e não interferir.\n\n#BiodiversidadeBrasileira #Répteis #Amazônia",
+        "instagram": "🐍 Sucuri\n🔬 Eunectes murinus\n🌳 Amazônia · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Sucuris perturbadas logo depois de comer tendem a regurgitar, o que causa muito estresse e desperdício de energia. Os pesquisadores recomendam manter distância e não interferir.\n\n📚 Fontes:\nIMASUL (Terra, 2025): https://www.imasul.ms.gov.br/wp-content/uploads/2025/07/71.402641.2018-20.06.2018-AA-008.2018-ECOLOGIA-SUCURI-VERDE-SERRA-DA-BODOQUENA-Juliana-Terra.pdf\n📷 Henrique Nogueira (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Répteis #Amazônia"
+      }
+    },
+    {
+      "id": "sucuri-09",
+      "categoria": "curiosidade",
+      "curto": "Os machos têm esporões perto da cloaca, vestígios da bacia de ancestrais, bem maiores que os das fêmeas.",
+      "longo": "O esporão pélvico aparece como uma escama dura e pontuda dos lados da cloaca. Nas sucuris e jiboias ele é bem visível nos machos, mesmo jovens, e pequeno nas fêmeas, o que ajuda a saber o sexo.",
+      "fontes": [
+        {
+          "titulo": "IMASUL (Terra, 2025)",
+          "url": "https://www.imasul.ms.gov.br/wp-content/uploads/2025/07/71.402641.2018-20.06.2018-AA-008.2018-ECOLOGIA-SUCURI-VERDE-SERRA-DA-BODOQUENA-Juliana-Terra.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "seção 1.2: esporão pélvico, vestígio da cintura pélvica, escama modificada dura e pontiaguda, grande em machos de Boidae e Pythonidae e diminuta nas fêmeas"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/160176914/large.jpeg",
+          "alt": "Uma sucuri grande enrolada junto a um tronco, sobre uma pedra, com a cabeça descansando sobre as voltas do corpo. O dorso esverdeado tem grandes manchas pretas arredondadas.\n\nFoto: Fábio Olmos (CC BY), via iNaturalist: https://www.inaturalist.org/observations/96418926"
+        },
+        "bluesky": {
+          "principal": "🐍 Sucuri\n🔬 Eunectes murinus\n🌳 Amazônia · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Os machos têm esporões perto da cloaca, vestígios da bacia de ancestrais, bem maiores que os das fêmeas.",
+          "resposta": "📚 Fonte: IMASUL (Terra, 2025)\nhttps://www.imasul.ms.gov.br/wp-content/uploads/2025/07/71.402641.2018-20.06.2018-AA-008.2018-ECOLOGIA-SUCURI-VERDE-SERRA-DA-BODOQUENA-Juliana-Terra.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/32213\n📷 Fábio Olmos (CC BY)"
+        },
+        "x": "🐍 Sucuri (Eunectes murinus)\n\n💡 Os machos têm esporões perto da cloaca, vestígios da bacia de ancestrais, bem maiores que os das fêmeas.",
+        "threads": "🐍 Sucuri\n🔬 Eunectes murinus\n🌳 Amazônia · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 O esporão pélvico aparece como uma escama dura e pontuda dos lados da cloaca. Nas sucuris e jiboias ele é bem visível nos machos, mesmo jovens, e pequeno nas fêmeas, o que ajuda a saber o sexo.",
+        "mastodon": "🐍 Sucuri\n🔬 Eunectes murinus\n🌳 Amazônia · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 O esporão pélvico aparece como uma escama dura e pontuda dos lados da cloaca. Nas sucuris e jiboias ele é bem visível nos machos, mesmo jovens, e pequeno nas fêmeas, o que ajuda a saber o sexo.\n\n#BiodiversidadeBrasileira #Répteis #Amazônia",
+        "instagram": "🐍 Sucuri\n🔬 Eunectes murinus\n🌳 Amazônia · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 O esporão pélvico aparece como uma escama dura e pontuda dos lados da cloaca. Nas sucuris e jiboias ele é bem visível nos machos, mesmo jovens, e pequeno nas fêmeas, o que ajuda a saber o sexo.\n\n📚 Fontes:\nIMASUL (Terra, 2025): https://www.imasul.ms.gov.br/wp-content/uploads/2025/07/71.402641.2018-20.06.2018-AA-008.2018-ECOLOGIA-SUCURI-VERDE-SERRA-DA-BODOQUENA-Juliana-Terra.pdf\n📷 Fábio Olmos (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Répteis #Amazônia"
+      }
+    },
+    {
+      "id": "sucuri-10",
+      "categoria": "reproducao",
+      "curto": "As fêmeas não se reproduzem em anos seguidos: pulam pelo menos uma estação, às vezes até quatro.",
+      "longo": "Em Bonito, as fêmeas prenhes passavam muito tempo tomando sol na margem do rio. Meses depois reapareceram bem mais finas, e oito filhotes foram achados perto de onde elas viviam.",
+      "fontes": [
+        {
+          "titulo": "IMASUL (Terra, 2025)",
+          "url": "https://www.imasul.ms.gov.br/wp-content/uploads/2025/07/71.402641.2018-20.06.2018-AA-008.2018-ECOLOGIA-SUCURI-VERDE-SERRA-DA-BODOQUENA-Juliana-Terra.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "seção 2.3: fêmeas nunca se reproduzem em anos seguidos, pulam ao menos uma estação, até quatro (Rivas et al. 2007); fêmeas prenhes ao sol; em jun/2018 com diâmetro reduzido e oito filhotes em jul/2018"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/265377542/large.jpg",
+          "alt": "Cabeça e parte do corpo de uma sucuri esticada sobre chão de terra seca com folhas caídas. As escamas são verde-oliva com manchas pretas no dorso e pintas amarelas nos lados, e uma faixa preta passa atrás do olho.\n\nFoto: Conrado Pável de Oliveira (CC BY), via iNaturalist: https://www.inaturalist.org/observations/153635576"
+        },
+        "bluesky": {
+          "principal": "🐍 Sucuri\n🔬 Eunectes murinus\n🌳 Amazônia · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 As fêmeas não se reproduzem em anos seguidos: pulam pelo menos uma estação, às vezes até quatro.",
+          "resposta": "📚 Fonte: IMASUL (Terra, 2025)\nhttps://www.imasul.ms.gov.br/wp-content/uploads/2025/07/71.402641.2018-20.06.2018-AA-008.2018-ECOLOGIA-SUCURI-VERDE-SERRA-DA-BODOQUENA-Juliana-Terra.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/32213\n📷 Conrado Pável de Oliveira (CC BY)"
+        },
+        "x": "🐍 Sucuri (Eunectes murinus)\n\n💡 As fêmeas não se reproduzem em anos seguidos: pulam pelo menos uma estação, às vezes até quatro.",
+        "threads": "🐍 Sucuri\n🔬 Eunectes murinus\n🌳 Amazônia · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Em Bonito, as fêmeas prenhes passavam muito tempo tomando sol na margem do rio. Meses depois reapareceram bem mais finas, e oito filhotes foram achados perto de onde elas viviam.",
+        "mastodon": "🐍 Sucuri\n🔬 Eunectes murinus\n🌳 Amazônia · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Em Bonito, as fêmeas prenhes passavam muito tempo tomando sol na margem do rio. Meses depois reapareceram bem mais finas, e oito filhotes foram achados perto de onde elas viviam.\n\n#BiodiversidadeBrasileira #Répteis #Amazônia",
+        "instagram": "🐍 Sucuri\n🔬 Eunectes murinus\n🌳 Amazônia · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Em Bonito, as fêmeas prenhes passavam muito tempo tomando sol na margem do rio. Meses depois reapareceram bem mais finas, e oito filhotes foram achados perto de onde elas viviam.\n\n📚 Fontes:\nIMASUL (Terra, 2025): https://www.imasul.ms.gov.br/wp-content/uploads/2025/07/71.402641.2018-20.06.2018-AA-008.2018-ECOLOGIA-SUCURI-VERDE-SERRA-DA-BODOQUENA-Juliana-Terra.pdf\n📷 Conrado Pável de Oliveira (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Répteis #Amazônia"
+      }
+    },
+    {
+      "id": "sucuri-11",
+      "categoria": "comportamento",
+      "curto": "Quanto maior a sucuri, mais calma: as gigantes ficavam paradas, e as pequenas davam botes à menor aproximação.",
+      "longo": "Diante de gente, a primeira reação de todas era fugir para a água. Fêmeas grandes deixaram pesquisadores nadarem a 10 m de distância sem mudar o comportamento.",
+      "fontes": [
+        {
+          "titulo": "IMASUL (Terra, 2025)",
+          "url": "https://www.imasul.ms.gov.br/wp-content/uploads/2025/07/71.402641.2018-20.06.2018-AA-008.2018-ECOLOGIA-SUCURI-VERDE-SERRA-DA-BODOQUENA-Juliana-Terra.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "seção 2.6: 'quanto maior mais calmos'; menores davam botes; primeira reação era fugir para a água; três fêmeas grandes acompanhadas sob a água a no mínimo 10 m, calmas"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/429529718/large.jpg",
+          "alt": "Uma sucuri estendida sobre um tronco caído na beira da água, com a cabeça pendendo pela lateral do tronco, ao sol. Ao lado há folhas largas de plantas aquáticas.\n\nFoto: NINA WENÓLI (CC0), via iNaturalist: https://www.inaturalist.org/observations/241039727"
+        },
+        "bluesky": {
+          "principal": "🐍 Sucuri\n🔬 Eunectes murinus\n🌳 Amazônia · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Quanto maior a sucuri, mais calma: as gigantes ficavam paradas, e as pequenas davam botes à menor aproximação.",
+          "resposta": "📚 Fonte: IMASUL (Terra, 2025)\nhttps://www.imasul.ms.gov.br/wp-content/uploads/2025/07/71.402641.2018-20.06.2018-AA-008.2018-ECOLOGIA-SUCURI-VERDE-SERRA-DA-BODOQUENA-Juliana-Terra.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/32213\n📷 NINA WENÓLI (CC0)"
+        },
+        "x": "🐍 Sucuri (Eunectes murinus)\n\n💡 Quanto maior a sucuri, mais calma: as gigantes ficavam paradas, e as pequenas davam botes à menor aproximação.",
+        "threads": "🐍 Sucuri\n🔬 Eunectes murinus\n🌳 Amazônia · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Diante de gente, a primeira reação de todas era fugir para a água. Fêmeas grandes deixaram pesquisadores nadarem a 10 m de distância sem mudar o comportamento.",
+        "mastodon": "🐍 Sucuri\n🔬 Eunectes murinus\n🌳 Amazônia · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Diante de gente, a primeira reação de todas era fugir para a água. Fêmeas grandes deixaram pesquisadores nadarem a 10 m de distância sem mudar o comportamento.\n\n#BiodiversidadeBrasileira #Répteis #Amazônia",
+        "instagram": "🐍 Sucuri\n🔬 Eunectes murinus\n🌳 Amazônia · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Diante de gente, a primeira reação de todas era fugir para a água. Fêmeas grandes deixaram pesquisadores nadarem a 10 m de distância sem mudar o comportamento.\n\n📚 Fontes:\nIMASUL (Terra, 2025): https://www.imasul.ms.gov.br/wp-content/uploads/2025/07/71.402641.2018-20.06.2018-AA-008.2018-ECOLOGIA-SUCURI-VERDE-SERRA-DA-BODOQUENA-Juliana-Terra.pdf\n📷 NINA WENÓLI (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Répteis #Amazônia"
+      }
+    },
+    {
+      "id": "sucuri-12",
+      "categoria": "reproducao",
+      "curto": "Não bota ovos: os filhotes nascem já formados, com cerca de 68 cm, e uma ninhada pode passar de 80.",
+      "longo": "Os embriões se desenvolvem dentro da mãe numa gestação de cerca de 7 meses. A média fica entre 20 e 40 filhotes, cada um com cerca de 1% da massa da mãe.",
+      "fontes": [
+        {
+          "titulo": "Animal Diversity Web",
+          "url": "https://animaldiversity.org/accounts/Eunectes_murinus/"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "ADW, Reproduction/Development: ovovivípara, gestação de ~7 meses, até 82 filhotes, média 20–40, recém-nascidos com ~68 cm e ~200 g (~1% da massa da mãe)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/561871675/large.jpg",
+          "alt": "Uma sucuri enrolada sobre folhas e terra avermelhada, à noite, com a cabeça apoiada no próprio corpo. A pele brilhante é castanho-esverdeada, coberta de manchas pretas arredondadas, com uma faixa alaranjada atrás do olho.\n\nFoto: Henrique Nogueira (CC BY), via iNaturalist: https://www.inaturalist.org/observations/311263619"
+        },
+        "bluesky": {
+          "principal": "🐍 Sucuri\n🔬 Eunectes murinus\n🌳 Amazônia · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Não bota ovos: os filhotes nascem já formados, com cerca de 68 cm, e uma ninhada pode passar de 80.",
+          "resposta": "📚 Fonte: Animal Diversity Web\nhttps://animaldiversity.org/accounts/Eunectes_murinus/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/32213\n📷 Henrique Nogueira (CC BY)"
+        },
+        "x": "🐍 Sucuri (Eunectes murinus)\n\n💡 Não bota ovos: os filhotes nascem já formados, com cerca de 68 cm, e uma ninhada pode passar de 80.",
+        "threads": "🐍 Sucuri\n🔬 Eunectes murinus\n🌳 Amazônia · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Os embriões se desenvolvem dentro da mãe numa gestação de cerca de 7 meses. A média fica entre 20 e 40 filhotes, cada um com cerca de 1% da massa da mãe.",
+        "mastodon": "🐍 Sucuri\n🔬 Eunectes murinus\n🌳 Amazônia · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Os embriões se desenvolvem dentro da mãe numa gestação de cerca de 7 meses. A média fica entre 20 e 40 filhotes, cada um com cerca de 1% da massa da mãe.\n\n#BiodiversidadeBrasileira #Répteis #Amazônia",
+        "instagram": "🐍 Sucuri\n🔬 Eunectes murinus\n🌳 Amazônia · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Os embriões se desenvolvem dentro da mãe numa gestação de cerca de 7 meses. A média fica entre 20 e 40 filhotes, cada um com cerca de 1% da massa da mãe.\n\n📚 Fontes:\nAnimal Diversity Web: https://animaldiversity.org/accounts/Eunectes_murinus/\n📷 Henrique Nogueira (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Répteis #Amazônia"
+      }
+    },
+    {
+      "id": "sucuri-13",
+      "categoria": "aparencia",
+      "curto": "Olhos e narinas ficam no alto da cabeça, e ela costuma esperar na água com só a ponta do focinho para fora.",
+      "longo": "Debaixo d'água, a sucuri enrola a cauda em galhos submersos para se firmar. Nessa posição fica imóvel, explorando o ambiente com a língua.",
+      "fontes": [
+        {
+          "titulo": "Animal Diversity Web",
+          "url": "https://animaldiversity.org/accounts/Eunectes_murinus/"
+        },
+        {
+          "titulo": "IMASUL (Terra, 2025)",
+          "url": "https://www.imasul.ms.gov.br/wp-content/uploads/2025/07/71.402641.2018-20.06.2018-AA-008.2018-ECOLOGIA-SUCURI-VERDE-SERRA-DA-BODOQUENA-Juliana-Terra.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "ADW: olhos e narinas no topo da cabeça; IMASUL seção 2.6: caudas enroladas em galhos submersos, cabeça perto da lâmina d'água, 'muitas vezes somente com a narina para fora', dardejando a língua"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/160176914/large.jpeg",
+          "alt": "Uma sucuri grande enrolada junto a um tronco, sobre uma pedra, com a cabeça descansando sobre as voltas do corpo. O dorso esverdeado tem grandes manchas pretas arredondadas.\n\nFoto: Fábio Olmos (CC BY), via iNaturalist: https://www.inaturalist.org/observations/96418926"
+        },
+        "bluesky": {
+          "principal": "🐍 Sucuri\n🔬 Eunectes murinus\n🌳 Amazônia · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Olhos e narinas ficam no alto da cabeça, e ela costuma esperar na água com só a ponta do focinho para fora.",
+          "resposta": "📚 Fonte: Animal Diversity Web\nhttps://animaldiversity.org/accounts/Eunectes_murinus/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/32213\n📷 Fábio Olmos (CC BY)"
+        },
+        "x": "🐍 Sucuri (Eunectes murinus)\n\n💡 Olhos e narinas ficam no alto da cabeça, e ela costuma esperar na água com só a ponta do focinho para fora.",
+        "threads": "🐍 Sucuri\n🔬 Eunectes murinus\n🌳 Amazônia · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Debaixo d'água, a sucuri enrola a cauda em galhos submersos para se firmar. Nessa posição fica imóvel, explorando o ambiente com a língua.",
+        "mastodon": "🐍 Sucuri\n🔬 Eunectes murinus\n🌳 Amazônia · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Debaixo d'água, a sucuri enrola a cauda em galhos submersos para se firmar. Nessa posição fica imóvel, explorando o ambiente com a língua.\n\n#BiodiversidadeBrasileira #Répteis #Amazônia",
+        "instagram": "🐍 Sucuri\n🔬 Eunectes murinus\n🌳 Amazônia · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Debaixo d'água, a sucuri enrola a cauda em galhos submersos para se firmar. Nessa posição fica imóvel, explorando o ambiente com a língua.\n\n📚 Fontes:\nAnimal Diversity Web: https://animaldiversity.org/accounts/Eunectes_murinus/\nIMASUL (Terra, 2025): https://www.imasul.ms.gov.br/wp-content/uploads/2025/07/71.402641.2018-20.06.2018-AA-008.2018-ECOLOGIA-SUCURI-VERDE-SERRA-DA-BODOQUENA-Juliana-Terra.pdf\n📷 Fábio Olmos (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Répteis #Amazônia"
+      }
+    },
+    {
+      "id": "sucuri-14",
+      "categoria": "curiosidade",
+      "curto": "Eunectes, o nome do gênero das sucuris, vem do grego e quer dizer algo como 'bom nadador'.",
+      "longo": "O nome lembra o hábito semiaquático dessas cobras, vistas sobretudo em águas rasas cobertas de plantas. Em português, elas também são chamadas de sucuriju, sucurijuba e boiaçu.",
+      "fontes": [
+        {
+          "titulo": "IMASUL (Terra, 2025)",
+          "url": "https://www.imasul.ms.gov.br/wp-content/uploads/2025/07/71.402641.2018-20.06.2018-AA-008.2018-ECOLOGIA-SUCURI-VERDE-SERRA-DA-BODOQUENA-Juliana-Terra.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "introdução: Eu = bom, bem, fácil e nektes = nadador (Brown 1956), referência ao hábito semiaquático; nomes populares sucurijus, sucurujubas, boiaçus etc."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/265377542/large.jpg",
+          "alt": "Cabeça e parte do corpo de uma sucuri esticada sobre chão de terra seca com folhas caídas. As escamas são verde-oliva com manchas pretas no dorso e pintas amarelas nos lados, e uma faixa preta passa atrás do olho.\n\nFoto: Conrado Pável de Oliveira (CC BY), via iNaturalist: https://www.inaturalist.org/observations/153635576"
+        },
+        "bluesky": {
+          "principal": "🐍 Sucuri\n🔬 Eunectes murinus\n🌳 Amazônia · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Eunectes, o nome do gênero das sucuris, vem do grego e quer dizer algo como 'bom nadador'.",
+          "resposta": "📚 Fonte: IMASUL (Terra, 2025)\nhttps://www.imasul.ms.gov.br/wp-content/uploads/2025/07/71.402641.2018-20.06.2018-AA-008.2018-ECOLOGIA-SUCURI-VERDE-SERRA-DA-BODOQUENA-Juliana-Terra.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/32213\n📷 Conrado Pável de Oliveira (CC BY)"
+        },
+        "x": "🐍 Sucuri (Eunectes murinus)\n\n💡 Eunectes, o nome do gênero das sucuris, vem do grego e quer dizer algo como 'bom nadador'.",
+        "threads": "🐍 Sucuri\n🔬 Eunectes murinus\n🌳 Amazônia · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 O nome lembra o hábito semiaquático dessas cobras, vistas sobretudo em águas rasas cobertas de plantas. Em português, elas também são chamadas de sucuriju, sucurijuba e boiaçu.",
+        "mastodon": "🐍 Sucuri\n🔬 Eunectes murinus\n🌳 Amazônia · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 O nome lembra o hábito semiaquático dessas cobras, vistas sobretudo em águas rasas cobertas de plantas. Em português, elas também são chamadas de sucuriju, sucurijuba e boiaçu.\n\n#BiodiversidadeBrasileira #Répteis #Amazônia",
+        "instagram": "🐍 Sucuri\n🔬 Eunectes murinus\n🌳 Amazônia · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 O nome lembra o hábito semiaquático dessas cobras, vistas sobretudo em águas rasas cobertas de plantas. Em português, elas também são chamadas de sucuriju, sucurijuba e boiaçu.\n\n📚 Fontes:\nIMASUL (Terra, 2025): https://www.imasul.ms.gov.br/wp-content/uploads/2025/07/71.402641.2018-20.06.2018-AA-008.2018-ECOLOGIA-SUCURI-VERDE-SERRA-DA-BODOQUENA-Juliana-Terra.pdf\n📷 Conrado Pável de Oliveira (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Répteis #Amazônia"
+      }
+    },
+    {
+      "id": "sucuri-15",
+      "categoria": "ciencia",
+      "curto": "Em 2024, um estudo dividiu a sucuri-verde em duas espécies; a do Brasil continua sendo a Eunectes murinus.",
+      "longo": "A nova Eunectes akayima ficaria no norte da América do Sul, com cerca de 5,5% de diferença genética. A divisão ainda é discutida: o Reptile Database a trata, por ora, como sinônimo.",
+      "fontes": [
+        {
+          "titulo": "Diversity (Rivas et al., 2024)",
+          "url": "https://doi.org/10.3390/d16020127"
+        },
+        {
+          "titulo": "National Geographic Brasil",
+          "url": "https://www.nationalgeographicbrasil.com/animais/2024/02/nova-sucuri-verde-descoberta-na-amazonia-especie-de-cobra-gigante-pesa-200-quilos"
+        },
+        {
+          "titulo": "Reptile Database",
+          "url": "https://reptile-database.reptarium.cz/species?genus=Eunectes&species=murinus"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo de Rivas et al. 2024 (PDF da NMHU): clado do norte E. akayima, do sul E. murinus (Peru, Bolívia, Guiana Francesa e Brasil); NatGeo Brasil: 5,5% de diferença genética; Reptile Database: 'akayima is preliminarily considered a synonym of E. murinus'"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/429529718/large.jpg",
+          "alt": "Uma sucuri estendida sobre um tronco caído na beira da água, com a cabeça pendendo pela lateral do tronco, ao sol. Ao lado há folhas largas de plantas aquáticas.\n\nFoto: NINA WENÓLI (CC0), via iNaturalist: https://www.inaturalist.org/observations/241039727"
+        },
+        "bluesky": {
+          "principal": "🐍 Sucuri\n🔬 Eunectes murinus\n🌳 Amazônia · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Em 2024, um estudo dividiu a sucuri-verde em duas espécies; a do Brasil continua sendo a Eunectes murinus.",
+          "resposta": "📚 Fonte: Diversity (Rivas et al., 2024)\nhttps://doi.org/10.3390/d16020127\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/32213\n📷 NINA WENÓLI (CC0)"
+        },
+        "x": "🐍 Sucuri (Eunectes murinus)\n\n💡 Em 2024, um estudo dividiu a sucuri-verde em duas espécies; a do Brasil continua sendo a Eunectes murinus.",
+        "threads": "🐍 Sucuri\n🔬 Eunectes murinus\n🌳 Amazônia · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 A nova Eunectes akayima ficaria no norte da América do Sul, com cerca de 5,5% de diferença genética. A divisão ainda é discutida: o Reptile Database a trata, por ora, como sinônimo.",
+        "mastodon": "🐍 Sucuri\n🔬 Eunectes murinus\n🌳 Amazônia · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 A nova Eunectes akayima ficaria no norte da América do Sul, com cerca de 5,5% de diferença genética. A divisão ainda é discutida: o Reptile Database a trata, por ora, como sinônimo.\n\n#BiodiversidadeBrasileira #Répteis #Amazônia",
+        "instagram": "🐍 Sucuri\n🔬 Eunectes murinus\n🌳 Amazônia · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 A nova Eunectes akayima ficaria no norte da América do Sul, com cerca de 5,5% de diferença genética. A divisão ainda é discutida: o Reptile Database a trata, por ora, como sinônimo.\n\n📚 Fontes:\nDiversity (Rivas et al., 2024): https://doi.org/10.3390/d16020127\nNational Geographic Brasil: https://www.nationalgeographicbrasil.com/animais/2024/02/nova-sucuri-verde-descoberta-na-amazonia-especie-de-cobra-gigante-pesa-200-quilos\nReptile Database: https://reptile-database.reptarium.cz/species?genus=Eunectes&species=murinus\n📷 NINA WENÓLI (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Répteis #Amazônia"
+      }
+    },
+    {
+      "id": "sucuri-16",
+      "categoria": "cultura",
+      "curto": "Lendas de sucuris que comem gente e touros criaram uma fama de monstro que custa a vida de muitas delas.",
+      "longo": "Segundo a pesquisadora que as estuda em Bonito, a desinformação leva à morte de milhares de sucuris. Por isso, estudar a espécie e divulgar o que se sabe faz parte da conservação.",
+      "fontes": [
+        {
+          "titulo": "IMASUL (Terra, 2025)",
+          "url": "https://www.imasul.ms.gov.br/wp-content/uploads/2025/07/71.402641.2018-20.06.2018-AA-008.2018-ECOLOGIA-SUCURI-VERDE-SERRA-DA-BODOQUENA-Juliana-Terra.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "introdução: lendas de 'monstros sorrateiros comedores de humanos e touros'; desinformação 'acaba causando a morte de milhares de indivíduos'; educação ambiental essencial"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/561871675/large.jpg",
+          "alt": "Uma sucuri enrolada sobre folhas e terra avermelhada, à noite, com a cabeça apoiada no próprio corpo. A pele brilhante é castanho-esverdeada, coberta de manchas pretas arredondadas, com uma faixa alaranjada atrás do olho.\n\nFoto: Henrique Nogueira (CC BY), via iNaturalist: https://www.inaturalist.org/observations/311263619"
+        },
+        "bluesky": {
+          "principal": "🐍 Sucuri\n🔬 Eunectes murinus\n🌳 Amazônia · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Lendas de sucuris que comem gente e touros criaram uma fama de monstro que custa a vida de muitas delas.",
+          "resposta": "📚 Fonte: IMASUL (Terra, 2025)\nhttps://www.imasul.ms.gov.br/wp-content/uploads/2025/07/71.402641.2018-20.06.2018-AA-008.2018-ECOLOGIA-SUCURI-VERDE-SERRA-DA-BODOQUENA-Juliana-Terra.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/32213\n📷 Henrique Nogueira (CC BY)"
+        },
+        "x": "🐍 Sucuri (Eunectes murinus)\n\n💡 Lendas de sucuris que comem gente e touros criaram uma fama de monstro que custa a vida de muitas delas.",
+        "threads": "🐍 Sucuri\n🔬 Eunectes murinus\n🌳 Amazônia · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Segundo a pesquisadora que as estuda em Bonito, a desinformação leva à morte de milhares de sucuris. Por isso, estudar a espécie e divulgar o que se sabe faz parte da conservação.",
+        "mastodon": "🐍 Sucuri\n🔬 Eunectes murinus\n🌳 Amazônia · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Segundo a pesquisadora que as estuda em Bonito, a desinformação leva à morte de milhares de sucuris. Por isso, estudar a espécie e divulgar o que se sabe faz parte da conservação.\n\n#BiodiversidadeBrasileira #Répteis #Amazônia",
+        "instagram": "🐍 Sucuri\n🔬 Eunectes murinus\n🌳 Amazônia · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Segundo a pesquisadora que as estuda em Bonito, a desinformação leva à morte de milhares de sucuris. Por isso, estudar a espécie e divulgar o que se sabe faz parte da conservação.\n\n📚 Fontes:\nIMASUL (Terra, 2025): https://www.imasul.ms.gov.br/wp-content/uploads/2025/07/71.402641.2018-20.06.2018-AA-008.2018-ECOLOGIA-SUCURI-VERDE-SERRA-DA-BODOQUENA-Juliana-Terra.pdf\n📷 Henrique Nogueira (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Répteis #Amazônia"
+      }
+    },
+    {
+      "id": "sucuri-17",
+      "categoria": "conservacao",
+      "curto": "Em Bonito, uma sucuri achada morta no rio tinha uma bala no corpo e a mandíbula quebrada: sinal de retaliação.",
+      "longo": "O projétil só foi descoberto quando o esqueleto era preparado para o Museu de Zoologia da UFMS. Matar sucuris por medo ou vingança é uma das ameaças à espécie.",
+      "fontes": [
+        {
+          "titulo": "IMASUL (Terra, 2025)",
+          "url": "https://www.imasul.ms.gov.br/wp-content/uploads/2025/07/71.402641.2018-20.06.2018-AA-008.2018-ECOLOGIA-SUCURI-VERDE-SERRA-DA-BODOQUENA-Juliana-Terra.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "seção 2.2: indivíduo encontrado morto boiando, esqueleto preparado para o Museu de Zoologia da UFMS, bala alojada e mandíbula quebrada, 'indícios de morte direta causada por retaliação'; introdução cita morte direta por humanos como ameaça"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/160176914/large.jpeg",
+          "alt": "Uma sucuri grande enrolada junto a um tronco, sobre uma pedra, com a cabeça descansando sobre as voltas do corpo. O dorso esverdeado tem grandes manchas pretas arredondadas.\n\nFoto: Fábio Olmos (CC BY), via iNaturalist: https://www.inaturalist.org/observations/96418926"
+        },
+        "bluesky": {
+          "principal": "🐍 Sucuri\n🔬 Eunectes murinus\n🌳 Amazônia · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Em Bonito, uma sucuri achada morta no rio tinha uma bala no corpo e a mandíbula quebrada: sinal de retaliação.",
+          "resposta": "📚 Fonte: IMASUL (Terra, 2025)\nhttps://www.imasul.ms.gov.br/wp-content/uploads/2025/07/71.402641.2018-20.06.2018-AA-008.2018-ECOLOGIA-SUCURI-VERDE-SERRA-DA-BODOQUENA-Juliana-Terra.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/32213\n📷 Fábio Olmos (CC BY)"
+        },
+        "x": "🐍 Sucuri (Eunectes murinus)\n\n💡 Em Bonito, uma sucuri achada morta no rio tinha uma bala no corpo e a mandíbula quebrada: sinal de retaliação.",
+        "threads": "🐍 Sucuri\n🔬 Eunectes murinus\n🌳 Amazônia · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 O projétil só foi descoberto quando o esqueleto era preparado para o Museu de Zoologia da UFMS. Matar sucuris por medo ou vingança é uma das ameaças à espécie.",
+        "mastodon": "🐍 Sucuri\n🔬 Eunectes murinus\n🌳 Amazônia · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 O projétil só foi descoberto quando o esqueleto era preparado para o Museu de Zoologia da UFMS. Matar sucuris por medo ou vingança é uma das ameaças à espécie.\n\n#BiodiversidadeBrasileira #Répteis #Amazônia",
+        "instagram": "🐍 Sucuri\n🔬 Eunectes murinus\n🌳 Amazônia · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 O projétil só foi descoberto quando o esqueleto era preparado para o Museu de Zoologia da UFMS. Matar sucuris por medo ou vingança é uma das ameaças à espécie.\n\n📚 Fontes:\nIMASUL (Terra, 2025): https://www.imasul.ms.gov.br/wp-content/uploads/2025/07/71.402641.2018-20.06.2018-AA-008.2018-ECOLOGIA-SUCURI-VERDE-SERRA-DA-BODOQUENA-Juliana-Terra.pdf\n📷 Fábio Olmos (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Répteis #Amazônia"
+      }
+    },
+    {
+      "id": "sucuri-18",
+      "categoria": "papel-ecologico",
+      "curto": "Os machos adultos correm risco de virar comida de jacarés, sobretudo na época de reprodução.",
+      "longo": "Num estudo de sete anos na Venezuela, a mortalidade foi alta nos primeiros anos de vida e caiu com o tamanho. Calor excessivo, parasitas e doenças também matam sucuris.",
+      "fontes": [
+        {
+          "titulo": "Univ. of Tennessee (Rivas, 2000)",
+          "url": "https://trace.tennessee.edu/utk_graddiss/8391"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo da tese: mortalidade alta no início da vida e decrescente com o tamanho; machos adultos com alto risco de predação por jacarés (caimans), especialmente na reprodução; superaquecimento, parasitas e doenças"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/265377542/large.jpg",
+          "alt": "Cabeça e parte do corpo de uma sucuri esticada sobre chão de terra seca com folhas caídas. As escamas são verde-oliva com manchas pretas no dorso e pintas amarelas nos lados, e uma faixa preta passa atrás do olho.\n\nFoto: Conrado Pável de Oliveira (CC BY), via iNaturalist: https://www.inaturalist.org/observations/153635576"
+        },
+        "bluesky": {
+          "principal": "🐍 Sucuri\n🔬 Eunectes murinus\n🌳 Amazônia · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Os machos adultos correm risco de virar comida de jacarés, sobretudo na época de reprodução.",
+          "resposta": "📚 Fonte: Univ. of Tennessee (Rivas, 2000)\nhttps://trace.tennessee.edu/utk_graddiss/8391\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/32213\n📷 Conrado Pável de Oliveira (CC BY)"
+        },
+        "x": "🐍 Sucuri (Eunectes murinus)\n\n💡 Os machos adultos correm risco de virar comida de jacarés, sobretudo na época de reprodução.",
+        "threads": "🐍 Sucuri\n🔬 Eunectes murinus\n🌳 Amazônia · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Num estudo de sete anos na Venezuela, a mortalidade foi alta nos primeiros anos de vida e caiu com o tamanho. Calor excessivo, parasitas e doenças também matam sucuris.",
+        "mastodon": "🐍 Sucuri\n🔬 Eunectes murinus\n🌳 Amazônia · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Num estudo de sete anos na Venezuela, a mortalidade foi alta nos primeiros anos de vida e caiu com o tamanho. Calor excessivo, parasitas e doenças também matam sucuris.\n\n#BiodiversidadeBrasileira #Répteis #Amazônia",
+        "instagram": "🐍 Sucuri\n🔬 Eunectes murinus\n🌳 Amazônia · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Num estudo de sete anos na Venezuela, a mortalidade foi alta nos primeiros anos de vida e caiu com o tamanho. Calor excessivo, parasitas e doenças também matam sucuris.\n\n📚 Fontes:\nUniv. of Tennessee (Rivas, 2000): https://trace.tennessee.edu/utk_graddiss/8391\n📷 Conrado Pável de Oliveira (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Répteis #Amazônia"
+      }
+    },
+    {
+      "id": "sucuri-19",
+      "categoria": "alimentacao",
+      "curto": "Filhotes começam comendo aves pernaltas e passam a presas cada vez maiores conforme crescem.",
+      "longo": "A dieta muda com o tamanho do corpo. Depois de uma refeição grande, a sucuri pode passar semanas ou até meses sem comer.",
+      "fontes": [
+        {
+          "titulo": "Univ. of Tennessee (Rivas, 2000)",
+          "url": "https://trace.tennessee.edu/utk_graddiss/8391"
+        },
+        {
+          "titulo": "Animal Diversity Web",
+          "url": "https://animaldiversity.org/accounts/Eunectes_murinus/"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo da tese: jovens comem sobretudo aves pernaltas e mudam para presas maiores; ADW: semanas a meses sem comer depois de uma presa grande"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/429529718/large.jpg",
+          "alt": "Uma sucuri estendida sobre um tronco caído na beira da água, com a cabeça pendendo pela lateral do tronco, ao sol. Ao lado há folhas largas de plantas aquáticas.\n\nFoto: NINA WENÓLI (CC0), via iNaturalist: https://www.inaturalist.org/observations/241039727"
+        },
+        "bluesky": {
+          "principal": "🐍 Sucuri\n🔬 Eunectes murinus\n🌳 Amazônia · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Filhotes começam comendo aves pernaltas e passam a presas cada vez maiores conforme crescem.",
+          "resposta": "📚 Fonte: Univ. of Tennessee (Rivas, 2000)\nhttps://trace.tennessee.edu/utk_graddiss/8391\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/32213\n📷 NINA WENÓLI (CC0)"
+        },
+        "x": "🐍 Sucuri (Eunectes murinus)\n\n💡 Filhotes começam comendo aves pernaltas e passam a presas cada vez maiores conforme crescem.",
+        "threads": "🐍 Sucuri\n🔬 Eunectes murinus\n🌳 Amazônia · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 A dieta muda com o tamanho do corpo. Depois de uma refeição grande, a sucuri pode passar semanas ou até meses sem comer.",
+        "mastodon": "🐍 Sucuri\n🔬 Eunectes murinus\n🌳 Amazônia · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 A dieta muda com o tamanho do corpo. Depois de uma refeição grande, a sucuri pode passar semanas ou até meses sem comer.\n\n#BiodiversidadeBrasileira #Répteis #Amazônia",
+        "instagram": "🐍 Sucuri\n🔬 Eunectes murinus\n🌳 Amazônia · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 A dieta muda com o tamanho do corpo. Depois de uma refeição grande, a sucuri pode passar semanas ou até meses sem comer.\n\n📚 Fontes:\nUniv. of Tennessee (Rivas, 2000): https://trace.tennessee.edu/utk_graddiss/8391\nAnimal Diversity Web: https://animaldiversity.org/accounts/Eunectes_murinus/\n📷 NINA WENÓLI (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Répteis #Amazônia"
+      }
+    },
+    {
+      "id": "sucuri-20",
+      "categoria": "recorde",
+      "curto": "É considerada a maior serpente do mundo em massa corporal, segundo o Instituto Butantan.",
+      "longo": "O título vale para o peso, não necessariamente para o comprimento. Os recordes ficam com as fêmeas, que são bem maiores que os machos.",
+      "fontes": [
+        {
+          "titulo": "National Geographic Brasil",
+          "url": "https://www.nationalgeographicbrasil.com/animais/2024/02/nova-sucuri-verde-descoberta-na-amazonia-especie-de-cobra-gigante-pesa-200-quilos"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "NatGeo Brasil (21/02/2024) cita o Instituto Butantan: sucuri-verde é a maior serpente em massa corporal; fêmeas maiores que machos (fonte primária do Butantan não aberta; é citação da revista)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/561871675/large.jpg",
+          "alt": "Uma sucuri enrolada sobre folhas e terra avermelhada, à noite, com a cabeça apoiada no próprio corpo. A pele brilhante é castanho-esverdeada, coberta de manchas pretas arredondadas, com uma faixa alaranjada atrás do olho.\n\nFoto: Henrique Nogueira (CC BY), via iNaturalist: https://www.inaturalist.org/observations/311263619"
+        },
+        "bluesky": {
+          "principal": "🐍 Sucuri\n🔬 Eunectes murinus\n🌳 Amazônia · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 É considerada a maior serpente do mundo em massa corporal, segundo o Instituto Butantan.",
+          "resposta": "📚 Fonte: National Geographic Brasil\nhttps://www.nationalgeographicbrasil.com/animais/2024/02/nova-sucuri-verde-descoberta-na-amazonia-especie-de-cobra-gigante-pesa-200-quilos\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/32213\n📷 Henrique Nogueira (CC BY)"
+        },
+        "x": "🐍 Sucuri (Eunectes murinus)\n\n💡 É considerada a maior serpente do mundo em massa corporal, segundo o Instituto Butantan.",
+        "threads": "🐍 Sucuri\n🔬 Eunectes murinus\n🌳 Amazônia · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 O título vale para o peso, não necessariamente para o comprimento. Os recordes ficam com as fêmeas, que são bem maiores que os machos.",
+        "mastodon": "🐍 Sucuri\n🔬 Eunectes murinus\n🌳 Amazônia · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 O título vale para o peso, não necessariamente para o comprimento. Os recordes ficam com as fêmeas, que são bem maiores que os machos.\n\n#BiodiversidadeBrasileira #Répteis #Amazônia",
+        "instagram": "🐍 Sucuri\n🔬 Eunectes murinus\n🌳 Amazônia · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 O título vale para o peso, não necessariamente para o comprimento. Os recordes ficam com as fêmeas, que são bem maiores que os machos.\n\n📚 Fontes:\nNational Geographic Brasil: https://www.nationalgeographicbrasil.com/animais/2024/02/nova-sucuri-verde-descoberta-na-amazonia-especie-de-cobra-gigante-pesa-200-quilos\n📷 Henrique Nogueira (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Répteis #Amazônia"
+      }
+    },
+    {
+      "id": "sucuri-21",
+      "categoria": "conservacao",
+      "curto": "Garimpo com metais pesados, queimadas, secas e perda de habitat pressionam as sucuris na América do Sul.",
+      "longo": "Por ser predadora de topo, a sucuri sente esses impactos. Na Venezuela, um estudo concluiu que caçar sucuris para comércio dificilmente seria sustentável e recomendou o ecoturismo.",
+      "fontes": [
+        {
+          "titulo": "Diversity (Rivas et al., 2024)",
+          "url": "https://doi.org/10.3390/d16020127"
+        },
+        {
+          "titulo": "Univ. of Tennessee (Rivas, 2000)",
+          "url": "https://trace.tennessee.edu/utk_graddiss/8391"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Rivas et al. 2024, introdução: degradação por agricultura, poluição por metais pesados da mineração, secas e fogo; tese de 2000: colheita de populações selvagens pouco viável, ecoturismo recomendado; IMASUL: 'predadores de topo'"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/160176914/large.jpeg",
+          "alt": "Uma sucuri grande enrolada junto a um tronco, sobre uma pedra, com a cabeça descansando sobre as voltas do corpo. O dorso esverdeado tem grandes manchas pretas arredondadas.\n\nFoto: Fábio Olmos (CC BY), via iNaturalist: https://www.inaturalist.org/observations/96418926"
+        },
+        "bluesky": {
+          "principal": "🐍 Sucuri\n🔬 Eunectes murinus\n🌳 Amazônia · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Garimpo com metais pesados, queimadas, secas e perda de habitat pressionam as sucuris na América do Sul.",
+          "resposta": "📚 Fonte: Diversity (Rivas et al., 2024)\nhttps://doi.org/10.3390/d16020127\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/32213\n📷 Fábio Olmos (CC BY)"
+        },
+        "x": "🐍 Sucuri (Eunectes murinus)\n\n💡 Garimpo com metais pesados, queimadas, secas e perda de habitat pressionam as sucuris na América do Sul.",
+        "threads": "🐍 Sucuri\n🔬 Eunectes murinus\n🌳 Amazônia · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Por ser predadora de topo, a sucuri sente esses impactos. Na Venezuela, um estudo concluiu que caçar sucuris para comércio dificilmente seria sustentável e recomendou o ecoturismo.",
+        "mastodon": "🐍 Sucuri\n🔬 Eunectes murinus\n🌳 Amazônia · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Por ser predadora de topo, a sucuri sente esses impactos. Na Venezuela, um estudo concluiu que caçar sucuris para comércio dificilmente seria sustentável e recomendou o ecoturismo.\n\n#BiodiversidadeBrasileira #Répteis #Amazônia",
+        "instagram": "🐍 Sucuri\n🔬 Eunectes murinus\n🌳 Amazônia · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Por ser predadora de topo, a sucuri sente esses impactos. Na Venezuela, um estudo concluiu que caçar sucuris para comércio dificilmente seria sustentável e recomendou o ecoturismo.\n\n📚 Fontes:\nDiversity (Rivas et al., 2024): https://doi.org/10.3390/d16020127\nUniv. of Tennessee (Rivas, 2000): https://trace.tennessee.edu/utk_graddiss/8391\n📷 Fábio Olmos (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Répteis #Amazônia"
+      }
+    }
+  ],
+  "atualizado_em": "2026-12-09",
+  "inaturalist_taxon_id": 32213,
+  "ids": {
+    "jbrj": "60131",
+    "inaturalist": 32213,
+    "wikidata": "Q207347"
+  },
+  "ficha": {
+    "medidas": [
+      {
+        "atributo": "peso",
+        "valor": 97.5,
+        "unidade": "kg",
+        "fontes": [
+          {
+            "titulo": "AnAge",
+            "url": "https://genomics.senescence.info/species/dataset.zip",
+            "licenca": "CC BY 3.0 (termos do HAGR: livre para qualquer fim, citando o HAGR)",
+            "versao": "Build 15 (03/07/2023)"
+          }
+        ],
+        "origem": "base"
+      },
+      {
+        "atributo": "peso_maximo",
+        "valor": 51.47,
+        "unidade": "kg",
+        "nota": "estimada por equação alométrica comprimento→massa (Feldman et al. 2016, equação de Boidae); não é pesagem",
+        "fontes": [
+          {
+            "titulo": "SquamBase",
+            "url": "https://doi.org/10.5061/dryad.76hdr7t3b",
+            "licenca": "CC0 1.0 (Dryad/Zenodo)",
+            "versao": "1.0 (Dryad, 31/01/2024; cópia no Zenodo 10602503)"
+          }
+        ],
+        "origem": "base"
+      },
+      {
+        "atributo": "comprimento",
+        "valor": 670,
+        "unidade": "cm",
+        "nota": "convertido de mm",
+        "fontes": [
+          {
+            "titulo": "SquamBase",
+            "url": "https://doi.org/10.5061/dryad.76hdr7t3b",
+            "licenca": "CC0 1.0 (Dryad/Zenodo)",
+            "versao": "1.0 (Dryad, 31/01/2024; cópia no Zenodo 10602503)"
+          }
+        ],
+        "origem": "base"
+      },
+      {
+        "atributo": "comprimento_rostro_cloaca",
+        "valor": 477,
+        "unidade": "cm",
+        "nota": "convertido de mm",
+        "fontes": [
+          {
+            "titulo": "SquamBase",
+            "url": "https://doi.org/10.5061/dryad.76hdr7t3b",
+            "licenca": "CC0 1.0 (Dryad/Zenodo)",
+            "versao": "1.0 (Dryad, 31/01/2024; cópia no Zenodo 10602503)"
+          }
+        ],
+        "origem": "base"
+      },
+      {
+        "atributo": "longevidade",
+        "valor": 31.8,
+        "unidade": "anos",
+        "nota": "origem do registro: cativeiro; qualidade dos dados aceitável; amostra média",
+        "fontes": [
+          {
+            "titulo": "AnAge",
+            "url": "https://genomics.senescence.info/species/dataset.zip",
+            "licenca": "CC BY 3.0 (termos do HAGR: livre para qualquer fim, citando o HAGR)",
+            "versao": "Build 15 (03/07/2023)"
+          }
+        ],
+        "origem": "base"
+      },
+      {
+        "atributo": "filhotes_por_ninhada",
+        "valor": 63.7,
+        "unidade": "ovos ou filhotes por ninhada",
+        "fontes": [
+          {
+            "titulo": "SquamBase",
+            "url": "https://doi.org/10.5061/dryad.76hdr7t3b",
+            "licenca": "CC0 1.0 (Dryad/Zenodo)",
+            "versao": "1.0 (Dryad, 31/01/2024; cópia no Zenodo 10602503)"
+          }
+        ],
+        "origem": "base"
+      }
+    ],
+    "dieta": {
+      "valor": "carnívoro",
+      "fontes": [
+        {
+          "titulo": "SquamBase",
+          "url": "https://doi.org/10.5061/dryad.76hdr7t3b",
+          "licenca": "CC0 1.0 (Dryad/Zenodo)",
+          "versao": "1.0 (Dryad, 31/01/2024; cópia no Zenodo 10602503)"
+        }
+      ],
+      "origem": "base"
+    },
+    "habitat": {
+      "valor": "semiaquático",
+      "fontes": [
+        {
+          "titulo": "SquamBase",
+          "url": "https://doi.org/10.5061/dryad.76hdr7t3b",
+          "licenca": "CC0 1.0 (Dryad/Zenodo)",
+          "versao": "1.0 (Dryad, 31/01/2024; cópia no Zenodo 10602503)"
+        }
+      ],
+      "origem": "base"
+    },
+    "atividade": {
+      "valor": "catemeral",
+      "fontes": [
+        {
+          "titulo": "SquamBase",
+          "url": "https://doi.org/10.5061/dryad.76hdr7t3b",
+          "licenca": "CC0 1.0 (Dryad/Zenodo)",
+          "versao": "1.0 (Dryad, 31/01/2024; cópia no Zenodo 10602503)"
+        }
+      ],
+      "nota": "catemeral na fonte: ativo de dia e de noite",
+      "origem": "base"
+    },
+    "verificacao": {
+      "status": "pendente",
+      "nota": "Preenchida por script (lotes/enriquecer.mjs) a partir de fontes/base/atributos.jsonl; valores das bases citadas, ainda não conferidos.",
+      "origem": "base"
+    }
+  }
+}

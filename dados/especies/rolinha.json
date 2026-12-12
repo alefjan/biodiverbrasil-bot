@@ -1,0 +1,753 @@
+{
+  "id": "rolinha",
+  "nome": "rolinha",
+  "artigo": "a",
+  "cientifico": "Columbina talpacoti",
+  "grupo": "ave",
+  "emoji": "🐦",
+  "tipo": "conhecida",
+  "outros_nomes": [
+    "rolinha-roxa",
+    "rolinha-caldo-de-feijão",
+    "rola-cabocla",
+    "sangue-de-boi",
+    "pomba-café",
+    "rolinha-barreirinha"
+  ],
+  "biomas": [
+    "Amazônia",
+    "Caatinga",
+    "Cerrado",
+    "Mata Atlântica",
+    "Pampa",
+    "Pantanal"
+  ],
+  "endemica_brasil": false,
+  "status_brasil": {
+    "sigla": "LC",
+    "fonte": {
+      "titulo": "ICMBio – Livro Vermelho (via SiBBr)",
+      "url": "https://specieslist.sibbr.gov.br/speciesListItem/list/drt1572557301581"
+    },
+    "nota": "Pouco Preocupante (LC) na avaliação nacional do ICMBio registrada no Livro Vermelho (lista do SiBBr drt1572557301581, ano 2014, nome popular \"rolinha\"), conferida na cópia local fontes/sibbr-cache em 10/12/2026; a lista drt1781792743629 também traz LC. Não consta do Anexo I da Portaria MMA 1.704/2026 (conferido no PDF: de Columbina só aparece C. cyanopis, CR). Nome \"rolinha\" é o usado na lista do ICMBio/SiBBr; o WikiAves usa \"rolinha-roxa\". Biomas: WikiAves diz que o hábitat natural é cerrado e campos e que é das espécies nativas mais comuns nas cidades brasileiras; a lista de 6 biomas terrestres é inferência do agente (o Catálogo da Fauna em cache não traz UFs). Ocorre do México à Argentina: não é endêmica."
+  },
+  "fatos": [
+    {
+      "id": "rolinha-01",
+      "categoria": "reproducao",
+      "curto": "Pode criar até cinco ninhadas num só ano: cada ciclo, do ninho ao filhote voando, leva cerca de cinco semanas.",
+      "longo": "Quando há comida, a rolinha se reproduz o ano todo. Muitas vezes o casal começa uma nova ninhada logo depois da anterior, poucos dias após os filhotes saírem.",
+      "fontes": [
+        {
+          "titulo": "Neotropical Birds (Cornell, Hart, 2011)",
+          "url": "https://birdsoftheworld.org/bow/historic/nb/rugdov/1.0/breeding"
+        },
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/rolinha-roxa"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Neotropical Birds (Breeding): até 5 ninhadas/ano, ciclo ~5 semanas; WikiAves: reproduz o ano todo com alimento, nova ninhada ~2 dias depois"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/106744853/large.jpeg",
+          "alt": "Uma rolinha choca num ninho de capim seco montado no alto de uma parede de tijolos, sob uma viga de madeira. O corpo é castanho-avermelhado com pintas pretas nas asas, a cabeça é cinza-clara e o olho é vermelho.\n\nFoto: Helio Lourencini (CC BY), via iNaturalist: https://www.inaturalist.org/observations/66244147"
+        },
+        "bluesky": {
+          "principal": "🐦 Rolinha\n🔬 Columbina talpacoti\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Pode criar até cinco ninhadas num só ano: cada ciclo, do ninho ao filhote voando, leva cerca de cinco semanas.",
+          "resposta": "📚 Fonte: Neotropical Birds (Cornell, Hart, 2011)\nhttps://birdsoftheworld.org/bow/historic/nb/rugdov/1.0/breeding\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/3580\n📷 Helio Lourencini (CC BY)"
+        },
+        "x": "🐦 Rolinha (Columbina talpacoti)\n\n💡 Pode criar até cinco ninhadas num só ano: cada ciclo, do ninho ao filhote voando, leva cerca de cinco semanas.",
+        "threads": "🐦 Rolinha\n🔬 Columbina talpacoti\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Quando há comida, a rolinha se reproduz o ano todo. Muitas vezes o casal começa uma nova ninhada logo depois da anterior, poucos dias após os filhotes saírem.",
+        "mastodon": "🐦 Rolinha\n🔬 Columbina talpacoti\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Quando há comida, a rolinha se reproduz o ano todo. Muitas vezes o casal começa uma nova ninhada logo depois da anterior, poucos dias após os filhotes saírem.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Rolinha\n🔬 Columbina talpacoti\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Quando há comida, a rolinha se reproduz o ano todo. Muitas vezes o casal começa uma nova ninhada logo depois da anterior, poucos dias após os filhotes saírem.\n\n📚 Fontes:\nNeotropical Birds (Cornell, Hart, 2011): https://birdsoftheworld.org/bow/historic/nb/rugdov/1.0/breeding\nWikiAves: https://www.wikiaves.com.br/wiki/rolinha-roxa\n📷 Helio Lourencini (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "rolinha-02",
+      "categoria": "reproducao",
+      "curto": "No primeiro dia de vida, os filhotes só tomam \"leite de papo\", um alimento produzido no papo dos pais.",
+      "longo": "O leite de papo é uma secreção nutritiva típica de pombos e rolinhas. A partir do segundo dia entram sementes pequenas, e depois do quarto dia, sementes maiores.",
+      "fontes": [
+        {
+          "titulo": "Neotropical Birds (Cornell, Hart, 2011)",
+          "url": "https://birdsoftheworld.org/bow/historic/nb/rugdov/1.0/breeding"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Neotropical Birds (Breeding): crop milk no dia 1, sementes pequenas no dia 2, maiores após o dia 4"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/53471773/large.jpg",
+          "alt": "Duas rolinhas encolhidas lado a lado sobre um muro de concreto, junto a uma cerca de arame azul. Uma é parda e clara; a outra é castanho-avermelhada, com a cabeça cinza.\n\nFoto: Diogo Luiz (CC BY), via iNaturalist: https://www.inaturalist.org/observations/34006714"
+        },
+        "bluesky": {
+          "principal": "🐦 Rolinha\n🔬 Columbina talpacoti\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 No primeiro dia de vida, os filhotes só tomam \"leite de papo\", um alimento produzido no papo dos pais.",
+          "resposta": "📚 Fonte: Neotropical Birds (Cornell, Hart, 2011)\nhttps://birdsoftheworld.org/bow/historic/nb/rugdov/1.0/breeding\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/3580\n📷 Diogo Luiz (CC BY)"
+        },
+        "x": "🐦 Rolinha (Columbina talpacoti)\n\n💡 No primeiro dia de vida, os filhotes só tomam \"leite de papo\", um alimento produzido no papo dos pais.",
+        "threads": "🐦 Rolinha\n🔬 Columbina talpacoti\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O leite de papo é uma secreção nutritiva típica de pombos e rolinhas. A partir do segundo dia entram sementes pequenas, e depois do quarto dia, sementes maiores.",
+        "mastodon": "🐦 Rolinha\n🔬 Columbina talpacoti\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O leite de papo é uma secreção nutritiva típica de pombos e rolinhas. A partir do segundo dia entram sementes pequenas, e depois do quarto dia, sementes maiores.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Rolinha\n🔬 Columbina talpacoti\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O leite de papo é uma secreção nutritiva típica de pombos e rolinhas. A partir do segundo dia entram sementes pequenas, e depois do quarto dia, sementes maiores.\n\n📚 Fontes:\nNeotropical Birds (Cornell, Hart, 2011): https://birdsoftheworld.org/bow/historic/nb/rugdov/1.0/breeding\n📷 Diogo Luiz (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "rolinha-03",
+      "categoria": "comportamento",
+      "curto": "Nas brigas por território, a rolinha bate no rival com a asa.",
+      "longo": "O casal defende a área do ninho contra outras rolinhas com golpes de asa, bicadas e perseguições. Os machos são os mais briguentos.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/rolinha-roxa"
+        },
+        {
+          "titulo": "Neotropical Birds (Cornell, Hart, 2011)",
+          "url": "https://birdsoftheworld.org/bow/historic/nb/rugdov/1.0/behavior"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves (Hábitos): vence disputas golpeando com a asa, machos mais combativos; Neotropical Birds (Behavior): intrusos atacados com asas, bicadas e perseguição"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/70905704/large.jpeg",
+          "alt": "Uma rolinha parda, de penas eriçadas, pousada na borda branca de um telhado de telhas, contra o céu azul.\n\nFoto: Carlos Otávio Gussoni (CC BY), via iNaturalist: https://www.inaturalist.org/observations/44725777"
+        },
+        "bluesky": {
+          "principal": "🐦 Rolinha\n🔬 Columbina talpacoti\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Nas brigas por território, a rolinha bate no rival com a asa.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/rolinha-roxa\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/3580\n📷 Carlos Otávio Gussoni (CC BY)"
+        },
+        "x": "🐦 Rolinha (Columbina talpacoti)\n\n💡 Nas brigas por território, a rolinha bate no rival com a asa.",
+        "threads": "🐦 Rolinha\n🔬 Columbina talpacoti\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O casal defende a área do ninho contra outras rolinhas com golpes de asa, bicadas e perseguições. Os machos são os mais briguentos.",
+        "mastodon": "🐦 Rolinha\n🔬 Columbina talpacoti\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O casal defende a área do ninho contra outras rolinhas com golpes de asa, bicadas e perseguições. Os machos são os mais briguentos.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Rolinha\n🔬 Columbina talpacoti\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O casal defende a área do ninho contra outras rolinhas com golpes de asa, bicadas e perseguições. Os machos são os mais briguentos.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/rolinha-roxa\nNeotropical Birds (Cornell, Hart, 2011): https://birdsoftheworld.org/bow/historic/nb/rugdov/1.0/behavior\n📷 Carlos Otávio Gussoni (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "rolinha-04",
+      "categoria": "curiosidade",
+      "curto": "Para tomar sol, a rolinha se deita de lado no chão com uma asa levantada.",
+      "longo": "A mesma postura aparece em disputas. Com a asa erguida, ficam à mostra as penas pretas da parte de baixo da asa.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/rolinha-roxa"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves (Hábitos): deita de lado com uma asa levantada ao tomar sol ou em disputas, expondo penas pretas sob a asa"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/106744853/large.jpeg",
+          "alt": "Uma rolinha choca num ninho de capim seco montado no alto de uma parede de tijolos, sob uma viga de madeira. O corpo é castanho-avermelhado com pintas pretas nas asas, a cabeça é cinza-clara e o olho é vermelho.\n\nFoto: Helio Lourencini (CC BY), via iNaturalist: https://www.inaturalist.org/observations/66244147"
+        },
+        "bluesky": {
+          "principal": "🐦 Rolinha\n🔬 Columbina talpacoti\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Para tomar sol, a rolinha se deita de lado no chão com uma asa levantada.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/rolinha-roxa\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/3580\n📷 Helio Lourencini (CC BY)"
+        },
+        "x": "🐦 Rolinha (Columbina talpacoti)\n\n💡 Para tomar sol, a rolinha se deita de lado no chão com uma asa levantada.",
+        "threads": "🐦 Rolinha\n🔬 Columbina talpacoti\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A mesma postura aparece em disputas. Com a asa erguida, ficam à mostra as penas pretas da parte de baixo da asa.",
+        "mastodon": "🐦 Rolinha\n🔬 Columbina talpacoti\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A mesma postura aparece em disputas. Com a asa erguida, ficam à mostra as penas pretas da parte de baixo da asa.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Rolinha\n🔬 Columbina talpacoti\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A mesma postura aparece em disputas. Com a asa erguida, ficam à mostra as penas pretas da parte de baixo da asa.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/rolinha-roxa\n📷 Helio Lourencini (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "rolinha-05",
+      "categoria": "habitat",
+      "curto": "Foi uma das primeiras aves brasileiras a se adaptar às cidades e hoje é a nativa mais comum em muitas capitais.",
+      "longo": "O hábitat original é o cerrado e os campos, mas a rolinha costuma ser mais abundante em áreas alteradas pelo ser humano do que nos ambientes de origem.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/rolinha-roxa"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves: entre as primeiras espécies a colonizar áreas urbanas, a nativa mais comum em muitas cidades grandes, hábitat natural cerrado e campos, mais abundante em áreas alteradas"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/53471773/large.jpg",
+          "alt": "Duas rolinhas encolhidas lado a lado sobre um muro de concreto, junto a uma cerca de arame azul. Uma é parda e clara; a outra é castanho-avermelhada, com a cabeça cinza.\n\nFoto: Diogo Luiz (CC BY), via iNaturalist: https://www.inaturalist.org/observations/34006714"
+        },
+        "bluesky": {
+          "principal": "🐦 Rolinha\n🔬 Columbina talpacoti\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Foi uma das primeiras aves brasileiras a se adaptar às cidades e hoje é a nativa mais comum em muitas capitais.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/rolinha-roxa\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/3580\n📷 Diogo Luiz (CC BY)"
+        },
+        "x": "🐦 Rolinha (Columbina talpacoti)\n\n💡 Foi uma das primeiras aves brasileiras a se adaptar às cidades e hoje é a nativa mais comum em muitas capitais.",
+        "threads": "🐦 Rolinha\n🔬 Columbina talpacoti\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O hábitat original é o cerrado e os campos, mas a rolinha costuma ser mais abundante em áreas alteradas pelo ser humano do que nos ambientes de origem.",
+        "mastodon": "🐦 Rolinha\n🔬 Columbina talpacoti\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O hábitat original é o cerrado e os campos, mas a rolinha costuma ser mais abundante em áreas alteradas pelo ser humano do que nos ambientes de origem.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Rolinha\n🔬 Columbina talpacoti\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O hábitat original é o cerrado e os campos, mas a rolinha costuma ser mais abundante em áreas alteradas pelo ser humano do que nos ambientes de origem.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/rolinha-roxa\n📷 Diogo Luiz (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "rolinha-06",
+      "categoria": "reproducao",
+      "curto": "O casal divide o choco em turnos: o macho fica da manhã ao início da tarde, e a fêmea da tarde até a manhã seguinte.",
+      "longo": "A incubação dura 12 a 13 dias e os dois ovos eclodem com até um dia de diferença. Macho e fêmea também constroem juntos o ninho, em 2 a 4 dias.",
+      "fontes": [
+        {
+          "titulo": "Neotropical Birds (Cornell, Hart, 2011)",
+          "url": "https://birdsoftheworld.org/bow/historic/nb/rugdov/1.0/breeding"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Neotropical Birds (Breeding): incubação 12-13 dias, turnos macho manhã–início da tarde e fêmea tarde–manhã; ninho feito pelos dois em 2-4 dias"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/70905704/large.jpeg",
+          "alt": "Uma rolinha parda, de penas eriçadas, pousada na borda branca de um telhado de telhas, contra o céu azul.\n\nFoto: Carlos Otávio Gussoni (CC BY), via iNaturalist: https://www.inaturalist.org/observations/44725777"
+        },
+        "bluesky": {
+          "principal": "🐦 Rolinha\n🔬 Columbina talpacoti\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O casal divide o choco em turnos: o macho fica da manhã ao início da tarde, e a fêmea da tarde até a manhã seguinte.",
+          "resposta": "📚 Fonte: Neotropical Birds (Cornell, Hart, 2011)\nhttps://birdsoftheworld.org/bow/historic/nb/rugdov/1.0/breeding\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/3580\n📷 Carlos Otávio Gussoni (CC BY)"
+        },
+        "x": "🐦 Rolinha (Columbina talpacoti)\n\n💡 O casal divide o choco em turnos: o macho fica da manhã ao início da tarde, e a fêmea da tarde até a manhã seguinte.",
+        "threads": "🐦 Rolinha\n🔬 Columbina talpacoti\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A incubação dura 12 a 13 dias e os dois ovos eclodem com até um dia de diferença. Macho e fêmea também constroem juntos o ninho, em 2 a 4 dias.",
+        "mastodon": "🐦 Rolinha\n🔬 Columbina talpacoti\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A incubação dura 12 a 13 dias e os dois ovos eclodem com até um dia de diferença. Macho e fêmea também constroem juntos o ninho, em 2 a 4 dias.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Rolinha\n🔬 Columbina talpacoti\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A incubação dura 12 a 13 dias e os dois ovos eclodem com até um dia de diferença. Macho e fêmea também constroem juntos o ninho, em 2 a 4 dias.\n\n📚 Fontes:\nNeotropical Birds (Cornell, Hart, 2011): https://birdsoftheworld.org/bow/historic/nb/rugdov/1.0/breeding\n📷 Carlos Otávio Gussoni (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "rolinha-07",
+      "categoria": "comportamento",
+      "curto": "Quando um predador chega perto do ninho, a rolinha finge estar com a asa machucada para atraí-lo para longe.",
+      "longo": "É o chamado comportamento de distração. Os casais também se reconhecem perto do ninho balançando a cabeça e mexendo as asas.",
+      "fontes": [
+        {
+          "titulo": "Neotropical Birds (Cornell, Hart, 2011)",
+          "url": "https://birdsoftheworld.org/bow/historic/nb/rugdov/1.0/behavior"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Neotropical Birds (Displays): distração fingindo asa ferida no ninho; reconhecimento do par com movimentos de cabeça e asas"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/106744853/large.jpeg",
+          "alt": "Uma rolinha choca num ninho de capim seco montado no alto de uma parede de tijolos, sob uma viga de madeira. O corpo é castanho-avermelhado com pintas pretas nas asas, a cabeça é cinza-clara e o olho é vermelho.\n\nFoto: Helio Lourencini (CC BY), via iNaturalist: https://www.inaturalist.org/observations/66244147"
+        },
+        "bluesky": {
+          "principal": "🐦 Rolinha\n🔬 Columbina talpacoti\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Quando um predador chega perto do ninho, a rolinha finge estar com a asa machucada para atraí-lo para longe.",
+          "resposta": "📚 Fonte: Neotropical Birds (Cornell, Hart, 2011)\nhttps://birdsoftheworld.org/bow/historic/nb/rugdov/1.0/behavior\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/3580\n📷 Helio Lourencini (CC BY)"
+        },
+        "x": "🐦 Rolinha (Columbina talpacoti)\n\n💡 Quando um predador chega perto do ninho, a rolinha finge estar com a asa machucada para atraí-lo para longe.",
+        "threads": "🐦 Rolinha\n🔬 Columbina talpacoti\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 É o chamado comportamento de distração. Os casais também se reconhecem perto do ninho balançando a cabeça e mexendo as asas.",
+        "mastodon": "🐦 Rolinha\n🔬 Columbina talpacoti\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 É o chamado comportamento de distração. Os casais também se reconhecem perto do ninho balançando a cabeça e mexendo as asas.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Rolinha\n🔬 Columbina talpacoti\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 É o chamado comportamento de distração. Os casais também se reconhecem perto do ninho balançando a cabeça e mexendo as asas.\n\n📚 Fontes:\nNeotropical Birds (Cornell, Hart, 2011): https://birdsoftheworld.org/bow/historic/nb/rugdov/1.0/behavior\n📷 Helio Lourencini (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "rolinha-08",
+      "categoria": "comportamento",
+      "curto": "Apesar de brigar por território, pode formar bandos de 200 rolinhas ou mais para comer.",
+      "longo": "Os bandos costumam ciscar lado a lado em chão aberto e às vezes se misturam com outras pombinhas. Fora da época de reprodução, as aves também dormem em grupos.",
+      "fontes": [
+        {
+          "titulo": "Neotropical Birds (Cornell, Hart, 2011)",
+          "url": "https://birdsoftheworld.org/bow/historic/nb/rugdov/1.0/behavior"
+        },
+        {
+          "titulo": "Neotropical Birds (Cornell, Hart, 2011)",
+          "url": "https://birdsoftheworld.org/bow/historic/nb/rugdov/1.0/foodhabits"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Neotropical Birds (Sociality/Food): bandos de 200 ou mais, alimentam-se lado a lado, bandos mistos com outras Columbina, dormitórios em grupo"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/53471773/large.jpg",
+          "alt": "Duas rolinhas encolhidas lado a lado sobre um muro de concreto, junto a uma cerca de arame azul. Uma é parda e clara; a outra é castanho-avermelhada, com a cabeça cinza.\n\nFoto: Diogo Luiz (CC BY), via iNaturalist: https://www.inaturalist.org/observations/34006714"
+        },
+        "bluesky": {
+          "principal": "🐦 Rolinha\n🔬 Columbina talpacoti\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Apesar de brigar por território, pode formar bandos de 200 rolinhas ou mais para comer.",
+          "resposta": "📚 Fonte: Neotropical Birds (Cornell, Hart, 2011)\nhttps://birdsoftheworld.org/bow/historic/nb/rugdov/1.0/behavior\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/3580\n📷 Diogo Luiz (CC BY)"
+        },
+        "x": "🐦 Rolinha (Columbina talpacoti)\n\n💡 Apesar de brigar por território, pode formar bandos de 200 rolinhas ou mais para comer.",
+        "threads": "🐦 Rolinha\n🔬 Columbina talpacoti\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Os bandos costumam ciscar lado a lado em chão aberto e às vezes se misturam com outras pombinhas. Fora da época de reprodução, as aves também dormem em grupos.",
+        "mastodon": "🐦 Rolinha\n🔬 Columbina talpacoti\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Os bandos costumam ciscar lado a lado em chão aberto e às vezes se misturam com outras pombinhas. Fora da época de reprodução, as aves também dormem em grupos.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Rolinha\n🔬 Columbina talpacoti\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Os bandos costumam ciscar lado a lado em chão aberto e às vezes se misturam com outras pombinhas. Fora da época de reprodução, as aves também dormem em grupos.\n\n📚 Fontes:\nNeotropical Birds (Cornell, Hart, 2011): https://birdsoftheworld.org/bow/historic/nb/rugdov/1.0/behavior\nNeotropical Birds (Cornell, Hart, 2011): https://birdsoftheworld.org/bow/historic/nb/rugdov/1.0/foodhabits\n📷 Diogo Luiz (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "rolinha-09",
+      "categoria": "aparencia",
+      "curto": "O macho é castanho-avermelhado com a cabeça cinza-azulada; a fêmea é toda parda.",
+      "longo": "Os dois sexos têm uma série de pintas pretas nas asas. A ave mede de 12 a 18 cm e pesa cerca de 35 a 56 g, segundo o WikiAves.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/rolinha-roxa"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves (Características e tamanho): macho castanho-avermelhado, cabeça cinza-azulada, fêmea parda, pintas pretas nas asas; 12-18 cm, 35-56 g"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/70905704/large.jpeg",
+          "alt": "Uma rolinha parda, de penas eriçadas, pousada na borda branca de um telhado de telhas, contra o céu azul.\n\nFoto: Carlos Otávio Gussoni (CC BY), via iNaturalist: https://www.inaturalist.org/observations/44725777"
+        },
+        "bluesky": {
+          "principal": "🐦 Rolinha\n🔬 Columbina talpacoti\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O macho é castanho-avermelhado com a cabeça cinza-azulada; a fêmea é toda parda.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/rolinha-roxa\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/3580\n📷 Carlos Otávio Gussoni (CC BY)"
+        },
+        "x": "🐦 Rolinha (Columbina talpacoti)\n\n💡 O macho é castanho-avermelhado com a cabeça cinza-azulada; a fêmea é toda parda.",
+        "threads": "🐦 Rolinha\n🔬 Columbina talpacoti\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Os dois sexos têm uma série de pintas pretas nas asas. A ave mede de 12 a 18 cm e pesa cerca de 35 a 56 g, segundo o WikiAves.",
+        "mastodon": "🐦 Rolinha\n🔬 Columbina talpacoti\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Os dois sexos têm uma série de pintas pretas nas asas. A ave mede de 12 a 18 cm e pesa cerca de 35 a 56 g, segundo o WikiAves.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Rolinha\n🔬 Columbina talpacoti\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Os dois sexos têm uma série de pintas pretas nas asas. A ave mede de 12 a 18 cm e pesa cerca de 35 a 56 g, segundo o WikiAves.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/rolinha-roxa\n📷 Carlos Otávio Gussoni (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "rolinha-10",
+      "categoria": "comportamento",
+      "curto": "O canto do macho é um \"uú-uú\" grave e rápido, repetido por vários segundos.",
+      "longo": "São duas notas baixas e rápidas que se repetem de forma monótona. Na corte, o macho arrulha balançando a cauda, sobe voando, bate as asas e desce planando.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/rolinha-roxa"
+        },
+        {
+          "titulo": "Neotropical Birds (Cornell, Hart, 2011)",
+          "url": "https://birdsoftheworld.org/bow/historic/nb/rugdov/1.0/behavior"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves: canto \"uú-uú-uú\", duas notas rápidas e graves repetidas por segundos; Neotropical Birds (Courtship): arrulha bombeando a cauda, sobe, bate as asas e plana"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/106744853/large.jpeg",
+          "alt": "Uma rolinha choca num ninho de capim seco montado no alto de uma parede de tijolos, sob uma viga de madeira. O corpo é castanho-avermelhado com pintas pretas nas asas, a cabeça é cinza-clara e o olho é vermelho.\n\nFoto: Helio Lourencini (CC BY), via iNaturalist: https://www.inaturalist.org/observations/66244147"
+        },
+        "bluesky": {
+          "principal": "🐦 Rolinha\n🔬 Columbina talpacoti\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O canto do macho é um \"uú-uú\" grave e rápido, repetido por vários segundos.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/rolinha-roxa\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/3580\n📷 Helio Lourencini (CC BY)"
+        },
+        "x": "🐦 Rolinha (Columbina talpacoti)\n\n💡 O canto do macho é um \"uú-uú\" grave e rápido, repetido por vários segundos.",
+        "threads": "🐦 Rolinha\n🔬 Columbina talpacoti\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 São duas notas baixas e rápidas que se repetem de forma monótona. Na corte, o macho arrulha balançando a cauda, sobe voando, bate as asas e desce planando.",
+        "mastodon": "🐦 Rolinha\n🔬 Columbina talpacoti\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 São duas notas baixas e rápidas que se repetem de forma monótona. Na corte, o macho arrulha balançando a cauda, sobe voando, bate as asas e desce planando.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Rolinha\n🔬 Columbina talpacoti\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 São duas notas baixas e rápidas que se repetem de forma monótona. Na corte, o macho arrulha balançando a cauda, sobe voando, bate as asas e desce planando.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/rolinha-roxa\nNeotropical Birds (Cornell, Hart, 2011): https://birdsoftheworld.org/bow/historic/nb/rugdov/1.0/behavior\n📷 Helio Lourencini (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "rolinha-11",
+      "categoria": "alimentacao",
+      "curto": "Come principalmente sementes de 2 a 15 mm que cata no chão limpo; num estudo no Brasil, um só capim deu 20% delas.",
+      "longo": "O capim Brachiaria plantaginea respondeu por um quinto das sementes consumidas. Às vezes a rolinha come também caramujos e insetos e, como a dieta é seca, deve beber bastante água.",
+      "fontes": [
+        {
+          "titulo": "Neotropical Birds (Cornell, Hart, 2011)",
+          "url": "https://birdsoftheworld.org/bow/historic/nb/rugdov/1.0/foodhabits"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Neotropical Birds (Food habits): sementes 2-15 mm, B. plantaginea 20% num estudo brasileiro, caramujos e insetos ocasionais, provável alto consumo de água"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/53471773/large.jpg",
+          "alt": "Duas rolinhas encolhidas lado a lado sobre um muro de concreto, junto a uma cerca de arame azul. Uma é parda e clara; a outra é castanho-avermelhada, com a cabeça cinza.\n\nFoto: Diogo Luiz (CC BY), via iNaturalist: https://www.inaturalist.org/observations/34006714"
+        },
+        "bluesky": {
+          "principal": "🐦 Rolinha\n🔬 Columbina talpacoti\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Come principalmente sementes de 2 a 15 mm que cata no chão limpo; num estudo no Brasil, um só capim deu 20% delas.",
+          "resposta": "📚 Fonte: Neotropical Birds (Cornell, Hart, 2011)\nhttps://birdsoftheworld.org/bow/historic/nb/rugdov/1.0/foodhabits\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/3580\n📷 Diogo Luiz (CC BY)"
+        },
+        "x": "🐦 Rolinha (Columbina talpacoti)\n\n💡 Come principalmente sementes de 2 a 15 mm que cata no chão limpo; num estudo no Brasil, um só capim deu 20% delas.",
+        "threads": "🐦 Rolinha\n🔬 Columbina talpacoti\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O capim Brachiaria plantaginea respondeu por um quinto das sementes consumidas. Às vezes a rolinha come também caramujos e insetos e, como a dieta é seca, deve beber bastante água.",
+        "mastodon": "🐦 Rolinha\n🔬 Columbina talpacoti\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O capim Brachiaria plantaginea respondeu por um quinto das sementes consumidas. Às vezes a rolinha come também caramujos e insetos e, como a dieta é seca, deve beber bastante água.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Rolinha\n🔬 Columbina talpacoti\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O capim Brachiaria plantaginea respondeu por um quinto das sementes consumidas. Às vezes a rolinha come também caramujos e insetos e, como a dieta é seca, deve beber bastante água.\n\n📚 Fontes:\nNeotropical Birds (Cornell, Hart, 2011): https://birdsoftheworld.org/bow/historic/nb/rugdov/1.0/foodhabits\n📷 Diogo Luiz (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "rolinha-12",
+      "categoria": "curiosidade",
+      "curto": "Já foram achados ninhos de rolinha em cachos de banana, calhas e telhados de casas.",
+      "longo": "O ninho é uma tigelinha simples de gravetos, escondida entre trepadeiras ou galhos. Pode ficar em árvores baixas ou altas, mas também nesses cantos de quintal.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/rolinha-roxa"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves (Reprodução): ninho de gravetos entre trepadeiras/galhos; em árvores, cachos de banana, calhas e telhados"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/70905704/large.jpeg",
+          "alt": "Uma rolinha parda, de penas eriçadas, pousada na borda branca de um telhado de telhas, contra o céu azul.\n\nFoto: Carlos Otávio Gussoni (CC BY), via iNaturalist: https://www.inaturalist.org/observations/44725777"
+        },
+        "bluesky": {
+          "principal": "🐦 Rolinha\n🔬 Columbina talpacoti\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Já foram achados ninhos de rolinha em cachos de banana, calhas e telhados de casas.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/rolinha-roxa\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/3580\n📷 Carlos Otávio Gussoni (CC BY)"
+        },
+        "x": "🐦 Rolinha (Columbina talpacoti)\n\n💡 Já foram achados ninhos de rolinha em cachos de banana, calhas e telhados de casas.",
+        "threads": "🐦 Rolinha\n🔬 Columbina talpacoti\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O ninho é uma tigelinha simples de gravetos, escondida entre trepadeiras ou galhos. Pode ficar em árvores baixas ou altas, mas também nesses cantos de quintal.",
+        "mastodon": "🐦 Rolinha\n🔬 Columbina talpacoti\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O ninho é uma tigelinha simples de gravetos, escondida entre trepadeiras ou galhos. Pode ficar em árvores baixas ou altas, mas também nesses cantos de quintal.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Rolinha\n🔬 Columbina talpacoti\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O ninho é uma tigelinha simples de gravetos, escondida entre trepadeiras ou galhos. Pode ficar em árvores baixas ou altas, mas também nesses cantos de quintal.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/rolinha-roxa\n📷 Carlos Otávio Gussoni (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "rolinha-13",
+      "categoria": "ciencia",
+      "curto": "Em Uberlândia (MG), rolinhas da cidade mostraram sinais de mais estresse no sangue que as de uma reserva.",
+      "longo": "O estudo comparou aves urbanas e de área natural. Só o índice de estresse (razão heterófilos/linfócitos) foi maior na cidade; a condição corporal foi parecida, talvez pela comida farta.",
+      "fontes": [
+        {
+          "titulo": "UFU (Rodrigues, 2017)",
+          "url": "https://repositorio.ufu.br/handle/123456789/20893"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Dissertação UFU (Rodrigues, 2017), resumo: só a razão H/L maior na área urbana; condição corporal semelhante, atribuída a recursos abundantes e plasticidade"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/106744853/large.jpeg",
+          "alt": "Uma rolinha choca num ninho de capim seco montado no alto de uma parede de tijolos, sob uma viga de madeira. O corpo é castanho-avermelhado com pintas pretas nas asas, a cabeça é cinza-clara e o olho é vermelho.\n\nFoto: Helio Lourencini (CC BY), via iNaturalist: https://www.inaturalist.org/observations/66244147"
+        },
+        "bluesky": {
+          "principal": "🐦 Rolinha\n🔬 Columbina talpacoti\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Em Uberlândia (MG), rolinhas da cidade mostraram sinais de mais estresse no sangue que as de uma reserva.",
+          "resposta": "📚 Fonte: UFU (Rodrigues, 2017)\nhttps://repositorio.ufu.br/handle/123456789/20893\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/3580\n📷 Helio Lourencini (CC BY)"
+        },
+        "x": "🐦 Rolinha (Columbina talpacoti)\n\n💡 Em Uberlândia (MG), rolinhas da cidade mostraram sinais de mais estresse no sangue que as de uma reserva.",
+        "threads": "🐦 Rolinha\n🔬 Columbina talpacoti\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O estudo comparou aves urbanas e de área natural. Só o índice de estresse (razão heterófilos/linfócitos) foi maior na cidade; a condição corporal foi parecida, talvez pela comida farta.",
+        "mastodon": "🐦 Rolinha\n🔬 Columbina talpacoti\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O estudo comparou aves urbanas e de área natural. Só o índice de estresse (razão heterófilos/linfócitos) foi maior na cidade; a condição corporal foi parecida, talvez pela comida farta.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Rolinha\n🔬 Columbina talpacoti\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O estudo comparou aves urbanas e de área natural. Só o índice de estresse (razão heterófilos/linfócitos) foi maior na cidade; a condição corporal foi parecida, talvez pela comida farta.\n\n📚 Fontes:\nUFU (Rodrigues, 2017): https://repositorio.ufu.br/handle/123456789/20893\n📷 Helio Lourencini (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "rolinha-14",
+      "categoria": "papel-ecologico",
+      "curto": "Serve de alimento para muita gente: falcões, gaviões, corujinhas, cobras, saguis, teiús e gatos.",
+      "longo": "O WikiAves reúne fotos de predadores como o falcão-de-coleira, o caburé, a cobra-cipó e a jiboia. Sendo tão comum, a rolinha é uma peça importante da cadeia alimentar nas cidades e no campo.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/rolinha-roxa"
+        },
+        {
+          "titulo": "Neotropical Birds (Cornell, Hart, 2011)",
+          "url": "https://birdsoftheworld.org/bow/historic/nb/rugdov/1.0/behavior"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves (Predadores): Falco femoralis, Accipiter, Buteo brachyurus, Glaucidium brasilianum, Oxybelis fulgidus, Boa constrictor, gatos, saguis, Salvator merianae; Neotropical Birds lista predadores de ninhos e filhotes"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/53471773/large.jpg",
+          "alt": "Duas rolinhas encolhidas lado a lado sobre um muro de concreto, junto a uma cerca de arame azul. Uma é parda e clara; a outra é castanho-avermelhada, com a cabeça cinza.\n\nFoto: Diogo Luiz (CC BY), via iNaturalist: https://www.inaturalist.org/observations/34006714"
+        },
+        "bluesky": {
+          "principal": "🐦 Rolinha\n🔬 Columbina talpacoti\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Serve de alimento para muita gente: falcões, gaviões, corujinhas, cobras, saguis, teiús e gatos.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/rolinha-roxa\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/3580\n📷 Diogo Luiz (CC BY)"
+        },
+        "x": "🐦 Rolinha (Columbina talpacoti)\n\n💡 Serve de alimento para muita gente: falcões, gaviões, corujinhas, cobras, saguis, teiús e gatos.",
+        "threads": "🐦 Rolinha\n🔬 Columbina talpacoti\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O WikiAves reúne fotos de predadores como o falcão-de-coleira, o caburé, a cobra-cipó e a jiboia. Sendo tão comum, a rolinha é uma peça importante da cadeia alimentar nas cidades e no campo.",
+        "mastodon": "🐦 Rolinha\n🔬 Columbina talpacoti\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O WikiAves reúne fotos de predadores como o falcão-de-coleira, o caburé, a cobra-cipó e a jiboia. Sendo tão comum, a rolinha é uma peça importante da cadeia alimentar nas cidades e no campo.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Rolinha\n🔬 Columbina talpacoti\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O WikiAves reúne fotos de predadores como o falcão-de-coleira, o caburé, a cobra-cipó e a jiboia. Sendo tão comum, a rolinha é uma peça importante da cadeia alimentar nas cidades e no campo.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/rolinha-roxa\nNeotropical Birds (Cornell, Hart, 2011): https://birdsoftheworld.org/bow/historic/nb/rugdov/1.0/behavior\n📷 Diogo Luiz (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "rolinha-15",
+      "categoria": "reproducao",
+      "curto": "Quase sempre põe dois ovos: no Brasil, 91,7% dos ninhos estudados tinham exatamente dois.",
+      "longo": "Os ovos são brancos e pesam cerca de 3,4 g. Os filhotes saem do ninho com uns 12 dias, ainda com metade do peso dos pais, e ficam independentes com cerca de 25 dias.",
+      "fontes": [
+        {
+          "titulo": "Neotropical Birds (Cornell, Hart, 2011)",
+          "url": "https://birdsoftheworld.org/bow/historic/nb/rugdov/1.0/breeding"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Neotropical Birds (Breeding): 91,7% com 2 ovos, 7,8% com 1, 0,5% com 3; ovo 3,41 g; saída ~12 dias com ~metade do peso; independência ~25 dias"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/70905704/large.jpeg",
+          "alt": "Uma rolinha parda, de penas eriçadas, pousada na borda branca de um telhado de telhas, contra o céu azul.\n\nFoto: Carlos Otávio Gussoni (CC BY), via iNaturalist: https://www.inaturalist.org/observations/44725777"
+        },
+        "bluesky": {
+          "principal": "🐦 Rolinha\n🔬 Columbina talpacoti\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Quase sempre põe dois ovos: no Brasil, 91,7% dos ninhos estudados tinham exatamente dois.",
+          "resposta": "📚 Fonte: Neotropical Birds (Cornell, Hart, 2011)\nhttps://birdsoftheworld.org/bow/historic/nb/rugdov/1.0/breeding\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/3580\n📷 Carlos Otávio Gussoni (CC BY)"
+        },
+        "x": "🐦 Rolinha (Columbina talpacoti)\n\n💡 Quase sempre põe dois ovos: no Brasil, 91,7% dos ninhos estudados tinham exatamente dois.",
+        "threads": "🐦 Rolinha\n🔬 Columbina talpacoti\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Os ovos são brancos e pesam cerca de 3,4 g. Os filhotes saem do ninho com uns 12 dias, ainda com metade do peso dos pais, e ficam independentes com cerca de 25 dias.",
+        "mastodon": "🐦 Rolinha\n🔬 Columbina talpacoti\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Os ovos são brancos e pesam cerca de 3,4 g. Os filhotes saem do ninho com uns 12 dias, ainda com metade do peso dos pais, e ficam independentes com cerca de 25 dias.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Rolinha\n🔬 Columbina talpacoti\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Os ovos são brancos e pesam cerca de 3,4 g. Os filhotes saem do ninho com uns 12 dias, ainda com metade do peso dos pais, e ficam independentes com cerca de 25 dias.\n\n📚 Fontes:\nNeotropical Birds (Cornell, Hart, 2011): https://birdsoftheworld.org/bow/historic/nb/rugdov/1.0/breeding\n📷 Carlos Otávio Gussoni (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "rolinha-16",
+      "categoria": "habitat",
+      "curto": "O desmatamento abriu caminho para a rolinha, que se espalhou por pastos e lavouras de grãos.",
+      "longo": "Ela evita mata fechada e precisa de chão aberto para procurar sementes. Por isso ganhou espaço onde a floresta deu lugar a áreas abertas.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/rolinha-roxa"
+        },
+        {
+          "titulo": "Neotropical Birds (Cornell, Hart, 2011)",
+          "url": "https://birdsoftheworld.org/bow/historic/nb/rugdov/1.0/distribution"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves (Hábitos): desmatamento favoreceu a expansão em pastagens e lavouras de grãos; Neotropical Birds (Distribution): precisa de chão aberto, evita mata densa"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/106744853/large.jpeg",
+          "alt": "Uma rolinha choca num ninho de capim seco montado no alto de uma parede de tijolos, sob uma viga de madeira. O corpo é castanho-avermelhado com pintas pretas nas asas, a cabeça é cinza-clara e o olho é vermelho.\n\nFoto: Helio Lourencini (CC BY), via iNaturalist: https://www.inaturalist.org/observations/66244147"
+        },
+        "bluesky": {
+          "principal": "🐦 Rolinha\n🔬 Columbina talpacoti\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O desmatamento abriu caminho para a rolinha, que se espalhou por pastos e lavouras de grãos.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/rolinha-roxa\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/3580\n📷 Helio Lourencini (CC BY)"
+        },
+        "x": "🐦 Rolinha (Columbina talpacoti)\n\n💡 O desmatamento abriu caminho para a rolinha, que se espalhou por pastos e lavouras de grãos.",
+        "threads": "🐦 Rolinha\n🔬 Columbina talpacoti\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Ela evita mata fechada e precisa de chão aberto para procurar sementes. Por isso ganhou espaço onde a floresta deu lugar a áreas abertas.",
+        "mastodon": "🐦 Rolinha\n🔬 Columbina talpacoti\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Ela evita mata fechada e precisa de chão aberto para procurar sementes. Por isso ganhou espaço onde a floresta deu lugar a áreas abertas.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Rolinha\n🔬 Columbina talpacoti\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Ela evita mata fechada e precisa de chão aberto para procurar sementes. Por isso ganhou espaço onde a floresta deu lugar a áreas abertas.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/rolinha-roxa\nNeotropical Birds (Cornell, Hart, 2011): https://birdsoftheworld.org/bow/historic/nb/rugdov/1.0/distribution\n📷 Helio Lourencini (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "rolinha-17",
+      "categoria": "curiosidade",
+      "curto": "No interior de São Paulo, observadores notam a avoante disputando e tomando o lugar da rolinha nas cidades.",
+      "longo": "A avoante (Zenaida auriculata) é outra pomba nativa que também se deu bem em áreas urbanas. O WikiAves registra esse relato como observação de campo.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/rolinha-roxa"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves (Hábitos): relato de observadores do interior de SP de avoante competindo e substituindo a rolinha em áreas urbanas"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/53471773/large.jpg",
+          "alt": "Duas rolinhas encolhidas lado a lado sobre um muro de concreto, junto a uma cerca de arame azul. Uma é parda e clara; a outra é castanho-avermelhada, com a cabeça cinza.\n\nFoto: Diogo Luiz (CC BY), via iNaturalist: https://www.inaturalist.org/observations/34006714"
+        },
+        "bluesky": {
+          "principal": "🐦 Rolinha\n🔬 Columbina talpacoti\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 No interior de São Paulo, observadores notam a avoante disputando e tomando o lugar da rolinha nas cidades.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/rolinha-roxa\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/3580\n📷 Diogo Luiz (CC BY)"
+        },
+        "x": "🐦 Rolinha (Columbina talpacoti)\n\n💡 No interior de São Paulo, observadores notam a avoante disputando e tomando o lugar da rolinha nas cidades.",
+        "threads": "🐦 Rolinha\n🔬 Columbina talpacoti\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A avoante (Zenaida auriculata) é outra pomba nativa que também se deu bem em áreas urbanas. O WikiAves registra esse relato como observação de campo.",
+        "mastodon": "🐦 Rolinha\n🔬 Columbina talpacoti\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A avoante (Zenaida auriculata) é outra pomba nativa que também se deu bem em áreas urbanas. O WikiAves registra esse relato como observação de campo.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Rolinha\n🔬 Columbina talpacoti\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A avoante (Zenaida auriculata) é outra pomba nativa que também se deu bem em áreas urbanas. O WikiAves registra esse relato como observação de campo.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/rolinha-roxa\n📷 Diogo Luiz (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "rolinha-18",
+      "categoria": "cultura",
+      "curto": "O nome talpacoti, usado no nome científico, seria de origem tupi, mas a etimologia não é confirmada.",
+      "longo": "Columbina vem do latim e se refere à família dos pombos. Já talpacoti é apontado como nome indígena da ave, embora o dicionário de Garcia (1929) não confirme a origem tupi.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/rolinha-roxa"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves (Nome): Columbina = latim; talpacoti supostamente tupi, origem não confirmada em Garcia (1929)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/70905704/large.jpeg",
+          "alt": "Uma rolinha parda, de penas eriçadas, pousada na borda branca de um telhado de telhas, contra o céu azul.\n\nFoto: Carlos Otávio Gussoni (CC BY), via iNaturalist: https://www.inaturalist.org/observations/44725777"
+        },
+        "bluesky": {
+          "principal": "🐦 Rolinha\n🔬 Columbina talpacoti\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O nome talpacoti, usado no nome científico, seria de origem tupi, mas a etimologia não é confirmada.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/rolinha-roxa\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/3580\n📷 Carlos Otávio Gussoni (CC BY)"
+        },
+        "x": "🐦 Rolinha (Columbina talpacoti)\n\n💡 O nome talpacoti, usado no nome científico, seria de origem tupi, mas a etimologia não é confirmada.",
+        "threads": "🐦 Rolinha\n🔬 Columbina talpacoti\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Columbina vem do latim e se refere à família dos pombos. Já talpacoti é apontado como nome indígena da ave, embora o dicionário de Garcia (1929) não confirme a origem tupi.",
+        "mastodon": "🐦 Rolinha\n🔬 Columbina talpacoti\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Columbina vem do latim e se refere à família dos pombos. Já talpacoti é apontado como nome indígena da ave, embora o dicionário de Garcia (1929) não confirme a origem tupi.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Rolinha\n🔬 Columbina talpacoti\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Columbina vem do latim e se refere à família dos pombos. Já talpacoti é apontado como nome indígena da ave, embora o dicionário de Garcia (1929) não confirme a origem tupi.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/rolinha-roxa\n📷 Carlos Otávio Gussoni (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "rolinha-19",
+      "categoria": "conservacao",
+      "curto": "Não está ameaçada: na avaliação nacional do ICMBio, a rolinha é Pouco Preocupante.",
+      "longo": "Muito adaptada a áreas alteradas, ela não aparece na lista nacional de fauna ameaçada. Do mesmo gênero, só uma espécie entra nessa lista: Columbina cyanopis, Criticamente em Perigo.",
+      "fontes": [
+        {
+          "titulo": "ICMBio – Livro Vermelho (via SiBBr)",
+          "url": "https://specieslist.sibbr.gov.br/speciesListItem/list/drt1572557301581"
+        },
+        {
+          "titulo": "Portaria MMA 1.704/2026",
+          "url": "https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/saiba-mais/documentos-e-downloads/10-portaria-mma-no-1-704-de-16-de-junho-de-2026.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "LC na lista do SiBBr (ICMBio/Livro Vermelho, cópia local); Portaria MMA 1.704/2026 conferida no PDF: só Columbina cyanopis (CR)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/106744853/large.jpeg",
+          "alt": "Uma rolinha choca num ninho de capim seco montado no alto de uma parede de tijolos, sob uma viga de madeira. O corpo é castanho-avermelhado com pintas pretas nas asas, a cabeça é cinza-clara e o olho é vermelho.\n\nFoto: Helio Lourencini (CC BY), via iNaturalist: https://www.inaturalist.org/observations/66244147"
+        },
+        "bluesky": {
+          "principal": "🐦 Rolinha\n🔬 Columbina talpacoti\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Não está ameaçada: na avaliação nacional do ICMBio, a rolinha é Pouco Preocupante.",
+          "resposta": "📚 Fonte: ICMBio – Livro Vermelho (via SiBBr)\nhttps://specieslist.sibbr.gov.br/speciesListItem/list/drt1572557301581\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/3580\n📷 Helio Lourencini (CC BY)"
+        },
+        "x": "🐦 Rolinha (Columbina talpacoti)\n\n💡 Não está ameaçada: na avaliação nacional do ICMBio, a rolinha é Pouco Preocupante.",
+        "threads": "🐦 Rolinha\n🔬 Columbina talpacoti\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Muito adaptada a áreas alteradas, ela não aparece na lista nacional de fauna ameaçada. Do mesmo gênero, só uma espécie entra nessa lista: Columbina cyanopis, Criticamente em Perigo.",
+        "mastodon": "🐦 Rolinha\n🔬 Columbina talpacoti\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Muito adaptada a áreas alteradas, ela não aparece na lista nacional de fauna ameaçada. Do mesmo gênero, só uma espécie entra nessa lista: Columbina cyanopis, Criticamente em Perigo.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Rolinha\n🔬 Columbina talpacoti\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Muito adaptada a áreas alteradas, ela não aparece na lista nacional de fauna ameaçada. Do mesmo gênero, só uma espécie entra nessa lista: Columbina cyanopis, Criticamente em Perigo.\n\n📚 Fontes:\nICMBio – Livro Vermelho (via SiBBr): https://specieslist.sibbr.gov.br/speciesListItem/list/drt1572557301581\nPortaria MMA 1.704/2026: https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/saiba-mais/documentos-e-downloads/10-portaria-mma-no-1-704-de-16-de-junho-de-2026.pdf\n📷 Helio Lourencini (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "rolinha-20",
+      "categoria": "como-ajudar",
+      "curto": "Viu uma rolinha no quintal? Registre no WikiAves ou no iNaturalist: até aves comuns ajudam a mapear a biodiversidade.",
+      "longo": "Fotos e gravações com data e local viram dados abertos, que pesquisadores usam para mapear onde cada espécie ocorre.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/rolinha-roxa"
+        },
+        {
+          "titulo": "iNaturalist",
+          "url": "https://www.inaturalist.org/taxa/3580"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves: página da espécie com mapa de registros; iNaturalist: táxon 3580"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/53471773/large.jpg",
+          "alt": "Duas rolinhas encolhidas lado a lado sobre um muro de concreto, junto a uma cerca de arame azul. Uma é parda e clara; a outra é castanho-avermelhada, com a cabeça cinza.\n\nFoto: Diogo Luiz (CC BY), via iNaturalist: https://www.inaturalist.org/observations/34006714"
+        },
+        "bluesky": {
+          "principal": "🐦 Rolinha\n🔬 Columbina talpacoti\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Viu uma rolinha no quintal? Registre no WikiAves ou no iNaturalist: até aves comuns ajudam a mapear a biodiversidade.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/rolinha-roxa\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/3580\n📷 Diogo Luiz (CC BY)"
+        },
+        "x": "🐦 Rolinha (Columbina talpacoti)\n\n💡 Viu uma rolinha no quintal? Registre no WikiAves ou no iNaturalist: até aves comuns ajudam a mapear a biodiversidade.",
+        "threads": "🐦 Rolinha\n🔬 Columbina talpacoti\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Fotos e gravações com data e local viram dados abertos, que pesquisadores usam para mapear onde cada espécie ocorre.",
+        "mastodon": "🐦 Rolinha\n🔬 Columbina talpacoti\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Fotos e gravações com data e local viram dados abertos, que pesquisadores usam para mapear onde cada espécie ocorre.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Rolinha\n🔬 Columbina talpacoti\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Fotos e gravações com data e local viram dados abertos, que pesquisadores usam para mapear onde cada espécie ocorre.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/rolinha-roxa\niNaturalist: https://www.inaturalist.org/taxa/3580\n📷 Diogo Luiz (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    }
+  ],
+  "atualizado_em": "2026-12-10",
+  "fotos": [
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/106744853/large.jpeg",
+      "autor": "Helio Lourencini",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/66244147",
+      "largura": 2048,
+      "altura": 1536,
+      "descricao": "Uma rolinha choca num ninho de capim seco montado no alto de uma parede de tijolos, sob uma viga de madeira. O corpo é castanho-avermelhado com pintas pretas nas asas, a cabeça é cinza-clara e o olho é vermelho."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/53471773/large.jpg",
+      "autor": "Diogo Luiz",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/34006714",
+      "largura": 1228,
+      "altura": 831,
+      "descricao": "Duas rolinhas encolhidas lado a lado sobre um muro de concreto, junto a uma cerca de arame azul. Uma é parda e clara; a outra é castanho-avermelhada, com a cabeça cinza."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/70905704/large.jpeg",
+      "autor": "Carlos Otávio Gussoni",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/44725777",
+      "largura": 1664,
+      "altura": 1189,
+      "descricao": "Uma rolinha parda, de penas eriçadas, pousada na borda branca de um telhado de telhas, contra o céu azul."
+    }
+  ],
+  "inaturalist_taxon_id": 3580,
+  "ids": {
+    "jbrj": "226218",
+    "inaturalist": 3580,
+    "wikidata": "Q1386698"
+  },
+  "ficha": {
+    "medidas": [
+      {
+        "atributo": "peso",
+        "valor": 46.04,
+        "unidade": "g",
+        "nota": "casado pelo cientifico (BirdLife v5 2020) (nome na fonte: Columbina talpacoti)",
+        "fontes": [
+          {
+            "titulo": "AVONET",
+            "url": "https://doi.org/10.6084/m9.figshare.16586228.v7",
+            "licenca": "CC BY 4.0 (declarada pelos autores; o registro do figshare não preenche o campo de licença)",
+            "versao": "figshare v7 (05/12/2022)"
+          }
+        ],
+        "origem": "base"
+      }
+    ],
+    "dieta": {
+      "valor": "plantas e sementes",
+      "fontes": [
+        {
+          "titulo": "EltonTraits 1.0",
+          "url": "https://doi.org/10.6084/m9.figshare.c.3306933.v1",
+          "licenca": "CC0 1.0 (registro do figshare)",
+          "versao": "1.0 (2014; figshare 2016)"
+        }
+      ],
+      "origem": "base"
+    },
+    "habitat": {
+      "valor": "área modificada pelo homem",
+      "fontes": [
+        {
+          "titulo": "AVONET",
+          "url": "https://doi.org/10.6084/m9.figshare.16586228.v7",
+          "licenca": "CC BY 4.0 (declarada pelos autores; o registro do figshare não preenche o campo de licença)",
+          "versao": "figshare v7 (05/12/2022)"
+        }
+      ],
+      "nota": "casado pelo cientifico (BirdLife v5 2020) (nome na fonte: Columbina talpacoti)",
+      "origem": "base"
+    },
+    "verificacao": {
+      "status": "pendente",
+      "nota": "Preenchida por script (lotes/enriquecer.mjs) a partir de fontes/base/atributos.jsonl; valores das bases citadas, ainda não conferidos.",
+      "origem": "base"
+    }
+  }
+}

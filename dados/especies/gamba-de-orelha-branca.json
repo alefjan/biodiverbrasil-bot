@@ -1,0 +1,756 @@
+{
+  "id": "gamba-de-orelha-branca",
+  "nome": "gambá-de-orelha-branca",
+  "artigo": "o",
+  "cientifico": "Didelphis albiventris",
+  "grupo": "mamifero",
+  "emoji": "🐾",
+  "tipo": "conhecida",
+  "outros_nomes": [
+    "gambá-de-orelha-branca-do-norte",
+    "gambá",
+    "saruê",
+    "seriguê",
+    "micurê",
+    "raposa"
+  ],
+  "biomas": [
+    "Caatinga",
+    "Cerrado",
+    "Mata Atlântica"
+  ],
+  "endemica_brasil": true,
+  "status_brasil": {
+    "sigla": "LC",
+    "fonte": {
+      "titulo": "ICMBio – Livro Vermelho (via SiBBr)",
+      "url": "https://specieslist.sibbr.gov.br/speciesListItem/list/drt1572557301581"
+    },
+    "nota": "Pouco Preocupante (LC) na avaliação nacional do ICMBio de 2013, conferida no serviço da lista do SiBBr (ws/speciesListItems/drt1572557301581, status LC, ano 2013) em 09/12/2026; a Lista de Mamíferos do Brasil (SBMz v2025-1) também traz LC no MMA 2023. Não consta da Portaria MMA 1.704/2026 nem das listas NT/DD 2026 do ICMBio. ATENÇÃO À TAXONOMIA: em 2025, Chemisquy et al. (Mastozoología Neotropical 32(2)) separaram o antigo D. albiventris em duas espécies; o nome D. albiventris ficou para o grupo do centro e norte do Brasil e as populações do sul (Pampa, RS, SC, MS, MT, Uruguai, Argentina) passaram a D. poecilotis, já adotada pela SBMz v2025-1. A avaliação LC de 2013 é anterior à separação. Biomas e endemismo seguem a SBMz v2025-1 (UFs do Nordeste ao Paraná); o Pampa saiu porque hoje é área de D. poecilotis. A SBMz ainda lista Amazônia, Pampa e Pantanal para D. albiventris, mas sem UF correspondente, por isso não entraram."
+  },
+  "fotos": [
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/97814803/large.jpg",
+      "autor": "Reinaldo de Oliveira Elias",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/61144416",
+      "largura": 2048,
+      "altura": 2048,
+      "descricao": "Um gambá-de-orelha-branca anda sobre terra vermelha e olha para a câmera. Tem orelhas grandes e rosadas, rosto branco com uma faixa escura no meio da testa, olhos contornados de preto e pelagem cinza-escura com pelos claros."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/61029091/large.jpeg",
+      "autor": "Carlos Otávio Gussoni",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/38404231",
+      "largura": 1162,
+      "altura": 765,
+      "descricao": "Um gambá-de-orelha-branca equilibrado num galho fino de uma árvore sem folhas, à noite, iluminado pelo flash. Dá para ver o rosto claro, o corpo escuro e a cauda pendente, com a mata escura ao fundo."
+    }
+  ],
+  "ficha": {
+    "medidas": [
+      {
+        "atributo": "peso",
+        "min": 500,
+        "max": 2750,
+        "unidade": "g",
+        "fontes": [
+          {
+            "titulo": "Animal Diversity Web",
+            "url": "https://animaldiversity.org/accounts/Didelphis_albiventris/"
+          }
+        ]
+      },
+      {
+        "atributo": "gestacao",
+        "min": 12,
+        "max": 14,
+        "unidade": "dias",
+        "fontes": [
+          {
+            "titulo": "Animal Diversity Web",
+            "url": "https://animaldiversity.org/accounts/Didelphis_albiventris/"
+          }
+        ]
+      },
+      {
+        "atributo": "filhotes_por_ninhada",
+        "min": 4,
+        "max": 23,
+        "valor": 5,
+        "unidade": "filhotes",
+        "nota": "média de 5",
+        "fontes": [
+          {
+            "titulo": "Animal Diversity Web",
+            "url": "https://animaldiversity.org/accounts/Didelphis_albiventris/"
+          }
+        ]
+      }
+    ],
+    "atividade": {
+      "valor": "noturna",
+      "fontes": [
+        {
+          "titulo": "Animal Diversity Web",
+          "url": "https://animaldiversity.org/accounts/Didelphis_albiventris/"
+        }
+      ]
+    },
+    "vida_social": {
+      "valor": "solitário",
+      "fontes": [
+        {
+          "titulo": "Animal Diversity Web",
+          "url": "https://animaldiversity.org/accounts/Didelphis_albiventris/"
+        }
+      ]
+    },
+    "verificacao": {
+      "status": "agente",
+      "nota": "ADW (conta a espécie no sentido amplo, anterior à separação de 2025): 500 a 2.750 g, gestação 12-14 dias, 4 a 23 filhotes (média 5), noturno e crepuscular, solitário"
+    },
+    "dieta": {
+      "valor": "frugívoro, onívoro",
+      "fontes": [
+        {
+          "titulo": "Lista de Mamíferos do Brasil (SBMz)",
+          "url": "https://doi.org/10.5281/zenodo.18378485",
+          "licenca": "CC BY 4.0",
+          "versao": "v2025-1 (31/12/2025, publicada em jan/2026)"
+        }
+      ],
+      "origem": "base"
+    }
+  },
+  "fatos": [
+    {
+      "categoria": "ciencia",
+      "curto": "O sangue dele tem proteínas que neutralizam venenos de jararacas e anularam a hemorragia causada por três espécies.",
+      "longo": "Pesquisadores da USP e da Unicamp isolaram proteínas do soro do gambá-de-orelha-branca. Em testes, elas bloquearam por completo a hemorragia causada pelos venenos de Bothrops moojeni, B. pirajai e B. jararacussu, além de inibir a ação que destrói músculos.",
+      "fontes": [
+        {
+          "titulo": "Biochem Mol Biol Int (Soares et al., 1997)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9415818/"
+        },
+        {
+          "titulo": "Toxicon (Farah et al., 1996)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/8896201/"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumos no PubMed (lidos via E-utilities): complexo antibotrópico do soro neutralizou totalmente a hemorragia de B. moojeni, B. pirajai e B. jararacussu e a miotoxicidade; Farah 1996 isolou a glicoproteína DA2-II que protege o gambá contra o veneno de B. jararaca | validador 09/12: conferido na fonte"
+      },
+      "id": "gamba-de-orelha-branca-01",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/97814803/large.jpg",
+          "alt": "Um gambá-de-orelha-branca anda sobre terra vermelha e olha para a câmera. Tem orelhas grandes e rosadas, rosto branco com uma faixa escura no meio da testa, olhos contornados de preto e pelagem cinza-escura com pelos claros.\n\nFoto: Reinaldo de Oliveira Elias (CC BY), via iNaturalist: https://www.inaturalist.org/observations/61144416"
+        },
+        "bluesky": {
+          "principal": "🐾 Gambá-de-orelha-branca\n🔬 Didelphis albiventris\n🌳 Caatinga · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 O sangue dele tem proteínas que neutralizam venenos de jararacas e anularam a hemorragia causada por três espécies.",
+          "resposta": "📚 Fonte: Biochem Mol Biol Int (Soares et al., 1997)\nhttps://pubmed.ncbi.nlm.nih.gov/9415818/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/42658\n📷 Reinaldo de Oliveira Elias (CC BY)"
+        },
+        "x": "🐾 Gambá-de-orelha-branca (Didelphis albiventris)\n\n💡 O sangue dele tem proteínas que neutralizam venenos de jararacas e anularam a hemorragia causada por três espécies.",
+        "threads": "🐾 Gambá-de-orelha-branca\n🔬 Didelphis albiventris\n🌳 Caatinga · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Pesquisadores da USP e da Unicamp isolaram proteínas do soro do gambá-de-orelha-branca. Em testes, elas bloquearam por completo a hemorragia causada pelos venenos de Bothrops moojeni, B. pirajai e B. jararacussu, além de inibir a ação que destrói músculos.",
+        "mastodon": "🐾 Gambá-de-orelha-branca\n🔬 Didelphis albiventris\n🌳 Caatinga · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Pesquisadores da USP e da Unicamp isolaram proteínas do soro do gambá-de-orelha-branca. Em testes, elas bloquearam por completo a hemorragia causada pelos venenos de Bothrops moojeni, B. pirajai e B. jararacussu, além de inibir a ação que destrói músculos.\n\n#BiodiversidadeBrasileira #Mamíferos #Caatinga",
+        "instagram": "🐾 Gambá-de-orelha-branca\n🔬 Didelphis albiventris\n🌳 Caatinga · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Pesquisadores da USP e da Unicamp isolaram proteínas do soro do gambá-de-orelha-branca. Em testes, elas bloquearam por completo a hemorragia causada pelos venenos de Bothrops moojeni, B. pirajai e B. jararacussu, além de inibir a ação que destrói músculos.\n\n📚 Fontes:\nBiochem Mol Biol Int (Soares et al., 1997): https://pubmed.ncbi.nlm.nih.gov/9415818/\nToxicon (Farah et al., 1996): https://pubmed.ncbi.nlm.nih.gov/8896201/\n📷 Reinaldo de Oliveira Elias (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Caatinga"
+      }
+    },
+    {
+      "categoria": "ciencia",
+      "curto": "Em 2025, cientistas dividiram o gambá-de-orelha-branca em duas espécies: uma do centro-norte e outra do sul do Brasil.",
+      "longo": "DNA, modelos de nicho e detalhes do corpo mostraram dois grupos separados. O nome Didelphis albiventris ficou com o do centro e norte do Brasil. O do sul, que vai do Paraná ao Pampa e a países vizinhos, voltou a se chamar Didelphis poecilotis.",
+      "fontes": [
+        {
+          "titulo": "Mastozoología Neotropical (Chemisquy et al., 2025)",
+          "url": "https://mn.sarem.org.ar/article/taxonomic-novelties-in-didelphis-albiventris-and-revalidation-of-didelphis-poecilotis/"
+        },
+        {
+          "titulo": "Lista de Mamíferos do Brasil (SBMz)",
+          "url": "https://doi.org/10.5281/zenodo.18378485"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo do artigo (meta citation_abstract da página da revista): grupo do centro e norte do Brasil = D. albiventris; Argentina, Uruguai, Paraguai, Bolívia e sul do Brasil = D. poecilotis. SBMz v2025-1 (planilha) adiciona D. poecilotis (RS, SC, PR, MS, MT, RO, AC) | validador 09/12: conferido na fonte"
+      },
+      "id": "gamba-de-orelha-branca-02",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/61029091/large.jpeg",
+          "alt": "Um gambá-de-orelha-branca equilibrado num galho fino de uma árvore sem folhas, à noite, iluminado pelo flash. Dá para ver o rosto claro, o corpo escuro e a cauda pendente, com a mata escura ao fundo.\n\nFoto: Carlos Otávio Gussoni (CC BY), via iNaturalist: https://www.inaturalist.org/observations/38404231"
+        },
+        "bluesky": {
+          "principal": "🐾 Gambá-de-orelha-branca\n🔬 Didelphis albiventris\n🌳 Caatinga · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Em 2025, cientistas dividiram o gambá-de-orelha-branca em duas espécies: uma do centro-norte e outra do sul do Brasil.",
+          "resposta": "📚 Fonte: Mastozoología Neotropical (Chemisquy et al., 2025)\nhttps://mn.sarem.org.ar/article/taxonomic-novelties-in-didelphis-albiventris-and-revalidation-of-didelphis-poecilotis/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/42658\n📷 Carlos Otávio Gussoni (CC BY)"
+        },
+        "x": "🐾 Gambá-de-orelha-branca (Didelphis albiventris)\n\n💡 Em 2025, cientistas dividiram o gambá-de-orelha-branca em duas espécies: uma do centro-norte e outra do sul do Brasil.",
+        "threads": "🐾 Gambá-de-orelha-branca\n🔬 Didelphis albiventris\n🌳 Caatinga · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 DNA, modelos de nicho e detalhes do corpo mostraram dois grupos separados. O nome Didelphis albiventris ficou com o do centro e norte do Brasil. O do sul, que vai do Paraná ao Pampa e a países vizinhos, voltou a se chamar Didelphis poecilotis.",
+        "mastodon": "🐾 Gambá-de-orelha-branca\n🔬 Didelphis albiventris\n🌳 Caatinga · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 DNA, modelos de nicho e detalhes do corpo mostraram dois grupos separados. O nome Didelphis albiventris ficou com o do centro e norte do Brasil. O do sul, que vai do Paraná ao Pampa e a países vizinhos, voltou a se chamar Didelphis poecilotis.\n\n#BiodiversidadeBrasileira #Mamíferos #Caatinga",
+        "instagram": "🐾 Gambá-de-orelha-branca\n🔬 Didelphis albiventris\n🌳 Caatinga · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 DNA, modelos de nicho e detalhes do corpo mostraram dois grupos separados. O nome Didelphis albiventris ficou com o do centro e norte do Brasil. O do sul, que vai do Paraná ao Pampa e a países vizinhos, voltou a se chamar Didelphis poecilotis.\n\n📚 Fontes:\nMastozoología Neotropical (Chemisquy et al., 2025): https://mn.sarem.org.ar/article/taxonomic-novelties-in-didelphis-albiventris-and-revalidation-of-didelphis-poecilotis/\nLista de Mamíferos do Brasil (SBMz): https://doi.org/10.5281/zenodo.18378485\n📷 Carlos Otávio Gussoni (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Caatinga"
+      }
+    },
+    {
+      "categoria": "curiosidade",
+      "curto": "Tem 50 dentes na boca, bem mais que os 32 de um adulto humano.",
+      "longo": "A fórmula dentária dele soma, de cada lado, 5 incisivos, 1 canino, 3 pré-molares e 4 molares em cima, e 4, 1, 3 e 4 embaixo. No total, são 50 dentes, com caninos que ele mostra quando se sente ameaçado.",
+      "fontes": [
+        {
+          "titulo": "Animal Diversity Web",
+          "url": "https://animaldiversity.org/accounts/Didelphis_albiventris/"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "ADW traz a fórmula dentária 5/4, 1/1, 3/3, 4/4; a soma (13+12)x2 = 50 foi feita pelo agente; o hábito de mostrar os dentes também está na ADW | validador 09/12: conferido na fonte"
+      },
+      "id": "gamba-de-orelha-branca-03",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/97814803/large.jpg",
+          "alt": "Um gambá-de-orelha-branca anda sobre terra vermelha e olha para a câmera. Tem orelhas grandes e rosadas, rosto branco com uma faixa escura no meio da testa, olhos contornados de preto e pelagem cinza-escura com pelos claros.\n\nFoto: Reinaldo de Oliveira Elias (CC BY), via iNaturalist: https://www.inaturalist.org/observations/61144416"
+        },
+        "bluesky": {
+          "principal": "🐾 Gambá-de-orelha-branca\n🔬 Didelphis albiventris\n🌳 Caatinga · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Tem 50 dentes na boca, bem mais que os 32 de um adulto humano.",
+          "resposta": "📚 Fonte: Animal Diversity Web\nhttps://animaldiversity.org/accounts/Didelphis_albiventris/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/42658\n📷 Reinaldo de Oliveira Elias (CC BY)"
+        },
+        "x": "🐾 Gambá-de-orelha-branca (Didelphis albiventris)\n\n💡 Tem 50 dentes na boca, bem mais que os 32 de um adulto humano.",
+        "threads": "🐾 Gambá-de-orelha-branca\n🔬 Didelphis albiventris\n🌳 Caatinga · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 A fórmula dentária dele soma, de cada lado, 5 incisivos, 1 canino, 3 pré-molares e 4 molares em cima, e 4, 1, 3 e 4 embaixo. No total, são 50 dentes, com caninos que ele mostra quando se sente ameaçado.",
+        "mastodon": "🐾 Gambá-de-orelha-branca\n🔬 Didelphis albiventris\n🌳 Caatinga · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 A fórmula dentária dele soma, de cada lado, 5 incisivos, 1 canino, 3 pré-molares e 4 molares em cima, e 4, 1, 3 e 4 embaixo. No total, são 50 dentes, com caninos que ele mostra quando se sente ameaçado.\n\n#BiodiversidadeBrasileira #Mamíferos #Caatinga",
+        "instagram": "🐾 Gambá-de-orelha-branca\n🔬 Didelphis albiventris\n🌳 Caatinga · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 A fórmula dentária dele soma, de cada lado, 5 incisivos, 1 canino, 3 pré-molares e 4 molares em cima, e 4, 1, 3 e 4 embaixo. No total, são 50 dentes, com caninos que ele mostra quando se sente ameaçado.\n\n📚 Fontes:\nAnimal Diversity Web: https://animaldiversity.org/accounts/Didelphis_albiventris/\n📷 Reinaldo de Oliveira Elias (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Caatinga"
+      }
+    },
+    {
+      "categoria": "reproducao",
+      "curto": "A gestação dura só de 12 a 14 dias; o resto do desenvolvimento acontece no marsúpio, a bolsa da mãe.",
+      "longo": "Como em outros marsupiais, os filhotes nascem muito pouco desenvolvidos depois de uma gestação de cerca de duas semanas. Eles se prendem às tetas dentro da bolsa e ali continuam crescendo.",
+      "fontes": [
+        {
+          "titulo": "Animal Diversity Web",
+          "url": "https://animaldiversity.org/accounts/Didelphis_albiventris/"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "ADW: gestação de 12 a 14 dias; filhotes no marsúpio nos primeiros dois meses | validador 09/12: conferido na fonte"
+      },
+      "id": "gamba-de-orelha-branca-04",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/61029091/large.jpeg",
+          "alt": "Um gambá-de-orelha-branca equilibrado num galho fino de uma árvore sem folhas, à noite, iluminado pelo flash. Dá para ver o rosto claro, o corpo escuro e a cauda pendente, com a mata escura ao fundo.\n\nFoto: Carlos Otávio Gussoni (CC BY), via iNaturalist: https://www.inaturalist.org/observations/38404231"
+        },
+        "bluesky": {
+          "principal": "🐾 Gambá-de-orelha-branca\n🔬 Didelphis albiventris\n🌳 Caatinga · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 A gestação dura só de 12 a 14 dias; o resto do desenvolvimento acontece no marsúpio, a bolsa da mãe.",
+          "resposta": "📚 Fonte: Animal Diversity Web\nhttps://animaldiversity.org/accounts/Didelphis_albiventris/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/42658\n📷 Carlos Otávio Gussoni (CC BY)"
+        },
+        "x": "🐾 Gambá-de-orelha-branca (Didelphis albiventris)\n\n💡 A gestação dura só de 12 a 14 dias; o resto do desenvolvimento acontece no marsúpio, a bolsa da mãe.",
+        "threads": "🐾 Gambá-de-orelha-branca\n🔬 Didelphis albiventris\n🌳 Caatinga · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Como em outros marsupiais, os filhotes nascem muito pouco desenvolvidos depois de uma gestação de cerca de duas semanas. Eles se prendem às tetas dentro da bolsa e ali continuam crescendo.",
+        "mastodon": "🐾 Gambá-de-orelha-branca\n🔬 Didelphis albiventris\n🌳 Caatinga · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Como em outros marsupiais, os filhotes nascem muito pouco desenvolvidos depois de uma gestação de cerca de duas semanas. Eles se prendem às tetas dentro da bolsa e ali continuam crescendo.\n\n#BiodiversidadeBrasileira #Mamíferos #Caatinga",
+        "instagram": "🐾 Gambá-de-orelha-branca\n🔬 Didelphis albiventris\n🌳 Caatinga · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Como em outros marsupiais, os filhotes nascem muito pouco desenvolvidos depois de uma gestação de cerca de duas semanas. Eles se prendem às tetas dentro da bolsa e ali continuam crescendo.\n\n📚 Fontes:\nAnimal Diversity Web: https://animaldiversity.org/accounts/Didelphis_albiventris/\n📷 Carlos Otávio Gussoni (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Caatinga"
+      }
+    },
+    {
+      "categoria": "alimentacao",
+      "curto": "Come até cobras e, em cativeiro, já foi visto comendo serpentes peçonhentas.",
+      "longo": "Onívoro e oportunista, ele inclui serpentes na dieta. A Animal Diversity Web relata que, em cativeiro, comeu víboras. Costuma comer a presa começando pela cabeça.",
+      "fontes": [
+        {
+          "titulo": "Animal Diversity Web",
+          "url": "https://animaldiversity.org/accounts/Didelphis_albiventris/"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "ADW, Food Habits: come cobras, inclusive víboras (pit vipers) em cativeiro; costuma comer a cabeça da presa primeiro. Não usei a frase da ADW de que é 'imune' ao veneno, que é forte demais"
+      },
+      "id": "gamba-de-orelha-branca-05",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/97814803/large.jpg",
+          "alt": "Um gambá-de-orelha-branca anda sobre terra vermelha e olha para a câmera. Tem orelhas grandes e rosadas, rosto branco com uma faixa escura no meio da testa, olhos contornados de preto e pelagem cinza-escura com pelos claros.\n\nFoto: Reinaldo de Oliveira Elias (CC BY), via iNaturalist: https://www.inaturalist.org/observations/61144416"
+        },
+        "bluesky": {
+          "principal": "🐾 Gambá-de-orelha-branca\n🔬 Didelphis albiventris\n🌳 Caatinga · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Come até cobras e, em cativeiro, já foi visto comendo serpentes peçonhentas.",
+          "resposta": "📚 Fonte: Animal Diversity Web\nhttps://animaldiversity.org/accounts/Didelphis_albiventris/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/42658\n📷 Reinaldo de Oliveira Elias (CC BY)"
+        },
+        "x": "🐾 Gambá-de-orelha-branca (Didelphis albiventris)\n\n💡 Come até cobras e, em cativeiro, já foi visto comendo serpentes peçonhentas.",
+        "threads": "🐾 Gambá-de-orelha-branca\n🔬 Didelphis albiventris\n🌳 Caatinga · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Onívoro e oportunista, ele inclui serpentes na dieta. A Animal Diversity Web relata que, em cativeiro, comeu víboras. Costuma comer a presa começando pela cabeça.",
+        "mastodon": "🐾 Gambá-de-orelha-branca\n🔬 Didelphis albiventris\n🌳 Caatinga · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Onívoro e oportunista, ele inclui serpentes na dieta. A Animal Diversity Web relata que, em cativeiro, comeu víboras. Costuma comer a presa começando pela cabeça.\n\n#BiodiversidadeBrasileira #Mamíferos #Caatinga",
+        "instagram": "🐾 Gambá-de-orelha-branca\n🔬 Didelphis albiventris\n🌳 Caatinga · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Onívoro e oportunista, ele inclui serpentes na dieta. A Animal Diversity Web relata que, em cativeiro, comeu víboras. Costuma comer a presa começando pela cabeça.\n\n📚 Fontes:\nAnimal Diversity Web: https://animaldiversity.org/accounts/Didelphis_albiventris/\n📷 Reinaldo de Oliveira Elias (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Caatinga"
+      }
+    },
+    {
+      "categoria": "papel-ecologico",
+      "curto": "Num parque urbano de Campinas, gambás espalharam sementes de 37 plantas em um ano, muitas ainda capazes de germinar.",
+      "longo": "Em 222 amostras de fezes havia 3.868 sementes, de 0,5 mm a 13 mm. A maioria era de plantas pioneiras, as primeiras a ocupar áreas abertas, e até 71% das sementes de algumas espécies seguiam viáveis. Por isso o gambá pode ajudar a recuperar matas degradadas.",
+      "fontes": [
+        {
+          "titulo": "Biota Neotropica (Cantor et al., 2010)",
+          "url": "https://www.scielo.br/j/bn/a/8qffTXSNk39Yn8xJSXP6NVg/?lang=en"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "artigo no SciELO: Campinas (SP), nov/2006 a nov/2007, 222 amostras fecais, 37 espécies de plantas, 3.868 sementes de 0,5 a 13,3 mm, maioria pioneiras, até 71% viáveis"
+      },
+      "id": "gamba-de-orelha-branca-06",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/61029091/large.jpeg",
+          "alt": "Um gambá-de-orelha-branca equilibrado num galho fino de uma árvore sem folhas, à noite, iluminado pelo flash. Dá para ver o rosto claro, o corpo escuro e a cauda pendente, com a mata escura ao fundo.\n\nFoto: Carlos Otávio Gussoni (CC BY), via iNaturalist: https://www.inaturalist.org/observations/38404231"
+        },
+        "bluesky": {
+          "principal": "🐾 Gambá-de-orelha-branca\n🔬 Didelphis albiventris\n🌳 Caatinga · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Num parque urbano de Campinas, gambás espalharam sementes de 37 plantas em um ano, muitas ainda capazes de germinar.",
+          "resposta": "📚 Fonte: Biota Neotropica (Cantor et al., 2010)\nhttps://www.scielo.br/j/bn/a/8qffTXSNk39Yn8xJSXP6NVg/?lang=en\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/42658\n📷 Carlos Otávio Gussoni (CC BY)"
+        },
+        "x": "🐾 Gambá-de-orelha-branca (Didelphis albiventris)\n\n💡 Num parque urbano de Campinas, gambás espalharam sementes de 37 plantas em um ano, muitas ainda capazes de germinar.",
+        "threads": "🐾 Gambá-de-orelha-branca\n🔬 Didelphis albiventris\n🌳 Caatinga · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Em 222 amostras de fezes havia 3.868 sementes, de 0,5 mm a 13 mm. A maioria era de plantas pioneiras, as primeiras a ocupar áreas abertas, e até 71% das sementes de algumas espécies seguiam viáveis. Por isso o gambá pode ajudar a recuperar matas degradadas.",
+        "mastodon": "🐾 Gambá-de-orelha-branca\n🔬 Didelphis albiventris\n🌳 Caatinga · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Em 222 amostras de fezes havia 3.868 sementes, de 0,5 mm a 13 mm. A maioria era de plantas pioneiras, as primeiras a ocupar áreas abertas, e até 71% das sementes de algumas espécies seguiam viáveis. Por isso o gambá pode ajudar a recuperar matas degradadas.\n\n#BiodiversidadeBrasileira #Mamíferos #Caatinga",
+        "instagram": "🐾 Gambá-de-orelha-branca\n🔬 Didelphis albiventris\n🌳 Caatinga · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Em 222 amostras de fezes havia 3.868 sementes, de 0,5 mm a 13 mm. A maioria era de plantas pioneiras, as primeiras a ocupar áreas abertas, e até 71% das sementes de algumas espécies seguiam viáveis. Por isso o gambá pode ajudar a recuperar matas degradadas.\n\n📚 Fontes:\nBiota Neotropica (Cantor et al., 2010): https://www.scielo.br/j/bn/a/8qffTXSNk39Yn8xJSXP6NVg/?lang=en\n📷 Carlos Otávio Gussoni (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Caatinga"
+      }
+    },
+    {
+      "categoria": "comportamento",
+      "curto": "Na disputa por fêmeas, os machos se enfrentam fazendo estalos.",
+      "longo": "Não há corte nem formação de casais: os machos competem entre si e se comunicam com sons de estalo na época reprodutiva. Fora disso, o gambá vive sozinho.",
+      "fontes": [
+        {
+          "titulo": "Animal Diversity Web",
+          "url": "https://animaldiversity.org/accounts/Didelphis_albiventris/"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "ADW, Reproduction/Behavior: poligínico, machos competem usando sons de estalo (clicking), sem corte nem pares; solitário"
+      },
+      "id": "gamba-de-orelha-branca-07",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/97814803/large.jpg",
+          "alt": "Um gambá-de-orelha-branca anda sobre terra vermelha e olha para a câmera. Tem orelhas grandes e rosadas, rosto branco com uma faixa escura no meio da testa, olhos contornados de preto e pelagem cinza-escura com pelos claros.\n\nFoto: Reinaldo de Oliveira Elias (CC BY), via iNaturalist: https://www.inaturalist.org/observations/61144416"
+        },
+        "bluesky": {
+          "principal": "🐾 Gambá-de-orelha-branca\n🔬 Didelphis albiventris\n🌳 Caatinga · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Na disputa por fêmeas, os machos se enfrentam fazendo estalos.",
+          "resposta": "📚 Fonte: Animal Diversity Web\nhttps://animaldiversity.org/accounts/Didelphis_albiventris/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/42658\n📷 Reinaldo de Oliveira Elias (CC BY)"
+        },
+        "x": "🐾 Gambá-de-orelha-branca (Didelphis albiventris)\n\n💡 Na disputa por fêmeas, os machos se enfrentam fazendo estalos.",
+        "threads": "🐾 Gambá-de-orelha-branca\n🔬 Didelphis albiventris\n🌳 Caatinga · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Não há corte nem formação de casais: os machos competem entre si e se comunicam com sons de estalo na época reprodutiva. Fora disso, o gambá vive sozinho.",
+        "mastodon": "🐾 Gambá-de-orelha-branca\n🔬 Didelphis albiventris\n🌳 Caatinga · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Não há corte nem formação de casais: os machos competem entre si e se comunicam com sons de estalo na época reprodutiva. Fora disso, o gambá vive sozinho.\n\n#BiodiversidadeBrasileira #Mamíferos #Caatinga",
+        "instagram": "🐾 Gambá-de-orelha-branca\n🔬 Didelphis albiventris\n🌳 Caatinga · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Não há corte nem formação de casais: os machos competem entre si e se comunicam com sons de estalo na época reprodutiva. Fora disso, o gambá vive sozinho.\n\n📚 Fontes:\nAnimal Diversity Web: https://animaldiversity.org/accounts/Didelphis_albiventris/\n📷 Reinaldo de Oliveira Elias (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Caatinga"
+      }
+    },
+    {
+      "categoria": "reproducao",
+      "curto": "Uma ninhada pode ter até 23 filhotes, mas a mãe tem só 13 tetas.",
+      "longo": "A média é de 5 filhotes, mas já foram contados até 23. Como cada filhote precisa ficar preso a uma teta dentro da bolsa, os que sobram não sobrevivem.",
+      "fontes": [
+        {
+          "titulo": "Animal Diversity Web",
+          "url": "https://animaldiversity.org/accounts/Didelphis_albiventris/"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "ADW: ninhadas de 4 a 23 (média 5), bolsa com 13 mamas, por isso muitos filhotes não sobrevivem"
+      },
+      "id": "gamba-de-orelha-branca-08",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/61029091/large.jpeg",
+          "alt": "Um gambá-de-orelha-branca equilibrado num galho fino de uma árvore sem folhas, à noite, iluminado pelo flash. Dá para ver o rosto claro, o corpo escuro e a cauda pendente, com a mata escura ao fundo.\n\nFoto: Carlos Otávio Gussoni (CC BY), via iNaturalist: https://www.inaturalist.org/observations/38404231"
+        },
+        "bluesky": {
+          "principal": "🐾 Gambá-de-orelha-branca\n🔬 Didelphis albiventris\n🌳 Caatinga · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Uma ninhada pode ter até 23 filhotes, mas a mãe tem só 13 tetas.",
+          "resposta": "📚 Fonte: Animal Diversity Web\nhttps://animaldiversity.org/accounts/Didelphis_albiventris/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/42658\n📷 Carlos Otávio Gussoni (CC BY)"
+        },
+        "x": "🐾 Gambá-de-orelha-branca (Didelphis albiventris)\n\n💡 Uma ninhada pode ter até 23 filhotes, mas a mãe tem só 13 tetas.",
+        "threads": "🐾 Gambá-de-orelha-branca\n🔬 Didelphis albiventris\n🌳 Caatinga · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 A média é de 5 filhotes, mas já foram contados até 23. Como cada filhote precisa ficar preso a uma teta dentro da bolsa, os que sobram não sobrevivem.",
+        "mastodon": "🐾 Gambá-de-orelha-branca\n🔬 Didelphis albiventris\n🌳 Caatinga · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 A média é de 5 filhotes, mas já foram contados até 23. Como cada filhote precisa ficar preso a uma teta dentro da bolsa, os que sobram não sobrevivem.\n\n#BiodiversidadeBrasileira #Mamíferos #Caatinga",
+        "instagram": "🐾 Gambá-de-orelha-branca\n🔬 Didelphis albiventris\n🌳 Caatinga · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 A média é de 5 filhotes, mas já foram contados até 23. Como cada filhote precisa ficar preso a uma teta dentro da bolsa, os que sobram não sobrevivem.\n\n📚 Fontes:\nAnimal Diversity Web: https://animaldiversity.org/accounts/Didelphis_albiventris/\n📷 Carlos Otávio Gussoni (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Caatinga"
+      }
+    },
+    {
+      "categoria": "comportamento",
+      "curto": "Acuado, ele mostra os dentes e solta um cheiro forte; às vezes, até se finge de morto.",
+      "longo": "É uma defesa, não agressão: o gambá não é violento e só reage quando encurralado. A secreção de cheiro ruim e, mais raramente, a imobilidade de quem se finge de morto ajudam a fazer o atacante desistir.",
+      "fontes": [
+        {
+          "titulo": "SEMIL – Governo de SP",
+          "url": "https://semil.sp.gov.br/2016/05/um-gamba-ja-visitou-sua-casa/"
+        },
+        {
+          "titulo": "Animal Diversity Web",
+          "url": "https://animaldiversity.org/accounts/Didelphis_albiventris/"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "SEMIL/SP (2016): finge-se de morto, solta cheiro forte, mostra os dentes quando acuado, não é violento; ADW: odor pela cloaca, raramente finge-se de morto"
+      },
+      "id": "gamba-de-orelha-branca-09",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/97814803/large.jpg",
+          "alt": "Um gambá-de-orelha-branca anda sobre terra vermelha e olha para a câmera. Tem orelhas grandes e rosadas, rosto branco com uma faixa escura no meio da testa, olhos contornados de preto e pelagem cinza-escura com pelos claros.\n\nFoto: Reinaldo de Oliveira Elias (CC BY), via iNaturalist: https://www.inaturalist.org/observations/61144416"
+        },
+        "bluesky": {
+          "principal": "🐾 Gambá-de-orelha-branca\n🔬 Didelphis albiventris\n🌳 Caatinga · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Acuado, ele mostra os dentes e solta um cheiro forte; às vezes, até se finge de morto.",
+          "resposta": "📚 Fonte: SEMIL – Governo de SP\nhttps://semil.sp.gov.br/2016/05/um-gamba-ja-visitou-sua-casa/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/42658\n📷 Reinaldo de Oliveira Elias (CC BY)"
+        },
+        "x": "🐾 Gambá-de-orelha-branca (Didelphis albiventris)\n\n💡 Acuado, ele mostra os dentes e solta um cheiro forte; às vezes, até se finge de morto.",
+        "threads": "🐾 Gambá-de-orelha-branca\n🔬 Didelphis albiventris\n🌳 Caatinga · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 É uma defesa, não agressão: o gambá não é violento e só reage quando encurralado. A secreção de cheiro ruim e, mais raramente, a imobilidade de quem se finge de morto ajudam a fazer o atacante desistir.",
+        "mastodon": "🐾 Gambá-de-orelha-branca\n🔬 Didelphis albiventris\n🌳 Caatinga · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 É uma defesa, não agressão: o gambá não é violento e só reage quando encurralado. A secreção de cheiro ruim e, mais raramente, a imobilidade de quem se finge de morto ajudam a fazer o atacante desistir.\n\n#BiodiversidadeBrasileira #Mamíferos #Caatinga",
+        "instagram": "🐾 Gambá-de-orelha-branca\n🔬 Didelphis albiventris\n🌳 Caatinga · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 É uma defesa, não agressão: o gambá não é violento e só reage quando encurralado. A secreção de cheiro ruim e, mais raramente, a imobilidade de quem se finge de morto ajudam a fazer o atacante desistir.\n\n📚 Fontes:\nSEMIL – Governo de SP: https://semil.sp.gov.br/2016/05/um-gamba-ja-visitou-sua-casa/\nAnimal Diversity Web: https://animaldiversity.org/accounts/Didelphis_albiventris/\n📷 Reinaldo de Oliveira Elias (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Caatinga"
+      }
+    },
+    {
+      "categoria": "conservacao",
+      "curto": "Por viver perto de nós, é vítima frequente de atropelamentos, ataques de cães e agressões.",
+      "longo": "A espécie não está ameaçada, mas a convivência com cidades e estradas cobra um preço. Carros, cães soltos e pessoas que o confundem com uma ameaça estão entre as principais causas de morte do gambá em áreas urbanas.",
+      "fontes": [
+        {
+          "titulo": "SEMIL – Governo de SP",
+          "url": "https://semil.sp.gov.br/2016/05/um-gamba-ja-visitou-sua-casa/"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "SEMIL/SP: por viver próximo das pessoas, costuma ser atropelado, atacado por cães ou agredido; LC na avaliação nacional"
+      },
+      "id": "gamba-de-orelha-branca-10",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/61029091/large.jpeg",
+          "alt": "Um gambá-de-orelha-branca equilibrado num galho fino de uma árvore sem folhas, à noite, iluminado pelo flash. Dá para ver o rosto claro, o corpo escuro e a cauda pendente, com a mata escura ao fundo.\n\nFoto: Carlos Otávio Gussoni (CC BY), via iNaturalist: https://www.inaturalist.org/observations/38404231"
+        },
+        "bluesky": {
+          "principal": "🐾 Gambá-de-orelha-branca\n🔬 Didelphis albiventris\n🌳 Caatinga · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Por viver perto de nós, é vítima frequente de atropelamentos, ataques de cães e agressões.",
+          "resposta": "📚 Fonte: SEMIL – Governo de SP\nhttps://semil.sp.gov.br/2016/05/um-gamba-ja-visitou-sua-casa/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/42658\n📷 Carlos Otávio Gussoni (CC BY)"
+        },
+        "x": "🐾 Gambá-de-orelha-branca (Didelphis albiventris)\n\n💡 Por viver perto de nós, é vítima frequente de atropelamentos, ataques de cães e agressões.",
+        "threads": "🐾 Gambá-de-orelha-branca\n🔬 Didelphis albiventris\n🌳 Caatinga · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 A espécie não está ameaçada, mas a convivência com cidades e estradas cobra um preço. Carros, cães soltos e pessoas que o confundem com uma ameaça estão entre as principais causas de morte do gambá em áreas urbanas.",
+        "mastodon": "🐾 Gambá-de-orelha-branca\n🔬 Didelphis albiventris\n🌳 Caatinga · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 A espécie não está ameaçada, mas a convivência com cidades e estradas cobra um preço. Carros, cães soltos e pessoas que o confundem com uma ameaça estão entre as principais causas de morte do gambá em áreas urbanas.\n\n#BiodiversidadeBrasileira #Mamíferos #Caatinga",
+        "instagram": "🐾 Gambá-de-orelha-branca\n🔬 Didelphis albiventris\n🌳 Caatinga · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 A espécie não está ameaçada, mas a convivência com cidades e estradas cobra um preço. Carros, cães soltos e pessoas que o confundem com uma ameaça estão entre as principais causas de morte do gambá em áreas urbanas.\n\n📚 Fontes:\nSEMIL – Governo de SP: https://semil.sp.gov.br/2016/05/um-gamba-ja-visitou-sua-casa/\n📷 Carlos Otávio Gussoni (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Caatinga"
+      }
+    },
+    {
+      "categoria": "alimentacao",
+      "curto": "Come a goma das árvores e às vezes chega antes dos saguis aos furinhos que eles raspam no tronco.",
+      "longo": "Saguis raspam a casca de certas árvores para tomar a goma que escorre. O gambá-de-orelha-branca também se alimenta dessa goma e, às vezes, chega a ela antes dos próprios saguis.",
+      "fontes": [
+        {
+          "titulo": "Animal Diversity Web",
+          "url": "https://animaldiversity.org/accounts/Didelphis_albiventris/"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "ADW, Food Habits: come goma de árvores que saguis-comuns raspam, às vezes antes deles | validador: \"gosta\" trocado para evitar humanização (fato não conferido na fonte)"
+      },
+      "id": "gamba-de-orelha-branca-11",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/97814803/large.jpg",
+          "alt": "Um gambá-de-orelha-branca anda sobre terra vermelha e olha para a câmera. Tem orelhas grandes e rosadas, rosto branco com uma faixa escura no meio da testa, olhos contornados de preto e pelagem cinza-escura com pelos claros.\n\nFoto: Reinaldo de Oliveira Elias (CC BY), via iNaturalist: https://www.inaturalist.org/observations/61144416"
+        },
+        "bluesky": {
+          "principal": "🐾 Gambá-de-orelha-branca\n🔬 Didelphis albiventris\n🌳 Caatinga · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Come a goma das árvores e às vezes chega antes dos saguis aos furinhos que eles raspam no tronco.",
+          "resposta": "📚 Fonte: Animal Diversity Web\nhttps://animaldiversity.org/accounts/Didelphis_albiventris/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/42658\n📷 Reinaldo de Oliveira Elias (CC BY)"
+        },
+        "x": "🐾 Gambá-de-orelha-branca (Didelphis albiventris)\n\n💡 Come a goma das árvores e às vezes chega antes dos saguis aos furinhos que eles raspam no tronco.",
+        "threads": "🐾 Gambá-de-orelha-branca\n🔬 Didelphis albiventris\n🌳 Caatinga · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Saguis raspam a casca de certas árvores para tomar a goma que escorre. O gambá-de-orelha-branca também se alimenta dessa goma e, às vezes, chega a ela antes dos próprios saguis.",
+        "mastodon": "🐾 Gambá-de-orelha-branca\n🔬 Didelphis albiventris\n🌳 Caatinga · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Saguis raspam a casca de certas árvores para tomar a goma que escorre. O gambá-de-orelha-branca também se alimenta dessa goma e, às vezes, chega a ela antes dos próprios saguis.\n\n#BiodiversidadeBrasileira #Mamíferos #Caatinga",
+        "instagram": "🐾 Gambá-de-orelha-branca\n🔬 Didelphis albiventris\n🌳 Caatinga · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Saguis raspam a casca de certas árvores para tomar a goma que escorre. O gambá-de-orelha-branca também se alimenta dessa goma e, às vezes, chega a ela antes dos próprios saguis.\n\n📚 Fontes:\nAnimal Diversity Web: https://animaldiversity.org/accounts/Didelphis_albiventris/\n📷 Reinaldo de Oliveira Elias (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Caatinga"
+      }
+    },
+    {
+      "categoria": "aparencia",
+      "curto": "As orelhas brancas dão o nome, e o rosto claro tem uma faixa escura entre as orelhas e olhos contornados de preto.",
+      "longo": "A pelagem é quase toda cinza, com pelos-guarda brancos esparsos, e cerca de 12% dos indivíduos têm uma fase mais escura. O focinho é pontudo, com nariz rosado.",
+      "fontes": [
+        {
+          "titulo": "Animal Diversity Web",
+          "url": "https://animaldiversity.org/accounts/Didelphis_albiventris/"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "ADW, Physical Description: orelhas em geral brancas, rosto esbranquiçado com faixa cinza-escura entre as orelhas, olhos contornados de preto, focinho pontudo e nariz rosa, ~12% em fase escura"
+      },
+      "id": "gamba-de-orelha-branca-12",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/61029091/large.jpeg",
+          "alt": "Um gambá-de-orelha-branca equilibrado num galho fino de uma árvore sem folhas, à noite, iluminado pelo flash. Dá para ver o rosto claro, o corpo escuro e a cauda pendente, com a mata escura ao fundo.\n\nFoto: Carlos Otávio Gussoni (CC BY), via iNaturalist: https://www.inaturalist.org/observations/38404231"
+        },
+        "bluesky": {
+          "principal": "🐾 Gambá-de-orelha-branca\n🔬 Didelphis albiventris\n🌳 Caatinga · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 As orelhas brancas dão o nome, e o rosto claro tem uma faixa escura entre as orelhas e olhos contornados de preto.",
+          "resposta": "📚 Fonte: Animal Diversity Web\nhttps://animaldiversity.org/accounts/Didelphis_albiventris/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/42658\n📷 Carlos Otávio Gussoni (CC BY)"
+        },
+        "x": "🐾 Gambá-de-orelha-branca (Didelphis albiventris)\n\n💡 As orelhas brancas dão o nome, e o rosto claro tem uma faixa escura entre as orelhas e olhos contornados de preto.",
+        "threads": "🐾 Gambá-de-orelha-branca\n🔬 Didelphis albiventris\n🌳 Caatinga · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 A pelagem é quase toda cinza, com pelos-guarda brancos esparsos, e cerca de 12% dos indivíduos têm uma fase mais escura. O focinho é pontudo, com nariz rosado.",
+        "mastodon": "🐾 Gambá-de-orelha-branca\n🔬 Didelphis albiventris\n🌳 Caatinga · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 A pelagem é quase toda cinza, com pelos-guarda brancos esparsos, e cerca de 12% dos indivíduos têm uma fase mais escura. O focinho é pontudo, com nariz rosado.\n\n#BiodiversidadeBrasileira #Mamíferos #Caatinga",
+        "instagram": "🐾 Gambá-de-orelha-branca\n🔬 Didelphis albiventris\n🌳 Caatinga · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 A pelagem é quase toda cinza, com pelos-guarda brancos esparsos, e cerca de 12% dos indivíduos têm uma fase mais escura. O focinho é pontudo, com nariz rosado.\n\n📚 Fontes:\nAnimal Diversity Web: https://animaldiversity.org/accounts/Didelphis_albiventris/\n📷 Carlos Otávio Gussoni (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Caatinga"
+      }
+    },
+    {
+      "categoria": "reproducao",
+      "curto": "Os filhotes passam uns dois meses na bolsa e depois viajam semanas nas costas da mãe.",
+      "longo": "Depois do período no marsúpio, os filhotes seguem com a mãe por várias semanas, agarrados às costas dela. O desmame acontece entre 3 e 4 meses de idade.",
+      "fontes": [
+        {
+          "titulo": "Animal Diversity Web",
+          "url": "https://animaldiversity.org/accounts/Didelphis_albiventris/"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "ADW: cerca de 2 meses no marsúpio, depois nas costas da mãe por várias semanas; desmame aos 3-4 meses"
+      },
+      "id": "gamba-de-orelha-branca-13",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/97814803/large.jpg",
+          "alt": "Um gambá-de-orelha-branca anda sobre terra vermelha e olha para a câmera. Tem orelhas grandes e rosadas, rosto branco com uma faixa escura no meio da testa, olhos contornados de preto e pelagem cinza-escura com pelos claros.\n\nFoto: Reinaldo de Oliveira Elias (CC BY), via iNaturalist: https://www.inaturalist.org/observations/61144416"
+        },
+        "bluesky": {
+          "principal": "🐾 Gambá-de-orelha-branca\n🔬 Didelphis albiventris\n🌳 Caatinga · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Os filhotes passam uns dois meses na bolsa e depois viajam semanas nas costas da mãe.",
+          "resposta": "📚 Fonte: Animal Diversity Web\nhttps://animaldiversity.org/accounts/Didelphis_albiventris/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/42658\n📷 Reinaldo de Oliveira Elias (CC BY)"
+        },
+        "x": "🐾 Gambá-de-orelha-branca (Didelphis albiventris)\n\n💡 Os filhotes passam uns dois meses na bolsa e depois viajam semanas nas costas da mãe.",
+        "threads": "🐾 Gambá-de-orelha-branca\n🔬 Didelphis albiventris\n🌳 Caatinga · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Depois do período no marsúpio, os filhotes seguem com a mãe por várias semanas, agarrados às costas dela. O desmame acontece entre 3 e 4 meses de idade.",
+        "mastodon": "🐾 Gambá-de-orelha-branca\n🔬 Didelphis albiventris\n🌳 Caatinga · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Depois do período no marsúpio, os filhotes seguem com a mãe por várias semanas, agarrados às costas dela. O desmame acontece entre 3 e 4 meses de idade.\n\n#BiodiversidadeBrasileira #Mamíferos #Caatinga",
+        "instagram": "🐾 Gambá-de-orelha-branca\n🔬 Didelphis albiventris\n🌳 Caatinga · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Depois do período no marsúpio, os filhotes seguem com a mãe por várias semanas, agarrados às costas dela. O desmame acontece entre 3 e 4 meses de idade.\n\n📚 Fontes:\nAnimal Diversity Web: https://animaldiversity.org/accounts/Didelphis_albiventris/\n📷 Reinaldo de Oliveira Elias (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Caatinga"
+      }
+    },
+    {
+      "categoria": "habitat",
+      "curto": "Passa o dia escondido em ocos de árvores, sob bromélias ou em ninhos abandonados; nas cidades, até em forros de casas.",
+      "longo": "À noite sai para comer. Durante o dia, usa abrigos forrados com capim, pelos ou penas. Em áreas urbanas, pode procurar o espaço entre o telhado e o forro, que lembra um oco seguro e escuro.",
+      "fontes": [
+        {
+          "titulo": "Animal Diversity Web",
+          "url": "https://animaldiversity.org/accounts/Didelphis_albiventris/"
+        },
+        {
+          "titulo": "SEMIL – Governo de SP",
+          "url": "https://semil.sp.gov.br/2016/05/um-gamba-ja-visitou-sua-casa/"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "ADW: descansa de dia em buracos, palmeiras, sob bromélias, ninhos abandonados e troncos ocos forrados de capim, pelos ou penas; SEMIL: pode fazer ninho em forros"
+      },
+      "id": "gamba-de-orelha-branca-14",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/61029091/large.jpeg",
+          "alt": "Um gambá-de-orelha-branca equilibrado num galho fino de uma árvore sem folhas, à noite, iluminado pelo flash. Dá para ver o rosto claro, o corpo escuro e a cauda pendente, com a mata escura ao fundo.\n\nFoto: Carlos Otávio Gussoni (CC BY), via iNaturalist: https://www.inaturalist.org/observations/38404231"
+        },
+        "bluesky": {
+          "principal": "🐾 Gambá-de-orelha-branca\n🔬 Didelphis albiventris\n🌳 Caatinga · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Passa o dia escondido em ocos de árvores, sob bromélias ou em ninhos abandonados; nas cidades, até em forros de casas.",
+          "resposta": "📚 Fonte: Animal Diversity Web\nhttps://animaldiversity.org/accounts/Didelphis_albiventris/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/42658\n📷 Carlos Otávio Gussoni (CC BY)"
+        },
+        "x": "🐾 Gambá-de-orelha-branca (Didelphis albiventris)\n\n💡 Passa o dia escondido em ocos de árvores, sob bromélias ou em ninhos abandonados; nas cidades, até em forros de casas.",
+        "threads": "🐾 Gambá-de-orelha-branca\n🔬 Didelphis albiventris\n🌳 Caatinga · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 À noite sai para comer. Durante o dia, usa abrigos forrados com capim, pelos ou penas. Em áreas urbanas, pode procurar o espaço entre o telhado e o forro, que lembra um oco seguro e escuro.",
+        "mastodon": "🐾 Gambá-de-orelha-branca\n🔬 Didelphis albiventris\n🌳 Caatinga · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 À noite sai para comer. Durante o dia, usa abrigos forrados com capim, pelos ou penas. Em áreas urbanas, pode procurar o espaço entre o telhado e o forro, que lembra um oco seguro e escuro.\n\n#BiodiversidadeBrasileira #Mamíferos #Caatinga",
+        "instagram": "🐾 Gambá-de-orelha-branca\n🔬 Didelphis albiventris\n🌳 Caatinga · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 À noite sai para comer. Durante o dia, usa abrigos forrados com capim, pelos ou penas. Em áreas urbanas, pode procurar o espaço entre o telhado e o forro, que lembra um oco seguro e escuro.\n\n📚 Fontes:\nAnimal Diversity Web: https://animaldiversity.org/accounts/Didelphis_albiventris/\nSEMIL – Governo de SP: https://semil.sp.gov.br/2016/05/um-gamba-ja-visitou-sua-casa/\n📷 Carlos Otávio Gussoni (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Caatinga"
+      }
+    },
+    {
+      "categoria": "curiosidade",
+      "curto": "Vive pouco: na natureza, a média é de cerca de 20 meses.",
+      "longo": "A maioria dos gambás selvagens não passa muito dessa idade. Para compensar, a espécie se reproduz cedo, com cerca de 9 meses, e pode ter duas ninhadas por ano.",
+      "fontes": [
+        {
+          "titulo": "Animal Diversity Web",
+          "url": "https://animaldiversity.org/accounts/Didelphis_albiventris/"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "ADW: vida média na natureza ~20 meses; maturidade ~9 meses; cerca de 2 períodos reprodutivos por ano"
+      },
+      "id": "gamba-de-orelha-branca-15",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/97814803/large.jpg",
+          "alt": "Um gambá-de-orelha-branca anda sobre terra vermelha e olha para a câmera. Tem orelhas grandes e rosadas, rosto branco com uma faixa escura no meio da testa, olhos contornados de preto e pelagem cinza-escura com pelos claros.\n\nFoto: Reinaldo de Oliveira Elias (CC BY), via iNaturalist: https://www.inaturalist.org/observations/61144416"
+        },
+        "bluesky": {
+          "principal": "🐾 Gambá-de-orelha-branca\n🔬 Didelphis albiventris\n🌳 Caatinga · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Vive pouco: na natureza, a média é de cerca de 20 meses.",
+          "resposta": "📚 Fonte: Animal Diversity Web\nhttps://animaldiversity.org/accounts/Didelphis_albiventris/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/42658\n📷 Reinaldo de Oliveira Elias (CC BY)"
+        },
+        "x": "🐾 Gambá-de-orelha-branca (Didelphis albiventris)\n\n💡 Vive pouco: na natureza, a média é de cerca de 20 meses.",
+        "threads": "🐾 Gambá-de-orelha-branca\n🔬 Didelphis albiventris\n🌳 Caatinga · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 A maioria dos gambás selvagens não passa muito dessa idade. Para compensar, a espécie se reproduz cedo, com cerca de 9 meses, e pode ter duas ninhadas por ano.",
+        "mastodon": "🐾 Gambá-de-orelha-branca\n🔬 Didelphis albiventris\n🌳 Caatinga · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 A maioria dos gambás selvagens não passa muito dessa idade. Para compensar, a espécie se reproduz cedo, com cerca de 9 meses, e pode ter duas ninhadas por ano.\n\n#BiodiversidadeBrasileira #Mamíferos #Caatinga",
+        "instagram": "🐾 Gambá-de-orelha-branca\n🔬 Didelphis albiventris\n🌳 Caatinga · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 A maioria dos gambás selvagens não passa muito dessa idade. Para compensar, a espécie se reproduz cedo, com cerca de 9 meses, e pode ter duas ninhadas por ano.\n\n📚 Fontes:\nAnimal Diversity Web: https://animaldiversity.org/accounts/Didelphis_albiventris/\n📷 Reinaldo de Oliveira Elias (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Caatinga"
+      }
+    },
+    {
+      "categoria": "alimentacao",
+      "curto": "Come de tudo: em Campinas, a dieta tinha insetos e outros artrópodes, frutos, aves, mamíferos, peixes e caramujos.",
+      "longo": "Artrópodes foram o item principal (34,9%), seguidos de frutos (28,8%), aves (10,8%), mamíferos (10,5%), moluscos (7,8%) e peixes (7,2%). Os frutos apareceram o ano inteiro, sem diferença entre estação seca e chuvosa.",
+      "fontes": [
+        {
+          "titulo": "Biota Neotropica (Cantor et al., 2010)",
+          "url": "https://www.scielo.br/j/bn/a/8qffTXSNk39Yn8xJSXP6NVg/?lang=en"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "artigo no SciELO: Arthropoda 34,9%, frutos 28,8%, aves 10,8%, mamíferos 10,5%, Mollusca 7,8%, peixes 7,2%; frutos consumidos o ano todo"
+      },
+      "id": "gamba-de-orelha-branca-16",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/61029091/large.jpeg",
+          "alt": "Um gambá-de-orelha-branca equilibrado num galho fino de uma árvore sem folhas, à noite, iluminado pelo flash. Dá para ver o rosto claro, o corpo escuro e a cauda pendente, com a mata escura ao fundo.\n\nFoto: Carlos Otávio Gussoni (CC BY), via iNaturalist: https://www.inaturalist.org/observations/38404231"
+        },
+        "bluesky": {
+          "principal": "🐾 Gambá-de-orelha-branca\n🔬 Didelphis albiventris\n🌳 Caatinga · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Come de tudo: em Campinas, a dieta tinha insetos e outros artrópodes, frutos, aves, mamíferos, peixes e caramujos.",
+          "resposta": "📚 Fonte: Biota Neotropica (Cantor et al., 2010)\nhttps://www.scielo.br/j/bn/a/8qffTXSNk39Yn8xJSXP6NVg/?lang=en\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/42658\n📷 Carlos Otávio Gussoni (CC BY)"
+        },
+        "x": "🐾 Gambá-de-orelha-branca (Didelphis albiventris)\n\n💡 Come de tudo: em Campinas, a dieta tinha insetos e outros artrópodes, frutos, aves, mamíferos, peixes e caramujos.",
+        "threads": "🐾 Gambá-de-orelha-branca\n🔬 Didelphis albiventris\n🌳 Caatinga · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Artrópodes foram o item principal (34,9%), seguidos de frutos (28,8%), aves (10,8%), mamíferos (10,5%), moluscos (7,8%) e peixes (7,2%). Os frutos apareceram o ano inteiro, sem diferença entre estação seca e chuvosa.",
+        "mastodon": "🐾 Gambá-de-orelha-branca\n🔬 Didelphis albiventris\n🌳 Caatinga · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Artrópodes foram o item principal (34,9%), seguidos de frutos (28,8%), aves (10,8%), mamíferos (10,5%), moluscos (7,8%) e peixes (7,2%). Os frutos apareceram o ano inteiro, sem diferença entre estação seca e chuvosa.\n\n#BiodiversidadeBrasileira #Mamíferos #Caatinga",
+        "instagram": "🐾 Gambá-de-orelha-branca\n🔬 Didelphis albiventris\n🌳 Caatinga · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Artrópodes foram o item principal (34,9%), seguidos de frutos (28,8%), aves (10,8%), mamíferos (10,5%), moluscos (7,8%) e peixes (7,2%). Os frutos apareceram o ano inteiro, sem diferença entre estação seca e chuvosa.\n\n📚 Fontes:\nBiota Neotropica (Cantor et al., 2010): https://www.scielo.br/j/bn/a/8qffTXSNk39Yn8xJSXP6NVg/?lang=en\n📷 Carlos Otávio Gussoni (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Caatinga"
+      }
+    },
+    {
+      "categoria": "aparencia",
+      "curto": "A cauda é preênsil: quase sem pelos e coberta de escamas, ela se enrola nos galhos como uma mão extra.",
+      "longo": "Só a base da cauda tem pelagem. Ela ajuda o gambá a se segurar quando sobe em árvores, embora ele passe boa parte do tempo no chão, onde corre bem mais rápido do que escala.",
+      "fontes": [
+        {
+          "titulo": "Animal Diversity Web",
+          "url": "https://animaldiversity.org/accounts/Didelphis_albiventris/"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "ADW: cauda preênsil, quase sem pelos e escamosa, com pelo só na base; principalmente terrestre, bom escalador, corre rápido no chão e é mais lento escalando"
+      },
+      "id": "gamba-de-orelha-branca-17",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/97814803/large.jpg",
+          "alt": "Um gambá-de-orelha-branca anda sobre terra vermelha e olha para a câmera. Tem orelhas grandes e rosadas, rosto branco com uma faixa escura no meio da testa, olhos contornados de preto e pelagem cinza-escura com pelos claros.\n\nFoto: Reinaldo de Oliveira Elias (CC BY), via iNaturalist: https://www.inaturalist.org/observations/61144416"
+        },
+        "bluesky": {
+          "principal": "🐾 Gambá-de-orelha-branca\n🔬 Didelphis albiventris\n🌳 Caatinga · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 A cauda é preênsil: quase sem pelos e coberta de escamas, ela se enrola nos galhos como uma mão extra.",
+          "resposta": "📚 Fonte: Animal Diversity Web\nhttps://animaldiversity.org/accounts/Didelphis_albiventris/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/42658\n📷 Reinaldo de Oliveira Elias (CC BY)"
+        },
+        "x": "🐾 Gambá-de-orelha-branca (Didelphis albiventris)\n\n💡 A cauda é preênsil: quase sem pelos e coberta de escamas, ela se enrola nos galhos como uma mão extra.",
+        "threads": "🐾 Gambá-de-orelha-branca\n🔬 Didelphis albiventris\n🌳 Caatinga · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Só a base da cauda tem pelagem. Ela ajuda o gambá a se segurar quando sobe em árvores, embora ele passe boa parte do tempo no chão, onde corre bem mais rápido do que escala.",
+        "mastodon": "🐾 Gambá-de-orelha-branca\n🔬 Didelphis albiventris\n🌳 Caatinga · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Só a base da cauda tem pelagem. Ela ajuda o gambá a se segurar quando sobe em árvores, embora ele passe boa parte do tempo no chão, onde corre bem mais rápido do que escala.\n\n#BiodiversidadeBrasileira #Mamíferos #Caatinga",
+        "instagram": "🐾 Gambá-de-orelha-branca\n🔬 Didelphis albiventris\n🌳 Caatinga · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Só a base da cauda tem pelagem. Ela ajuda o gambá a se segurar quando sobe em árvores, embora ele passe boa parte do tempo no chão, onde corre bem mais rápido do que escala.\n\n📚 Fontes:\nAnimal Diversity Web: https://animaldiversity.org/accounts/Didelphis_albiventris/\n📷 Reinaldo de Oliveira Elias (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Caatinga"
+      }
+    },
+    {
+      "categoria": "papel-ecologico",
+      "curto": "Serve de alimento para lobos-guarás, felinos, raposas, gaviões, corujas e grandes serpentes.",
+      "longo": "Entre os predadores registrados estão o lobo-guará, felinos, raposas, o gavião-carijó, a suindara, a sucuri-amarela e a jiboia. Os filhotes também são caçados por serpentes e pelo jacurutu.",
+      "fontes": [
+        {
+          "titulo": "Animal Diversity Web",
+          "url": "https://animaldiversity.org/accounts/Didelphis_albiventris/"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "ADW, Predation: maned wolves, felines, foxes, roadside hawks, barn owls, yellow anacondas, boa constrictors; jovens também por serpentes e great horned owls (jacurutu). Nomes em português traduzidos pelo agente"
+      },
+      "id": "gamba-de-orelha-branca-18",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/61029091/large.jpeg",
+          "alt": "Um gambá-de-orelha-branca equilibrado num galho fino de uma árvore sem folhas, à noite, iluminado pelo flash. Dá para ver o rosto claro, o corpo escuro e a cauda pendente, com a mata escura ao fundo.\n\nFoto: Carlos Otávio Gussoni (CC BY), via iNaturalist: https://www.inaturalist.org/observations/38404231"
+        },
+        "bluesky": {
+          "principal": "🐾 Gambá-de-orelha-branca\n🔬 Didelphis albiventris\n🌳 Caatinga · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Serve de alimento para lobos-guarás, felinos, raposas, gaviões, corujas e grandes serpentes.",
+          "resposta": "📚 Fonte: Animal Diversity Web\nhttps://animaldiversity.org/accounts/Didelphis_albiventris/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/42658\n📷 Carlos Otávio Gussoni (CC BY)"
+        },
+        "x": "🐾 Gambá-de-orelha-branca (Didelphis albiventris)\n\n💡 Serve de alimento para lobos-guarás, felinos, raposas, gaviões, corujas e grandes serpentes.",
+        "threads": "🐾 Gambá-de-orelha-branca\n🔬 Didelphis albiventris\n🌳 Caatinga · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Entre os predadores registrados estão o lobo-guará, felinos, raposas, o gavião-carijó, a suindara, a sucuri-amarela e a jiboia. Os filhotes também são caçados por serpentes e pelo jacurutu.",
+        "mastodon": "🐾 Gambá-de-orelha-branca\n🔬 Didelphis albiventris\n🌳 Caatinga · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Entre os predadores registrados estão o lobo-guará, felinos, raposas, o gavião-carijó, a suindara, a sucuri-amarela e a jiboia. Os filhotes também são caçados por serpentes e pelo jacurutu.\n\n#BiodiversidadeBrasileira #Mamíferos #Caatinga",
+        "instagram": "🐾 Gambá-de-orelha-branca\n🔬 Didelphis albiventris\n🌳 Caatinga · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Entre os predadores registrados estão o lobo-guará, felinos, raposas, o gavião-carijó, a suindara, a sucuri-amarela e a jiboia. Os filhotes também são caçados por serpentes e pelo jacurutu.\n\n📚 Fontes:\nAnimal Diversity Web: https://animaldiversity.org/accounts/Didelphis_albiventris/\n📷 Carlos Otávio Gussoni (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Caatinga"
+      }
+    },
+    {
+      "categoria": "habitat",
+      "curto": "Se adapta a quase tudo: matas, Cerrado, Caatinga perto da água, lavouras, áreas desmatadas e bairros de cidade.",
+      "longo": "Por ser generalista na dieta e no abrigo, o gambá-de-orelha-branca ocupa tanto ambientes naturais quanto paisagens muito alteradas pelas pessoas, o que ajuda a explicar por que é tão comum perto de casas.",
+      "fontes": [
+        {
+          "titulo": "Animal Diversity Web",
+          "url": "https://animaldiversity.org/accounts/Didelphis_albiventris/"
+        },
+        {
+          "titulo": "Biota Neotropica (Cantor et al., 2010)",
+          "url": "https://www.scielo.br/j/bn/a/8qffTXSNk39Yn8xJSXP6NVg/?lang=en"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "ADW, Habitat: florestas, Cerrado, Caatinga (geralmente perto de água), terras agrícolas, áreas desmatadas e subúrbios; Cantor 2010: generalista capaz de viver em ambientes perturbados"
+      },
+      "id": "gamba-de-orelha-branca-19",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/97814803/large.jpg",
+          "alt": "Um gambá-de-orelha-branca anda sobre terra vermelha e olha para a câmera. Tem orelhas grandes e rosadas, rosto branco com uma faixa escura no meio da testa, olhos contornados de preto e pelagem cinza-escura com pelos claros.\n\nFoto: Reinaldo de Oliveira Elias (CC BY), via iNaturalist: https://www.inaturalist.org/observations/61144416"
+        },
+        "bluesky": {
+          "principal": "🐾 Gambá-de-orelha-branca\n🔬 Didelphis albiventris\n🌳 Caatinga · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Se adapta a quase tudo: matas, Cerrado, Caatinga perto da água, lavouras, áreas desmatadas e bairros de cidade.",
+          "resposta": "📚 Fonte: Animal Diversity Web\nhttps://animaldiversity.org/accounts/Didelphis_albiventris/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/42658\n📷 Reinaldo de Oliveira Elias (CC BY)"
+        },
+        "x": "🐾 Gambá-de-orelha-branca (Didelphis albiventris)\n\n💡 Se adapta a quase tudo: matas, Cerrado, Caatinga perto da água, lavouras, áreas desmatadas e bairros de cidade.",
+        "threads": "🐾 Gambá-de-orelha-branca\n🔬 Didelphis albiventris\n🌳 Caatinga · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Por ser generalista na dieta e no abrigo, o gambá-de-orelha-branca ocupa tanto ambientes naturais quanto paisagens muito alteradas pelas pessoas, o que ajuda a explicar por que é tão comum perto de casas.",
+        "mastodon": "🐾 Gambá-de-orelha-branca\n🔬 Didelphis albiventris\n🌳 Caatinga · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Por ser generalista na dieta e no abrigo, o gambá-de-orelha-branca ocupa tanto ambientes naturais quanto paisagens muito alteradas pelas pessoas, o que ajuda a explicar por que é tão comum perto de casas.\n\n#BiodiversidadeBrasileira #Mamíferos #Caatinga",
+        "instagram": "🐾 Gambá-de-orelha-branca\n🔬 Didelphis albiventris\n🌳 Caatinga · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Por ser generalista na dieta e no abrigo, o gambá-de-orelha-branca ocupa tanto ambientes naturais quanto paisagens muito alteradas pelas pessoas, o que ajuda a explicar por que é tão comum perto de casas.\n\n📚 Fontes:\nAnimal Diversity Web: https://animaldiversity.org/accounts/Didelphis_albiventris/\nBiota Neotropica (Cantor et al., 2010): https://www.scielo.br/j/bn/a/8qffTXSNk39Yn8xJSXP6NVg/?lang=en\n📷 Reinaldo de Oliveira Elias (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Caatinga"
+      }
+    },
+    {
+      "categoria": "como-ajudar",
+      "curto": "Gambá em casa? Não o encurrale: deixe-o sair sozinho, feche frestas do telhado e guarde bem o lixo e a ração.",
+      "longo": "Se ele estiver no quintal, uma tábua apoiada perto da vegetação vira rampa de saída. Não tente capturá-lo nem soltá-lo numa mata. Se ele não sair, peça ajuda à Guarda Civil ou ao órgão ambiental da sua cidade.",
+      "fontes": [
+        {
+          "titulo": "SEMIL – Governo de SP",
+          "url": "https://semil.sp.gov.br/2016/05/um-gamba-ja-visitou-sua-casa/"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "SEMIL/SP (2016): vedar aberturas entre telhado e forro, guardar lixo e ração, tábua como rampa, não encurralar, não capturar nem soltar em mata, chamar a GCM (capital) ou órgão especializado"
+      },
+      "id": "gamba-de-orelha-branca-20",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/61029091/large.jpeg",
+          "alt": "Um gambá-de-orelha-branca equilibrado num galho fino de uma árvore sem folhas, à noite, iluminado pelo flash. Dá para ver o rosto claro, o corpo escuro e a cauda pendente, com a mata escura ao fundo.\n\nFoto: Carlos Otávio Gussoni (CC BY), via iNaturalist: https://www.inaturalist.org/observations/38404231"
+        },
+        "bluesky": {
+          "principal": "🐾 Gambá-de-orelha-branca\n🔬 Didelphis albiventris\n🌳 Caatinga · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Gambá em casa? Não o encurrale: deixe-o sair sozinho, feche frestas do telhado e guarde bem o lixo e a ração.",
+          "resposta": "📚 Fonte: SEMIL – Governo de SP\nhttps://semil.sp.gov.br/2016/05/um-gamba-ja-visitou-sua-casa/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/42658\n📷 Carlos Otávio Gussoni (CC BY)"
+        },
+        "x": "🐾 Gambá-de-orelha-branca (Didelphis albiventris)\n\n💡 Gambá em casa? Não o encurrale: deixe-o sair sozinho, feche frestas do telhado e guarde bem o lixo e a ração.",
+        "threads": "🐾 Gambá-de-orelha-branca\n🔬 Didelphis albiventris\n🌳 Caatinga · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Se ele estiver no quintal, uma tábua apoiada perto da vegetação vira rampa de saída. Não tente capturá-lo nem soltá-lo numa mata. Se ele não sair, peça ajuda à Guarda Civil ou ao órgão ambiental da sua cidade.",
+        "mastodon": "🐾 Gambá-de-orelha-branca\n🔬 Didelphis albiventris\n🌳 Caatinga · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Se ele estiver no quintal, uma tábua apoiada perto da vegetação vira rampa de saída. Não tente capturá-lo nem soltá-lo numa mata. Se ele não sair, peça ajuda à Guarda Civil ou ao órgão ambiental da sua cidade.\n\n#BiodiversidadeBrasileira #Mamíferos #Caatinga",
+        "instagram": "🐾 Gambá-de-orelha-branca\n🔬 Didelphis albiventris\n🌳 Caatinga · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Se ele estiver no quintal, uma tábua apoiada perto da vegetação vira rampa de saída. Não tente capturá-lo nem soltá-lo numa mata. Se ele não sair, peça ajuda à Guarda Civil ou ao órgão ambiental da sua cidade.\n\n📚 Fontes:\nSEMIL – Governo de SP: https://semil.sp.gov.br/2016/05/um-gamba-ja-visitou-sua-casa/\n📷 Carlos Otávio Gussoni (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Caatinga"
+      }
+    }
+  ],
+  "atualizado_em": "2026-12-09",
+  "inaturalist_taxon_id": 42658,
+  "ids": {
+    "jbrj": "38599",
+    "inaturalist": 42658,
+    "wikidata": "Q194685"
+  }
+}

@@ -1,0 +1,775 @@
+{
+  "id": "sanhaco-do-coqueiro",
+  "nome": "sanhaço-do-coqueiro",
+  "artigo": "o",
+  "cientifico": "Thraupis palmarum",
+  "grupo": "ave",
+  "emoji": "🐦",
+  "tipo": "conhecida",
+  "outros_nomes": [
+    "sanhaço-verde",
+    "pipira-verde (Piauí e Maranhão)"
+  ],
+  "biomas": [
+    "Amazônia",
+    "Caatinga",
+    "Cerrado",
+    "Mata Atlântica",
+    "Pampa",
+    "Pantanal"
+  ],
+  "endemica_brasil": false,
+  "status_brasil": {
+    "sigla": "LC",
+    "fonte": {
+      "titulo": "ICMBio – SALVE",
+      "url": "https://doi.org/10.37002/salve.ficha.29913.2"
+    },
+    "nota": "Menos Preocupante (LC) na avaliação nacional do ICMBio de 02/2021, ficha publicada no SALVE (DOI 10.37002/salve.ficha.29913.2; conferida pela busca pública da API do SALVE em 10/12/2026, porque o PDF da ficha fica atrás do Cloudflare): ocorre em todas as UFs e nos biomas Amazônia, Caatinga, Cerrado, Mata Atlântica, Pampa e Pantanal. Não consta da Portaria MMA 1.704/2026 nem das planilhas NT e DD 2026 do ICMBio. Taxonomia: o SALVE (2021) usa Thraupis palmarum como nome atual e Tangara palmarum como nome anterior; o Catálogo Taxonômico da Fauna do Brasil também aceita Thraupis palmarum. O Livro Vermelho 2018 (via SiBBr) e a IUCN usam Tangara palmarum."
+  },
+  "fotos": [
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/530980633/large.jpg",
+      "autor": "Francisco V. Bezerra Neto",
+      "licenca": "cc-by-sa",
+      "link": "https://www.inaturalist.org/observations/294977039",
+      "largura": 2048,
+      "altura": 1365,
+      "descricao": "Um sanhaço-do-coqueiro pousado num cacho de palmeira, com um fruto arroxeado no bico. Ao lado pendem muitos frutinhos ovais roxos; a ave tem cabeça amarelo-esverdeada e corpo cinza-oliva."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/420591895/large.jpg",
+      "autor": "Arthur Bruck",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/236415398",
+      "largura": 2048,
+      "altura": 1365,
+      "descricao": "Um sanhaço-do-coqueiro de plumagem verde-amarelada, pousado num galho inclinado e olhando para a esquerda. O fundo é verde-escuro e desfocado."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/111291077/large.jpeg",
+      "autor": "Helio Lourencini",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/68690513",
+      "largura": 2048,
+      "altura": 1536,
+      "descricao": "Um sanhaço-do-coqueiro pousado num galho grosso, entre folhas verdes iluminadas pelo sol. A plumagem é verde-oliva, com a cabeça mais amarelada e as penas da asa mais escuras."
+    }
+  ],
+  "fatos": [
+    {
+      "categoria": "alimentacao",
+      "curto": "Caça cupins e formigas com asas em pleno voo: sai de um poleiro, apanha o inseto e volta.",
+      "longo": "Quando cupins e formigas aladas saem em revoada, o sanhaço-do-coqueiro decola de um poleiro exposto, pega os insetos no ar e retorna ao mesmo galho ou a um próximo. Comparado a especialistas como o suiriri, é menos habilidoso nessa caçada.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/sanhaco-do-coqueiro"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves, seção de alimentação: captura insetos em voo, especialmente cupins e formigas aladas, saindo de poleiro exposto e voltando a ele ou a um próximo; menos hábil que o suiriri"
+      },
+      "id": "sanhaco-do-coqueiro-01",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/530980633/large.jpg",
+          "alt": "Um sanhaço-do-coqueiro pousado num cacho de palmeira, com um fruto arroxeado no bico. Ao lado pendem muitos frutinhos ovais roxos; a ave tem cabeça amarelo-esverdeada e corpo cinza-oliva.\n\nFoto: Francisco V. Bezerra Neto (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/294977039"
+        },
+        "bluesky": {
+          "principal": "🐦 Sanhaço-do-coqueiro\n🔬 Thraupis palmarum\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Caça cupins e formigas com asas em pleno voo: sai de um poleiro, apanha o inseto e volta.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/sanhaco-do-coqueiro\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/10297\n📷 Francisco V. Bezerra Neto (CC BY-SA)"
+        },
+        "x": "🐦 Sanhaço-do-coqueiro (Thraupis palmarum)\n\n💡 Caça cupins e formigas com asas em pleno voo: sai de um poleiro, apanha o inseto e volta.",
+        "threads": "🐦 Sanhaço-do-coqueiro\n🔬 Thraupis palmarum\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Quando cupins e formigas aladas saem em revoada, o sanhaço-do-coqueiro decola de um poleiro exposto, pega os insetos no ar e retorna ao mesmo galho ou a um próximo. Comparado a especialistas como o suiriri, é menos habilidoso nessa caçada.",
+        "mastodon": "🐦 Sanhaço-do-coqueiro\n🔬 Thraupis palmarum\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Quando cupins e formigas aladas saem em revoada, o sanhaço-do-coqueiro decola de um poleiro exposto, pega os insetos no ar e retorna ao mesmo galho ou a um próximo. Comparado a especialistas como o suiriri, é menos habilidoso nessa caçada.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Sanhaço-do-coqueiro\n🔬 Thraupis palmarum\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Quando cupins e formigas aladas saem em revoada, o sanhaço-do-coqueiro decola de um poleiro exposto, pega os insetos no ar e retorna ao mesmo galho ou a um próximo. Comparado a especialistas como o suiriri, é menos habilidoso nessa caçada.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/sanhaco-do-coqueiro\n📷 Francisco V. Bezerra Neto (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "categoria": "comportamento",
+      "curto": "Para catar insetos, pode ficar de cabeça para baixo e se agarrar ao lado de baixo de folhas grandes.",
+      "longo": "O sanhaço procura insetos entre as folhas e às vezes fica pendurado de ponta-cabeça. Também costuma se segurar na face de baixo de folhas largas, onde muitos insetos se escondem.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/sanhaco-do-coqueiro"
+        },
+        {
+          "titulo": "Birds of the World",
+          "url": "https://birdsoftheworld.org/bow/species/paltan1/cur/introduction"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves: cata insetos entre as folhas, às vezes de cabeça para baixo; BOW (introdução aberta): frequentemente se agarra ao lado de baixo de folhas grandes"
+      },
+      "id": "sanhaco-do-coqueiro-02",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/420591895/large.jpg",
+          "alt": "Um sanhaço-do-coqueiro de plumagem verde-amarelada, pousado num galho inclinado e olhando para a esquerda. O fundo é verde-escuro e desfocado.\n\nFoto: Arthur Bruck (CC BY), via iNaturalist: https://www.inaturalist.org/observations/236415398"
+        },
+        "bluesky": {
+          "principal": "🐦 Sanhaço-do-coqueiro\n🔬 Thraupis palmarum\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Para catar insetos, pode ficar de cabeça para baixo e se agarrar ao lado de baixo de folhas grandes.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/sanhaco-do-coqueiro\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/10297\n📷 Arthur Bruck (CC BY)"
+        },
+        "x": "🐦 Sanhaço-do-coqueiro (Thraupis palmarum)\n\n💡 Para catar insetos, pode ficar de cabeça para baixo e se agarrar ao lado de baixo de folhas grandes.",
+        "threads": "🐦 Sanhaço-do-coqueiro\n🔬 Thraupis palmarum\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O sanhaço procura insetos entre as folhas e às vezes fica pendurado de ponta-cabeça. Também costuma se segurar na face de baixo de folhas largas, onde muitos insetos se escondem.",
+        "mastodon": "🐦 Sanhaço-do-coqueiro\n🔬 Thraupis palmarum\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O sanhaço procura insetos entre as folhas e às vezes fica pendurado de ponta-cabeça. Também costuma se segurar na face de baixo de folhas largas, onde muitos insetos se escondem.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Sanhaço-do-coqueiro\n🔬 Thraupis palmarum\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O sanhaço procura insetos entre as folhas e às vezes fica pendurado de ponta-cabeça. Também costuma se segurar na face de baixo de folhas largas, onde muitos insetos se escondem.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/sanhaco-do-coqueiro\nBirds of the World: https://birdsoftheworld.org/bow/species/paltan1/cur/introduction\n📷 Arthur Bruck (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "categoria": "reproducao",
+      "curto": "Esconde o ninho nas bainhas das folhas das palmeiras, num canto protegido da copa.",
+      "longo": "O ninho tem forma de taça e fica escondido na folhagem densa ou na base das folhas das palmeiras. Macho e fêmea constroem juntos, com folhas largas e secas, revestidas por fora com fibras vegetais.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/sanhaco-do-coqueiro"
+        },
+        {
+          "titulo": "Prefeitura de São Paulo",
+          "url": "https://prefeitura.sp.gov.br/web/meio_ambiente/w/servicos/fauna/especies_da_cidade/11273"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves: ninho em taça, escondido na folhagem densa ou nas bainhas foliares de palmeiras, construído pelo casal com folhas largas e secas revestidas de fibras; ficha da SVMA/Prefeitura de SP confirma ninho nas bainhas de palmeiras, feito pelos dois sexos"
+      },
+      "id": "sanhaco-do-coqueiro-03",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/111291077/large.jpeg",
+          "alt": "Um sanhaço-do-coqueiro pousado num galho grosso, entre folhas verdes iluminadas pelo sol. A plumagem é verde-oliva, com a cabeça mais amarelada e as penas da asa mais escuras.\n\nFoto: Helio Lourencini (CC BY), via iNaturalist: https://www.inaturalist.org/observations/68690513"
+        },
+        "bluesky": {
+          "principal": "🐦 Sanhaço-do-coqueiro\n🔬 Thraupis palmarum\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Esconde o ninho nas bainhas das folhas das palmeiras, num canto protegido da copa.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/sanhaco-do-coqueiro\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/10297\n📷 Helio Lourencini (CC BY)"
+        },
+        "x": "🐦 Sanhaço-do-coqueiro (Thraupis palmarum)\n\n💡 Esconde o ninho nas bainhas das folhas das palmeiras, num canto protegido da copa.",
+        "threads": "🐦 Sanhaço-do-coqueiro\n🔬 Thraupis palmarum\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O ninho tem forma de taça e fica escondido na folhagem densa ou na base das folhas das palmeiras. Macho e fêmea constroem juntos, com folhas largas e secas, revestidas por fora com fibras vegetais.",
+        "mastodon": "🐦 Sanhaço-do-coqueiro\n🔬 Thraupis palmarum\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O ninho tem forma de taça e fica escondido na folhagem densa ou na base das folhas das palmeiras. Macho e fêmea constroem juntos, com folhas largas e secas, revestidas por fora com fibras vegetais.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Sanhaço-do-coqueiro\n🔬 Thraupis palmarum\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O ninho tem forma de taça e fica escondido na folhagem densa ou na base das folhas das palmeiras. Macho e fêmea constroem juntos, com folhas largas e secas, revestidas por fora com fibras vegetais.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/sanhaco-do-coqueiro\nPrefeitura de São Paulo: https://prefeitura.sp.gov.br/web/meio_ambiente/w/servicos/fauna/especies_da_cidade/11273\n📷 Helio Lourencini (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "categoria": "curiosidade",
+      "curto": "O nome científico quer dizer algo como pássaro que frequenta palmeiras, mas ele não vive só nelas.",
+      "longo": "Palmarum vem de palmeira, e o nome popular também lembra os coqueiros. A ave de fato gosta de palmeiras, mas usa bordas de mata, copas de árvores, pomares e jardins, e não depende delas.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/sanhaco-do-coqueiro"
+        },
+        {
+          "titulo": "Birds of the World",
+          "url": "https://birdsoftheworld.org/bow/species/paltan1/cur/introduction"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves: o nome científico significa 'pássaro que frequenta palmeiras'; BOW: apesar do nome, não é restrito a palmeiras"
+      },
+      "id": "sanhaco-do-coqueiro-04",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/530980633/large.jpg",
+          "alt": "Um sanhaço-do-coqueiro pousado num cacho de palmeira, com um fruto arroxeado no bico. Ao lado pendem muitos frutinhos ovais roxos; a ave tem cabeça amarelo-esverdeada e corpo cinza-oliva.\n\nFoto: Francisco V. Bezerra Neto (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/294977039"
+        },
+        "bluesky": {
+          "principal": "🐦 Sanhaço-do-coqueiro\n🔬 Thraupis palmarum\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O nome científico quer dizer algo como pássaro que frequenta palmeiras, mas ele não vive só nelas.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/sanhaco-do-coqueiro\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/10297\n📷 Francisco V. Bezerra Neto (CC BY-SA)"
+        },
+        "x": "🐦 Sanhaço-do-coqueiro (Thraupis palmarum)\n\n💡 O nome científico quer dizer algo como pássaro que frequenta palmeiras, mas ele não vive só nelas.",
+        "threads": "🐦 Sanhaço-do-coqueiro\n🔬 Thraupis palmarum\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Palmarum vem de palmeira, e o nome popular também lembra os coqueiros. A ave de fato gosta de palmeiras, mas usa bordas de mata, copas de árvores, pomares e jardins, e não depende delas.",
+        "mastodon": "🐦 Sanhaço-do-coqueiro\n🔬 Thraupis palmarum\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Palmarum vem de palmeira, e o nome popular também lembra os coqueiros. A ave de fato gosta de palmeiras, mas usa bordas de mata, copas de árvores, pomares e jardins, e não depende delas.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Sanhaço-do-coqueiro\n🔬 Thraupis palmarum\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Palmarum vem de palmeira, e o nome popular também lembra os coqueiros. A ave de fato gosta de palmeiras, mas usa bordas de mata, copas de árvores, pomares e jardins, e não depende delas.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/sanhaco-do-coqueiro\nBirds of the World: https://birdsoftheworld.org/bow/species/paltan1/cur/introduction\n📷 Francisco V. Bezerra Neto (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "categoria": "alimentacao",
+      "curto": "O cardápio é dividido quase meio a meio entre frutas e pequenos animais, como insetos e aranhas.",
+      "longo": "Frutas e artrópodes entram em proporções parecidas na dieta. Em árvores carregadas de frutos, o sanhaço-do-coqueiro muitas vezes se junta a bandos mistos de outras aves.",
+      "fontes": [
+        {
+          "titulo": "Birds of the World",
+          "url": "https://birdsoftheworld.org/bow/species/paltan1/cur/introduction"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "BOW (Hilty 2020), introdução aberta: dieta dividida de forma quase igual entre frutos e artrópodes; costuma se juntar a bandos mistos em árvores com frutos"
+      },
+      "id": "sanhaco-do-coqueiro-05",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/420591895/large.jpg",
+          "alt": "Um sanhaço-do-coqueiro de plumagem verde-amarelada, pousado num galho inclinado e olhando para a esquerda. O fundo é verde-escuro e desfocado.\n\nFoto: Arthur Bruck (CC BY), via iNaturalist: https://www.inaturalist.org/observations/236415398"
+        },
+        "bluesky": {
+          "principal": "🐦 Sanhaço-do-coqueiro\n🔬 Thraupis palmarum\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O cardápio é dividido quase meio a meio entre frutas e pequenos animais, como insetos e aranhas.",
+          "resposta": "📚 Fonte: Birds of the World\nhttps://birdsoftheworld.org/bow/species/paltan1/cur/introduction\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/10297\n📷 Arthur Bruck (CC BY)"
+        },
+        "x": "🐦 Sanhaço-do-coqueiro (Thraupis palmarum)\n\n💡 O cardápio é dividido quase meio a meio entre frutas e pequenos animais, como insetos e aranhas.",
+        "threads": "🐦 Sanhaço-do-coqueiro\n🔬 Thraupis palmarum\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Frutas e artrópodes entram em proporções parecidas na dieta. Em árvores carregadas de frutos, o sanhaço-do-coqueiro muitas vezes se junta a bandos mistos de outras aves.",
+        "mastodon": "🐦 Sanhaço-do-coqueiro\n🔬 Thraupis palmarum\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Frutas e artrópodes entram em proporções parecidas na dieta. Em árvores carregadas de frutos, o sanhaço-do-coqueiro muitas vezes se junta a bandos mistos de outras aves.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Sanhaço-do-coqueiro\n🔬 Thraupis palmarum\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Frutas e artrópodes entram em proporções parecidas na dieta. Em árvores carregadas de frutos, o sanhaço-do-coqueiro muitas vezes se junta a bandos mistos de outras aves.\n\n📚 Fontes:\nBirds of the World: https://birdsoftheworld.org/bow/species/paltan1/cur/introduction\n📷 Arthur Bruck (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "categoria": "aparencia",
+      "curto": "Em voo, mostra uma faixa amarelada nas penas longas da asa, a marca que ajuda a reconhecê-lo.",
+      "longo": "Pousado, o sanhaço-do-coqueiro parece verde-oliváceo ou acinzentado, e essa cor já basta para identificá-lo com boa luz. Quando voa, aparece uma faixa clara, na verdade amarelada, nas rêmiges.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/sanhaco-do-coqueiro"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves: cor esverdeada dominante identifica a espécie quando a luz permite; em voo, faixa clara (amarelada) nas penas longas da asa"
+      },
+      "id": "sanhaco-do-coqueiro-06",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/111291077/large.jpeg",
+          "alt": "Um sanhaço-do-coqueiro pousado num galho grosso, entre folhas verdes iluminadas pelo sol. A plumagem é verde-oliva, com a cabeça mais amarelada e as penas da asa mais escuras.\n\nFoto: Helio Lourencini (CC BY), via iNaturalist: https://www.inaturalist.org/observations/68690513"
+        },
+        "bluesky": {
+          "principal": "🐦 Sanhaço-do-coqueiro\n🔬 Thraupis palmarum\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Em voo, mostra uma faixa amarelada nas penas longas da asa, a marca que ajuda a reconhecê-lo.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/sanhaco-do-coqueiro\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/10297\n📷 Helio Lourencini (CC BY)"
+        },
+        "x": "🐦 Sanhaço-do-coqueiro (Thraupis palmarum)\n\n💡 Em voo, mostra uma faixa amarelada nas penas longas da asa, a marca que ajuda a reconhecê-lo.",
+        "threads": "🐦 Sanhaço-do-coqueiro\n🔬 Thraupis palmarum\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Pousado, o sanhaço-do-coqueiro parece verde-oliváceo ou acinzentado, e essa cor já basta para identificá-lo com boa luz. Quando voa, aparece uma faixa clara, na verdade amarelada, nas rêmiges.",
+        "mastodon": "🐦 Sanhaço-do-coqueiro\n🔬 Thraupis palmarum\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Pousado, o sanhaço-do-coqueiro parece verde-oliváceo ou acinzentado, e essa cor já basta para identificá-lo com boa luz. Quando voa, aparece uma faixa clara, na verdade amarelada, nas rêmiges.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Sanhaço-do-coqueiro\n🔬 Thraupis palmarum\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Pousado, o sanhaço-do-coqueiro parece verde-oliváceo ou acinzentado, e essa cor já basta para identificá-lo com boa luz. Quando voa, aparece uma faixa clara, na verdade amarelada, nas rêmiges.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/sanhaco-do-coqueiro\n📷 Helio Lourencini (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "categoria": "habitat",
+      "curto": "Está em todos os estados e em seis biomas brasileiros, do Pampa à Amazônia.",
+      "longo": "Na avaliação nacional do ICMBio, a espécie aparece em todas as unidades da federação e nos biomas Amazônia, Caatinga, Cerrado, Mata Atlântica, Pampa e Pantanal. Fora do Brasil, vai da Nicarágua ao Paraguai.",
+      "fontes": [
+        {
+          "titulo": "ICMBio – SALVE",
+          "url": "https://doi.org/10.37002/salve.ficha.29913.2"
+        },
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/sanhaco-do-coqueiro"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "registro da ficha no SALVE (busca pública da API, 10/12/2026): 27 UFs, biomas Amazônia, Caatinga, Cerrado, Mata Atlântica, Pampa e Pantanal; WikiAves: América Central a partir da Nicarágua até o Paraguai"
+      },
+      "id": "sanhaco-do-coqueiro-07",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/530980633/large.jpg",
+          "alt": "Um sanhaço-do-coqueiro pousado num cacho de palmeira, com um fruto arroxeado no bico. Ao lado pendem muitos frutinhos ovais roxos; a ave tem cabeça amarelo-esverdeada e corpo cinza-oliva.\n\nFoto: Francisco V. Bezerra Neto (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/294977039"
+        },
+        "bluesky": {
+          "principal": "🐦 Sanhaço-do-coqueiro\n🔬 Thraupis palmarum\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Está em todos os estados e em seis biomas brasileiros, do Pampa à Amazônia.",
+          "resposta": "📚 Fonte: ICMBio – SALVE\nhttps://doi.org/10.37002/salve.ficha.29913.2\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/10297\n📷 Francisco V. Bezerra Neto (CC BY-SA)"
+        },
+        "x": "🐦 Sanhaço-do-coqueiro (Thraupis palmarum)\n\n💡 Está em todos os estados e em seis biomas brasileiros, do Pampa à Amazônia.",
+        "threads": "🐦 Sanhaço-do-coqueiro\n🔬 Thraupis palmarum\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Na avaliação nacional do ICMBio, a espécie aparece em todas as unidades da federação e nos biomas Amazônia, Caatinga, Cerrado, Mata Atlântica, Pampa e Pantanal. Fora do Brasil, vai da Nicarágua ao Paraguai.",
+        "mastodon": "🐦 Sanhaço-do-coqueiro\n🔬 Thraupis palmarum\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Na avaliação nacional do ICMBio, a espécie aparece em todas as unidades da federação e nos biomas Amazônia, Caatinga, Cerrado, Mata Atlântica, Pampa e Pantanal. Fora do Brasil, vai da Nicarágua ao Paraguai.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Sanhaço-do-coqueiro\n🔬 Thraupis palmarum\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Na avaliação nacional do ICMBio, a espécie aparece em todas as unidades da federação e nos biomas Amazônia, Caatinga, Cerrado, Mata Atlântica, Pampa e Pantanal. Fora do Brasil, vai da Nicarágua ao Paraguai.\n\n📚 Fontes:\nICMBio – SALVE: https://doi.org/10.37002/salve.ficha.29913.2\nWikiAves: https://www.wikiaves.com.br/wiki/sanhaco-do-coqueiro\n📷 Francisco V. Bezerra Neto (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "categoria": "reproducao",
+      "curto": "A fêmea choca dois ovos por cerca de 14 dias, e os filhotes saem do ninho com umas três semanas.",
+      "longo": "A postura costuma ter 2 ovos, cremes ou brancos com manchas escuras. Só a fêmea incuba, por uns 14 dias. Os filhotes ficam de 17 a 21 dias no ninho e são alimentados pelo casal.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/sanhaco-do-coqueiro"
+        },
+        {
+          "titulo": "Prefeitura de São Paulo",
+          "url": "https://prefeitura.sp.gov.br/web/meio_ambiente/w/servicos/fauna/especies_da_cidade/11273"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves: 2 ovos cremes ou brancos com manchas cinzas, pardas ou negras; incubação pela fêmea por 14 dias; filhotes no ninho de 17 a 21 dias, alimentados pelo casal. SVMA/SP: ~2 ovos, 14 dias, saída do ninho ~18 dias"
+      },
+      "id": "sanhaco-do-coqueiro-08",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/420591895/large.jpg",
+          "alt": "Um sanhaço-do-coqueiro de plumagem verde-amarelada, pousado num galho inclinado e olhando para a esquerda. O fundo é verde-escuro e desfocado.\n\nFoto: Arthur Bruck (CC BY), via iNaturalist: https://www.inaturalist.org/observations/236415398"
+        },
+        "bluesky": {
+          "principal": "🐦 Sanhaço-do-coqueiro\n🔬 Thraupis palmarum\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A fêmea choca dois ovos por cerca de 14 dias, e os filhotes saem do ninho com umas três semanas.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/sanhaco-do-coqueiro\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/10297\n📷 Arthur Bruck (CC BY)"
+        },
+        "x": "🐦 Sanhaço-do-coqueiro (Thraupis palmarum)\n\n💡 A fêmea choca dois ovos por cerca de 14 dias, e os filhotes saem do ninho com umas três semanas.",
+        "threads": "🐦 Sanhaço-do-coqueiro\n🔬 Thraupis palmarum\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A postura costuma ter 2 ovos, cremes ou brancos com manchas escuras. Só a fêmea incuba, por uns 14 dias. Os filhotes ficam de 17 a 21 dias no ninho e são alimentados pelo casal.",
+        "mastodon": "🐦 Sanhaço-do-coqueiro\n🔬 Thraupis palmarum\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A postura costuma ter 2 ovos, cremes ou brancos com manchas escuras. Só a fêmea incuba, por uns 14 dias. Os filhotes ficam de 17 a 21 dias no ninho e são alimentados pelo casal.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Sanhaço-do-coqueiro\n🔬 Thraupis palmarum\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A postura costuma ter 2 ovos, cremes ou brancos com manchas escuras. Só a fêmea incuba, por uns 14 dias. Os filhotes ficam de 17 a 21 dias no ninho e são alimentados pelo casal.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/sanhaco-do-coqueiro\nPrefeitura de São Paulo: https://prefeitura.sp.gov.br/web/meio_ambiente/w/servicos/fauna/especies_da_cidade/11273\n📷 Arthur Bruck (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "categoria": "comportamento",
+      "curto": "Apesar do jeito pacato, é briguento: enfrenta outros sanhaços e aves de outras espécies.",
+      "longo": "É muito ativo e vive em casais ou pequenos grupos, provavelmente familiares. Costuma ser agressivo tanto com outros sanhaços-do-coqueiro quanto com aves de outras espécies.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/sanhaco-do-coqueiro"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves: muito ativo, vive em casais e pequenos grupos provavelmente familiares, agressivo com indivíduos da mesma espécie e de outras"
+      },
+      "id": "sanhaco-do-coqueiro-09",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/111291077/large.jpeg",
+          "alt": "Um sanhaço-do-coqueiro pousado num galho grosso, entre folhas verdes iluminadas pelo sol. A plumagem é verde-oliva, com a cabeça mais amarelada e as penas da asa mais escuras.\n\nFoto: Helio Lourencini (CC BY), via iNaturalist: https://www.inaturalist.org/observations/68690513"
+        },
+        "bluesky": {
+          "principal": "🐦 Sanhaço-do-coqueiro\n🔬 Thraupis palmarum\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Apesar do jeito pacato, é briguento: enfrenta outros sanhaços e aves de outras espécies.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/sanhaco-do-coqueiro\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/10297\n📷 Helio Lourencini (CC BY)"
+        },
+        "x": "🐦 Sanhaço-do-coqueiro (Thraupis palmarum)\n\n💡 Apesar do jeito pacato, é briguento: enfrenta outros sanhaços e aves de outras espécies.",
+        "threads": "🐦 Sanhaço-do-coqueiro\n🔬 Thraupis palmarum\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 É muito ativo e vive em casais ou pequenos grupos, provavelmente familiares. Costuma ser agressivo tanto com outros sanhaços-do-coqueiro quanto com aves de outras espécies.",
+        "mastodon": "🐦 Sanhaço-do-coqueiro\n🔬 Thraupis palmarum\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 É muito ativo e vive em casais ou pequenos grupos, provavelmente familiares. Costuma ser agressivo tanto com outros sanhaços-do-coqueiro quanto com aves de outras espécies.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Sanhaço-do-coqueiro\n🔬 Thraupis palmarum\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 É muito ativo e vive em casais ou pequenos grupos, provavelmente familiares. Costuma ser agressivo tanto com outros sanhaços-do-coqueiro quanto com aves de outras espécies.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/sanhaco-do-coqueiro\n📷 Helio Lourencini (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "categoria": "alimentacao",
+      "curto": "Gosta de néctar e dos frutos da embaúba, e aparece em comedouros com frutas nos quintais.",
+      "longo": "Além de insetos, o sanhaço-do-coqueiro toma néctar e come frutos, com destaque para os da embaúba. Em jardins, visita comedouros abastecidos com frutas.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/sanhaco-do-coqueiro"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves: néctar e frutos, especialmente de embaúba; frequenta comedouros com frutas"
+      },
+      "id": "sanhaco-do-coqueiro-10",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/530980633/large.jpg",
+          "alt": "Um sanhaço-do-coqueiro pousado num cacho de palmeira, com um fruto arroxeado no bico. Ao lado pendem muitos frutinhos ovais roxos; a ave tem cabeça amarelo-esverdeada e corpo cinza-oliva.\n\nFoto: Francisco V. Bezerra Neto (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/294977039"
+        },
+        "bluesky": {
+          "principal": "🐦 Sanhaço-do-coqueiro\n🔬 Thraupis palmarum\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Gosta de néctar e dos frutos da embaúba, e aparece em comedouros com frutas nos quintais.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/sanhaco-do-coqueiro\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/10297\n📷 Francisco V. Bezerra Neto (CC BY-SA)"
+        },
+        "x": "🐦 Sanhaço-do-coqueiro (Thraupis palmarum)\n\n💡 Gosta de néctar e dos frutos da embaúba, e aparece em comedouros com frutas nos quintais.",
+        "threads": "🐦 Sanhaço-do-coqueiro\n🔬 Thraupis palmarum\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Além de insetos, o sanhaço-do-coqueiro toma néctar e come frutos, com destaque para os da embaúba. Em jardins, visita comedouros abastecidos com frutas.",
+        "mastodon": "🐦 Sanhaço-do-coqueiro\n🔬 Thraupis palmarum\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Além de insetos, o sanhaço-do-coqueiro toma néctar e come frutos, com destaque para os da embaúba. Em jardins, visita comedouros abastecidos com frutas.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Sanhaço-do-coqueiro\n🔬 Thraupis palmarum\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Além de insetos, o sanhaço-do-coqueiro toma néctar e come frutos, com destaque para os da embaúba. Em jardins, visita comedouros abastecidos com frutas.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/sanhaco-do-coqueiro\n📷 Francisco V. Bezerra Neto (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "categoria": "habitat",
+      "curto": "Se adapta bem às cidades arborizadas e vive em parques, pomares e jardins de grandes capitais.",
+      "longo": "Prefere matas, mas visita capões e cerrados mais fechados e se acostumou a pomares e áreas urbanas com árvores. Em São Paulo, aparece em parques como Ibirapuera, Villa-Lobos e Guarapiranga, sobretudo onde há palmeiras-imperiais.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/sanhaco-do-coqueiro"
+        },
+        {
+          "titulo": "Prefeitura de São Paulo",
+          "url": "https://prefeitura.sp.gov.br/web/meio_ambiente/w/servicos/fauna/especies_da_cidade/11273"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves: prefere ambientes florestados, visita capões e cerrado adensado, adapta-se a pomares e áreas urbanas arborizadas; SVMA/SP: ocupa principalmente palmeiras-reais, vive livre nos parques Santo Dias, Guarapiranga, Ibirapuera, Villa-Lobos, Siqueira Campos e Raul Seixas"
+      },
+      "id": "sanhaco-do-coqueiro-11",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/420591895/large.jpg",
+          "alt": "Um sanhaço-do-coqueiro de plumagem verde-amarelada, pousado num galho inclinado e olhando para a esquerda. O fundo é verde-escuro e desfocado.\n\nFoto: Arthur Bruck (CC BY), via iNaturalist: https://www.inaturalist.org/observations/236415398"
+        },
+        "bluesky": {
+          "principal": "🐦 Sanhaço-do-coqueiro\n🔬 Thraupis palmarum\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Se adapta bem às cidades arborizadas e vive em parques, pomares e jardins de grandes capitais.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/sanhaco-do-coqueiro\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/10297\n📷 Arthur Bruck (CC BY)"
+        },
+        "x": "🐦 Sanhaço-do-coqueiro (Thraupis palmarum)\n\n💡 Se adapta bem às cidades arborizadas e vive em parques, pomares e jardins de grandes capitais.",
+        "threads": "🐦 Sanhaço-do-coqueiro\n🔬 Thraupis palmarum\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Prefere matas, mas visita capões e cerrados mais fechados e se acostumou a pomares e áreas urbanas com árvores. Em São Paulo, aparece em parques como Ibirapuera, Villa-Lobos e Guarapiranga, sobretudo onde há palmeiras-imperiais.",
+        "mastodon": "🐦 Sanhaço-do-coqueiro\n🔬 Thraupis palmarum\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Prefere matas, mas visita capões e cerrados mais fechados e se acostumou a pomares e áreas urbanas com árvores. Em São Paulo, aparece em parques como Ibirapuera, Villa-Lobos e Guarapiranga, sobretudo onde há palmeiras-imperiais.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Sanhaço-do-coqueiro\n🔬 Thraupis palmarum\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Prefere matas, mas visita capões e cerrados mais fechados e se acostumou a pomares e áreas urbanas com árvores. Em São Paulo, aparece em parques como Ibirapuera, Villa-Lobos e Guarapiranga, sobretudo onde há palmeiras-imperiais.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/sanhaco-do-coqueiro\nPrefeitura de São Paulo: https://prefeitura.sp.gov.br/web/meio_ambiente/w/servicos/fauna/especies_da_cidade/11273\n📷 Arthur Bruck (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "categoria": "curiosidade",
+      "curto": "No Rio de Janeiro, já foi visto fazendo ninho dentro das caixas de proteção de ar-condicionado de prédios.",
+      "longo": "Um registro enviado ao WikiAves mostra que a espécie aproveitou as caixas que protegem os aparelhos de ar-condicionado como lugar abrigado para o ninho, mais um sinal de como ela se ajusta à cidade.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/sanhaco-do-coqueiro"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves: no Rio de Janeiro foi observada a construção de ninhos em caixas protetoras de ar-condicionado de prédios (observação de um usuário do site; fonte fraca, avaliar na revisão)"
+      },
+      "id": "sanhaco-do-coqueiro-12",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/111291077/large.jpeg",
+          "alt": "Um sanhaço-do-coqueiro pousado num galho grosso, entre folhas verdes iluminadas pelo sol. A plumagem é verde-oliva, com a cabeça mais amarelada e as penas da asa mais escuras.\n\nFoto: Helio Lourencini (CC BY), via iNaturalist: https://www.inaturalist.org/observations/68690513"
+        },
+        "bluesky": {
+          "principal": "🐦 Sanhaço-do-coqueiro\n🔬 Thraupis palmarum\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 No Rio de Janeiro, já foi visto fazendo ninho dentro das caixas de proteção de ar-condicionado de prédios.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/sanhaco-do-coqueiro\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/10297\n📷 Helio Lourencini (CC BY)"
+        },
+        "x": "🐦 Sanhaço-do-coqueiro (Thraupis palmarum)\n\n💡 No Rio de Janeiro, já foi visto fazendo ninho dentro das caixas de proteção de ar-condicionado de prédios.",
+        "threads": "🐦 Sanhaço-do-coqueiro\n🔬 Thraupis palmarum\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Um registro enviado ao WikiAves mostra que a espécie aproveitou as caixas que protegem os aparelhos de ar-condicionado como lugar abrigado para o ninho, mais um sinal de como ela se ajusta à cidade.",
+        "mastodon": "🐦 Sanhaço-do-coqueiro\n🔬 Thraupis palmarum\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Um registro enviado ao WikiAves mostra que a espécie aproveitou as caixas que protegem os aparelhos de ar-condicionado como lugar abrigado para o ninho, mais um sinal de como ela se ajusta à cidade.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Sanhaço-do-coqueiro\n🔬 Thraupis palmarum\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Um registro enviado ao WikiAves mostra que a espécie aproveitou as caixas que protegem os aparelhos de ar-condicionado como lugar abrigado para o ninho, mais um sinal de como ela se ajusta à cidade.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/sanhaco-do-coqueiro\n📷 Helio Lourencini (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "categoria": "alimentacao",
+      "curto": "Em vez de engolir a fruta inteira, costuma arrancar pedaços e mastigá-los antes de engolir.",
+      "longo": "Num estudo em Pirassununga (SP) sobre aves que comiam figos de uma figueira exótica, o sanhaço-do-coqueiro só foi visto mascando e engolindo pedaços tirados dos frutos, enquanto outras aves engoliam os figos inteiros.",
+      "fontes": [
+        {
+          "titulo": "Iheringia (Marcondes-Machado et al., 1994)",
+          "url": "https://archive.org/download/biostor-80207/biostor-80207.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "PDF do artigo (Iheringia Sér. Zool. 77: 57-62, 1994), lido: Ficus microcarpa em Pirassununga, 23 espécies de aves; 'Thraupis palmarum só foi observada mascando e engolindo pedaços arrancados dos frutos'. O 'costuma' generaliza um único estudo: avaliar"
+      },
+      "id": "sanhaco-do-coqueiro-13",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/530980633/large.jpg",
+          "alt": "Um sanhaço-do-coqueiro pousado num cacho de palmeira, com um fruto arroxeado no bico. Ao lado pendem muitos frutinhos ovais roxos; a ave tem cabeça amarelo-esverdeada e corpo cinza-oliva.\n\nFoto: Francisco V. Bezerra Neto (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/294977039"
+        },
+        "bluesky": {
+          "principal": "🐦 Sanhaço-do-coqueiro\n🔬 Thraupis palmarum\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Em vez de engolir a fruta inteira, costuma arrancar pedaços e mastigá-los antes de engolir.",
+          "resposta": "📚 Fonte: Iheringia (Marcondes-Machado et al., 1994)\nhttps://archive.org/download/biostor-80207/biostor-80207.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/10297\n📷 Francisco V. Bezerra Neto (CC BY-SA)"
+        },
+        "x": "🐦 Sanhaço-do-coqueiro (Thraupis palmarum)\n\n💡 Em vez de engolir a fruta inteira, costuma arrancar pedaços e mastigá-los antes de engolir.",
+        "threads": "🐦 Sanhaço-do-coqueiro\n🔬 Thraupis palmarum\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Num estudo em Pirassununga (SP) sobre aves que comiam figos de uma figueira exótica, o sanhaço-do-coqueiro só foi visto mascando e engolindo pedaços tirados dos frutos, enquanto outras aves engoliam os figos inteiros.",
+        "mastodon": "🐦 Sanhaço-do-coqueiro\n🔬 Thraupis palmarum\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Num estudo em Pirassununga (SP) sobre aves que comiam figos de uma figueira exótica, o sanhaço-do-coqueiro só foi visto mascando e engolindo pedaços tirados dos frutos, enquanto outras aves engoliam os figos inteiros.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Sanhaço-do-coqueiro\n🔬 Thraupis palmarum\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Num estudo em Pirassununga (SP) sobre aves que comiam figos de uma figueira exótica, o sanhaço-do-coqueiro só foi visto mascando e engolindo pedaços tirados dos frutos, enquanto outras aves engoliam os figos inteiros.\n\n📚 Fontes:\nIheringia (Marcondes-Machado et al., 1994): https://archive.org/download/biostor-80207/biostor-80207.pdf\n📷 Francisco V. Bezerra Neto (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "categoria": "aparencia",
+      "curto": "Mede de 17 a 18 cm e pesa de 27 a 48 g: um sanhaço pode ter quase o dobro do peso de outro.",
+      "longo": "É um pássaro de porte médio, de 17 a 18 cm de comprimento, com peso entre 27 e 48 g. É um pássaro de porte médio. O peso varia bastante entre indivíduos, de 27 a 48 g, enquanto o comprimento fica entre 17 e 18 cm.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/sanhaco-do-coqueiro"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves: 17 a 18 cm, 27 a 48 g, cor esverdeada dominante"
+      },
+      "id": "sanhaco-do-coqueiro-14",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/420591895/large.jpg",
+          "alt": "Um sanhaço-do-coqueiro de plumagem verde-amarelada, pousado num galho inclinado e olhando para a esquerda. O fundo é verde-escuro e desfocado.\n\nFoto: Arthur Bruck (CC BY), via iNaturalist: https://www.inaturalist.org/observations/236415398"
+        },
+        "bluesky": {
+          "principal": "🐦 Sanhaço-do-coqueiro\n🔬 Thraupis palmarum\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Mede de 17 a 18 cm e pesa de 27 a 48 g: um sanhaço pode ter quase o dobro do peso de outro.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/sanhaco-do-coqueiro\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/10297\n📷 Arthur Bruck (CC BY)"
+        },
+        "x": "🐦 Sanhaço-do-coqueiro (Thraupis palmarum)\n\n💡 Mede de 17 a 18 cm e pesa de 27 a 48 g: um sanhaço pode ter quase o dobro do peso de outro.",
+        "threads": "🐦 Sanhaço-do-coqueiro\n🔬 Thraupis palmarum\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 É um pássaro de porte médio, de 17 a 18 cm de comprimento, com peso entre 27 e 48 g. É um pássaro de porte médio. O peso varia bastante entre indivíduos, de 27 a 48 g, enquanto o comprimento fica entre 17 e 18 cm.",
+        "mastodon": "🐦 Sanhaço-do-coqueiro\n🔬 Thraupis palmarum\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 É um pássaro de porte médio, de 17 a 18 cm de comprimento, com peso entre 27 e 48 g. É um pássaro de porte médio. O peso varia bastante entre indivíduos, de 27 a 48 g, enquanto o comprimento fica entre 17 e 18 cm.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Sanhaço-do-coqueiro\n🔬 Thraupis palmarum\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 É um pássaro de porte médio, de 17 a 18 cm de comprimento, com peso entre 27 e 48 g. É um pássaro de porte médio. O peso varia bastante entre indivíduos, de 27 a 48 g, enquanto o comprimento fica entre 17 e 18 cm.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/sanhaco-do-coqueiro\n📷 Arthur Bruck (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "categoria": "aparencia",
+      "curto": "Há sanhaços-do-coqueiro com flavismo, uma cor desbotada causada pela perda parcial de melanina.",
+      "longo": "Nesses indivíduos, às vezes chamados de canela, a falta parcial do pigmento escuro deixa a plumagem diluída, e os pigmentos amarelados (carotenoides) ficam mais aparentes.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/sanhaco-do-coqueiro"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves: indivíduos com flavismo ('canela') têm coloração diluída pela perda parcial de melanina, com presença de carotenoides"
+      },
+      "id": "sanhaco-do-coqueiro-15",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/111291077/large.jpeg",
+          "alt": "Um sanhaço-do-coqueiro pousado num galho grosso, entre folhas verdes iluminadas pelo sol. A plumagem é verde-oliva, com a cabeça mais amarelada e as penas da asa mais escuras.\n\nFoto: Helio Lourencini (CC BY), via iNaturalist: https://www.inaturalist.org/observations/68690513"
+        },
+        "bluesky": {
+          "principal": "🐦 Sanhaço-do-coqueiro\n🔬 Thraupis palmarum\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Há sanhaços-do-coqueiro com flavismo, uma cor desbotada causada pela perda parcial de melanina.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/sanhaco-do-coqueiro\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/10297\n📷 Helio Lourencini (CC BY)"
+        },
+        "x": "🐦 Sanhaço-do-coqueiro (Thraupis palmarum)\n\n💡 Há sanhaços-do-coqueiro com flavismo, uma cor desbotada causada pela perda parcial de melanina.",
+        "threads": "🐦 Sanhaço-do-coqueiro\n🔬 Thraupis palmarum\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Nesses indivíduos, às vezes chamados de canela, a falta parcial do pigmento escuro deixa a plumagem diluída, e os pigmentos amarelados (carotenoides) ficam mais aparentes.",
+        "mastodon": "🐦 Sanhaço-do-coqueiro\n🔬 Thraupis palmarum\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Nesses indivíduos, às vezes chamados de canela, a falta parcial do pigmento escuro deixa a plumagem diluída, e os pigmentos amarelados (carotenoides) ficam mais aparentes.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Sanhaço-do-coqueiro\n🔬 Thraupis palmarum\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Nesses indivíduos, às vezes chamados de canela, a falta parcial do pigmento escuro deixa a plumagem diluída, e os pigmentos amarelados (carotenoides) ficam mais aparentes.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/sanhaco-do-coqueiro\n📷 Helio Lourencini (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "categoria": "comportamento",
+      "curto": "É mais ativo nas horas frescas do dia, quando faz voos longos sobre rios e áreas abertas.",
+      "longo": "O sanhaço-do-coqueiro se movimenta sobretudo nas horas mais frescas, quando cruza rios e campos em voos longos. Às vezes desce à parte baixa da vegetação.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/sanhaco-do-coqueiro"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves: movimenta-se principalmente nas horas frescas do dia, com voos longos sobre rios ou áreas abertas; ocasionalmente na parte baixa da vegetação"
+      },
+      "id": "sanhaco-do-coqueiro-16",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/530980633/large.jpg",
+          "alt": "Um sanhaço-do-coqueiro pousado num cacho de palmeira, com um fruto arroxeado no bico. Ao lado pendem muitos frutinhos ovais roxos; a ave tem cabeça amarelo-esverdeada e corpo cinza-oliva.\n\nFoto: Francisco V. Bezerra Neto (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/294977039"
+        },
+        "bluesky": {
+          "principal": "🐦 Sanhaço-do-coqueiro\n🔬 Thraupis palmarum\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 É mais ativo nas horas frescas do dia, quando faz voos longos sobre rios e áreas abertas.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/sanhaco-do-coqueiro\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/10297\n📷 Francisco V. Bezerra Neto (CC BY-SA)"
+        },
+        "x": "🐦 Sanhaço-do-coqueiro (Thraupis palmarum)\n\n💡 É mais ativo nas horas frescas do dia, quando faz voos longos sobre rios e áreas abertas.",
+        "threads": "🐦 Sanhaço-do-coqueiro\n🔬 Thraupis palmarum\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O sanhaço-do-coqueiro se movimenta sobretudo nas horas mais frescas, quando cruza rios e campos em voos longos. Às vezes desce à parte baixa da vegetação.",
+        "mastodon": "🐦 Sanhaço-do-coqueiro\n🔬 Thraupis palmarum\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O sanhaço-do-coqueiro se movimenta sobretudo nas horas mais frescas, quando cruza rios e campos em voos longos. Às vezes desce à parte baixa da vegetação.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Sanhaço-do-coqueiro\n🔬 Thraupis palmarum\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O sanhaço-do-coqueiro se movimenta sobretudo nas horas mais frescas, quando cruza rios e campos em voos longos. Às vezes desce à parte baixa da vegetação.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/sanhaco-do-coqueiro\n📷 Francisco V. Bezerra Neto (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "categoria": "cultura",
+      "curto": "No Piauí e no Maranhão, ele também é chamado de pipira-verde; em outros lugares, de sanhaço-verde.",
+      "longo": "Os nomes populares variam pelo país. Sanhaço-do-coqueiro lembra a ligação com as palmeiras, enquanto sanhaço-verde e pipira-verde falam da cor da plumagem.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/sanhaco-do-coqueiro"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves: nomes populares sanhaço-do-coqueiro, sanhaço-verde e pipira-verde (Piauí e Maranhão)"
+      },
+      "id": "sanhaco-do-coqueiro-17",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/420591895/large.jpg",
+          "alt": "Um sanhaço-do-coqueiro de plumagem verde-amarelada, pousado num galho inclinado e olhando para a esquerda. O fundo é verde-escuro e desfocado.\n\nFoto: Arthur Bruck (CC BY), via iNaturalist: https://www.inaturalist.org/observations/236415398"
+        },
+        "bluesky": {
+          "principal": "🐦 Sanhaço-do-coqueiro\n🔬 Thraupis palmarum\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 No Piauí e no Maranhão, ele também é chamado de pipira-verde; em outros lugares, de sanhaço-verde.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/sanhaco-do-coqueiro\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/10297\n📷 Arthur Bruck (CC BY)"
+        },
+        "x": "🐦 Sanhaço-do-coqueiro (Thraupis palmarum)\n\n💡 No Piauí e no Maranhão, ele também é chamado de pipira-verde; em outros lugares, de sanhaço-verde.",
+        "threads": "🐦 Sanhaço-do-coqueiro\n🔬 Thraupis palmarum\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Os nomes populares variam pelo país. Sanhaço-do-coqueiro lembra a ligação com as palmeiras, enquanto sanhaço-verde e pipira-verde falam da cor da plumagem.",
+        "mastodon": "🐦 Sanhaço-do-coqueiro\n🔬 Thraupis palmarum\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Os nomes populares variam pelo país. Sanhaço-do-coqueiro lembra a ligação com as palmeiras, enquanto sanhaço-verde e pipira-verde falam da cor da plumagem.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Sanhaço-do-coqueiro\n🔬 Thraupis palmarum\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Os nomes populares variam pelo país. Sanhaço-do-coqueiro lembra a ligação com as palmeiras, enquanto sanhaço-verde e pipira-verde falam da cor da plumagem.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/sanhaco-do-coqueiro\n📷 Arthur Bruck (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "categoria": "comportamento",
+      "curto": "Solta notas agudas e assobiadas o ano todo, mas canta com mais força na época de reprodução.",
+      "longo": "O chamado é formado por notas agudas e assobiadas. Ele pode ser ouvido em qualquer mês, mas fica mais intenso quando os casais estão se reproduzindo.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/sanhaco-do-coqueiro"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves: chamado de notas agudas e assobiadas durante todo o ano, mais intenso na época reprodutiva"
+      },
+      "id": "sanhaco-do-coqueiro-18",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/111291077/large.jpeg",
+          "alt": "Um sanhaço-do-coqueiro pousado num galho grosso, entre folhas verdes iluminadas pelo sol. A plumagem é verde-oliva, com a cabeça mais amarelada e as penas da asa mais escuras.\n\nFoto: Helio Lourencini (CC BY), via iNaturalist: https://www.inaturalist.org/observations/68690513"
+        },
+        "bluesky": {
+          "principal": "🐦 Sanhaço-do-coqueiro\n🔬 Thraupis palmarum\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Solta notas agudas e assobiadas o ano todo, mas canta com mais força na época de reprodução.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/sanhaco-do-coqueiro\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/10297\n📷 Helio Lourencini (CC BY)"
+        },
+        "x": "🐦 Sanhaço-do-coqueiro (Thraupis palmarum)\n\n💡 Solta notas agudas e assobiadas o ano todo, mas canta com mais força na época de reprodução.",
+        "threads": "🐦 Sanhaço-do-coqueiro\n🔬 Thraupis palmarum\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O chamado é formado por notas agudas e assobiadas. Ele pode ser ouvido em qualquer mês, mas fica mais intenso quando os casais estão se reproduzindo.",
+        "mastodon": "🐦 Sanhaço-do-coqueiro\n🔬 Thraupis palmarum\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O chamado é formado por notas agudas e assobiadas. Ele pode ser ouvido em qualquer mês, mas fica mais intenso quando os casais estão se reproduzindo.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Sanhaço-do-coqueiro\n🔬 Thraupis palmarum\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O chamado é formado por notas agudas e assobiadas. Ele pode ser ouvido em qualquer mês, mas fica mais intenso quando os casais estão se reproduzindo.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/sanhaco-do-coqueiro\n📷 Helio Lourencini (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "categoria": "ciencia",
+      "curto": "São reconhecidas quatro subespécies, espalhadas da América Central até o sul do Brasil.",
+      "longo": "No Brasil vivem duas: palmarum, no leste e no sul, e melanoptera, na Amazônia. As outras duas ocorrem da Nicarágua ao norte da Colômbia e na encosta do Pacífico, da Colômbia ao Equador.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/sanhaco-do-coqueiro"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves: quatro subespécies (palmarum: leste e sul do Brasil até Bolívia e Paraguai; melanoptera: Colômbia ao norte da Bolívia, Guianas e Amazônia brasileira; atripennis: Nicarágua ao norte da Colômbia e noroeste da Venezuela; violilavata: encosta do Pacífico da Colômbia ao Equador)"
+      },
+      "id": "sanhaco-do-coqueiro-19",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/530980633/large.jpg",
+          "alt": "Um sanhaço-do-coqueiro pousado num cacho de palmeira, com um fruto arroxeado no bico. Ao lado pendem muitos frutinhos ovais roxos; a ave tem cabeça amarelo-esverdeada e corpo cinza-oliva.\n\nFoto: Francisco V. Bezerra Neto (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/294977039"
+        },
+        "bluesky": {
+          "principal": "🐦 Sanhaço-do-coqueiro\n🔬 Thraupis palmarum\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 São reconhecidas quatro subespécies, espalhadas da América Central até o sul do Brasil.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/sanhaco-do-coqueiro\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/10297\n📷 Francisco V. Bezerra Neto (CC BY-SA)"
+        },
+        "x": "🐦 Sanhaço-do-coqueiro (Thraupis palmarum)\n\n💡 São reconhecidas quatro subespécies, espalhadas da América Central até o sul do Brasil.",
+        "threads": "🐦 Sanhaço-do-coqueiro\n🔬 Thraupis palmarum\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 No Brasil vivem duas: palmarum, no leste e no sul, e melanoptera, na Amazônia. As outras duas ocorrem da Nicarágua ao norte da Colômbia e na encosta do Pacífico, da Colômbia ao Equador.",
+        "mastodon": "🐦 Sanhaço-do-coqueiro\n🔬 Thraupis palmarum\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 No Brasil vivem duas: palmarum, no leste e no sul, e melanoptera, na Amazônia. As outras duas ocorrem da Nicarágua ao norte da Colômbia e na encosta do Pacífico, da Colômbia ao Equador.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Sanhaço-do-coqueiro\n🔬 Thraupis palmarum\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 No Brasil vivem duas: palmarum, no leste e no sul, e melanoptera, na Amazônia. As outras duas ocorrem da Nicarágua ao norte da Colômbia e na encosta do Pacífico, da Colômbia ao Equador.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/sanhaco-do-coqueiro\n📷 Francisco V. Bezerra Neto (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "categoria": "conservacao",
+      "curto": "Não está ameaçado no Brasil: a avaliação nacional de 2021 o classificou como Pouco Preocupante.",
+      "longo": "A avaliação de risco do ICMBio, de 2021, considerou a espécie Pouco Preocupante. Ela é comum, tem distribuição muito ampla e se adapta a ambientes alterados, como pomares e cidades arborizadas.",
+      "fontes": [
+        {
+          "titulo": "ICMBio – SALVE",
+          "url": "https://doi.org/10.37002/salve.ficha.29913.2"
+        },
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/sanhaco-do-coqueiro"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "SALVE (busca pública da API): LC, avaliação de 02/2021; WikiAves: adapta-se a pomares e ambientes urbanos arborizados; BOW: uma das aves mais difundidas e conhecidas das baixadas neotropicais"
+      },
+      "id": "sanhaco-do-coqueiro-20",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/420591895/large.jpg",
+          "alt": "Um sanhaço-do-coqueiro de plumagem verde-amarelada, pousado num galho inclinado e olhando para a esquerda. O fundo é verde-escuro e desfocado.\n\nFoto: Arthur Bruck (CC BY), via iNaturalist: https://www.inaturalist.org/observations/236415398"
+        },
+        "bluesky": {
+          "principal": "🐦 Sanhaço-do-coqueiro\n🔬 Thraupis palmarum\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Não está ameaçado no Brasil: a avaliação nacional de 2021 o classificou como Pouco Preocupante.",
+          "resposta": "📚 Fonte: ICMBio – SALVE\nhttps://doi.org/10.37002/salve.ficha.29913.2\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/10297\n📷 Arthur Bruck (CC BY)"
+        },
+        "x": "🐦 Sanhaço-do-coqueiro (Thraupis palmarum)\n\n💡 Não está ameaçado no Brasil: a avaliação nacional de 2021 o classificou como Pouco Preocupante.",
+        "threads": "🐦 Sanhaço-do-coqueiro\n🔬 Thraupis palmarum\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A avaliação de risco do ICMBio, de 2021, considerou a espécie Pouco Preocupante. Ela é comum, tem distribuição muito ampla e se adapta a ambientes alterados, como pomares e cidades arborizadas.",
+        "mastodon": "🐦 Sanhaço-do-coqueiro\n🔬 Thraupis palmarum\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A avaliação de risco do ICMBio, de 2021, considerou a espécie Pouco Preocupante. Ela é comum, tem distribuição muito ampla e se adapta a ambientes alterados, como pomares e cidades arborizadas.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Sanhaço-do-coqueiro\n🔬 Thraupis palmarum\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A avaliação de risco do ICMBio, de 2021, considerou a espécie Pouco Preocupante. Ela é comum, tem distribuição muito ampla e se adapta a ambientes alterados, como pomares e cidades arborizadas.\n\n📚 Fontes:\nICMBio – SALVE: https://doi.org/10.37002/salve.ficha.29913.2\nWikiAves: https://www.wikiaves.com.br/wiki/sanhaco-do-coqueiro\n📷 Arthur Bruck (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "categoria": "como-ajudar",
+      "curto": "Viu ou ouviu um sanhaço-do-coqueiro? Registre no WikiAves ou no iNaturalist: os dados ajudam a mapear as aves.",
+      "longo": "Fotos e gravações com data e local, enviadas a plataformas de ciência cidadã como o WikiAves e o iNaturalist, ajudam pesquisadores a acompanhar onde as aves vivem e como usam as cidades.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/sanhaco-do-coqueiro"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "página da espécie no WikiAves (plataforma de registros de fotos e sons); mesmo formato do fato de como ajudar do carcará"
+      },
+      "id": "sanhaco-do-coqueiro-21",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/111291077/large.jpeg",
+          "alt": "Um sanhaço-do-coqueiro pousado num galho grosso, entre folhas verdes iluminadas pelo sol. A plumagem é verde-oliva, com a cabeça mais amarelada e as penas da asa mais escuras.\n\nFoto: Helio Lourencini (CC BY), via iNaturalist: https://www.inaturalist.org/observations/68690513"
+        },
+        "bluesky": {
+          "principal": "🐦 Sanhaço-do-coqueiro\n🔬 Thraupis palmarum\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Viu ou ouviu um sanhaço-do-coqueiro? Registre no WikiAves ou no iNaturalist: os dados ajudam a mapear as aves.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/sanhaco-do-coqueiro\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/10297\n📷 Helio Lourencini (CC BY)"
+        },
+        "x": "🐦 Sanhaço-do-coqueiro (Thraupis palmarum)\n\n💡 Viu ou ouviu um sanhaço-do-coqueiro? Registre no WikiAves ou no iNaturalist: os dados ajudam a mapear as aves.",
+        "threads": "🐦 Sanhaço-do-coqueiro\n🔬 Thraupis palmarum\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Fotos e gravações com data e local, enviadas a plataformas de ciência cidadã como o WikiAves e o iNaturalist, ajudam pesquisadores a acompanhar onde as aves vivem e como usam as cidades.",
+        "mastodon": "🐦 Sanhaço-do-coqueiro\n🔬 Thraupis palmarum\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Fotos e gravações com data e local, enviadas a plataformas de ciência cidadã como o WikiAves e o iNaturalist, ajudam pesquisadores a acompanhar onde as aves vivem e como usam as cidades.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Sanhaço-do-coqueiro\n🔬 Thraupis palmarum\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Fotos e gravações com data e local, enviadas a plataformas de ciência cidadã como o WikiAves e o iNaturalist, ajudam pesquisadores a acompanhar onde as aves vivem e como usam as cidades.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/sanhaco-do-coqueiro\n📷 Helio Lourencini (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    }
+  ],
+  "atualizado_em": "2026-12-10",
+  "inaturalist_taxon_id": 10297,
+  "ids": {
+    "jbrj": "228931",
+    "inaturalist": 10297,
+    "wikidata": "Q1301273"
+  },
+  "ficha": {
+    "medidas": [
+      {
+        "atributo": "peso",
+        "valor": 39,
+        "unidade": "g",
+        "nota": "casado pelo cientifico (eBird/Clements 2021) (nome na fonte: Thraupis palmarum)",
+        "fontes": [
+          {
+            "titulo": "AVONET",
+            "url": "https://doi.org/10.6084/m9.figshare.16586228.v7",
+            "licenca": "CC BY 4.0 (declarada pelos autores; o registro do figshare não preenche o campo de licença)",
+            "versao": "figshare v7 (05/12/2022)"
+          }
+        ],
+        "origem": "base"
+      }
+    ],
+    "dieta": {
+      "valor": "frutos e néctar",
+      "fontes": [
+        {
+          "titulo": "EltonTraits 1.0",
+          "url": "https://doi.org/10.6084/m9.figshare.c.3306933.v1",
+          "licenca": "CC0 1.0 (registro do figshare)",
+          "versao": "1.0 (2014; figshare 2016)"
+        }
+      ],
+      "origem": "base"
+    },
+    "habitat": {
+      "valor": "floresta",
+      "fontes": [
+        {
+          "titulo": "AVONET",
+          "url": "https://doi.org/10.6084/m9.figshare.16586228.v7",
+          "licenca": "CC BY 4.0 (declarada pelos autores; o registro do figshare não preenche o campo de licença)",
+          "versao": "figshare v7 (05/12/2022)"
+        }
+      ],
+      "nota": "casado pelo cientifico (eBird/Clements 2021) (nome na fonte: Thraupis palmarum)",
+      "origem": "base"
+    },
+    "verificacao": {
+      "status": "pendente",
+      "nota": "Preenchida por script (lotes/enriquecer.mjs) a partir de fontes/base/atributos.jsonl; valores das bases citadas, ainda não conferidos.",
+      "origem": "base"
+    }
+  }
+}

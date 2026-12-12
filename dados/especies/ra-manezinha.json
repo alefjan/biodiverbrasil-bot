@@ -1,0 +1,621 @@
+{
+  "id": "ra-manezinha",
+  "nome": "rã-manezinha",
+  "artigo": "a",
+  "cientifico": "Ischnocnema manezinho",
+  "grupo": "anfibio",
+  "emoji": "🐸",
+  "tipo": "surpresa",
+  "outros_nomes": [
+    "rã-manezinho",
+    "rãzinha-do-folhiço",
+    "rãzinha-do-folhiço-da-ilha"
+  ],
+  "biomas": [
+    "Mata Atlântica"
+  ],
+  "endemica_brasil": true,
+  "status_brasil": {
+    "sigla": "EN",
+    "fonte": {
+      "titulo": "Portaria MMA 1.704/2026",
+      "url": "https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/saiba-mais/documentos-e-downloads/10-portaria-mma-no-1-704-de-16-de-junho-de-2026.pdf"
+    },
+    "nota": "Em Perigo (EN) no Anexo I da Portaria MMA 1.704/2026 (item 9, Anfíbios, Brachycephalidae), conferido no texto extraído do PDF. Na avaliação nacional de 2012 era Vulnerável (VU, critério D2), segundo o cache local da lista do Livro Vermelho no SiBBr (drt1572557301581); o PAN Herpetofauna do Sul (2º ciclo) ainda a lista como VU. Oswald et al. 2023 (PeerJ) citam a categoria EN da avaliação do ICMBio de 2023, que considerou só as populações da Ilha de Santa Catarina. Na IUCN é Quase Ameaçada (NT), segundo a Amphibian Ark. Bioma: Mata Atlântica (artigo da PeerJ: espécie endêmica do sul da Mata Atlântica; registros na ilha). A ficha SALVE (doi 10.37002/salve.ficha.15773) deu 403 e não foi lida."
+  },
+  "fotos": [
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/314950927/large.jpg",
+      "autor": "André Ambrozio",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/180773584",
+      "largura": 2048,
+      "altura": 1157,
+      "descricao": "Uma rãzinha amarelo-esverdeada com manchas escuras, encolhida numa fenda baixa entre rochas úmidas. Ela aparece de perfil, com o olho escuro e o focinho claro voltados para a direita."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/368808228/large.jpeg",
+      "autor": "Fabrício Mil Homens Riella",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/208446097",
+      "largura": 2048,
+      "altura": 1536,
+      "descricao": "Uma rã pequena e marrom, quase da cor do chão, espia sob a beira de uma rocha grande. Em volta há terra escura e raízes finas avermelhadas espalhadas."
+    }
+  ],
+  "fatos": [
+    {
+      "id": "ra-manezinha-01",
+      "categoria": "habitat",
+      "curto": "Só existe na Ilha de Santa Catarina, onde fica Florianópolis: um estudo de 2023 confirmou que ela é exclusiva da ilha.",
+      "longo": "Havia registros atribuídos a ela no continente catarinense. Um estudo que juntou DNA, medidas do corpo e canto concluiu que a espécie é endêmica da ilha, que fica a cerca de 0,5 km do continente.",
+      "fontes": [
+        {
+          "titulo": "PeerJ (Oswald et al., 2023)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10225124/"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "PMC10225124: 'Ischnocnema manezinho is restricted to Santa Catarina Island'; conclusão: endêmica da ilha; ilha a ~0,5 km do continente (comparação com a Ilha do Arvoredo, ~13 km) | validador: conferido na fonte"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/314950927/large.jpg",
+          "alt": "Uma rãzinha amarelo-esverdeada com manchas escuras, encolhida numa fenda baixa entre rochas úmidas. Ela aparece de perfil, com o olho escuro e o focinho claro voltados para a direita.\n\nFoto: André Ambrozio (CC BY), via iNaturalist: https://www.inaturalist.org/observations/180773584"
+        },
+        "bluesky": {
+          "principal": "🐸 Rã-manezinha\n🔬 Ischnocnema manezinho\n🌳 Mata Atlântica\n🛡️ Em perigo no Brasil\n\n💡 Só existe na Ilha de Santa Catarina, onde fica Florianópolis: um estudo de 2023 confirmou que ela é exclusiva da ilha.",
+          "resposta": "📚 Fonte: PeerJ (Oswald et al., 2023)\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC10225124/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/65886\n📷 André Ambrozio (CC BY)"
+        },
+        "x": "🐸 Rã-manezinha (Ischnocnema manezinho)\n\n💡 Só existe na Ilha de Santa Catarina, onde fica Florianópolis: um estudo de 2023 confirmou que ela é exclusiva da ilha.",
+        "threads": "🐸 Rã-manezinha\n🔬 Ischnocnema manezinho\n🌳 Mata Atlântica\n🛡️ Em perigo no Brasil\n\n💡 Havia registros atribuídos a ela no continente catarinense. Um estudo que juntou DNA, medidas do corpo e canto concluiu que a espécie é endêmica da ilha, que fica a cerca de 0,5 km do continente.",
+        "mastodon": "🐸 Rã-manezinha\n🔬 Ischnocnema manezinho\n🌳 Mata Atlântica\n🛡️ Em perigo no Brasil\n\n💡 Havia registros atribuídos a ela no continente catarinense. Um estudo que juntou DNA, medidas do corpo e canto concluiu que a espécie é endêmica da ilha, que fica a cerca de 0,5 km do continente.\n\n#BiodiversidadeBrasileira #Anfíbios #MataAtlântica",
+        "instagram": "🐸 Rã-manezinha\n🔬 Ischnocnema manezinho\n🌳 Mata Atlântica\n🛡️ Em perigo no Brasil\n\n💡 Havia registros atribuídos a ela no continente catarinense. Um estudo que juntou DNA, medidas do corpo e canto concluiu que a espécie é endêmica da ilha, que fica a cerca de 0,5 km do continente.\n\n📚 Fontes:\nPeerJ (Oswald et al., 2023): https://pmc.ncbi.nlm.nih.gov/articles/PMC10225124/\n📷 André Ambrozio (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Anfíbios #MataAtlântica"
+      }
+    },
+    {
+      "id": "ra-manezinha-02",
+      "categoria": "cultura",
+      "curto": "O nome homenageia o manezinho, como é chamado quem nasce na Ilha de Santa Catarina.",
+      "longo": "Segundo a avaliação da Amphibian Ark, o nome manezinho é uma homenagem à identidade de quem nasce na ilha de Florianópolis. A espécie foi descrita em 1996 por Garcia, a partir de exemplares da região do Córrego Grande, na capital catarinense.",
+      "fontes": [
+        {
+          "titulo": "Amphibian Ark – Conservation Needs Assessment",
+          "url": "https://www.conservationneeds.org/assessment/1237"
+        },
+        {
+          "titulo": "Amphibian Species of the World (AMNH)",
+          "url": "https://amphibiansoftheworld.amnh.org/Amphibia/Anura/Brachycephaloidea/Brachycephalidae/Ischnocnema/Ischnocnema-manezinho"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Amphibian Ark (avaliação de 17/08/2020, Machado e Neckel-Oliveira): 'Its name manezinho is a tribute to the identity of the people who are born on the island of Florianópolis'; AMNH: Eleutherodactylus manezinho Garcia, 1996, localidade-tipo região do Córrego Grande, Florianópolis"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/368808228/large.jpeg",
+          "alt": "Uma rã pequena e marrom, quase da cor do chão, espia sob a beira de uma rocha grande. Em volta há terra escura e raízes finas avermelhadas espalhadas.\n\nFoto: Fabrício Mil Homens Riella (CC BY), via iNaturalist: https://www.inaturalist.org/observations/208446097"
+        },
+        "bluesky": {
+          "principal": "🐸 Rã-manezinha\n🔬 Ischnocnema manezinho\n🌳 Mata Atlântica\n🛡️ Em perigo no Brasil\n\n💡 O nome homenageia o manezinho, como é chamado quem nasce na Ilha de Santa Catarina.",
+          "resposta": "📚 Fonte: Amphibian Ark – Conservation Needs Assessment\nhttps://www.conservationneeds.org/assessment/1237\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/65886\n📷 Fabrício Mil Homens Riella (CC BY)"
+        },
+        "x": "🐸 Rã-manezinha (Ischnocnema manezinho)\n\n💡 O nome homenageia o manezinho, como é chamado quem nasce na Ilha de Santa Catarina.",
+        "threads": "🐸 Rã-manezinha\n🔬 Ischnocnema manezinho\n🌳 Mata Atlântica\n🛡️ Em perigo no Brasil\n\n💡 Segundo a avaliação da Amphibian Ark, o nome manezinho é uma homenagem à identidade de quem nasce na ilha de Florianópolis. A espécie foi descrita em 1996 por Garcia, a partir de exemplares da região do Córrego Grande, na capital catarinense.",
+        "mastodon": "🐸 Rã-manezinha\n🔬 Ischnocnema manezinho\n🌳 Mata Atlântica\n🛡️ Em perigo no Brasil\n\n💡 Segundo a avaliação da Amphibian Ark, o nome manezinho é uma homenagem à identidade de quem nasce na ilha de Florianópolis. A espécie foi descrita em 1996 por Garcia, a partir de exemplares da região do Córrego Grande, na capital catarinense.\n\n#BiodiversidadeBrasileira #Anfíbios #MataAtlântica",
+        "instagram": "🐸 Rã-manezinha\n🔬 Ischnocnema manezinho\n🌳 Mata Atlântica\n🛡️ Em perigo no Brasil\n\n💡 Segundo a avaliação da Amphibian Ark, o nome manezinho é uma homenagem à identidade de quem nasce na ilha de Florianópolis. A espécie foi descrita em 1996 por Garcia, a partir de exemplares da região do Córrego Grande, na capital catarinense.\n\n📚 Fontes:\nAmphibian Ark – Conservation Needs Assessment: https://www.conservationneeds.org/assessment/1237\nAmphibian Species of the World (AMNH): https://amphibiansoftheworld.amnh.org/Amphibia/Anura/Brachycephaloidea/Brachycephalidae/Ischnocnema/Ischnocnema-manezinho\n📷 Fabrício Mil Homens Riella (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Anfíbios #MataAtlântica"
+      }
+    },
+    {
+      "id": "ra-manezinha-03",
+      "categoria": "habitat",
+      "curto": "Em sete cavernas de granito da ilha, foi a rã mais comum, e as grutas podem servir de refúgio para ela.",
+      "longo": "Pesquisadores procuraram anfíbios em sete cavernas graníticas de Florianópolis e encontraram adultos de cinco espécies. A rã-manezinha foi a mais comum, e o estudo concluiu que cavernas podem ser abrigos importantes para rãs.",
+      "fontes": [
+        {
+          "titulo": "Herpetology Notes (Bichuette et al., 2022)",
+          "url": "https://repositorio.unesp.br/handle/11449/241170"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo no repositório da Unesp: sete cavernas graníticas insulares, adultos de cinco espécies, I. manezinho a mais comum; 'caves may be important refuges for frogs'"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/314950927/large.jpg",
+          "alt": "Uma rãzinha amarelo-esverdeada com manchas escuras, encolhida numa fenda baixa entre rochas úmidas. Ela aparece de perfil, com o olho escuro e o focinho claro voltados para a direita.\n\nFoto: André Ambrozio (CC BY), via iNaturalist: https://www.inaturalist.org/observations/180773584"
+        },
+        "bluesky": {
+          "principal": "🐸 Rã-manezinha\n🔬 Ischnocnema manezinho\n🌳 Mata Atlântica\n🛡️ Em perigo no Brasil\n\n💡 Em sete cavernas de granito da ilha, foi a rã mais comum, e as grutas podem servir de refúgio para ela.",
+          "resposta": "📚 Fonte: Herpetology Notes (Bichuette et al., 2022)\nhttps://repositorio.unesp.br/handle/11449/241170\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/65886\n📷 André Ambrozio (CC BY)"
+        },
+        "x": "🐸 Rã-manezinha (Ischnocnema manezinho)\n\n💡 Em sete cavernas de granito da ilha, foi a rã mais comum, e as grutas podem servir de refúgio para ela.",
+        "threads": "🐸 Rã-manezinha\n🔬 Ischnocnema manezinho\n🌳 Mata Atlântica\n🛡️ Em perigo no Brasil\n\n💡 Pesquisadores procuraram anfíbios em sete cavernas graníticas de Florianópolis e encontraram adultos de cinco espécies. A rã-manezinha foi a mais comum, e o estudo concluiu que cavernas podem ser abrigos importantes para rãs.",
+        "mastodon": "🐸 Rã-manezinha\n🔬 Ischnocnema manezinho\n🌳 Mata Atlântica\n🛡️ Em perigo no Brasil\n\n💡 Pesquisadores procuraram anfíbios em sete cavernas graníticas de Florianópolis e encontraram adultos de cinco espécies. A rã-manezinha foi a mais comum, e o estudo concluiu que cavernas podem ser abrigos importantes para rãs.\n\n#BiodiversidadeBrasileira #Anfíbios #MataAtlântica",
+        "instagram": "🐸 Rã-manezinha\n🔬 Ischnocnema manezinho\n🌳 Mata Atlântica\n🛡️ Em perigo no Brasil\n\n💡 Pesquisadores procuraram anfíbios em sete cavernas graníticas de Florianópolis e encontraram adultos de cinco espécies. A rã-manezinha foi a mais comum, e o estudo concluiu que cavernas podem ser abrigos importantes para rãs.\n\n📚 Fontes:\nHerpetology Notes (Bichuette et al., 2022): https://repositorio.unesp.br/handle/11449/241170\n📷 André Ambrozio (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Anfíbios #MataAtlântica"
+      }
+    },
+    {
+      "id": "ra-manezinha-04",
+      "categoria": "reproducao",
+      "curto": "É de um gênero de rãs de desenvolvimento direto, que pulam a fase de girino e a metamorfose.",
+      "longo": "As rãs do gênero Ischnocnema se reproduzem por desenvolvimento direto. Nesse modo de reprodução não existe girino: o filhote não passa pela fase de larva aquática nem pela metamorfose.",
+      "fontes": [
+        {
+          "titulo": "Biodiversity and Conservation (Fontana et al., 2025)",
+          "url": "https://www.conservationgateway.org/collections/biodiversity/atlantic-forest-ischnocnema-frogs-climate-change-distribution-protected-areas/"
+        },
+        {
+          "titulo": "Oecologia Australis (Fontana et al., 2022)",
+          "url": "https://revistas.ufrj.br/index.php/oa/article/view/44643"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Fontana et al. 2025 tratam as 16 Ischnocnema da Mata Atlântica como 'direct-developing frogs'; Fontana et al. 2022 definem o desenvolvimento direto pela ausência da fase larval (girino) e da metamorfose. Não achei descrição específica dos ovos desta espécie"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/368808228/large.jpeg",
+          "alt": "Uma rã pequena e marrom, quase da cor do chão, espia sob a beira de uma rocha grande. Em volta há terra escura e raízes finas avermelhadas espalhadas.\n\nFoto: Fabrício Mil Homens Riella (CC BY), via iNaturalist: https://www.inaturalist.org/observations/208446097"
+        },
+        "bluesky": {
+          "principal": "🐸 Rã-manezinha\n🔬 Ischnocnema manezinho\n🌳 Mata Atlântica\n🛡️ Em perigo no Brasil\n\n💡 É de um gênero de rãs de desenvolvimento direto, que pulam a fase de girino e a metamorfose.",
+          "resposta": "📚 Fonte: Biodiversity and Conservation (Fontana et al., 2025)\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/65886\n📷 Fabrício Mil Homens Riella (CC BY)"
+        },
+        "x": "🐸 Rã-manezinha (Ischnocnema manezinho)\n\n💡 É de um gênero de rãs de desenvolvimento direto, que pulam a fase de girino e a metamorfose.",
+        "threads": "🐸 Rã-manezinha\n🔬 Ischnocnema manezinho\n🌳 Mata Atlântica\n🛡️ Em perigo no Brasil\n\n💡 As rãs do gênero Ischnocnema se reproduzem por desenvolvimento direto. Nesse modo de reprodução não existe girino: o filhote não passa pela fase de larva aquática nem pela metamorfose.",
+        "mastodon": "🐸 Rã-manezinha\n🔬 Ischnocnema manezinho\n🌳 Mata Atlântica\n🛡️ Em perigo no Brasil\n\n💡 As rãs do gênero Ischnocnema se reproduzem por desenvolvimento direto. Nesse modo de reprodução não existe girino: o filhote não passa pela fase de larva aquática nem pela metamorfose.\n\n#BiodiversidadeBrasileira #Anfíbios #MataAtlântica",
+        "instagram": "🐸 Rã-manezinha\n🔬 Ischnocnema manezinho\n🌳 Mata Atlântica\n🛡️ Em perigo no Brasil\n\n💡 As rãs do gênero Ischnocnema se reproduzem por desenvolvimento direto. Nesse modo de reprodução não existe girino: o filhote não passa pela fase de larva aquática nem pela metamorfose.\n\n📚 Fontes:\nBiodiversity and Conservation (Fontana et al., 2025): https://www.conservationgateway.org/collections/biodiversity/atlantic-forest-ischnocnema-frogs-climate-change-distribution-protected-areas/\nOecologia Australis (Fontana et al., 2022): https://revistas.ufrj.br/index.php/oa/article/view/44643\n📷 Fabrício Mil Homens Riella (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Anfíbios #MataAtlântica"
+      }
+    },
+    {
+      "id": "ra-manezinha-05",
+      "categoria": "conservacao",
+      "curto": "Está Em Perigo na lista nacional de espécies ameaçadas; na avaliação de 2012, era Vulnerável.",
+      "longo": "A Portaria MMA 1.704/2026 mantém a rã-manezinha como Em Perigo, categoria que ela já tinha na lista nacional de 2022. Na avaliação de 2012 era Vulnerável. Os motivos são a distribuição muito restrita e a perda, piora e fragmentação do habitat.",
+      "fontes": [
+        {
+          "titulo": "Portaria MMA 1.704/2026",
+          "url": "https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/saiba-mais/documentos-e-downloads/10-portaria-mma-no-1-704-de-16-de-junho-de-2026.pdf"
+        },
+        {
+          "titulo": "PeerJ (Oswald et al., 2023)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10225124/"
+        },
+        {
+          "titulo": "ICMBio – Livro Vermelho (via SiBBr)",
+          "url": "https://specieslist.sibbr.gov.br/speciesListItem/list/drt1572557301581"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Portaria 1.704/2026, Anexo I, item 9: Ischnocnema manezinho EN; cache SiBBr do Livro Vermelho: VU, ano 2012, critério D2; PeerJ: EN na avaliação do ICMBio de 2023 por 'restricted distribution, loss of area, quality, and fragmentation of habitat' | validador: o fato dizia que ela passou a EN em 2026, mas o PeerJ (Oswald et al. 2023) diz 'categorized as Endangered in the Brazilian Red List (MMA, 2022)'; texto corrigido"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/314950927/large.jpg",
+          "alt": "Uma rãzinha amarelo-esverdeada com manchas escuras, encolhida numa fenda baixa entre rochas úmidas. Ela aparece de perfil, com o olho escuro e o focinho claro voltados para a direita.\n\nFoto: André Ambrozio (CC BY), via iNaturalist: https://www.inaturalist.org/observations/180773584"
+        },
+        "bluesky": {
+          "principal": "🐸 Rã-manezinha\n🔬 Ischnocnema manezinho\n🌳 Mata Atlântica\n🛡️ Em perigo no Brasil\n\n💡 Está Em Perigo na lista nacional de espécies ameaçadas; na avaliação de 2012, era Vulnerável.",
+          "resposta": "📚 Fonte: Portaria MMA 1.704/2026\nhttps://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/saiba-mais/documentos-e-downloads/10-portaria-mma-no-1-704-de-16-de-junho-de-2026.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/65886\n📷 André Ambrozio (CC BY)"
+        },
+        "x": "🐸 Rã-manezinha (Ischnocnema manezinho)\n\n💡 Está Em Perigo na lista nacional de espécies ameaçadas; na avaliação de 2012, era Vulnerável.",
+        "threads": "🐸 Rã-manezinha\n🔬 Ischnocnema manezinho\n🌳 Mata Atlântica\n🛡️ Em perigo no Brasil\n\n💡 A Portaria MMA 1.704/2026 mantém a rã-manezinha como Em Perigo, categoria que ela já tinha na lista nacional de 2022. Na avaliação de 2012 era Vulnerável. Os motivos são a distribuição muito restrita e a perda, piora e fragmentação do habitat.",
+        "mastodon": "🐸 Rã-manezinha\n🔬 Ischnocnema manezinho\n🌳 Mata Atlântica\n🛡️ Em perigo no Brasil\n\n💡 A Portaria MMA 1.704/2026 mantém a rã-manezinha como Em Perigo, categoria que ela já tinha na lista nacional de 2022. Na avaliação de 2012 era Vulnerável. Os motivos são a distribuição muito restrita e a perda, piora e fragmentação do habitat.\n\n#BiodiversidadeBrasileira #Anfíbios #MataAtlântica",
+        "instagram": "🐸 Rã-manezinha\n🔬 Ischnocnema manezinho\n🌳 Mata Atlântica\n🛡️ Em perigo no Brasil\n\n💡 A Portaria MMA 1.704/2026 mantém a rã-manezinha como Em Perigo, categoria que ela já tinha na lista nacional de 2022. Na avaliação de 2012 era Vulnerável. Os motivos são a distribuição muito restrita e a perda, piora e fragmentação do habitat.\n\n📚 Fontes:\nPortaria MMA 1.704/2026: https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/saiba-mais/documentos-e-downloads/10-portaria-mma-no-1-704-de-16-de-junho-de-2026.pdf\nPeerJ (Oswald et al., 2023): https://pmc.ncbi.nlm.nih.gov/articles/PMC10225124/\nICMBio – Livro Vermelho (via SiBBr): https://specieslist.sibbr.gov.br/speciesListItem/list/drt1572557301581\n📷 André Ambrozio (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Anfíbios #MataAtlântica"
+      }
+    },
+    {
+      "id": "ra-manezinha-06",
+      "categoria": "cultura",
+      "curto": "Em dezembro de 2020, foi aprovada como símbolo do município de Florianópolis.",
+      "longo": "A proposta passou pela Câmara Municipal com base em pesquisa: os autores do estudo genético de 2023 contam que seus resultados apoiaram a lei que fez da rã-manezinha uma espécie-símbolo da cidade.",
+      "fontes": [
+        {
+          "titulo": "Amphibian Ark – Conservation Needs Assessment",
+          "url": "https://www.conservationneeds.org/assessment/1237"
+        },
+        {
+          "titulo": "PeerJ (Oswald et al., 2023)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10225124/"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Amphibian Ark: processo na Câmara para torná-la símbolo de Florianópolis, 'Approved in December 2020'; PeerJ: 'our previous results supported a law for naming Ischnocnema manezinho as a symbol species for the municipality of Florianópolis'. Não achei o número da lei"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/368808228/large.jpeg",
+          "alt": "Uma rã pequena e marrom, quase da cor do chão, espia sob a beira de uma rocha grande. Em volta há terra escura e raízes finas avermelhadas espalhadas.\n\nFoto: Fabrício Mil Homens Riella (CC BY), via iNaturalist: https://www.inaturalist.org/observations/208446097"
+        },
+        "bluesky": {
+          "principal": "🐸 Rã-manezinha\n🔬 Ischnocnema manezinho\n🌳 Mata Atlântica\n🛡️ Em perigo no Brasil\n\n💡 Em dezembro de 2020, foi aprovada como símbolo do município de Florianópolis.",
+          "resposta": "📚 Fonte: Amphibian Ark – Conservation Needs Assessment\nhttps://www.conservationneeds.org/assessment/1237\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/65886\n📷 Fabrício Mil Homens Riella (CC BY)"
+        },
+        "x": "🐸 Rã-manezinha (Ischnocnema manezinho)\n\n💡 Em dezembro de 2020, foi aprovada como símbolo do município de Florianópolis.",
+        "threads": "🐸 Rã-manezinha\n🔬 Ischnocnema manezinho\n🌳 Mata Atlântica\n🛡️ Em perigo no Brasil\n\n💡 A proposta passou pela Câmara Municipal com base em pesquisa: os autores do estudo genético de 2023 contam que seus resultados apoiaram a lei que fez da rã-manezinha uma espécie-símbolo da cidade.",
+        "mastodon": "🐸 Rã-manezinha\n🔬 Ischnocnema manezinho\n🌳 Mata Atlântica\n🛡️ Em perigo no Brasil\n\n💡 A proposta passou pela Câmara Municipal com base em pesquisa: os autores do estudo genético de 2023 contam que seus resultados apoiaram a lei que fez da rã-manezinha uma espécie-símbolo da cidade.\n\n#BiodiversidadeBrasileira #Anfíbios #MataAtlântica",
+        "instagram": "🐸 Rã-manezinha\n🔬 Ischnocnema manezinho\n🌳 Mata Atlântica\n🛡️ Em perigo no Brasil\n\n💡 A proposta passou pela Câmara Municipal com base em pesquisa: os autores do estudo genético de 2023 contam que seus resultados apoiaram a lei que fez da rã-manezinha uma espécie-símbolo da cidade.\n\n📚 Fontes:\nAmphibian Ark – Conservation Needs Assessment: https://www.conservationneeds.org/assessment/1237\nPeerJ (Oswald et al., 2023): https://pmc.ncbi.nlm.nih.gov/articles/PMC10225124/\n📷 Fabrício Mil Homens Riella (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Anfíbios #MataAtlântica"
+      }
+    },
+    {
+      "id": "ra-manezinha-07",
+      "categoria": "ciencia",
+      "curto": "Sob o nome dela se escondiam várias linhagens: as rãs do continente podem ser espécies ainda sem nome.",
+      "longo": "Analisando DNA, medidas e canto de rãs atribuídas à espécie, cientistas encontraram várias linhagens evolutivas, e o teste de validação apoiou sete. Só a da ilha é a rã-manezinha; as do continente precisam de revisão e podem ser outras espécies.",
+      "fontes": [
+        {
+          "titulo": "PeerJ (Oswald et al., 2023)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10225124/"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "PMC10225124: métodos de descoberta acharam 8 a 9 linhagens e o BPP apoiou sete; a discussão fala em seis linhagens independentes (inconsistência do artigo), por isso o curto diz 'várias'; linhagens do continente devem passar por revisão taxonômica"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/314950927/large.jpg",
+          "alt": "Uma rãzinha amarelo-esverdeada com manchas escuras, encolhida numa fenda baixa entre rochas úmidas. Ela aparece de perfil, com o olho escuro e o focinho claro voltados para a direita.\n\nFoto: André Ambrozio (CC BY), via iNaturalist: https://www.inaturalist.org/observations/180773584"
+        },
+        "bluesky": {
+          "principal": "🐸 Rã-manezinha\n🔬 Ischnocnema manezinho\n🌳 Mata Atlântica\n🛡️ Em perigo no Brasil\n\n💡 Sob o nome dela se escondiam várias linhagens: as rãs do continente podem ser espécies ainda sem nome.",
+          "resposta": "📚 Fonte: PeerJ (Oswald et al., 2023)\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC10225124/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/65886\n📷 André Ambrozio (CC BY)"
+        },
+        "x": "🐸 Rã-manezinha (Ischnocnema manezinho)\n\n💡 Sob o nome dela se escondiam várias linhagens: as rãs do continente podem ser espécies ainda sem nome.",
+        "threads": "🐸 Rã-manezinha\n🔬 Ischnocnema manezinho\n🌳 Mata Atlântica\n🛡️ Em perigo no Brasil\n\n💡 Analisando DNA, medidas e canto de rãs atribuídas à espécie, cientistas encontraram várias linhagens evolutivas, e o teste de validação apoiou sete. Só a da ilha é a rã-manezinha; as do continente precisam de revisão e podem ser outras espécies.",
+        "mastodon": "🐸 Rã-manezinha\n🔬 Ischnocnema manezinho\n🌳 Mata Atlântica\n🛡️ Em perigo no Brasil\n\n💡 Analisando DNA, medidas e canto de rãs atribuídas à espécie, cientistas encontraram várias linhagens evolutivas, e o teste de validação apoiou sete. Só a da ilha é a rã-manezinha; as do continente precisam de revisão e podem ser outras espécies.\n\n#BiodiversidadeBrasileira #Anfíbios #MataAtlântica",
+        "instagram": "🐸 Rã-manezinha\n🔬 Ischnocnema manezinho\n🌳 Mata Atlântica\n🛡️ Em perigo no Brasil\n\n💡 Analisando DNA, medidas e canto de rãs atribuídas à espécie, cientistas encontraram várias linhagens evolutivas, e o teste de validação apoiou sete. Só a da ilha é a rã-manezinha; as do continente precisam de revisão e podem ser outras espécies.\n\n📚 Fontes:\nPeerJ (Oswald et al., 2023): https://pmc.ncbi.nlm.nih.gov/articles/PMC10225124/\n📷 André Ambrozio (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Anfíbios #MataAtlântica"
+      }
+    },
+    {
+      "id": "ra-manezinha-08",
+      "categoria": "habitat",
+      "curto": "Vive no folhiço da mata, perto de rochas, e áreas sem floresta não servem para ela.",
+      "longo": "É uma rã de serapilheira, a camada de folhas do chão da floresta, e o estudo de 2023 a descreve como ligada a afloramentos rochosos. Os autores afirmam que áreas sem floresta não são adequadas para a espécie.",
+      "fontes": [
+        {
+          "titulo": "PeerJ (Oswald et al., 2023)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10225124/"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "PMC10225124: 'a leaf-litter frog described from Santa Catarina Island'; I. manezinho sensu lato 'is rupicolous'; 'non-forest areas are not suitable for I. manezinho' | validador: conferido na fonte"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/368808228/large.jpeg",
+          "alt": "Uma rã pequena e marrom, quase da cor do chão, espia sob a beira de uma rocha grande. Em volta há terra escura e raízes finas avermelhadas espalhadas.\n\nFoto: Fabrício Mil Homens Riella (CC BY), via iNaturalist: https://www.inaturalist.org/observations/208446097"
+        },
+        "bluesky": {
+          "principal": "🐸 Rã-manezinha\n🔬 Ischnocnema manezinho\n🌳 Mata Atlântica\n🛡️ Em perigo no Brasil\n\n💡 Vive no folhiço da mata, perto de rochas, e áreas sem floresta não servem para ela.",
+          "resposta": "📚 Fonte: PeerJ (Oswald et al., 2023)\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC10225124/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/65886\n📷 Fabrício Mil Homens Riella (CC BY)"
+        },
+        "x": "🐸 Rã-manezinha (Ischnocnema manezinho)\n\n💡 Vive no folhiço da mata, perto de rochas, e áreas sem floresta não servem para ela.",
+        "threads": "🐸 Rã-manezinha\n🔬 Ischnocnema manezinho\n🌳 Mata Atlântica\n🛡️ Em perigo no Brasil\n\n💡 É uma rã de serapilheira, a camada de folhas do chão da floresta, e o estudo de 2023 a descreve como ligada a afloramentos rochosos. Os autores afirmam que áreas sem floresta não são adequadas para a espécie.",
+        "mastodon": "🐸 Rã-manezinha\n🔬 Ischnocnema manezinho\n🌳 Mata Atlântica\n🛡️ Em perigo no Brasil\n\n💡 É uma rã de serapilheira, a camada de folhas do chão da floresta, e o estudo de 2023 a descreve como ligada a afloramentos rochosos. Os autores afirmam que áreas sem floresta não são adequadas para a espécie.\n\n#BiodiversidadeBrasileira #Anfíbios #MataAtlântica",
+        "instagram": "🐸 Rã-manezinha\n🔬 Ischnocnema manezinho\n🌳 Mata Atlântica\n🛡️ Em perigo no Brasil\n\n💡 É uma rã de serapilheira, a camada de folhas do chão da floresta, e o estudo de 2023 a descreve como ligada a afloramentos rochosos. Os autores afirmam que áreas sem floresta não são adequadas para a espécie.\n\n📚 Fontes:\nPeerJ (Oswald et al., 2023): https://pmc.ncbi.nlm.nih.gov/articles/PMC10225124/\n📷 Fabrício Mil Homens Riella (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Anfíbios #MataAtlântica"
+      }
+    },
+    {
+      "id": "ra-manezinha-09",
+      "categoria": "conservacao",
+      "curto": "Os pedaços de mata onde ela vive estão isolados e cercados por bairros que não param de crescer.",
+      "longo": "A principal ameaça é a expansão urbana da ilha. Os avaliadores da Amphibian Ark consideram a ameaça reversível, porque depende de decisões como as do plano diretor de Florianópolis.",
+      "fontes": [
+        {
+          "titulo": "PeerJ (Oswald et al., 2023)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10225124/"
+        },
+        {
+          "titulo": "Amphibian Ark – Conservation Needs Assessment",
+          "url": "https://www.conservationneeds.org/assessment/1237"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "PeerJ: 'isolated fragments of forest in SCI surrounded by expanding urban areas' e urbanização contínua; Amphibian Ark: 'The main threat to this species is the urban expansion, which is reversible since discussions are currently taking place in developing the city's master plan'"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/314950927/large.jpg",
+          "alt": "Uma rãzinha amarelo-esverdeada com manchas escuras, encolhida numa fenda baixa entre rochas úmidas. Ela aparece de perfil, com o olho escuro e o focinho claro voltados para a direita.\n\nFoto: André Ambrozio (CC BY), via iNaturalist: https://www.inaturalist.org/observations/180773584"
+        },
+        "bluesky": {
+          "principal": "🐸 Rã-manezinha\n🔬 Ischnocnema manezinho\n🌳 Mata Atlântica\n🛡️ Em perigo no Brasil\n\n💡 Os pedaços de mata onde ela vive estão isolados e cercados por bairros que não param de crescer.",
+          "resposta": "📚 Fonte: PeerJ (Oswald et al., 2023)\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC10225124/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/65886\n📷 André Ambrozio (CC BY)"
+        },
+        "x": "🐸 Rã-manezinha (Ischnocnema manezinho)\n\n💡 Os pedaços de mata onde ela vive estão isolados e cercados por bairros que não param de crescer.",
+        "threads": "🐸 Rã-manezinha\n🔬 Ischnocnema manezinho\n🌳 Mata Atlântica\n🛡️ Em perigo no Brasil\n\n💡 A principal ameaça é a expansão urbana da ilha. Os avaliadores da Amphibian Ark consideram a ameaça reversível, porque depende de decisões como as do plano diretor de Florianópolis.",
+        "mastodon": "🐸 Rã-manezinha\n🔬 Ischnocnema manezinho\n🌳 Mata Atlântica\n🛡️ Em perigo no Brasil\n\n💡 A principal ameaça é a expansão urbana da ilha. Os avaliadores da Amphibian Ark consideram a ameaça reversível, porque depende de decisões como as do plano diretor de Florianópolis.\n\n#BiodiversidadeBrasileira #Anfíbios #MataAtlântica",
+        "instagram": "🐸 Rã-manezinha\n🔬 Ischnocnema manezinho\n🌳 Mata Atlântica\n🛡️ Em perigo no Brasil\n\n💡 A principal ameaça é a expansão urbana da ilha. Os avaliadores da Amphibian Ark consideram a ameaça reversível, porque depende de decisões como as do plano diretor de Florianópolis.\n\n📚 Fontes:\nPeerJ (Oswald et al., 2023): https://pmc.ncbi.nlm.nih.gov/articles/PMC10225124/\nAmphibian Ark – Conservation Needs Assessment: https://www.conservationneeds.org/assessment/1237\n📷 André Ambrozio (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Anfíbios #MataAtlântica"
+      }
+    },
+    {
+      "id": "ra-manezinha-10",
+      "categoria": "aparencia",
+      "curto": "Difere da parente Ischnocnema sambaqui por ser menor e não ter saco vocal externo nem tubérculo no calcanhar.",
+      "longo": "As duas espécies são próximas e parecidas. A sambaqui é maior, tem a cabeça mais larga que comprida, um tubérculo no calcanhar e saco vocal externo, traços que faltam na rã-manezinha.",
+      "fontes": [
+        {
+          "titulo": "PeerJ (Oswald et al., 2023)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10225124/"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "PMC10225124: I. sambaqui tem 'larger size, head wider than long, presence of a heel tubercle, and external vocal sac, both absent in I. manezinho' | validador: conferido na fonte"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/368808228/large.jpeg",
+          "alt": "Uma rã pequena e marrom, quase da cor do chão, espia sob a beira de uma rocha grande. Em volta há terra escura e raízes finas avermelhadas espalhadas.\n\nFoto: Fabrício Mil Homens Riella (CC BY), via iNaturalist: https://www.inaturalist.org/observations/208446097"
+        },
+        "bluesky": {
+          "principal": "🐸 Rã-manezinha\n🔬 Ischnocnema manezinho\n🌳 Mata Atlântica\n🛡️ Em perigo no Brasil\n\n💡 Difere da parente Ischnocnema sambaqui por ser menor e não ter saco vocal externo nem tubérculo no calcanhar.",
+          "resposta": "📚 Fonte: PeerJ (Oswald et al., 2023)\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC10225124/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/65886\n📷 Fabrício Mil Homens Riella (CC BY)"
+        },
+        "x": "🐸 Rã-manezinha (Ischnocnema manezinho)\n\n💡 Difere da parente Ischnocnema sambaqui por ser menor e não ter saco vocal externo nem tubérculo no calcanhar.",
+        "threads": "🐸 Rã-manezinha\n🔬 Ischnocnema manezinho\n🌳 Mata Atlântica\n🛡️ Em perigo no Brasil\n\n💡 As duas espécies são próximas e parecidas. A sambaqui é maior, tem a cabeça mais larga que comprida, um tubérculo no calcanhar e saco vocal externo, traços que faltam na rã-manezinha.",
+        "mastodon": "🐸 Rã-manezinha\n🔬 Ischnocnema manezinho\n🌳 Mata Atlântica\n🛡️ Em perigo no Brasil\n\n💡 As duas espécies são próximas e parecidas. A sambaqui é maior, tem a cabeça mais larga que comprida, um tubérculo no calcanhar e saco vocal externo, traços que faltam na rã-manezinha.\n\n#BiodiversidadeBrasileira #Anfíbios #MataAtlântica",
+        "instagram": "🐸 Rã-manezinha\n🔬 Ischnocnema manezinho\n🌳 Mata Atlântica\n🛡️ Em perigo no Brasil\n\n💡 As duas espécies são próximas e parecidas. A sambaqui é maior, tem a cabeça mais larga que comprida, um tubérculo no calcanhar e saco vocal externo, traços que faltam na rã-manezinha.\n\n📚 Fontes:\nPeerJ (Oswald et al., 2023): https://pmc.ncbi.nlm.nih.gov/articles/PMC10225124/\n📷 Fabrício Mil Homens Riella (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Anfíbios #MataAtlântica"
+      }
+    },
+    {
+      "id": "ra-manezinha-11",
+      "categoria": "ciencia",
+      "curto": "A presença dela já foi monitorada pelo DNA encontrado em mosquitos.",
+      "longo": "Já se conhecem a distribuição, o canto e a genética da espécie, e há monitoramento do DNA dela em mosquitos. Ainda faltam estudos sobre a história natural, a reprodução e o tamanho e a tendência da população.",
+      "fontes": [
+        {
+          "titulo": "Amphibian Ark – Conservation Needs Assessment",
+          "url": "https://www.conservationneeds.org/assessment/1237"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Amphibian Ark: 'For this species is already know the distribution, call, genetic and monitoring of DNA in mosquitos. Research is needed on natural history, reproduction, population size and trends.' A fonte não detalha o método"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/314950927/large.jpg",
+          "alt": "Uma rãzinha amarelo-esverdeada com manchas escuras, encolhida numa fenda baixa entre rochas úmidas. Ela aparece de perfil, com o olho escuro e o focinho claro voltados para a direita.\n\nFoto: André Ambrozio (CC BY), via iNaturalist: https://www.inaturalist.org/observations/180773584"
+        },
+        "bluesky": {
+          "principal": "🐸 Rã-manezinha\n🔬 Ischnocnema manezinho\n🌳 Mata Atlântica\n🛡️ Em perigo no Brasil\n\n💡 A presença dela já foi monitorada pelo DNA encontrado em mosquitos.",
+          "resposta": "📚 Fonte: Amphibian Ark – Conservation Needs Assessment\nhttps://www.conservationneeds.org/assessment/1237\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/65886\n📷 André Ambrozio (CC BY)"
+        },
+        "x": "🐸 Rã-manezinha (Ischnocnema manezinho)\n\n💡 A presença dela já foi monitorada pelo DNA encontrado em mosquitos.",
+        "threads": "🐸 Rã-manezinha\n🔬 Ischnocnema manezinho\n🌳 Mata Atlântica\n🛡️ Em perigo no Brasil\n\n💡 Já se conhecem a distribuição, o canto e a genética da espécie, e há monitoramento do DNA dela em mosquitos. Ainda faltam estudos sobre a história natural, a reprodução e o tamanho e a tendência da população.",
+        "mastodon": "🐸 Rã-manezinha\n🔬 Ischnocnema manezinho\n🌳 Mata Atlântica\n🛡️ Em perigo no Brasil\n\n💡 Já se conhecem a distribuição, o canto e a genética da espécie, e há monitoramento do DNA dela em mosquitos. Ainda faltam estudos sobre a história natural, a reprodução e o tamanho e a tendência da população.\n\n#BiodiversidadeBrasileira #Anfíbios #MataAtlântica",
+        "instagram": "🐸 Rã-manezinha\n🔬 Ischnocnema manezinho\n🌳 Mata Atlântica\n🛡️ Em perigo no Brasil\n\n💡 Já se conhecem a distribuição, o canto e a genética da espécie, e há monitoramento do DNA dela em mosquitos. Ainda faltam estudos sobre a história natural, a reprodução e o tamanho e a tendência da população.\n\n📚 Fontes:\nAmphibian Ark – Conservation Needs Assessment: https://www.conservationneeds.org/assessment/1237\n📷 André Ambrozio (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Anfíbios #MataAtlântica"
+      }
+    },
+    {
+      "id": "ra-manezinha-12",
+      "categoria": "conservacao",
+      "curto": "É uma das 21 espécies de anfíbios e répteis do plano nacional do ICMBio para a herpetofauna do Sul.",
+      "longo": "O PAN Herpetofauna do Sul reúne ações de conservação para dez anfíbios, seis lagartos e cinco serpentes ameaçados de extinção na região. A rã-manezinha está entre os anfíbios-alvo do plano.",
+      "fontes": [
+        {
+          "titulo": "ICMBio – PAN Herpetofauna do Sul",
+          "url": "https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/pan-herpetofauna-do-sul/2-ciclo/pan-herpetofauna-do-sul-sumario.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "sumário do PAN (2º ciclo), texto extraído do PDF: 21 espécies-alvo (10 anfíbios, 6 lagartos, 5 serpentes); tabela inclui 'Ischnocnema manezinho VU'"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/368808228/large.jpeg",
+          "alt": "Uma rã pequena e marrom, quase da cor do chão, espia sob a beira de uma rocha grande. Em volta há terra escura e raízes finas avermelhadas espalhadas.\n\nFoto: Fabrício Mil Homens Riella (CC BY), via iNaturalist: https://www.inaturalist.org/observations/208446097"
+        },
+        "bluesky": {
+          "principal": "🐸 Rã-manezinha\n🔬 Ischnocnema manezinho\n🌳 Mata Atlântica\n🛡️ Em perigo no Brasil\n\n💡 É uma das 21 espécies de anfíbios e répteis do plano nacional do ICMBio para a herpetofauna do Sul.",
+          "resposta": "📚 Fonte: ICMBio – PAN Herpetofauna do Sul\nhttps://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/pan-herpetofauna-do-sul/2-ciclo/pan-herpetofauna-do-sul-sumario.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/65886\n📷 Fabrício Mil Homens Riella (CC BY)"
+        },
+        "x": "🐸 Rã-manezinha (Ischnocnema manezinho)\n\n💡 É uma das 21 espécies de anfíbios e répteis do plano nacional do ICMBio para a herpetofauna do Sul.",
+        "threads": "🐸 Rã-manezinha\n🔬 Ischnocnema manezinho\n🌳 Mata Atlântica\n🛡️ Em perigo no Brasil\n\n💡 O PAN Herpetofauna do Sul reúne ações de conservação para dez anfíbios, seis lagartos e cinco serpentes ameaçados de extinção na região. A rã-manezinha está entre os anfíbios-alvo do plano.",
+        "mastodon": "🐸 Rã-manezinha\n🔬 Ischnocnema manezinho\n🌳 Mata Atlântica\n🛡️ Em perigo no Brasil\n\n💡 O PAN Herpetofauna do Sul reúne ações de conservação para dez anfíbios, seis lagartos e cinco serpentes ameaçados de extinção na região. A rã-manezinha está entre os anfíbios-alvo do plano.\n\n#BiodiversidadeBrasileira #Anfíbios #MataAtlântica",
+        "instagram": "🐸 Rã-manezinha\n🔬 Ischnocnema manezinho\n🌳 Mata Atlântica\n🛡️ Em perigo no Brasil\n\n💡 O PAN Herpetofauna do Sul reúne ações de conservação para dez anfíbios, seis lagartos e cinco serpentes ameaçados de extinção na região. A rã-manezinha está entre os anfíbios-alvo do plano.\n\n📚 Fontes:\nICMBio – PAN Herpetofauna do Sul: https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/pan-herpetofauna-do-sul/2-ciclo/pan-herpetofauna-do-sul-sumario.pdf\n📷 Fabrício Mil Homens Riella (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Anfíbios #MataAtlântica"
+      }
+    },
+    {
+      "id": "ra-manezinha-13",
+      "categoria": "ciencia",
+      "curto": "A linhagem da ilha se separou de uma parente próxima há cerca de 2,9 milhões de anos.",
+      "longo": "O estudo genético de 2023 estimou quando a rã-manezinha e uma das linhagens do continente seguiram caminhos separados: por volta de 2,88 milhões de anos atrás, segundo os autores.",
+      "fontes": [
+        {
+          "titulo": "PeerJ (Oswald et al., 2023)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10225124/"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "PMC10225124: divergência entre I. manezinho e a linhagem UCS1 'around 2.88 Ma' | validador: conferido na fonte"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/314950927/large.jpg",
+          "alt": "Uma rãzinha amarelo-esverdeada com manchas escuras, encolhida numa fenda baixa entre rochas úmidas. Ela aparece de perfil, com o olho escuro e o focinho claro voltados para a direita.\n\nFoto: André Ambrozio (CC BY), via iNaturalist: https://www.inaturalist.org/observations/180773584"
+        },
+        "bluesky": {
+          "principal": "🐸 Rã-manezinha\n🔬 Ischnocnema manezinho\n🌳 Mata Atlântica\n🛡️ Em perigo no Brasil\n\n💡 A linhagem da ilha se separou de uma parente próxima há cerca de 2,9 milhões de anos.",
+          "resposta": "📚 Fonte: PeerJ (Oswald et al., 2023)\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC10225124/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/65886\n📷 André Ambrozio (CC BY)"
+        },
+        "x": "🐸 Rã-manezinha (Ischnocnema manezinho)\n\n💡 A linhagem da ilha se separou de uma parente próxima há cerca de 2,9 milhões de anos.",
+        "threads": "🐸 Rã-manezinha\n🔬 Ischnocnema manezinho\n🌳 Mata Atlântica\n🛡️ Em perigo no Brasil\n\n💡 O estudo genético de 2023 estimou quando a rã-manezinha e uma das linhagens do continente seguiram caminhos separados: por volta de 2,88 milhões de anos atrás, segundo os autores.",
+        "mastodon": "🐸 Rã-manezinha\n🔬 Ischnocnema manezinho\n🌳 Mata Atlântica\n🛡️ Em perigo no Brasil\n\n💡 O estudo genético de 2023 estimou quando a rã-manezinha e uma das linhagens do continente seguiram caminhos separados: por volta de 2,88 milhões de anos atrás, segundo os autores.\n\n#BiodiversidadeBrasileira #Anfíbios #MataAtlântica",
+        "instagram": "🐸 Rã-manezinha\n🔬 Ischnocnema manezinho\n🌳 Mata Atlântica\n🛡️ Em perigo no Brasil\n\n💡 O estudo genético de 2023 estimou quando a rã-manezinha e uma das linhagens do continente seguiram caminhos separados: por volta de 2,88 milhões de anos atrás, segundo os autores.\n\n📚 Fontes:\nPeerJ (Oswald et al., 2023): https://pmc.ncbi.nlm.nih.gov/articles/PMC10225124/\n📷 André Ambrozio (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Anfíbios #MataAtlântica"
+      }
+    },
+    {
+      "id": "ra-manezinha-14",
+      "categoria": "conservacao",
+      "curto": "Metade dos pontos conhecidos dela fica numa área protegida municipal, que ainda permite várias atividades humanas.",
+      "longo": "No estudo de 2023, dois dos quatro registros da espécie caíram numa área protegida do município que não se enquadra no Sistema Nacional de Unidades de Conservação. Ela é citada nos parques municipais da Lagoa do Peri e do Maciço da Costeira.",
+      "fontes": [
+        {
+          "titulo": "PeerJ (Oswald et al., 2023)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10225124/"
+        },
+        {
+          "titulo": "Amphibian Ark – Conservation Needs Assessment",
+          "url": "https://www.conservationneeds.org/assessment/1237"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "PeerJ: 'Two of the four occurrence records ... coincide with a municipal protected area, they do not fit into the National System of Protected Areas (SNUC)', que permite várias atividades humanas; Amphibian Ark: ocorre nos Parques Municipais da Lagoa do Peri e do Maciço da Costeira | validador: conferido na fonte"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/368808228/large.jpeg",
+          "alt": "Uma rã pequena e marrom, quase da cor do chão, espia sob a beira de uma rocha grande. Em volta há terra escura e raízes finas avermelhadas espalhadas.\n\nFoto: Fabrício Mil Homens Riella (CC BY), via iNaturalist: https://www.inaturalist.org/observations/208446097"
+        },
+        "bluesky": {
+          "principal": "🐸 Rã-manezinha\n🔬 Ischnocnema manezinho\n🌳 Mata Atlântica\n🛡️ Em perigo no Brasil\n\n💡 Metade dos pontos conhecidos dela fica numa área protegida municipal, que ainda permite várias atividades humanas.",
+          "resposta": "📚 Fonte: PeerJ (Oswald et al., 2023)\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC10225124/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/65886\n📷 Fabrício Mil Homens Riella (CC BY)"
+        },
+        "x": "🐸 Rã-manezinha (Ischnocnema manezinho)\n\n💡 Metade dos pontos conhecidos dela fica numa área protegida municipal, que ainda permite várias atividades humanas.",
+        "threads": "🐸 Rã-manezinha\n🔬 Ischnocnema manezinho\n🌳 Mata Atlântica\n🛡️ Em perigo no Brasil\n\n💡 No estudo de 2023, dois dos quatro registros da espécie caíram numa área protegida do município que não se enquadra no Sistema Nacional de Unidades de Conservação. Ela é citada nos parques municipais da Lagoa do Peri e do Maciço da Costeira.",
+        "mastodon": "🐸 Rã-manezinha\n🔬 Ischnocnema manezinho\n🌳 Mata Atlântica\n🛡️ Em perigo no Brasil\n\n💡 No estudo de 2023, dois dos quatro registros da espécie caíram numa área protegida do município que não se enquadra no Sistema Nacional de Unidades de Conservação. Ela é citada nos parques municipais da Lagoa do Peri e do Maciço da Costeira.\n\n#BiodiversidadeBrasileira #Anfíbios #MataAtlântica",
+        "instagram": "🐸 Rã-manezinha\n🔬 Ischnocnema manezinho\n🌳 Mata Atlântica\n🛡️ Em perigo no Brasil\n\n💡 No estudo de 2023, dois dos quatro registros da espécie caíram numa área protegida do município que não se enquadra no Sistema Nacional de Unidades de Conservação. Ela é citada nos parques municipais da Lagoa do Peri e do Maciço da Costeira.\n\n📚 Fontes:\nPeerJ (Oswald et al., 2023): https://pmc.ncbi.nlm.nih.gov/articles/PMC10225124/\nAmphibian Ark – Conservation Needs Assessment: https://www.conservationneeds.org/assessment/1237\n📷 Fabrício Mil Homens Riella (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Anfíbios #MataAtlântica"
+      }
+    },
+    {
+      "id": "ra-manezinha-15",
+      "categoria": "curiosidade",
+      "curto": "O gênero dela tem 39 espécies, e cerca de 15% foram descritas em apenas cinco anos.",
+      "longo": "As rãs Ischnocnema vivem na Mata Atlântica, do Nordeste ao Sul do Brasil, e chegam ao nordeste da Argentina. Muitas só foram reconhecidas pela ciência há pouco tempo, sinal de que o grupo ainda esconde diversidade.",
+      "fontes": [
+        {
+          "titulo": "PeerJ (Oswald et al., 2023)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10225124/"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "PMC10225124: 'The genus comprises 39 species' (Frost 2023); 'Around 15% of them have been described in the last five years'; distribuição na Mata Atlântica do Nordeste ao Sul, nordeste da Argentina e talvez Paraguai | validador: conferido na fonte"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/314950927/large.jpg",
+          "alt": "Uma rãzinha amarelo-esverdeada com manchas escuras, encolhida numa fenda baixa entre rochas úmidas. Ela aparece de perfil, com o olho escuro e o focinho claro voltados para a direita.\n\nFoto: André Ambrozio (CC BY), via iNaturalist: https://www.inaturalist.org/observations/180773584"
+        },
+        "bluesky": {
+          "principal": "🐸 Rã-manezinha\n🔬 Ischnocnema manezinho\n🌳 Mata Atlântica\n🛡️ Em perigo no Brasil\n\n💡 O gênero dela tem 39 espécies, e cerca de 15% foram descritas em apenas cinco anos.",
+          "resposta": "📚 Fonte: PeerJ (Oswald et al., 2023)\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC10225124/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/65886\n📷 André Ambrozio (CC BY)"
+        },
+        "x": "🐸 Rã-manezinha (Ischnocnema manezinho)\n\n💡 O gênero dela tem 39 espécies, e cerca de 15% foram descritas em apenas cinco anos.",
+        "threads": "🐸 Rã-manezinha\n🔬 Ischnocnema manezinho\n🌳 Mata Atlântica\n🛡️ Em perigo no Brasil\n\n💡 As rãs Ischnocnema vivem na Mata Atlântica, do Nordeste ao Sul do Brasil, e chegam ao nordeste da Argentina. Muitas só foram reconhecidas pela ciência há pouco tempo, sinal de que o grupo ainda esconde diversidade.",
+        "mastodon": "🐸 Rã-manezinha\n🔬 Ischnocnema manezinho\n🌳 Mata Atlântica\n🛡️ Em perigo no Brasil\n\n💡 As rãs Ischnocnema vivem na Mata Atlântica, do Nordeste ao Sul do Brasil, e chegam ao nordeste da Argentina. Muitas só foram reconhecidas pela ciência há pouco tempo, sinal de que o grupo ainda esconde diversidade.\n\n#BiodiversidadeBrasileira #Anfíbios #MataAtlântica",
+        "instagram": "🐸 Rã-manezinha\n🔬 Ischnocnema manezinho\n🌳 Mata Atlântica\n🛡️ Em perigo no Brasil\n\n💡 As rãs Ischnocnema vivem na Mata Atlântica, do Nordeste ao Sul do Brasil, e chegam ao nordeste da Argentina. Muitas só foram reconhecidas pela ciência há pouco tempo, sinal de que o grupo ainda esconde diversidade.\n\n📚 Fontes:\nPeerJ (Oswald et al., 2023): https://pmc.ncbi.nlm.nih.gov/articles/PMC10225124/\n📷 André Ambrozio (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Anfíbios #MataAtlântica"
+      }
+    },
+    {
+      "id": "ra-manezinha-16",
+      "categoria": "conservacao",
+      "curto": "Por precisar de muita umidade, ela também pode sofrer com as mudanças do clima.",
+      "longo": "A avaliação da Amphibian Ark cita as mudanças climáticas como ameaça potencial, por causa da exigência de umidade da espécie. Um estudo de 2025 com 16 rãs do gênero projetou perdas de área para várias delas e apontou as áreas protegidas como refúgios.",
+      "fontes": [
+        {
+          "titulo": "Amphibian Ark – Conservation Needs Assessment",
+          "url": "https://www.conservationneeds.org/assessment/1237"
+        },
+        {
+          "titulo": "Biodiversity and Conservation (Fontana et al., 2025)",
+          "url": "https://www.conservationgateway.org/collections/biodiversity/atlantic-forest-ischnocnema-frogs-climate-change-distribution-protected-areas/"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Amphibian Ark: 'Climate change is also a potential threat due the especific umidity requirements of this species'; Fontana et al. 2025 (resumo no Conservation Gateway): 16 espécies, cenários 2050/2090, perdas de área para algumas, áreas protegidas como 'strongholds'. O resumo não dá números desta espécie"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/368808228/large.jpeg",
+          "alt": "Uma rã pequena e marrom, quase da cor do chão, espia sob a beira de uma rocha grande. Em volta há terra escura e raízes finas avermelhadas espalhadas.\n\nFoto: Fabrício Mil Homens Riella (CC BY), via iNaturalist: https://www.inaturalist.org/observations/208446097"
+        },
+        "bluesky": {
+          "principal": "🐸 Rã-manezinha\n🔬 Ischnocnema manezinho\n🌳 Mata Atlântica\n🛡️ Em perigo no Brasil\n\n💡 Por precisar de muita umidade, ela também pode sofrer com as mudanças do clima.",
+          "resposta": "📚 Fonte: Amphibian Ark – Conservation Needs Assessment\nhttps://www.conservationneeds.org/assessment/1237\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/65886\n📷 Fabrício Mil Homens Riella (CC BY)"
+        },
+        "x": "🐸 Rã-manezinha (Ischnocnema manezinho)\n\n💡 Por precisar de muita umidade, ela também pode sofrer com as mudanças do clima.",
+        "threads": "🐸 Rã-manezinha\n🔬 Ischnocnema manezinho\n🌳 Mata Atlântica\n🛡️ Em perigo no Brasil\n\n💡 A avaliação da Amphibian Ark cita as mudanças climáticas como ameaça potencial, por causa da exigência de umidade da espécie. Um estudo de 2025 com 16 rãs do gênero projetou perdas de área para várias delas e apontou as áreas protegidas como refúgios.",
+        "mastodon": "🐸 Rã-manezinha\n🔬 Ischnocnema manezinho\n🌳 Mata Atlântica\n🛡️ Em perigo no Brasil\n\n💡 A avaliação da Amphibian Ark cita as mudanças climáticas como ameaça potencial, por causa da exigência de umidade da espécie. Um estudo de 2025 com 16 rãs do gênero projetou perdas de área para várias delas e apontou as áreas protegidas como refúgios.\n\n#BiodiversidadeBrasileira #Anfíbios #MataAtlântica",
+        "instagram": "🐸 Rã-manezinha\n🔬 Ischnocnema manezinho\n🌳 Mata Atlântica\n🛡️ Em perigo no Brasil\n\n💡 A avaliação da Amphibian Ark cita as mudanças climáticas como ameaça potencial, por causa da exigência de umidade da espécie. Um estudo de 2025 com 16 rãs do gênero projetou perdas de área para várias delas e apontou as áreas protegidas como refúgios.\n\n📚 Fontes:\nAmphibian Ark – Conservation Needs Assessment: https://www.conservationneeds.org/assessment/1237\nBiodiversity and Conservation (Fontana et al., 2025): https://www.conservationgateway.org/collections/biodiversity/atlantic-forest-ischnocnema-frogs-climate-change-distribution-protected-areas/\n📷 Fabrício Mil Homens Riella (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Anfíbios #MataAtlântica"
+      }
+    },
+    {
+      "id": "ra-manezinha-17",
+      "categoria": "como-ajudar",
+      "curto": "Em Florianópolis, quem vê ou ouve a rã-touro invasora deve avisar a Floram, sem tentar capturá-la.",
+      "longo": "A rã-touro, espécie exótica, come outras rãs, disputa alimento com as nativas e pode transmitir o fungo quitrídio e o ranavírus a anfíbios. A orientação é não manejar o animal e avisar a Floram pelo (48) 3237-5660.",
+      "fontes": [
+        {
+          "titulo": "NSC Total",
+          "url": "https://www.nsctotal.com.br/noticias/ra-invasora-o-que-fazer-ao-encontrar-a-especie-que-imita-um-boi-em-florianopolis"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "NSC Total (05/06/2026): não manejar por conta própria, contatar a Floram (fdepuc.floram@gmail.com, (48) 3237-5660); rã-touro compete com nativas, preda rãs, ligada à quitridiomicose e ao ranavírus. A matéria não cita a rã-manezinha: a ligação é por ser ação para os anfíbios nativos da ilha"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/314950927/large.jpg",
+          "alt": "Uma rãzinha amarelo-esverdeada com manchas escuras, encolhida numa fenda baixa entre rochas úmidas. Ela aparece de perfil, com o olho escuro e o focinho claro voltados para a direita.\n\nFoto: André Ambrozio (CC BY), via iNaturalist: https://www.inaturalist.org/observations/180773584"
+        },
+        "bluesky": {
+          "principal": "🐸 Rã-manezinha\n🔬 Ischnocnema manezinho\n🌳 Mata Atlântica\n🛡️ Em perigo no Brasil\n\n💡 Em Florianópolis, quem vê ou ouve a rã-touro invasora deve avisar a Floram, sem tentar capturá-la.",
+          "resposta": "📚 Fonte: NSC Total\nhttps://www.nsctotal.com.br/noticias/ra-invasora-o-que-fazer-ao-encontrar-a-especie-que-imita-um-boi-em-florianopolis\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/65886\n📷 André Ambrozio (CC BY)"
+        },
+        "x": "🐸 Rã-manezinha (Ischnocnema manezinho)\n\n💡 Em Florianópolis, quem vê ou ouve a rã-touro invasora deve avisar a Floram, sem tentar capturá-la.",
+        "threads": "🐸 Rã-manezinha\n🔬 Ischnocnema manezinho\n🌳 Mata Atlântica\n🛡️ Em perigo no Brasil\n\n💡 A rã-touro, espécie exótica, come outras rãs, disputa alimento com as nativas e pode transmitir o fungo quitrídio e o ranavírus a anfíbios. A orientação é não manejar o animal e avisar a Floram pelo (48) 3237-5660.",
+        "mastodon": "🐸 Rã-manezinha\n🔬 Ischnocnema manezinho\n🌳 Mata Atlântica\n🛡️ Em perigo no Brasil\n\n💡 A rã-touro, espécie exótica, come outras rãs, disputa alimento com as nativas e pode transmitir o fungo quitrídio e o ranavírus a anfíbios. A orientação é não manejar o animal e avisar a Floram pelo (48) 3237-5660.\n\n#BiodiversidadeBrasileira #Anfíbios #MataAtlântica",
+        "instagram": "🐸 Rã-manezinha\n🔬 Ischnocnema manezinho\n🌳 Mata Atlântica\n🛡️ Em perigo no Brasil\n\n💡 A rã-touro, espécie exótica, come outras rãs, disputa alimento com as nativas e pode transmitir o fungo quitrídio e o ranavírus a anfíbios. A orientação é não manejar o animal e avisar a Floram pelo (48) 3237-5660.\n\n📚 Fontes:\nNSC Total: https://www.nsctotal.com.br/noticias/ra-invasora-o-que-fazer-ao-encontrar-a-especie-que-imita-um-boi-em-florianopolis\n📷 André Ambrozio (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Anfíbios #MataAtlântica"
+      }
+    }
+  ],
+  "atualizado_em": "2026-12-10",
+  "inaturalist_taxon_id": 65886,
+  "ids": {
+    "jbrj": "90142",
+    "inaturalist": 65886,
+    "wikidata": "Q28023183"
+  },
+  "ficha": {
+    "medidas": [
+      {
+        "atributo": "comprimento_rostro_cloaca",
+        "valor": 3.48,
+        "unidade": "cm",
+        "nota": "tamanho adulto máximo (comprimento rostro-cloacal (CRC)); convertido de mm",
+        "fontes": [
+          {
+            "titulo": "AmphiBIO",
+            "url": "https://doi.org/10.6084/m9.figshare.4644424",
+            "licenca": "CC BY 4.0 (declarada no artigo, seção Data Records; o registro do figshare não preenche o campo de licença)",
+            "versao": "v1 (figshare, 06/07/2017)"
+          }
+        ],
+        "origem": "base"
+      }
+    ],
+    "verificacao": {
+      "status": "pendente",
+      "nota": "Preenchida por script (lotes/enriquecer.mjs) a partir de fontes/base/atributos.jsonl; valores das bases citadas, ainda não conferidos.",
+      "origem": "base"
+    }
+  }
+}

@@ -1,0 +1,694 @@
+{
+  "id": "mico-estrela",
+  "nome": "mico-estrela",
+  "artigo": "o",
+  "cientifico": "Callithrix penicillata",
+  "grupo": "mamifero",
+  "emoji": "🐒",
+  "tipo": "conhecida",
+  "outros_nomes": [
+    "sagui-de-tufos-pretos",
+    "sagui-do-cerrado",
+    "sagui"
+  ],
+  "biomas": [
+    "Cerrado",
+    "Mata Atlântica",
+    "Caatinga"
+  ],
+  "endemica_brasil": true,
+  "status_brasil": {
+    "sigla": "LC",
+    "fonte": {
+      "titulo": "ICMBio – avaliação de risco",
+      "url": "https://www.gov.br/icmbio/pt-br/assuntos/centros-de-pesquisa/primatas-brasileiros/arquivos/fichas_primatas/CALLITRICHIDAE/ficha_callithrix_penicillata.pdf"
+    },
+    "nota": "Menos Preocupante (LC) na ficha de avaliação do risco de extinção do ICMBio/CPB (Rímoli, Pereira & Valle), conferida no PDF em 10/12/2026; a cópia local da lista do Livro Vermelho no SiBBr (drt1572557301581) traz LC, avaliação de 2013. Não consta do Anexo I da Portaria MMA 1.704/2026 (conferido no texto do PDF: do gênero só C. aurita EN e C. flaviceps CR). A ficha diz que é endêmico do Brasil, nativo em BA, GO, MS, MA, MG, PI, SP e DF e introduzido em ES, RJ, PR e SC; biomas: Cerrado (principal), Mata Atlântica e Caatinga. Na lista de SP de 1998 (SiBBr) aparecia como VU; listas estaduais recentes o tratam como exótico invasor fora da área original."
+  },
+  "fotos": [
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/344449429/large.jpeg",
+      "autor": "Liu Idárraga Orozco",
+      "licenca": "cc-by-sa",
+      "link": "https://www.inaturalist.org/observations/195751460",
+      "largura": 2048,
+      "altura": 1536,
+      "descricao": "Um mico-estrela deitado num galho grosso coberto de liquens, com a cara clara, a mancha branca na testa e os tufos pretos ao lado das orelhas. Junto ao corpo cinza listrado há outro sagui menor encolhido."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/367502283/large.jpg",
+      "autor": "Bruno Siqueira",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/207747266",
+      "largura": 800,
+      "altura": 1200,
+      "descricao": "Um mico-estrela agachado sobre colmos de bambu, olhando para a câmera, com a mancha branca na testa, tufos pretos nas orelhas e a cauda anelada de cinza e preto pendurada."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/532038432/large.jpg",
+      "autor": "Cristina Sininho Sa",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/295533935",
+      "largura": 2048,
+      "altura": 1366,
+      "descricao": "Um mico-estrela de frente, com as mãos de dedos compridos apoiadas na ponta de uma tábua de madeira. Tem olhos alaranjados, mancha branca na testa e tufos pretos longos nas orelhas; o fundo é verde desfocado."
+    }
+  ],
+  "fatos": [
+    {
+      "id": "mico-estrela-01",
+      "categoria": "alimentacao",
+      "curto": "Tem dentes em forma de cinzel para furar troncos e beber a goma que escorre das árvores.",
+      "longo": "Os incisivos são compridos e os caninos curtos, formando uma espécie de cinzel. O sagui usa os dentes de baixo para roer a casca, abre pequenos buracos e volta depois para lamber a goma. Cada grupo pode ter uma árvore preferida para isso.",
+      "fontes": [
+        {
+          "titulo": "Dissertação UnB (Süffert, 2008)",
+          "url": "https://repositorio.unb.br/bitstream/10482/3457/1/2008_NadjaRomeraSuffert_orig.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Dissertação (UnB, 2008), resumo e introdução: incisivos compridos e caninos curtos em forma de cinzel (Hershkovitz 1977); furos feitos com a dentição inferior; cada grupo pode escolher uma árvore preferencial de goma. | validador: conferido na fonte; longo corrigido: a dissertação diz \"incisivos superiores compridos\" (Hershkovitz 1977) e furos feitos com a dentição inferior, e não \"incisivos inferiores compridos\""
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/344449429/large.jpeg",
+          "alt": "Um mico-estrela deitado num galho grosso coberto de liquens, com a cara clara, a mancha branca na testa e os tufos pretos ao lado das orelhas. Junto ao corpo cinza listrado há outro sagui menor encolhido.\n\nFoto: Liu Idárraga Orozco (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/195751460"
+        },
+        "bluesky": {
+          "principal": "🐒 Mico-estrela\n🔬 Callithrix penicillata\n🌳 Cerrado · Mata Atlântica · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Tem dentes em forma de cinzel para furar troncos e beber a goma que escorre das árvores.",
+          "resposta": "📚 Fonte: Dissertação UnB (Süffert, 2008)\nhttps://repositorio.unb.br/bitstream/10482/3457/1/2008_NadjaRomeraSuffert_orig.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/43374\n📷 Liu Idárraga Orozco (CC BY-SA)"
+        },
+        "x": "🐒 Mico-estrela (Callithrix penicillata)\n\n💡 Tem dentes em forma de cinzel para furar troncos e beber a goma que escorre das árvores.",
+        "threads": "🐒 Mico-estrela\n🔬 Callithrix penicillata\n🌳 Cerrado · Mata Atlântica · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Os incisivos são compridos e os caninos curtos, formando uma espécie de cinzel. O sagui usa os dentes de baixo para roer a casca, abre pequenos buracos e volta depois para lamber a goma. Cada grupo pode ter uma árvore preferida para isso.",
+        "mastodon": "🐒 Mico-estrela\n🔬 Callithrix penicillata\n🌳 Cerrado · Mata Atlântica · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Os incisivos são compridos e os caninos curtos, formando uma espécie de cinzel. O sagui usa os dentes de baixo para roer a casca, abre pequenos buracos e volta depois para lamber a goma. Cada grupo pode ter uma árvore preferida para isso.\n\n#BiodiversidadeBrasileira #Mamíferos #Cerrado",
+        "instagram": "🐒 Mico-estrela\n🔬 Callithrix penicillata\n🌳 Cerrado · Mata Atlântica · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Os incisivos são compridos e os caninos curtos, formando uma espécie de cinzel. O sagui usa os dentes de baixo para roer a casca, abre pequenos buracos e volta depois para lamber a goma. Cada grupo pode ter uma árvore preferida para isso.\n\n📚 Fontes:\nDissertação UnB (Süffert, 2008): https://repositorio.unb.br/bitstream/10482/3457/1/2008_NadjaRomeraSuffert_orig.pdf\n📷 Liu Idárraga Orozco (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Cerrado"
+      }
+    },
+    {
+      "id": "mico-estrela-02",
+      "categoria": "aparencia",
+      "curto": "Em vez de unhas, tem garras em quase todos os dedos, e por isso consegue ficar grudado na vertical num tronco.",
+      "longo": "Só o dedão do pé tem unha. As garras permitem que o sagui passe longos períodos pendurado de lado no tronco, posição que ele usa para roer a casca e explorar os furos de goma.",
+      "fontes": [
+        {
+          "titulo": "Dissertação UnB (Süffert, 2008)",
+          "url": "https://repositorio.unb.br/bitstream/10482/3457/1/2008_NadjaRomeraSuffert_orig.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Dissertação, introdução: garras no lugar de unhas, exceto no hálux, permitindo posição vertical em troncos por longos períodos (Passamani 1996). | validador: conferido na fonte"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/367502283/large.jpg",
+          "alt": "Um mico-estrela agachado sobre colmos de bambu, olhando para a câmera, com a mancha branca na testa, tufos pretos nas orelhas e a cauda anelada de cinza e preto pendurada.\n\nFoto: Bruno Siqueira (CC BY), via iNaturalist: https://www.inaturalist.org/observations/207747266"
+        },
+        "bluesky": {
+          "principal": "🐒 Mico-estrela\n🔬 Callithrix penicillata\n🌳 Cerrado · Mata Atlântica · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Em vez de unhas, tem garras em quase todos os dedos, e por isso consegue ficar grudado na vertical num tronco.",
+          "resposta": "📚 Fonte: Dissertação UnB (Süffert, 2008)\nhttps://repositorio.unb.br/bitstream/10482/3457/1/2008_NadjaRomeraSuffert_orig.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/43374\n📷 Bruno Siqueira (CC BY)"
+        },
+        "x": "🐒 Mico-estrela (Callithrix penicillata)\n\n💡 Em vez de unhas, tem garras em quase todos os dedos, e por isso consegue ficar grudado na vertical num tronco.",
+        "threads": "🐒 Mico-estrela\n🔬 Callithrix penicillata\n🌳 Cerrado · Mata Atlântica · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Só o dedão do pé tem unha. As garras permitem que o sagui passe longos períodos pendurado de lado no tronco, posição que ele usa para roer a casca e explorar os furos de goma.",
+        "mastodon": "🐒 Mico-estrela\n🔬 Callithrix penicillata\n🌳 Cerrado · Mata Atlântica · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Só o dedão do pé tem unha. As garras permitem que o sagui passe longos períodos pendurado de lado no tronco, posição que ele usa para roer a casca e explorar os furos de goma.\n\n#BiodiversidadeBrasileira #Mamíferos #Cerrado",
+        "instagram": "🐒 Mico-estrela\n🔬 Callithrix penicillata\n🌳 Cerrado · Mata Atlântica · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Só o dedão do pé tem unha. As garras permitem que o sagui passe longos períodos pendurado de lado no tronco, posição que ele usa para roer a casca e explorar os furos de goma.\n\n📚 Fontes:\nDissertação UnB (Süffert, 2008): https://repositorio.unb.br/bitstream/10482/3457/1/2008_NadjaRomeraSuffert_orig.pdf\n📷 Bruno Siqueira (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Cerrado"
+      }
+    },
+    {
+      "id": "mico-estrela-03",
+      "categoria": "alimentacao",
+      "curto": "A goma das árvores pode chegar a ser até 80% do que ele come, e garante energia na seca.",
+      "longo": "A dieta inclui frutas, flores, néctar, insetos, aranhas e pequenos vertebrados, mas a goma é usada todos os dias. Na estação seca, quando há poucas frutas, ela vira a fonte de energia quase exclusiva.",
+      "fontes": [
+        {
+          "titulo": "Dissertação UnB (Süffert, 2008)",
+          "url": "https://repositorio.unb.br/bitstream/10482/3457/1/2008_NadjaRomeraSuffert_orig.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Dissertação, introdução: exsudatos podem compor até 80% da dieta (Miranda 1997); goma como fonte de energia quase exclusiva na estação seca; uso diário. Outra fonte da busca falava em até 70%: usado 'até 80%' como diz a fonte lida, revisor pode preferir o valor menor."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/532038432/large.jpg",
+          "alt": "Um mico-estrela de frente, com as mãos de dedos compridos apoiadas na ponta de uma tábua de madeira. Tem olhos alaranjados, mancha branca na testa e tufos pretos longos nas orelhas; o fundo é verde desfocado.\n\nFoto: Cristina Sininho Sa (CC BY), via iNaturalist: https://www.inaturalist.org/observations/295533935"
+        },
+        "bluesky": {
+          "principal": "🐒 Mico-estrela\n🔬 Callithrix penicillata\n🌳 Cerrado · Mata Atlântica · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 A goma das árvores pode chegar a ser até 80% do que ele come, e garante energia na seca.",
+          "resposta": "📚 Fonte: Dissertação UnB (Süffert, 2008)\nhttps://repositorio.unb.br/bitstream/10482/3457/1/2008_NadjaRomeraSuffert_orig.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/43374\n📷 Cristina Sininho Sa (CC BY)"
+        },
+        "x": "🐒 Mico-estrela (Callithrix penicillata)\n\n💡 A goma das árvores pode chegar a ser até 80% do que ele come, e garante energia na seca.",
+        "threads": "🐒 Mico-estrela\n🔬 Callithrix penicillata\n🌳 Cerrado · Mata Atlântica · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 A dieta inclui frutas, flores, néctar, insetos, aranhas e pequenos vertebrados, mas a goma é usada todos os dias. Na estação seca, quando há poucas frutas, ela vira a fonte de energia quase exclusiva.",
+        "mastodon": "🐒 Mico-estrela\n🔬 Callithrix penicillata\n🌳 Cerrado · Mata Atlântica · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 A dieta inclui frutas, flores, néctar, insetos, aranhas e pequenos vertebrados, mas a goma é usada todos os dias. Na estação seca, quando há poucas frutas, ela vira a fonte de energia quase exclusiva.\n\n#BiodiversidadeBrasileira #Mamíferos #Cerrado",
+        "instagram": "🐒 Mico-estrela\n🔬 Callithrix penicillata\n🌳 Cerrado · Mata Atlântica · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 A dieta inclui frutas, flores, néctar, insetos, aranhas e pequenos vertebrados, mas a goma é usada todos os dias. Na estação seca, quando há poucas frutas, ela vira a fonte de energia quase exclusiva.\n\n📚 Fontes:\nDissertação UnB (Süffert, 2008): https://repositorio.unb.br/bitstream/10482/3457/1/2008_NadjaRomeraSuffert_orig.pdf\n📷 Cristina Sininho Sa (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Cerrado"
+      }
+    },
+    {
+      "id": "mico-estrela-04",
+      "categoria": "reproducao",
+      "curto": "Gêmeos são a regra, e o grupo todo ajuda a carregar os filhotes nas costas.",
+      "longo": "Normalmente só um casal dominante se reproduz no grupo, e cada parto costuma ter dois filhotes. O transporte dos bebês é dividido entre os membros, o que alivia o alto gasto de energia da mãe.",
+      "fontes": [
+        {
+          "titulo": "Dissertação UnB (Süffert, 2008)",
+          "url": "https://repositorio.unb.br/bitstream/10482/3457/1/2008_NadjaRomeraSuffert_orig.pdf"
+        },
+        {
+          "titulo": "Animal Diversity Web",
+          "url": "https://animaldiversity.org/accounts/Callithrix_penicillata/"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Süffert: casal dominante que reproduz, carregamento cooperativo de filhotes por todos os membros, dois nascimentos de gêmeos por ano (Fedigan 1992). ADW: média de 2 filhotes, irmãos mais velhos ajudam a criar."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/344449429/large.jpeg",
+          "alt": "Um mico-estrela deitado num galho grosso coberto de liquens, com a cara clara, a mancha branca na testa e os tufos pretos ao lado das orelhas. Junto ao corpo cinza listrado há outro sagui menor encolhido.\n\nFoto: Liu Idárraga Orozco (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/195751460"
+        },
+        "bluesky": {
+          "principal": "🐒 Mico-estrela\n🔬 Callithrix penicillata\n🌳 Cerrado · Mata Atlântica · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Gêmeos são a regra, e o grupo todo ajuda a carregar os filhotes nas costas.",
+          "resposta": "📚 Fonte: Dissertação UnB (Süffert, 2008)\nhttps://repositorio.unb.br/bitstream/10482/3457/1/2008_NadjaRomeraSuffert_orig.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/43374\n📷 Liu Idárraga Orozco (CC BY-SA)"
+        },
+        "x": "🐒 Mico-estrela (Callithrix penicillata)\n\n💡 Gêmeos são a regra, e o grupo todo ajuda a carregar os filhotes nas costas.",
+        "threads": "🐒 Mico-estrela\n🔬 Callithrix penicillata\n🌳 Cerrado · Mata Atlântica · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Normalmente só um casal dominante se reproduz no grupo, e cada parto costuma ter dois filhotes. O transporte dos bebês é dividido entre os membros, o que alivia o alto gasto de energia da mãe.",
+        "mastodon": "🐒 Mico-estrela\n🔬 Callithrix penicillata\n🌳 Cerrado · Mata Atlântica · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Normalmente só um casal dominante se reproduz no grupo, e cada parto costuma ter dois filhotes. O transporte dos bebês é dividido entre os membros, o que alivia o alto gasto de energia da mãe.\n\n#BiodiversidadeBrasileira #Mamíferos #Cerrado",
+        "instagram": "🐒 Mico-estrela\n🔬 Callithrix penicillata\n🌳 Cerrado · Mata Atlântica · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Normalmente só um casal dominante se reproduz no grupo, e cada parto costuma ter dois filhotes. O transporte dos bebês é dividido entre os membros, o que alivia o alto gasto de energia da mãe.\n\n📚 Fontes:\nDissertação UnB (Süffert, 2008): https://repositorio.unb.br/bitstream/10482/3457/1/2008_NadjaRomeraSuffert_orig.pdf\nAnimal Diversity Web: https://animaldiversity.org/accounts/Callithrix_penicillata/\n📷 Liu Idárraga Orozco (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Cerrado"
+      }
+    },
+    {
+      "id": "mico-estrela-05",
+      "categoria": "conservacao",
+      "curto": "Solto fora de casa, virou invasor e se mistura com o sagui-da-serra-escuro, um primata ameaçado da Mata Atlântica.",
+      "longo": "Saguis do tráfico e solturas erradas se espalharam pelo Sudeste e geram híbridos com o sagui-da-serra-escuro (Em Perigo). Cerca de 17% da área original dessa espécie já é ocupada por saguis de fora e híbridos.",
+      "fontes": [
+        {
+          "titulo": "ICMBio – sagui-da-serra-escuro",
+          "url": "https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/programa-de-manejo-populacional/sagui-da-serra-escuro/ficha-callithrix-aurita.pdf"
+        },
+        {
+          "titulo": "ICMBio – avaliação de risco",
+          "url": "https://www.gov.br/icmbio/pt-br/assuntos/centros-de-pesquisa/primatas-brasileiros/arquivos/fichas_primatas/CALLITRICHIDAE/ficha_callithrix_penicillata.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Ficha de C. aurita (ICMBio): competição e hibridação com invasoras como C. penicillata e C. jacchus; 17% da área original ocupada por alóctones e híbridos. Ficha de C. penicillata: introduções por 'liberação equivocada de indivíduos confiscados' e possível substituição de calitriquídeos nativos."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/367502283/large.jpg",
+          "alt": "Um mico-estrela agachado sobre colmos de bambu, olhando para a câmera, com a mancha branca na testa, tufos pretos nas orelhas e a cauda anelada de cinza e preto pendurada.\n\nFoto: Bruno Siqueira (CC BY), via iNaturalist: https://www.inaturalist.org/observations/207747266"
+        },
+        "bluesky": {
+          "principal": "🐒 Mico-estrela\n🔬 Callithrix penicillata\n🌳 Cerrado · Mata Atlântica · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Solto fora de casa, virou invasor e se mistura com o sagui-da-serra-escuro, um primata ameaçado da Mata Atlântica.",
+          "resposta": "📚 Fonte: ICMBio – sagui-da-serra-escuro\nhttps://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/programa-de-manejo-populacional/sagui-da-serra-escuro/ficha-callithrix-aurita.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/43374\n📷 Bruno Siqueira (CC BY)"
+        },
+        "x": "🐒 Mico-estrela (Callithrix penicillata)\n\n💡 Solto fora de casa, virou invasor e se mistura com o sagui-da-serra-escuro, um primata ameaçado da Mata Atlântica.",
+        "threads": "🐒 Mico-estrela\n🔬 Callithrix penicillata\n🌳 Cerrado · Mata Atlântica · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Saguis do tráfico e solturas erradas se espalharam pelo Sudeste e geram híbridos com o sagui-da-serra-escuro (Em Perigo). Cerca de 17% da área original dessa espécie já é ocupada por saguis de fora e híbridos.",
+        "mastodon": "🐒 Mico-estrela\n🔬 Callithrix penicillata\n🌳 Cerrado · Mata Atlântica · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Saguis do tráfico e solturas erradas se espalharam pelo Sudeste e geram híbridos com o sagui-da-serra-escuro (Em Perigo). Cerca de 17% da área original dessa espécie já é ocupada por saguis de fora e híbridos.\n\n#BiodiversidadeBrasileira #Mamíferos #Cerrado",
+        "instagram": "🐒 Mico-estrela\n🔬 Callithrix penicillata\n🌳 Cerrado · Mata Atlântica · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Saguis do tráfico e solturas erradas se espalharam pelo Sudeste e geram híbridos com o sagui-da-serra-escuro (Em Perigo). Cerca de 17% da área original dessa espécie já é ocupada por saguis de fora e híbridos.\n\n📚 Fontes:\nICMBio – sagui-da-serra-escuro: https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/programa-de-manejo-populacional/sagui-da-serra-escuro/ficha-callithrix-aurita.pdf\nICMBio – avaliação de risco: https://www.gov.br/icmbio/pt-br/assuntos/centros-de-pesquisa/primatas-brasileiros/arquivos/fichas_primatas/CALLITRICHIDAE/ficha_callithrix_penicillata.pdf\n📷 Bruno Siqueira (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Cerrado"
+      }
+    },
+    {
+      "id": "mico-estrela-06",
+      "categoria": "como-ajudar",
+      "curto": "Não compre sagui nem solte um sagui longe de onde ele vive: é assim que eles viram invasores.",
+      "longo": "Muitos saguis fora da área natural vieram do tráfico e foram soltos onde eram apreendidos. Se encontrar um sagui ferido ou sendo vendido, acione o órgão ambiental em vez de levá-lo para casa ou soltá-lo em outra mata.",
+      "fontes": [
+        {
+          "titulo": "Neotropical Primates (Verçosa & Setz, 2020)",
+          "url": "https://primate.socgen.ucla.edu/index.php/multivitaminic/article/download/57/16/85"
+        },
+        {
+          "titulo": "ICMBio – avaliação de risco",
+          "url": "https://www.gov.br/icmbio/pt-br/assuntos/centros-de-pesquisa/primatas-brasileiros/arquivos/fichas_primatas/CALLITRICHIDAE/ficha_callithrix_penicillata.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Verçosa & Setz 2020: C. jacchus e C. penicillata, oriundas do tráfico, foram repetidamente introduzidas onde foram apreendidas. Ficha ICMBio: apanha entre as ameaças; introduções por soltura equivocada. A orientação de acionar o órgão ambiental é ação geral, não citada literalmente nas fontes."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/532038432/large.jpg",
+          "alt": "Um mico-estrela de frente, com as mãos de dedos compridos apoiadas na ponta de uma tábua de madeira. Tem olhos alaranjados, mancha branca na testa e tufos pretos longos nas orelhas; o fundo é verde desfocado.\n\nFoto: Cristina Sininho Sa (CC BY), via iNaturalist: https://www.inaturalist.org/observations/295533935"
+        },
+        "bluesky": {
+          "principal": "🐒 Mico-estrela\n🔬 Callithrix penicillata\n🌳 Cerrado · Mata Atlântica · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Não compre sagui nem solte um sagui longe de onde ele vive: é assim que eles viram invasores.",
+          "resposta": "📚 Fonte: Neotropical Primates (Verçosa & Setz, 2020)\nhttps://primate.socgen.ucla.edu/index.php/multivitaminic/article/download/57/16/85\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/43374\n📷 Cristina Sininho Sa (CC BY)"
+        },
+        "x": "🐒 Mico-estrela (Callithrix penicillata)\n\n💡 Não compre sagui nem solte um sagui longe de onde ele vive: é assim que eles viram invasores.",
+        "threads": "🐒 Mico-estrela\n🔬 Callithrix penicillata\n🌳 Cerrado · Mata Atlântica · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Muitos saguis fora da área natural vieram do tráfico e foram soltos onde eram apreendidos. Se encontrar um sagui ferido ou sendo vendido, acione o órgão ambiental em vez de levá-lo para casa ou soltá-lo em outra mata.",
+        "mastodon": "🐒 Mico-estrela\n🔬 Callithrix penicillata\n🌳 Cerrado · Mata Atlântica · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Muitos saguis fora da área natural vieram do tráfico e foram soltos onde eram apreendidos. Se encontrar um sagui ferido ou sendo vendido, acione o órgão ambiental em vez de levá-lo para casa ou soltá-lo em outra mata.\n\n#BiodiversidadeBrasileira #Mamíferos #Cerrado",
+        "instagram": "🐒 Mico-estrela\n🔬 Callithrix penicillata\n🌳 Cerrado · Mata Atlântica · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Muitos saguis fora da área natural vieram do tráfico e foram soltos onde eram apreendidos. Se encontrar um sagui ferido ou sendo vendido, acione o órgão ambiental em vez de levá-lo para casa ou soltá-lo em outra mata.\n\n📚 Fontes:\nNeotropical Primates (Verçosa & Setz, 2020): https://primate.socgen.ucla.edu/index.php/multivitaminic/article/download/57/16/85\nICMBio – avaliação de risco: https://www.gov.br/icmbio/pt-br/assuntos/centros-de-pesquisa/primatas-brasileiros/arquivos/fichas_primatas/CALLITRICHIDAE/ficha_callithrix_penicillata.pdf\n📷 Cristina Sininho Sa (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Cerrado"
+      }
+    },
+    {
+      "id": "mico-estrela-07",
+      "categoria": "comportamento",
+      "curto": "Depois de roer a casca, costuma esfregar a região genital na árvore para deixar seu cheiro.",
+      "longo": "A marcação de cheiro é feita com glândulas perto dos genitais e muitas vezes acompanha o ato de roer a casca. Pesquisadores discutem se ela marca território, comunica algo ao grupo ou indica os furos de goma.",
+      "fontes": [
+        {
+          "titulo": "Dissertação UnB (Süffert, 2008)",
+          "url": "https://repositorio.unb.br/bitstream/10482/3457/1/2008_NadjaRomeraSuffert_orig.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Dissertação, introdução: escarificação frequentemente acompanhada de marcação de cheiro com glândulas circungenitais; hipóteses de comunicação social, território (Lacher et al. 1981) ou marcação dos orifícios (Santee & Faria 1985)."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/344449429/large.jpeg",
+          "alt": "Um mico-estrela deitado num galho grosso coberto de liquens, com a cara clara, a mancha branca na testa e os tufos pretos ao lado das orelhas. Junto ao corpo cinza listrado há outro sagui menor encolhido.\n\nFoto: Liu Idárraga Orozco (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/195751460"
+        },
+        "bluesky": {
+          "principal": "🐒 Mico-estrela\n🔬 Callithrix penicillata\n🌳 Cerrado · Mata Atlântica · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Depois de roer a casca, costuma esfregar a região genital na árvore para deixar seu cheiro.",
+          "resposta": "📚 Fonte: Dissertação UnB (Süffert, 2008)\nhttps://repositorio.unb.br/bitstream/10482/3457/1/2008_NadjaRomeraSuffert_orig.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/43374\n📷 Liu Idárraga Orozco (CC BY-SA)"
+        },
+        "x": "🐒 Mico-estrela (Callithrix penicillata)\n\n💡 Depois de roer a casca, costuma esfregar a região genital na árvore para deixar seu cheiro.",
+        "threads": "🐒 Mico-estrela\n🔬 Callithrix penicillata\n🌳 Cerrado · Mata Atlântica · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 A marcação de cheiro é feita com glândulas perto dos genitais e muitas vezes acompanha o ato de roer a casca. Pesquisadores discutem se ela marca território, comunica algo ao grupo ou indica os furos de goma.",
+        "mastodon": "🐒 Mico-estrela\n🔬 Callithrix penicillata\n🌳 Cerrado · Mata Atlântica · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 A marcação de cheiro é feita com glândulas perto dos genitais e muitas vezes acompanha o ato de roer a casca. Pesquisadores discutem se ela marca território, comunica algo ao grupo ou indica os furos de goma.\n\n#BiodiversidadeBrasileira #Mamíferos #Cerrado",
+        "instagram": "🐒 Mico-estrela\n🔬 Callithrix penicillata\n🌳 Cerrado · Mata Atlântica · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 A marcação de cheiro é feita com glândulas perto dos genitais e muitas vezes acompanha o ato de roer a casca. Pesquisadores discutem se ela marca território, comunica algo ao grupo ou indica os furos de goma.\n\n📚 Fontes:\nDissertação UnB (Süffert, 2008): https://repositorio.unb.br/bitstream/10482/3457/1/2008_NadjaRomeraSuffert_orig.pdf\n📷 Liu Idárraga Orozco (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Cerrado"
+      }
+    },
+    {
+      "id": "mico-estrela-08",
+      "categoria": "ciencia",
+      "curto": "A goma é rica em cálcio, e isso pode ser tão importante quanto a energia, sobretudo para as fêmeas que se reproduzem.",
+      "longo": "Além de carboidratos difíceis de digerir, a goma tem bastante cálcio. Há indícios de que ela ajuda a equilibrar cálcio e fósforo no corpo do sagui. Num estudo em Brasília, a fêmea dominante aumentou o uso da árvore de goma nas fases de maior demanda.",
+      "fontes": [
+        {
+          "titulo": "Dissertação UnB (Süffert, 2008)",
+          "url": "https://repositorio.unb.br/bitstream/10482/3457/1/2008_NadjaRomeraSuffert_orig.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Dissertação: goma rica em cálcio, papel no balanço cálcio-fósforo, fêmeas reprodutoras com deficiência de cálcio (Power et al. 1999); resultados no Jardim Botânico de Brasília: aumento do balanço de aquisição de goma da fêmea dominante em fases de maior demanda."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/367502283/large.jpg",
+          "alt": "Um mico-estrela agachado sobre colmos de bambu, olhando para a câmera, com a mancha branca na testa, tufos pretos nas orelhas e a cauda anelada de cinza e preto pendurada.\n\nFoto: Bruno Siqueira (CC BY), via iNaturalist: https://www.inaturalist.org/observations/207747266"
+        },
+        "bluesky": {
+          "principal": "🐒 Mico-estrela\n🔬 Callithrix penicillata\n🌳 Cerrado · Mata Atlântica · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 A goma é rica em cálcio, e isso pode ser tão importante quanto a energia, sobretudo para as fêmeas que se reproduzem.",
+          "resposta": "📚 Fonte: Dissertação UnB (Süffert, 2008)\nhttps://repositorio.unb.br/bitstream/10482/3457/1/2008_NadjaRomeraSuffert_orig.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/43374\n📷 Bruno Siqueira (CC BY)"
+        },
+        "x": "🐒 Mico-estrela (Callithrix penicillata)\n\n💡 A goma é rica em cálcio, e isso pode ser tão importante quanto a energia, sobretudo para as fêmeas que se reproduzem.",
+        "threads": "🐒 Mico-estrela\n🔬 Callithrix penicillata\n🌳 Cerrado · Mata Atlântica · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Além de carboidratos difíceis de digerir, a goma tem bastante cálcio. Há indícios de que ela ajuda a equilibrar cálcio e fósforo no corpo do sagui. Num estudo em Brasília, a fêmea dominante aumentou o uso da árvore de goma nas fases de maior demanda.",
+        "mastodon": "🐒 Mico-estrela\n🔬 Callithrix penicillata\n🌳 Cerrado · Mata Atlântica · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Além de carboidratos difíceis de digerir, a goma tem bastante cálcio. Há indícios de que ela ajuda a equilibrar cálcio e fósforo no corpo do sagui. Num estudo em Brasília, a fêmea dominante aumentou o uso da árvore de goma nas fases de maior demanda.\n\n#BiodiversidadeBrasileira #Mamíferos #Cerrado",
+        "instagram": "🐒 Mico-estrela\n🔬 Callithrix penicillata\n🌳 Cerrado · Mata Atlântica · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Além de carboidratos difíceis de digerir, a goma tem bastante cálcio. Há indícios de que ela ajuda a equilibrar cálcio e fósforo no corpo do sagui. Num estudo em Brasília, a fêmea dominante aumentou o uso da árvore de goma nas fases de maior demanda.\n\n📚 Fontes:\nDissertação UnB (Süffert, 2008): https://repositorio.unb.br/bitstream/10482/3457/1/2008_NadjaRomeraSuffert_orig.pdf\n📷 Bruno Siqueira (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Cerrado"
+      }
+    },
+    {
+      "id": "mico-estrela-09",
+      "categoria": "habitat",
+      "curto": "Num parque de Campinas, saguis comeram sobretudo goma de amendoeira, uma árvore exótica, e banana oferecida por moradores.",
+      "longo": "Num parque urbano de Campinas (SP), goma e banana foram os alimentos mais consumidos por saguis. A amendoeira, árvore exótica, foi peça-chave na estação seca, e os grupos com mais árvores de goma usavam áreas maiores.",
+      "fontes": [
+        {
+          "titulo": "Neotropical Primates (Verçosa & Setz, 2020)",
+          "url": "https://primate.socgen.ucla.edu/index.php/multivitaminic/article/download/57/16/85"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Verçosa & Setz 2020 (Neotropical Primates 26(2)): Parque Linear do Ribeirão das Pedras, 15 saguis (híbridos e morfotipos de C. jacchus e C. penicillata); goma e banana mais consumidos; Terminalia catappa espécie-chave na seca; área de vida correlacionada ao número de árvores de goma. Atenção: o estudo inclui híbridos. | validador: conferido na fonte (banana oferecida por moradores, goma e banana os itens mais consumidos, T. catappa chave na seca, grupos com híbridos); curto sem \"aprendeu\" (humanização) e restrito ao estudo"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/532038432/large.jpg",
+          "alt": "Um mico-estrela de frente, com as mãos de dedos compridos apoiadas na ponta de uma tábua de madeira. Tem olhos alaranjados, mancha branca na testa e tufos pretos longos nas orelhas; o fundo é verde desfocado.\n\nFoto: Cristina Sininho Sa (CC BY), via iNaturalist: https://www.inaturalist.org/observations/295533935"
+        },
+        "bluesky": {
+          "principal": "🐒 Mico-estrela\n🔬 Callithrix penicillata\n🌳 Cerrado · Mata Atlântica · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Num parque de Campinas, saguis comeram sobretudo goma de amendoeira, uma árvore exótica, e banana oferecida por moradores.",
+          "resposta": "📚 Fonte: Neotropical Primates (Verçosa & Setz, 2020)\nhttps://primate.socgen.ucla.edu/index.php/multivitaminic/article/download/57/16/85\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/43374\n📷 Cristina Sininho Sa (CC BY)"
+        },
+        "x": "🐒 Mico-estrela (Callithrix penicillata)\n\n💡 Num parque de Campinas, saguis comeram sobretudo goma de amendoeira, uma árvore exótica, e banana oferecida por moradores.",
+        "threads": "🐒 Mico-estrela\n🔬 Callithrix penicillata\n🌳 Cerrado · Mata Atlântica · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Num parque urbano de Campinas (SP), goma e banana foram os alimentos mais consumidos por saguis. A amendoeira, árvore exótica, foi peça-chave na estação seca, e os grupos com mais árvores de goma usavam áreas maiores.",
+        "mastodon": "🐒 Mico-estrela\n🔬 Callithrix penicillata\n🌳 Cerrado · Mata Atlântica · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Num parque urbano de Campinas (SP), goma e banana foram os alimentos mais consumidos por saguis. A amendoeira, árvore exótica, foi peça-chave na estação seca, e os grupos com mais árvores de goma usavam áreas maiores.\n\n#BiodiversidadeBrasileira #Mamíferos #Cerrado",
+        "instagram": "🐒 Mico-estrela\n🔬 Callithrix penicillata\n🌳 Cerrado · Mata Atlântica · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Num parque urbano de Campinas (SP), goma e banana foram os alimentos mais consumidos por saguis. A amendoeira, árvore exótica, foi peça-chave na estação seca, e os grupos com mais árvores de goma usavam áreas maiores.\n\n📚 Fontes:\nNeotropical Primates (Verçosa & Setz, 2020): https://primate.socgen.ucla.edu/index.php/multivitaminic/article/download/57/16/85\n📷 Cristina Sininho Sa (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Cerrado"
+      }
+    },
+    {
+      "id": "mico-estrela-10",
+      "categoria": "aparencia",
+      "curto": "Um adulto pesa só uns 300 a 450 gramas e tem tufos pretos em forma de pincel perto das orelhas.",
+      "longo": "Os adultos medem cerca de 21 cm de corpo, sem contar a cauda longa, que não agarra galhos e serve para equilíbrio. Os tufos pretos em forma de pincel perto das orelhas dão o nome de sagui-de-tufos-pretos.",
+      "fontes": [
+        {
+          "titulo": "ICMBio – avaliação de risco",
+          "url": "https://www.gov.br/icmbio/pt-br/assuntos/centros-de-pesquisa/primatas-brasileiros/arquivos/fichas_primatas/CALLITRICHIDAE/ficha_callithrix_penicillata.pdf"
+        },
+        {
+          "titulo": "Animal Diversity Web",
+          "url": "https://animaldiversity.org/accounts/Callithrix_penicillata/"
+        },
+        {
+          "titulo": "Neotropical Primates (Verçosa & Setz, 2020)",
+          "url": "https://primate.socgen.ucla.edu/index.php/multivitaminic/article/download/57/16/85"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Ficha ICMBio: peso 300 a 450 g (gênero), 307 g fêmeas e 344 g machos (Smith & Jungers 1997); comprimento 209 mm. ADW: cauda não preênsil, usada para equilíbrio. Verçosa & Setz: morfotipo penicillata com tufos pretos em forma de pincel. "
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/344449429/large.jpeg",
+          "alt": "Um mico-estrela deitado num galho grosso coberto de liquens, com a cara clara, a mancha branca na testa e os tufos pretos ao lado das orelhas. Junto ao corpo cinza listrado há outro sagui menor encolhido.\n\nFoto: Liu Idárraga Orozco (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/195751460"
+        },
+        "bluesky": {
+          "principal": "🐒 Mico-estrela\n🔬 Callithrix penicillata\n🌳 Cerrado · Mata Atlântica · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Um adulto pesa só uns 300 a 450 gramas e tem tufos pretos em forma de pincel perto das orelhas.",
+          "resposta": "📚 Fonte: ICMBio – avaliação de risco\nhttps://www.gov.br/icmbio/pt-br/assuntos/centros-de-pesquisa/primatas-brasileiros/arquivos/fichas_primatas/CALLITRICHIDAE/ficha_callithrix_penicillata.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/43374\n📷 Liu Idárraga Orozco (CC BY-SA)"
+        },
+        "x": "🐒 Mico-estrela (Callithrix penicillata)\n\n💡 Um adulto pesa só uns 300 a 450 gramas e tem tufos pretos em forma de pincel perto das orelhas.",
+        "threads": "🐒 Mico-estrela\n🔬 Callithrix penicillata\n🌳 Cerrado · Mata Atlântica · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Os adultos medem cerca de 21 cm de corpo, sem contar a cauda longa, que não agarra galhos e serve para equilíbrio. Os tufos pretos em forma de pincel perto das orelhas dão o nome de sagui-de-tufos-pretos.",
+        "mastodon": "🐒 Mico-estrela\n🔬 Callithrix penicillata\n🌳 Cerrado · Mata Atlântica · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Os adultos medem cerca de 21 cm de corpo, sem contar a cauda longa, que não agarra galhos e serve para equilíbrio. Os tufos pretos em forma de pincel perto das orelhas dão o nome de sagui-de-tufos-pretos.\n\n#BiodiversidadeBrasileira #Mamíferos #Cerrado",
+        "instagram": "🐒 Mico-estrela\n🔬 Callithrix penicillata\n🌳 Cerrado · Mata Atlântica · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Os adultos medem cerca de 21 cm de corpo, sem contar a cauda longa, que não agarra galhos e serve para equilíbrio. Os tufos pretos em forma de pincel perto das orelhas dão o nome de sagui-de-tufos-pretos.\n\n📚 Fontes:\nICMBio – avaliação de risco: https://www.gov.br/icmbio/pt-br/assuntos/centros-de-pesquisa/primatas-brasileiros/arquivos/fichas_primatas/CALLITRICHIDAE/ficha_callithrix_penicillata.pdf\nAnimal Diversity Web: https://animaldiversity.org/accounts/Callithrix_penicillata/\nNeotropical Primates (Verçosa & Setz, 2020): https://primate.socgen.ucla.edu/index.php/multivitaminic/article/download/57/16/85\n📷 Liu Idárraga Orozco (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Cerrado"
+      }
+    },
+    {
+      "id": "mico-estrela-11",
+      "categoria": "papel-ecologico",
+      "curto": "Ao comer frutas, espalha sementes pela mata, e serve de alimento para gaviões, cobras e felinos silvestres.",
+      "longo": "O sagui ajuda as árvores frutíferas levando sementes para outros lugares. Ao mesmo tempo, é presa de aves de rapina, que são a maior ameaça, de serpentes e de felinos silvestres.",
+      "fontes": [
+        {
+          "titulo": "Animal Diversity Web",
+          "url": "https://animaldiversity.org/accounts/Callithrix_penicillata/"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "ADW, Ecosystem Roles e Predation: dispersa sementes; predadores conhecidos: aves de rapina diurnas (a maior ameaça), serpentes e felinos. 'gatos-do-mato' generaliza 'wild cats'. | validador: trocado \"gatos-do-mato\" por \"felinos silvestres\", que é o que a fonte diz segundo a própria nota (\"wild cats\"); a ADW não foi reaberta"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/367502283/large.jpg",
+          "alt": "Um mico-estrela agachado sobre colmos de bambu, olhando para a câmera, com a mancha branca na testa, tufos pretos nas orelhas e a cauda anelada de cinza e preto pendurada.\n\nFoto: Bruno Siqueira (CC BY), via iNaturalist: https://www.inaturalist.org/observations/207747266"
+        },
+        "bluesky": {
+          "principal": "🐒 Mico-estrela\n🔬 Callithrix penicillata\n🌳 Cerrado · Mata Atlântica · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Ao comer frutas, espalha sementes pela mata, e serve de alimento para gaviões, cobras e felinos silvestres.",
+          "resposta": "📚 Fonte: Animal Diversity Web\nhttps://animaldiversity.org/accounts/Callithrix_penicillata/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/43374\n📷 Bruno Siqueira (CC BY)"
+        },
+        "x": "🐒 Mico-estrela (Callithrix penicillata)\n\n💡 Ao comer frutas, espalha sementes pela mata, e serve de alimento para gaviões, cobras e felinos silvestres.",
+        "threads": "🐒 Mico-estrela\n🔬 Callithrix penicillata\n🌳 Cerrado · Mata Atlântica · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 O sagui ajuda as árvores frutíferas levando sementes para outros lugares. Ao mesmo tempo, é presa de aves de rapina, que são a maior ameaça, de serpentes e de felinos silvestres.",
+        "mastodon": "🐒 Mico-estrela\n🔬 Callithrix penicillata\n🌳 Cerrado · Mata Atlântica · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 O sagui ajuda as árvores frutíferas levando sementes para outros lugares. Ao mesmo tempo, é presa de aves de rapina, que são a maior ameaça, de serpentes e de felinos silvestres.\n\n#BiodiversidadeBrasileira #Mamíferos #Cerrado",
+        "instagram": "🐒 Mico-estrela\n🔬 Callithrix penicillata\n🌳 Cerrado · Mata Atlântica · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 O sagui ajuda as árvores frutíferas levando sementes para outros lugares. Ao mesmo tempo, é presa de aves de rapina, que são a maior ameaça, de serpentes e de felinos silvestres.\n\n📚 Fontes:\nAnimal Diversity Web: https://animaldiversity.org/accounts/Callithrix_penicillata/\n📷 Bruno Siqueira (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Cerrado"
+      }
+    },
+    {
+      "id": "mico-estrela-12",
+      "categoria": "comportamento",
+      "curto": "Tem chamados de alarme diferentes conforme o tipo de predador que aparece.",
+      "longo": "Os saguis se comunicam muito pela voz e pelo cheiro. Entre as vocalizações, há gritos específicos para predadores, que avisam o grupo do perigo.",
+      "fontes": [
+        {
+          "titulo": "Animal Diversity Web",
+          "url": "https://animaldiversity.org/accounts/Callithrix_penicillata/"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "ADW, Communication: canais acústico e químico; 'predator-specific cries' e várias outras vocalizações."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/532038432/large.jpg",
+          "alt": "Um mico-estrela de frente, com as mãos de dedos compridos apoiadas na ponta de uma tábua de madeira. Tem olhos alaranjados, mancha branca na testa e tufos pretos longos nas orelhas; o fundo é verde desfocado.\n\nFoto: Cristina Sininho Sa (CC BY), via iNaturalist: https://www.inaturalist.org/observations/295533935"
+        },
+        "bluesky": {
+          "principal": "🐒 Mico-estrela\n🔬 Callithrix penicillata\n🌳 Cerrado · Mata Atlântica · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Tem chamados de alarme diferentes conforme o tipo de predador que aparece.",
+          "resposta": "📚 Fonte: Animal Diversity Web\nhttps://animaldiversity.org/accounts/Callithrix_penicillata/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/43374\n📷 Cristina Sininho Sa (CC BY)"
+        },
+        "x": "🐒 Mico-estrela (Callithrix penicillata)\n\n💡 Tem chamados de alarme diferentes conforme o tipo de predador que aparece.",
+        "threads": "🐒 Mico-estrela\n🔬 Callithrix penicillata\n🌳 Cerrado · Mata Atlântica · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Os saguis se comunicam muito pela voz e pelo cheiro. Entre as vocalizações, há gritos específicos para predadores, que avisam o grupo do perigo.",
+        "mastodon": "🐒 Mico-estrela\n🔬 Callithrix penicillata\n🌳 Cerrado · Mata Atlântica · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Os saguis se comunicam muito pela voz e pelo cheiro. Entre as vocalizações, há gritos específicos para predadores, que avisam o grupo do perigo.\n\n#BiodiversidadeBrasileira #Mamíferos #Cerrado",
+        "instagram": "🐒 Mico-estrela\n🔬 Callithrix penicillata\n🌳 Cerrado · Mata Atlântica · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Os saguis se comunicam muito pela voz e pelo cheiro. Entre as vocalizações, há gritos específicos para predadores, que avisam o grupo do perigo.\n\n📚 Fontes:\nAnimal Diversity Web: https://animaldiversity.org/accounts/Callithrix_penicillata/\n📷 Cristina Sininho Sa (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Cerrado"
+      }
+    },
+    {
+      "id": "mico-estrela-13",
+      "categoria": "habitat",
+      "curto": "A área usada por um grupo varia muito: de cerca de 2,5 hectares a 50 hectares.",
+      "longo": "Os grupos têm em média de 4 a 15 indivíduos. Em Goiás foram medidas áreas de 2,5 e 6 ha; numa reserva de Campo Grande (MS), cerca de 50 ha. A espécie vive em matas ciliares, cerradões e florestas, e prefere matas secundárias e alteradas.",
+      "fontes": [
+        {
+          "titulo": "ICMBio – avaliação de risco",
+          "url": "https://www.gov.br/icmbio/pt-br/assuntos/centros-de-pesquisa/primatas-brasileiros/arquivos/fichas_primatas/CALLITRICHIDAE/ficha_callithrix_penicillata.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Ficha ICMBio, Hábitat e ecologia e População: área de vida 2,5 a 50 ha conforme o estudo; grupos de 4 a 15 indivíduos; preferência por florestas secundárias e alteradas."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/344449429/large.jpeg",
+          "alt": "Um mico-estrela deitado num galho grosso coberto de liquens, com a cara clara, a mancha branca na testa e os tufos pretos ao lado das orelhas. Junto ao corpo cinza listrado há outro sagui menor encolhido.\n\nFoto: Liu Idárraga Orozco (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/195751460"
+        },
+        "bluesky": {
+          "principal": "🐒 Mico-estrela\n🔬 Callithrix penicillata\n🌳 Cerrado · Mata Atlântica · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 A área usada por um grupo varia muito: de cerca de 2,5 hectares a 50 hectares.",
+          "resposta": "📚 Fonte: ICMBio – avaliação de risco\nhttps://www.gov.br/icmbio/pt-br/assuntos/centros-de-pesquisa/primatas-brasileiros/arquivos/fichas_primatas/CALLITRICHIDAE/ficha_callithrix_penicillata.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/43374\n📷 Liu Idárraga Orozco (CC BY-SA)"
+        },
+        "x": "🐒 Mico-estrela (Callithrix penicillata)\n\n💡 A área usada por um grupo varia muito: de cerca de 2,5 hectares a 50 hectares.",
+        "threads": "🐒 Mico-estrela\n🔬 Callithrix penicillata\n🌳 Cerrado · Mata Atlântica · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Os grupos têm em média de 4 a 15 indivíduos. Em Goiás foram medidas áreas de 2,5 e 6 ha; numa reserva de Campo Grande (MS), cerca de 50 ha. A espécie vive em matas ciliares, cerradões e florestas, e prefere matas secundárias e alteradas.",
+        "mastodon": "🐒 Mico-estrela\n🔬 Callithrix penicillata\n🌳 Cerrado · Mata Atlântica · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Os grupos têm em média de 4 a 15 indivíduos. Em Goiás foram medidas áreas de 2,5 e 6 ha; numa reserva de Campo Grande (MS), cerca de 50 ha. A espécie vive em matas ciliares, cerradões e florestas, e prefere matas secundárias e alteradas.\n\n#BiodiversidadeBrasileira #Mamíferos #Cerrado",
+        "instagram": "🐒 Mico-estrela\n🔬 Callithrix penicillata\n🌳 Cerrado · Mata Atlântica · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Os grupos têm em média de 4 a 15 indivíduos. Em Goiás foram medidas áreas de 2,5 e 6 ha; numa reserva de Campo Grande (MS), cerca de 50 ha. A espécie vive em matas ciliares, cerradões e florestas, e prefere matas secundárias e alteradas.\n\n📚 Fontes:\nICMBio – avaliação de risco: https://www.gov.br/icmbio/pt-br/assuntos/centros-de-pesquisa/primatas-brasileiros/arquivos/fichas_primatas/CALLITRICHIDAE/ficha_callithrix_penicillata.pdf\n📷 Liu Idárraga Orozco (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Cerrado"
+      }
+    },
+    {
+      "id": "mico-estrela-14",
+      "categoria": "reproducao",
+      "curto": "A gestação dura cerca de 150 dias, e a fêmea pode ter dois partos por ano.",
+      "longo": "O intervalo entre nascimentos fica em torno de cinco meses. Os filhotes deixam de mamar com cerca de oito semanas, e a maturidade sexual chega por volta de um ano a um ano e meio.",
+      "fontes": [
+        {
+          "titulo": "ICMBio – avaliação de risco",
+          "url": "https://www.gov.br/icmbio/pt-br/assuntos/centros-de-pesquisa/primatas-brasileiros/arquivos/fichas_primatas/CALLITRICHIDAE/ficha_callithrix_penicillata.pdf"
+        },
+        {
+          "titulo": "Animal Diversity Web",
+          "url": "https://animaldiversity.org/accounts/Callithrix_penicillata/"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Ficha ICMBio: gestação 150 dias (natureza e cativeiro), intervalo entre nascimentos 154-162 dias / 5 meses, maturidade ~1 ano (gênero). ADW: desmame ~8 semanas, maturidade média 18 meses (13 a 20), reprodução duas vezes por ano."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/367502283/large.jpg",
+          "alt": "Um mico-estrela agachado sobre colmos de bambu, olhando para a câmera, com a mancha branca na testa, tufos pretos nas orelhas e a cauda anelada de cinza e preto pendurada.\n\nFoto: Bruno Siqueira (CC BY), via iNaturalist: https://www.inaturalist.org/observations/207747266"
+        },
+        "bluesky": {
+          "principal": "🐒 Mico-estrela\n🔬 Callithrix penicillata\n🌳 Cerrado · Mata Atlântica · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 A gestação dura cerca de 150 dias, e a fêmea pode ter dois partos por ano.",
+          "resposta": "📚 Fonte: ICMBio – avaliação de risco\nhttps://www.gov.br/icmbio/pt-br/assuntos/centros-de-pesquisa/primatas-brasileiros/arquivos/fichas_primatas/CALLITRICHIDAE/ficha_callithrix_penicillata.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/43374\n📷 Bruno Siqueira (CC BY)"
+        },
+        "x": "🐒 Mico-estrela (Callithrix penicillata)\n\n💡 A gestação dura cerca de 150 dias, e a fêmea pode ter dois partos por ano.",
+        "threads": "🐒 Mico-estrela\n🔬 Callithrix penicillata\n🌳 Cerrado · Mata Atlântica · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 O intervalo entre nascimentos fica em torno de cinco meses. Os filhotes deixam de mamar com cerca de oito semanas, e a maturidade sexual chega por volta de um ano a um ano e meio.",
+        "mastodon": "🐒 Mico-estrela\n🔬 Callithrix penicillata\n🌳 Cerrado · Mata Atlântica · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 O intervalo entre nascimentos fica em torno de cinco meses. Os filhotes deixam de mamar com cerca de oito semanas, e a maturidade sexual chega por volta de um ano a um ano e meio.\n\n#BiodiversidadeBrasileira #Mamíferos #Cerrado",
+        "instagram": "🐒 Mico-estrela\n🔬 Callithrix penicillata\n🌳 Cerrado · Mata Atlântica · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 O intervalo entre nascimentos fica em torno de cinco meses. Os filhotes deixam de mamar com cerca de oito semanas, e a maturidade sexual chega por volta de um ano a um ano e meio.\n\n📚 Fontes:\nICMBio – avaliação de risco: https://www.gov.br/icmbio/pt-br/assuntos/centros-de-pesquisa/primatas-brasileiros/arquivos/fichas_primatas/CALLITRICHIDAE/ficha_callithrix_penicillata.pdf\nAnimal Diversity Web: https://animaldiversity.org/accounts/Callithrix_penicillata/\n📷 Bruno Siqueira (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Cerrado"
+      }
+    },
+    {
+      "id": "mico-estrela-15",
+      "categoria": "conservacao",
+      "curto": "No Cerrado ainda é comum, mas perde espaço com desmatamento, queimadas e estradas.",
+      "longo": "A avaliação nacional classificou a espécie como Menos Preocupante, com mais de 10 mil adultos estimados. Mesmo assim, há suspeita de que a distribuição encolheu, e as ameaças listadas incluem incêndios, agropecuária, desmatamento, estradas e captura.",
+      "fontes": [
+        {
+          "titulo": "ICMBio – avaliação de risco",
+          "url": "https://www.gov.br/icmbio/pt-br/assuntos/centros-de-pesquisa/primatas-brasileiros/arquivos/fichas_primatas/CALLITRICHIDAE/ficha_callithrix_penicillata.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Ficha ICMBio: LC; >10.000 indivíduos maduros; suspeita de redução da área histórica pela perda de habitat no Cerrado; ameaças: incêndio, agricultura, pecuária, hibridação, desmatamento, matriz rodoviária, fragmentação e apanha."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/532038432/large.jpg",
+          "alt": "Um mico-estrela de frente, com as mãos de dedos compridos apoiadas na ponta de uma tábua de madeira. Tem olhos alaranjados, mancha branca na testa e tufos pretos longos nas orelhas; o fundo é verde desfocado.\n\nFoto: Cristina Sininho Sa (CC BY), via iNaturalist: https://www.inaturalist.org/observations/295533935"
+        },
+        "bluesky": {
+          "principal": "🐒 Mico-estrela\n🔬 Callithrix penicillata\n🌳 Cerrado · Mata Atlântica · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 No Cerrado ainda é comum, mas perde espaço com desmatamento, queimadas e estradas.",
+          "resposta": "📚 Fonte: ICMBio – avaliação de risco\nhttps://www.gov.br/icmbio/pt-br/assuntos/centros-de-pesquisa/primatas-brasileiros/arquivos/fichas_primatas/CALLITRICHIDAE/ficha_callithrix_penicillata.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/43374\n📷 Cristina Sininho Sa (CC BY)"
+        },
+        "x": "🐒 Mico-estrela (Callithrix penicillata)\n\n💡 No Cerrado ainda é comum, mas perde espaço com desmatamento, queimadas e estradas.",
+        "threads": "🐒 Mico-estrela\n🔬 Callithrix penicillata\n🌳 Cerrado · Mata Atlântica · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 A avaliação nacional classificou a espécie como Menos Preocupante, com mais de 10 mil adultos estimados. Mesmo assim, há suspeita de que a distribuição encolheu, e as ameaças listadas incluem incêndios, agropecuária, desmatamento, estradas e captura.",
+        "mastodon": "🐒 Mico-estrela\n🔬 Callithrix penicillata\n🌳 Cerrado · Mata Atlântica · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 A avaliação nacional classificou a espécie como Menos Preocupante, com mais de 10 mil adultos estimados. Mesmo assim, há suspeita de que a distribuição encolheu, e as ameaças listadas incluem incêndios, agropecuária, desmatamento, estradas e captura.\n\n#BiodiversidadeBrasileira #Mamíferos #Cerrado",
+        "instagram": "🐒 Mico-estrela\n🔬 Callithrix penicillata\n🌳 Cerrado · Mata Atlântica · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 A avaliação nacional classificou a espécie como Menos Preocupante, com mais de 10 mil adultos estimados. Mesmo assim, há suspeita de que a distribuição encolheu, e as ameaças listadas incluem incêndios, agropecuária, desmatamento, estradas e captura.\n\n📚 Fontes:\nICMBio – avaliação de risco: https://www.gov.br/icmbio/pt-br/assuntos/centros-de-pesquisa/primatas-brasileiros/arquivos/fichas_primatas/CALLITRICHIDAE/ficha_callithrix_penicillata.pdf\n📷 Cristina Sininho Sa (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Cerrado"
+      }
+    },
+    {
+      "id": "mico-estrela-16",
+      "categoria": "curiosidade",
+      "curto": "Pode viver mais de 15 anos em cativeiro; na natureza, a longevidade ainda é desconhecida.",
+      "longo": "O registro de longevidade da espécie é de 15,4 anos, de um animal mantido em cativeiro. Para saguis livres, não há estimativa confiável de quanto tempo vivem.",
+      "fontes": [
+        {
+          "titulo": "ICMBio – avaliação de risco",
+          "url": "https://www.gov.br/icmbio/pt-br/assuntos/centros-de-pesquisa/primatas-brasileiros/arquivos/fichas_primatas/CALLITRICHIDAE/ficha_callithrix_penicillata.pdf"
+        },
+        {
+          "titulo": "Animal Diversity Web",
+          "url": "https://animaldiversity.org/accounts/Callithrix_penicillata/"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Ficha ICMBio: longevidade 15,4 anos em cativeiro (Weigl 2005). ADW: vida em cativeiro ~15 anos, na natureza desconhecida."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/344449429/large.jpeg",
+          "alt": "Um mico-estrela deitado num galho grosso coberto de liquens, com a cara clara, a mancha branca na testa e os tufos pretos ao lado das orelhas. Junto ao corpo cinza listrado há outro sagui menor encolhido.\n\nFoto: Liu Idárraga Orozco (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/195751460"
+        },
+        "bluesky": {
+          "principal": "🐒 Mico-estrela\n🔬 Callithrix penicillata\n🌳 Cerrado · Mata Atlântica · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Pode viver mais de 15 anos em cativeiro; na natureza, a longevidade ainda é desconhecida.",
+          "resposta": "📚 Fonte: ICMBio – avaliação de risco\nhttps://www.gov.br/icmbio/pt-br/assuntos/centros-de-pesquisa/primatas-brasileiros/arquivos/fichas_primatas/CALLITRICHIDAE/ficha_callithrix_penicillata.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/43374\n📷 Liu Idárraga Orozco (CC BY-SA)"
+        },
+        "x": "🐒 Mico-estrela (Callithrix penicillata)\n\n💡 Pode viver mais de 15 anos em cativeiro; na natureza, a longevidade ainda é desconhecida.",
+        "threads": "🐒 Mico-estrela\n🔬 Callithrix penicillata\n🌳 Cerrado · Mata Atlântica · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 O registro de longevidade da espécie é de 15,4 anos, de um animal mantido em cativeiro. Para saguis livres, não há estimativa confiável de quanto tempo vivem.",
+        "mastodon": "🐒 Mico-estrela\n🔬 Callithrix penicillata\n🌳 Cerrado · Mata Atlântica · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 O registro de longevidade da espécie é de 15,4 anos, de um animal mantido em cativeiro. Para saguis livres, não há estimativa confiável de quanto tempo vivem.\n\n#BiodiversidadeBrasileira #Mamíferos #Cerrado",
+        "instagram": "🐒 Mico-estrela\n🔬 Callithrix penicillata\n🌳 Cerrado · Mata Atlântica · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 O registro de longevidade da espécie é de 15,4 anos, de um animal mantido em cativeiro. Para saguis livres, não há estimativa confiável de quanto tempo vivem.\n\n📚 Fontes:\nICMBio – avaliação de risco: https://www.gov.br/icmbio/pt-br/assuntos/centros-de-pesquisa/primatas-brasileiros/arquivos/fichas_primatas/CALLITRICHIDAE/ficha_callithrix_penicillata.pdf\nAnimal Diversity Web: https://animaldiversity.org/accounts/Callithrix_penicillata/\n📷 Liu Idárraga Orozco (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Cerrado"
+      }
+    },
+    {
+      "id": "mico-estrela-17",
+      "categoria": "ciencia",
+      "curto": "Já foi tratado como subespécie do sagui-de-tufos-brancos; hoje é uma espécie própria.",
+      "longo": "Quatro saguis do grupo jacchus, entre eles o mico-estrela e o sagui-da-serra-escuro, eram considerados subespécies do sagui-de-tufos-brancos (Callithrix jacchus). Estudos a partir dos anos 1980 passaram a reconhecer cada um como espécie plena.",
+      "fontes": [
+        {
+          "titulo": "ICMBio – avaliação de risco",
+          "url": "https://www.gov.br/icmbio/pt-br/assuntos/centros-de-pesquisa/primatas-brasileiros/arquivos/fichas_primatas/CALLITRICHIDAE/ficha_callithrix_penicillata.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Ficha ICMBio, notas taxonômicas: penicillata, geoffroyi, aurita e flaviceps eram subespécies de C. jacchus (Hershkovitz 1977); hoje espécies plenas (Coimbra-Filho 1984; Mittermeier et al. 1988...). Nome sagui-da-serra-escuro pela ficha de C. aurita (ICMBio); sagui-de-tufos-brancos para C. jacchus pelo uso comum e pelo arquivo sagui-de-tufos-brancos.json da base: conferir."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/367502283/large.jpg",
+          "alt": "Um mico-estrela agachado sobre colmos de bambu, olhando para a câmera, com a mancha branca na testa, tufos pretos nas orelhas e a cauda anelada de cinza e preto pendurada.\n\nFoto: Bruno Siqueira (CC BY), via iNaturalist: https://www.inaturalist.org/observations/207747266"
+        },
+        "bluesky": {
+          "principal": "🐒 Mico-estrela\n🔬 Callithrix penicillata\n🌳 Cerrado · Mata Atlântica · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Já foi tratado como subespécie do sagui-de-tufos-brancos; hoje é uma espécie própria.",
+          "resposta": "📚 Fonte: ICMBio – avaliação de risco\nhttps://www.gov.br/icmbio/pt-br/assuntos/centros-de-pesquisa/primatas-brasileiros/arquivos/fichas_primatas/CALLITRICHIDAE/ficha_callithrix_penicillata.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/43374\n📷 Bruno Siqueira (CC BY)"
+        },
+        "x": "🐒 Mico-estrela (Callithrix penicillata)\n\n💡 Já foi tratado como subespécie do sagui-de-tufos-brancos; hoje é uma espécie própria.",
+        "threads": "🐒 Mico-estrela\n🔬 Callithrix penicillata\n🌳 Cerrado · Mata Atlântica · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Quatro saguis do grupo jacchus, entre eles o mico-estrela e o sagui-da-serra-escuro, eram considerados subespécies do sagui-de-tufos-brancos (Callithrix jacchus). Estudos a partir dos anos 1980 passaram a reconhecer cada um como espécie plena.",
+        "mastodon": "🐒 Mico-estrela\n🔬 Callithrix penicillata\n🌳 Cerrado · Mata Atlântica · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Quatro saguis do grupo jacchus, entre eles o mico-estrela e o sagui-da-serra-escuro, eram considerados subespécies do sagui-de-tufos-brancos (Callithrix jacchus). Estudos a partir dos anos 1980 passaram a reconhecer cada um como espécie plena.\n\n#BiodiversidadeBrasileira #Mamíferos #Cerrado",
+        "instagram": "🐒 Mico-estrela\n🔬 Callithrix penicillata\n🌳 Cerrado · Mata Atlântica · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Quatro saguis do grupo jacchus, entre eles o mico-estrela e o sagui-da-serra-escuro, eram considerados subespécies do sagui-de-tufos-brancos (Callithrix jacchus). Estudos a partir dos anos 1980 passaram a reconhecer cada um como espécie plena.\n\n📚 Fontes:\nICMBio – avaliação de risco: https://www.gov.br/icmbio/pt-br/assuntos/centros-de-pesquisa/primatas-brasileiros/arquivos/fichas_primatas/CALLITRICHIDAE/ficha_callithrix_penicillata.pdf\n📷 Bruno Siqueira (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Cerrado"
+      }
+    }
+  ],
+  "atualizado_em": "2026-12-10",
+  "inaturalist_taxon_id": 43374,
+  "ids": {
+    "jbrj": "33105",
+    "inaturalist": 43374,
+    "wikidata": "Q998685"
+  },
+  "ficha": {
+    "medidas": [
+      {
+        "atributo": "peso",
+        "valor": 307,
+        "unidade": "g",
+        "fontes": [
+          {
+            "titulo": "AnAge",
+            "url": "https://genomics.senescence.info/species/dataset.zip",
+            "licenca": "CC BY 3.0 (termos do HAGR: livre para qualquer fim, citando o HAGR)",
+            "versao": "Build 15 (03/07/2023)"
+          }
+        ],
+        "origem": "base"
+      },
+      {
+        "atributo": "longevidade",
+        "valor": 15.4,
+        "unidade": "anos",
+        "nota": "origem do registro: cativeiro; qualidade dos dados aceitável; amostra média",
+        "fontes": [
+          {
+            "titulo": "AnAge",
+            "url": "https://genomics.senescence.info/species/dataset.zip",
+            "licenca": "CC BY 3.0 (termos do HAGR: livre para qualquer fim, citando o HAGR)",
+            "versao": "Build 15 (03/07/2023)"
+          }
+        ],
+        "origem": "base"
+      },
+      {
+        "atributo": "gestacao",
+        "valor": 144,
+        "unidade": "dias",
+        "fontes": [
+          {
+            "titulo": "AnAge",
+            "url": "https://genomics.senescence.info/species/dataset.zip",
+            "licenca": "CC BY 3.0 (termos do HAGR: livre para qualquer fim, citando o HAGR)",
+            "versao": "Build 15 (03/07/2023)"
+          }
+        ],
+        "origem": "base"
+      },
+      {
+        "atributo": "filhotes_por_ninhada",
+        "valor": 2,
+        "unidade": "filhotes ou ovos por ninhada",
+        "fontes": [
+          {
+            "titulo": "AnAge",
+            "url": "https://genomics.senescence.info/species/dataset.zip",
+            "licenca": "CC BY 3.0 (termos do HAGR: livre para qualquer fim, citando o HAGR)",
+            "versao": "Build 15 (03/07/2023)"
+          }
+        ],
+        "origem": "base"
+      }
+    ],
+    "dieta": {
+      "valor": "frugívoro, insetívoro, gomívoro",
+      "fontes": [
+        {
+          "titulo": "Lista de Mamíferos do Brasil (SBMz)",
+          "url": "https://doi.org/10.5281/zenodo.18378485",
+          "licenca": "CC BY 4.0",
+          "versao": "v2025-1 (31/12/2025, publicada em jan/2026)"
+        }
+      ],
+      "origem": "base"
+    },
+    "atividade": {
+      "valor": "diurna",
+      "fontes": [
+        {
+          "titulo": "EltonTraits 1.0",
+          "url": "https://doi.org/10.6084/m9.figshare.c.3306933.v1",
+          "licenca": "CC0 1.0 (registro do figshare)",
+          "versao": "1.0 (2014; figshare 2016)"
+        }
+      ],
+      "origem": "base"
+    },
+    "verificacao": {
+      "status": "pendente",
+      "nota": "Preenchida por script (lotes/enriquecer.mjs) a partir de fontes/base/atributos.jsonl; valores das bases citadas, ainda não conferidos.",
+      "origem": "base"
+    }
+  }
+}

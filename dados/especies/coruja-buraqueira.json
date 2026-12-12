@@ -1,0 +1,785 @@
+{
+  "id": "coruja-buraqueira",
+  "nome": "coruja-buraqueira",
+  "artigo": "a",
+  "cientifico": "Athene cunicularia",
+  "grupo": "ave",
+  "emoji": "🦉",
+  "tipo": "conhecida",
+  "outros_nomes": [
+    "caburé",
+    "caburé-de-cupim",
+    "caburé-do-campo",
+    "coruja-barata",
+    "guedé",
+    "urucuera",
+    "capotinha"
+  ],
+  "biomas": [
+    "Cerrado",
+    "Caatinga",
+    "Mata Atlântica",
+    "Pampa",
+    "Pantanal",
+    "Amazônia"
+  ],
+  "endemica_brasil": false,
+  "status_brasil": {
+    "sigla": "LC",
+    "fonte": {
+      "titulo": "ICMBio – Livro Vermelho (via SiBBr)",
+      "url": "https://specieslist.sibbr.gov.br/speciesListItem/list/drt1572557301581"
+    },
+    "nota": "Pouco Preocupante (LC) na avaliação nacional do ICMBio de 2014, conferida no cache local da lista do SiBBr (drt1572557301581: Athene cunicularia, LC, 2014) em 10/12/2026. Não consta do Anexo I da Portaria MMA 1.704/2026 (lista nacional da fauna ameaçada vigente, PDF conferido) nem das planilhas NT e DD 2026 do ICMBio. Na IUCN é LC (WikiAves). Biomas: o WikiAves diz que ocorre em quase todo o Brasil em campos, cerrados, pastos, restingas e praias, exceto a bacia amazônica, mas cita a subespécie minor em Roraima e expansão por rodovias desmatadas (BR-319, BR-174) até os arredores de Manaus; por isso a Amazônia entra (áreas abertas). Não é endêmica: vai do sul do Canadá à Terra do Fogo."
+  },
+  "fotos": [
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/715163365/large.jpg",
+      "autor": "Enéas V. Gouvêa Junior",
+      "licenca": "cc-by-sa",
+      "link": "https://www.inaturalist.org/observations/390367351",
+      "largura": 1595,
+      "altura": 2048,
+      "descricao": "Duas corujas-buraqueiras lado a lado sobre um telhado, sob chuva fina, com olhos amarelos bem abertos voltados para a câmera. A plumagem é marrom com pintas e barras claras, e as penas da que está à direita aparecem arrepiadas."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/565068966/large.jpg",
+      "autor": "Donald Davesne",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/312939040",
+      "largura": 2048,
+      "altura": 1536,
+      "descricao": "Uma coruja-buraqueira em pé no alto de um mourão de cerca pintado de azul e branco, com arame farpado passando ao lado. Ela olha de lado, mostrando as pernas longas e claras e a plumagem marrom pintada de branco, com mato verde desfocado ao fundo."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/537935968/large.jpg",
+      "autor": "Francisco V. Bezerra Neto",
+      "licenca": "cc-by-sa",
+      "link": "https://www.inaturalist.org/observations/298630219",
+      "largura": 2048,
+      "altura": 1365,
+      "descricao": "Uma coruja-buraqueira pousada num fio de rede elétrica, com o céu azul ao fundo e a lua cheia logo atrás da cabeça. Os olhos amarelos olham para a câmera."
+    }
+  ],
+  "fatos": [
+    {
+      "categoria": "comportamento",
+      "curto": "Quando ameaçados dentro da toca, os filhotes soltam um chiado que imita o chocalho de uma cascavel.",
+      "longo": "Um experimento com esquilos-terrestres da América do Norte mostrou que animais de uma população que convive com cascavéis tratam o chiado da coruja com a mesma cautela que o chocalho da serpente. Para os autores, é um caso de mimetismo acústico.",
+      "fontes": [
+        {
+          "titulo": "Ethology (Rowe et al., 1986)",
+          "url": "https://doi.org/10.1111/j.1439-0310.1986.tb00605.x"
+        },
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/coruja-buraqueira"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo do artigo lido no OpenAlex (DOI 10.1111/j.1439-0310.1986.tb00605.x): chiado funciona como mimetismo batesiano acústico do chocalho; WikiAves: filhotes perturbados fazem som que lembra cascavel | validador: conferido na fonte"
+      },
+      "id": "coruja-buraqueira-01",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/715163365/large.jpg",
+          "alt": "Duas corujas-buraqueiras lado a lado sobre um telhado, sob chuva fina, com olhos amarelos bem abertos voltados para a câmera. A plumagem é marrom com pintas e barras claras, e as penas da que está à direita aparecem arrepiadas.\n\nFoto: Enéas V. Gouvêa Junior (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/390367351"
+        },
+        "bluesky": {
+          "principal": "🦉 Coruja-buraqueira\n🔬 Athene cunicularia\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Pantanal · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Quando ameaçados dentro da toca, os filhotes soltam um chiado que imita o chocalho de uma cascavel.",
+          "resposta": "📚 Fonte: Ethology (Rowe et al., 1986)\nhttps://doi.org/10.1111/j.1439-0310.1986.tb00605.x\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/19975\n📷 Enéas V. Gouvêa Junior (CC BY-SA)"
+        },
+        "x": "🦉 Coruja-buraqueira (Athene cunicularia)\n\n💡 Quando ameaçados dentro da toca, os filhotes soltam um chiado que imita o chocalho de uma cascavel.",
+        "threads": "🦉 Coruja-buraqueira\n🔬 Athene cunicularia\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Pantanal · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Um experimento com esquilos-terrestres da América do Norte mostrou que animais de uma população que convive com cascavéis tratam o chiado da coruja com a mesma cautela que o chocalho da serpente. Para os autores, é um caso de mimetismo acústico.",
+        "mastodon": "🦉 Coruja-buraqueira\n🔬 Athene cunicularia\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Pantanal · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Um experimento com esquilos-terrestres da América do Norte mostrou que animais de uma população que convive com cascavéis tratam o chiado da coruja com a mesma cautela que o chocalho da serpente. Para os autores, é um caso de mimetismo acústico.\n\n#BiodiversidadeBrasileira #Aves #Cerrado",
+        "instagram": "🦉 Coruja-buraqueira\n🔬 Athene cunicularia\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Pantanal · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Um experimento com esquilos-terrestres da América do Norte mostrou que animais de uma população que convive com cascavéis tratam o chiado da coruja com a mesma cautela que o chocalho da serpente. Para os autores, é um caso de mimetismo acústico.\n\n📚 Fontes:\nEthology (Rowe et al., 1986): https://doi.org/10.1111/j.1439-0310.1986.tb00605.x\nWikiAves: https://www.wikiaves.com.br/wiki/coruja-buraqueira\n📷 Enéas V. Gouvêa Junior (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Cerrado"
+      }
+    },
+    {
+      "categoria": "alimentacao",
+      "curto": "Espalha esterco na entrada da toca, e isso atrai besouros: em um estudo, elas comeram 10 vezes mais besouros-de-esterco.",
+      "longo": "Na Flórida (EUA), pesquisadores tiraram e recolocaram esterco de vaca em volta de tocas. Com esterco, as corujas comeram cerca de 10 vezes mais besouros-de-esterco e 6 vezes mais espécies de besouro. Os autores não afirmam que a ave usa o esterco de propósito como isca.",
+      "fontes": [
+        {
+          "titulo": "Universidade da Flórida",
+          "url": "https://archive.news.ufl.edu/articles/2004/09/scientists-burrowing-owls-use-dung-to-fish-for-beetles.html"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "notícia da UF (set/2004) sobre Levey et al., Nature 431: 39: 10x mais besouros, 6x mais espécies; ressalva de que não há prova de uso consciente como isca"
+      },
+      "id": "coruja-buraqueira-02",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/565068966/large.jpg",
+          "alt": "Uma coruja-buraqueira em pé no alto de um mourão de cerca pintado de azul e branco, com arame farpado passando ao lado. Ela olha de lado, mostrando as pernas longas e claras e a plumagem marrom pintada de branco, com mato verde desfocado ao fundo.\n\nFoto: Donald Davesne (CC BY), via iNaturalist: https://www.inaturalist.org/observations/312939040"
+        },
+        "bluesky": {
+          "principal": "🦉 Coruja-buraqueira\n🔬 Athene cunicularia\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Pantanal · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Espalha esterco na entrada da toca, e isso atrai besouros: em um estudo, elas comeram 10 vezes mais besouros-de-esterco.",
+          "resposta": "📚 Fonte: Universidade da Flórida\nhttps://archive.news.ufl.edu/articles/2004/09/scientists-burrowing-owls-use-dung-to-fish-for-beetles.html\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/19975\n📷 Donald Davesne (CC BY)"
+        },
+        "x": "🦉 Coruja-buraqueira (Athene cunicularia)\n\n💡 Espalha esterco na entrada da toca, e isso atrai besouros: em um estudo, elas comeram 10 vezes mais besouros-de-esterco.",
+        "threads": "🦉 Coruja-buraqueira\n🔬 Athene cunicularia\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Pantanal · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Na Flórida (EUA), pesquisadores tiraram e recolocaram esterco de vaca em volta de tocas. Com esterco, as corujas comeram cerca de 10 vezes mais besouros-de-esterco e 6 vezes mais espécies de besouro. Os autores não afirmam que a ave usa o esterco de propósito como isca.",
+        "mastodon": "🦉 Coruja-buraqueira\n🔬 Athene cunicularia\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Pantanal · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Na Flórida (EUA), pesquisadores tiraram e recolocaram esterco de vaca em volta de tocas. Com esterco, as corujas comeram cerca de 10 vezes mais besouros-de-esterco e 6 vezes mais espécies de besouro. Os autores não afirmam que a ave usa o esterco de propósito como isca.\n\n#BiodiversidadeBrasileira #Aves #Cerrado",
+        "instagram": "🦉 Coruja-buraqueira\n🔬 Athene cunicularia\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Pantanal · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Na Flórida (EUA), pesquisadores tiraram e recolocaram esterco de vaca em volta de tocas. Com esterco, as corujas comeram cerca de 10 vezes mais besouros-de-esterco e 6 vezes mais espécies de besouro. Os autores não afirmam que a ave usa o esterco de propósito como isca.\n\n📚 Fontes:\nUniversidade da Flórida: https://archive.news.ufl.edu/articles/2004/09/scientists-burrowing-owls-use-dung-to-fish-for-beetles.html\n📷 Donald Davesne (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Cerrado"
+      }
+    },
+    {
+      "categoria": "habitat",
+      "curto": "Diferente da maioria das corujas, vive em buracos no chão: cava a própria toca ou ocupa a de tatus.",
+      "longo": "Os túneis podem ter até 2 metros. O nome científico conta essa história: Athene vem da deusa grega Atena, e cunicularia, do latim, remete a quem cava túneis, como um mineiro.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/coruja-buraqueira"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves: cava túneis de até 2 m ou usa buracos de tatu; etimologia Athene = Atena, cunicularia = mineiro/que cava túneis"
+      },
+      "id": "coruja-buraqueira-03",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/537935968/large.jpg",
+          "alt": "Uma coruja-buraqueira pousada num fio de rede elétrica, com o céu azul ao fundo e a lua cheia logo atrás da cabeça. Os olhos amarelos olham para a câmera.\n\nFoto: Francisco V. Bezerra Neto (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/298630219"
+        },
+        "bluesky": {
+          "principal": "🦉 Coruja-buraqueira\n🔬 Athene cunicularia\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Pantanal · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Diferente da maioria das corujas, vive em buracos no chão: cava a própria toca ou ocupa a de tatus.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/coruja-buraqueira\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/19975\n📷 Francisco V. Bezerra Neto (CC BY-SA)"
+        },
+        "x": "🦉 Coruja-buraqueira (Athene cunicularia)\n\n💡 Diferente da maioria das corujas, vive em buracos no chão: cava a própria toca ou ocupa a de tatus.",
+        "threads": "🦉 Coruja-buraqueira\n🔬 Athene cunicularia\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Pantanal · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Os túneis podem ter até 2 metros. O nome científico conta essa história: Athene vem da deusa grega Atena, e cunicularia, do latim, remete a quem cava túneis, como um mineiro.",
+        "mastodon": "🦉 Coruja-buraqueira\n🔬 Athene cunicularia\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Pantanal · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Os túneis podem ter até 2 metros. O nome científico conta essa história: Athene vem da deusa grega Atena, e cunicularia, do latim, remete a quem cava túneis, como um mineiro.\n\n#BiodiversidadeBrasileira #Aves #Cerrado",
+        "instagram": "🦉 Coruja-buraqueira\n🔬 Athene cunicularia\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Pantanal · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Os túneis podem ter até 2 metros. O nome científico conta essa história: Athene vem da deusa grega Atena, e cunicularia, do latim, remete a quem cava túneis, como um mineiro.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/coruja-buraqueira\n📷 Francisco V. Bezerra Neto (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Cerrado"
+      }
+    },
+    {
+      "categoria": "conservacao",
+      "curto": "Em cidades, tocas são soterradas por obras em terrenos que ficaram vazios por anos, com filhotes dentro.",
+      "longo": "Pesquisadores da USP de Ribeirão Preto explicam que lotes já licenciados podem ser ocupados pelas corujas antes da obra começar. Sem nova vistoria ambiental, as tocas parecem abandonadas. Atropelamentos e ataques de cães e gatos também pesam.",
+      "fontes": [
+        {
+          "titulo": "Jornal da USP",
+          "url": "https://jornal.usp.br/campus-ribeirao-preto/pesquisadores-da-usp-mobilizam-populacao-para-proteger-coruja-buraqueira-ameacada-pela-urbanizacao/"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Jornal da USP (10/03/2026): terrenos licenciados vazios ocupados, filhotes soterrados sem nova triagem; atropelamento, predação por cães, gatos, gambás e teiús"
+      },
+      "id": "coruja-buraqueira-04",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/715163365/large.jpg",
+          "alt": "Duas corujas-buraqueiras lado a lado sobre um telhado, sob chuva fina, com olhos amarelos bem abertos voltados para a câmera. A plumagem é marrom com pintas e barras claras, e as penas da que está à direita aparecem arrepiadas.\n\nFoto: Enéas V. Gouvêa Junior (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/390367351"
+        },
+        "bluesky": {
+          "principal": "🦉 Coruja-buraqueira\n🔬 Athene cunicularia\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Pantanal · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Em cidades, tocas são soterradas por obras em terrenos que ficaram vazios por anos, com filhotes dentro.",
+          "resposta": "📚 Fonte: Jornal da USP\nhttps://jornal.usp.br/campus-ribeirao-preto/pesquisadores-da-usp-mobilizam-populacao-para-proteger-coruja-buraqueira-ameacada-pela-urbanizacao/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/19975\n📷 Enéas V. Gouvêa Junior (CC BY-SA)"
+        },
+        "x": "🦉 Coruja-buraqueira (Athene cunicularia)\n\n💡 Em cidades, tocas são soterradas por obras em terrenos que ficaram vazios por anos, com filhotes dentro.",
+        "threads": "🦉 Coruja-buraqueira\n🔬 Athene cunicularia\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Pantanal · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Pesquisadores da USP de Ribeirão Preto explicam que lotes já licenciados podem ser ocupados pelas corujas antes da obra começar. Sem nova vistoria ambiental, as tocas parecem abandonadas. Atropelamentos e ataques de cães e gatos também pesam.",
+        "mastodon": "🦉 Coruja-buraqueira\n🔬 Athene cunicularia\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Pantanal · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Pesquisadores da USP de Ribeirão Preto explicam que lotes já licenciados podem ser ocupados pelas corujas antes da obra começar. Sem nova vistoria ambiental, as tocas parecem abandonadas. Atropelamentos e ataques de cães e gatos também pesam.\n\n#BiodiversidadeBrasileira #Aves #Cerrado",
+        "instagram": "🦉 Coruja-buraqueira\n🔬 Athene cunicularia\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Pantanal · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Pesquisadores da USP de Ribeirão Preto explicam que lotes já licenciados podem ser ocupados pelas corujas antes da obra começar. Sem nova vistoria ambiental, as tocas parecem abandonadas. Atropelamentos e ataques de cães e gatos também pesam.\n\n📚 Fontes:\nJornal da USP: https://jornal.usp.br/campus-ribeirao-preto/pesquisadores-da-usp-mobilizam-populacao-para-proteger-coruja-buraqueira-ameacada-pela-urbanizacao/\n📷 Enéas V. Gouvêa Junior (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Cerrado"
+      }
+    },
+    {
+      "categoria": "aparencia",
+      "curto": "Ao contrário do que é comum entre as corujas, o macho costuma ser um pouco maior que a fêmea.",
+      "longo": "Machos medem de 21,5 a 28,5 cm e fêmeas de 22 a 25 cm. As fêmeas tendem a ser mais escuras, sobretudo no rosto. A plumagem cor de terra camufla a ave, e em solos de terra roxa as penas podem ganhar tons de ferrugem.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/coruja-buraqueira"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves: macho ligeiramente maior, medidas por sexo, fêmeas mais escuras, cor de terra, tons de ferrugem em terra roxa | validador: conferido na fonte"
+      },
+      "id": "coruja-buraqueira-05",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/565068966/large.jpg",
+          "alt": "Uma coruja-buraqueira em pé no alto de um mourão de cerca pintado de azul e branco, com arame farpado passando ao lado. Ela olha de lado, mostrando as pernas longas e claras e a plumagem marrom pintada de branco, com mato verde desfocado ao fundo.\n\nFoto: Donald Davesne (CC BY), via iNaturalist: https://www.inaturalist.org/observations/312939040"
+        },
+        "bluesky": {
+          "principal": "🦉 Coruja-buraqueira\n🔬 Athene cunicularia\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Pantanal · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Ao contrário do que é comum entre as corujas, o macho costuma ser um pouco maior que a fêmea.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/coruja-buraqueira\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/19975\n📷 Donald Davesne (CC BY)"
+        },
+        "x": "🦉 Coruja-buraqueira (Athene cunicularia)\n\n💡 Ao contrário do que é comum entre as corujas, o macho costuma ser um pouco maior que a fêmea.",
+        "threads": "🦉 Coruja-buraqueira\n🔬 Athene cunicularia\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Pantanal · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Machos medem de 21,5 a 28,5 cm e fêmeas de 22 a 25 cm. As fêmeas tendem a ser mais escuras, sobretudo no rosto. A plumagem cor de terra camufla a ave, e em solos de terra roxa as penas podem ganhar tons de ferrugem.",
+        "mastodon": "🦉 Coruja-buraqueira\n🔬 Athene cunicularia\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Pantanal · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Machos medem de 21,5 a 28,5 cm e fêmeas de 22 a 25 cm. As fêmeas tendem a ser mais escuras, sobretudo no rosto. A plumagem cor de terra camufla a ave, e em solos de terra roxa as penas podem ganhar tons de ferrugem.\n\n#BiodiversidadeBrasileira #Aves #Cerrado",
+        "instagram": "🦉 Coruja-buraqueira\n🔬 Athene cunicularia\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Pantanal · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Machos medem de 21,5 a 28,5 cm e fêmeas de 22 a 25 cm. As fêmeas tendem a ser mais escuras, sobretudo no rosto. A plumagem cor de terra camufla a ave, e em solos de terra roxa as penas podem ganhar tons de ferrugem.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/coruja-buraqueira\n📷 Donald Davesne (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Cerrado"
+      }
+    },
+    {
+      "categoria": "comportamento",
+      "curto": "Em Uberlândia (MG), a maioria das tocas achadas eram tocas-satélite, usadas como refúgio extra perto do ninho.",
+      "longo": "Um estudo da UFU encontrou 96 tocas em áreas urbanas: 7 ninhos, 22 refúgios e 67 satélites. Áreas com mais corujas tinham mais tocas-satélite, e as tocas em áreas verdes, com mais gente circulando, eram em média mais fundas.",
+      "fontes": [
+        {
+          "titulo": "UFU (Franco, dissertação)",
+          "url": "https://repositorio.ufu.br/handle/123456789/21560"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo da dissertação no repositório da UFU: 96 tocas (22 refúgios, 7 ninhos, 67 satélites), relação entre indivíduos e tocas satélites, tocas mais profundas em áreas verdes urbanas"
+      },
+      "id": "coruja-buraqueira-06",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/537935968/large.jpg",
+          "alt": "Uma coruja-buraqueira pousada num fio de rede elétrica, com o céu azul ao fundo e a lua cheia logo atrás da cabeça. Os olhos amarelos olham para a câmera.\n\nFoto: Francisco V. Bezerra Neto (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/298630219"
+        },
+        "bluesky": {
+          "principal": "🦉 Coruja-buraqueira\n🔬 Athene cunicularia\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Pantanal · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Em Uberlândia (MG), a maioria das tocas achadas eram tocas-satélite, usadas como refúgio extra perto do ninho.",
+          "resposta": "📚 Fonte: UFU (Franco, dissertação)\nhttps://repositorio.ufu.br/handle/123456789/21560\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/19975\n📷 Francisco V. Bezerra Neto (CC BY-SA)"
+        },
+        "x": "🦉 Coruja-buraqueira (Athene cunicularia)\n\n💡 Em Uberlândia (MG), a maioria das tocas achadas eram tocas-satélite, usadas como refúgio extra perto do ninho.",
+        "threads": "🦉 Coruja-buraqueira\n🔬 Athene cunicularia\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Pantanal · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Um estudo da UFU encontrou 96 tocas em áreas urbanas: 7 ninhos, 22 refúgios e 67 satélites. Áreas com mais corujas tinham mais tocas-satélite, e as tocas em áreas verdes, com mais gente circulando, eram em média mais fundas.",
+        "mastodon": "🦉 Coruja-buraqueira\n🔬 Athene cunicularia\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Pantanal · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Um estudo da UFU encontrou 96 tocas em áreas urbanas: 7 ninhos, 22 refúgios e 67 satélites. Áreas com mais corujas tinham mais tocas-satélite, e as tocas em áreas verdes, com mais gente circulando, eram em média mais fundas.\n\n#BiodiversidadeBrasileira #Aves #Cerrado",
+        "instagram": "🦉 Coruja-buraqueira\n🔬 Athene cunicularia\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Pantanal · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Um estudo da UFU encontrou 96 tocas em áreas urbanas: 7 ninhos, 22 refúgios e 67 satélites. Áreas com mais corujas tinham mais tocas-satélite, e as tocas em áreas verdes, com mais gente circulando, eram em média mais fundas.\n\n📚 Fontes:\nUFU (Franco, dissertação): https://repositorio.ufu.br/handle/123456789/21560\n📷 Francisco V. Bezerra Neto (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Cerrado"
+      }
+    },
+    {
+      "categoria": "comportamento",
+      "curto": "É vista de dia, pousada em mourões, cupinzeiros e muros, mas fica mais ativa no fim da tarde e ao anoitecer.",
+      "longo": "Tem hábitos diurnos e noturnos e costuma descansar apoiada numa perna só. Em Belo Horizonte, um macho acompanhado por pesquisadores só foi visto caçando depois das 18h.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/coruja-buraqueira"
+        },
+        {
+          "titulo": "Lundiana (Specht et al., 2013)",
+          "url": "https://periodicos.ufmg.br/index.php/lundiana/article/view/23835"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves: diurna e noturna, mais ativa no crepúsculo, pousa em postes, troncos e muros, sobre uma perna; Lundiana: caça observada só após 18h"
+      },
+      "id": "coruja-buraqueira-07",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/715163365/large.jpg",
+          "alt": "Duas corujas-buraqueiras lado a lado sobre um telhado, sob chuva fina, com olhos amarelos bem abertos voltados para a câmera. A plumagem é marrom com pintas e barras claras, e as penas da que está à direita aparecem arrepiadas.\n\nFoto: Enéas V. Gouvêa Junior (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/390367351"
+        },
+        "bluesky": {
+          "principal": "🦉 Coruja-buraqueira\n🔬 Athene cunicularia\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Pantanal · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 É vista de dia, pousada em mourões, cupinzeiros e muros, mas fica mais ativa no fim da tarde e ao anoitecer.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/coruja-buraqueira\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/19975\n📷 Enéas V. Gouvêa Junior (CC BY-SA)"
+        },
+        "x": "🦉 Coruja-buraqueira (Athene cunicularia)\n\n💡 É vista de dia, pousada em mourões, cupinzeiros e muros, mas fica mais ativa no fim da tarde e ao anoitecer.",
+        "threads": "🦉 Coruja-buraqueira\n🔬 Athene cunicularia\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Pantanal · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Tem hábitos diurnos e noturnos e costuma descansar apoiada numa perna só. Em Belo Horizonte, um macho acompanhado por pesquisadores só foi visto caçando depois das 18h.",
+        "mastodon": "🦉 Coruja-buraqueira\n🔬 Athene cunicularia\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Pantanal · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Tem hábitos diurnos e noturnos e costuma descansar apoiada numa perna só. Em Belo Horizonte, um macho acompanhado por pesquisadores só foi visto caçando depois das 18h.\n\n#BiodiversidadeBrasileira #Aves #Cerrado",
+        "instagram": "🦉 Coruja-buraqueira\n🔬 Athene cunicularia\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Pantanal · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Tem hábitos diurnos e noturnos e costuma descansar apoiada numa perna só. Em Belo Horizonte, um macho acompanhado por pesquisadores só foi visto caçando depois das 18h.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/coruja-buraqueira\nLundiana (Specht et al., 2013): https://periodicos.ufmg.br/index.php/lundiana/article/view/23835\n📷 Enéas V. Gouvêa Junior (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Cerrado"
+      }
+    },
+    {
+      "categoria": "alimentacao",
+      "curto": "Caça de quatro jeitos: andando no chão, no ar, mergulhando de um poleiro e parada no ar, batendo as asas.",
+      "longo": "As táticas foram registradas num estudo com um macho em área urbana de Belo Horizonte. Os autores sugerem que ela alterna entre esperar a presa e procurá-la ativamente, conforme a oportunidade.",
+      "fontes": [
+        {
+          "titulo": "Lundiana (Specht et al., 2013)",
+          "url": "https://periodicos.ufmg.br/index.php/lundiana/article/view/23835"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo na página da revista: 4 estratégias (no solo, aérea, do poleiro ao solo, voo pairado), 20 h de observação em jul/2005"
+      },
+      "id": "coruja-buraqueira-08",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/565068966/large.jpg",
+          "alt": "Uma coruja-buraqueira em pé no alto de um mourão de cerca pintado de azul e branco, com arame farpado passando ao lado. Ela olha de lado, mostrando as pernas longas e claras e a plumagem marrom pintada de branco, com mato verde desfocado ao fundo.\n\nFoto: Donald Davesne (CC BY), via iNaturalist: https://www.inaturalist.org/observations/312939040"
+        },
+        "bluesky": {
+          "principal": "🦉 Coruja-buraqueira\n🔬 Athene cunicularia\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Pantanal · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Caça de quatro jeitos: andando no chão, no ar, mergulhando de um poleiro e parada no ar, batendo as asas.",
+          "resposta": "📚 Fonte: Lundiana (Specht et al., 2013)\nhttps://periodicos.ufmg.br/index.php/lundiana/article/view/23835\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/19975\n📷 Donald Davesne (CC BY)"
+        },
+        "x": "🦉 Coruja-buraqueira (Athene cunicularia)\n\n💡 Caça de quatro jeitos: andando no chão, no ar, mergulhando de um poleiro e parada no ar, batendo as asas.",
+        "threads": "🦉 Coruja-buraqueira\n🔬 Athene cunicularia\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Pantanal · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 As táticas foram registradas num estudo com um macho em área urbana de Belo Horizonte. Os autores sugerem que ela alterna entre esperar a presa e procurá-la ativamente, conforme a oportunidade.",
+        "mastodon": "🦉 Coruja-buraqueira\n🔬 Athene cunicularia\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Pantanal · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 As táticas foram registradas num estudo com um macho em área urbana de Belo Horizonte. Os autores sugerem que ela alterna entre esperar a presa e procurá-la ativamente, conforme a oportunidade.\n\n#BiodiversidadeBrasileira #Aves #Cerrado",
+        "instagram": "🦉 Coruja-buraqueira\n🔬 Athene cunicularia\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Pantanal · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 As táticas foram registradas num estudo com um macho em área urbana de Belo Horizonte. Os autores sugerem que ela alterna entre esperar a presa e procurá-la ativamente, conforme a oportunidade.\n\n📚 Fontes:\nLundiana (Specht et al., 2013): https://periodicos.ufmg.br/index.php/lundiana/article/view/23835\n📷 Donald Davesne (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Cerrado"
+      }
+    },
+    {
+      "categoria": "alimentacao",
+      "curto": "O cardápio vai de besouros, grilos e gafanhotos a roedores, sapos, lagartos e até morcegos.",
+      "longo": "É uma caçadora generalista: prefere roedores, mas consome as presas que estiverem mais abundantes em cada estação, entre elas besouros, grilos, vespas, formigas e pequenos marsupiais.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/coruja-buraqueira"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves: carnívoro-insetívoro generalista; insetos, roedores, marsupiais, anfíbios, répteis e morcegos; consome as presas mais abundantes da estação"
+      },
+      "id": "coruja-buraqueira-09",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/537935968/large.jpg",
+          "alt": "Uma coruja-buraqueira pousada num fio de rede elétrica, com o céu azul ao fundo e a lua cheia logo atrás da cabeça. Os olhos amarelos olham para a câmera.\n\nFoto: Francisco V. Bezerra Neto (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/298630219"
+        },
+        "bluesky": {
+          "principal": "🦉 Coruja-buraqueira\n🔬 Athene cunicularia\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Pantanal · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 O cardápio vai de besouros, grilos e gafanhotos a roedores, sapos, lagartos e até morcegos.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/coruja-buraqueira\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/19975\n📷 Francisco V. Bezerra Neto (CC BY-SA)"
+        },
+        "x": "🦉 Coruja-buraqueira (Athene cunicularia)\n\n💡 O cardápio vai de besouros, grilos e gafanhotos a roedores, sapos, lagartos e até morcegos.",
+        "threads": "🦉 Coruja-buraqueira\n🔬 Athene cunicularia\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Pantanal · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 É uma caçadora generalista: prefere roedores, mas consome as presas que estiverem mais abundantes em cada estação, entre elas besouros, grilos, vespas, formigas e pequenos marsupiais.",
+        "mastodon": "🦉 Coruja-buraqueira\n🔬 Athene cunicularia\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Pantanal · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 É uma caçadora generalista: prefere roedores, mas consome as presas que estiverem mais abundantes em cada estação, entre elas besouros, grilos, vespas, formigas e pequenos marsupiais.\n\n#BiodiversidadeBrasileira #Aves #Cerrado",
+        "instagram": "🦉 Coruja-buraqueira\n🔬 Athene cunicularia\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Pantanal · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 É uma caçadora generalista: prefere roedores, mas consome as presas que estiverem mais abundantes em cada estação, entre elas besouros, grilos, vespas, formigas e pequenos marsupiais.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/coruja-buraqueira\n📷 Francisco V. Bezerra Neto (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Cerrado"
+      }
+    },
+    {
+      "categoria": "reproducao",
+      "curto": "Põe de 6 a 11 ovos num ninho forrado de capim seco, e só a fêmea choca, por 28 a 30 dias.",
+      "longo": "Enquanto isso, o macho leva comida e vigia a entrada. Os filhotes deixam o ninho com cerca de 44 dias e começam a caçar entre 49 e 56 dias de vida.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/coruja-buraqueira"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves: 6 a 11 ovos (comum 7 a 9), incubação 28 a 30 dias pela fêmea, macho alimenta e protege, filhotes saem com ~44 dias, caçam com 49 a 56 | validador: conferido na fonte"
+      },
+      "id": "coruja-buraqueira-10",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/715163365/large.jpg",
+          "alt": "Duas corujas-buraqueiras lado a lado sobre um telhado, sob chuva fina, com olhos amarelos bem abertos voltados para a câmera. A plumagem é marrom com pintas e barras claras, e as penas da que está à direita aparecem arrepiadas.\n\nFoto: Enéas V. Gouvêa Junior (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/390367351"
+        },
+        "bluesky": {
+          "principal": "🦉 Coruja-buraqueira\n🔬 Athene cunicularia\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Pantanal · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Põe de 6 a 11 ovos num ninho forrado de capim seco, e só a fêmea choca, por 28 a 30 dias.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/coruja-buraqueira\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/19975\n📷 Enéas V. Gouvêa Junior (CC BY-SA)"
+        },
+        "x": "🦉 Coruja-buraqueira (Athene cunicularia)\n\n💡 Põe de 6 a 11 ovos num ninho forrado de capim seco, e só a fêmea choca, por 28 a 30 dias.",
+        "threads": "🦉 Coruja-buraqueira\n🔬 Athene cunicularia\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Pantanal · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Enquanto isso, o macho leva comida e vigia a entrada. Os filhotes deixam o ninho com cerca de 44 dias e começam a caçar entre 49 e 56 dias de vida.",
+        "mastodon": "🦉 Coruja-buraqueira\n🔬 Athene cunicularia\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Pantanal · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Enquanto isso, o macho leva comida e vigia a entrada. Os filhotes deixam o ninho com cerca de 44 dias e começam a caçar entre 49 e 56 dias de vida.\n\n#BiodiversidadeBrasileira #Aves #Cerrado",
+        "instagram": "🦉 Coruja-buraqueira\n🔬 Athene cunicularia\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Pantanal · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Enquanto isso, o macho leva comida e vigia a entrada. Os filhotes deixam o ninho com cerca de 44 dias e começam a caçar entre 49 e 56 dias de vida.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/coruja-buraqueira\n📷 Enéas V. Gouvêa Junior (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Cerrado"
+      }
+    },
+    {
+      "categoria": "cultura",
+      "curto": "Ainda há corujas mortas por causa da crença popular de que elas trazem mau agouro.",
+      "longo": "Pesquisadores da USP citam essa crença entre as ameaças à espécie nas cidades. Na biologia, a coruja-buraqueira é só uma caçadora de insetos e roedores que divide com a gente terrenos, praças e campos.",
+      "fontes": [
+        {
+          "titulo": "Jornal da USP",
+          "url": "https://jornal.usp.br/campus-ribeirao-preto/pesquisadores-da-usp-mobilizam-populacao-para-proteger-coruja-buraqueira-ameacada-pela-urbanizacao/"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Jornal da USP: mortes ligadas a crenças que associam a coruja a mau agouro"
+      },
+      "id": "coruja-buraqueira-11",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/565068966/large.jpg",
+          "alt": "Uma coruja-buraqueira em pé no alto de um mourão de cerca pintado de azul e branco, com arame farpado passando ao lado. Ela olha de lado, mostrando as pernas longas e claras e a plumagem marrom pintada de branco, com mato verde desfocado ao fundo.\n\nFoto: Donald Davesne (CC BY), via iNaturalist: https://www.inaturalist.org/observations/312939040"
+        },
+        "bluesky": {
+          "principal": "🦉 Coruja-buraqueira\n🔬 Athene cunicularia\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Pantanal · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Ainda há corujas mortas por causa da crença popular de que elas trazem mau agouro.",
+          "resposta": "📚 Fonte: Jornal da USP\nhttps://jornal.usp.br/campus-ribeirao-preto/pesquisadores-da-usp-mobilizam-populacao-para-proteger-coruja-buraqueira-ameacada-pela-urbanizacao/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/19975\n📷 Donald Davesne (CC BY)"
+        },
+        "x": "🦉 Coruja-buraqueira (Athene cunicularia)\n\n💡 Ainda há corujas mortas por causa da crença popular de que elas trazem mau agouro.",
+        "threads": "🦉 Coruja-buraqueira\n🔬 Athene cunicularia\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Pantanal · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Pesquisadores da USP citam essa crença entre as ameaças à espécie nas cidades. Na biologia, a coruja-buraqueira é só uma caçadora de insetos e roedores que divide com a gente terrenos, praças e campos.",
+        "mastodon": "🦉 Coruja-buraqueira\n🔬 Athene cunicularia\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Pantanal · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Pesquisadores da USP citam essa crença entre as ameaças à espécie nas cidades. Na biologia, a coruja-buraqueira é só uma caçadora de insetos e roedores que divide com a gente terrenos, praças e campos.\n\n#BiodiversidadeBrasileira #Aves #Cerrado",
+        "instagram": "🦉 Coruja-buraqueira\n🔬 Athene cunicularia\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Pantanal · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Pesquisadores da USP citam essa crença entre as ameaças à espécie nas cidades. Na biologia, a coruja-buraqueira é só uma caçadora de insetos e roedores que divide com a gente terrenos, praças e campos.\n\n📚 Fontes:\nJornal da USP: https://jornal.usp.br/campus-ribeirao-preto/pesquisadores-da-usp-mobilizam-populacao-para-proteger-coruja-buraqueira-ameacada-pela-urbanizacao/\n📷 Donald Davesne (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Cerrado"
+      }
+    },
+    {
+      "categoria": "habitat",
+      "curto": "Ocorre do sul do Canadá até a Terra do Fogo, de ponta a ponta das Américas, sempre em lugares abertos.",
+      "longo": "Vive do nível do mar até 4.500 metros de altitude e em ambientes abertos muito diferentes, de campos e cerrados a praias, aeroportos e terrenos baldios. São reconhecidas 22 subespécies, três delas no Brasil.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/coruja-buraqueira"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves: do sul do Canadá à Terra do Fogo, nível do mar a 4.500 m, habitats abertos, 22 subespécies (Clements 2014), três no Brasil"
+      },
+      "id": "coruja-buraqueira-12",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/537935968/large.jpg",
+          "alt": "Uma coruja-buraqueira pousada num fio de rede elétrica, com o céu azul ao fundo e a lua cheia logo atrás da cabeça. Os olhos amarelos olham para a câmera.\n\nFoto: Francisco V. Bezerra Neto (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/298630219"
+        },
+        "bluesky": {
+          "principal": "🦉 Coruja-buraqueira\n🔬 Athene cunicularia\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Pantanal · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Ocorre do sul do Canadá até a Terra do Fogo, de ponta a ponta das Américas, sempre em lugares abertos.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/coruja-buraqueira\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/19975\n📷 Francisco V. Bezerra Neto (CC BY-SA)"
+        },
+        "x": "🦉 Coruja-buraqueira (Athene cunicularia)\n\n💡 Ocorre do sul do Canadá até a Terra do Fogo, de ponta a ponta das Américas, sempre em lugares abertos.",
+        "threads": "🦉 Coruja-buraqueira\n🔬 Athene cunicularia\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Pantanal · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Vive do nível do mar até 4.500 metros de altitude e em ambientes abertos muito diferentes, de campos e cerrados a praias, aeroportos e terrenos baldios. São reconhecidas 22 subespécies, três delas no Brasil.",
+        "mastodon": "🦉 Coruja-buraqueira\n🔬 Athene cunicularia\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Pantanal · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Vive do nível do mar até 4.500 metros de altitude e em ambientes abertos muito diferentes, de campos e cerrados a praias, aeroportos e terrenos baldios. São reconhecidas 22 subespécies, três delas no Brasil.\n\n#BiodiversidadeBrasileira #Aves #Cerrado",
+        "instagram": "🦉 Coruja-buraqueira\n🔬 Athene cunicularia\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Pantanal · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Vive do nível do mar até 4.500 metros de altitude e em ambientes abertos muito diferentes, de campos e cerrados a praias, aeroportos e terrenos baldios. São reconhecidas 22 subespécies, três delas no Brasil.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/coruja-buraqueira\n📷 Francisco V. Bezerra Neto (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Cerrado"
+      }
+    },
+    {
+      "categoria": "curiosidade",
+      "curto": "Duas subespécies que viviam em ilhas do Caribe, Antígua e Guadalupe, já foram extintas.",
+      "longo": "As formas amaura e guadeloupensis desapareceram. No Brasil vivem três subespécies: grallaria, do Maranhão a Mato Grosso e Paraná; cunicularia, no Sul; e minor, no extremo norte, em Roraima.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/coruja-buraqueira"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves: A. c. amaura (Antígua e Nevis) e A. c. guadeloupensis (Guadalupe) extintas; grallaria, cunicularia e minor no Brasil | validador: conferido na fonte"
+      },
+      "id": "coruja-buraqueira-13",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/715163365/large.jpg",
+          "alt": "Duas corujas-buraqueiras lado a lado sobre um telhado, sob chuva fina, com olhos amarelos bem abertos voltados para a câmera. A plumagem é marrom com pintas e barras claras, e as penas da que está à direita aparecem arrepiadas.\n\nFoto: Enéas V. Gouvêa Junior (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/390367351"
+        },
+        "bluesky": {
+          "principal": "🦉 Coruja-buraqueira\n🔬 Athene cunicularia\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Pantanal · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Duas subespécies que viviam em ilhas do Caribe, Antígua e Guadalupe, já foram extintas.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/coruja-buraqueira\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/19975\n📷 Enéas V. Gouvêa Junior (CC BY-SA)"
+        },
+        "x": "🦉 Coruja-buraqueira (Athene cunicularia)\n\n💡 Duas subespécies que viviam em ilhas do Caribe, Antígua e Guadalupe, já foram extintas.",
+        "threads": "🦉 Coruja-buraqueira\n🔬 Athene cunicularia\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Pantanal · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 As formas amaura e guadeloupensis desapareceram. No Brasil vivem três subespécies: grallaria, do Maranhão a Mato Grosso e Paraná; cunicularia, no Sul; e minor, no extremo norte, em Roraima.",
+        "mastodon": "🦉 Coruja-buraqueira\n🔬 Athene cunicularia\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Pantanal · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 As formas amaura e guadeloupensis desapareceram. No Brasil vivem três subespécies: grallaria, do Maranhão a Mato Grosso e Paraná; cunicularia, no Sul; e minor, no extremo norte, em Roraima.\n\n#BiodiversidadeBrasileira #Aves #Cerrado",
+        "instagram": "🦉 Coruja-buraqueira\n🔬 Athene cunicularia\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Pantanal · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 As formas amaura e guadeloupensis desapareceram. No Brasil vivem três subespécies: grallaria, do Maranhão a Mato Grosso e Paraná; cunicularia, no Sul; e minor, no extremo norte, em Roraima.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/coruja-buraqueira\n📷 Enéas V. Gouvêa Junior (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Cerrado"
+      }
+    },
+    {
+      "categoria": "habitat",
+      "curto": "Está chegando à Amazônia pelas beiras de rodovias desmatadas e já é comum perto de Manaus.",
+      "longo": "Como depende de áreas abertas, a floresta fechada era uma barreira. Estradas como a BR-319 e a BR-174 abriram caminhos de campo e pasto, e hoje há registros fotográficos da espécie em todos os estados brasileiros.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/coruja-buraqueira"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves: possível expansão ao longo de rodovias desmatadas (BR-319, BR-174), relativamente comum ao redor de Manaus, registros em todos os estados | validador: conferido na fonte"
+      },
+      "id": "coruja-buraqueira-14",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/565068966/large.jpg",
+          "alt": "Uma coruja-buraqueira em pé no alto de um mourão de cerca pintado de azul e branco, com arame farpado passando ao lado. Ela olha de lado, mostrando as pernas longas e claras e a plumagem marrom pintada de branco, com mato verde desfocado ao fundo.\n\nFoto: Donald Davesne (CC BY), via iNaturalist: https://www.inaturalist.org/observations/312939040"
+        },
+        "bluesky": {
+          "principal": "🦉 Coruja-buraqueira\n🔬 Athene cunicularia\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Pantanal · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Está chegando à Amazônia pelas beiras de rodovias desmatadas e já é comum perto de Manaus.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/coruja-buraqueira\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/19975\n📷 Donald Davesne (CC BY)"
+        },
+        "x": "🦉 Coruja-buraqueira (Athene cunicularia)\n\n💡 Está chegando à Amazônia pelas beiras de rodovias desmatadas e já é comum perto de Manaus.",
+        "threads": "🦉 Coruja-buraqueira\n🔬 Athene cunicularia\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Pantanal · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Como depende de áreas abertas, a floresta fechada era uma barreira. Estradas como a BR-319 e a BR-174 abriram caminhos de campo e pasto, e hoje há registros fotográficos da espécie em todos os estados brasileiros.",
+        "mastodon": "🦉 Coruja-buraqueira\n🔬 Athene cunicularia\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Pantanal · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Como depende de áreas abertas, a floresta fechada era uma barreira. Estradas como a BR-319 e a BR-174 abriram caminhos de campo e pasto, e hoje há registros fotográficos da espécie em todos os estados brasileiros.\n\n#BiodiversidadeBrasileira #Aves #Cerrado",
+        "instagram": "🦉 Coruja-buraqueira\n🔬 Athene cunicularia\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Pantanal · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Como depende de áreas abertas, a floresta fechada era uma barreira. Estradas como a BR-319 e a BR-174 abriram caminhos de campo e pasto, e hoje há registros fotográficos da espécie em todos os estados brasileiros.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/coruja-buraqueira\n📷 Donald Davesne (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Cerrado"
+      }
+    },
+    {
+      "categoria": "ciencia",
+      "curto": "Uma coruja-buraqueira toda branca foi confirmada como da espécie com um exame dos cromossomos.",
+      "longo": "Era o primeiro caso de leucismo da espécie descrito na América do Sul: penas brancas, bico e pernas amarelo-claros e olhos de cor normal. A análise do cariótipo mostrou que se tratava de um macho de Athene cunicularia.",
+      "fontes": [
+        {
+          "titulo": "Zoologia (Nogueira & Alves, 2011)",
+          "url": "https://doi.org/10.1590/s1984-46702011000100008"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo do artigo lido no OpenAlex (Zoologia 28(1), 2011): leucismo, identidade confirmada por citogenética, macho, primeiro caso na América do Sul"
+      },
+      "id": "coruja-buraqueira-15",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/537935968/large.jpg",
+          "alt": "Uma coruja-buraqueira pousada num fio de rede elétrica, com o céu azul ao fundo e a lua cheia logo atrás da cabeça. Os olhos amarelos olham para a câmera.\n\nFoto: Francisco V. Bezerra Neto (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/298630219"
+        },
+        "bluesky": {
+          "principal": "🦉 Coruja-buraqueira\n🔬 Athene cunicularia\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Pantanal · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Uma coruja-buraqueira toda branca foi confirmada como da espécie com um exame dos cromossomos.",
+          "resposta": "📚 Fonte: Zoologia (Nogueira & Alves, 2011)\nhttps://doi.org/10.1590/s1984-46702011000100008\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/19975\n📷 Francisco V. Bezerra Neto (CC BY-SA)"
+        },
+        "x": "🦉 Coruja-buraqueira (Athene cunicularia)\n\n💡 Uma coruja-buraqueira toda branca foi confirmada como da espécie com um exame dos cromossomos.",
+        "threads": "🦉 Coruja-buraqueira\n🔬 Athene cunicularia\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Pantanal · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Era o primeiro caso de leucismo da espécie descrito na América do Sul: penas brancas, bico e pernas amarelo-claros e olhos de cor normal. A análise do cariótipo mostrou que se tratava de um macho de Athene cunicularia.",
+        "mastodon": "🦉 Coruja-buraqueira\n🔬 Athene cunicularia\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Pantanal · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Era o primeiro caso de leucismo da espécie descrito na América do Sul: penas brancas, bico e pernas amarelo-claros e olhos de cor normal. A análise do cariótipo mostrou que se tratava de um macho de Athene cunicularia.\n\n#BiodiversidadeBrasileira #Aves #Cerrado",
+        "instagram": "🦉 Coruja-buraqueira\n🔬 Athene cunicularia\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Pantanal · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Era o primeiro caso de leucismo da espécie descrito na América do Sul: penas brancas, bico e pernas amarelo-claros e olhos de cor normal. A análise do cariótipo mostrou que se tratava de um macho de Athene cunicularia.\n\n📚 Fontes:\nZoologia (Nogueira & Alves, 2011): https://doi.org/10.1590/s1984-46702011000100008\n📷 Francisco V. Bezerra Neto (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Cerrado"
+      }
+    },
+    {
+      "categoria": "comportamento",
+      "curto": "Quando alguém chega perto do ninho, o adulto voa na direção da pessoa e desvia no último instante.",
+      "longo": "A defesa vale também contra predadores, e colônias vizinhas podem se alertar umas às outras. O alarme é um grito alto e estridente, que avisa o resto do grupo.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/coruja-buraqueira"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves: adultos atacam ameaças, inclusive pessoas, desviando no último momento; colônias se alertam; alarme alto e estridente"
+      },
+      "id": "coruja-buraqueira-16",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/715163365/large.jpg",
+          "alt": "Duas corujas-buraqueiras lado a lado sobre um telhado, sob chuva fina, com olhos amarelos bem abertos voltados para a câmera. A plumagem é marrom com pintas e barras claras, e as penas da que está à direita aparecem arrepiadas.\n\nFoto: Enéas V. Gouvêa Junior (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/390367351"
+        },
+        "bluesky": {
+          "principal": "🦉 Coruja-buraqueira\n🔬 Athene cunicularia\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Pantanal · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Quando alguém chega perto do ninho, o adulto voa na direção da pessoa e desvia no último instante.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/coruja-buraqueira\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/19975\n📷 Enéas V. Gouvêa Junior (CC BY-SA)"
+        },
+        "x": "🦉 Coruja-buraqueira (Athene cunicularia)\n\n💡 Quando alguém chega perto do ninho, o adulto voa na direção da pessoa e desvia no último instante.",
+        "threads": "🦉 Coruja-buraqueira\n🔬 Athene cunicularia\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Pantanal · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 A defesa vale também contra predadores, e colônias vizinhas podem se alertar umas às outras. O alarme é um grito alto e estridente, que avisa o resto do grupo.",
+        "mastodon": "🦉 Coruja-buraqueira\n🔬 Athene cunicularia\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Pantanal · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 A defesa vale também contra predadores, e colônias vizinhas podem se alertar umas às outras. O alarme é um grito alto e estridente, que avisa o resto do grupo.\n\n#BiodiversidadeBrasileira #Aves #Cerrado",
+        "instagram": "🦉 Coruja-buraqueira\n🔬 Athene cunicularia\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Pantanal · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 A defesa vale também contra predadores, e colônias vizinhas podem se alertar umas às outras. O alarme é um grito alto e estridente, que avisa o resto do grupo.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/coruja-buraqueira\n📷 Enéas V. Gouvêa Junior (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Cerrado"
+      }
+    },
+    {
+      "categoria": "aparencia",
+      "curto": "Tem olhos amarelos, sobrancelhas brancas e uma mancha branca no queixo que parece uma boca desenhada.",
+      "longo": "A cabeça é redonda, sem os tufos de penas que parecem orelhas em outras corujas, e pode girar até 270 graus. Os jovens se distinguem pelo peito branco e por uma barra amarelada na asa.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/coruja-buraqueira"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves: olhos amarelos, sobrancelhas brancas, remendo branco no queixo como boca desenhada, cabeça sem penachos, giro de 270 graus, jovens com peito branco"
+      },
+      "id": "coruja-buraqueira-17",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/565068966/large.jpg",
+          "alt": "Uma coruja-buraqueira em pé no alto de um mourão de cerca pintado de azul e branco, com arame farpado passando ao lado. Ela olha de lado, mostrando as pernas longas e claras e a plumagem marrom pintada de branco, com mato verde desfocado ao fundo.\n\nFoto: Donald Davesne (CC BY), via iNaturalist: https://www.inaturalist.org/observations/312939040"
+        },
+        "bluesky": {
+          "principal": "🦉 Coruja-buraqueira\n🔬 Athene cunicularia\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Pantanal · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Tem olhos amarelos, sobrancelhas brancas e uma mancha branca no queixo que parece uma boca desenhada.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/coruja-buraqueira\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/19975\n📷 Donald Davesne (CC BY)"
+        },
+        "x": "🦉 Coruja-buraqueira (Athene cunicularia)\n\n💡 Tem olhos amarelos, sobrancelhas brancas e uma mancha branca no queixo que parece uma boca desenhada.",
+        "threads": "🦉 Coruja-buraqueira\n🔬 Athene cunicularia\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Pantanal · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 A cabeça é redonda, sem os tufos de penas que parecem orelhas em outras corujas, e pode girar até 270 graus. Os jovens se distinguem pelo peito branco e por uma barra amarelada na asa.",
+        "mastodon": "🦉 Coruja-buraqueira\n🔬 Athene cunicularia\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Pantanal · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 A cabeça é redonda, sem os tufos de penas que parecem orelhas em outras corujas, e pode girar até 270 graus. Os jovens se distinguem pelo peito branco e por uma barra amarelada na asa.\n\n#BiodiversidadeBrasileira #Aves #Cerrado",
+        "instagram": "🦉 Coruja-buraqueira\n🔬 Athene cunicularia\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Pantanal · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 A cabeça é redonda, sem os tufos de penas que parecem orelhas em outras corujas, e pode girar até 270 graus. Os jovens se distinguem pelo peito branco e por uma barra amarelada na asa.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/coruja-buraqueira\n📷 Donald Davesne (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Cerrado"
+      }
+    },
+    {
+      "categoria": "como-ajudar",
+      "curto": "Achou uma toca de coruja-buraqueira em Ribeirão Preto ou região? Pesquisadores da USP pedem que você informe o local.",
+      "longo": "O grupo de Etologia e Bioacústica da FFCLRP-USP recebe a localização de tocas por um formulário on-line e defende placas informativas e aviso às autoridades quando há perturbação. Em qualquer cidade, a regra é não tapar nem mexer em tocas.",
+      "fontes": [
+        {
+          "titulo": "Jornal da USP",
+          "url": "https://jornal.usp.br/campus-ribeirao-preto/pesquisadores-da-usp-mobilizam-populacao-para-proteger-coruja-buraqueira-ameacada-pela-urbanizacao/"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Jornal da USP: formulário on-line para informar tocas, placas informativas, comunicar perturbações; proposta de proteção jurídica das tocas"
+      },
+      "id": "coruja-buraqueira-18",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/537935968/large.jpg",
+          "alt": "Uma coruja-buraqueira pousada num fio de rede elétrica, com o céu azul ao fundo e a lua cheia logo atrás da cabeça. Os olhos amarelos olham para a câmera.\n\nFoto: Francisco V. Bezerra Neto (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/298630219"
+        },
+        "bluesky": {
+          "principal": "🦉 Coruja-buraqueira\n🔬 Athene cunicularia\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Pantanal · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Achou uma toca de coruja-buraqueira em Ribeirão Preto ou região? Pesquisadores da USP pedem que você informe o local.",
+          "resposta": "📚 Fonte: Jornal da USP\nhttps://jornal.usp.br/campus-ribeirao-preto/pesquisadores-da-usp-mobilizam-populacao-para-proteger-coruja-buraqueira-ameacada-pela-urbanizacao/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/19975\n📷 Francisco V. Bezerra Neto (CC BY-SA)"
+        },
+        "x": "🦉 Coruja-buraqueira (Athene cunicularia)\n\n💡 Achou uma toca de coruja-buraqueira em Ribeirão Preto ou região? Pesquisadores da USP pedem que você informe o local.",
+        "threads": "🦉 Coruja-buraqueira\n🔬 Athene cunicularia\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Pantanal · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 O grupo de Etologia e Bioacústica da FFCLRP-USP recebe a localização de tocas por um formulário on-line e defende placas informativas e aviso às autoridades quando há perturbação. Em qualquer cidade, a regra é não tapar nem mexer em tocas.",
+        "mastodon": "🦉 Coruja-buraqueira\n🔬 Athene cunicularia\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Pantanal · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 O grupo de Etologia e Bioacústica da FFCLRP-USP recebe a localização de tocas por um formulário on-line e defende placas informativas e aviso às autoridades quando há perturbação. Em qualquer cidade, a regra é não tapar nem mexer em tocas.\n\n#BiodiversidadeBrasileira #Aves #Cerrado",
+        "instagram": "🦉 Coruja-buraqueira\n🔬 Athene cunicularia\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Pantanal · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 O grupo de Etologia e Bioacústica da FFCLRP-USP recebe a localização de tocas por um formulário on-line e defende placas informativas e aviso às autoridades quando há perturbação. Em qualquer cidade, a regra é não tapar nem mexer em tocas.\n\n📚 Fontes:\nJornal da USP: https://jornal.usp.br/campus-ribeirao-preto/pesquisadores-da-usp-mobilizam-populacao-para-proteger-coruja-buraqueira-ameacada-pela-urbanizacao/\n📷 Francisco V. Bezerra Neto (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Cerrado"
+      }
+    },
+    {
+      "categoria": "papel-ecologico",
+      "curto": "Pesquisadores leem nas penas e no sangue da coruja o que ela comeu, usando marcas químicas chamadas isótopos.",
+      "longo": "No projeto da USP em Ribeirão Preto, a dieta é estudada por isótopos de carbono e nitrogênio em penas, sangue e regurgitos. Junto com gravações do canto e análise genética, isso ajuda a avaliar a saúde das populações urbanas.",
+      "fontes": [
+        {
+          "titulo": "Jornal da USP",
+          "url": "https://jornal.usp.br/campus-ribeirao-preto/pesquisadores-da-usp-mobilizam-populacao-para-proteger-coruja-buraqueira-ameacada-pela-urbanizacao/"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Jornal da USP: análise isotópica de carbono e nitrogênio em penas, sangue ou regurgito; monitoramento bioacústico e genético"
+      },
+      "id": "coruja-buraqueira-19",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/715163365/large.jpg",
+          "alt": "Duas corujas-buraqueiras lado a lado sobre um telhado, sob chuva fina, com olhos amarelos bem abertos voltados para a câmera. A plumagem é marrom com pintas e barras claras, e as penas da que está à direita aparecem arrepiadas.\n\nFoto: Enéas V. Gouvêa Junior (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/390367351"
+        },
+        "bluesky": {
+          "principal": "🦉 Coruja-buraqueira\n🔬 Athene cunicularia\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Pantanal · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Pesquisadores leem nas penas e no sangue da coruja o que ela comeu, usando marcas químicas chamadas isótopos.",
+          "resposta": "📚 Fonte: Jornal da USP\nhttps://jornal.usp.br/campus-ribeirao-preto/pesquisadores-da-usp-mobilizam-populacao-para-proteger-coruja-buraqueira-ameacada-pela-urbanizacao/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/19975\n📷 Enéas V. Gouvêa Junior (CC BY-SA)"
+        },
+        "x": "🦉 Coruja-buraqueira (Athene cunicularia)\n\n💡 Pesquisadores leem nas penas e no sangue da coruja o que ela comeu, usando marcas químicas chamadas isótopos.",
+        "threads": "🦉 Coruja-buraqueira\n🔬 Athene cunicularia\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Pantanal · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 No projeto da USP em Ribeirão Preto, a dieta é estudada por isótopos de carbono e nitrogênio em penas, sangue e regurgitos. Junto com gravações do canto e análise genética, isso ajuda a avaliar a saúde das populações urbanas.",
+        "mastodon": "🦉 Coruja-buraqueira\n🔬 Athene cunicularia\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Pantanal · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 No projeto da USP em Ribeirão Preto, a dieta é estudada por isótopos de carbono e nitrogênio em penas, sangue e regurgitos. Junto com gravações do canto e análise genética, isso ajuda a avaliar a saúde das populações urbanas.\n\n#BiodiversidadeBrasileira #Aves #Cerrado",
+        "instagram": "🦉 Coruja-buraqueira\n🔬 Athene cunicularia\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Pantanal · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 No projeto da USP em Ribeirão Preto, a dieta é estudada por isótopos de carbono e nitrogênio em penas, sangue e regurgitos. Junto com gravações do canto e análise genética, isso ajuda a avaliar a saúde das populações urbanas.\n\n📚 Fontes:\nJornal da USP: https://jornal.usp.br/campus-ribeirao-preto/pesquisadores-da-usp-mobilizam-populacao-para-proteger-coruja-buraqueira-ameacada-pela-urbanizacao/\n📷 Enéas V. Gouvêa Junior (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Cerrado"
+      }
+    },
+    {
+      "categoria": "comportamento",
+      "curto": "O canto começa com uma nota rouca e arrastada, seguida de até 15 notas curtas e secas.",
+      "longo": "O WikiAves transcreve o canto como um \"tchiiééérrr\" rouco seguido de uma série de \"kit-kit-kit\", bem diferente do grito estridente de alarme.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/coruja-buraqueira"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves: canto com nota rouca 'tchiiééérrr' seguida de até 15 notas curtas 'kit-kit-kit'; alarme alto e estridente"
+      },
+      "id": "coruja-buraqueira-20",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/565068966/large.jpg",
+          "alt": "Uma coruja-buraqueira em pé no alto de um mourão de cerca pintado de azul e branco, com arame farpado passando ao lado. Ela olha de lado, mostrando as pernas longas e claras e a plumagem marrom pintada de branco, com mato verde desfocado ao fundo.\n\nFoto: Donald Davesne (CC BY), via iNaturalist: https://www.inaturalist.org/observations/312939040"
+        },
+        "bluesky": {
+          "principal": "🦉 Coruja-buraqueira\n🔬 Athene cunicularia\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Pantanal · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 O canto começa com uma nota rouca e arrastada, seguida de até 15 notas curtas e secas.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/coruja-buraqueira\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/19975\n📷 Donald Davesne (CC BY)"
+        },
+        "x": "🦉 Coruja-buraqueira (Athene cunicularia)\n\n💡 O canto começa com uma nota rouca e arrastada, seguida de até 15 notas curtas e secas.",
+        "threads": "🦉 Coruja-buraqueira\n🔬 Athene cunicularia\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Pantanal · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 O WikiAves transcreve o canto como um \"tchiiééérrr\" rouco seguido de uma série de \"kit-kit-kit\", bem diferente do grito estridente de alarme.",
+        "mastodon": "🦉 Coruja-buraqueira\n🔬 Athene cunicularia\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Pantanal · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 O WikiAves transcreve o canto como um \"tchiiééérrr\" rouco seguido de uma série de \"kit-kit-kit\", bem diferente do grito estridente de alarme.\n\n#BiodiversidadeBrasileira #Aves #Cerrado",
+        "instagram": "🦉 Coruja-buraqueira\n🔬 Athene cunicularia\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Pantanal · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 O WikiAves transcreve o canto como um \"tchiiééérrr\" rouco seguido de uma série de \"kit-kit-kit\", bem diferente do grito estridente de alarme.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/coruja-buraqueira\n📷 Donald Davesne (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Cerrado"
+      }
+    }
+  ],
+  "atualizado_em": "2026-12-10",
+  "inaturalist_taxon_id": 19975,
+  "ids": {
+    "jbrj": "230171",
+    "inaturalist": 19975,
+    "wikidata": "Q467068"
+  },
+  "ficha": {
+    "medidas": [
+      {
+        "atributo": "peso",
+        "valor": 150.61,
+        "unidade": "g",
+        "nota": "casado pelo cientifico (BirdLife v5 2020) (nome na fonte: Athene cunicularia)",
+        "fontes": [
+          {
+            "titulo": "AVONET",
+            "url": "https://doi.org/10.6084/m9.figshare.16586228.v7",
+            "licenca": "CC BY 4.0 (declarada pelos autores; o registro do figshare não preenche o campo de licença)",
+            "versao": "figshare v7 (05/12/2022)"
+          }
+        ],
+        "origem": "base"
+      },
+      {
+        "atributo": "longevidade",
+        "valor": 11,
+        "unidade": "anos",
+        "nota": "origem do registro: natureza; qualidade dos dados aceitável; amostra média",
+        "fontes": [
+          {
+            "titulo": "AnAge",
+            "url": "https://genomics.senescence.info/species/dataset.zip",
+            "licenca": "CC BY 3.0 (termos do HAGR: livre para qualquer fim, citando o HAGR)",
+            "versao": "Build 15 (03/07/2023)"
+          }
+        ],
+        "origem": "base"
+      },
+      {
+        "atributo": "incubacao",
+        "valor": 28,
+        "unidade": "dias",
+        "fontes": [
+          {
+            "titulo": "AnAge",
+            "url": "https://genomics.senescence.info/species/dataset.zip",
+            "licenca": "CC BY 3.0 (termos do HAGR: livre para qualquer fim, citando o HAGR)",
+            "versao": "Build 15 (03/07/2023)"
+          }
+        ],
+        "origem": "base"
+      },
+      {
+        "atributo": "filhotes_por_ninhada",
+        "valor": 8,
+        "unidade": "filhotes ou ovos por ninhada",
+        "fontes": [
+          {
+            "titulo": "AnAge",
+            "url": "https://genomics.senescence.info/species/dataset.zip",
+            "licenca": "CC BY 3.0 (termos do HAGR: livre para qualquer fim, citando o HAGR)",
+            "versao": "Build 15 (03/07/2023)"
+          }
+        ],
+        "origem": "base"
+      }
+    ],
+    "dieta": {
+      "valor": "vertebrados, peixes e carniça",
+      "fontes": [
+        {
+          "titulo": "EltonTraits 1.0",
+          "url": "https://doi.org/10.6084/m9.figshare.c.3306933.v1",
+          "licenca": "CC0 1.0 (registro do figshare)",
+          "versao": "1.0 (2014; figshare 2016)"
+        }
+      ],
+      "origem": "base"
+    },
+    "habitat": {
+      "valor": "campo",
+      "fontes": [
+        {
+          "titulo": "AVONET",
+          "url": "https://doi.org/10.6084/m9.figshare.16586228.v7",
+          "licenca": "CC BY 4.0 (declarada pelos autores; o registro do figshare não preenche o campo de licença)",
+          "versao": "figshare v7 (05/12/2022)"
+        }
+      ],
+      "nota": "casado pelo cientifico (BirdLife v5 2020) (nome na fonte: Athene cunicularia)",
+      "origem": "base"
+    },
+    "atividade": {
+      "valor": "noturna",
+      "fontes": [
+        {
+          "titulo": "EltonTraits 1.0",
+          "url": "https://doi.org/10.6084/m9.figshare.c.3306933.v1",
+          "licenca": "CC0 1.0 (registro do figshare)",
+          "versao": "1.0 (2014; figshare 2016)"
+        }
+      ],
+      "origem": "base"
+    },
+    "verificacao": {
+      "status": "pendente",
+      "nota": "Preenchida por script (lotes/enriquecer.mjs) a partir de fontes/base/atributos.jsonl; valores das bases citadas, ainda não conferidos.",
+      "origem": "base"
+    }
+  }
+}

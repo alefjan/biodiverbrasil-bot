@@ -1,0 +1,706 @@
+{
+  "id": "martim-pescador-grande",
+  "nome": "martim-pescador-grande",
+  "artigo": "o",
+  "cientifico": "Megaceryle torquata",
+  "grupo": "ave",
+  "emoji": "🐦",
+  "tipo": "conhecida",
+  "outros_nomes": [
+    "ariramba-grande",
+    "sacatrapa",
+    "matraca",
+    "caracaxá"
+  ],
+  "biomas": [
+    "Amazônia",
+    "Caatinga",
+    "Cerrado",
+    "Mata Atlântica",
+    "Pampa",
+    "Pantanal",
+    "Marinho-costeiro"
+  ],
+  "endemica_brasil": false,
+  "status_brasil": {
+    "sigla": "LC",
+    "fonte": {
+      "titulo": "ICMBio – Livro Vermelho (via SiBBr)",
+      "url": "https://specieslist.sibbr.gov.br/speciesListItem/list/drt1572557301581"
+    },
+    "nota": "Pouco Preocupante (LC) na avaliação nacional do ICMBio de 2014, conferida na cópia local da lista do SiBBr drt1572557301581 (item 'Megaceryle torquata (Linnaeus, 1766)', martim-pescador-grande, status LC, statusSource 'Pouco Preocupante', ano 2014) em 10/12/2026. Não consta do Anexo I da Portaria MMA 1.704/2026 (busca no texto do PDF oficial em 10/12/2026: sem Megaceryle nem Alcedinidae). As planilhas NT e DD 2026 do ICMBio não foram conferidas por este agente. Na IUCN é LC (WikiAves). Biomas: o WikiAves dá a distribuição do extremo sul dos EUA à Terra do Fogo, 'toda a América do Sul', em rios, lagoas, açudes, manguezais e orla marítima (por isso Marinho-costeiro); a base local (Flora/Fauna) não trouxe domínios. Não achei fonte por bioma: conferir sobretudo Caatinga e Pampa (um estudo de mestrado da Unipampa sobre a espécie no sul do Brasil não abriu)."
+  },
+  "fotos": [
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/591905837/large.jpg",
+      "autor": "NINA WENÓLI",
+      "licenca": "cc0",
+      "link": "https://www.inaturalist.org/observations/326782638",
+      "largura": 1024,
+      "altura": 819,
+      "descricao": "Um martim-pescador-grande pousado de perfil num cabo de aço, com o bico longo e pontudo voltado para a direita. Tem costas e asas cinza-azuladas, colar branco no pescoço, uma faixa escura no peito e a barriga cor de ferrugem; o fundo é de vegetação verde desfocada."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/611256170/large.jpg",
+      "autor": "Inacio Oliveira",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/336377449",
+      "largura": 2048,
+      "altura": 1365,
+      "descricao": "Um martim-pescador-grande pousado num cabo grosso, olhando para baixo, com a crista arrepiada na cabeça. O peito e a barriga são cor de ferrugem, as costas cinza-azuladas e o pescoço branco; o fundo é cinza e desfocado."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/599267913/large.jpg",
+      "autor": "Diogo Luiz",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/330474660",
+      "largura": 2000,
+      "altura": 1332,
+      "descricao": "Um martim-pescador-grande pequeno na imagem, pousado num galho entre ramos finos e folhas de uma árvore, contra o céu claro. Dá para ver as costas cinza-azuladas, o pescoço branco e a barriga cor de ferrugem."
+    }
+  ],
+  "fatos": [
+    {
+      "id": "martim-pescador-grande-01",
+      "categoria": "comportamento",
+      "curto": "Debaixo d'água, usa as asas como remos e como leme para voltar à superfície.",
+      "longo": "Mergulha com as asas dobradas junto ao corpo e consegue pegar peixes de até 20 cm. Submerso, as asas servem de remo e de leme na subida.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/martim-pescador-grande",
+          "trecho": "Pode capturar peixes bastante grandes, que podem medir até 20 cm, mergulhando na água, as asas dobradas ao longo do corpo. Quando submerso, usa as asas como remos e como leme",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves, seção Alimentação (refs. Sick, Sigrist): peixes de até 20 cm, asas dobradas, asas como remos e leme quando submerso"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/591905837/large.jpg",
+          "alt": "Um martim-pescador-grande pousado de perfil num cabo de aço, com o bico longo e pontudo voltado para a direita. Tem costas e asas cinza-azuladas, colar branco no pescoço, uma faixa escura no peito e a barriga cor de ferrugem; o fundo é de vegetação verde desfocada.\n\nFoto: NINA WENÓLI (CC0), via iNaturalist: https://www.inaturalist.org/observations/326782638"
+        },
+        "bluesky": {
+          "principal": "🐦 Martim-pescador-grande\n🔬 Megaceryle torquata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Debaixo d'água, usa as asas como remos e como leme para voltar à superfície.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/martim-pescador-grande\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/2552\n📷 NINA WENÓLI (CC0)"
+        },
+        "x": "🐦 Martim-pescador-grande (Megaceryle torquata)\n\n💡 Debaixo d'água, usa as asas como remos e como leme para voltar à superfície.",
+        "threads": "🐦 Martim-pescador-grande\n🔬 Megaceryle torquata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Mergulha com as asas dobradas junto ao corpo e consegue pegar peixes de até 20 cm. Submerso, as asas servem de remo e de leme na subida.",
+        "mastodon": "🐦 Martim-pescador-grande\n🔬 Megaceryle torquata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Mergulha com as asas dobradas junto ao corpo e consegue pegar peixes de até 20 cm. Submerso, as asas servem de remo e de leme na subida.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Martim-pescador-grande\n🔬 Megaceryle torquata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Mergulha com as asas dobradas junto ao corpo e consegue pegar peixes de até 20 cm. Submerso, as asas servem de remo e de leme na subida.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/martim-pescador-grande\n📷 NINA WENÓLI (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "martim-pescador-grande-02",
+      "categoria": "alimentacao",
+      "curto": "Depois de pescar, volta ao poleiro e mata o peixe batendo-o contra uma superfície dura.",
+      "longo": "Ele procura os peixes de um poleiro alto, em geral perto de águas limpas. Quando localiza a presa, mergulha, captura e volta ao poleiro com o peixe no bico.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/martim-pescador-grande",
+          "trecho": "Ao localizar a presa, mergulha sobre ela e, após a captura, retorna ao poleiro; com o peixe entre as maxilas, provoca-lhe a morte batendo-o contra uma superfície dura.",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves, seção Alimentação: poleiro alto perto de águas limpas, mergulho, retorno ao poleiro e morte do peixe batido contra superfície dura"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/611256170/large.jpg",
+          "alt": "Um martim-pescador-grande pousado num cabo grosso, olhando para baixo, com a crista arrepiada na cabeça. O peito e a barriga são cor de ferrugem, as costas cinza-azuladas e o pescoço branco; o fundo é cinza e desfocado.\n\nFoto: Inacio Oliveira (CC BY), via iNaturalist: https://www.inaturalist.org/observations/336377449"
+        },
+        "bluesky": {
+          "principal": "🐦 Martim-pescador-grande\n🔬 Megaceryle torquata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Depois de pescar, volta ao poleiro e mata o peixe batendo-o contra uma superfície dura.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/martim-pescador-grande\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/2552\n📷 Inacio Oliveira (CC BY)"
+        },
+        "x": "🐦 Martim-pescador-grande (Megaceryle torquata)\n\n💡 Depois de pescar, volta ao poleiro e mata o peixe batendo-o contra uma superfície dura.",
+        "threads": "🐦 Martim-pescador-grande\n🔬 Megaceryle torquata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Ele procura os peixes de um poleiro alto, em geral perto de águas limpas. Quando localiza a presa, mergulha, captura e volta ao poleiro com o peixe no bico.",
+        "mastodon": "🐦 Martim-pescador-grande\n🔬 Megaceryle torquata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Ele procura os peixes de um poleiro alto, em geral perto de águas limpas. Quando localiza a presa, mergulha, captura e volta ao poleiro com o peixe no bico.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Martim-pescador-grande\n🔬 Megaceryle torquata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Ele procura os peixes de um poleiro alto, em geral perto de águas limpas. Quando localiza a presa, mergulha, captura e volta ao poleiro com o peixe no bico.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/martim-pescador-grande\n📷 Inacio Oliveira (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "martim-pescador-grande-03",
+      "categoria": "ciencia",
+      "curto": "Em 2019, no Pantanal, foi registrado o primeiro martim-pescador-grande com leucismo confirmado.",
+      "longo": "O macho adulto, visto às margens do rio São Lourenço, em Poconé (MT), tinha a cauda e a parte de cima brancas com manchas azuladas, mas olhos e barriga com cor normal. No leucismo, o pigmento é produzido, mas não se deposita direito nas penas.",
+      "fontes": [
+        {
+          "titulo": "Brazilian Journal of Biology (2022)",
+          "url": "https://www.scielo.br/j/bjb/a/GdT5xvPb5fTRYn3TP68qqSm/?lang=en",
+          "trecho": "Here, we present the first case of leucism in an adult male of M . torquata . The registration took place on October 15th, 2019",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Braz. J. Biol. 82 (2022), texto completo na SciELO: primeiro caso de leucismo na espécie, macho adulto, 15/10/2019, rio São Lourenço, Poconé-MT; olhos e ventre normais, cauda e parte superior brancas com manchas azuladas; pigmento produzido mas não depositado (Van Grouw 2006)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/599267913/large.jpg",
+          "alt": "Um martim-pescador-grande pequeno na imagem, pousado num galho entre ramos finos e folhas de uma árvore, contra o céu claro. Dá para ver as costas cinza-azuladas, o pescoço branco e a barriga cor de ferrugem.\n\nFoto: Diogo Luiz (CC BY), via iNaturalist: https://www.inaturalist.org/observations/330474660"
+        },
+        "bluesky": {
+          "principal": "🐦 Martim-pescador-grande\n🔬 Megaceryle torquata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Em 2019, no Pantanal, foi registrado o primeiro martim-pescador-grande com leucismo confirmado.",
+          "resposta": "📚 Fonte: Brazilian Journal of Biology (2022)\nhttps://www.scielo.br/j/bjb/a/GdT5xvPb5fTRYn3TP68qqSm/?lang=en\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/2552\n📷 Diogo Luiz (CC BY)"
+        },
+        "x": "🐦 Martim-pescador-grande (Megaceryle torquata)\n\n💡 Em 2019, no Pantanal, foi registrado o primeiro martim-pescador-grande com leucismo confirmado.",
+        "threads": "🐦 Martim-pescador-grande\n🔬 Megaceryle torquata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 O macho adulto, visto às margens do rio São Lourenço, em Poconé (MT), tinha a cauda e a parte de cima brancas com manchas azuladas, mas olhos e barriga com cor normal. No leucismo, o pigmento é produzido, mas não se deposita direito nas penas.",
+        "mastodon": "🐦 Martim-pescador-grande\n🔬 Megaceryle torquata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 O macho adulto, visto às margens do rio São Lourenço, em Poconé (MT), tinha a cauda e a parte de cima brancas com manchas azuladas, mas olhos e barriga com cor normal. No leucismo, o pigmento é produzido, mas não se deposita direito nas penas.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Martim-pescador-grande\n🔬 Megaceryle torquata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 O macho adulto, visto às margens do rio São Lourenço, em Poconé (MT), tinha a cauda e a parte de cima brancas com manchas azuladas, mas olhos e barriga com cor normal. No leucismo, o pigmento é produzido, mas não se deposita direito nas penas.\n\n📚 Fontes:\nBrazilian Journal of Biology (2022): https://www.scielo.br/j/bjb/a/GdT5xvPb5fTRYn3TP68qqSm/?lang=en\n📷 Diogo Luiz (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "martim-pescador-grande-04",
+      "categoria": "recorde",
+      "curto": "É o maior martim-pescador do Brasil: mede cerca de 42 cm e pesa de 305 a 341 gramas.",
+      "longo": "Tem corpo atarracado, cabeça grande com uma crista irregular que vai da base do bico até a nuca e um bico de cerca de 8 centímetros.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/martim-pescador-grande",
+          "trecho": "Mede 42 centímetros e pesa de 305 a 341 gramas. Maior espécie da família no Brasil. Corpo atarracado, cabeça grande com crista irregular conspícua",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves, Características: 42 cm, 305–341 g, maior espécie da família no Brasil, crista da base do bico até a nuca, bico de 8 cm. O artigo da Braz. J. Biol. (2022) também diz que é a maior das cinco espécies da família no Brasil"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/591905837/large.jpg",
+          "alt": "Um martim-pescador-grande pousado de perfil num cabo de aço, com o bico longo e pontudo voltado para a direita. Tem costas e asas cinza-azuladas, colar branco no pescoço, uma faixa escura no peito e a barriga cor de ferrugem; o fundo é de vegetação verde desfocada.\n\nFoto: NINA WENÓLI (CC0), via iNaturalist: https://www.inaturalist.org/observations/326782638"
+        },
+        "bluesky": {
+          "principal": "🐦 Martim-pescador-grande\n🔬 Megaceryle torquata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 É o maior martim-pescador do Brasil: mede cerca de 42 cm e pesa de 305 a 341 gramas.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/martim-pescador-grande\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/2552\n📷 NINA WENÓLI (CC0)"
+        },
+        "x": "🐦 Martim-pescador-grande (Megaceryle torquata)\n\n💡 É o maior martim-pescador do Brasil: mede cerca de 42 cm e pesa de 305 a 341 gramas.",
+        "threads": "🐦 Martim-pescador-grande\n🔬 Megaceryle torquata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Tem corpo atarracado, cabeça grande com uma crista irregular que vai da base do bico até a nuca e um bico de cerca de 8 centímetros.",
+        "mastodon": "🐦 Martim-pescador-grande\n🔬 Megaceryle torquata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Tem corpo atarracado, cabeça grande com uma crista irregular que vai da base do bico até a nuca e um bico de cerca de 8 centímetros.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Martim-pescador-grande\n🔬 Megaceryle torquata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Tem corpo atarracado, cabeça grande com uma crista irregular que vai da base do bico até a nuca e um bico de cerca de 8 centímetros.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/martim-pescador-grande\n📷 NINA WENÓLI (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "martim-pescador-grande-05",
+      "categoria": "aparencia",
+      "curto": "Dá para saber o sexo pela barriga: o macho é todo ferrugem por baixo, e a fêmea tem o peito cinza-azulado.",
+      "longo": "No macho, peito e ventre são ferrugíneos até perto da cauda. A fêmea tem o peito cinza-azulado, uma faixa branca abaixo dele e o ventre ferrugíneo. O macho jovem também tem a faixa branca, o que pode confundir.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/martim-pescador-grande",
+          "trecho": "Macho com o peito e o ventre uniformemente ferrugíneos até a região do crisso, que é branco. [...] Fêmea com o peito cinza-azulado, uma faixa branca abaixo do peito e o ventre ferrugíneo.",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves, Características e Dimorfismo sexual; macho imaturo 'semelhante à fêmea, por também apresentar uma faixa branca cortando o peito'"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/611256170/large.jpg",
+          "alt": "Um martim-pescador-grande pousado num cabo grosso, olhando para baixo, com a crista arrepiada na cabeça. O peito e a barriga são cor de ferrugem, as costas cinza-azuladas e o pescoço branco; o fundo é cinza e desfocado.\n\nFoto: Inacio Oliveira (CC BY), via iNaturalist: https://www.inaturalist.org/observations/336377449"
+        },
+        "bluesky": {
+          "principal": "🐦 Martim-pescador-grande\n🔬 Megaceryle torquata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Dá para saber o sexo pela barriga: o macho é todo ferrugem por baixo, e a fêmea tem o peito cinza-azulado.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/martim-pescador-grande\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/2552\n📷 Inacio Oliveira (CC BY)"
+        },
+        "x": "🐦 Martim-pescador-grande (Megaceryle torquata)\n\n💡 Dá para saber o sexo pela barriga: o macho é todo ferrugem por baixo, e a fêmea tem o peito cinza-azulado.",
+        "threads": "🐦 Martim-pescador-grande\n🔬 Megaceryle torquata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 No macho, peito e ventre são ferrugíneos até perto da cauda. A fêmea tem o peito cinza-azulado, uma faixa branca abaixo dele e o ventre ferrugíneo. O macho jovem também tem a faixa branca, o que pode confundir.",
+        "mastodon": "🐦 Martim-pescador-grande\n🔬 Megaceryle torquata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 No macho, peito e ventre são ferrugíneos até perto da cauda. A fêmea tem o peito cinza-azulado, uma faixa branca abaixo dele e o ventre ferrugíneo. O macho jovem também tem a faixa branca, o que pode confundir.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Martim-pescador-grande\n🔬 Megaceryle torquata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 No macho, peito e ventre são ferrugíneos até perto da cauda. A fêmea tem o peito cinza-azulado, uma faixa branca abaixo dele e o ventre ferrugíneo. O macho jovem também tem a faixa branca, o que pode confundir.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/martim-pescador-grande\n📷 Inacio Oliveira (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "martim-pescador-grande-06",
+      "categoria": "conservacao",
+      "curto": "Não se adapta às represas de hidrelétricas do Sul e do Sudeste, que em geral não têm os barrancos onde faz ninho.",
+      "longo": "Outras explicações possíveis, segundo o WikiAves, são a água turva das represas e a falta de poleiros nas margens desmatadas.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/martim-pescador-grande",
+          "trecho": "não se adapta a lagos represados de hidroelétricas do sul e sudeste, normalmente desprovidos dos barrancos onde nidifica, ou talvez pela turgidez das águas represadas e pela ausência de poleiros nas margens desmatadas",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves, Hábitos: não se adapta a represas de hidrelétricas do Sul e Sudeste (sem barrancos; talvez turbidez e falta de poleiros nas margens desmatadas). A fonte escreve 'turgidez', claramente no sentido de turbidez"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/599267913/large.jpg",
+          "alt": "Um martim-pescador-grande pequeno na imagem, pousado num galho entre ramos finos e folhas de uma árvore, contra o céu claro. Dá para ver as costas cinza-azuladas, o pescoço branco e a barriga cor de ferrugem.\n\nFoto: Diogo Luiz (CC BY), via iNaturalist: https://www.inaturalist.org/observations/330474660"
+        },
+        "bluesky": {
+          "principal": "🐦 Martim-pescador-grande\n🔬 Megaceryle torquata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Não se adapta às represas de hidrelétricas do Sul e do Sudeste, que em geral não têm os barrancos onde faz ninho.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/martim-pescador-grande\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/2552\n📷 Diogo Luiz (CC BY)"
+        },
+        "x": "🐦 Martim-pescador-grande (Megaceryle torquata)\n\n💡 Não se adapta às represas de hidrelétricas do Sul e do Sudeste, que em geral não têm os barrancos onde faz ninho.",
+        "threads": "🐦 Martim-pescador-grande\n🔬 Megaceryle torquata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Outras explicações possíveis, segundo o WikiAves, são a água turva das represas e a falta de poleiros nas margens desmatadas.",
+        "mastodon": "🐦 Martim-pescador-grande\n🔬 Megaceryle torquata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Outras explicações possíveis, segundo o WikiAves, são a água turva das represas e a falta de poleiros nas margens desmatadas.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Martim-pescador-grande\n🔬 Megaceryle torquata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Outras explicações possíveis, segundo o WikiAves, são a água turva das represas e a falta de poleiros nas margens desmatadas.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/martim-pescador-grande\n📷 Diogo Luiz (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "martim-pescador-grande-07",
+      "categoria": "cultura",
+      "curto": "No Rio Grande do Sul ele é chamado de matraca, por causa do grito \"tchat-jat-jat\".",
+      "longo": "Também é conhecido como ariramba-grande, sacatrapa (no Pará) e caracaxá. Em voo, repete a intervalos regulares um grito penetrante, \"kwát\", que denuncia a espécie de longe.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/martim-pescador-grande",
+          "trecho": "Penetrante “kwát” que trai a espécie de longe; ao voar repete este grito a intervalos regulares; “tchat-jat-jat” (daí o nome “matraca”)",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves: nomes ariramba-grande, sacatrapa (Pará), matraca (Rio Grande do Sul), caracaxá; seção Voz com 'kwát' e 'tchat-jat-jat' (daí 'matraca')"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/591905837/large.jpg",
+          "alt": "Um martim-pescador-grande pousado de perfil num cabo de aço, com o bico longo e pontudo voltado para a direita. Tem costas e asas cinza-azuladas, colar branco no pescoço, uma faixa escura no peito e a barriga cor de ferrugem; o fundo é de vegetação verde desfocada.\n\nFoto: NINA WENÓLI (CC0), via iNaturalist: https://www.inaturalist.org/observations/326782638"
+        },
+        "bluesky": {
+          "principal": "🐦 Martim-pescador-grande\n🔬 Megaceryle torquata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 No Rio Grande do Sul ele é chamado de matraca, por causa do grito \"tchat-jat-jat\".",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/martim-pescador-grande\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/2552\n📷 NINA WENÓLI (CC0)"
+        },
+        "x": "🐦 Martim-pescador-grande (Megaceryle torquata)\n\n💡 No Rio Grande do Sul ele é chamado de matraca, por causa do grito \"tchat-jat-jat\".",
+        "threads": "🐦 Martim-pescador-grande\n🔬 Megaceryle torquata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Também é conhecido como ariramba-grande, sacatrapa (no Pará) e caracaxá. Em voo, repete a intervalos regulares um grito penetrante, \"kwát\", que denuncia a espécie de longe.",
+        "mastodon": "🐦 Martim-pescador-grande\n🔬 Megaceryle torquata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Também é conhecido como ariramba-grande, sacatrapa (no Pará) e caracaxá. Em voo, repete a intervalos regulares um grito penetrante, \"kwát\", que denuncia a espécie de longe.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Martim-pescador-grande\n🔬 Megaceryle torquata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Também é conhecido como ariramba-grande, sacatrapa (no Pará) e caracaxá. Em voo, repete a intervalos regulares um grito penetrante, \"kwát\", que denuncia a espécie de longe.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/martim-pescador-grande\n📷 NINA WENÓLI (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "martim-pescador-grande-08",
+      "categoria": "comportamento",
+      "curto": "Muito paciente, pode ficar imóvel no mesmo poleiro por mais de uma hora, de olho na água.",
+      "longo": "Passa a maior parte do tempo pousado acima da água, em árvores mortas, entre 5 e 10 metros de altura. Também usa pedras nas margens dos rios.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/martim-pescador-grande",
+          "trecho": "Muito paciente, pode permanecer imóvel no mesmo poleiro por mais de uma hora.",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves, Alimentação (imóvel por mais de uma hora) e Hábitos (árvores mortas a 5–10 m acima da água; rochas nas margens)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/611256170/large.jpg",
+          "alt": "Um martim-pescador-grande pousado num cabo grosso, olhando para baixo, com a crista arrepiada na cabeça. O peito e a barriga são cor de ferrugem, as costas cinza-azuladas e o pescoço branco; o fundo é cinza e desfocado.\n\nFoto: Inacio Oliveira (CC BY), via iNaturalist: https://www.inaturalist.org/observations/336377449"
+        },
+        "bluesky": {
+          "principal": "🐦 Martim-pescador-grande\n🔬 Megaceryle torquata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Muito paciente, pode ficar imóvel no mesmo poleiro por mais de uma hora, de olho na água.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/martim-pescador-grande\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/2552\n📷 Inacio Oliveira (CC BY)"
+        },
+        "x": "🐦 Martim-pescador-grande (Megaceryle torquata)\n\n💡 Muito paciente, pode ficar imóvel no mesmo poleiro por mais de uma hora, de olho na água.",
+        "threads": "🐦 Martim-pescador-grande\n🔬 Megaceryle torquata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Passa a maior parte do tempo pousado acima da água, em árvores mortas, entre 5 e 10 metros de altura. Também usa pedras nas margens dos rios.",
+        "mastodon": "🐦 Martim-pescador-grande\n🔬 Megaceryle torquata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Passa a maior parte do tempo pousado acima da água, em árvores mortas, entre 5 e 10 metros de altura. Também usa pedras nas margens dos rios.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Martim-pescador-grande\n🔬 Megaceryle torquata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Passa a maior parte do tempo pousado acima da água, em árvores mortas, entre 5 e 10 metros de altura. Também usa pedras nas margens dos rios.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/martim-pescador-grande\n📷 Inacio Oliveira (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "martim-pescador-grande-09",
+      "categoria": "reproducao",
+      "curto": "Nos trópicos, às vezes faz ninhos em colônias soltas, até em barrancos de beira de estrada longe da água.",
+      "longo": "Os barrancos escolhidos nem sempre ficam perto da água: há ninhos em cortes de estrada e outros barrancos artificiais a mais de uma milha (1,6 km) dela. Nos Estados Unidos, os casais aparentemente fazem ninho isolados.",
+      "fontes": [
+        {
+          "titulo": "Audubon",
+          "url": "https://www.audubon.org/field-guide/bird/ringed-kingfisher",
+          "trecho": "In the tropics, sometimes nests in loose colonies where a large dirt bank is especially favorable for nesting. Such sites are not always near water",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Audubon Field Guide, Nesting: colônias soltas nos trópicos; cortes de estrada ou barrancos artificiais a mais de uma milha da água; nos EUA, só casais isolados"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/599267913/large.jpg",
+          "alt": "Um martim-pescador-grande pequeno na imagem, pousado num galho entre ramos finos e folhas de uma árvore, contra o céu claro. Dá para ver as costas cinza-azuladas, o pescoço branco e a barriga cor de ferrugem.\n\nFoto: Diogo Luiz (CC BY), via iNaturalist: https://www.inaturalist.org/observations/330474660"
+        },
+        "bluesky": {
+          "principal": "🐦 Martim-pescador-grande\n🔬 Megaceryle torquata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Nos trópicos, às vezes faz ninhos em colônias soltas, até em barrancos de beira de estrada longe da água.",
+          "resposta": "📚 Fonte: Audubon\nhttps://www.audubon.org/field-guide/bird/ringed-kingfisher\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/2552\n📷 Diogo Luiz (CC BY)"
+        },
+        "x": "🐦 Martim-pescador-grande (Megaceryle torquata)\n\n💡 Nos trópicos, às vezes faz ninhos em colônias soltas, até em barrancos de beira de estrada longe da água.",
+        "threads": "🐦 Martim-pescador-grande\n🔬 Megaceryle torquata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Os barrancos escolhidos nem sempre ficam perto da água: há ninhos em cortes de estrada e outros barrancos artificiais a mais de uma milha (1,6 km) dela. Nos Estados Unidos, os casais aparentemente fazem ninho isolados.",
+        "mastodon": "🐦 Martim-pescador-grande\n🔬 Megaceryle torquata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Os barrancos escolhidos nem sempre ficam perto da água: há ninhos em cortes de estrada e outros barrancos artificiais a mais de uma milha (1,6 km) dela. Nos Estados Unidos, os casais aparentemente fazem ninho isolados.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Martim-pescador-grande\n🔬 Megaceryle torquata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Os barrancos escolhidos nem sempre ficam perto da água: há ninhos em cortes de estrada e outros barrancos artificiais a mais de uma milha (1,6 km) dela. Nos Estados Unidos, os casais aparentemente fazem ninho isolados.\n\n📚 Fontes:\nAudubon: https://www.audubon.org/field-guide/bird/ringed-kingfisher\n📷 Diogo Luiz (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "martim-pescador-grande-10",
+      "categoria": "ciencia",
+      "curto": "No Pantanal, um estudo mostrou que o sucesso da pesca dele depende da turbidez e da profundidade da água.",
+      "longo": "Em 2016, um pesquisador observou 35 martins-pescadores-grandes em 32 lagoas do Pantanal de Miranda (MS); 23 deles tentaram pescar. O número de fracassos teve relação com a turbidez e com a profundidade da água.",
+      "fontes": [
+        {
+          "titulo": "Rev. Biodivers. Neotrop. (Alonso Durán, 2017)",
+          "url": "https://dialnet.unirioja.es/descarga/articulo/7400590.pdf",
+          "trecho": "Thirty-five individuals were recorded in 32 lakes of the Miranda Pantanal (Mato Grosso do Sul, Brazil). A significant relationship was found between the number of failures and the turbidity of the water body",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "PDF lido (texto extraído): 35 indivíduos em 32 lagos, 23 tentaram capturar (14 machos, 9 fêmeas), set/2016; relação significativa entre fracassos e turbidez (R2=0,517) e profundidade (R2=0,420); o texto chama a relação de 'negativa' sem deixar claro o sentido, por isso o fato não diz se mais turbidez aumenta ou diminui os fracassos"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/591905837/large.jpg",
+          "alt": "Um martim-pescador-grande pousado de perfil num cabo de aço, com o bico longo e pontudo voltado para a direita. Tem costas e asas cinza-azuladas, colar branco no pescoço, uma faixa escura no peito e a barriga cor de ferrugem; o fundo é de vegetação verde desfocada.\n\nFoto: NINA WENÓLI (CC0), via iNaturalist: https://www.inaturalist.org/observations/326782638"
+        },
+        "bluesky": {
+          "principal": "🐦 Martim-pescador-grande\n🔬 Megaceryle torquata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 No Pantanal, um estudo mostrou que o sucesso da pesca dele depende da turbidez e da profundidade da água.",
+          "resposta": "📚 Fonte: Rev. Biodivers. Neotrop. (Alonso Durán, 2017)\nhttps://dialnet.unirioja.es/descarga/articulo/7400590.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/2552\n📷 NINA WENÓLI (CC0)"
+        },
+        "x": "🐦 Martim-pescador-grande (Megaceryle torquata)\n\n💡 No Pantanal, um estudo mostrou que o sucesso da pesca dele depende da turbidez e da profundidade da água.",
+        "threads": "🐦 Martim-pescador-grande\n🔬 Megaceryle torquata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Em 2016, um pesquisador observou 35 martins-pescadores-grandes em 32 lagoas do Pantanal de Miranda (MS); 23 deles tentaram pescar. O número de fracassos teve relação com a turbidez e com a profundidade da água.",
+        "mastodon": "🐦 Martim-pescador-grande\n🔬 Megaceryle torquata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Em 2016, um pesquisador observou 35 martins-pescadores-grandes em 32 lagoas do Pantanal de Miranda (MS); 23 deles tentaram pescar. O número de fracassos teve relação com a turbidez e com a profundidade da água.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Martim-pescador-grande\n🔬 Megaceryle torquata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Em 2016, um pesquisador observou 35 martins-pescadores-grandes em 32 lagoas do Pantanal de Miranda (MS); 23 deles tentaram pescar. O número de fracassos teve relação com a turbidez e com a profundidade da água.\n\n📚 Fontes:\nRev. Biodivers. Neotrop. (Alonso Durán, 2017): https://dialnet.unirioja.es/descarga/articulo/7400590.pdf\n📷 NINA WENÓLI (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "martim-pescador-grande-11",
+      "categoria": "alimentacao",
+      "curto": "Na época das chuvas, a água turva esconde os peixes, e ele passa a comer também insetos.",
+      "longo": "A água barrenta atrapalha a visão dos peixes e prejudica a pesca. Além de peixes e insetos, come pequenos répteis, anfíbios e caranguejos.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/martim-pescador-grande",
+          "trecho": "Em períodos chuvosos, as águas tornam-se turvas, dificultando a visualização dos peixes e, consequentemente, prejudicando as pescarias, o que o leva a incluir insetos na dieta.",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves, Alimentação: insetos em períodos chuvosos; também pequenos répteis, batráquios e caranguejos"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/611256170/large.jpg",
+          "alt": "Um martim-pescador-grande pousado num cabo grosso, olhando para baixo, com a crista arrepiada na cabeça. O peito e a barriga são cor de ferrugem, as costas cinza-azuladas e o pescoço branco; o fundo é cinza e desfocado.\n\nFoto: Inacio Oliveira (CC BY), via iNaturalist: https://www.inaturalist.org/observations/336377449"
+        },
+        "bluesky": {
+          "principal": "🐦 Martim-pescador-grande\n🔬 Megaceryle torquata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Na época das chuvas, a água turva esconde os peixes, e ele passa a comer também insetos.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/martim-pescador-grande\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/2552\n📷 Inacio Oliveira (CC BY)"
+        },
+        "x": "🐦 Martim-pescador-grande (Megaceryle torquata)\n\n💡 Na época das chuvas, a água turva esconde os peixes, e ele passa a comer também insetos.",
+        "threads": "🐦 Martim-pescador-grande\n🔬 Megaceryle torquata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 A água barrenta atrapalha a visão dos peixes e prejudica a pesca. Além de peixes e insetos, come pequenos répteis, anfíbios e caranguejos.",
+        "mastodon": "🐦 Martim-pescador-grande\n🔬 Megaceryle torquata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 A água barrenta atrapalha a visão dos peixes e prejudica a pesca. Além de peixes e insetos, come pequenos répteis, anfíbios e caranguejos.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Martim-pescador-grande\n🔬 Megaceryle torquata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 A água barrenta atrapalha a visão dos peixes e prejudica a pesca. Além de peixes e insetos, come pequenos répteis, anfíbios e caranguejos.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/martim-pescador-grande\n📷 Inacio Oliveira (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "martim-pescador-grande-12",
+      "categoria": "aparencia",
+      "curto": "Os pés têm dedos unidos entre si: atrapalham para andar no chão, mas são eficientes para cavar a toca.",
+      "longo": "Esse tipo de pé se chama sindáctilo. Os pés são verde-oliva, com a sola dos dedos amarelada e garras pretas.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/martim-pescador-grande",
+          "trecho": "pés sindáctilus de cor verde-oliva, sola dos dedos amarelada; garras pretas. Os pés sindáctilus dificultam o movimento no solo, mas são eficientes na escavação da toca.",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves, Características. 'Dedos unidos' é a explicação do termo sindáctilo, que a fonte usa"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/599267913/large.jpg",
+          "alt": "Um martim-pescador-grande pequeno na imagem, pousado num galho entre ramos finos e folhas de uma árvore, contra o céu claro. Dá para ver as costas cinza-azuladas, o pescoço branco e a barriga cor de ferrugem.\n\nFoto: Diogo Luiz (CC BY), via iNaturalist: https://www.inaturalist.org/observations/330474660"
+        },
+        "bluesky": {
+          "principal": "🐦 Martim-pescador-grande\n🔬 Megaceryle torquata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Os pés têm dedos unidos entre si: atrapalham para andar no chão, mas são eficientes para cavar a toca.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/martim-pescador-grande\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/2552\n📷 Diogo Luiz (CC BY)"
+        },
+        "x": "🐦 Martim-pescador-grande (Megaceryle torquata)\n\n💡 Os pés têm dedos unidos entre si: atrapalham para andar no chão, mas são eficientes para cavar a toca.",
+        "threads": "🐦 Martim-pescador-grande\n🔬 Megaceryle torquata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Esse tipo de pé se chama sindáctilo. Os pés são verde-oliva, com a sola dos dedos amarelada e garras pretas.",
+        "mastodon": "🐦 Martim-pescador-grande\n🔬 Megaceryle torquata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Esse tipo de pé se chama sindáctilo. Os pés são verde-oliva, com a sola dos dedos amarelada e garras pretas.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Martim-pescador-grande\n🔬 Megaceryle torquata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Esse tipo de pé se chama sindáctilo. Os pés são verde-oliva, com a sola dos dedos amarelada e garras pretas.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/martim-pescador-grande\n📷 Diogo Luiz (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "martim-pescador-grande-13",
+      "categoria": "conservacao",
+      "curto": "No Pantanal, a poeira de uma estrada de terra pode estar turvando lagoas e atrapalhando a pesca dele.",
+      "longo": "As lagoas estudadas ficam à beira de uma estrada de terra com tráfego constante, por causa das fazendas e do ecoturismo. O autor sugere que a poeira pode aumentar a turbidez da água e afetar a forma de buscar comida dessa e de outras aves.",
+      "fontes": [
+        {
+          "titulo": "Rev. Biodivers. Neotrop. (Alonso Durán, 2017)",
+          "url": "https://dialnet.unirioja.es/descarga/articulo/7400590.pdf",
+          "trecho": "El polvo generado por este tránsito es muy alto (obs. pers.) y podría influir en aumentar la turbidez de los cuerpos de agua y con ello afectar el hábito de forrajeo",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "PDF lido: lagos ao longo da MS-184 (não asfaltada), trânsito de fazendas e ecoturismo; poeira 'podría influir' na turbidez (hipótese do autor, observação pessoal)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/591905837/large.jpg",
+          "alt": "Um martim-pescador-grande pousado de perfil num cabo de aço, com o bico longo e pontudo voltado para a direita. Tem costas e asas cinza-azuladas, colar branco no pescoço, uma faixa escura no peito e a barriga cor de ferrugem; o fundo é de vegetação verde desfocada.\n\nFoto: NINA WENÓLI (CC0), via iNaturalist: https://www.inaturalist.org/observations/326782638"
+        },
+        "bluesky": {
+          "principal": "🐦 Martim-pescador-grande\n🔬 Megaceryle torquata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 No Pantanal, a poeira de uma estrada de terra pode estar turvando lagoas e atrapalhando a pesca dele.",
+          "resposta": "📚 Fonte: Rev. Biodivers. Neotrop. (Alonso Durán, 2017)\nhttps://dialnet.unirioja.es/descarga/articulo/7400590.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/2552\n📷 NINA WENÓLI (CC0)"
+        },
+        "x": "🐦 Martim-pescador-grande (Megaceryle torquata)\n\n💡 No Pantanal, a poeira de uma estrada de terra pode estar turvando lagoas e atrapalhando a pesca dele.",
+        "threads": "🐦 Martim-pescador-grande\n🔬 Megaceryle torquata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 As lagoas estudadas ficam à beira de uma estrada de terra com tráfego constante, por causa das fazendas e do ecoturismo. O autor sugere que a poeira pode aumentar a turbidez da água e afetar a forma de buscar comida dessa e de outras aves.",
+        "mastodon": "🐦 Martim-pescador-grande\n🔬 Megaceryle torquata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 As lagoas estudadas ficam à beira de uma estrada de terra com tráfego constante, por causa das fazendas e do ecoturismo. O autor sugere que a poeira pode aumentar a turbidez da água e afetar a forma de buscar comida dessa e de outras aves.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Martim-pescador-grande\n🔬 Megaceryle torquata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 As lagoas estudadas ficam à beira de uma estrada de terra com tráfego constante, por causa das fazendas e do ecoturismo. O autor sugere que a poeira pode aumentar a turbidez da água e afetar a forma de buscar comida dessa e de outras aves.\n\n📚 Fontes:\nRev. Biodivers. Neotrop. (Alonso Durán, 2017): https://dialnet.unirioja.es/descarga/articulo/7400590.pdf\n📷 NINA WENÓLI (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "martim-pescador-grande-14",
+      "categoria": "curiosidade",
+      "curto": "Até os anos 1960 era considerado raro ao norte do México; hoje é comum no baixo rio Grande, no Texas.",
+      "longo": "Desde então a espécie aumentou e se espalhou aos poucos pelo Texas. Nos trópicos americanos, é comum e de ampla distribuição.",
+      "fontes": [
+        {
+          "titulo": "Audubon",
+          "url": "https://www.audubon.org/field-guide/bird/ringed-kingfisher",
+          "trecho": "the Ringed Kingfisher was considered rare north of Mexico until the 1960s. It is now found commonly along the lower Rio Grande",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Audubon Field Guide: raro ao norte do México até os anos 1960; comum no baixo Rio Grande; 'gradually increased and spread in Texas since the 1960s'; 'Widespread and common in the American tropics'"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/611256170/large.jpg",
+          "alt": "Um martim-pescador-grande pousado num cabo grosso, olhando para baixo, com a crista arrepiada na cabeça. O peito e a barriga são cor de ferrugem, as costas cinza-azuladas e o pescoço branco; o fundo é cinza e desfocado.\n\nFoto: Inacio Oliveira (CC BY), via iNaturalist: https://www.inaturalist.org/observations/336377449"
+        },
+        "bluesky": {
+          "principal": "🐦 Martim-pescador-grande\n🔬 Megaceryle torquata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Até os anos 1960 era considerado raro ao norte do México; hoje é comum no baixo rio Grande, no Texas.",
+          "resposta": "📚 Fonte: Audubon\nhttps://www.audubon.org/field-guide/bird/ringed-kingfisher\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/2552\n📷 Inacio Oliveira (CC BY)"
+        },
+        "x": "🐦 Martim-pescador-grande (Megaceryle torquata)\n\n💡 Até os anos 1960 era considerado raro ao norte do México; hoje é comum no baixo rio Grande, no Texas.",
+        "threads": "🐦 Martim-pescador-grande\n🔬 Megaceryle torquata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Desde então a espécie aumentou e se espalhou aos poucos pelo Texas. Nos trópicos americanos, é comum e de ampla distribuição.",
+        "mastodon": "🐦 Martim-pescador-grande\n🔬 Megaceryle torquata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Desde então a espécie aumentou e se espalhou aos poucos pelo Texas. Nos trópicos americanos, é comum e de ampla distribuição.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Martim-pescador-grande\n🔬 Megaceryle torquata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Desde então a espécie aumentou e se espalhou aos poucos pelo Texas. Nos trópicos americanos, é comum e de ampla distribuição.\n\n📚 Fontes:\nAudubon: https://www.audubon.org/field-guide/bird/ringed-kingfisher\n📷 Inacio Oliveira (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "martim-pescador-grande-15",
+      "categoria": "reproducao",
+      "curto": "O casal cava junto, em barrancos, um túnel tortuoso de 1 a 2 metros, onde ficam de 2 a 6 ovos brancos.",
+      "longo": "O ninho pode ser feito em barrancos ou em rochas. Na época de reprodução, vive em casal, e os dois se revezam na escavação. Os ovos são arredondados e postos diretamente sobre o substrato.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/martim-pescador-grande",
+          "trecho": "O casal se reveza na execução de longas galerias tortuosas, de um a dois metros de comprimento, onde são postos de dois a seis ovos, arredondados e de um branco puro",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves, Reprodução: nidifica em barrancos ou rochas, casais na reprodução, galerias de 1–2 m, 2 a 6 ovos brancos direto no substrato"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/599267913/large.jpg",
+          "alt": "Um martim-pescador-grande pequeno na imagem, pousado num galho entre ramos finos e folhas de uma árvore, contra o céu claro. Dá para ver as costas cinza-azuladas, o pescoço branco e a barriga cor de ferrugem.\n\nFoto: Diogo Luiz (CC BY), via iNaturalist: https://www.inaturalist.org/observations/330474660"
+        },
+        "bluesky": {
+          "principal": "🐦 Martim-pescador-grande\n🔬 Megaceryle torquata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 O casal cava junto, em barrancos, um túnel tortuoso de 1 a 2 metros, onde ficam de 2 a 6 ovos brancos.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/martim-pescador-grande\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/2552\n📷 Diogo Luiz (CC BY)"
+        },
+        "x": "🐦 Martim-pescador-grande (Megaceryle torquata)\n\n💡 O casal cava junto, em barrancos, um túnel tortuoso de 1 a 2 metros, onde ficam de 2 a 6 ovos brancos.",
+        "threads": "🐦 Martim-pescador-grande\n🔬 Megaceryle torquata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 O ninho pode ser feito em barrancos ou em rochas. Na época de reprodução, vive em casal, e os dois se revezam na escavação. Os ovos são arredondados e postos diretamente sobre o substrato.",
+        "mastodon": "🐦 Martim-pescador-grande\n🔬 Megaceryle torquata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 O ninho pode ser feito em barrancos ou em rochas. Na época de reprodução, vive em casal, e os dois se revezam na escavação. Os ovos são arredondados e postos diretamente sobre o substrato.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Martim-pescador-grande\n🔬 Megaceryle torquata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 O ninho pode ser feito em barrancos ou em rochas. Na época de reprodução, vive em casal, e os dois se revezam na escavação. Os ovos são arredondados e postos diretamente sobre o substrato.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/martim-pescador-grande\n📷 Diogo Luiz (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "martim-pescador-grande-16",
+      "categoria": "cultura",
+      "curto": "O nome científico quer dizer algo como \"grande Ceryle de colar\", por causa do pescoço branco.",
+      "longo": "Megaceryle junta o grego megas (grande) e kerulos, uma ave mitológica citada por Aristóteles; torquata vem do latim e quer dizer colar. A garganta e o pescoço brancos formam um colar quase completo.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/martim-pescador-grande",
+          "trecho": "do grego megas = grande, e do grego kerulos = ave mitológica citada em obras de Aristóteles [...] e do latim torquata, torquatus = colar, colarinho",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves, Nome Científico e Características ('garganta e pescoço brancos, formando um colar quase completo')"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/591905837/large.jpg",
+          "alt": "Um martim-pescador-grande pousado de perfil num cabo de aço, com o bico longo e pontudo voltado para a direita. Tem costas e asas cinza-azuladas, colar branco no pescoço, uma faixa escura no peito e a barriga cor de ferrugem; o fundo é de vegetação verde desfocada.\n\nFoto: NINA WENÓLI (CC0), via iNaturalist: https://www.inaturalist.org/observations/326782638"
+        },
+        "bluesky": {
+          "principal": "🐦 Martim-pescador-grande\n🔬 Megaceryle torquata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 O nome científico quer dizer algo como \"grande Ceryle de colar\", por causa do pescoço branco.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/martim-pescador-grande\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/2552\n📷 NINA WENÓLI (CC0)"
+        },
+        "x": "🐦 Martim-pescador-grande (Megaceryle torquata)\n\n💡 O nome científico quer dizer algo como \"grande Ceryle de colar\", por causa do pescoço branco.",
+        "threads": "🐦 Martim-pescador-grande\n🔬 Megaceryle torquata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Megaceryle junta o grego megas (grande) e kerulos, uma ave mitológica citada por Aristóteles; torquata vem do latim e quer dizer colar. A garganta e o pescoço brancos formam um colar quase completo.",
+        "mastodon": "🐦 Martim-pescador-grande\n🔬 Megaceryle torquata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Megaceryle junta o grego megas (grande) e kerulos, uma ave mitológica citada por Aristóteles; torquata vem do latim e quer dizer colar. A garganta e o pescoço brancos formam um colar quase completo.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Martim-pescador-grande\n🔬 Megaceryle torquata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Megaceryle junta o grego megas (grande) e kerulos, uma ave mitológica citada por Aristóteles; torquata vem do latim e quer dizer colar. A garganta e o pescoço brancos formam um colar quase completo.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/martim-pescador-grande\n📷 NINA WENÓLI (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "martim-pescador-grande-17",
+      "categoria": "comportamento",
+      "curto": "Muitas vezes voa tão rente à água que as pontas das asas chegam a tocar a superfície.",
+      "longo": "O voo é forte, com batidas de asa irregulares e relativamente lentas, provavelmente por causa do tamanho. Sem um poleiro junto à água, pode pairar no ar \"peneirando\", como fazem alguns gaviões.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/martim-pescador-grande",
+          "trecho": "Seu voo é forte, mas com batidas de asas irregulares e relativamente lentas [...] Muitas vezes voa tão perto da água que as pontas das asas tocam a superfície.",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves, Hábitos (voo) e Alimentação (pairar 'peneirando' na ausência de poleiro)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/611256170/large.jpg",
+          "alt": "Um martim-pescador-grande pousado num cabo grosso, olhando para baixo, com a crista arrepiada na cabeça. O peito e a barriga são cor de ferrugem, as costas cinza-azuladas e o pescoço branco; o fundo é cinza e desfocado.\n\nFoto: Inacio Oliveira (CC BY), via iNaturalist: https://www.inaturalist.org/observations/336377449"
+        },
+        "bluesky": {
+          "principal": "🐦 Martim-pescador-grande\n🔬 Megaceryle torquata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Muitas vezes voa tão rente à água que as pontas das asas chegam a tocar a superfície.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/martim-pescador-grande\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/2552\n📷 Inacio Oliveira (CC BY)"
+        },
+        "x": "🐦 Martim-pescador-grande (Megaceryle torquata)\n\n💡 Muitas vezes voa tão rente à água que as pontas das asas chegam a tocar a superfície.",
+        "threads": "🐦 Martim-pescador-grande\n🔬 Megaceryle torquata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 O voo é forte, com batidas de asa irregulares e relativamente lentas, provavelmente por causa do tamanho. Sem um poleiro junto à água, pode pairar no ar \"peneirando\", como fazem alguns gaviões.",
+        "mastodon": "🐦 Martim-pescador-grande\n🔬 Megaceryle torquata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 O voo é forte, com batidas de asa irregulares e relativamente lentas, provavelmente por causa do tamanho. Sem um poleiro junto à água, pode pairar no ar \"peneirando\", como fazem alguns gaviões.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Martim-pescador-grande\n🔬 Megaceryle torquata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 O voo é forte, com batidas de asa irregulares e relativamente lentas, provavelmente por causa do tamanho. Sem um poleiro junto à água, pode pairar no ar \"peneirando\", como fazem alguns gaviões.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/martim-pescador-grande\n📷 Inacio Oliveira (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "martim-pescador-grande-18",
+      "categoria": "reproducao",
+      "curto": "Pai e mãe se revezam a cada 24 horas para chocar os ovos, que eclodem em cerca de 22 dias.",
+      "longo": "Os filhotes nascem nus e cegos e deixam o ninho com cerca de 35 dias.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/martim-pescador-grande",
+          "trecho": "O casal reveza-se a cada vinte e quatro horas na incubação. Em média os ovos eclodem em 22 dias. Os filhotes nascem nus e cegos e abandonam o ninho em 35 dias.",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves, Reprodução"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/599267913/large.jpg",
+          "alt": "Um martim-pescador-grande pequeno na imagem, pousado num galho entre ramos finos e folhas de uma árvore, contra o céu claro. Dá para ver as costas cinza-azuladas, o pescoço branco e a barriga cor de ferrugem.\n\nFoto: Diogo Luiz (CC BY), via iNaturalist: https://www.inaturalist.org/observations/330474660"
+        },
+        "bluesky": {
+          "principal": "🐦 Martim-pescador-grande\n🔬 Megaceryle torquata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Pai e mãe se revezam a cada 24 horas para chocar os ovos, que eclodem em cerca de 22 dias.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/martim-pescador-grande\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/2552\n📷 Diogo Luiz (CC BY)"
+        },
+        "x": "🐦 Martim-pescador-grande (Megaceryle torquata)\n\n💡 Pai e mãe se revezam a cada 24 horas para chocar os ovos, que eclodem em cerca de 22 dias.",
+        "threads": "🐦 Martim-pescador-grande\n🔬 Megaceryle torquata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Os filhotes nascem nus e cegos e deixam o ninho com cerca de 35 dias.",
+        "mastodon": "🐦 Martim-pescador-grande\n🔬 Megaceryle torquata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Os filhotes nascem nus e cegos e deixam o ninho com cerca de 35 dias.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Martim-pescador-grande\n🔬 Megaceryle torquata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Os filhotes nascem nus e cegos e deixam o ninho com cerca de 35 dias.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/martim-pescador-grande\n📷 Diogo Luiz (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "martim-pescador-grande-19",
+      "categoria": "habitat",
+      "curto": "Do sul dos Estados Unidos à Terra do Fogo, vive perto de rios, lagoas, açudes, manguezais e do litoral.",
+      "longo": "É mais comum em áreas abertas, em rios caudalosos e em grandes lagoas. Na Amazônia, faz migrações locais e chega a sobrevoar serras e cidades.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/martim-pescador-grande",
+          "trecho": "Encontrado próximo a rios, córregos, lagunas, lagoas, açudes, manguezais e orla marítima. É mais comum em áreas abertas e em rios caudalosos e grandes lagoas.",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves, Hábitos e Distribuição Geográfica ('do extremo sul dos Estados Unidos, México à Terra do Fogo'; 'chega a sobrevoar serras e cidades, executando migrações locais na Amazônia')"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/591905837/large.jpg",
+          "alt": "Um martim-pescador-grande pousado de perfil num cabo de aço, com o bico longo e pontudo voltado para a direita. Tem costas e asas cinza-azuladas, colar branco no pescoço, uma faixa escura no peito e a barriga cor de ferrugem; o fundo é de vegetação verde desfocada.\n\nFoto: NINA WENÓLI (CC0), via iNaturalist: https://www.inaturalist.org/observations/326782638"
+        },
+        "bluesky": {
+          "principal": "🐦 Martim-pescador-grande\n🔬 Megaceryle torquata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Do sul dos Estados Unidos à Terra do Fogo, vive perto de rios, lagoas, açudes, manguezais e do litoral.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/martim-pescador-grande\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/2552\n📷 NINA WENÓLI (CC0)"
+        },
+        "x": "🐦 Martim-pescador-grande (Megaceryle torquata)\n\n💡 Do sul dos Estados Unidos à Terra do Fogo, vive perto de rios, lagoas, açudes, manguezais e do litoral.",
+        "threads": "🐦 Martim-pescador-grande\n🔬 Megaceryle torquata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 É mais comum em áreas abertas, em rios caudalosos e em grandes lagoas. Na Amazônia, faz migrações locais e chega a sobrevoar serras e cidades.",
+        "mastodon": "🐦 Martim-pescador-grande\n🔬 Megaceryle torquata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 É mais comum em áreas abertas, em rios caudalosos e em grandes lagoas. Na Amazônia, faz migrações locais e chega a sobrevoar serras e cidades.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Martim-pescador-grande\n🔬 Megaceryle torquata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 É mais comum em áreas abertas, em rios caudalosos e em grandes lagoas. Na Amazônia, faz migrações locais e chega a sobrevoar serras e cidades.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/martim-pescador-grande\n📷 NINA WENÓLI (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "martim-pescador-grande-20",
+      "categoria": "ciencia",
+      "curto": "Um estudo dos ossos ajudou a decidir o gênero dele: fica em Megaceryle, e não em Ceryle.",
+      "longo": "Pesquisadores compararam o esqueleto dele com o de Ceryle rudis e de outros martins-pescadores. Os ossos, sobretudo os do crânio, se pareceram mais com os das outras espécies de Megaceryle.",
+      "fontes": [
+        {
+          "titulo": "Ornitologia Neotropical (Pascotto et al., 2006)",
+          "url": "https://acervodigital.unesp.br/handle/11449/37419",
+          "trecho": "The findings showed more osteological similarities between M. torquata and the other Megaceryle species, differing considerably of C. rudis.",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo no Acervo Digital da Unesp: comparação osteológica com C. rudis, outras Megaceryle e Chloroceryle; identificação do gênero 'with most of the characters from the skull'; recomendam M. torquata em Megaceryle e Ceryle só para C. rudis"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/611256170/large.jpg",
+          "alt": "Um martim-pescador-grande pousado num cabo grosso, olhando para baixo, com a crista arrepiada na cabeça. O peito e a barriga são cor de ferrugem, as costas cinza-azuladas e o pescoço branco; o fundo é cinza e desfocado.\n\nFoto: Inacio Oliveira (CC BY), via iNaturalist: https://www.inaturalist.org/observations/336377449"
+        },
+        "bluesky": {
+          "principal": "🐦 Martim-pescador-grande\n🔬 Megaceryle torquata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Um estudo dos ossos ajudou a decidir o gênero dele: fica em Megaceryle, e não em Ceryle.",
+          "resposta": "📚 Fonte: Ornitologia Neotropical (Pascotto et al., 2006)\nhttps://acervodigital.unesp.br/handle/11449/37419\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/2552\n📷 Inacio Oliveira (CC BY)"
+        },
+        "x": "🐦 Martim-pescador-grande (Megaceryle torquata)\n\n💡 Um estudo dos ossos ajudou a decidir o gênero dele: fica em Megaceryle, e não em Ceryle.",
+        "threads": "🐦 Martim-pescador-grande\n🔬 Megaceryle torquata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Pesquisadores compararam o esqueleto dele com o de Ceryle rudis e de outros martins-pescadores. Os ossos, sobretudo os do crânio, se pareceram mais com os das outras espécies de Megaceryle.",
+        "mastodon": "🐦 Martim-pescador-grande\n🔬 Megaceryle torquata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Pesquisadores compararam o esqueleto dele com o de Ceryle rudis e de outros martins-pescadores. Os ossos, sobretudo os do crânio, se pareceram mais com os das outras espécies de Megaceryle.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Martim-pescador-grande\n🔬 Megaceryle torquata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Pesquisadores compararam o esqueleto dele com o de Ceryle rudis e de outros martins-pescadores. Os ossos, sobretudo os do crânio, se pareceram mais com os das outras espécies de Megaceryle.\n\n📚 Fontes:\nOrnitologia Neotropical (Pascotto et al., 2006): https://acervodigital.unesp.br/handle/11449/37419\n📷 Inacio Oliveira (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    }
+  ],
+  "atualizado_em": "2026-12-10",
+  "inaturalist_taxon_id": 2552
+}

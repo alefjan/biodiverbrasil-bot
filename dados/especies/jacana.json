@@ -1,0 +1,641 @@
+{
+  "id": "jacana",
+  "nome": "jaçanã",
+  "artigo": "a",
+  "cientifico": "Jacana jacana",
+  "grupo": "ave",
+  "emoji": "🐦",
+  "tipo": "conhecida",
+  "outros_nomes": [
+    "piaçoca",
+    "cafezinho (Pantanal)",
+    "casaca-de-couro",
+    "japiaçoca",
+    "marrequinha",
+    "menininho-do-banhado",
+    "nhaçanã",
+    "asa-de-seda (Sul)",
+    "maria-faceira (Sul)"
+  ],
+  "biomas": [
+    "Amazônia",
+    "Pantanal",
+    "Mata Atlântica",
+    "Cerrado",
+    "Caatinga",
+    "Pampa"
+  ],
+  "endemica_brasil": false,
+  "status_brasil": {
+    "sigla": "LC",
+    "fonte": {
+      "titulo": "ICMBio – Livro Vermelho (via SiBBr)",
+      "url": "https://specieslist.sibbr.gov.br/speciesListItem/list/drt1572557301581"
+    },
+    "nota": "Pouco Preocupante (LC) na avaliação nacional do ICMBio registrada no Livro Vermelho da Fauna Brasileira Ameaçada de Extinção, conferida na cópia local da lista do SiBBr (drt1572557301581, item 'Jacana jacana (Linnaeus, 1766)', status LC, ano 2013) em 10/12/2026. Não consta do texto da Portaria MMA 1.704/2026 (lista nacional da fauna ameaçada vigente; busca por 'Jacan' na cópia em texto, sem ocorrências). Biomas: o WikiAves dá ampla distribuição, das Guianas e Venezuela ao Brasil, Uruguai e norte da Argentina, como 'uma das aves mais comuns em brejos e margens de rios'; há registros citados no Pantanal (Embrapa Pantanal, nome 'cafezinho'), na Amazônia (Manaus), no Sudeste (RJ, SP) e nomes regionais no Sul. Sem fonte textual por bioma para Cerrado, Caatinga e Pampa: conferir."
+  },
+  "inaturalist_taxon_id": 4580,
+  "fotos": [
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/640661268/large.jpg",
+      "autor": "Donald Davesne",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/351096968",
+      "largura": 2048,
+      "altura": 1365,
+      "descricao": "Uma jaçanã adulta caminha na água rasa entre plantas aquáticas flutuantes. O corpo é castanho-avermelhado, a cabeça e o pescoço são negros, e o bico amarelo termina num escudo vermelho na testa."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/12664836/large.jpg",
+      "autor": "avocat",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/9335230",
+      "largura": 1500,
+      "altura": 1000,
+      "descricao": "Uma jaçanã de perfil, de pé sobre folhas flutuantes num brejo. As pernas são longas e acinzentadas, e os dedos compridos se espalham sobre a vegetação."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/612558234/large.jpg",
+      "autor": "Charlotte Kirchner",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/337020053",
+      "largura": 2048,
+      "altura": 1365,
+      "descricao": "Uma jaçanã em voo baixo sobre a água esverdeada, com as asas abertas mostrando as penas de voo amarelo-claras. As pernas e os dedos longos ficam pendurados atrás do corpo."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/597546635/large.jpg",
+      "autor": "Luciano Silveira",
+      "licenca": "cc-by-sa",
+      "link": "https://www.inaturalist.org/observations/329627164",
+      "largura": 2048,
+      "altura": 1365,
+      "descricao": "Um filhote de jaçanã anda sobre um tapete de plantas aquáticas. Tem a barriga branca, as costas castanho-alaranjadas, uma listra escura no rosto e pernas finas e compridas."
+    }
+  ],
+  "fatos": [
+    {
+      "id": "jacana-01",
+      "categoria": "reproducao",
+      "curto": "Aqui quem choca os ovos é o macho, e a fêmea, bem maior, pode defender um harém de até cinco machos.",
+      "longo": "Num estudo no Panamá, as fêmeas pesavam cerca de 50% mais que os machos e botavam ovos nos ninhos de vários parceiros. Cada macho choca a ninhada por cerca de 28 dias e cuida dos ovos e dos filhotes por uns três meses no total.",
+      "fontes": [
+        {
+          "titulo": "National Wildlife (NWF)",
+          "url": "https://www.nwf.org/Magazines/National-Wildlife/2000/A-Males-Work-is-Never-Done"
+        },
+        {
+          "titulo": "National Geographic",
+          "url": "https://www.nationalgeographic.com/magazine/article/basic-instincts-wattled-jacana"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "NWF: harém de até 5 machos, fêmeas ~50% mais pesadas, incubação de 28 dias pelo macho, cuidado de ~3 meses; NatGeo: harém de até cinco machos menores, macho choca e cria | validador: NWF conferido (harém de até 5, fêmeas ~50% mais pesadas, 28 dias); a revista diz que o macho cuida de ovos ou filhotes por três meses, não três meses só de filhotes: ajustei"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/640661268/large.jpg",
+          "alt": "Uma jaçanã adulta caminha na água rasa entre plantas aquáticas flutuantes. O corpo é castanho-avermelhado, a cabeça e o pescoço são negros, e o bico amarelo termina num escudo vermelho na testa.\n\nFoto: Donald Davesne (CC BY), via iNaturalist: https://www.inaturalist.org/observations/351096968"
+        },
+        "bluesky": {
+          "principal": "🐦 Jaçanã\n🔬 Jacana jacana\n🌳 Amazônia · Pantanal · Mata Atlântica · Cerrado · Caatinga · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Aqui quem choca os ovos é o macho, e a fêmea, bem maior, pode defender um harém de até cinco machos.",
+          "resposta": "📚 Fonte: National Wildlife (NWF)\nhttps://www.nwf.org/Magazines/National-Wildlife/2000/A-Males-Work-is-Never-Done\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/4580\n📷 Donald Davesne (CC BY)"
+        },
+        "x": "🐦 Jaçanã (Jacana jacana)\n\n💡 Aqui quem choca os ovos é o macho, e a fêmea, bem maior, pode defender um harém de até cinco machos.",
+        "threads": "🐦 Jaçanã\n🔬 Jacana jacana\n🌳 Amazônia · Pantanal · Mata Atlântica · Cerrado · Caatinga · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Num estudo no Panamá, as fêmeas pesavam cerca de 50% mais que os machos e botavam ovos nos ninhos de vários parceiros. Cada macho choca a ninhada por cerca de 28 dias e cuida dos ovos e dos filhotes por uns três meses no total.",
+        "mastodon": "🐦 Jaçanã\n🔬 Jacana jacana\n🌳 Amazônia · Pantanal · Mata Atlântica · Cerrado · Caatinga · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Num estudo no Panamá, as fêmeas pesavam cerca de 50% mais que os machos e botavam ovos nos ninhos de vários parceiros. Cada macho choca a ninhada por cerca de 28 dias e cuida dos ovos e dos filhotes por uns três meses no total.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Jaçanã\n🔬 Jacana jacana\n🌳 Amazônia · Pantanal · Mata Atlântica · Cerrado · Caatinga · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Num estudo no Panamá, as fêmeas pesavam cerca de 50% mais que os machos e botavam ovos nos ninhos de vários parceiros. Cada macho choca a ninhada por cerca de 28 dias e cuida dos ovos e dos filhotes por uns três meses no total.\n\n📚 Fontes:\nNational Wildlife (NWF): https://www.nwf.org/Magazines/National-Wildlife/2000/A-Males-Work-is-Never-Done\nNational Geographic: https://www.nationalgeographic.com/magazine/article/basic-instincts-wattled-jacana\n📷 Donald Davesne (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "jacana-02",
+      "categoria": "aparencia",
+      "curto": "Os dedos e as unhas são tão compridos que ela caminha sobre as folhas de plantas aquáticas como se andasse na água.",
+      "longo": "A unha do dedo de trás chega a ser mais longa que o próprio dedo. Os pés largos espalham o peso do corpo e deixam a ave andar e até correr sobre a vegetação flutuante.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/jacana"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves, Características: dedos longos e finos, unha do dedo posterior mais longa que o dedo, distribui o peso e permite caminhar e correr sobre folhas de plantas aquáticas"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/12664836/large.jpg",
+          "alt": "Uma jaçanã de perfil, de pé sobre folhas flutuantes num brejo. As pernas são longas e acinzentadas, e os dedos compridos se espalham sobre a vegetação.\n\nFoto: avocat (CC BY), via iNaturalist: https://www.inaturalist.org/observations/9335230"
+        },
+        "bluesky": {
+          "principal": "🐦 Jaçanã\n🔬 Jacana jacana\n🌳 Amazônia · Pantanal · Mata Atlântica · Cerrado · Caatinga · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Os dedos e as unhas são tão compridos que ela caminha sobre as folhas de plantas aquáticas como se andasse na água.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/jacana\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/4580\n📷 avocat (CC BY)"
+        },
+        "x": "🐦 Jaçanã (Jacana jacana)\n\n💡 Os dedos e as unhas são tão compridos que ela caminha sobre as folhas de plantas aquáticas como se andasse na água.",
+        "threads": "🐦 Jaçanã\n🔬 Jacana jacana\n🌳 Amazônia · Pantanal · Mata Atlântica · Cerrado · Caatinga · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 A unha do dedo de trás chega a ser mais longa que o próprio dedo. Os pés largos espalham o peso do corpo e deixam a ave andar e até correr sobre a vegetação flutuante.",
+        "mastodon": "🐦 Jaçanã\n🔬 Jacana jacana\n🌳 Amazônia · Pantanal · Mata Atlântica · Cerrado · Caatinga · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 A unha do dedo de trás chega a ser mais longa que o próprio dedo. Os pés largos espalham o peso do corpo e deixam a ave andar e até correr sobre a vegetação flutuante.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Jaçanã\n🔬 Jacana jacana\n🌳 Amazônia · Pantanal · Mata Atlântica · Cerrado · Caatinga · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 A unha do dedo de trás chega a ser mais longa que o próprio dedo. Os pés largos espalham o peso do corpo e deixam a ave andar e até correr sobre a vegetação flutuante.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/jacana\n📷 avocat (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "jacana-03",
+      "categoria": "comportamento",
+      "curto": "Em São Paulo, uma jaçanã seguiu capivaras num brejo para pegar os bichinhos que elas espantavam e bicou o corpo de uma delas.",
+      "longo": "Na represa de Guarapiranga, a ave acompanhou as capivaras por cerca de 30 minutos e bicou o flanco de uma, provavelmente atrás de carrapatos. A jaçanã é a ave que mais costuma seguir capivaras desse jeito.",
+      "fontes": [
+        {
+          "titulo": "Bol. Museu Goeldi (2025)",
+          "url": "https://boletimcn.museu-goeldi.br/bcnaturais/article/download/1030/682"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Schunck & Santos 2025 (texto do PDF): 3/8/2023 no Parque Barragem de Guarapiranga, jaçanã forrageando junto a capivaras ~30 min e bicando o flanco, 'probably a tick'; Discussão cita Macdonald 1981: espécie que mais segue capivaras no comportamento de batedor"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/612558234/large.jpg",
+          "alt": "Uma jaçanã em voo baixo sobre a água esverdeada, com as asas abertas mostrando as penas de voo amarelo-claras. As pernas e os dedos longos ficam pendurados atrás do corpo.\n\nFoto: Charlotte Kirchner (CC BY), via iNaturalist: https://www.inaturalist.org/observations/337020053"
+        },
+        "bluesky": {
+          "principal": "🐦 Jaçanã\n🔬 Jacana jacana\n🌳 Amazônia · Pantanal · Mata Atlântica · Cerrado · Caatinga · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Em São Paulo, uma jaçanã seguiu capivaras num brejo para pegar os bichinhos que elas espantavam e bicou o corpo de uma delas.",
+          "resposta": "📚 Fonte: Bol. Museu Goeldi (2025)\nhttps://boletimcn.museu-goeldi.br/bcnaturais/article/download/1030/682\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/4580\n📷 Charlotte Kirchner (CC BY)"
+        },
+        "x": "🐦 Jaçanã (Jacana jacana)\n\n💡 Em São Paulo, uma jaçanã seguiu capivaras num brejo para pegar os bichinhos que elas espantavam e bicou o corpo de uma delas.",
+        "threads": "🐦 Jaçanã\n🔬 Jacana jacana\n🌳 Amazônia · Pantanal · Mata Atlântica · Cerrado · Caatinga · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Na represa de Guarapiranga, a ave acompanhou as capivaras por cerca de 30 minutos e bicou o flanco de uma, provavelmente atrás de carrapatos. A jaçanã é a ave que mais costuma seguir capivaras desse jeito.",
+        "mastodon": "🐦 Jaçanã\n🔬 Jacana jacana\n🌳 Amazônia · Pantanal · Mata Atlântica · Cerrado · Caatinga · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Na represa de Guarapiranga, a ave acompanhou as capivaras por cerca de 30 minutos e bicou o flanco de uma, provavelmente atrás de carrapatos. A jaçanã é a ave que mais costuma seguir capivaras desse jeito.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Jaçanã\n🔬 Jacana jacana\n🌳 Amazônia · Pantanal · Mata Atlântica · Cerrado · Caatinga · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Na represa de Guarapiranga, a ave acompanhou as capivaras por cerca de 30 minutos e bicou o flanco de uma, provavelmente atrás de carrapatos. A jaçanã é a ave que mais costuma seguir capivaras desse jeito.\n\n📚 Fontes:\nBol. Museu Goeldi (2025): https://boletimcn.museu-goeldi.br/bcnaturais/article/download/1030/682\n📷 Charlotte Kirchner (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "jacana-04",
+      "categoria": "comportamento",
+      "curto": "Quando faz frio ou chove, os filhotes se escondem debaixo das asas do pai.",
+      "longo": "O macho cuida sozinho dos filhotes, que já andam sobre a vegetação no primeiro dia de vida. Quando o tempo fecha, eles sobem e se abrigam sob as asas dele.",
+      "fontes": [
+        {
+          "titulo": "National Wildlife (NWF)",
+          "url": "https://www.nwf.org/Magazines/National-Wildlife/2000/A-Males-Work-is-Never-Done"
+        },
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/jacana"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "NWF: filhotes sobem sob as asas do macho no frio ou na chuva; WikiAves: filhotes andam sobre a vegetação no primeiro dia e o macho faz o trabalho de criação | validador: conferido na fonte"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/597546635/large.jpg",
+          "alt": "Um filhote de jaçanã anda sobre um tapete de plantas aquáticas. Tem a barriga branca, as costas castanho-alaranjadas, uma listra escura no rosto e pernas finas e compridas.\n\nFoto: Luciano Silveira (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/329627164"
+        },
+        "bluesky": {
+          "principal": "🐦 Jaçanã\n🔬 Jacana jacana\n🌳 Amazônia · Pantanal · Mata Atlântica · Cerrado · Caatinga · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Quando faz frio ou chove, os filhotes se escondem debaixo das asas do pai.",
+          "resposta": "📚 Fonte: National Wildlife (NWF)\nhttps://www.nwf.org/Magazines/National-Wildlife/2000/A-Males-Work-is-Never-Done\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/4580\n📷 Luciano Silveira (CC BY-SA)"
+        },
+        "x": "🐦 Jaçanã (Jacana jacana)\n\n💡 Quando faz frio ou chove, os filhotes se escondem debaixo das asas do pai.",
+        "threads": "🐦 Jaçanã\n🔬 Jacana jacana\n🌳 Amazônia · Pantanal · Mata Atlântica · Cerrado · Caatinga · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 O macho cuida sozinho dos filhotes, que já andam sobre a vegetação no primeiro dia de vida. Quando o tempo fecha, eles sobem e se abrigam sob as asas dele.",
+        "mastodon": "🐦 Jaçanã\n🔬 Jacana jacana\n🌳 Amazônia · Pantanal · Mata Atlântica · Cerrado · Caatinga · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 O macho cuida sozinho dos filhotes, que já andam sobre a vegetação no primeiro dia de vida. Quando o tempo fecha, eles sobem e se abrigam sob as asas dele.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Jaçanã\n🔬 Jacana jacana\n🌳 Amazônia · Pantanal · Mata Atlântica · Cerrado · Caatinga · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 O macho cuida sozinho dos filhotes, que já andam sobre a vegetação no primeiro dia de vida. Quando o tempo fecha, eles sobem e se abrigam sob as asas dele.\n\n📚 Fontes:\nNational Wildlife (NWF): https://www.nwf.org/Magazines/National-Wildlife/2000/A-Males-Work-is-Never-Done\nWikiAves: https://www.wikiaves.com.br/wiki/jacana\n📷 Luciano Silveira (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "jacana-05",
+      "categoria": "ciencia",
+      "curto": "Testes de DNA no Panamá mostraram que mais de 40% das ninhadas criadas por um macho tinham filhotes de outro pai.",
+      "longo": "O estudo, de seis anos no rio Chagres, analisou o DNA de 465 aves. Quando a fêmea tinha outros machos no harém, filhotes de outro pai eram comuns; quando não tinha, todos os filhotes eram do macho que os criava.",
+      "fontes": [
+        {
+          "titulo": "Cornell Chronicle",
+          "url": "https://news.cornell.edu/node/278555"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Cornell (1998) sobre Emlen, Wrege & Webster, Proc. R. Soc. B: seis anos no rio Chagres, 465 aves, >40% das ninhadas com filhotes de outro macho quando havia outros no harém; sem outros machos, todos do cuidador"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/640661268/large.jpg",
+          "alt": "Uma jaçanã adulta caminha na água rasa entre plantas aquáticas flutuantes. O corpo é castanho-avermelhado, a cabeça e o pescoço são negros, e o bico amarelo termina num escudo vermelho na testa.\n\nFoto: Donald Davesne (CC BY), via iNaturalist: https://www.inaturalist.org/observations/351096968"
+        },
+        "bluesky": {
+          "principal": "🐦 Jaçanã\n🔬 Jacana jacana\n🌳 Amazônia · Pantanal · Mata Atlântica · Cerrado · Caatinga · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Testes de DNA no Panamá mostraram que mais de 40% das ninhadas criadas por um macho tinham filhotes de outro pai.",
+          "resposta": "📚 Fonte: Cornell Chronicle\nhttps://news.cornell.edu/node/278555\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/4580\n📷 Donald Davesne (CC BY)"
+        },
+        "x": "🐦 Jaçanã (Jacana jacana)\n\n💡 Testes de DNA no Panamá mostraram que mais de 40% das ninhadas criadas por um macho tinham filhotes de outro pai.",
+        "threads": "🐦 Jaçanã\n🔬 Jacana jacana\n🌳 Amazônia · Pantanal · Mata Atlântica · Cerrado · Caatinga · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 O estudo, de seis anos no rio Chagres, analisou o DNA de 465 aves. Quando a fêmea tinha outros machos no harém, filhotes de outro pai eram comuns; quando não tinha, todos os filhotes eram do macho que os criava.",
+        "mastodon": "🐦 Jaçanã\n🔬 Jacana jacana\n🌳 Amazônia · Pantanal · Mata Atlântica · Cerrado · Caatinga · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 O estudo, de seis anos no rio Chagres, analisou o DNA de 465 aves. Quando a fêmea tinha outros machos no harém, filhotes de outro pai eram comuns; quando não tinha, todos os filhotes eram do macho que os criava.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Jaçanã\n🔬 Jacana jacana\n🌳 Amazônia · Pantanal · Mata Atlântica · Cerrado · Caatinga · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 O estudo, de seis anos no rio Chagres, analisou o DNA de 465 aves. Quando a fêmea tinha outros machos no harém, filhotes de outro pai eram comuns; quando não tinha, todos os filhotes eram do macho que os criava.\n\n📚 Fontes:\nCornell Chronicle: https://news.cornell.edu/node/278555\n📷 Donald Davesne (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "jacana-06",
+      "categoria": "aparencia",
+      "curto": "O jovem é tão diferente do adulto, com barriga branca e uma listra branca na cabeça, que parece de outra espécie.",
+      "longo": "O adulto é negro, com o dorso castanho e um escudo vermelho na testa, sobre o bico amarelo. O jovem tem costas acinzentadas, barriga branca e listra branca acima do olho; só as penas amarelas das asas são iguais.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/jacana"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves: descrição do adulto (negro, manto castanho, bico amarelo com escudo frontal vermelho) e do juvenil, 'parece pertencer a outra espécie'"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/12664836/large.jpg",
+          "alt": "Uma jaçanã de perfil, de pé sobre folhas flutuantes num brejo. As pernas são longas e acinzentadas, e os dedos compridos se espalham sobre a vegetação.\n\nFoto: avocat (CC BY), via iNaturalist: https://www.inaturalist.org/observations/9335230"
+        },
+        "bluesky": {
+          "principal": "🐦 Jaçanã\n🔬 Jacana jacana\n🌳 Amazônia · Pantanal · Mata Atlântica · Cerrado · Caatinga · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 O jovem é tão diferente do adulto, com barriga branca e uma listra branca na cabeça, que parece de outra espécie.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/jacana\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/4580\n📷 avocat (CC BY)"
+        },
+        "x": "🐦 Jaçanã (Jacana jacana)\n\n💡 O jovem é tão diferente do adulto, com barriga branca e uma listra branca na cabeça, que parece de outra espécie.",
+        "threads": "🐦 Jaçanã\n🔬 Jacana jacana\n🌳 Amazônia · Pantanal · Mata Atlântica · Cerrado · Caatinga · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 O adulto é negro, com o dorso castanho e um escudo vermelho na testa, sobre o bico amarelo. O jovem tem costas acinzentadas, barriga branca e listra branca acima do olho; só as penas amarelas das asas são iguais.",
+        "mastodon": "🐦 Jaçanã\n🔬 Jacana jacana\n🌳 Amazônia · Pantanal · Mata Atlântica · Cerrado · Caatinga · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 O adulto é negro, com o dorso castanho e um escudo vermelho na testa, sobre o bico amarelo. O jovem tem costas acinzentadas, barriga branca e listra branca acima do olho; só as penas amarelas das asas são iguais.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Jaçanã\n🔬 Jacana jacana\n🌳 Amazônia · Pantanal · Mata Atlântica · Cerrado · Caatinga · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 O adulto é negro, com o dorso castanho e um escudo vermelho na testa, sobre o bico amarelo. O jovem tem costas acinzentadas, barriga branca e listra branca acima do olho; só as penas amarelas das asas são iguais.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/jacana\n📷 avocat (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "jacana-07",
+      "categoria": "comportamento",
+      "curto": "Para intimidar intrusos, ergue as asas abertas e exibe as penas amarelas e um esporão na dobra da asa.",
+      "longo": "As jaçanãs defendem territórios contra outras jaçanãs, e as fêmeas são as mais agressivas. A ave voa sobre o invasor dando um chamado que lembra uma risada fina e longa, e às vezes a disputa vira briga corpo a corpo.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/jacana"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves, Hábitos: territorialidade, fêmeas mais agressivas, chamado parecido com risada, exibição com asas abertas e erguidas mostrando penas amarelas e esporão, luta ocasional"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/612558234/large.jpg",
+          "alt": "Uma jaçanã em voo baixo sobre a água esverdeada, com as asas abertas mostrando as penas de voo amarelo-claras. As pernas e os dedos longos ficam pendurados atrás do corpo.\n\nFoto: Charlotte Kirchner (CC BY), via iNaturalist: https://www.inaturalist.org/observations/337020053"
+        },
+        "bluesky": {
+          "principal": "🐦 Jaçanã\n🔬 Jacana jacana\n🌳 Amazônia · Pantanal · Mata Atlântica · Cerrado · Caatinga · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Para intimidar intrusos, ergue as asas abertas e exibe as penas amarelas e um esporão na dobra da asa.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/jacana\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/4580\n📷 Charlotte Kirchner (CC BY)"
+        },
+        "x": "🐦 Jaçanã (Jacana jacana)\n\n💡 Para intimidar intrusos, ergue as asas abertas e exibe as penas amarelas e um esporão na dobra da asa.",
+        "threads": "🐦 Jaçanã\n🔬 Jacana jacana\n🌳 Amazônia · Pantanal · Mata Atlântica · Cerrado · Caatinga · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 As jaçanãs defendem territórios contra outras jaçanãs, e as fêmeas são as mais agressivas. A ave voa sobre o invasor dando um chamado que lembra uma risada fina e longa, e às vezes a disputa vira briga corpo a corpo.",
+        "mastodon": "🐦 Jaçanã\n🔬 Jacana jacana\n🌳 Amazônia · Pantanal · Mata Atlântica · Cerrado · Caatinga · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 As jaçanãs defendem territórios contra outras jaçanãs, e as fêmeas são as mais agressivas. A ave voa sobre o invasor dando um chamado que lembra uma risada fina e longa, e às vezes a disputa vira briga corpo a corpo.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Jaçanã\n🔬 Jacana jacana\n🌳 Amazônia · Pantanal · Mata Atlântica · Cerrado · Caatinga · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 As jaçanãs defendem territórios contra outras jaçanãs, e as fêmeas são as mais agressivas. A ave voa sobre o invasor dando um chamado que lembra uma risada fina e longa, e às vezes a disputa vira briga corpo a corpo.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/jacana\n📷 Charlotte Kirchner (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "jacana-08",
+      "categoria": "curiosidade",
+      "curto": "Uma fêmea chega a copular cerca de 65 vezes por ninhada de 4 ovos, embora uma só cópula bastasse.",
+      "longo": "Os pesquisadores registraram mais de 1.400 cópulas em seis anos de estudo no Panamá. As cópulas frequentes acontecem com vários machos do harém, o que embaralha a paternidade dos filhotes.",
+      "fontes": [
+        {
+          "titulo": "Cornell Chronicle",
+          "url": "https://news.cornell.edu/node/278555"
+        },
+        {
+          "titulo": "National Geographic",
+          "url": "https://www.nationalgeographic.com/magazine/article/basic-instincts-wattled-jacana"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Cornell: >1.400 cópulas, média de 65 por ninhada, uma bastaria para fertilizar quatro ovos; NatGeo: até 65 cópulas por ninhada, com ele e com outros"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/597546635/large.jpg",
+          "alt": "Um filhote de jaçanã anda sobre um tapete de plantas aquáticas. Tem a barriga branca, as costas castanho-alaranjadas, uma listra escura no rosto e pernas finas e compridas.\n\nFoto: Luciano Silveira (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/329627164"
+        },
+        "bluesky": {
+          "principal": "🐦 Jaçanã\n🔬 Jacana jacana\n🌳 Amazônia · Pantanal · Mata Atlântica · Cerrado · Caatinga · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Uma fêmea chega a copular cerca de 65 vezes por ninhada de 4 ovos, embora uma só cópula bastasse.",
+          "resposta": "📚 Fonte: Cornell Chronicle\nhttps://news.cornell.edu/node/278555\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/4580\n📷 Luciano Silveira (CC BY-SA)"
+        },
+        "x": "🐦 Jaçanã (Jacana jacana)\n\n💡 Uma fêmea chega a copular cerca de 65 vezes por ninhada de 4 ovos, embora uma só cópula bastasse.",
+        "threads": "🐦 Jaçanã\n🔬 Jacana jacana\n🌳 Amazônia · Pantanal · Mata Atlântica · Cerrado · Caatinga · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Os pesquisadores registraram mais de 1.400 cópulas em seis anos de estudo no Panamá. As cópulas frequentes acontecem com vários machos do harém, o que embaralha a paternidade dos filhotes.",
+        "mastodon": "🐦 Jaçanã\n🔬 Jacana jacana\n🌳 Amazônia · Pantanal · Mata Atlântica · Cerrado · Caatinga · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Os pesquisadores registraram mais de 1.400 cópulas em seis anos de estudo no Panamá. As cópulas frequentes acontecem com vários machos do harém, o que embaralha a paternidade dos filhotes.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Jaçanã\n🔬 Jacana jacana\n🌳 Amazônia · Pantanal · Mata Atlântica · Cerrado · Caatinga · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Os pesquisadores registraram mais de 1.400 cópulas em seis anos de estudo no Panamá. As cópulas frequentes acontecem com vários machos do harém, o que embaralha a paternidade dos filhotes.\n\n📚 Fontes:\nCornell Chronicle: https://news.cornell.edu/node/278555\nNational Geographic: https://www.nationalgeographic.com/magazine/article/basic-instincts-wattled-jacana\n📷 Luciano Silveira (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "jacana-09",
+      "categoria": "habitat",
+      "curto": "É uma das aves mais comuns de brejos e beiras de rio, onde usa as plantas aquáticas como chão.",
+      "longo": "Vive em casais ou pequenos grupos e pode formar bandos em certas épocas. O ninho fica sobre a água, numa base flutuante feita de talos de plantas aquáticas.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/jacana"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves: 'uma das aves mais comuns em brejos e margens de rios', usa plantas aquáticas como base; casais ou pequenos grupos, bandos; ovos em estruturas flutuantes de talos"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/640661268/large.jpg",
+          "alt": "Uma jaçanã adulta caminha na água rasa entre plantas aquáticas flutuantes. O corpo é castanho-avermelhado, a cabeça e o pescoço são negros, e o bico amarelo termina num escudo vermelho na testa.\n\nFoto: Donald Davesne (CC BY), via iNaturalist: https://www.inaturalist.org/observations/351096968"
+        },
+        "bluesky": {
+          "principal": "🐦 Jaçanã\n🔬 Jacana jacana\n🌳 Amazônia · Pantanal · Mata Atlântica · Cerrado · Caatinga · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 É uma das aves mais comuns de brejos e beiras de rio, onde usa as plantas aquáticas como chão.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/jacana\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/4580\n📷 Donald Davesne (CC BY)"
+        },
+        "x": "🐦 Jaçanã (Jacana jacana)\n\n💡 É uma das aves mais comuns de brejos e beiras de rio, onde usa as plantas aquáticas como chão.",
+        "threads": "🐦 Jaçanã\n🔬 Jacana jacana\n🌳 Amazônia · Pantanal · Mata Atlântica · Cerrado · Caatinga · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Vive em casais ou pequenos grupos e pode formar bandos em certas épocas. O ninho fica sobre a água, numa base flutuante feita de talos de plantas aquáticas.",
+        "mastodon": "🐦 Jaçanã\n🔬 Jacana jacana\n🌳 Amazônia · Pantanal · Mata Atlântica · Cerrado · Caatinga · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Vive em casais ou pequenos grupos e pode formar bandos em certas épocas. O ninho fica sobre a água, numa base flutuante feita de talos de plantas aquáticas.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Jaçanã\n🔬 Jacana jacana\n🌳 Amazônia · Pantanal · Mata Atlântica · Cerrado · Caatinga · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Vive em casais ou pequenos grupos e pode formar bandos em certas épocas. O ninho fica sobre a água, numa base flutuante feita de talos de plantas aquáticas.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/jacana\n📷 Donald Davesne (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "jacana-10",
+      "categoria": "reproducao",
+      "curto": "A fêmea consegue produzir uma nova ninhada em 6 a 10 dias, e isso conta muito, porque metade dos ninhos se perde.",
+      "longo": "No estudo do Panamá, cerca de metade dos ninhos foi perdida antes da eclosão, e cerca de metade dos filhotes morreu antes de ficar independente. As posturas rápidas ajudam a repor essas perdas.",
+      "fontes": [
+        {
+          "titulo": "National Wildlife (NWF)",
+          "url": "https://www.nwf.org/Magazines/National-Wildlife/2000/A-Males-Work-is-Never-Done"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "NWF: fêmea produz nova ninhada em 6 a 10 dias; ~metade dos ninhos perdida antes da eclosão e ~metade dos filhotes morre antes da independência | validador: conferido na fonte"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/12664836/large.jpg",
+          "alt": "Uma jaçanã de perfil, de pé sobre folhas flutuantes num brejo. As pernas são longas e acinzentadas, e os dedos compridos se espalham sobre a vegetação.\n\nFoto: avocat (CC BY), via iNaturalist: https://www.inaturalist.org/observations/9335230"
+        },
+        "bluesky": {
+          "principal": "🐦 Jaçanã\n🔬 Jacana jacana\n🌳 Amazônia · Pantanal · Mata Atlântica · Cerrado · Caatinga · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 A fêmea consegue produzir uma nova ninhada em 6 a 10 dias, e isso conta muito, porque metade dos ninhos se perde.",
+          "resposta": "📚 Fonte: National Wildlife (NWF)\nhttps://www.nwf.org/Magazines/National-Wildlife/2000/A-Males-Work-is-Never-Done\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/4580\n📷 avocat (CC BY)"
+        },
+        "x": "🐦 Jaçanã (Jacana jacana)\n\n💡 A fêmea consegue produzir uma nova ninhada em 6 a 10 dias, e isso conta muito, porque metade dos ninhos se perde.",
+        "threads": "🐦 Jaçanã\n🔬 Jacana jacana\n🌳 Amazônia · Pantanal · Mata Atlântica · Cerrado · Caatinga · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 No estudo do Panamá, cerca de metade dos ninhos foi perdida antes da eclosão, e cerca de metade dos filhotes morreu antes de ficar independente. As posturas rápidas ajudam a repor essas perdas.",
+        "mastodon": "🐦 Jaçanã\n🔬 Jacana jacana\n🌳 Amazônia · Pantanal · Mata Atlântica · Cerrado · Caatinga · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 No estudo do Panamá, cerca de metade dos ninhos foi perdida antes da eclosão, e cerca de metade dos filhotes morreu antes de ficar independente. As posturas rápidas ajudam a repor essas perdas.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Jaçanã\n🔬 Jacana jacana\n🌳 Amazônia · Pantanal · Mata Atlântica · Cerrado · Caatinga · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 No estudo do Panamá, cerca de metade dos ninhos foi perdida antes da eclosão, e cerca de metade dos filhotes morreu antes de ficar independente. As posturas rápidas ajudam a repor essas perdas.\n\n📚 Fontes:\nNational Wildlife (NWF): https://www.nwf.org/Magazines/National-Wildlife/2000/A-Males-Work-is-Never-Done\n📷 avocat (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "jacana-11",
+      "categoria": "ciencia",
+      "curto": "No Rio de Janeiro, um estudo de três anos identificou pelo menos cinco tipos de chamado, um deles para os filhotes se esconderem.",
+      "longo": "Os chamados estavam ligados a achar comida, alarme, pedido de ajuda e cópula. O trabalho também confirmou a troca de papéis: as fêmeas defendem o território, e os machos chocam e criam os filhotes.",
+      "fontes": [
+        {
+          "titulo": "UFRJ (Ferreira, 1984)",
+          "url": "https://pantheon.ufrj.br/handle/11422/3010"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo da dissertação de Ildemar Ferreira (UFRJ, 1984) no Pantheon: 3 anos, 3 áreas no RJ, inversão de papéis, pelo menos cinco vocalizações (alimento, alarme, ajuda, cópula, chamado de ocultação dos filhotes)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/612558234/large.jpg",
+          "alt": "Uma jaçanã em voo baixo sobre a água esverdeada, com as asas abertas mostrando as penas de voo amarelo-claras. As pernas e os dedos longos ficam pendurados atrás do corpo.\n\nFoto: Charlotte Kirchner (CC BY), via iNaturalist: https://www.inaturalist.org/observations/337020053"
+        },
+        "bluesky": {
+          "principal": "🐦 Jaçanã\n🔬 Jacana jacana\n🌳 Amazônia · Pantanal · Mata Atlântica · Cerrado · Caatinga · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 No Rio de Janeiro, um estudo de três anos identificou pelo menos cinco tipos de chamado, um deles para os filhotes se esconderem.",
+          "resposta": "📚 Fonte: UFRJ (Ferreira, 1984)\nhttps://pantheon.ufrj.br/handle/11422/3010\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/4580\n📷 Charlotte Kirchner (CC BY)"
+        },
+        "x": "🐦 Jaçanã (Jacana jacana)\n\n💡 No Rio de Janeiro, um estudo de três anos identificou pelo menos cinco tipos de chamado, um deles para os filhotes se esconderem.",
+        "threads": "🐦 Jaçanã\n🔬 Jacana jacana\n🌳 Amazônia · Pantanal · Mata Atlântica · Cerrado · Caatinga · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Os chamados estavam ligados a achar comida, alarme, pedido de ajuda e cópula. O trabalho também confirmou a troca de papéis: as fêmeas defendem o território, e os machos chocam e criam os filhotes.",
+        "mastodon": "🐦 Jaçanã\n🔬 Jacana jacana\n🌳 Amazônia · Pantanal · Mata Atlântica · Cerrado · Caatinga · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Os chamados estavam ligados a achar comida, alarme, pedido de ajuda e cópula. O trabalho também confirmou a troca de papéis: as fêmeas defendem o território, e os machos chocam e criam os filhotes.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Jaçanã\n🔬 Jacana jacana\n🌳 Amazônia · Pantanal · Mata Atlântica · Cerrado · Caatinga · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Os chamados estavam ligados a achar comida, alarme, pedido de ajuda e cópula. O trabalho também confirmou a troca de papéis: as fêmeas defendem o território, e os machos chocam e criam os filhotes.\n\n📚 Fontes:\nUFRJ (Ferreira, 1984): https://pantheon.ufrj.br/handle/11422/3010\n📷 Charlotte Kirchner (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "jacana-12",
+      "categoria": "cultura",
+      "curto": "O nome vem do tupi, e a ave tem muitos apelidos pelo Brasil, como piaçoca, cafezinho e casaca-de-couro.",
+      "longo": "No Pantanal ela é chamada de cafezinho, e no Sul aparecem nomes como asa-de-seda e maria-faceira. A ave também dá nome ao bairro do Jaçanã, em São Paulo, lembrado no samba 'Trem das Onze', de Adoniran Barbosa.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/jacana"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves: nome do tupi, lista de nomes populares (cafezinho pantaneiro, asa-de-seda e maria-faceira no Sul), bairro de São Paulo citado em 'Trem das onze'"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/597546635/large.jpg",
+          "alt": "Um filhote de jaçanã anda sobre um tapete de plantas aquáticas. Tem a barriga branca, as costas castanho-alaranjadas, uma listra escura no rosto e pernas finas e compridas.\n\nFoto: Luciano Silveira (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/329627164"
+        },
+        "bluesky": {
+          "principal": "🐦 Jaçanã\n🔬 Jacana jacana\n🌳 Amazônia · Pantanal · Mata Atlântica · Cerrado · Caatinga · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 O nome vem do tupi, e a ave tem muitos apelidos pelo Brasil, como piaçoca, cafezinho e casaca-de-couro.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/jacana\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/4580\n📷 Luciano Silveira (CC BY-SA)"
+        },
+        "x": "🐦 Jaçanã (Jacana jacana)\n\n💡 O nome vem do tupi, e a ave tem muitos apelidos pelo Brasil, como piaçoca, cafezinho e casaca-de-couro.",
+        "threads": "🐦 Jaçanã\n🔬 Jacana jacana\n🌳 Amazônia · Pantanal · Mata Atlântica · Cerrado · Caatinga · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 No Pantanal ela é chamada de cafezinho, e no Sul aparecem nomes como asa-de-seda e maria-faceira. A ave também dá nome ao bairro do Jaçanã, em São Paulo, lembrado no samba 'Trem das Onze', de Adoniran Barbosa.",
+        "mastodon": "🐦 Jaçanã\n🔬 Jacana jacana\n🌳 Amazônia · Pantanal · Mata Atlântica · Cerrado · Caatinga · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 No Pantanal ela é chamada de cafezinho, e no Sul aparecem nomes como asa-de-seda e maria-faceira. A ave também dá nome ao bairro do Jaçanã, em São Paulo, lembrado no samba 'Trem das Onze', de Adoniran Barbosa.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Jaçanã\n🔬 Jacana jacana\n🌳 Amazônia · Pantanal · Mata Atlântica · Cerrado · Caatinga · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 No Pantanal ela é chamada de cafezinho, e no Sul aparecem nomes como asa-de-seda e maria-faceira. A ave também dá nome ao bairro do Jaçanã, em São Paulo, lembrado no samba 'Trem das Onze', de Adoniran Barbosa.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/jacana\n📷 Luciano Silveira (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "jacana-13",
+      "categoria": "alimentacao",
+      "curto": "Come insetos, pequenos peixes e outros invertebrados que cata nas plantas aquáticas ou logo abaixo delas, e também grãos.",
+      "longo": "Ela procura comida andando sobre a vegetação flutuante. Em brejos com capivaras, também aproveita os insetos que esses animais espantam ao caminhar pela água rasa.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/jacana"
+        },
+        {
+          "titulo": "Bol. Museu Goeldi (2025)",
+          "url": "https://boletimcn.museu-goeldi.br/bcnaturais/article/download/1030/682"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves, Alimentação: insetos, pequenos peixes e invertebrados nas plantas ou logo abaixo, também grãos; Goeldi 2025: forrageia em volta das capivaras quando elas se movem e perturbam o substrato alagado"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/640661268/large.jpg",
+          "alt": "Uma jaçanã adulta caminha na água rasa entre plantas aquáticas flutuantes. O corpo é castanho-avermelhado, a cabeça e o pescoço são negros, e o bico amarelo termina num escudo vermelho na testa.\n\nFoto: Donald Davesne (CC BY), via iNaturalist: https://www.inaturalist.org/observations/351096968"
+        },
+        "bluesky": {
+          "principal": "🐦 Jaçanã\n🔬 Jacana jacana\n🌳 Amazônia · Pantanal · Mata Atlântica · Cerrado · Caatinga · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Come insetos, pequenos peixes e outros invertebrados que cata nas plantas aquáticas ou logo abaixo delas, e também grãos.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/jacana\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/4580\n📷 Donald Davesne (CC BY)"
+        },
+        "x": "🐦 Jaçanã (Jacana jacana)\n\n💡 Come insetos, pequenos peixes e outros invertebrados que cata nas plantas aquáticas ou logo abaixo delas, e também grãos.",
+        "threads": "🐦 Jaçanã\n🔬 Jacana jacana\n🌳 Amazônia · Pantanal · Mata Atlântica · Cerrado · Caatinga · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Ela procura comida andando sobre a vegetação flutuante. Em brejos com capivaras, também aproveita os insetos que esses animais espantam ao caminhar pela água rasa.",
+        "mastodon": "🐦 Jaçanã\n🔬 Jacana jacana\n🌳 Amazônia · Pantanal · Mata Atlântica · Cerrado · Caatinga · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Ela procura comida andando sobre a vegetação flutuante. Em brejos com capivaras, também aproveita os insetos que esses animais espantam ao caminhar pela água rasa.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Jaçanã\n🔬 Jacana jacana\n🌳 Amazônia · Pantanal · Mata Atlântica · Cerrado · Caatinga · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Ela procura comida andando sobre a vegetação flutuante. Em brejos com capivaras, também aproveita os insetos que esses animais espantam ao caminhar pela água rasa.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/jacana\nBol. Museu Goeldi (2025): https://boletimcn.museu-goeldi.br/bcnaturais/article/download/1030/682\n📷 Donald Davesne (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "jacana-14",
+      "categoria": "papel-ecologico",
+      "curto": "Entre os predadores da jaçanã estão a galinha-d'água, uma cobra, ratos e gaviões como o gavião-do-banhado.",
+      "longo": "No Rio de Janeiro, o estudo de Ferreira listou a galinha-d'água, o mergulhão-pequeno, a cobra Mastigodryas bifossatus, o rato-de-esgoto e o próprio ser humano. O WikiAves registra ainda falcão-peregrino, gavião-cinza e gavião-carijó.",
+      "fontes": [
+        {
+          "titulo": "UFRJ (Ferreira, 1984)",
+          "url": "https://pantheon.ufrj.br/handle/11422/3010"
+        },
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/jacana"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo da dissertação (UFRJ 1984): predadores galinha-d'água, mergulhão-pequeno, Mastigodryas bifossatus, rato-de-esgoto e o homem; WikiAves: fotos de predação por falcão-peregrino, gavião-do-banhado, gavião-cinza e gavião-carijó"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/12664836/large.jpg",
+          "alt": "Uma jaçanã de perfil, de pé sobre folhas flutuantes num brejo. As pernas são longas e acinzentadas, e os dedos compridos se espalham sobre a vegetação.\n\nFoto: avocat (CC BY), via iNaturalist: https://www.inaturalist.org/observations/9335230"
+        },
+        "bluesky": {
+          "principal": "🐦 Jaçanã\n🔬 Jacana jacana\n🌳 Amazônia · Pantanal · Mata Atlântica · Cerrado · Caatinga · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Entre os predadores da jaçanã estão a galinha-d'água, uma cobra, ratos e gaviões como o gavião-do-banhado.",
+          "resposta": "📚 Fonte: UFRJ (Ferreira, 1984)\nhttps://pantheon.ufrj.br/handle/11422/3010\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/4580\n📷 avocat (CC BY)"
+        },
+        "x": "🐦 Jaçanã (Jacana jacana)\n\n💡 Entre os predadores da jaçanã estão a galinha-d'água, uma cobra, ratos e gaviões como o gavião-do-banhado.",
+        "threads": "🐦 Jaçanã\n🔬 Jacana jacana\n🌳 Amazônia · Pantanal · Mata Atlântica · Cerrado · Caatinga · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 No Rio de Janeiro, o estudo de Ferreira listou a galinha-d'água, o mergulhão-pequeno, a cobra Mastigodryas bifossatus, o rato-de-esgoto e o próprio ser humano. O WikiAves registra ainda falcão-peregrino, gavião-cinza e gavião-carijó.",
+        "mastodon": "🐦 Jaçanã\n🔬 Jacana jacana\n🌳 Amazônia · Pantanal · Mata Atlântica · Cerrado · Caatinga · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 No Rio de Janeiro, o estudo de Ferreira listou a galinha-d'água, o mergulhão-pequeno, a cobra Mastigodryas bifossatus, o rato-de-esgoto e o próprio ser humano. O WikiAves registra ainda falcão-peregrino, gavião-cinza e gavião-carijó.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Jaçanã\n🔬 Jacana jacana\n🌳 Amazônia · Pantanal · Mata Atlântica · Cerrado · Caatinga · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 No Rio de Janeiro, o estudo de Ferreira listou a galinha-d'água, o mergulhão-pequeno, a cobra Mastigodryas bifossatus, o rato-de-esgoto e o próprio ser humano. O WikiAves registra ainda falcão-peregrino, gavião-cinza e gavião-carijó.\n\n📚 Fontes:\nUFRJ (Ferreira, 1984): https://pantheon.ufrj.br/handle/11422/3010\nWikiAves: https://www.wikiaves.com.br/wiki/jacana\n📷 avocat (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "jacana-15",
+      "categoria": "conservacao",
+      "curto": "A avaliação nacional do ICMBio classificou a jaçanã como Pouco Preocupante: ela não está entre as aves ameaçadas do país.",
+      "longo": "A espécie também não aparece na lista oficial da fauna ameaçada de 2026. Comum em lagoas, brejos e margens de rios, ela depende dessas áreas úmidas e da vegetação aquática que usa como chão.",
+      "fontes": [
+        {
+          "titulo": "ICMBio – Livro Vermelho (via SiBBr)",
+          "url": "https://specieslist.sibbr.gov.br/speciesListItem/list/drt1572557301581"
+        },
+        {
+          "titulo": "Portaria MMA 1.704/2026",
+          "url": "https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/saiba-mais/documentos-e-downloads/10-portaria-mma-no-1-704-de-16-de-junho-de-2026.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "cópia local da lista SiBBr drt1572557301581: Jacana jacana LC; texto da Portaria 1.704/2026 sem a espécie; hábitat pelo WikiAves"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/612558234/large.jpg",
+          "alt": "Uma jaçanã em voo baixo sobre a água esverdeada, com as asas abertas mostrando as penas de voo amarelo-claras. As pernas e os dedos longos ficam pendurados atrás do corpo.\n\nFoto: Charlotte Kirchner (CC BY), via iNaturalist: https://www.inaturalist.org/observations/337020053"
+        },
+        "bluesky": {
+          "principal": "🐦 Jaçanã\n🔬 Jacana jacana\n🌳 Amazônia · Pantanal · Mata Atlântica · Cerrado · Caatinga · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 A avaliação nacional do ICMBio classificou a jaçanã como Pouco Preocupante: ela não está entre as aves ameaçadas do país.",
+          "resposta": "📚 Fonte: ICMBio – Livro Vermelho (via SiBBr)\nhttps://specieslist.sibbr.gov.br/speciesListItem/list/drt1572557301581\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/4580\n📷 Charlotte Kirchner (CC BY)"
+        },
+        "x": "🐦 Jaçanã (Jacana jacana)\n\n💡 A avaliação nacional do ICMBio classificou a jaçanã como Pouco Preocupante: ela não está entre as aves ameaçadas do país.",
+        "threads": "🐦 Jaçanã\n🔬 Jacana jacana\n🌳 Amazônia · Pantanal · Mata Atlântica · Cerrado · Caatinga · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 A espécie também não aparece na lista oficial da fauna ameaçada de 2026. Comum em lagoas, brejos e margens de rios, ela depende dessas áreas úmidas e da vegetação aquática que usa como chão.",
+        "mastodon": "🐦 Jaçanã\n🔬 Jacana jacana\n🌳 Amazônia · Pantanal · Mata Atlântica · Cerrado · Caatinga · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 A espécie também não aparece na lista oficial da fauna ameaçada de 2026. Comum em lagoas, brejos e margens de rios, ela depende dessas áreas úmidas e da vegetação aquática que usa como chão.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Jaçanã\n🔬 Jacana jacana\n🌳 Amazônia · Pantanal · Mata Atlântica · Cerrado · Caatinga · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 A espécie também não aparece na lista oficial da fauna ameaçada de 2026. Comum em lagoas, brejos e margens de rios, ela depende dessas áreas úmidas e da vegetação aquática que usa como chão.\n\n📚 Fontes:\nICMBio – Livro Vermelho (via SiBBr): https://specieslist.sibbr.gov.br/speciesListItem/list/drt1572557301581\nPortaria MMA 1.704/2026: https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/saiba-mais/documentos-e-downloads/10-portaria-mma-no-1-704-de-16-de-junho-de-2026.pdf\n📷 Charlotte Kirchner (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "jacana-16",
+      "categoria": "como-ajudar",
+      "curto": "Viu uma jaçanã andando sobre a vegetação de um lago? Registre no WikiAves ou no iNaturalist e ajude a mapear as aves do Brasil.",
+      "longo": "Fotos e gravações com data e local entram nos mapas de distribuição usados por pesquisadores. Lagoas urbanas com plantas aquáticas costumam ser um bom lugar para observar a espécie e seus filhotes.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/jacana"
+        },
+        {
+          "titulo": "iNaturalist",
+          "url": "https://www.inaturalist.org/taxa/4580"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "páginas da espécie no WikiAves e no iNaturalist (milhares de registros no Brasil, base local: 4.788 observações)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/597546635/large.jpg",
+          "alt": "Um filhote de jaçanã anda sobre um tapete de plantas aquáticas. Tem a barriga branca, as costas castanho-alaranjadas, uma listra escura no rosto e pernas finas e compridas.\n\nFoto: Luciano Silveira (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/329627164"
+        },
+        "bluesky": {
+          "principal": "🐦 Jaçanã\n🔬 Jacana jacana\n🌳 Amazônia · Pantanal · Mata Atlântica · Cerrado · Caatinga · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Viu uma jaçanã andando sobre a vegetação de um lago? Registre no WikiAves ou no iNaturalist e ajude a mapear as aves do Brasil.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/jacana\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/4580\n📷 Luciano Silveira (CC BY-SA)"
+        },
+        "x": "🐦 Jaçanã (Jacana jacana)\n\n💡 Viu uma jaçanã andando sobre a vegetação de um lago? Registre no WikiAves ou no iNaturalist e ajude a mapear as aves do Brasil.",
+        "threads": "🐦 Jaçanã\n🔬 Jacana jacana\n🌳 Amazônia · Pantanal · Mata Atlântica · Cerrado · Caatinga · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Fotos e gravações com data e local entram nos mapas de distribuição usados por pesquisadores. Lagoas urbanas com plantas aquáticas costumam ser um bom lugar para observar a espécie e seus filhotes.",
+        "mastodon": "🐦 Jaçanã\n🔬 Jacana jacana\n🌳 Amazônia · Pantanal · Mata Atlântica · Cerrado · Caatinga · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Fotos e gravações com data e local entram nos mapas de distribuição usados por pesquisadores. Lagoas urbanas com plantas aquáticas costumam ser um bom lugar para observar a espécie e seus filhotes.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Jaçanã\n🔬 Jacana jacana\n🌳 Amazônia · Pantanal · Mata Atlântica · Cerrado · Caatinga · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Fotos e gravações com data e local entram nos mapas de distribuição usados por pesquisadores. Lagoas urbanas com plantas aquáticas costumam ser um bom lugar para observar a espécie e seus filhotes.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/jacana\niNaturalist: https://www.inaturalist.org/taxa/4580\n📷 Luciano Silveira (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    }
+  ],
+  "atualizado_em": "2026-12-10",
+  "ids": {
+    "jbrj": "226037",
+    "inaturalist": 4580,
+    "wikidata": "Q856201"
+  },
+  "ficha": {
+    "medidas": [
+      {
+        "atributo": "peso",
+        "valor": 106.24,
+        "unidade": "g",
+        "nota": "casado pelo cientifico (BirdLife v5 2020) (nome na fonte: Jacana jacana)",
+        "fontes": [
+          {
+            "titulo": "AVONET",
+            "url": "https://doi.org/10.6084/m9.figshare.16586228.v7",
+            "licenca": "CC BY 4.0 (declarada pelos autores; o registro do figshare não preenche o campo de licença)",
+            "versao": "figshare v7 (05/12/2022)"
+          }
+        ],
+        "origem": "base"
+      }
+    ],
+    "dieta": {
+      "valor": "invertebrados",
+      "fontes": [
+        {
+          "titulo": "EltonTraits 1.0",
+          "url": "https://doi.org/10.6084/m9.figshare.c.3306933.v1",
+          "licenca": "CC0 1.0 (registro do figshare)",
+          "versao": "1.0 (2014; figshare 2016)"
+        }
+      ],
+      "origem": "base"
+    },
+    "habitat": {
+      "valor": "área úmida",
+      "fontes": [
+        {
+          "titulo": "AVONET",
+          "url": "https://doi.org/10.6084/m9.figshare.16586228.v7",
+          "licenca": "CC BY 4.0 (declarada pelos autores; o registro do figshare não preenche o campo de licença)",
+          "versao": "figshare v7 (05/12/2022)"
+        }
+      ],
+      "nota": "casado pelo cientifico (BirdLife v5 2020) (nome na fonte: Jacana jacana)",
+      "origem": "base"
+    },
+    "verificacao": {
+      "status": "pendente",
+      "nota": "Preenchida por script (lotes/enriquecer.mjs) a partir de fontes/base/atributos.jsonl; valores das bases citadas, ainda não conferidos.",
+      "origem": "base"
+    }
+  }
+}

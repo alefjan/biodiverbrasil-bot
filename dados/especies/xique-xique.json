@@ -1,0 +1,538 @@
+{
+  "id": "xique-xique",
+  "nome": "xique-xique",
+  "artigo": "o",
+  "cientifico": "Xiquexique gounellei",
+  "grupo": "planta",
+  "emoji": "🌵",
+  "tipo": "conhecida",
+  "outros_nomes": [
+    "xiquexique"
+  ],
+  "biomas": [
+    "Caatinga",
+    "Cerrado"
+  ],
+  "endemica_brasil": true,
+  "status_brasil": {
+    "sigla": "NE",
+    "fonte": {
+      "titulo": "Portaria GM/MMA 1.783/2026",
+      "url": "https://dados.mma.gov.br/dataset/41a79b71-445f-4a6a-8c70-d46af991292a/resource/c724ad59-cf6d-4cf8-a513-997e927260e2/download/portaria_gm_mma_1783_2026_dou.pdf"
+    },
+    "nota": "Não consta da lista nacional da flora ameaçada vigente (Portaria GM/MMA 1.783/2026): busca por 'Xiquexique' e 'gounellei' no texto extraído do PDF (cópia de outro agente em lotes/fotos-tmp/_ag_onda02_erva4/p1783.txt) não achou nada; os Pilosocereus listados são outras espécies. Não achei avaliação LC do CNCFlora nas cópias locais do SiBBr nem no portal (a página do perfil deu 404), por isso NE. Está no Anexo II da CITES (lista do SiBBr drt1627913569884, item 'Pilosocereus gounellei' = 'Xiquexique gounellei (F.A.C.Weber ex K.Schum.) Lavor & Calvente'). Nome aceito, endemismo e domínios pelo recorte local da Flora e Funga do Brasil (JBRJ id 617411, fontes/base/jbrj.jsonl): nativa, endêmica do Brasil, domínios Caatinga e Cerrado, em AL, BA, CE, MG, PB, PE, PI, RN e SE, vegetação 'Caatinga (stricto sensu)' e 'Vegetação Sobre Afloramentos Rochosos'; a ficha on-line da Flora e Funga não foi aberta (bloqueio anti-robô). Sinônimo antigo: Pilosocereus gounellei (o gênero Xiquexique foi publicado em 2020, segundo o IPNI). A grafia 'xiquexique' aparece no artigo da Embrapa Semiárido."
+  },
+  "fotos": [
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/250439208/large.jpeg",
+      "autor": "Ericson Cernawsky Igual",
+      "licenca": "cc-by-sa",
+      "link": "https://www.inaturalist.org/observations/145761779",
+      "largura": 1500,
+      "altura": 1504,
+      "descricao": "Um xique-xique grande e muito ramificado, com dezenas de ramos espinhosos que saem da base, se curvam para os lados até perto do chão e depois sobem. Está num terreno de terra avermelhada, em meio a árvores e arbustos verdes da Caatinga."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/737255986/large.jpg",
+      "autor": "Marcello Mastroianni Albuquerque Araújo",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/401669127",
+      "largura": 1536,
+      "altura": 2048,
+      "descricao": "Um xique-xique crescendo entre grandes pedras cobertas de liquens, com o tronco curto e vários ramos espinhosos abertos em leque, alguns curvados para os lados. Atrás há vegetação seca e um céu claro de fim de tarde."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/463834946/large.jpeg",
+      "autor": "Renato Moraes",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/258512897",
+      "largura": 1536,
+      "altura": 2048,
+      "descricao": "Close de um ramo verde-azulado de xique-xique, coberto de tufos de espinhos finos e alaranjados, com pelos brancos de um lado. Ao fundo, desfocados, aparecem paredões de rocha cinzenta e uma árvore contra o céu."
+    }
+  ],
+  "fatos": [
+    {
+      "id": "xique-xique-01",
+      "categoria": "papel-ecologico",
+      "curto": "Entre cactos aparentados, polinizados sobretudo por morcegos, o xique-xique foge à regra: só mariposas-esfinge o polinizaram.",
+      "longo": "Um estudo com quatro cactos da Caatinga mostrou que as flores deles abrem à noite, têm cheiro forte e desagradável e muito néctar pouco doce, traços típicos de flores de morcego. Mesmo assim, as do xique-xique só foram visitadas e polinizadas por mariposas-esfinge.",
+      "fontes": [
+        {
+          "titulo": "Folia Geobotanica (Rocha et al., 2019)",
+          "url": "https://link.springer.com/article/10.1007/s12224-019-09357-0",
+          "trecho": "Although chiropterophily is predominant in Pilosocereus , P. gounellei was visited and pollinated at night exclusively by sphingids.",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo na página da Springer: quatro espécies (P. catingicola, P. chrysostele, P. gounellei e P. pachycladus); síndrome de quiropterofilia 'based on their nocturnal anthesis, strong and unpleasant flower scent ... and large volume of nectar with low sugar concentration'. Sphingids = mariposas-esfinge. A espécie aparece com o nome antigo, Pilosocereus gounellei."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/250439208/large.jpeg",
+          "alt": "Um xique-xique grande e muito ramificado, com dezenas de ramos espinhosos que saem da base, se curvam para os lados até perto do chão e depois sobem. Está num terreno de terra avermelhada, em meio a árvores e arbustos verdes da Caatinga.\n\nFoto: Ericson Cernawsky Igual (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/145761779"
+        },
+        "bluesky": {
+          "principal": "🌵 Xique-xique\n🔬 Xiquexique gounellei\n🌳 Caatinga · Cerrado\n\n💡 Entre cactos aparentados, polinizados sobretudo por morcegos, o xique-xique foge à regra: só mariposas-esfinge o polinizaram.",
+          "resposta": "📚 Fonte: Folia Geobotanica (Rocha et al., 2019)\nhttps://link.springer.com/article/10.1007/s12224-019-09357-0\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/1342065\n📷 Ericson Cernawsky Igual (CC BY-SA)"
+        },
+        "x": "🌵 Xique-xique (Xiquexique gounellei)\n\n💡 Entre cactos aparentados, polinizados sobretudo por morcegos, o xique-xique foge à regra: só mariposas-esfinge o polinizaram.",
+        "threads": "🌵 Xique-xique\n🔬 Xiquexique gounellei\n🌳 Caatinga · Cerrado\n\n💡 Um estudo com quatro cactos da Caatinga mostrou que as flores deles abrem à noite, têm cheiro forte e desagradável e muito néctar pouco doce, traços típicos de flores de morcego. Mesmo assim, as do xique-xique só foram visitadas e polinizadas por mariposas-esfinge.",
+        "mastodon": "🌵 Xique-xique\n🔬 Xiquexique gounellei\n🌳 Caatinga · Cerrado\n\n💡 Um estudo com quatro cactos da Caatinga mostrou que as flores deles abrem à noite, têm cheiro forte e desagradável e muito néctar pouco doce, traços típicos de flores de morcego. Mesmo assim, as do xique-xique só foram visitadas e polinizadas por mariposas-esfinge.\n\n#BiodiversidadeBrasileira #Plantas #Caatinga",
+        "instagram": "🌵 Xique-xique\n🔬 Xiquexique gounellei\n🌳 Caatinga · Cerrado\n\n💡 Um estudo com quatro cactos da Caatinga mostrou que as flores deles abrem à noite, têm cheiro forte e desagradável e muito néctar pouco doce, traços típicos de flores de morcego. Mesmo assim, as do xique-xique só foram visitadas e polinizadas por mariposas-esfinge.\n\n📚 Fontes:\nFolia Geobotanica (Rocha et al., 2019): https://link.springer.com/article/10.1007/s12224-019-09357-0\n📷 Ericson Cernawsky Igual (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Caatinga"
+      }
+    },
+    {
+      "id": "xique-xique-02",
+      "categoria": "cultura",
+      "curto": "Na seca, é a última saída de muitos criadores do sertão para alimentar os animais, quando já não há mandacaru nem macambira.",
+      "longo": "Por causa dos espinhos, a planta é cortada e queimada antes de ir para os bichos. Segundo um trabalho citado pela Embrapa Semiárido, de 1979 a 1993 o xique-xique garantiu a sobrevivência de todo o rebanho em Jardim do Seridó (RN), durante a seca.",
+      "fontes": [
+        {
+          "titulo": "Revista Caatinga (Embrapa Semiárido, 2007)",
+          "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/157829/1/NiltondeBrito.pdf",
+          "trecho": "O xiquexique é a última alternativa dos agropecuaristas para salvar seus animais, devido a dificuldade de sua utilização em função da grande quantidade de espinhos.",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "PDF de Cavalcanti & Resende (2007), Introdução: 'Quando os agropecuaristas não encontram mais mandacaru, macambira e coroa-de-frade, eles recorrem ao xiquexique'; parte aérea 'cortada ... e queimada para eliminação dos espinhos'; Fernandes-Sobrinho (1994): 'no período de 1979 a 1993, na região de Jardim do Seridó, RN, o xiquexique foi responsável pela sobrevivência de todo o rebanho'"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/737255986/large.jpg",
+          "alt": "Um xique-xique crescendo entre grandes pedras cobertas de liquens, com o tronco curto e vários ramos espinhosos abertos em leque, alguns curvados para os lados. Atrás há vegetação seca e um céu claro de fim de tarde.\n\nFoto: Marcello Mastroianni Albuquerque Araújo (CC BY), via iNaturalist: https://www.inaturalist.org/observations/401669127"
+        },
+        "bluesky": {
+          "principal": "🌵 Xique-xique\n🔬 Xiquexique gounellei\n🌳 Caatinga · Cerrado\n\n💡 Na seca, é a última saída de muitos criadores do sertão para alimentar os animais, quando já não há mandacaru nem macambira.",
+          "resposta": "📚 Fonte: Revista Caatinga (Embrapa Semiárido, 2007)\nhttps://www.alice.cnptia.embrapa.br/alice/bitstream/doc/157829/1/NiltondeBrito.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/1342065\n📷 Marcello Mastroianni Albuquerque Araújo (CC BY)"
+        },
+        "x": "🌵 Xique-xique (Xiquexique gounellei)\n\n💡 Na seca, é a última saída de muitos criadores do sertão para alimentar os animais, quando já não há mandacaru nem macambira.",
+        "threads": "🌵 Xique-xique\n🔬 Xiquexique gounellei\n🌳 Caatinga · Cerrado\n\n💡 Por causa dos espinhos, a planta é cortada e queimada antes de ir para os bichos. Segundo um trabalho citado pela Embrapa Semiárido, de 1979 a 1993 o xique-xique garantiu a sobrevivência de todo o rebanho em Jardim do Seridó (RN), durante a seca.",
+        "mastodon": "🌵 Xique-xique\n🔬 Xiquexique gounellei\n🌳 Caatinga · Cerrado\n\n💡 Por causa dos espinhos, a planta é cortada e queimada antes de ir para os bichos. Segundo um trabalho citado pela Embrapa Semiárido, de 1979 a 1993 o xique-xique garantiu a sobrevivência de todo o rebanho em Jardim do Seridó (RN), durante a seca.\n\n#BiodiversidadeBrasileira #Plantas #Caatinga",
+        "instagram": "🌵 Xique-xique\n🔬 Xiquexique gounellei\n🌳 Caatinga · Cerrado\n\n💡 Por causa dos espinhos, a planta é cortada e queimada antes de ir para os bichos. Segundo um trabalho citado pela Embrapa Semiárido, de 1979 a 1993 o xique-xique garantiu a sobrevivência de todo o rebanho em Jardim do Seridó (RN), durante a seca.\n\n📚 Fontes:\nRevista Caatinga (Embrapa Semiárido, 2007): https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/157829/1/NiltondeBrito.pdf\n📷 Marcello Mastroianni Albuquerque Araújo (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Caatinga"
+      }
+    },
+    {
+      "id": "xique-xique-03",
+      "categoria": "curiosidade",
+      "curto": "O gênero do xique-xique, Xiquexique, foi batizado em 2020 em homenagem ao próprio nome popular da planta.",
+      "longo": "Antes, a espécie se chamava Pilosocereus gounellei. O novo gênero, descrito por Lavor, Calvente e Versieux, substituiu um antigo subgênero de Pilosocereus.",
+      "fontes": [
+        {
+          "titulo": "IPNI",
+          "url": "https://www.ipni.org/n/77212787-1",
+          "trecho": "Named in reference to the vernacular name of Pilosocereus gounellei, the xique-xique. Published as a replacement name for Pilosocereus subg. Gounellea",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "página do IPNI: 'Xiquexique Lavor, Calvente & Versieux, PlantNow 1(2): 63 (2020)', data de publicação 6 Sep 2020"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/463834946/large.jpeg",
+          "alt": "Close de um ramo verde-azulado de xique-xique, coberto de tufos de espinhos finos e alaranjados, com pelos brancos de um lado. Ao fundo, desfocados, aparecem paredões de rocha cinzenta e uma árvore contra o céu.\n\nFoto: Renato Moraes (CC BY), via iNaturalist: https://www.inaturalist.org/observations/258512897"
+        },
+        "bluesky": {
+          "principal": "🌵 Xique-xique\n🔬 Xiquexique gounellei\n🌳 Caatinga · Cerrado\n\n💡 O gênero do xique-xique, Xiquexique, foi batizado em 2020 em homenagem ao próprio nome popular da planta.",
+          "resposta": "📚 Fonte: IPNI\nhttps://www.ipni.org/n/77212787-1\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/1342065\n📷 Renato Moraes (CC BY)"
+        },
+        "x": "🌵 Xique-xique (Xiquexique gounellei)\n\n💡 O gênero do xique-xique, Xiquexique, foi batizado em 2020 em homenagem ao próprio nome popular da planta.",
+        "threads": "🌵 Xique-xique\n🔬 Xiquexique gounellei\n🌳 Caatinga · Cerrado\n\n💡 Antes, a espécie se chamava Pilosocereus gounellei. O novo gênero, descrito por Lavor, Calvente e Versieux, substituiu um antigo subgênero de Pilosocereus.",
+        "mastodon": "🌵 Xique-xique\n🔬 Xiquexique gounellei\n🌳 Caatinga · Cerrado\n\n💡 Antes, a espécie se chamava Pilosocereus gounellei. O novo gênero, descrito por Lavor, Calvente e Versieux, substituiu um antigo subgênero de Pilosocereus.\n\n#BiodiversidadeBrasileira #Plantas #Caatinga",
+        "instagram": "🌵 Xique-xique\n🔬 Xiquexique gounellei\n🌳 Caatinga · Cerrado\n\n💡 Antes, a espécie se chamava Pilosocereus gounellei. O novo gênero, descrito por Lavor, Calvente e Versieux, substituiu um antigo subgênero de Pilosocereus.\n\n📚 Fontes:\nIPNI: https://www.ipni.org/n/77212787-1\n📷 Renato Moraes (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Caatinga"
+      }
+    },
+    {
+      "id": "xique-xique-04",
+      "categoria": "conservacao",
+      "curto": "Queimar o xique-xique em pé para os animais comerem mata a planta inteira, e a cada seca isso põe a espécie em risco.",
+      "longo": "Em muitas comunidades, os criadores queimam as plantas ainda de pé e soltam os animais para comer no campo. Bichos que comem o xique-xique com espinhos podem sofrer perfurações nos olhos, na boca e no estômago.",
+      "fontes": [
+        {
+          "titulo": "Revista Caatinga (Embrapa Semiárido, 2007)",
+          "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/157829/1/NiltondeBrito.pdf",
+          "trecho": "a plantas queimadas por inteiro, morrem e a cada época seca, o xiquexique corre o risco de extinção.",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "PDF, Introdução: 'Em muitas comunidades os agropecuaristas fazem a queima das plantas em pé e os animais consomem diretamente no campo. Esta prática têm causado sérios danos ao bioma caatinga'; 'muitos animais consomem o xiquexique diretamente no campo, ainda com os espinhos, o que pode causar sérios danos, como perfuração dos olhos, na boca, no estômago'"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/250439208/large.jpeg",
+          "alt": "Um xique-xique grande e muito ramificado, com dezenas de ramos espinhosos que saem da base, se curvam para os lados até perto do chão e depois sobem. Está num terreno de terra avermelhada, em meio a árvores e arbustos verdes da Caatinga.\n\nFoto: Ericson Cernawsky Igual (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/145761779"
+        },
+        "bluesky": {
+          "principal": "🌵 Xique-xique\n🔬 Xiquexique gounellei\n🌳 Caatinga · Cerrado\n\n💡 Queimar o xique-xique em pé para os animais comerem mata a planta inteira, e a cada seca isso põe a espécie em risco.",
+          "resposta": "📚 Fonte: Revista Caatinga (Embrapa Semiárido, 2007)\nhttps://www.alice.cnptia.embrapa.br/alice/bitstream/doc/157829/1/NiltondeBrito.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/1342065\n📷 Ericson Cernawsky Igual (CC BY-SA)"
+        },
+        "x": "🌵 Xique-xique (Xiquexique gounellei)\n\n💡 Queimar o xique-xique em pé para os animais comerem mata a planta inteira, e a cada seca isso põe a espécie em risco.",
+        "threads": "🌵 Xique-xique\n🔬 Xiquexique gounellei\n🌳 Caatinga · Cerrado\n\n💡 Em muitas comunidades, os criadores queimam as plantas ainda de pé e soltam os animais para comer no campo. Bichos que comem o xique-xique com espinhos podem sofrer perfurações nos olhos, na boca e no estômago.",
+        "mastodon": "🌵 Xique-xique\n🔬 Xiquexique gounellei\n🌳 Caatinga · Cerrado\n\n💡 Em muitas comunidades, os criadores queimam as plantas ainda de pé e soltam os animais para comer no campo. Bichos que comem o xique-xique com espinhos podem sofrer perfurações nos olhos, na boca e no estômago.\n\n#BiodiversidadeBrasileira #Plantas #Caatinga",
+        "instagram": "🌵 Xique-xique\n🔬 Xiquexique gounellei\n🌳 Caatinga · Cerrado\n\n💡 Em muitas comunidades, os criadores queimam as plantas ainda de pé e soltam os animais para comer no campo. Bichos que comem o xique-xique com espinhos podem sofrer perfurações nos olhos, na boca e no estômago.\n\n📚 Fontes:\nRevista Caatinga (Embrapa Semiárido, 2007): https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/157829/1/NiltondeBrito.pdf\n📷 Ericson Cernawsky Igual (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Caatinga"
+      }
+    },
+    {
+      "id": "xique-xique-05",
+      "categoria": "reproducao",
+      "curto": "Entre quatro cactos da Caatinga estudados, só o xique-xique formou frutos com o próprio pólen, sem precisar de outra planta.",
+      "longo": "Nos outros três, nem a autopolinização espontânea nem a feita à mão gerou frutos: eles dependem de animais que levem pólen de outra planta.",
+      "fontes": [
+        {
+          "titulo": "Folia Geobotanica (Rocha et al., 2019)",
+          "url": "https://link.springer.com/article/10.1007/s12224-019-09357-0",
+          "trecho": "With the exception of P. gounellei , there was no fruit set from spontaneous or manual self-pollination",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo na página da Springer: 'indicating that allogamy is the predominant reproductive system in all the species studied. These species thus rely on animals that function as efficient pollen vectors'"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/737255986/large.jpg",
+          "alt": "Um xique-xique crescendo entre grandes pedras cobertas de liquens, com o tronco curto e vários ramos espinhosos abertos em leque, alguns curvados para os lados. Atrás há vegetação seca e um céu claro de fim de tarde.\n\nFoto: Marcello Mastroianni Albuquerque Araújo (CC BY), via iNaturalist: https://www.inaturalist.org/observations/401669127"
+        },
+        "bluesky": {
+          "principal": "🌵 Xique-xique\n🔬 Xiquexique gounellei\n🌳 Caatinga · Cerrado\n\n💡 Entre quatro cactos da Caatinga estudados, só o xique-xique formou frutos com o próprio pólen, sem precisar de outra planta.",
+          "resposta": "📚 Fonte: Folia Geobotanica (Rocha et al., 2019)\nhttps://link.springer.com/article/10.1007/s12224-019-09357-0\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/1342065\n📷 Marcello Mastroianni Albuquerque Araújo (CC BY)"
+        },
+        "x": "🌵 Xique-xique (Xiquexique gounellei)\n\n💡 Entre quatro cactos da Caatinga estudados, só o xique-xique formou frutos com o próprio pólen, sem precisar de outra planta.",
+        "threads": "🌵 Xique-xique\n🔬 Xiquexique gounellei\n🌳 Caatinga · Cerrado\n\n💡 Nos outros três, nem a autopolinização espontânea nem a feita à mão gerou frutos: eles dependem de animais que levem pólen de outra planta.",
+        "mastodon": "🌵 Xique-xique\n🔬 Xiquexique gounellei\n🌳 Caatinga · Cerrado\n\n💡 Nos outros três, nem a autopolinização espontânea nem a feita à mão gerou frutos: eles dependem de animais que levem pólen de outra planta.\n\n#BiodiversidadeBrasileira #Plantas #Caatinga",
+        "instagram": "🌵 Xique-xique\n🔬 Xiquexique gounellei\n🌳 Caatinga · Cerrado\n\n💡 Nos outros três, nem a autopolinização espontânea nem a feita à mão gerou frutos: eles dependem de animais que levem pólen de outra planta.\n\n📚 Fontes:\nFolia Geobotanica (Rocha et al., 2019): https://link.springer.com/article/10.1007/s12224-019-09357-0\n📷 Marcello Mastroianni Albuquerque Araújo (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Caatinga"
+      }
+    },
+    {
+      "id": "xique-xique-06",
+      "categoria": "aparencia",
+      "curto": "Pode chegar a 3,75 m de altura, com galhos laterais que fazem uma curva ampla em direção ao chão e espinhos fortes.",
+      "longo": "A copa pode ter mais de 3 m de diâmetro. As flores são brancas, em forma de tubo, com 15 a 17 cm de comprimento.",
+      "fontes": [
+        {
+          "titulo": "Revista Caatinga (Embrapa Semiárido, 2007)",
+          "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/157829/1/NiltondeBrito.pdf",
+          "trecho": "Seus ramos são compostos por fortes espinhos de coloração verde-opaca, atingindo altura de até 3,75 m e o diâmetro da copa variando de 1,45 a 3,27 m.",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "PDF, Introdução: 'tronco ereto com galhos laterais afastados e descrevendo suavemente uma curva ampla em direção ao solo'; 'Suas flores são tubulosas com 15 a 17 cm de comprimento de cor branca'"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/463834946/large.jpeg",
+          "alt": "Close de um ramo verde-azulado de xique-xique, coberto de tufos de espinhos finos e alaranjados, com pelos brancos de um lado. Ao fundo, desfocados, aparecem paredões de rocha cinzenta e uma árvore contra o céu.\n\nFoto: Renato Moraes (CC BY), via iNaturalist: https://www.inaturalist.org/observations/258512897"
+        },
+        "bluesky": {
+          "principal": "🌵 Xique-xique\n🔬 Xiquexique gounellei\n🌳 Caatinga · Cerrado\n\n💡 Pode chegar a 3,75 m de altura, com galhos laterais que fazem uma curva ampla em direção ao chão e espinhos fortes.",
+          "resposta": "📚 Fonte: Revista Caatinga (Embrapa Semiárido, 2007)\nhttps://www.alice.cnptia.embrapa.br/alice/bitstream/doc/157829/1/NiltondeBrito.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/1342065\n📷 Renato Moraes (CC BY)"
+        },
+        "x": "🌵 Xique-xique (Xiquexique gounellei)\n\n💡 Pode chegar a 3,75 m de altura, com galhos laterais que fazem uma curva ampla em direção ao chão e espinhos fortes.",
+        "threads": "🌵 Xique-xique\n🔬 Xiquexique gounellei\n🌳 Caatinga · Cerrado\n\n💡 A copa pode ter mais de 3 m de diâmetro. As flores são brancas, em forma de tubo, com 15 a 17 cm de comprimento.",
+        "mastodon": "🌵 Xique-xique\n🔬 Xiquexique gounellei\n🌳 Caatinga · Cerrado\n\n💡 A copa pode ter mais de 3 m de diâmetro. As flores são brancas, em forma de tubo, com 15 a 17 cm de comprimento.\n\n#BiodiversidadeBrasileira #Plantas #Caatinga",
+        "instagram": "🌵 Xique-xique\n🔬 Xiquexique gounellei\n🌳 Caatinga · Cerrado\n\n💡 A copa pode ter mais de 3 m de diâmetro. As flores são brancas, em forma de tubo, com 15 a 17 cm de comprimento.\n\n📚 Fontes:\nRevista Caatinga (Embrapa Semiárido, 2007): https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/157829/1/NiltondeBrito.pdf\n📷 Renato Moraes (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Caatinga"
+      }
+    },
+    {
+      "id": "xique-xique-07",
+      "categoria": "papel-ecologico",
+      "curto": "Lagartos comem os frutos do xique-xique, e as sementes que passam pelo intestino deles germinam melhor.",
+      "longo": "A polpa que envolve as sementes inibe a germinação, por isso os animais que comem os frutos ajudam a planta. Um artigo de 2021 reúne esses resultados, de estudos de 2012 e 2016 com o lagarto Tropidurus semitaeniatus na Caatinga.",
+      "fontes": [
+        {
+          "titulo": "Phyllomedusa (Sousa Neto et al., 2021)",
+          "url": "https://revistas.usp.br/phyllo/article/download/187596/173277/498527",
+          "trecho": "seeds of P. gounellei subsp. gounellei ingested and defecated by Tropidurus semitaeniatus have better germination rates than do undigested seeds (Gomes et al. 2016).",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "PDF da nota científica (sobre outro cacto, P. pachycladus), na Discussão: 'Meiado (2012) found that the presence of the funicular pulp inhibits seed germination for Pilosocereus gounellei subsp. gounellei'; consumo de frutos de P. gounellei por T. semitaeniatus e T. hispidus no Cariri Paraibano (Gomes et al. 2016, 2017). Não abri os estudos originais."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/250439208/large.jpeg",
+          "alt": "Um xique-xique grande e muito ramificado, com dezenas de ramos espinhosos que saem da base, se curvam para os lados até perto do chão e depois sobem. Está num terreno de terra avermelhada, em meio a árvores e arbustos verdes da Caatinga.\n\nFoto: Ericson Cernawsky Igual (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/145761779"
+        },
+        "bluesky": {
+          "principal": "🌵 Xique-xique\n🔬 Xiquexique gounellei\n🌳 Caatinga · Cerrado\n\n💡 Lagartos comem os frutos do xique-xique, e as sementes que passam pelo intestino deles germinam melhor.",
+          "resposta": "📚 Fonte: Phyllomedusa (Sousa Neto et al., 2021)\nhttps://revistas.usp.br/phyllo/article/download/187596/173277/498527\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/1342065\n📷 Ericson Cernawsky Igual (CC BY-SA)"
+        },
+        "x": "🌵 Xique-xique (Xiquexique gounellei)\n\n💡 Lagartos comem os frutos do xique-xique, e as sementes que passam pelo intestino deles germinam melhor.",
+        "threads": "🌵 Xique-xique\n🔬 Xiquexique gounellei\n🌳 Caatinga · Cerrado\n\n💡 A polpa que envolve as sementes inibe a germinação, por isso os animais que comem os frutos ajudam a planta. Um artigo de 2021 reúne esses resultados, de estudos de 2012 e 2016 com o lagarto Tropidurus semitaeniatus na Caatinga.",
+        "mastodon": "🌵 Xique-xique\n🔬 Xiquexique gounellei\n🌳 Caatinga · Cerrado\n\n💡 A polpa que envolve as sementes inibe a germinação, por isso os animais que comem os frutos ajudam a planta. Um artigo de 2021 reúne esses resultados, de estudos de 2012 e 2016 com o lagarto Tropidurus semitaeniatus na Caatinga.\n\n#BiodiversidadeBrasileira #Plantas #Caatinga",
+        "instagram": "🌵 Xique-xique\n🔬 Xiquexique gounellei\n🌳 Caatinga · Cerrado\n\n💡 A polpa que envolve as sementes inibe a germinação, por isso os animais que comem os frutos ajudam a planta. Um artigo de 2021 reúne esses resultados, de estudos de 2012 e 2016 com o lagarto Tropidurus semitaeniatus na Caatinga.\n\n📚 Fontes:\nPhyllomedusa (Sousa Neto et al., 2021): https://revistas.usp.br/phyllo/article/download/187596/173277/498527\n📷 Ericson Cernawsky Igual (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Caatinga"
+      }
+    },
+    {
+      "id": "xique-xique-08",
+      "categoria": "cultura",
+      "curto": "A cidade baiana de Xique-Xique deve o nome à grande quantidade de cactos xique-xique que os primeiros povoadores acharam ali.",
+      "longo": "A origem do nome está no histórico do município publicado pelo IBGE. Quem nasce lá é chamado de xiquexiquense.",
+      "fontes": [
+        {
+          "titulo": "IBGE – Histórico de Xique-Xique",
+          "url": "https://biblioteca.ibge.gov.br/visualizacao/dtb/bahia/xiquexique.pdf",
+          "trecho": "A origem do topônimo foi a grande quantidade dos cactos “xique-xique”, encontrados",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "PDF do IBGE: 'pelos primeiros povoadores'; 'Gentílico: xiquexiquense'. O IBGE não dá o nome científico do cacto; xique-xique é o nome popular desta espécie segundo o IPNI e a Embrapa."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/737255986/large.jpg",
+          "alt": "Um xique-xique crescendo entre grandes pedras cobertas de liquens, com o tronco curto e vários ramos espinhosos abertos em leque, alguns curvados para os lados. Atrás há vegetação seca e um céu claro de fim de tarde.\n\nFoto: Marcello Mastroianni Albuquerque Araújo (CC BY), via iNaturalist: https://www.inaturalist.org/observations/401669127"
+        },
+        "bluesky": {
+          "principal": "🌵 Xique-xique\n🔬 Xiquexique gounellei\n🌳 Caatinga · Cerrado\n\n💡 A cidade baiana de Xique-Xique deve o nome à grande quantidade de cactos xique-xique que os primeiros povoadores acharam ali.",
+          "resposta": "📚 Fonte: IBGE – Histórico de Xique-Xique\nhttps://biblioteca.ibge.gov.br/visualizacao/dtb/bahia/xiquexique.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/1342065\n📷 Marcello Mastroianni Albuquerque Araújo (CC BY)"
+        },
+        "x": "🌵 Xique-xique (Xiquexique gounellei)\n\n💡 A cidade baiana de Xique-Xique deve o nome à grande quantidade de cactos xique-xique que os primeiros povoadores acharam ali.",
+        "threads": "🌵 Xique-xique\n🔬 Xiquexique gounellei\n🌳 Caatinga · Cerrado\n\n💡 A origem do nome está no histórico do município publicado pelo IBGE. Quem nasce lá é chamado de xiquexiquense.",
+        "mastodon": "🌵 Xique-xique\n🔬 Xiquexique gounellei\n🌳 Caatinga · Cerrado\n\n💡 A origem do nome está no histórico do município publicado pelo IBGE. Quem nasce lá é chamado de xiquexiquense.\n\n#BiodiversidadeBrasileira #Plantas #Caatinga",
+        "instagram": "🌵 Xique-xique\n🔬 Xiquexique gounellei\n🌳 Caatinga · Cerrado\n\n💡 A origem do nome está no histórico do município publicado pelo IBGE. Quem nasce lá é chamado de xiquexiquense.\n\n📚 Fontes:\nIBGE – Histórico de Xique-Xique: https://biblioteca.ibge.gov.br/visualizacao/dtb/bahia/xiquexique.pdf\n📷 Marcello Mastroianni Albuquerque Araújo (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Caatinga"
+      }
+    },
+    {
+      "id": "xique-xique-09",
+      "categoria": "habitat",
+      "curto": "Cresce nas partes mais secas do semiárido, em solos rasos e em cima de rochas, e pode cobrir grandes áreas da Caatinga.",
+      "longo": "Ocorre nas caatingas do Piauí, Ceará, Rio Grande do Norte, Paraíba, Pernambuco, Alagoas, Sergipe e Bahia.",
+      "fontes": [
+        {
+          "titulo": "Revista Caatinga (Embrapa Semiárido, 2007)",
+          "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/157829/1/NiltondeBrito.pdf",
+          "trecho": "esta cactácea desenvolve-se nas áreas mais secas da região semi-árida do Nordeste, em solos rasos, encima de rochas e se multiplica regularmente, cobrindo extensas áreas da caatinga.",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "PDF, Introdução: citações de Gomes (1977) e de Lima (1996) para os estados. A Flora e Funga do Brasil (recorte local) acrescenta Minas Gerais e o Cerrado."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/463834946/large.jpeg",
+          "alt": "Close de um ramo verde-azulado de xique-xique, coberto de tufos de espinhos finos e alaranjados, com pelos brancos de um lado. Ao fundo, desfocados, aparecem paredões de rocha cinzenta e uma árvore contra o céu.\n\nFoto: Renato Moraes (CC BY), via iNaturalist: https://www.inaturalist.org/observations/258512897"
+        },
+        "bluesky": {
+          "principal": "🌵 Xique-xique\n🔬 Xiquexique gounellei\n🌳 Caatinga · Cerrado\n\n💡 Cresce nas partes mais secas do semiárido, em solos rasos e em cima de rochas, e pode cobrir grandes áreas da Caatinga.",
+          "resposta": "📚 Fonte: Revista Caatinga (Embrapa Semiárido, 2007)\nhttps://www.alice.cnptia.embrapa.br/alice/bitstream/doc/157829/1/NiltondeBrito.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/1342065\n📷 Renato Moraes (CC BY)"
+        },
+        "x": "🌵 Xique-xique (Xiquexique gounellei)\n\n💡 Cresce nas partes mais secas do semiárido, em solos rasos e em cima de rochas, e pode cobrir grandes áreas da Caatinga.",
+        "threads": "🌵 Xique-xique\n🔬 Xiquexique gounellei\n🌳 Caatinga · Cerrado\n\n💡 Ocorre nas caatingas do Piauí, Ceará, Rio Grande do Norte, Paraíba, Pernambuco, Alagoas, Sergipe e Bahia.",
+        "mastodon": "🌵 Xique-xique\n🔬 Xiquexique gounellei\n🌳 Caatinga · Cerrado\n\n💡 Ocorre nas caatingas do Piauí, Ceará, Rio Grande do Norte, Paraíba, Pernambuco, Alagoas, Sergipe e Bahia.\n\n#BiodiversidadeBrasileira #Plantas #Caatinga",
+        "instagram": "🌵 Xique-xique\n🔬 Xiquexique gounellei\n🌳 Caatinga · Cerrado\n\n💡 Ocorre nas caatingas do Piauí, Ceará, Rio Grande do Norte, Paraíba, Pernambuco, Alagoas, Sergipe e Bahia.\n\n📚 Fontes:\nRevista Caatinga (Embrapa Semiárido, 2007): https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/157829/1/NiltondeBrito.pdf\n📷 Renato Moraes (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Caatinga"
+      }
+    },
+    {
+      "id": "xique-xique-10",
+      "categoria": "papel-ecologico",
+      "curto": "No Catimbau (PE), ao menos seis espécies de aves comeram a polpa dos frutos do xique-xique; a visita mais frequente foi do golinho.",
+      "longo": "O estudo, de 2017, observou aves comendo frutos de quatro cactos no Parque Nacional do Catimbau. Para o xique-xique, aponta aves frugívoras e onívoras como as principais dispersoras em potencial, entre elas o sabiá-do-campo e o galo-de-campina.",
+      "fontes": [
+        {
+          "titulo": "Iheringia (Santos et al., 2019)",
+          "url": "https://scielo.br/pdf/isz/v109/1678-4766-isz-109-e2019034.pdf",
+          "trecho": "Os visitantes mais frequentes de P. pachycladus e P. gounellei subsp. gounellei foram C. pileatus (13 visitas) e Sporophila albogularis (Spix, 1825) (7 visitas), respectivamente",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "PDF do artigo (Iheringia Sér. Zool. 109, 2019; campo de fev. a ago. 2017): 'seis visitaram P. gounellei' nos Resultados e 'Das sete espécies de aves observadas se alimentando dos frutos de P. gounellei' na Discussão, por isso 'ao menos seis'; potenciais dispersores comuns aos três cactos: Tachyphonus rufus, Tangara sayaca, Paroaria dominicana (galo-de-campina) e Mimus saturninus (sabiá-do-campo). Sporophila albogularis = golinho."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/250439208/large.jpeg",
+          "alt": "Um xique-xique grande e muito ramificado, com dezenas de ramos espinhosos que saem da base, se curvam para os lados até perto do chão e depois sobem. Está num terreno de terra avermelhada, em meio a árvores e arbustos verdes da Caatinga.\n\nFoto: Ericson Cernawsky Igual (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/145761779"
+        },
+        "bluesky": {
+          "principal": "🌵 Xique-xique\n🔬 Xiquexique gounellei\n🌳 Caatinga · Cerrado\n\n💡 No Catimbau (PE), ao menos seis espécies de aves comeram a polpa dos frutos do xique-xique; a visita mais frequente foi do golinho.",
+          "resposta": "📚 Fonte: Iheringia (Santos et al., 2019)\nhttps://scielo.br/pdf/isz/v109/1678-4766-isz-109-e2019034.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/1342065\n📷 Ericson Cernawsky Igual (CC BY-SA)"
+        },
+        "x": "🌵 Xique-xique (Xiquexique gounellei)\n\n💡 No Catimbau (PE), ao menos seis espécies de aves comeram a polpa dos frutos do xique-xique; a visita mais frequente foi do golinho.",
+        "threads": "🌵 Xique-xique\n🔬 Xiquexique gounellei\n🌳 Caatinga · Cerrado\n\n💡 O estudo, de 2017, observou aves comendo frutos de quatro cactos no Parque Nacional do Catimbau. Para o xique-xique, aponta aves frugívoras e onívoras como as principais dispersoras em potencial, entre elas o sabiá-do-campo e o galo-de-campina.",
+        "mastodon": "🌵 Xique-xique\n🔬 Xiquexique gounellei\n🌳 Caatinga · Cerrado\n\n💡 O estudo, de 2017, observou aves comendo frutos de quatro cactos no Parque Nacional do Catimbau. Para o xique-xique, aponta aves frugívoras e onívoras como as principais dispersoras em potencial, entre elas o sabiá-do-campo e o galo-de-campina.\n\n#BiodiversidadeBrasileira #Plantas #Caatinga",
+        "instagram": "🌵 Xique-xique\n🔬 Xiquexique gounellei\n🌳 Caatinga · Cerrado\n\n💡 O estudo, de 2017, observou aves comendo frutos de quatro cactos no Parque Nacional do Catimbau. Para o xique-xique, aponta aves frugívoras e onívoras como as principais dispersoras em potencial, entre elas o sabiá-do-campo e o galo-de-campina.\n\n📚 Fontes:\nIheringia (Santos et al., 2019): https://scielo.br/pdf/isz/v109/1678-4766-isz-109-e2019034.pdf\n📷 Ericson Cernawsky Igual (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Caatinga"
+      }
+    },
+    {
+      "id": "xique-xique-11",
+      "categoria": "ciencia",
+      "curto": "Num teste na seca da Bahia, cabras que pastavam e comiam xique-xique ganharam peso; as que só pastaram na Caatinga perderam.",
+      "longo": "Cada cabra comeu cerca de 6,6 kg da planta por dia, com os espinhos queimados. Mas só o xique-xique não bastou: as que comeram apenas ele também emagreceram, o que os autores atribuem à falta de energia e proteína na planta.",
+      "fontes": [
+        {
+          "titulo": "Revista Caatinga (Embrapa Semiárido, 2007)",
+          "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/157829/1/NiltondeBrito.pdf",
+          "trecho": "Os animais que receberam suplementação tiveram uma perda de peso menor do que aqueles que permaneceram em pastejo contínuo na caatinga.",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "PDF: 12 caprinos na comunidade de Xiquexique, Curaçá (BA), ago. a nov. de 2005; tratamento 1 (pasto + xique-xique) +4,93%, tratamento 2 (só xique-xique) -3,72%, tratamento 3 (só pasto) -6,23%; consumo de 6,63 kg/dia no tratamento 1; 'falta de nutrientes mais energéticos e protéicos no xiquexique como fonte única'"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/737255986/large.jpg",
+          "alt": "Um xique-xique crescendo entre grandes pedras cobertas de liquens, com o tronco curto e vários ramos espinhosos abertos em leque, alguns curvados para os lados. Atrás há vegetação seca e um céu claro de fim de tarde.\n\nFoto: Marcello Mastroianni Albuquerque Araújo (CC BY), via iNaturalist: https://www.inaturalist.org/observations/401669127"
+        },
+        "bluesky": {
+          "principal": "🌵 Xique-xique\n🔬 Xiquexique gounellei\n🌳 Caatinga · Cerrado\n\n💡 Num teste na seca da Bahia, cabras que pastavam e comiam xique-xique ganharam peso; as que só pastaram na Caatinga perderam.",
+          "resposta": "📚 Fonte: Revista Caatinga (Embrapa Semiárido, 2007)\nhttps://www.alice.cnptia.embrapa.br/alice/bitstream/doc/157829/1/NiltondeBrito.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/1342065\n📷 Marcello Mastroianni Albuquerque Araújo (CC BY)"
+        },
+        "x": "🌵 Xique-xique (Xiquexique gounellei)\n\n💡 Num teste na seca da Bahia, cabras que pastavam e comiam xique-xique ganharam peso; as que só pastaram na Caatinga perderam.",
+        "threads": "🌵 Xique-xique\n🔬 Xiquexique gounellei\n🌳 Caatinga · Cerrado\n\n💡 Cada cabra comeu cerca de 6,6 kg da planta por dia, com os espinhos queimados. Mas só o xique-xique não bastou: as que comeram apenas ele também emagreceram, o que os autores atribuem à falta de energia e proteína na planta.",
+        "mastodon": "🌵 Xique-xique\n🔬 Xiquexique gounellei\n🌳 Caatinga · Cerrado\n\n💡 Cada cabra comeu cerca de 6,6 kg da planta por dia, com os espinhos queimados. Mas só o xique-xique não bastou: as que comeram apenas ele também emagreceram, o que os autores atribuem à falta de energia e proteína na planta.\n\n#BiodiversidadeBrasileira #Plantas #Caatinga",
+        "instagram": "🌵 Xique-xique\n🔬 Xiquexique gounellei\n🌳 Caatinga · Cerrado\n\n💡 Cada cabra comeu cerca de 6,6 kg da planta por dia, com os espinhos queimados. Mas só o xique-xique não bastou: as que comeram apenas ele também emagreceram, o que os autores atribuem à falta de energia e proteína na planta.\n\n📚 Fontes:\nRevista Caatinga (Embrapa Semiárido, 2007): https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/157829/1/NiltondeBrito.pdf\n📷 Marcello Mastroianni Albuquerque Araújo (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Caatinga"
+      }
+    },
+    {
+      "id": "xique-xique-12",
+      "categoria": "conservacao",
+      "curto": "Em duas áreas de Caatinga da Paraíba, o xique-xique cresce em grupos e aparecem poucos indivíduos novos.",
+      "longo": "O estudo contou 31 plantas por hectare em Bananeiras e 41 em Tacima. Segundo a dissertação, as ações humanas na região pressionam a chegada de novas plantas, e são necessárias ações de conservação para esses cactos.",
+      "fontes": [
+        {
+          "titulo": "Dissertação UFPB (Barbosa, 2020)",
+          "url": "https://repositorio.ufpb.br/jspui/bitstream/123456789/22754/1/FabianaDosAnjosBarbosa_Dissert.pdf",
+          "trecho": "Os indivíduos de P.gounellei das duas áreas possuem hábito de crescimento agregado e estrutura populacional com baixo recrutamento de indivíduos.",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "PDF da dissertação (PPG em Ciências Agrárias/Agroecologia, UFPB, 2020), Resumo geral: 31 ind./ha em Bananeiras e 41 em Tacima; 'As ações antrópicas regionais exercem pressão sobre a taxa de recrutamentos das populações e esse estudo aponta para ações conservacionistas das espécies de Cactaceae'"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/463834946/large.jpeg",
+          "alt": "Close de um ramo verde-azulado de xique-xique, coberto de tufos de espinhos finos e alaranjados, com pelos brancos de um lado. Ao fundo, desfocados, aparecem paredões de rocha cinzenta e uma árvore contra o céu.\n\nFoto: Renato Moraes (CC BY), via iNaturalist: https://www.inaturalist.org/observations/258512897"
+        },
+        "bluesky": {
+          "principal": "🌵 Xique-xique\n🔬 Xiquexique gounellei\n🌳 Caatinga · Cerrado\n\n💡 Em duas áreas de Caatinga da Paraíba, o xique-xique cresce em grupos e aparecem poucos indivíduos novos.",
+          "resposta": "📚 Fonte: Dissertação UFPB (Barbosa, 2020)\nhttps://repositorio.ufpb.br/jspui/bitstream/123456789/22754/1/FabianaDosAnjosBarbosa_Dissert.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/1342065\n📷 Renato Moraes (CC BY)"
+        },
+        "x": "🌵 Xique-xique (Xiquexique gounellei)\n\n💡 Em duas áreas de Caatinga da Paraíba, o xique-xique cresce em grupos e aparecem poucos indivíduos novos.",
+        "threads": "🌵 Xique-xique\n🔬 Xiquexique gounellei\n🌳 Caatinga · Cerrado\n\n💡 O estudo contou 31 plantas por hectare em Bananeiras e 41 em Tacima. Segundo a dissertação, as ações humanas na região pressionam a chegada de novas plantas, e são necessárias ações de conservação para esses cactos.",
+        "mastodon": "🌵 Xique-xique\n🔬 Xiquexique gounellei\n🌳 Caatinga · Cerrado\n\n💡 O estudo contou 31 plantas por hectare em Bananeiras e 41 em Tacima. Segundo a dissertação, as ações humanas na região pressionam a chegada de novas plantas, e são necessárias ações de conservação para esses cactos.\n\n#BiodiversidadeBrasileira #Plantas #Caatinga",
+        "instagram": "🌵 Xique-xique\n🔬 Xiquexique gounellei\n🌳 Caatinga · Cerrado\n\n💡 O estudo contou 31 plantas por hectare em Bananeiras e 41 em Tacima. Segundo a dissertação, as ações humanas na região pressionam a chegada de novas plantas, e são necessárias ações de conservação para esses cactos.\n\n📚 Fontes:\nDissertação UFPB (Barbosa, 2020): https://repositorio.ufpb.br/jspui/bitstream/123456789/22754/1/FabianaDosAnjosBarbosa_Dissert.pdf\n📷 Renato Moraes (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Caatinga"
+      }
+    },
+    {
+      "id": "xique-xique-13",
+      "categoria": "curiosidade",
+      "curto": "Entre agosto e dezembro de 2005, agricultores de uma comunidade de Curaçá (BA) cortaram 98 pés de xique-xique para os rebanhos.",
+      "longo": "Cada planta rendeu em média 142 kg de massa verde, dos quais cerca de 76 kg eram comestíveis para os animais. As plantas tinham em média 19 ramos.",
+      "fontes": [
+        {
+          "titulo": "Revista Caatinga (Embrapa Semiárido, 2007)",
+          "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/157829/1/NiltondeBrito.pdf",
+          "trecho": "No período de agosto a dezembro de 2005, os agricultores da comunidade cortaram 98 plantas de xiquexique para suplementarem seus rebanhos.",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "PDF, Resultados: comunidade de Xiquexique, Curaçá (BA); 'O número médio de cladódios por planta foi de 19. A produção de fitomassa foi, em média de 142,33 kg por planta. Em média, cada planta propiciou um total de 75,9 kg de material comestível.'"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/250439208/large.jpeg",
+          "alt": "Um xique-xique grande e muito ramificado, com dezenas de ramos espinhosos que saem da base, se curvam para os lados até perto do chão e depois sobem. Está num terreno de terra avermelhada, em meio a árvores e arbustos verdes da Caatinga.\n\nFoto: Ericson Cernawsky Igual (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/145761779"
+        },
+        "bluesky": {
+          "principal": "🌵 Xique-xique\n🔬 Xiquexique gounellei\n🌳 Caatinga · Cerrado\n\n💡 Entre agosto e dezembro de 2005, agricultores de uma comunidade de Curaçá (BA) cortaram 98 pés de xique-xique para os rebanhos.",
+          "resposta": "📚 Fonte: Revista Caatinga (Embrapa Semiárido, 2007)\nhttps://www.alice.cnptia.embrapa.br/alice/bitstream/doc/157829/1/NiltondeBrito.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/1342065\n📷 Ericson Cernawsky Igual (CC BY-SA)"
+        },
+        "x": "🌵 Xique-xique (Xiquexique gounellei)\n\n💡 Entre agosto e dezembro de 2005, agricultores de uma comunidade de Curaçá (BA) cortaram 98 pés de xique-xique para os rebanhos.",
+        "threads": "🌵 Xique-xique\n🔬 Xiquexique gounellei\n🌳 Caatinga · Cerrado\n\n💡 Cada planta rendeu em média 142 kg de massa verde, dos quais cerca de 76 kg eram comestíveis para os animais. As plantas tinham em média 19 ramos.",
+        "mastodon": "🌵 Xique-xique\n🔬 Xiquexique gounellei\n🌳 Caatinga · Cerrado\n\n💡 Cada planta rendeu em média 142 kg de massa verde, dos quais cerca de 76 kg eram comestíveis para os animais. As plantas tinham em média 19 ramos.\n\n#BiodiversidadeBrasileira #Plantas #Caatinga",
+        "instagram": "🌵 Xique-xique\n🔬 Xiquexique gounellei\n🌳 Caatinga · Cerrado\n\n💡 Cada planta rendeu em média 142 kg de massa verde, dos quais cerca de 76 kg eram comestíveis para os animais. As plantas tinham em média 19 ramos.\n\n📚 Fontes:\nRevista Caatinga (Embrapa Semiárido, 2007): https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/157829/1/NiltondeBrito.pdf\n📷 Ericson Cernawsky Igual (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Caatinga"
+      }
+    },
+    {
+      "id": "xique-xique-14",
+      "categoria": "cultura",
+      "curto": "Num levantamento em comunidades da Bahia e de Pernambuco, cerca de 1 em cada 10 pequenos criadores usava o xique-xique na seca.",
+      "longo": "O mandacaru era o cacto mais usado, por cerca de 47% dos criadores. O facheiro aparecia com 12% e o xique-xique com 10,5%.",
+      "fontes": [
+        {
+          "titulo": "Revista Caatinga (Embrapa Semiárido, 2007)",
+          "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/157829/1/NiltondeBrito.pdf",
+          "trecho": "observaram que o mandacaru é utilizado por 46,52% dos agropecuaristas. O xiquexique é utilizado por 10,51%, a coroa-de-frade por 6,96% e o facheiro por 12,28%",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "PDF, Introdução, citando Cavalcanti & Resende (2004): uso de plantas nativas pelos pequenos agropecuaristas para alimentação dos animais na época seca em cinco comunidades da Bahia e de Pernambuco"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/737255986/large.jpg",
+          "alt": "Um xique-xique crescendo entre grandes pedras cobertas de liquens, com o tronco curto e vários ramos espinhosos abertos em leque, alguns curvados para os lados. Atrás há vegetação seca e um céu claro de fim de tarde.\n\nFoto: Marcello Mastroianni Albuquerque Araújo (CC BY), via iNaturalist: https://www.inaturalist.org/observations/401669127"
+        },
+        "bluesky": {
+          "principal": "🌵 Xique-xique\n🔬 Xiquexique gounellei\n🌳 Caatinga · Cerrado\n\n💡 Num levantamento em comunidades da Bahia e de Pernambuco, cerca de 1 em cada 10 pequenos criadores usava o xique-xique na seca.",
+          "resposta": "📚 Fonte: Revista Caatinga (Embrapa Semiárido, 2007)\nhttps://www.alice.cnptia.embrapa.br/alice/bitstream/doc/157829/1/NiltondeBrito.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/1342065\n📷 Marcello Mastroianni Albuquerque Araújo (CC BY)"
+        },
+        "x": "🌵 Xique-xique (Xiquexique gounellei)\n\n💡 Num levantamento em comunidades da Bahia e de Pernambuco, cerca de 1 em cada 10 pequenos criadores usava o xique-xique na seca.",
+        "threads": "🌵 Xique-xique\n🔬 Xiquexique gounellei\n🌳 Caatinga · Cerrado\n\n💡 O mandacaru era o cacto mais usado, por cerca de 47% dos criadores. O facheiro aparecia com 12% e o xique-xique com 10,5%.",
+        "mastodon": "🌵 Xique-xique\n🔬 Xiquexique gounellei\n🌳 Caatinga · Cerrado\n\n💡 O mandacaru era o cacto mais usado, por cerca de 47% dos criadores. O facheiro aparecia com 12% e o xique-xique com 10,5%.\n\n#BiodiversidadeBrasileira #Plantas #Caatinga",
+        "instagram": "🌵 Xique-xique\n🔬 Xiquexique gounellei\n🌳 Caatinga · Cerrado\n\n💡 O mandacaru era o cacto mais usado, por cerca de 47% dos criadores. O facheiro aparecia com 12% e o xique-xique com 10,5%.\n\n📚 Fontes:\nRevista Caatinga (Embrapa Semiárido, 2007): https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/157829/1/NiltondeBrito.pdf\n📷 Marcello Mastroianni Albuquerque Araújo (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Caatinga"
+      }
+    },
+    {
+      "id": "xique-xique-15",
+      "categoria": "conservacao",
+      "curto": "O comércio internacional do xique-xique é controlado: ele consta do Anexo II da CITES.",
+      "longo": "O Anexo II reúne espécies que não estão necessariamente ameaçadas de extinção, mas podem se extinguir se o comércio não for estritamente controlado. No Brasil, a exportação depende de licença do Ibama.",
+      "fontes": [
+        {
+          "titulo": "SiBBr – Lista CITES Anexo II (plantas)",
+          "url": "https://specieslist.sibbr.gov.br/speciesListItem/list/drt1627913569884",
+          "trecho": "O Apêndice II lista as espécies que não estão necessariamente ameaçadas de extinção, mas podem se extinguir, a menos que seu comércio seja estritamente controlado.",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "cópia local do SiBBr (o site dá 403): lista drt1627913569884 'Lista CITES de Plantas (não Orquídeas) - Appéndix II' (em vigor desde 22/06/2021) contém 'Pilosocereus gounellei' = Xiquexique gounellei; descrição em fontes/sibbr-cache/_listas.json, que diz também que o comércio pode ser autorizado por licença de exportação ou certificado de reexportação emitido no Brasil pelo IBAMA"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/463834946/large.jpeg",
+          "alt": "Close de um ramo verde-azulado de xique-xique, coberto de tufos de espinhos finos e alaranjados, com pelos brancos de um lado. Ao fundo, desfocados, aparecem paredões de rocha cinzenta e uma árvore contra o céu.\n\nFoto: Renato Moraes (CC BY), via iNaturalist: https://www.inaturalist.org/observations/258512897"
+        },
+        "bluesky": {
+          "principal": "🌵 Xique-xique\n🔬 Xiquexique gounellei\n🌳 Caatinga · Cerrado\n\n💡 O comércio internacional do xique-xique é controlado: ele consta do Anexo II da CITES.",
+          "resposta": "📚 Fonte: SiBBr – Lista CITES Anexo II (plantas)\nhttps://specieslist.sibbr.gov.br/speciesListItem/list/drt1627913569884\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/1342065\n📷 Renato Moraes (CC BY)"
+        },
+        "x": "🌵 Xique-xique (Xiquexique gounellei)\n\n💡 O comércio internacional do xique-xique é controlado: ele consta do Anexo II da CITES.",
+        "threads": "🌵 Xique-xique\n🔬 Xiquexique gounellei\n🌳 Caatinga · Cerrado\n\n💡 O Anexo II reúne espécies que não estão necessariamente ameaçadas de extinção, mas podem se extinguir se o comércio não for estritamente controlado. No Brasil, a exportação depende de licença do Ibama.",
+        "mastodon": "🌵 Xique-xique\n🔬 Xiquexique gounellei\n🌳 Caatinga · Cerrado\n\n💡 O Anexo II reúne espécies que não estão necessariamente ameaçadas de extinção, mas podem se extinguir se o comércio não for estritamente controlado. No Brasil, a exportação depende de licença do Ibama.\n\n#BiodiversidadeBrasileira #Plantas #Caatinga",
+        "instagram": "🌵 Xique-xique\n🔬 Xiquexique gounellei\n🌳 Caatinga · Cerrado\n\n💡 O Anexo II reúne espécies que não estão necessariamente ameaçadas de extinção, mas podem se extinguir se o comércio não for estritamente controlado. No Brasil, a exportação depende de licença do Ibama.\n\n📚 Fontes:\nSiBBr – Lista CITES Anexo II (plantas): https://specieslist.sibbr.gov.br/speciesListItem/list/drt1627913569884\n📷 Renato Moraes (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Caatinga"
+      }
+    }
+  ],
+  "atualizado_em": "2026-12-10",
+  "inaturalist_taxon_id": 1342065
+}

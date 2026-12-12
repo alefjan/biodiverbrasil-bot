@@ -1,0 +1,639 @@
+{
+  "id": "abelha-limao",
+  "nome": "abelha-limão",
+  "artigo": "a",
+  "cientifico": "Lestrimelitta limao",
+  "grupo": "inseto",
+  "emoji": "🐝",
+  "tipo": "surpresa",
+  "outros_nomes": [
+    "limão",
+    "irati",
+    "iratim",
+    "iriti",
+    "eira-aquaietá"
+  ],
+  "biomas": [
+    "Cerrado",
+    "Mata Atlântica"
+  ],
+  "endemica_brasil": true,
+  "status_brasil": {
+    "sigla": "LC",
+    "fonte": {
+      "titulo": "ICMBio – Livro Vermelho (via SiBBr)",
+      "url": "https://specieslist.sibbr.gov.br/speciesListItem/list/drt1572557301581"
+    },
+    "nota": "Pouco Preocupante (LC) na avaliação nacional do ICMBio de 2014, conferida na cópia local da lista do Livro Vermelho no SiBBr (drt1572557301581, item 'Lestrimelitta limao (Smith, 1863)', status LC, ano 2014) em 10/12/2026. Não aparece no texto do Anexo I da Portaria MMA 1.704/2026 (busca por 'estrimelitta' na cópia local extraída do PDF). Nome popular: 'limão' e 'abelha limão' estão no Catálogo Moure; usei 'abelha-limão' por ser mais específico que 'limão'. Endemismo: o Catálogo Moure dá distribuição só no Brasil (BA, CE, DF, GO, MA, MG, RO, SP) e marca registros fora dele, como na Colômbia, como identificações erradas; a Wikipédia em inglês cita o Panamá sem fonte conferida. Biomas: Cerrado e Mata Atlântica pelo registro em zona de transição em Lavras (MG) (Oliveira et al. 2026) e pelos estados do Catálogo Moure; não pus Caatinga nem Amazônia (CE, MA e RO aparecem no catálogo) por falta de fonte textual por bioma. Atenção: o gênero passou por revisão (Marchi & Melo), e registros antigos do Sul (por exemplo, Curitiba) podem ser de L. sulina; por isso não usei os dados de Sakagami & Laroca (1963), feitos em Curitiba."
+  },
+  "fotos": [
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/350006111/large.jpeg",
+      "autor": "Bruno Henrique Aranda",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/198564038",
+      "largura": 1365,
+      "altura": 2048,
+      "descricao": "Estrutura de entrada de um ninho, escura e cheia de saliências em forma de dedos, parecida com um coral seco, presa a uma árvore. Uma abelha pequena voa à esquerda, contra o fundo de folhas desfocadas."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/446612737/large.jpeg",
+      "autor": "Jhonatan Matheus",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/249798286",
+      "largura": 1822,
+      "altura": 2048,
+      "descricao": "Dezenas de abelhas pretas e brilhantes, de asas transparentes, se agrupam na boca oval de um tubo de entrada feito de cera marrom, ao redor da abertura escura do ninho."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/511440390/large.jpg",
+      "autor": "Paulo Mascaretti",
+      "licenca": "cc0",
+      "link": "https://www.inaturalist.org/observations/284572700",
+      "largura": 1152,
+      "altura": 2048,
+      "descricao": "Muitas abelhas pretas pequenas se reúnem na entrada larga de um ninho marrom, cercada por vários tubos e saliências de cera. Ao fundo há uma parede de tijolos claros e uma folha amarela."
+    }
+  ],
+  "fatos": [
+    {
+      "id": "abelha-limao-01",
+      "categoria": "comportamento",
+      "curto": "Nunca foi vista colhendo néctar ou pólen em flores: toda a comida vem de saques a colônias de outras abelhas.",
+      "longo": "Esse modo de vida, chamado cleptobiose, é obrigatório nas abelhas do gênero Lestrimelitta. As operárias invadem ninhos de outras abelhas sem ferrão e até de abelhas-europeias para levar o que elas juntaram.",
+      "fontes": [
+        {
+          "titulo": "Behavioral Ecology and Sociobiology (James et al., 2022)",
+          "url": "https://labs.biology.ucsd.edu/nieh/papers/James2022.pdf"
+        },
+        {
+          "titulo": "Brazilian Journal of Biology (Pompeu & Silveira, 2005)",
+          "url": "https://www.scielo.br/j/bjb/a/6myWpKw9RNhbXhb9GKbnfxF/?lang=en"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "James et al. 2022 (Behav. Ecol. Sociobiol. 76:38), introdução: Lestrimelitta são cleptoparasitas obrigatórias e não forrageiam em flores por néctar ou pólen (Michener 2000). Pompeu & Silveira 2005 (BJB 65(1)): L. limao é cleptobiótica, saqueia colônias de meliponíneos e de Apis mellifera. | validador: conferido na fonte"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/350006111/large.jpeg",
+          "alt": "Estrutura de entrada de um ninho, escura e cheia de saliências em forma de dedos, parecida com um coral seco, presa a uma árvore. Uma abelha pequena voa à esquerda, contra o fundo de folhas desfocadas.\n\nFoto: Bruno Henrique Aranda (CC BY), via iNaturalist: https://www.inaturalist.org/observations/198564038"
+        },
+        "bluesky": {
+          "principal": "🐝 Abelha-limão\n🔬 Lestrimelitta limao\n🌳 Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Nunca foi vista colhendo néctar ou pólen em flores: toda a comida vem de saques a colônias de outras abelhas.",
+          "resposta": "📚 Fonte: Behavioral Ecology and Sociobiology (James et al., 2022)\nhttps://labs.biology.ucsd.edu/nieh/papers/James2022.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/601789\n📷 Bruno Henrique Aranda (CC BY)"
+        },
+        "x": "🐝 Abelha-limão (Lestrimelitta limao)\n\n💡 Nunca foi vista colhendo néctar ou pólen em flores: toda a comida vem de saques a colônias de outras abelhas.",
+        "threads": "🐝 Abelha-limão\n🔬 Lestrimelitta limao\n🌳 Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Esse modo de vida, chamado cleptobiose, é obrigatório nas abelhas do gênero Lestrimelitta. As operárias invadem ninhos de outras abelhas sem ferrão e até de abelhas-europeias para levar o que elas juntaram.",
+        "mastodon": "🐝 Abelha-limão\n🔬 Lestrimelitta limao\n🌳 Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Esse modo de vida, chamado cleptobiose, é obrigatório nas abelhas do gênero Lestrimelitta. As operárias invadem ninhos de outras abelhas sem ferrão e até de abelhas-europeias para levar o que elas juntaram.\n\n#BiodiversidadeBrasileira #Insetos #Cerrado",
+        "instagram": "🐝 Abelha-limão\n🔬 Lestrimelitta limao\n🌳 Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Esse modo de vida, chamado cleptobiose, é obrigatório nas abelhas do gênero Lestrimelitta. As operárias invadem ninhos de outras abelhas sem ferrão e até de abelhas-europeias para levar o que elas juntaram.\n\n📚 Fontes:\nBehavioral Ecology and Sociobiology (James et al., 2022): https://labs.biology.ucsd.edu/nieh/papers/James2022.pdf\nBrazilian Journal of Biology (Pompeu & Silveira, 2005): https://www.scielo.br/j/bjb/a/6myWpKw9RNhbXhb9GKbnfxF/?lang=en\n📷 Bruno Henrique Aranda (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Insetos #Cerrado"
+      }
+    },
+    {
+      "id": "abelha-limao-02",
+      "categoria": "curiosidade",
+      "curto": "O nome vem do forte cheiro que lembra limão, soltado pelas operárias: um feromônio feito principalmente de citral.",
+      "longo": "A substância sai de glândulas das mandíbulas e é liberada em grande quantidade no começo dos ataques. Ela é vista como um sinal que chama outras operárias para o saque e que bagunça a defesa da colônia atacada.",
+      "fontes": [
+        {
+          "titulo": "Behavioral Ecology and Sociobiology (James et al., 2022)",
+          "url": "https://labs.biology.ucsd.edu/nieh/papers/James2022.pdf"
+        },
+        {
+          "titulo": "Brazilian Journal of Biology (Pompeu & Silveira, 2005)",
+          "url": "https://www.scielo.br/j/bjb/a/6myWpKw9RNhbXhb9GKbnfxF/?lang=en"
+        },
+        {
+          "titulo": "Catálogo Moure",
+          "url": "https://moure.cria.org.br/catalogue?id=118496"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "James et al. 2022: feromônio da glândula mandibular formado principalmente pelos isômeros do citral (geranial e neral), produzido em grande quantidade no início do ataque, com função de recrutar o enxame para a colônia vítima. Pompeu & Silveira 2005: feromônio de alarme composto principalmente de citral que desorganiza a defesa da colônia atacada. Catálogo Moure: nomes 'limão' e 'abelha limão' e literatura citada sobre o odor de limão da espécie."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/446612737/large.jpeg",
+          "alt": "Dezenas de abelhas pretas e brilhantes, de asas transparentes, se agrupam na boca oval de um tubo de entrada feito de cera marrom, ao redor da abertura escura do ninho.\n\nFoto: Jhonatan Matheus (CC BY), via iNaturalist: https://www.inaturalist.org/observations/249798286"
+        },
+        "bluesky": {
+          "principal": "🐝 Abelha-limão\n🔬 Lestrimelitta limao\n🌳 Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 O nome vem do forte cheiro que lembra limão, soltado pelas operárias: um feromônio feito principalmente de citral.",
+          "resposta": "📚 Fonte: Behavioral Ecology and Sociobiology (James et al., 2022)\nhttps://labs.biology.ucsd.edu/nieh/papers/James2022.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/601789\n📷 Jhonatan Matheus (CC BY)"
+        },
+        "x": "🐝 Abelha-limão (Lestrimelitta limao)\n\n💡 O nome vem do forte cheiro que lembra limão, soltado pelas operárias: um feromônio feito principalmente de citral.",
+        "threads": "🐝 Abelha-limão\n🔬 Lestrimelitta limao\n🌳 Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 A substância sai de glândulas das mandíbulas e é liberada em grande quantidade no começo dos ataques. Ela é vista como um sinal que chama outras operárias para o saque e que bagunça a defesa da colônia atacada.",
+        "mastodon": "🐝 Abelha-limão\n🔬 Lestrimelitta limao\n🌳 Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 A substância sai de glândulas das mandíbulas e é liberada em grande quantidade no começo dos ataques. Ela é vista como um sinal que chama outras operárias para o saque e que bagunça a defesa da colônia atacada.\n\n#BiodiversidadeBrasileira #Insetos #Cerrado",
+        "instagram": "🐝 Abelha-limão\n🔬 Lestrimelitta limao\n🌳 Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 A substância sai de glândulas das mandíbulas e é liberada em grande quantidade no começo dos ataques. Ela é vista como um sinal que chama outras operárias para o saque e que bagunça a defesa da colônia atacada.\n\n📚 Fontes:\nBehavioral Ecology and Sociobiology (James et al., 2022): https://labs.biology.ucsd.edu/nieh/papers/James2022.pdf\nBrazilian Journal of Biology (Pompeu & Silveira, 2005): https://www.scielo.br/j/bjb/a/6myWpKw9RNhbXhb9GKbnfxF/?lang=en\nCatálogo Moure: https://moure.cria.org.br/catalogue?id=118496\n📷 Jhonatan Matheus (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Insetos #Cerrado"
+      }
+    },
+    {
+      "id": "abelha-limao-03",
+      "categoria": "ciencia",
+      "curto": "Os ataques dela pesam tanto que a jataí tem soldados, a primeira casta de soldados descoberta numa abelha.",
+      "longo": "As guardas da jataí são cerca de 30% mais pesadas que as campeiras. Em São Paulo, a jataí é um dos principais alvos da abelha-limão, e os ataques muitas vezes matam a colônia; os autores ligam essa pressão à evolução dos soldados.",
+      "fontes": [
+        {
+          "titulo": "PNAS (Grüter et al., 2012)",
+          "url": "https://www.ffclrp.usp.br/imagens_noticias/10_01_2012__16_02_41__14.pdf"
+        },
+        {
+          "titulo": "Behavioral Ecology and Sociobiology (James et al., 2022)",
+          "url": "https://labs.biology.ucsd.edu/nieh/papers/James2022.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Grüter et al. 2012 (PNAS 109(4), PDF hospedado pela FFCLRP-USP): primeira evidência de subcasta física de soldados numa abelha; guardas 30% mais pesadas que campeiras; jataí é um dos principais alvos de L. limao e os ataques frequentemente matam a colônia na área de estudo (SP). James et al. 2022: Lestrimelitta provavelmente contribuiu para a casta de soldados de Tetragonisca angustula (Grüter et al. 2012, 2017)."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/511440390/large.jpg",
+          "alt": "Muitas abelhas pretas pequenas se reúnem na entrada larga de um ninho marrom, cercada por vários tubos e saliências de cera. Ao fundo há uma parede de tijolos claros e uma folha amarela.\n\nFoto: Paulo Mascaretti (CC0), via iNaturalist: https://www.inaturalist.org/observations/284572700"
+        },
+        "bluesky": {
+          "principal": "🐝 Abelha-limão\n🔬 Lestrimelitta limao\n🌳 Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Os ataques dela pesam tanto que a jataí tem soldados, a primeira casta de soldados descoberta numa abelha.",
+          "resposta": "📚 Fonte: PNAS (Grüter et al., 2012)\nhttps://www.ffclrp.usp.br/imagens_noticias/10_01_2012__16_02_41__14.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/601789\n📷 Paulo Mascaretti (CC0)"
+        },
+        "x": "🐝 Abelha-limão (Lestrimelitta limao)\n\n💡 Os ataques dela pesam tanto que a jataí tem soldados, a primeira casta de soldados descoberta numa abelha.",
+        "threads": "🐝 Abelha-limão\n🔬 Lestrimelitta limao\n🌳 Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 As guardas da jataí são cerca de 30% mais pesadas que as campeiras. Em São Paulo, a jataí é um dos principais alvos da abelha-limão, e os ataques muitas vezes matam a colônia; os autores ligam essa pressão à evolução dos soldados.",
+        "mastodon": "🐝 Abelha-limão\n🔬 Lestrimelitta limao\n🌳 Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 As guardas da jataí são cerca de 30% mais pesadas que as campeiras. Em São Paulo, a jataí é um dos principais alvos da abelha-limão, e os ataques muitas vezes matam a colônia; os autores ligam essa pressão à evolução dos soldados.\n\n#BiodiversidadeBrasileira #Insetos #Cerrado",
+        "instagram": "🐝 Abelha-limão\n🔬 Lestrimelitta limao\n🌳 Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 As guardas da jataí são cerca de 30% mais pesadas que as campeiras. Em São Paulo, a jataí é um dos principais alvos da abelha-limão, e os ataques muitas vezes matam a colônia; os autores ligam essa pressão à evolução dos soldados.\n\n📚 Fontes:\nPNAS (Grüter et al., 2012): https://www.ffclrp.usp.br/imagens_noticias/10_01_2012__16_02_41__14.pdf\nBehavioral Ecology and Sociobiology (James et al., 2022): https://labs.biology.ucsd.edu/nieh/papers/James2022.pdf\n📷 Paulo Mascaretti (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Insetos #Cerrado"
+      }
+    },
+    {
+      "id": "abelha-limao-04",
+      "categoria": "curiosidade",
+      "curto": "Ladrão que rouba ladrão: em Lavras (MG), abelhas-europeias foram vistas levando cera da entrada de um ninho dela.",
+      "longo": "Por cerca de 40 minutos, duas operárias cortaram pedaços de cerume do tubo de entrada e guardaram nas patas, sem nenhuma reação das donas do ninho. Um caso parecido só tinha sido registrado em São Paulo, em 1971.",
+      "fontes": [
+        {
+          "titulo": "Acta Biologica Brasiliensia (Oliveira et al., 2026)",
+          "url": "https://seer.uftm.edu.br/revistaeletronica/index.php/acbioabras/article/download/8917/8776/51103"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Oliveira et al. 2026, 'Robber stealing robber: a case of kleptobiosis in bees' (Acta Biol. Bras. 9): em junho de 2024, no campus da UFLA (Lavras, MG), duas Apis mellifera removeram cerume do tubo de entrada de L. limao por cerca de 40 min, guardando nas corbículas; nenhuma L. limao reagiu; observação anterior de 1971 em SP."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/350006111/large.jpeg",
+          "alt": "Estrutura de entrada de um ninho, escura e cheia de saliências em forma de dedos, parecida com um coral seco, presa a uma árvore. Uma abelha pequena voa à esquerda, contra o fundo de folhas desfocadas.\n\nFoto: Bruno Henrique Aranda (CC BY), via iNaturalist: https://www.inaturalist.org/observations/198564038"
+        },
+        "bluesky": {
+          "principal": "🐝 Abelha-limão\n🔬 Lestrimelitta limao\n🌳 Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Ladrão que rouba ladrão: em Lavras (MG), abelhas-europeias foram vistas levando cera da entrada de um ninho dela.",
+          "resposta": "📚 Fonte: Acta Biologica Brasiliensia (Oliveira et al., 2026)\nhttps://seer.uftm.edu.br/revistaeletronica/index.php/acbioabras/article/download/8917/8776/51103\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/601789\n📷 Bruno Henrique Aranda (CC BY)"
+        },
+        "x": "🐝 Abelha-limão (Lestrimelitta limao)\n\n💡 Ladrão que rouba ladrão: em Lavras (MG), abelhas-europeias foram vistas levando cera da entrada de um ninho dela.",
+        "threads": "🐝 Abelha-limão\n🔬 Lestrimelitta limao\n🌳 Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Por cerca de 40 minutos, duas operárias cortaram pedaços de cerume do tubo de entrada e guardaram nas patas, sem nenhuma reação das donas do ninho. Um caso parecido só tinha sido registrado em São Paulo, em 1971.",
+        "mastodon": "🐝 Abelha-limão\n🔬 Lestrimelitta limao\n🌳 Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Por cerca de 40 minutos, duas operárias cortaram pedaços de cerume do tubo de entrada e guardaram nas patas, sem nenhuma reação das donas do ninho. Um caso parecido só tinha sido registrado em São Paulo, em 1971.\n\n#BiodiversidadeBrasileira #Insetos #Cerrado",
+        "instagram": "🐝 Abelha-limão\n🔬 Lestrimelitta limao\n🌳 Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Por cerca de 40 minutos, duas operárias cortaram pedaços de cerume do tubo de entrada e guardaram nas patas, sem nenhuma reação das donas do ninho. Um caso parecido só tinha sido registrado em São Paulo, em 1971.\n\n📚 Fontes:\nActa Biologica Brasiliensia (Oliveira et al., 2026): https://seer.uftm.edu.br/revistaeletronica/index.php/acbioabras/article/download/8917/8776/51103\n📷 Bruno Henrique Aranda (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Insetos #Cerrado"
+      }
+    },
+    {
+      "id": "abelha-limao-05",
+      "categoria": "comportamento",
+      "curto": "Uma operária dela pesa três vezes mais que uma jataí e venceu todas as lutas num teste contra guardas.",
+      "longo": "Muitas vezes a ladra arrancava a cabeça da guarda. Mas, quando a jataí travava as mandíbulas numa asa ou antena da invasora, em 70% dos casos a cabeça continuava presa e a abelha-limão ficava sem conseguir voar durante a observação.",
+      "fontes": [
+        {
+          "titulo": "PNAS (Grüter et al., 2012)",
+          "url": "https://www.ffclrp.usp.br/imagens_noticias/10_01_2012__16_02_41__14.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Grüter et al. 2012: operárias de L. limao três vezes mais pesadas (13,30 mg) que as de T. angustula; venceram todas as lutas, em geral matando e muitas vezes decapitando a guarda; em 70% (n = 30) dos casos a ladra não conseguiu remover a cabeça presa durante 15 min e ficou sem voar."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/446612737/large.jpeg",
+          "alt": "Dezenas de abelhas pretas e brilhantes, de asas transparentes, se agrupam na boca oval de um tubo de entrada feito de cera marrom, ao redor da abertura escura do ninho.\n\nFoto: Jhonatan Matheus (CC BY), via iNaturalist: https://www.inaturalist.org/observations/249798286"
+        },
+        "bluesky": {
+          "principal": "🐝 Abelha-limão\n🔬 Lestrimelitta limao\n🌳 Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Uma operária dela pesa três vezes mais que uma jataí e venceu todas as lutas num teste contra guardas.",
+          "resposta": "📚 Fonte: PNAS (Grüter et al., 2012)\nhttps://www.ffclrp.usp.br/imagens_noticias/10_01_2012__16_02_41__14.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/601789\n📷 Jhonatan Matheus (CC BY)"
+        },
+        "x": "🐝 Abelha-limão (Lestrimelitta limao)\n\n💡 Uma operária dela pesa três vezes mais que uma jataí e venceu todas as lutas num teste contra guardas.",
+        "threads": "🐝 Abelha-limão\n🔬 Lestrimelitta limao\n🌳 Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Muitas vezes a ladra arrancava a cabeça da guarda. Mas, quando a jataí travava as mandíbulas numa asa ou antena da invasora, em 70% dos casos a cabeça continuava presa e a abelha-limão ficava sem conseguir voar durante a observação.",
+        "mastodon": "🐝 Abelha-limão\n🔬 Lestrimelitta limao\n🌳 Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Muitas vezes a ladra arrancava a cabeça da guarda. Mas, quando a jataí travava as mandíbulas numa asa ou antena da invasora, em 70% dos casos a cabeça continuava presa e a abelha-limão ficava sem conseguir voar durante a observação.\n\n#BiodiversidadeBrasileira #Insetos #Cerrado",
+        "instagram": "🐝 Abelha-limão\n🔬 Lestrimelitta limao\n🌳 Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Muitas vezes a ladra arrancava a cabeça da guarda. Mas, quando a jataí travava as mandíbulas numa asa ou antena da invasora, em 70% dos casos a cabeça continuava presa e a abelha-limão ficava sem conseguir voar durante a observação.\n\n📚 Fontes:\nPNAS (Grüter et al., 2012): https://www.ffclrp.usp.br/imagens_noticias/10_01_2012__16_02_41__14.pdf\n📷 Jhonatan Matheus (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Insetos #Cerrado"
+      }
+    },
+    {
+      "id": "abelha-limao-06",
+      "categoria": "recorde",
+      "curto": "O gênero dela e um gênero africano são as únicas abelhas sociais que vivem só de saquear outras colônias.",
+      "longo": "As operárias de Lestrimelitta perderam quase todos os pelos ramificados do corpo, que outras abelhas usam para juntar pólen nas flores. É uma das adaptações ao modo de vida de saqueadora.",
+      "fontes": [
+        {
+          "titulo": "Acta Zoológica Mexicana (Quezada-Euán & González-Acereto, 2002)",
+          "url": "https://www.redalyc.org/pdf/575/57508614.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Quezada-Euán & González-Acereto 2002 (Acta Zool. Mex. 86:245-249), introdução sobre o gênero: Lestrimelitta obtém comida e material de ninho exclusivamente saqueando; a cleptobiose, junto com o gênero africano Cleptotrigona, é única entre os Apidae eussociais; operárias perderam quase todos os pelos ramificados. O artigo trata de L. niitkib, mas as frases usadas são sobre o gênero. Não usei a frase sobre perda das corbículas porque há registro (von Zuben & Nunes 2014) de tíbia funcional em L. limao."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/511440390/large.jpg",
+          "alt": "Muitas abelhas pretas pequenas se reúnem na entrada larga de um ninho marrom, cercada por vários tubos e saliências de cera. Ao fundo há uma parede de tijolos claros e uma folha amarela.\n\nFoto: Paulo Mascaretti (CC0), via iNaturalist: https://www.inaturalist.org/observations/284572700"
+        },
+        "bluesky": {
+          "principal": "🐝 Abelha-limão\n🔬 Lestrimelitta limao\n🌳 Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 O gênero dela e um gênero africano são as únicas abelhas sociais que vivem só de saquear outras colônias.",
+          "resposta": "📚 Fonte: Acta Zoológica Mexicana (Quezada-Euán & González-Acereto, 2002)\nhttps://www.redalyc.org/pdf/575/57508614.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/601789\n📷 Paulo Mascaretti (CC0)"
+        },
+        "x": "🐝 Abelha-limão (Lestrimelitta limao)\n\n💡 O gênero dela e um gênero africano são as únicas abelhas sociais que vivem só de saquear outras colônias.",
+        "threads": "🐝 Abelha-limão\n🔬 Lestrimelitta limao\n🌳 Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 As operárias de Lestrimelitta perderam quase todos os pelos ramificados do corpo, que outras abelhas usam para juntar pólen nas flores. É uma das adaptações ao modo de vida de saqueadora.",
+        "mastodon": "🐝 Abelha-limão\n🔬 Lestrimelitta limao\n🌳 Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 As operárias de Lestrimelitta perderam quase todos os pelos ramificados do corpo, que outras abelhas usam para juntar pólen nas flores. É uma das adaptações ao modo de vida de saqueadora.\n\n#BiodiversidadeBrasileira #Insetos #Cerrado",
+        "instagram": "🐝 Abelha-limão\n🔬 Lestrimelitta limao\n🌳 Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 As operárias de Lestrimelitta perderam quase todos os pelos ramificados do corpo, que outras abelhas usam para juntar pólen nas flores. É uma das adaptações ao modo de vida de saqueadora.\n\n📚 Fontes:\nActa Zoológica Mexicana (Quezada-Euán & González-Acereto, 2002): https://www.redalyc.org/pdf/575/57508614.pdf\n📷 Paulo Mascaretti (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Insetos #Cerrado"
+      }
+    },
+    {
+      "id": "abelha-limao-07",
+      "categoria": "comportamento",
+      "curto": "Num ataque em Minas Gerais, um grupo de pelo menos 100 abelhas-limão cercou um ninho da abelha Melipona rufiventris.",
+      "longo": "Só cerca de 10 partiram para a entrada e 5 entraram, e as defensoras expulsaram as invasoras em 30 segundos. Já colônias fracas, com uns 10 operários e a rainha, foram destruídas e ficaram sem nenhuma reserva de comida.",
+      "fontes": [
+        {
+          "titulo": "Brazilian Journal of Biology (Pompeu & Silveira, 2005)",
+          "url": "https://www.scielo.br/j/bjb/a/6myWpKw9RNhbXhb9GKbnfxF/?lang=en"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Pompeu & Silveira 2005: grupo de ataque de pelo menos 100 abelhas, cerca de 10 atacaram e 5 entraram, dispersas em 30 s; colônias fracas de M. rufiventris (cerca de 10 operárias e rainha) aparentemente destruídas, com estoques esgotados; colônias populosas (~200 campeiras) parecem capazes de se defender. | validador: conferido na fonte"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/350006111/large.jpeg",
+          "alt": "Estrutura de entrada de um ninho, escura e cheia de saliências em forma de dedos, parecida com um coral seco, presa a uma árvore. Uma abelha pequena voa à esquerda, contra o fundo de folhas desfocadas.\n\nFoto: Bruno Henrique Aranda (CC BY), via iNaturalist: https://www.inaturalist.org/observations/198564038"
+        },
+        "bluesky": {
+          "principal": "🐝 Abelha-limão\n🔬 Lestrimelitta limao\n🌳 Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Num ataque em Minas Gerais, um grupo de pelo menos 100 abelhas-limão cercou um ninho da abelha Melipona rufiventris.",
+          "resposta": "📚 Fonte: Brazilian Journal of Biology (Pompeu & Silveira, 2005)\nhttps://www.scielo.br/j/bjb/a/6myWpKw9RNhbXhb9GKbnfxF/?lang=en\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/601789\n📷 Bruno Henrique Aranda (CC BY)"
+        },
+        "x": "🐝 Abelha-limão (Lestrimelitta limao)\n\n💡 Num ataque em Minas Gerais, um grupo de pelo menos 100 abelhas-limão cercou um ninho da abelha Melipona rufiventris.",
+        "threads": "🐝 Abelha-limão\n🔬 Lestrimelitta limao\n🌳 Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Só cerca de 10 partiram para a entrada e 5 entraram, e as defensoras expulsaram as invasoras em 30 segundos. Já colônias fracas, com uns 10 operários e a rainha, foram destruídas e ficaram sem nenhuma reserva de comida.",
+        "mastodon": "🐝 Abelha-limão\n🔬 Lestrimelitta limao\n🌳 Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Só cerca de 10 partiram para a entrada e 5 entraram, e as defensoras expulsaram as invasoras em 30 segundos. Já colônias fracas, com uns 10 operários e a rainha, foram destruídas e ficaram sem nenhuma reserva de comida.\n\n#BiodiversidadeBrasileira #Insetos #Cerrado",
+        "instagram": "🐝 Abelha-limão\n🔬 Lestrimelitta limao\n🌳 Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Só cerca de 10 partiram para a entrada e 5 entraram, e as defensoras expulsaram as invasoras em 30 segundos. Já colônias fracas, com uns 10 operários e a rainha, foram destruídas e ficaram sem nenhuma reserva de comida.\n\n📚 Fontes:\nBrazilian Journal of Biology (Pompeu & Silveira, 2005): https://www.scielo.br/j/bjb/a/6myWpKw9RNhbXhb9GKbnfxF/?lang=en\n📷 Bruno Henrique Aranda (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Insetos #Cerrado"
+      }
+    },
+    {
+      "id": "abelha-limao-08",
+      "categoria": "alimentacao",
+      "curto": "O saque inclui mel, pólen, resinas e cera, além do alimento que as vítimas guardam para as larvas.",
+      "longo": "Tudo o que outras abelhas juntaram nas flores pode ir parar no ninho da abelha-limão. Como ela não visita flores, depende inteiramente do trabalho de outras colônias.",
+      "fontes": [
+        {
+          "titulo": "Brazilian Journal of Biology (Pompeu & Silveira, 2005)",
+          "url": "https://www.scielo.br/j/bjb/a/6myWpKw9RNhbXhb9GKbnfxF/?lang=en"
+        },
+        {
+          "titulo": "Behavioral Ecology and Sociobiology (James et al., 2022)",
+          "url": "https://labs.biology.ucsd.edu/nieh/papers/James2022.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Pompeu & Silveira 2005: operárias saqueiam pólen, mel, resinas e cerume de outras colônias. James et al. 2022: roubam recursos da cria e pólen de outras colônias (Sakagami & Laroca 1963; von Zuben & Nunes 2014; Grüter et al. 2016)."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/446612737/large.jpeg",
+          "alt": "Dezenas de abelhas pretas e brilhantes, de asas transparentes, se agrupam na boca oval de um tubo de entrada feito de cera marrom, ao redor da abertura escura do ninho.\n\nFoto: Jhonatan Matheus (CC BY), via iNaturalist: https://www.inaturalist.org/observations/249798286"
+        },
+        "bluesky": {
+          "principal": "🐝 Abelha-limão\n🔬 Lestrimelitta limao\n🌳 Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 O saque inclui mel, pólen, resinas e cera, além do alimento que as vítimas guardam para as larvas.",
+          "resposta": "📚 Fonte: Brazilian Journal of Biology (Pompeu & Silveira, 2005)\nhttps://www.scielo.br/j/bjb/a/6myWpKw9RNhbXhb9GKbnfxF/?lang=en\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/601789\n📷 Jhonatan Matheus (CC BY)"
+        },
+        "x": "🐝 Abelha-limão (Lestrimelitta limao)\n\n💡 O saque inclui mel, pólen, resinas e cera, além do alimento que as vítimas guardam para as larvas.",
+        "threads": "🐝 Abelha-limão\n🔬 Lestrimelitta limao\n🌳 Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Tudo o que outras abelhas juntaram nas flores pode ir parar no ninho da abelha-limão. Como ela não visita flores, depende inteiramente do trabalho de outras colônias.",
+        "mastodon": "🐝 Abelha-limão\n🔬 Lestrimelitta limao\n🌳 Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Tudo o que outras abelhas juntaram nas flores pode ir parar no ninho da abelha-limão. Como ela não visita flores, depende inteiramente do trabalho de outras colônias.\n\n#BiodiversidadeBrasileira #Insetos #Cerrado",
+        "instagram": "🐝 Abelha-limão\n🔬 Lestrimelitta limao\n🌳 Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Tudo o que outras abelhas juntaram nas flores pode ir parar no ninho da abelha-limão. Como ela não visita flores, depende inteiramente do trabalho de outras colônias.\n\n📚 Fontes:\nBrazilian Journal of Biology (Pompeu & Silveira, 2005): https://www.scielo.br/j/bjb/a/6myWpKw9RNhbXhb9GKbnfxF/?lang=en\nBehavioral Ecology and Sociobiology (James et al., 2022): https://labs.biology.ucsd.edu/nieh/papers/James2022.pdf\n📷 Jhonatan Matheus (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Insetos #Cerrado"
+      }
+    },
+    {
+      "id": "abelha-limao-09",
+      "categoria": "ciencia",
+      "curto": "Num teste com citral, operárias de Melipona quadrifasciata saíram do ninho em massa; as de M. rufiventris, não.",
+      "longo": "A fuga das defensoras pode facilitar o saque. Uma hipótese antiga diz que espécies que não se desorganizam com o citral seriam pouco atacadas, mas no mesmo estudo colônias de M. rufiventris foram saqueadas assim mesmo.",
+      "fontes": [
+        {
+          "titulo": "Brazilian Journal of Biology (Pompeu & Silveira, 2005)",
+          "url": "https://www.scielo.br/j/bjb/a/6myWpKw9RNhbXhb9GKbnfxF/?lang=en"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Pompeu & Silveira 2005: quatro colônias de cada espécie; Melipona quadrifasciata (presa conhecida) saiu em número muito maior após citral (F(2,9) = 7,87; p < 0,01); M. rufiventris sem aumento significativo (p = 0,41); hipótese de que espécies não suscetíveis ao citral raramente seriam atacadas; houve ataques bem-sucedidos a colônias fracas de M. rufiventris."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/511440390/large.jpg",
+          "alt": "Muitas abelhas pretas pequenas se reúnem na entrada larga de um ninho marrom, cercada por vários tubos e saliências de cera. Ao fundo há uma parede de tijolos claros e uma folha amarela.\n\nFoto: Paulo Mascaretti (CC0), via iNaturalist: https://www.inaturalist.org/observations/284572700"
+        },
+        "bluesky": {
+          "principal": "🐝 Abelha-limão\n🔬 Lestrimelitta limao\n🌳 Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Num teste com citral, operárias de Melipona quadrifasciata saíram do ninho em massa; as de M. rufiventris, não.",
+          "resposta": "📚 Fonte: Brazilian Journal of Biology (Pompeu & Silveira, 2005)\nhttps://www.scielo.br/j/bjb/a/6myWpKw9RNhbXhb9GKbnfxF/?lang=en\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/601789\n📷 Paulo Mascaretti (CC0)"
+        },
+        "x": "🐝 Abelha-limão (Lestrimelitta limao)\n\n💡 Num teste com citral, operárias de Melipona quadrifasciata saíram do ninho em massa; as de M. rufiventris, não.",
+        "threads": "🐝 Abelha-limão\n🔬 Lestrimelitta limao\n🌳 Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 A fuga das defensoras pode facilitar o saque. Uma hipótese antiga diz que espécies que não se desorganizam com o citral seriam pouco atacadas, mas no mesmo estudo colônias de M. rufiventris foram saqueadas assim mesmo.",
+        "mastodon": "🐝 Abelha-limão\n🔬 Lestrimelitta limao\n🌳 Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 A fuga das defensoras pode facilitar o saque. Uma hipótese antiga diz que espécies que não se desorganizam com o citral seriam pouco atacadas, mas no mesmo estudo colônias de M. rufiventris foram saqueadas assim mesmo.\n\n#BiodiversidadeBrasileira #Insetos #Cerrado",
+        "instagram": "🐝 Abelha-limão\n🔬 Lestrimelitta limao\n🌳 Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 A fuga das defensoras pode facilitar o saque. Uma hipótese antiga diz que espécies que não se desorganizam com o citral seriam pouco atacadas, mas no mesmo estudo colônias de M. rufiventris foram saqueadas assim mesmo.\n\n📚 Fontes:\nBrazilian Journal of Biology (Pompeu & Silveira, 2005): https://www.scielo.br/j/bjb/a/6myWpKw9RNhbXhb9GKbnfxF/?lang=en\n📷 Paulo Mascaretti (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Insetos #Cerrado"
+      }
+    },
+    {
+      "id": "abelha-limao-10",
+      "categoria": "habitat",
+      "curto": "Faz o ninho em ocos de árvore, com um tubo de entrada de cera grande e cheio de saliências.",
+      "longo": "Em Lavras (MG), uma colônia vivia no oco de uma árvore da família das leguminosas. Esses tubos de entrada, maiores que o comum entre as abelhas sem ferrão, deixam muito cerume exposto.",
+      "fontes": [
+        {
+          "titulo": "Acta Biologica Brasiliensia (Oliveira et al., 2026)",
+          "url": "https://seer.uftm.edu.br/revistaeletronica/index.php/acbioabras/article/download/8917/8776/51103"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Oliveira et al. 2026: colônia de L. limao no oco de uma Fabaceae; tubos de entrada 'unusually large and full of protuberances' expondo cerume (citando Sakagami & Laroca 1963). 'Maiores que o comum' interpreta 'unusually large': conferir."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/350006111/large.jpeg",
+          "alt": "Estrutura de entrada de um ninho, escura e cheia de saliências em forma de dedos, parecida com um coral seco, presa a uma árvore. Uma abelha pequena voa à esquerda, contra o fundo de folhas desfocadas.\n\nFoto: Bruno Henrique Aranda (CC BY), via iNaturalist: https://www.inaturalist.org/observations/198564038"
+        },
+        "bluesky": {
+          "principal": "🐝 Abelha-limão\n🔬 Lestrimelitta limao\n🌳 Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Faz o ninho em ocos de árvore, com um tubo de entrada de cera grande e cheio de saliências.",
+          "resposta": "📚 Fonte: Acta Biologica Brasiliensia (Oliveira et al., 2026)\nhttps://seer.uftm.edu.br/revistaeletronica/index.php/acbioabras/article/download/8917/8776/51103\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/601789\n📷 Bruno Henrique Aranda (CC BY)"
+        },
+        "x": "🐝 Abelha-limão (Lestrimelitta limao)\n\n💡 Faz o ninho em ocos de árvore, com um tubo de entrada de cera grande e cheio de saliências.",
+        "threads": "🐝 Abelha-limão\n🔬 Lestrimelitta limao\n🌳 Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Em Lavras (MG), uma colônia vivia no oco de uma árvore da família das leguminosas. Esses tubos de entrada, maiores que o comum entre as abelhas sem ferrão, deixam muito cerume exposto.",
+        "mastodon": "🐝 Abelha-limão\n🔬 Lestrimelitta limao\n🌳 Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Em Lavras (MG), uma colônia vivia no oco de uma árvore da família das leguminosas. Esses tubos de entrada, maiores que o comum entre as abelhas sem ferrão, deixam muito cerume exposto.\n\n#BiodiversidadeBrasileira #Insetos #Cerrado",
+        "instagram": "🐝 Abelha-limão\n🔬 Lestrimelitta limao\n🌳 Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Em Lavras (MG), uma colônia vivia no oco de uma árvore da família das leguminosas. Esses tubos de entrada, maiores que o comum entre as abelhas sem ferrão, deixam muito cerume exposto.\n\n📚 Fontes:\nActa Biologica Brasiliensia (Oliveira et al., 2026): https://seer.uftm.edu.br/revistaeletronica/index.php/acbioabras/article/download/8917/8776/51103\n📷 Bruno Henrique Aranda (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Insetos #Cerrado"
+      }
+    },
+    {
+      "id": "abelha-limao-11",
+      "categoria": "conservacao",
+      "curto": "Na avaliação nacional do ICMBio, a abelha-limão foi classificada como Pouco Preocupante.",
+      "longo": "A avaliação é de 2014 e está na lista do Livro Vermelho do ICMBio. A espécie não aparece na lista nacional de fauna ameaçada publicada em 2026.",
+      "fontes": [
+        {
+          "titulo": "ICMBio – Livro Vermelho (via SiBBr)",
+          "url": "https://specieslist.sibbr.gov.br/speciesListItem/list/drt1572557301581"
+        },
+        {
+          "titulo": "Portaria MMA 1.704/2026",
+          "url": "https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/saiba-mais/documentos-e-downloads/10-portaria-mma-no-1-704-de-16-de-junho-de-2026.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Cópia local do SiBBr (drt1572557301581): Lestrimelitta limao (Smith, 1863), LC, 2014. Texto extraído da Portaria 1.704/2026 sem ocorrência do gênero."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/446612737/large.jpeg",
+          "alt": "Dezenas de abelhas pretas e brilhantes, de asas transparentes, se agrupam na boca oval de um tubo de entrada feito de cera marrom, ao redor da abertura escura do ninho.\n\nFoto: Jhonatan Matheus (CC BY), via iNaturalist: https://www.inaturalist.org/observations/249798286"
+        },
+        "bluesky": {
+          "principal": "🐝 Abelha-limão\n🔬 Lestrimelitta limao\n🌳 Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Na avaliação nacional do ICMBio, a abelha-limão foi classificada como Pouco Preocupante.",
+          "resposta": "📚 Fonte: ICMBio – Livro Vermelho (via SiBBr)\nhttps://specieslist.sibbr.gov.br/speciesListItem/list/drt1572557301581\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/601789\n📷 Jhonatan Matheus (CC BY)"
+        },
+        "x": "🐝 Abelha-limão (Lestrimelitta limao)\n\n💡 Na avaliação nacional do ICMBio, a abelha-limão foi classificada como Pouco Preocupante.",
+        "threads": "🐝 Abelha-limão\n🔬 Lestrimelitta limao\n🌳 Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 A avaliação é de 2014 e está na lista do Livro Vermelho do ICMBio. A espécie não aparece na lista nacional de fauna ameaçada publicada em 2026.",
+        "mastodon": "🐝 Abelha-limão\n🔬 Lestrimelitta limao\n🌳 Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 A avaliação é de 2014 e está na lista do Livro Vermelho do ICMBio. A espécie não aparece na lista nacional de fauna ameaçada publicada em 2026.\n\n#BiodiversidadeBrasileira #Insetos #Cerrado",
+        "instagram": "🐝 Abelha-limão\n🔬 Lestrimelitta limao\n🌳 Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 A avaliação é de 2014 e está na lista do Livro Vermelho do ICMBio. A espécie não aparece na lista nacional de fauna ameaçada publicada em 2026.\n\n📚 Fontes:\nICMBio – Livro Vermelho (via SiBBr): https://specieslist.sibbr.gov.br/speciesListItem/list/drt1572557301581\nPortaria MMA 1.704/2026: https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/saiba-mais/documentos-e-downloads/10-portaria-mma-no-1-704-de-16-de-junho-de-2026.pdf\n📷 Jhonatan Matheus (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Insetos #Cerrado"
+      }
+    },
+    {
+      "id": "abelha-limao-12",
+      "categoria": "ciencia",
+      "curto": "Um estudo antigo viu abelhas atacadas ficarem paradas por instantes depois de uma mordida da abelha-limão.",
+      "longo": "O naturalista Paulo Nogueira-Neto também viu abelhas-limão lambendo vítimas mortas ou morrendo. As observações alimentam a hipótese, ainda em aberto, de que a mordida tenha algum efeito tóxico.",
+      "fontes": [
+        {
+          "titulo": "Behavioral Ecology and Sociobiology (James et al., 2022)",
+          "url": "https://labs.biology.ucsd.edu/nieh/papers/James2022.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "James et al. 2022, introdução: hipótese de toxina proposta por Nogueira-Neto (1970), que observou L. limao lambendo vítimas (Plebeia droryana) mortas ou morrendo e abelhas paradas momentaneamente após a mordida; morder tem papel-chave nos ataques. O próprio artigo trata a questão como não resolvida."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/511440390/large.jpg",
+          "alt": "Muitas abelhas pretas pequenas se reúnem na entrada larga de um ninho marrom, cercada por vários tubos e saliências de cera. Ao fundo há uma parede de tijolos claros e uma folha amarela.\n\nFoto: Paulo Mascaretti (CC0), via iNaturalist: https://www.inaturalist.org/observations/284572700"
+        },
+        "bluesky": {
+          "principal": "🐝 Abelha-limão\n🔬 Lestrimelitta limao\n🌳 Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Um estudo antigo viu abelhas atacadas ficarem paradas por instantes depois de uma mordida da abelha-limão.",
+          "resposta": "📚 Fonte: Behavioral Ecology and Sociobiology (James et al., 2022)\nhttps://labs.biology.ucsd.edu/nieh/papers/James2022.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/601789\n📷 Paulo Mascaretti (CC0)"
+        },
+        "x": "🐝 Abelha-limão (Lestrimelitta limao)\n\n💡 Um estudo antigo viu abelhas atacadas ficarem paradas por instantes depois de uma mordida da abelha-limão.",
+        "threads": "🐝 Abelha-limão\n🔬 Lestrimelitta limao\n🌳 Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 O naturalista Paulo Nogueira-Neto também viu abelhas-limão lambendo vítimas mortas ou morrendo. As observações alimentam a hipótese, ainda em aberto, de que a mordida tenha algum efeito tóxico.",
+        "mastodon": "🐝 Abelha-limão\n🔬 Lestrimelitta limao\n🌳 Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 O naturalista Paulo Nogueira-Neto também viu abelhas-limão lambendo vítimas mortas ou morrendo. As observações alimentam a hipótese, ainda em aberto, de que a mordida tenha algum efeito tóxico.\n\n#BiodiversidadeBrasileira #Insetos #Cerrado",
+        "instagram": "🐝 Abelha-limão\n🔬 Lestrimelitta limao\n🌳 Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 O naturalista Paulo Nogueira-Neto também viu abelhas-limão lambendo vítimas mortas ou morrendo. As observações alimentam a hipótese, ainda em aberto, de que a mordida tenha algum efeito tóxico.\n\n📚 Fontes:\nBehavioral Ecology and Sociobiology (James et al., 2022): https://labs.biology.ucsd.edu/nieh/papers/James2022.pdf\n📷 Paulo Mascaretti (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Insetos #Cerrado"
+      }
+    },
+    {
+      "id": "abelha-limao-13",
+      "categoria": "comportamento",
+      "curto": "Os saques não poupam nem a abelha-europeia: colônias dela podem ser reduzidas ou até destruídas.",
+      "longo": "A abelha-limão rouba também de colônias de Apis mellifera, a abelha usada na produção de mel. Já ela própria quase não defende o ninho contra invasores.",
+      "fontes": [
+        {
+          "titulo": "Acta Biologica Brasiliensia (Oliveira et al., 2026)",
+          "url": "https://seer.uftm.edu.br/revistaeletronica/index.php/acbioabras/article/download/8917/8776/51103"
+        },
+        {
+          "titulo": "Brazilian Journal of Biology (Pompeu & Silveira, 2005)",
+          "url": "https://www.scielo.br/j/bjb/a/6myWpKw9RNhbXhb9GKbnfxF/?lang=en"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Oliveira et al. 2026: L. limao invade colônias, inclusive de A. mellifera, que podem ser reduzidas ou dizimadas; falta de agressão defensiva observada nas operárias de L. limao. Pompeu & Silveira 2005: saqueia também colônias de Apis mellifera."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/350006111/large.jpeg",
+          "alt": "Estrutura de entrada de um ninho, escura e cheia de saliências em forma de dedos, parecida com um coral seco, presa a uma árvore. Uma abelha pequena voa à esquerda, contra o fundo de folhas desfocadas.\n\nFoto: Bruno Henrique Aranda (CC BY), via iNaturalist: https://www.inaturalist.org/observations/198564038"
+        },
+        "bluesky": {
+          "principal": "🐝 Abelha-limão\n🔬 Lestrimelitta limao\n🌳 Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Os saques não poupam nem a abelha-europeia: colônias dela podem ser reduzidas ou até destruídas.",
+          "resposta": "📚 Fonte: Acta Biologica Brasiliensia (Oliveira et al., 2026)\nhttps://seer.uftm.edu.br/revistaeletronica/index.php/acbioabras/article/download/8917/8776/51103\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/601789\n📷 Bruno Henrique Aranda (CC BY)"
+        },
+        "x": "🐝 Abelha-limão (Lestrimelitta limao)\n\n💡 Os saques não poupam nem a abelha-europeia: colônias dela podem ser reduzidas ou até destruídas.",
+        "threads": "🐝 Abelha-limão\n🔬 Lestrimelitta limao\n🌳 Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 A abelha-limão rouba também de colônias de Apis mellifera, a abelha usada na produção de mel. Já ela própria quase não defende o ninho contra invasores.",
+        "mastodon": "🐝 Abelha-limão\n🔬 Lestrimelitta limao\n🌳 Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 A abelha-limão rouba também de colônias de Apis mellifera, a abelha usada na produção de mel. Já ela própria quase não defende o ninho contra invasores.\n\n#BiodiversidadeBrasileira #Insetos #Cerrado",
+        "instagram": "🐝 Abelha-limão\n🔬 Lestrimelitta limao\n🌳 Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 A abelha-limão rouba também de colônias de Apis mellifera, a abelha usada na produção de mel. Já ela própria quase não defende o ninho contra invasores.\n\n📚 Fontes:\nActa Biologica Brasiliensia (Oliveira et al., 2026): https://seer.uftm.edu.br/revistaeletronica/index.php/acbioabras/article/download/8917/8776/51103\nBrazilian Journal of Biology (Pompeu & Silveira, 2005): https://www.scielo.br/j/bjb/a/6myWpKw9RNhbXhb9GKbnfxF/?lang=en\n📷 Bruno Henrique Aranda (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Insetos #Cerrado"
+      }
+    },
+    {
+      "id": "abelha-limao-14",
+      "categoria": "cultura",
+      "curto": "Também é chamada de irati, iratim, iriti e eira-aquaietá, nomes reunidos no Catálogo Moure de abelhas.",
+      "longo": "O catálogo lista ainda variações como irutim, limão-canudo e mombuca, colhidas em diferentes obras sobre a espécie.",
+      "fontes": [
+        {
+          "titulo": "Catálogo Moure",
+          "url": "https://moure.cria.org.br/catalogue?id=118496"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Catálogo Moure (Lestrimelitta limao): nomes 'eira-aquaietá', 'eira-aquai-etá', 'irati', 'iriti', 'irutim', 'limão' e, nas referências, 'iratim', 'limão-canudo', 'mombuca', 'abelha limão' entre outros. Não afirmei origem tupi dos nomes por falta de fonte lida."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/446612737/large.jpeg",
+          "alt": "Dezenas de abelhas pretas e brilhantes, de asas transparentes, se agrupam na boca oval de um tubo de entrada feito de cera marrom, ao redor da abertura escura do ninho.\n\nFoto: Jhonatan Matheus (CC BY), via iNaturalist: https://www.inaturalist.org/observations/249798286"
+        },
+        "bluesky": {
+          "principal": "🐝 Abelha-limão\n🔬 Lestrimelitta limao\n🌳 Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Também é chamada de irati, iratim, iriti e eira-aquaietá, nomes reunidos no Catálogo Moure de abelhas.",
+          "resposta": "📚 Fonte: Catálogo Moure\nhttps://moure.cria.org.br/catalogue?id=118496\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/601789\n📷 Jhonatan Matheus (CC BY)"
+        },
+        "x": "🐝 Abelha-limão (Lestrimelitta limao)\n\n💡 Também é chamada de irati, iratim, iriti e eira-aquaietá, nomes reunidos no Catálogo Moure de abelhas.",
+        "threads": "🐝 Abelha-limão\n🔬 Lestrimelitta limao\n🌳 Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 O catálogo lista ainda variações como irutim, limão-canudo e mombuca, colhidas em diferentes obras sobre a espécie.",
+        "mastodon": "🐝 Abelha-limão\n🔬 Lestrimelitta limao\n🌳 Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 O catálogo lista ainda variações como irutim, limão-canudo e mombuca, colhidas em diferentes obras sobre a espécie.\n\n#BiodiversidadeBrasileira #Insetos #Cerrado",
+        "instagram": "🐝 Abelha-limão\n🔬 Lestrimelitta limao\n🌳 Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 O catálogo lista ainda variações como irutim, limão-canudo e mombuca, colhidas em diferentes obras sobre a espécie.\n\n📚 Fontes:\nCatálogo Moure: https://moure.cria.org.br/catalogue?id=118496\n📷 Jhonatan Matheus (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Insetos #Cerrado"
+      }
+    },
+    {
+      "id": "abelha-limao-15",
+      "categoria": "ciencia",
+      "curto": "Para afastar defensoras, ela parece usar outros cheiros além do citral, vindos das glândulas labiais.",
+      "longo": "Num estudo de 2016, dois compostos dessas glândulas fizeram campeiras e guardas da abelha Frieseomelitta varia recuarem para dentro do ninho. Isso sugere que o citral não é a única arma química dos saques.",
+      "fontes": [
+        {
+          "titulo": "Behavioral Ecology and Sociobiology (James et al., 2022)",
+          "url": "https://labs.biology.ucsd.edu/nieh/papers/James2022.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "James et al. 2022 cita von Zuben et al. 2016 (Insectes Sociaux): extratos das glândulas labiais de L. limao fazem operárias de F. varia recuarem; compostos hexadecil acetato e 9-hexadecenil acetato repeliram campeiras e guardas."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/511440390/large.jpg",
+          "alt": "Muitas abelhas pretas pequenas se reúnem na entrada larga de um ninho marrom, cercada por vários tubos e saliências de cera. Ao fundo há uma parede de tijolos claros e uma folha amarela.\n\nFoto: Paulo Mascaretti (CC0), via iNaturalist: https://www.inaturalist.org/observations/284572700"
+        },
+        "bluesky": {
+          "principal": "🐝 Abelha-limão\n🔬 Lestrimelitta limao\n🌳 Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Para afastar defensoras, ela parece usar outros cheiros além do citral, vindos das glândulas labiais.",
+          "resposta": "📚 Fonte: Behavioral Ecology and Sociobiology (James et al., 2022)\nhttps://labs.biology.ucsd.edu/nieh/papers/James2022.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/601789\n📷 Paulo Mascaretti (CC0)"
+        },
+        "x": "🐝 Abelha-limão (Lestrimelitta limao)\n\n💡 Para afastar defensoras, ela parece usar outros cheiros além do citral, vindos das glândulas labiais.",
+        "threads": "🐝 Abelha-limão\n🔬 Lestrimelitta limao\n🌳 Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Num estudo de 2016, dois compostos dessas glândulas fizeram campeiras e guardas da abelha Frieseomelitta varia recuarem para dentro do ninho. Isso sugere que o citral não é a única arma química dos saques.",
+        "mastodon": "🐝 Abelha-limão\n🔬 Lestrimelitta limao\n🌳 Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Num estudo de 2016, dois compostos dessas glândulas fizeram campeiras e guardas da abelha Frieseomelitta varia recuarem para dentro do ninho. Isso sugere que o citral não é a única arma química dos saques.\n\n#BiodiversidadeBrasileira #Insetos #Cerrado",
+        "instagram": "🐝 Abelha-limão\n🔬 Lestrimelitta limao\n🌳 Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Num estudo de 2016, dois compostos dessas glândulas fizeram campeiras e guardas da abelha Frieseomelitta varia recuarem para dentro do ninho. Isso sugere que o citral não é a única arma química dos saques.\n\n📚 Fontes:\nBehavioral Ecology and Sociobiology (James et al., 2022): https://labs.biology.ucsd.edu/nieh/papers/James2022.pdf\n📷 Paulo Mascaretti (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Insetos #Cerrado"
+      }
+    },
+    {
+      "id": "abelha-limao-16",
+      "categoria": "comportamento",
+      "curto": "Costuma vencer até vítimas maiores ou com mais defensoras, e pode voltar a atacar a mesma colônia.",
+      "longo": "Como precisa saquear para sobreviver, a abelha-limão em geral leva a melhor. Para as vítimas, reconhecer o cheiro dela ajuda a escolher a resposta: fugir, contra-atacar ou resistir de outras formas.",
+      "fontes": [
+        {
+          "titulo": "Behavioral Ecology and Sociobiology (James et al., 2022)",
+          "url": "https://labs.biology.ucsd.edu/nieh/papers/James2022.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "James et al. 2022, introdução: Lestrimelitta pode atacar repetidamente as mesmas colônias (Sakagami et al. 1993); vítimas podem associar o feromônio ao ataque e escolher fugir, contra-atacar ou resistir; Lestrimelitta precisa saquear para sobreviver e geralmente vence, mesmo contra abelhas maiores ou defesas mais numerosas."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/350006111/large.jpeg",
+          "alt": "Estrutura de entrada de um ninho, escura e cheia de saliências em forma de dedos, parecida com um coral seco, presa a uma árvore. Uma abelha pequena voa à esquerda, contra o fundo de folhas desfocadas.\n\nFoto: Bruno Henrique Aranda (CC BY), via iNaturalist: https://www.inaturalist.org/observations/198564038"
+        },
+        "bluesky": {
+          "principal": "🐝 Abelha-limão\n🔬 Lestrimelitta limao\n🌳 Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Costuma vencer até vítimas maiores ou com mais defensoras, e pode voltar a atacar a mesma colônia.",
+          "resposta": "📚 Fonte: Behavioral Ecology and Sociobiology (James et al., 2022)\nhttps://labs.biology.ucsd.edu/nieh/papers/James2022.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/601789\n📷 Bruno Henrique Aranda (CC BY)"
+        },
+        "x": "🐝 Abelha-limão (Lestrimelitta limao)\n\n💡 Costuma vencer até vítimas maiores ou com mais defensoras, e pode voltar a atacar a mesma colônia.",
+        "threads": "🐝 Abelha-limão\n🔬 Lestrimelitta limao\n🌳 Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Como precisa saquear para sobreviver, a abelha-limão em geral leva a melhor. Para as vítimas, reconhecer o cheiro dela ajuda a escolher a resposta: fugir, contra-atacar ou resistir de outras formas.",
+        "mastodon": "🐝 Abelha-limão\n🔬 Lestrimelitta limao\n🌳 Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Como precisa saquear para sobreviver, a abelha-limão em geral leva a melhor. Para as vítimas, reconhecer o cheiro dela ajuda a escolher a resposta: fugir, contra-atacar ou resistir de outras formas.\n\n#BiodiversidadeBrasileira #Insetos #Cerrado",
+        "instagram": "🐝 Abelha-limão\n🔬 Lestrimelitta limao\n🌳 Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Como precisa saquear para sobreviver, a abelha-limão em geral leva a melhor. Para as vítimas, reconhecer o cheiro dela ajuda a escolher a resposta: fugir, contra-atacar ou resistir de outras formas.\n\n📚 Fontes:\nBehavioral Ecology and Sociobiology (James et al., 2022): https://labs.biology.ucsd.edu/nieh/papers/James2022.pdf\n📷 Bruno Henrique Aranda (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Insetos #Cerrado"
+      }
+    },
+    {
+      "id": "abelha-limao-17",
+      "categoria": "ciencia",
+      "curto": "Quem descreveu a espécie, em 1863, achou que os exemplares eram machos, mas eles eram operárias.",
+      "longo": "O nome original era Trigona limao, dado por Frederick Smith a partir de material do Brasil. Muitos registros antigos fora do país, como na Colômbia, são hoje considerados de outras espécies do gênero.",
+      "fontes": [
+        {
+          "titulo": "Catálogo Moure",
+          "url": "https://moure.cria.org.br/catalogue?id=118496"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Catálogo Moure: nome original Trigona limao Smith, 1863, de material brasileiro, lectótipo no Natural History Museum (Londres); Smith tomou operárias por machos (Marchi & Melo 2004); registros na Colômbia e no Amazonas marcados como erro."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/446612737/large.jpeg",
+          "alt": "Dezenas de abelhas pretas e brilhantes, de asas transparentes, se agrupam na boca oval de um tubo de entrada feito de cera marrom, ao redor da abertura escura do ninho.\n\nFoto: Jhonatan Matheus (CC BY), via iNaturalist: https://www.inaturalist.org/observations/249798286"
+        },
+        "bluesky": {
+          "principal": "🐝 Abelha-limão\n🔬 Lestrimelitta limao\n🌳 Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Quem descreveu a espécie, em 1863, achou que os exemplares eram machos, mas eles eram operárias.",
+          "resposta": "📚 Fonte: Catálogo Moure\nhttps://moure.cria.org.br/catalogue?id=118496\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/601789\n📷 Jhonatan Matheus (CC BY)"
+        },
+        "x": "🐝 Abelha-limão (Lestrimelitta limao)\n\n💡 Quem descreveu a espécie, em 1863, achou que os exemplares eram machos, mas eles eram operárias.",
+        "threads": "🐝 Abelha-limão\n🔬 Lestrimelitta limao\n🌳 Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 O nome original era Trigona limao, dado por Frederick Smith a partir de material do Brasil. Muitos registros antigos fora do país, como na Colômbia, são hoje considerados de outras espécies do gênero.",
+        "mastodon": "🐝 Abelha-limão\n🔬 Lestrimelitta limao\n🌳 Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 O nome original era Trigona limao, dado por Frederick Smith a partir de material do Brasil. Muitos registros antigos fora do país, como na Colômbia, são hoje considerados de outras espécies do gênero.\n\n#BiodiversidadeBrasileira #Insetos #Cerrado",
+        "instagram": "🐝 Abelha-limão\n🔬 Lestrimelitta limao\n🌳 Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 O nome original era Trigona limao, dado por Frederick Smith a partir de material do Brasil. Muitos registros antigos fora do país, como na Colômbia, são hoje considerados de outras espécies do gênero.\n\n📚 Fontes:\nCatálogo Moure: https://moure.cria.org.br/catalogue?id=118496\n📷 Jhonatan Matheus (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Insetos #Cerrado"
+      }
+    },
+    {
+      "id": "abelha-limao-18",
+      "categoria": "habitat",
+      "curto": "Pelo Catálogo Moure, vive na Bahia, Ceará, Distrito Federal, Goiás, Maranhão, Minas Gerais, Rondônia e São Paulo.",
+      "longo": "Em Lavras (MG), foi registrada numa região de transição entre a Mata Atlântica e o Cerrado. Outras abelhas do mesmo gênero, muito parecidas, ocorrem em outras partes do país.",
+      "fontes": [
+        {
+          "titulo": "Catálogo Moure",
+          "url": "https://moure.cria.org.br/catalogue?id=118496"
+        },
+        {
+          "titulo": "Acta Biologica Brasiliensia (Oliveira et al., 2026)",
+          "url": "https://seer.uftm.edu.br/revistaeletronica/index.php/acbioabras/article/download/8917/8776/51103"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Catálogo Moure: distribuição BA, CE, DF, GO, MA, MG, RO, SP; referências apontam L. rufipes, L. sulina e L. tropica para registros confundidos. Oliveira et al. 2026: registro em Lavras, transição Mata Atlântica–Cerrado. Pompeu & Silveira 2005: o gênero tem pelo menos quatro espécies no Brasil."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/511440390/large.jpg",
+          "alt": "Muitas abelhas pretas pequenas se reúnem na entrada larga de um ninho marrom, cercada por vários tubos e saliências de cera. Ao fundo há uma parede de tijolos claros e uma folha amarela.\n\nFoto: Paulo Mascaretti (CC0), via iNaturalist: https://www.inaturalist.org/observations/284572700"
+        },
+        "bluesky": {
+          "principal": "🐝 Abelha-limão\n🔬 Lestrimelitta limao\n🌳 Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Pelo Catálogo Moure, vive na Bahia, Ceará, Distrito Federal, Goiás, Maranhão, Minas Gerais, Rondônia e São Paulo.",
+          "resposta": "📚 Fonte: Catálogo Moure\nhttps://moure.cria.org.br/catalogue?id=118496\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/601789\n📷 Paulo Mascaretti (CC0)"
+        },
+        "x": "🐝 Abelha-limão (Lestrimelitta limao)\n\n💡 Pelo Catálogo Moure, vive na Bahia, Ceará, Distrito Federal, Goiás, Maranhão, Minas Gerais, Rondônia e São Paulo.",
+        "threads": "🐝 Abelha-limão\n🔬 Lestrimelitta limao\n🌳 Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Em Lavras (MG), foi registrada numa região de transição entre a Mata Atlântica e o Cerrado. Outras abelhas do mesmo gênero, muito parecidas, ocorrem em outras partes do país.",
+        "mastodon": "🐝 Abelha-limão\n🔬 Lestrimelitta limao\n🌳 Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Em Lavras (MG), foi registrada numa região de transição entre a Mata Atlântica e o Cerrado. Outras abelhas do mesmo gênero, muito parecidas, ocorrem em outras partes do país.\n\n#BiodiversidadeBrasileira #Insetos #Cerrado",
+        "instagram": "🐝 Abelha-limão\n🔬 Lestrimelitta limao\n🌳 Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Em Lavras (MG), foi registrada numa região de transição entre a Mata Atlântica e o Cerrado. Outras abelhas do mesmo gênero, muito parecidas, ocorrem em outras partes do país.\n\n📚 Fontes:\nCatálogo Moure: https://moure.cria.org.br/catalogue?id=118496\nActa Biologica Brasiliensia (Oliveira et al., 2026): https://seer.uftm.edu.br/revistaeletronica/index.php/acbioabras/article/download/8917/8776/51103\n📷 Paulo Mascaretti (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Insetos #Cerrado"
+      }
+    }
+  ],
+  "atualizado_em": "2026-12-10",
+  "inaturalist_taxon_id": 601789,
+  "ids": {
+    "jbrj": "80803",
+    "inaturalist": 601789,
+    "wikidata": "Q3204879"
+  }
+}

@@ -1,0 +1,804 @@
+{
+  "id": "soco-dorminhoco",
+  "nome": "socó-dorminhoco",
+  "artigo": "o",
+  "cientifico": "Nycticorax nycticorax",
+  "grupo": "ave",
+  "emoji": "🐦",
+  "tipo": "conhecida",
+  "outros_nomes": [
+    "savacu",
+    "sabacu",
+    "garça-da-noite",
+    "garça-cinzenta",
+    "taquari",
+    "taiaçu",
+    "dorminhoco",
+    "savacu-de-coroa"
+  ],
+  "biomas": [
+    "Amazônia",
+    "Caatinga",
+    "Cerrado",
+    "Mata Atlântica",
+    "Pampa",
+    "Pantanal",
+    "Marinho-costeiro"
+  ],
+  "endemica_brasil": false,
+  "status_brasil": {
+    "sigla": "LC",
+    "fonte": {
+      "titulo": "ICMBio – Livro Vermelho (via SiBBr)",
+      "url": "https://specieslist.sibbr.gov.br/speciesListItem/list/drt1572557301581"
+    },
+    "nota": "Pouco Preocupante (LC) na avaliação nacional do ICMBio (ano 2014 no cache local da lista do SiBBr drt1572557301581, conferido em 10/12/2026). Não consta da Portaria MMA 1.704/2026 (conferido no texto extraído do PDF: nenhum Nycticorax). Na IUCN é LC (WikiAves, Animal Diversity Web, Audubon). Biomas: o WikiAves diz que ocorre em quase todo o Brasil, em beiras de lagos, rios e costões rochosos do mar, e a subespécie hoactli em todo o país; há colônias reprodutivas em ilhas do litoral de Santa Catarina (Biotemas 2014). Não achei uma lista oficial por bioma: marquei todos, com o Marinho-costeiro pelas colônias em ilhas costeiras e estuários."
+  },
+  "fotos": [
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/612130555/large.jpg",
+      "autor": "Donald Davesne",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/336808961",
+      "largura": 2048,
+      "altura": 1365,
+      "descricao": "Um socó-dorminhoco adulto pousado num galho de árvore contra o céu azul, de perfil para a direita. Tem o alto da cabeça e as costas pretos, o rosto e o peito brancos, as asas cinzentas e o olho vermelho vivo."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/376452351/large.jpg",
+      "autor": "Lindolfo Souto",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/213021781",
+      "largura": 2048,
+      "altura": 1465,
+      "descricao": "Um socó-dorminhoco adulto sobre uma pedra à beira da água, segurando no bico um peixe grande e prateado. As pernas amareladas estão abertas, e há uma pena branca fina saindo da nuca."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/479458185/large.jpg",
+      "autor": "Luciano Silveira",
+      "licenca": "cc-by-sa",
+      "link": "https://www.inaturalist.org/observations/266839960",
+      "largura": 2048,
+      "altura": 1366,
+      "descricao": "Close da cabeça de um socó-dorminhoco jovem, de perfil para a esquerda. A plumagem é marrom com listras e pintas claras, o olho é amarelo-alaranjado e o bico é escuro e grosso."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/196543027/large.jpeg",
+      "autor": "Rodrigo Paiva Lázaro",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/116434906",
+      "largura": 1024,
+      "altura": 874,
+      "descricao": "Um socó-dorminhoco adulto empoleirado num galho no meio de folhas verdes, com o corpo encolhido. A coroa e as costas são pretas, o peito é branco, o olho é vermelho e há uma pena branca longa na nuca."
+    }
+  ],
+  "fatos": [
+    {
+      "id": "soco-dorminhoco-01",
+      "categoria": "reproducao",
+      "curto": "Os adultos não reconhecem os próprios filhotes e aceitam cuidar de filhotes vindos de outros ninhos.",
+      "longo": "Nas colônias, com muitos ninhos juntos, os pais chocam e alimentam filhotes que não são deles. Os jovens saem do ninho por volta de duas semanas, ficam por perto e, com 6 a 7 semanas, já voam bem.",
+      "fontes": [
+        {
+          "titulo": "Animal Diversity Web (Univ. de Michigan)",
+          "url": "https://animaldiversity.org/accounts/Nycticorax_nycticorax/"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "ADW: adultos não reconhecem os próprios filhotes e aceitam e chocam filhotes de outros ninhos; saem do ninho após 2 semanas e voam bem com 6-7 semanas | validador: conferido na fonte"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/612130555/large.jpg",
+          "alt": "Um socó-dorminhoco adulto pousado num galho de árvore contra o céu azul, de perfil para a direita. Tem o alto da cabeça e as costas pretos, o rosto e o peito brancos, as asas cinzentas e o olho vermelho vivo.\n\nFoto: Donald Davesne (CC BY), via iNaturalist: https://www.inaturalist.org/observations/336808961"
+        },
+        "bluesky": {
+          "principal": "🐦 Socó-dorminhoco\n🔬 Nycticorax nycticorax\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Os adultos não reconhecem os próprios filhotes e aceitam cuidar de filhotes vindos de outros ninhos.",
+          "resposta": "📚 Fonte: Animal Diversity Web (Univ. de Michigan)\nhttps://animaldiversity.org/accounts/Nycticorax_nycticorax/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/4981\n📷 Donald Davesne (CC BY)"
+        },
+        "x": "🐦 Socó-dorminhoco (Nycticorax nycticorax)\n\n💡 Os adultos não reconhecem os próprios filhotes e aceitam cuidar de filhotes vindos de outros ninhos.",
+        "threads": "🐦 Socó-dorminhoco\n🔬 Nycticorax nycticorax\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Nas colônias, com muitos ninhos juntos, os pais chocam e alimentam filhotes que não são deles. Os jovens saem do ninho por volta de duas semanas, ficam por perto e, com 6 a 7 semanas, já voam bem.",
+        "mastodon": "🐦 Socó-dorminhoco\n🔬 Nycticorax nycticorax\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Nas colônias, com muitos ninhos juntos, os pais chocam e alimentam filhotes que não são deles. Os jovens saem do ninho por volta de duas semanas, ficam por perto e, com 6 a 7 semanas, já voam bem.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Socó-dorminhoco\n🔬 Nycticorax nycticorax\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Nas colônias, com muitos ninhos juntos, os pais chocam e alimentam filhotes que não são deles. Os jovens saem do ninho por volta de duas semanas, ficam por perto e, com 6 a 7 semanas, já voam bem.\n\n📚 Fontes:\nAnimal Diversity Web (Univ. de Michigan): https://animaldiversity.org/accounts/Nycticorax_nycticorax/\n📷 Donald Davesne (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "soco-dorminhoco-02",
+      "categoria": "comportamento",
+      "curto": "Dorme com o bico apontado para cima, encostado no peito.",
+      "longo": "Passa boa parte do dia descansando em galhos de árvores grandes, perto da água, e fica ativo no fim da tarde e à noite. Daí vem o nome dorminhoco.",
+      "fontes": [
+        {
+          "titulo": "Prefeitura de São Paulo – SVMA",
+          "url": "https://prefeitura.sp.gov.br/meio_ambiente/w/servicos/fauna/especies_da_cidade/11282"
+        },
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/soco-dorminhoco"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "SVMA: curiosidade, dorme com o bico apontado para cima contra o peito; ativo à noite e ao entardecer, de dia descansa em galhos de árvores grandes; WikiAves: o nome vem do hábito de dormir boa parte do dia"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/376452351/large.jpg",
+          "alt": "Um socó-dorminhoco adulto sobre uma pedra à beira da água, segurando no bico um peixe grande e prateado. As pernas amareladas estão abertas, e há uma pena branca fina saindo da nuca.\n\nFoto: Lindolfo Souto (CC BY), via iNaturalist: https://www.inaturalist.org/observations/213021781"
+        },
+        "bluesky": {
+          "principal": "🐦 Socó-dorminhoco\n🔬 Nycticorax nycticorax\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Dorme com o bico apontado para cima, encostado no peito.",
+          "resposta": "📚 Fonte: Prefeitura de São Paulo – SVMA\nhttps://prefeitura.sp.gov.br/meio_ambiente/w/servicos/fauna/especies_da_cidade/11282\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/4981\n📷 Lindolfo Souto (CC BY)"
+        },
+        "x": "🐦 Socó-dorminhoco (Nycticorax nycticorax)\n\n💡 Dorme com o bico apontado para cima, encostado no peito.",
+        "threads": "🐦 Socó-dorminhoco\n🔬 Nycticorax nycticorax\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Passa boa parte do dia descansando em galhos de árvores grandes, perto da água, e fica ativo no fim da tarde e à noite. Daí vem o nome dorminhoco.",
+        "mastodon": "🐦 Socó-dorminhoco\n🔬 Nycticorax nycticorax\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Passa boa parte do dia descansando em galhos de árvores grandes, perto da água, e fica ativo no fim da tarde e à noite. Daí vem o nome dorminhoco.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Socó-dorminhoco\n🔬 Nycticorax nycticorax\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Passa boa parte do dia descansando em galhos de árvores grandes, perto da água, e fica ativo no fim da tarde e à noite. Daí vem o nome dorminhoco.\n\n📚 Fontes:\nPrefeitura de São Paulo – SVMA: https://prefeitura.sp.gov.br/meio_ambiente/w/servicos/fauna/especies_da_cidade/11282\nWikiAves: https://www.wikiaves.com.br/wiki/soco-dorminhoco\n📷 Lindolfo Souto (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "soco-dorminhoco-03",
+      "categoria": "comportamento",
+      "curto": "Aprendeu a aproveitar peixes jogados fora por pescadores, e em alguns pesqueiros chega a pegá-los da mão das pessoas.",
+      "longo": "O socó-dorminhoco se adapta bem a ambientes com gente. Em pesqueiros, alguns indivíduos se aproximam dos pescadores à espera de peixes descartados.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/soco-dorminhoco"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves, Alimentação e Curiosidades: aprendeu a pegar peixes descartados por pescadores; em alguns pesqueiros pega peixes da mão das pessoas"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/479458185/large.jpg",
+          "alt": "Close da cabeça de um socó-dorminhoco jovem, de perfil para a esquerda. A plumagem é marrom com listras e pintas claras, o olho é amarelo-alaranjado e o bico é escuro e grosso.\n\nFoto: Luciano Silveira (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/266839960"
+        },
+        "bluesky": {
+          "principal": "🐦 Socó-dorminhoco\n🔬 Nycticorax nycticorax\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Aprendeu a aproveitar peixes jogados fora por pescadores, e em alguns pesqueiros chega a pegá-los da mão das pessoas.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/soco-dorminhoco\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/4981\n📷 Luciano Silveira (CC BY-SA)"
+        },
+        "x": "🐦 Socó-dorminhoco (Nycticorax nycticorax)\n\n💡 Aprendeu a aproveitar peixes jogados fora por pescadores, e em alguns pesqueiros chega a pegá-los da mão das pessoas.",
+        "threads": "🐦 Socó-dorminhoco\n🔬 Nycticorax nycticorax\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 O socó-dorminhoco se adapta bem a ambientes com gente. Em pesqueiros, alguns indivíduos se aproximam dos pescadores à espera de peixes descartados.",
+        "mastodon": "🐦 Socó-dorminhoco\n🔬 Nycticorax nycticorax\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 O socó-dorminhoco se adapta bem a ambientes com gente. Em pesqueiros, alguns indivíduos se aproximam dos pescadores à espera de peixes descartados.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Socó-dorminhoco\n🔬 Nycticorax nycticorax\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 O socó-dorminhoco se adapta bem a ambientes com gente. Em pesqueiros, alguns indivíduos se aproximam dos pescadores à espera de peixes descartados.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/soco-dorminhoco\n📷 Luciano Silveira (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "soco-dorminhoco-04",
+      "categoria": "cultura",
+      "curto": "Nycticorax quer dizer \"corvo da noite\", nome de uma ave de mau agouro citada por Aristóteles.",
+      "longo": "O nome científico vem do grego e junta noite e corvo. Na Grécia antiga, a ave noturna citada por Aristóteles era tida como sinal de mau agouro, crença que não tem base na biologia do socó.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/soco-dorminhoco"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves, etimologia: do grego nux (noite) e korax (corvo), 'corvo da noite', ave de mau agouro mencionada por Aristóteles"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/196543027/large.jpeg",
+          "alt": "Um socó-dorminhoco adulto empoleirado num galho no meio de folhas verdes, com o corpo encolhido. A coroa e as costas são pretas, o peito é branco, o olho é vermelho e há uma pena branca longa na nuca.\n\nFoto: Rodrigo Paiva Lázaro (CC BY), via iNaturalist: https://www.inaturalist.org/observations/116434906"
+        },
+        "bluesky": {
+          "principal": "🐦 Socó-dorminhoco\n🔬 Nycticorax nycticorax\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Nycticorax quer dizer \"corvo da noite\", nome de uma ave de mau agouro citada por Aristóteles.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/soco-dorminhoco\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/4981\n📷 Rodrigo Paiva Lázaro (CC BY)"
+        },
+        "x": "🐦 Socó-dorminhoco (Nycticorax nycticorax)\n\n💡 Nycticorax quer dizer \"corvo da noite\", nome de uma ave de mau agouro citada por Aristóteles.",
+        "threads": "🐦 Socó-dorminhoco\n🔬 Nycticorax nycticorax\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 O nome científico vem do grego e junta noite e corvo. Na Grécia antiga, a ave noturna citada por Aristóteles era tida como sinal de mau agouro, crença que não tem base na biologia do socó.",
+        "mastodon": "🐦 Socó-dorminhoco\n🔬 Nycticorax nycticorax\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 O nome científico vem do grego e junta noite e corvo. Na Grécia antiga, a ave noturna citada por Aristóteles era tida como sinal de mau agouro, crença que não tem base na biologia do socó.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Socó-dorminhoco\n🔬 Nycticorax nycticorax\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 O nome científico vem do grego e junta noite e corvo. Na Grécia antiga, a ave noturna citada por Aristóteles era tida como sinal de mau agouro, crença que não tem base na biologia do socó.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/soco-dorminhoco\n📷 Rodrigo Paiva Lázaro (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "soco-dorminhoco-05",
+      "categoria": "alimentacao",
+      "curto": "Para atrair peixes, pode abrir e fechar o bico bem rápido dentro da água, causando uma agitação.",
+      "longo": "Esse comportamento, chamado de vibração do bico, cria uma perturbação na água que pode chamar a atenção das presas. Na maior parte do tempo, porém, ele caça parado à espera.",
+      "fontes": [
+        {
+          "titulo": "Animal Diversity Web (Univ. de Michigan)",
+          "url": "https://animaldiversity.org/accounts/Nycticorax_nycticorax/"
+        },
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/soco-dorminhoco"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "ADW: 'bill vibrating', abrir e fechar o bico rapidamente na água, criando perturbação que pode atrair presas; WikiAves: principal técnica é a de senta-e-espera | validador: conferido na fonte"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/612130555/large.jpg",
+          "alt": "Um socó-dorminhoco adulto pousado num galho de árvore contra o céu azul, de perfil para a direita. Tem o alto da cabeça e as costas pretos, o rosto e o peito brancos, as asas cinzentas e o olho vermelho vivo.\n\nFoto: Donald Davesne (CC BY), via iNaturalist: https://www.inaturalist.org/observations/336808961"
+        },
+        "bluesky": {
+          "principal": "🐦 Socó-dorminhoco\n🔬 Nycticorax nycticorax\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Para atrair peixes, pode abrir e fechar o bico bem rápido dentro da água, causando uma agitação.",
+          "resposta": "📚 Fonte: Animal Diversity Web (Univ. de Michigan)\nhttps://animaldiversity.org/accounts/Nycticorax_nycticorax/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/4981\n📷 Donald Davesne (CC BY)"
+        },
+        "x": "🐦 Socó-dorminhoco (Nycticorax nycticorax)\n\n💡 Para atrair peixes, pode abrir e fechar o bico bem rápido dentro da água, causando uma agitação.",
+        "threads": "🐦 Socó-dorminhoco\n🔬 Nycticorax nycticorax\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Esse comportamento, chamado de vibração do bico, cria uma perturbação na água que pode chamar a atenção das presas. Na maior parte do tempo, porém, ele caça parado à espera.",
+        "mastodon": "🐦 Socó-dorminhoco\n🔬 Nycticorax nycticorax\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Esse comportamento, chamado de vibração do bico, cria uma perturbação na água que pode chamar a atenção das presas. Na maior parte do tempo, porém, ele caça parado à espera.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Socó-dorminhoco\n🔬 Nycticorax nycticorax\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Esse comportamento, chamado de vibração do bico, cria uma perturbação na água que pode chamar a atenção das presas. Na maior parte do tempo, porém, ele caça parado à espera.\n\n📚 Fontes:\nAnimal Diversity Web (Univ. de Michigan): https://animaldiversity.org/accounts/Nycticorax_nycticorax/\nWikiAves: https://www.wikiaves.com.br/wiki/soco-dorminhoco\n📷 Donald Davesne (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "soco-dorminhoco-06",
+      "categoria": "habitat",
+      "curto": "É uma ave cosmopolita: faz ninho em todos os continentes, menos na Austrália e na Antártida.",
+      "longo": "No Brasil ocorre em quase todo o território, e a espécie vai do sul do Canadá à Terra do Fogo, além de Europa, Ásia e África. Há quatro subespécies, e a que vive no Brasil é a hoactli.",
+      "fontes": [
+        {
+          "titulo": "Audubon",
+          "url": "https://www.audubon.org/field-guide/bird/black-crowned-night-heron"
+        },
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/soco-dorminhoco"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Audubon: 'A cosmopolitan species, nesting on every continent except Australia and Antarctica'; WikiAves: quase todo o Brasil, do sul do Canadá à Terra do Fogo e Velho Mundo; 4 subespécies, hoactli em todo o Brasil"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/376452351/large.jpg",
+          "alt": "Um socó-dorminhoco adulto sobre uma pedra à beira da água, segurando no bico um peixe grande e prateado. As pernas amareladas estão abertas, e há uma pena branca fina saindo da nuca.\n\nFoto: Lindolfo Souto (CC BY), via iNaturalist: https://www.inaturalist.org/observations/213021781"
+        },
+        "bluesky": {
+          "principal": "🐦 Socó-dorminhoco\n🔬 Nycticorax nycticorax\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 É uma ave cosmopolita: faz ninho em todos os continentes, menos na Austrália e na Antártida.",
+          "resposta": "📚 Fonte: Audubon\nhttps://www.audubon.org/field-guide/bird/black-crowned-night-heron\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/4981\n📷 Lindolfo Souto (CC BY)"
+        },
+        "x": "🐦 Socó-dorminhoco (Nycticorax nycticorax)\n\n💡 É uma ave cosmopolita: faz ninho em todos os continentes, menos na Austrália e na Antártida.",
+        "threads": "🐦 Socó-dorminhoco\n🔬 Nycticorax nycticorax\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 No Brasil ocorre em quase todo o território, e a espécie vai do sul do Canadá à Terra do Fogo, além de Europa, Ásia e África. Há quatro subespécies, e a que vive no Brasil é a hoactli.",
+        "mastodon": "🐦 Socó-dorminhoco\n🔬 Nycticorax nycticorax\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 No Brasil ocorre em quase todo o território, e a espécie vai do sul do Canadá à Terra do Fogo, além de Europa, Ásia e África. Há quatro subespécies, e a que vive no Brasil é a hoactli.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Socó-dorminhoco\n🔬 Nycticorax nycticorax\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 No Brasil ocorre em quase todo o território, e a espécie vai do sul do Canadá à Terra do Fogo, além de Europa, Ásia e África. Há quatro subespécies, e a que vive no Brasil é a hoactli.\n\n📚 Fontes:\nAudubon: https://www.audubon.org/field-guide/bird/black-crowned-night-heron\nWikiAves: https://www.wikiaves.com.br/wiki/soco-dorminhoco\n📷 Lindolfo Souto (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "soco-dorminhoco-07",
+      "categoria": "comportamento",
+      "curto": "Caçar à noite pode ser um jeito de fugir da disputa com outras garças, que dominam os mesmos lugares de dia.",
+      "longo": "Alguns estudos sugerem que o socó-dorminhoco se alimenta à noite porque, durante o dia, garças e garçotas levam vantagem sobre ele. Comer no escuro diminui a competição pelo alimento.",
+      "fontes": [
+        {
+          "titulo": "Audubon",
+          "url": "https://www.audubon.org/field-guide/bird/black-crowned-night-heron"
+        },
+        {
+          "titulo": "Animal Diversity Web (Univ. de Michigan)",
+          "url": "https://animaldiversity.org/accounts/Nycticorax_nycticorax/"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Audubon: 'Some studies suggest they feed at night because other herons and egrets dominate them by day' (paráfrase do resumo); ADW: alimentar-se à noite reduz a competição com garças diurnas | validador: conferido na fonte"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/479458185/large.jpg",
+          "alt": "Close da cabeça de um socó-dorminhoco jovem, de perfil para a esquerda. A plumagem é marrom com listras e pintas claras, o olho é amarelo-alaranjado e o bico é escuro e grosso.\n\nFoto: Luciano Silveira (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/266839960"
+        },
+        "bluesky": {
+          "principal": "🐦 Socó-dorminhoco\n🔬 Nycticorax nycticorax\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Caçar à noite pode ser um jeito de fugir da disputa com outras garças, que dominam os mesmos lugares de dia.",
+          "resposta": "📚 Fonte: Audubon\nhttps://www.audubon.org/field-guide/bird/black-crowned-night-heron\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/4981\n📷 Luciano Silveira (CC BY-SA)"
+        },
+        "x": "🐦 Socó-dorminhoco (Nycticorax nycticorax)\n\n💡 Caçar à noite pode ser um jeito de fugir da disputa com outras garças, que dominam os mesmos lugares de dia.",
+        "threads": "🐦 Socó-dorminhoco\n🔬 Nycticorax nycticorax\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Alguns estudos sugerem que o socó-dorminhoco se alimenta à noite porque, durante o dia, garças e garçotas levam vantagem sobre ele. Comer no escuro diminui a competição pelo alimento.",
+        "mastodon": "🐦 Socó-dorminhoco\n🔬 Nycticorax nycticorax\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Alguns estudos sugerem que o socó-dorminhoco se alimenta à noite porque, durante o dia, garças e garçotas levam vantagem sobre ele. Comer no escuro diminui a competição pelo alimento.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Socó-dorminhoco\n🔬 Nycticorax nycticorax\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Alguns estudos sugerem que o socó-dorminhoco se alimenta à noite porque, durante o dia, garças e garçotas levam vantagem sobre ele. Comer no escuro diminui a competição pelo alimento.\n\n📚 Fontes:\nAudubon: https://www.audubon.org/field-guide/bird/black-crowned-night-heron\nAnimal Diversity Web (Univ. de Michigan): https://animaldiversity.org/accounts/Nycticorax_nycticorax/\n📷 Luciano Silveira (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "soco-dorminhoco-08",
+      "categoria": "aparencia",
+      "curto": "O jovem é marrom com pintas claras e tem olhos amarelados, que ficam vermelhos quando ele vira adulto.",
+      "longo": "O adulto tem a coroa e as costas pretas, asas cinzentas, grandes olhos vermelhos e duas ou três penas brancas na nuca. O jovem pode ser confundido com filhotes do socó-boi, que é maior e mais esguio.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/soco-dorminhoco"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves: jovens marrom-claros com manchas, olhos amarelados que ficam avermelhados no adulto; adulto com coroa e dorso pretos, asas cinza, olhos vermelhos, 2-3 penas brancas na nuca; confusão com jovens de Tigrisoma lineatum"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/196543027/large.jpeg",
+          "alt": "Um socó-dorminhoco adulto empoleirado num galho no meio de folhas verdes, com o corpo encolhido. A coroa e as costas são pretas, o peito é branco, o olho é vermelho e há uma pena branca longa na nuca.\n\nFoto: Rodrigo Paiva Lázaro (CC BY), via iNaturalist: https://www.inaturalist.org/observations/116434906"
+        },
+        "bluesky": {
+          "principal": "🐦 Socó-dorminhoco\n🔬 Nycticorax nycticorax\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 O jovem é marrom com pintas claras e tem olhos amarelados, que ficam vermelhos quando ele vira adulto.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/soco-dorminhoco\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/4981\n📷 Rodrigo Paiva Lázaro (CC BY)"
+        },
+        "x": "🐦 Socó-dorminhoco (Nycticorax nycticorax)\n\n💡 O jovem é marrom com pintas claras e tem olhos amarelados, que ficam vermelhos quando ele vira adulto.",
+        "threads": "🐦 Socó-dorminhoco\n🔬 Nycticorax nycticorax\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 O adulto tem a coroa e as costas pretas, asas cinzentas, grandes olhos vermelhos e duas ou três penas brancas na nuca. O jovem pode ser confundido com filhotes do socó-boi, que é maior e mais esguio.",
+        "mastodon": "🐦 Socó-dorminhoco\n🔬 Nycticorax nycticorax\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 O adulto tem a coroa e as costas pretas, asas cinzentas, grandes olhos vermelhos e duas ou três penas brancas na nuca. O jovem pode ser confundido com filhotes do socó-boi, que é maior e mais esguio.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Socó-dorminhoco\n🔬 Nycticorax nycticorax\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 O adulto tem a coroa e as costas pretas, asas cinzentas, grandes olhos vermelhos e duas ou três penas brancas na nuca. O jovem pode ser confundido com filhotes do socó-boi, que é maior e mais esguio.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/soco-dorminhoco\n📷 Rodrigo Paiva Lázaro (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "soco-dorminhoco-09",
+      "categoria": "reproducao",
+      "curto": "Numa ilha da Baía da Babitonga (SC), foi a ave aquática mais abundante, com cerca de metade dos ninhos.",
+      "longo": "Na Ilha do Maracujá, um estudo achou 154 ninhos ativos de cinco espécies de aves aquáticas, e 79 eram de socó-dorminhoco. A espécie se reproduz em colônias, muitas vezes junto com outras garças.",
+      "fontes": [
+        {
+          "titulo": "Biotemas (Grose et al., 2014)",
+          "url": "https://periodicos.ufsc.br/index.php/biotemas/article/view/2175-7925.2014v27n2p117"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo na Biotemas (UFSC): cinco espécies reproduzindo na ilha do Maracujá; N. nycticorax com 79 ninhos ativos, cerca de 51% dos 154, a espécie mais abundante"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/612130555/large.jpg",
+          "alt": "Um socó-dorminhoco adulto pousado num galho de árvore contra o céu azul, de perfil para a direita. Tem o alto da cabeça e as costas pretos, o rosto e o peito brancos, as asas cinzentas e o olho vermelho vivo.\n\nFoto: Donald Davesne (CC BY), via iNaturalist: https://www.inaturalist.org/observations/336808961"
+        },
+        "bluesky": {
+          "principal": "🐦 Socó-dorminhoco\n🔬 Nycticorax nycticorax\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Numa ilha da Baía da Babitonga (SC), foi a ave aquática mais abundante, com cerca de metade dos ninhos.",
+          "resposta": "📚 Fonte: Biotemas (Grose et al., 2014)\nhttps://periodicos.ufsc.br/index.php/biotemas/article/view/2175-7925.2014v27n2p117\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/4981\n📷 Donald Davesne (CC BY)"
+        },
+        "x": "🐦 Socó-dorminhoco (Nycticorax nycticorax)\n\n💡 Numa ilha da Baía da Babitonga (SC), foi a ave aquática mais abundante, com cerca de metade dos ninhos.",
+        "threads": "🐦 Socó-dorminhoco\n🔬 Nycticorax nycticorax\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Na Ilha do Maracujá, um estudo achou 154 ninhos ativos de cinco espécies de aves aquáticas, e 79 eram de socó-dorminhoco. A espécie se reproduz em colônias, muitas vezes junto com outras garças.",
+        "mastodon": "🐦 Socó-dorminhoco\n🔬 Nycticorax nycticorax\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Na Ilha do Maracujá, um estudo achou 154 ninhos ativos de cinco espécies de aves aquáticas, e 79 eram de socó-dorminhoco. A espécie se reproduz em colônias, muitas vezes junto com outras garças.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Socó-dorminhoco\n🔬 Nycticorax nycticorax\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Na Ilha do Maracujá, um estudo achou 154 ninhos ativos de cinco espécies de aves aquáticas, e 79 eram de socó-dorminhoco. A espécie se reproduz em colônias, muitas vezes junto com outras garças.\n\n📚 Fontes:\nBiotemas (Grose et al., 2014): https://periodicos.ufsc.br/index.php/biotemas/article/view/2175-7925.2014v27n2p117\n📷 Donald Davesne (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "soco-dorminhoco-10",
+      "categoria": "papel-ecologico",
+      "curto": "Nas colônias, os urubus são os principais predadores: comem os ovos no começo da temporada e os filhotes depois.",
+      "longo": "Os ninhos ficam de 1 a 7 metros de altura, em colônias muitas vezes mistas. Mesmo assim, ovos e filhotes viram alimento de urubus, parte da teia alimentar desses ambientes.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/soco-dorminhoco"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves, Reprodução: urubus como principal predador da colônia, ovos no início e filhotes depois; ninhos de 1 a 7 m de altura em colônias mistas"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/376452351/large.jpg",
+          "alt": "Um socó-dorminhoco adulto sobre uma pedra à beira da água, segurando no bico um peixe grande e prateado. As pernas amareladas estão abertas, e há uma pena branca fina saindo da nuca.\n\nFoto: Lindolfo Souto (CC BY), via iNaturalist: https://www.inaturalist.org/observations/213021781"
+        },
+        "bluesky": {
+          "principal": "🐦 Socó-dorminhoco\n🔬 Nycticorax nycticorax\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Nas colônias, os urubus são os principais predadores: comem os ovos no começo da temporada e os filhotes depois.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/soco-dorminhoco\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/4981\n📷 Lindolfo Souto (CC BY)"
+        },
+        "x": "🐦 Socó-dorminhoco (Nycticorax nycticorax)\n\n💡 Nas colônias, os urubus são os principais predadores: comem os ovos no começo da temporada e os filhotes depois.",
+        "threads": "🐦 Socó-dorminhoco\n🔬 Nycticorax nycticorax\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Os ninhos ficam de 1 a 7 metros de altura, em colônias muitas vezes mistas. Mesmo assim, ovos e filhotes viram alimento de urubus, parte da teia alimentar desses ambientes.",
+        "mastodon": "🐦 Socó-dorminhoco\n🔬 Nycticorax nycticorax\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Os ninhos ficam de 1 a 7 metros de altura, em colônias muitas vezes mistas. Mesmo assim, ovos e filhotes viram alimento de urubus, parte da teia alimentar desses ambientes.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Socó-dorminhoco\n🔬 Nycticorax nycticorax\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Os ninhos ficam de 1 a 7 metros de altura, em colônias muitas vezes mistas. Mesmo assim, ovos e filhotes viram alimento de urubus, parte da teia alimentar desses ambientes.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/soco-dorminhoco\n📷 Lindolfo Souto (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "soco-dorminhoco-11",
+      "categoria": "alimentacao",
+      "curto": "Come peixes, anfíbios, crustáceos, insetos, pequenos répteis e mamíferos, e até filhotes de outras aves.",
+      "longo": "O cardápio é amplo e muda conforme o lugar. Às vezes ele pesca voando sobre águas fundas, e também pode comer carniça e restos encontrados em lixões.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/soco-dorminhoco"
+        },
+        {
+          "titulo": "Animal Diversity Web (Univ. de Michigan)",
+          "url": "https://animaldiversity.org/accounts/Nycticorax_nycticorax/"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves: peixes, anfíbios, crustáceos, insetos, pequenos répteis, pequenos mamíferos e filhotes de outras aves; às vezes caça voando sobre águas profundas; ADW: inclui carniça e lixo de aterros"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/479458185/large.jpg",
+          "alt": "Close da cabeça de um socó-dorminhoco jovem, de perfil para a esquerda. A plumagem é marrom com listras e pintas claras, o olho é amarelo-alaranjado e o bico é escuro e grosso.\n\nFoto: Luciano Silveira (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/266839960"
+        },
+        "bluesky": {
+          "principal": "🐦 Socó-dorminhoco\n🔬 Nycticorax nycticorax\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Come peixes, anfíbios, crustáceos, insetos, pequenos répteis e mamíferos, e até filhotes de outras aves.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/soco-dorminhoco\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/4981\n📷 Luciano Silveira (CC BY-SA)"
+        },
+        "x": "🐦 Socó-dorminhoco (Nycticorax nycticorax)\n\n💡 Come peixes, anfíbios, crustáceos, insetos, pequenos répteis e mamíferos, e até filhotes de outras aves.",
+        "threads": "🐦 Socó-dorminhoco\n🔬 Nycticorax nycticorax\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 O cardápio é amplo e muda conforme o lugar. Às vezes ele pesca voando sobre águas fundas, e também pode comer carniça e restos encontrados em lixões.",
+        "mastodon": "🐦 Socó-dorminhoco\n🔬 Nycticorax nycticorax\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 O cardápio é amplo e muda conforme o lugar. Às vezes ele pesca voando sobre águas fundas, e também pode comer carniça e restos encontrados em lixões.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Socó-dorminhoco\n🔬 Nycticorax nycticorax\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 O cardápio é amplo e muda conforme o lugar. Às vezes ele pesca voando sobre águas fundas, e também pode comer carniça e restos encontrados em lixões.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/soco-dorminhoco\nAnimal Diversity Web (Univ. de Michigan): https://animaldiversity.org/accounts/Nycticorax_nycticorax/\n📷 Luciano Silveira (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "soco-dorminhoco-12",
+      "categoria": "alimentacao",
+      "curto": "Usa os dedos longos para remexer a lama e as pedras e espantar as presas escondidas.",
+      "longo": "A técnica principal é ficar imóvel à espera, mas ele também tateia o fundo com os pés. Quando um bicho escondido se mexe, o socó o captura com o bico.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/soco-dorminhoco"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves, Comportamento: senta-e-espera; também revolve lama e pedras com os dedos longos para espantar presas"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/196543027/large.jpeg",
+          "alt": "Um socó-dorminhoco adulto empoleirado num galho no meio de folhas verdes, com o corpo encolhido. A coroa e as costas são pretas, o peito é branco, o olho é vermelho e há uma pena branca longa na nuca.\n\nFoto: Rodrigo Paiva Lázaro (CC BY), via iNaturalist: https://www.inaturalist.org/observations/116434906"
+        },
+        "bluesky": {
+          "principal": "🐦 Socó-dorminhoco\n🔬 Nycticorax nycticorax\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Usa os dedos longos para remexer a lama e as pedras e espantar as presas escondidas.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/soco-dorminhoco\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/4981\n📷 Rodrigo Paiva Lázaro (CC BY)"
+        },
+        "x": "🐦 Socó-dorminhoco (Nycticorax nycticorax)\n\n💡 Usa os dedos longos para remexer a lama e as pedras e espantar as presas escondidas.",
+        "threads": "🐦 Socó-dorminhoco\n🔬 Nycticorax nycticorax\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 A técnica principal é ficar imóvel à espera, mas ele também tateia o fundo com os pés. Quando um bicho escondido se mexe, o socó o captura com o bico.",
+        "mastodon": "🐦 Socó-dorminhoco\n🔬 Nycticorax nycticorax\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 A técnica principal é ficar imóvel à espera, mas ele também tateia o fundo com os pés. Quando um bicho escondido se mexe, o socó o captura com o bico.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Socó-dorminhoco\n🔬 Nycticorax nycticorax\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 A técnica principal é ficar imóvel à espera, mas ele também tateia o fundo com os pés. Quando um bicho escondido se mexe, o socó o captura com o bico.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/soco-dorminhoco\n📷 Rodrigo Paiva Lázaro (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "soco-dorminhoco-13",
+      "categoria": "comportamento",
+      "curto": "Os jovens são mais ativos de dia e vão passando para a caça noturna conforme crescem.",
+      "longo": "Por isso é comum ver socós-dorminhocos jovens, marrons e pintados, caçando à luz do dia, enquanto os adultos descansam nas árvores.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/soco-dorminhoco"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves, Comportamento: jovens mais ativos de dia, passam a caçar à noite ao crescer; adultos descansam de dia em galhos"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/612130555/large.jpg",
+          "alt": "Um socó-dorminhoco adulto pousado num galho de árvore contra o céu azul, de perfil para a direita. Tem o alto da cabeça e as costas pretos, o rosto e o peito brancos, as asas cinzentas e o olho vermelho vivo.\n\nFoto: Donald Davesne (CC BY), via iNaturalist: https://www.inaturalist.org/observations/336808961"
+        },
+        "bluesky": {
+          "principal": "🐦 Socó-dorminhoco\n🔬 Nycticorax nycticorax\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Os jovens são mais ativos de dia e vão passando para a caça noturna conforme crescem.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/soco-dorminhoco\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/4981\n📷 Donald Davesne (CC BY)"
+        },
+        "x": "🐦 Socó-dorminhoco (Nycticorax nycticorax)\n\n💡 Os jovens são mais ativos de dia e vão passando para a caça noturna conforme crescem.",
+        "threads": "🐦 Socó-dorminhoco\n🔬 Nycticorax nycticorax\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Por isso é comum ver socós-dorminhocos jovens, marrons e pintados, caçando à luz do dia, enquanto os adultos descansam nas árvores.",
+        "mastodon": "🐦 Socó-dorminhoco\n🔬 Nycticorax nycticorax\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Por isso é comum ver socós-dorminhocos jovens, marrons e pintados, caçando à luz do dia, enquanto os adultos descansam nas árvores.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Socó-dorminhoco\n🔬 Nycticorax nycticorax\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Por isso é comum ver socós-dorminhocos jovens, marrons e pintados, caçando à luz do dia, enquanto os adultos descansam nas árvores.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/soco-dorminhoco\n📷 Donald Davesne (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "soco-dorminhoco-14",
+      "categoria": "conservacao",
+      "curto": "Anzóis e linhas de pesca deixados na água podem prender o socó e matá-lo por sangramento ou sufocamento.",
+      "longo": "Como frequenta lagos, rios e pesqueiros, a ave corre o risco de se enroscar em material de pesca. A espécie não está ameaçada, mas esse é um problema real para os indivíduos.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/soco-dorminhoco"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves: enrosca-se em anzóis e linhas de pesca, o que pode causar morte por sangramento ou sufocamento"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/376452351/large.jpg",
+          "alt": "Um socó-dorminhoco adulto sobre uma pedra à beira da água, segurando no bico um peixe grande e prateado. As pernas amareladas estão abertas, e há uma pena branca fina saindo da nuca.\n\nFoto: Lindolfo Souto (CC BY), via iNaturalist: https://www.inaturalist.org/observations/213021781"
+        },
+        "bluesky": {
+          "principal": "🐦 Socó-dorminhoco\n🔬 Nycticorax nycticorax\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Anzóis e linhas de pesca deixados na água podem prender o socó e matá-lo por sangramento ou sufocamento.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/soco-dorminhoco\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/4981\n📷 Lindolfo Souto (CC BY)"
+        },
+        "x": "🐦 Socó-dorminhoco (Nycticorax nycticorax)\n\n💡 Anzóis e linhas de pesca deixados na água podem prender o socó e matá-lo por sangramento ou sufocamento.",
+        "threads": "🐦 Socó-dorminhoco\n🔬 Nycticorax nycticorax\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Como frequenta lagos, rios e pesqueiros, a ave corre o risco de se enroscar em material de pesca. A espécie não está ameaçada, mas esse é um problema real para os indivíduos.",
+        "mastodon": "🐦 Socó-dorminhoco\n🔬 Nycticorax nycticorax\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Como frequenta lagos, rios e pesqueiros, a ave corre o risco de se enroscar em material de pesca. A espécie não está ameaçada, mas esse é um problema real para os indivíduos.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Socó-dorminhoco\n🔬 Nycticorax nycticorax\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Como frequenta lagos, rios e pesqueiros, a ave corre o risco de se enroscar em material de pesca. A espécie não está ameaçada, mas esse é um problema real para os indivíduos.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/soco-dorminhoco\n📷 Lindolfo Souto (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "soco-dorminhoco-15",
+      "categoria": "como-ajudar",
+      "curto": "Pescou? Leve embora linhas e anzóis: eles ferem e matam aves como o socó-dorminhoco.",
+      "longo": "O socó-dorminhoco frequenta pesqueiros e margens de lagos e rios, onde linhas e anzóis esquecidos podem prendê-lo. Recolher todo o material de pesca é um cuidado simples que evita essas mortes.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/soco-dorminhoco"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "ação derivada do risco descrito no WikiAves (enroscar em anzóis e linhas de pesca, morte por sangramento ou sufocamento) e do hábito de frequentar pesqueiros"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/479458185/large.jpg",
+          "alt": "Close da cabeça de um socó-dorminhoco jovem, de perfil para a esquerda. A plumagem é marrom com listras e pintas claras, o olho é amarelo-alaranjado e o bico é escuro e grosso.\n\nFoto: Luciano Silveira (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/266839960"
+        },
+        "bluesky": {
+          "principal": "🐦 Socó-dorminhoco\n🔬 Nycticorax nycticorax\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Pescou? Leve embora linhas e anzóis: eles ferem e matam aves como o socó-dorminhoco.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/soco-dorminhoco\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/4981\n📷 Luciano Silveira (CC BY-SA)"
+        },
+        "x": "🐦 Socó-dorminhoco (Nycticorax nycticorax)\n\n💡 Pescou? Leve embora linhas e anzóis: eles ferem e matam aves como o socó-dorminhoco.",
+        "threads": "🐦 Socó-dorminhoco\n🔬 Nycticorax nycticorax\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 O socó-dorminhoco frequenta pesqueiros e margens de lagos e rios, onde linhas e anzóis esquecidos podem prendê-lo. Recolher todo o material de pesca é um cuidado simples que evita essas mortes.",
+        "mastodon": "🐦 Socó-dorminhoco\n🔬 Nycticorax nycticorax\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 O socó-dorminhoco frequenta pesqueiros e margens de lagos e rios, onde linhas e anzóis esquecidos podem prendê-lo. Recolher todo o material de pesca é um cuidado simples que evita essas mortes.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Socó-dorminhoco\n🔬 Nycticorax nycticorax\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 O socó-dorminhoco frequenta pesqueiros e margens de lagos e rios, onde linhas e anzóis esquecidos podem prendê-lo. Recolher todo o material de pesca é um cuidado simples que evita essas mortes.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/soco-dorminhoco\n📷 Luciano Silveira (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "soco-dorminhoco-16",
+      "categoria": "conservacao",
+      "curto": "No século 20, o pesticida DDT derrubou populações do socó, que se recuperaram em muitos lugares após a proibição.",
+      "longo": "Por estar no alto da cadeia alimentar e viver em muitos lugares, a situação das populações serve de indicador da qualidade do ambiente. Hoje a espécie é Pouco Preocupante, mas a poluição da água ainda é um problema em algumas áreas.",
+      "fontes": [
+        {
+          "titulo": "Animal Diversity Web (Univ. de Michigan)",
+          "url": "https://animaldiversity.org/accounts/Nycticorax_nycticorax/"
+        },
+        {
+          "titulo": "Audubon",
+          "url": "https://www.audubon.org/field-guide/bird/black-crowned-night-heron"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "ADW: declínios no fim dos anos 1960 atribuídos ao DDT; status da população indica qualidade ambiental (alto na cadeia alimentar, ampla distribuição); Audubon: muitas populações cresceram após a proibição do DDT; poluição da água ainda é problema em algumas áreas; LC na IUCN. Dados da América do Norte"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/196543027/large.jpeg",
+          "alt": "Um socó-dorminhoco adulto empoleirado num galho no meio de folhas verdes, com o corpo encolhido. A coroa e as costas são pretas, o peito é branco, o olho é vermelho e há uma pena branca longa na nuca.\n\nFoto: Rodrigo Paiva Lázaro (CC BY), via iNaturalist: https://www.inaturalist.org/observations/116434906"
+        },
+        "bluesky": {
+          "principal": "🐦 Socó-dorminhoco\n🔬 Nycticorax nycticorax\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 No século 20, o pesticida DDT derrubou populações do socó, que se recuperaram em muitos lugares após a proibição.",
+          "resposta": "📚 Fonte: Animal Diversity Web (Univ. de Michigan)\nhttps://animaldiversity.org/accounts/Nycticorax_nycticorax/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/4981\n📷 Rodrigo Paiva Lázaro (CC BY)"
+        },
+        "x": "🐦 Socó-dorminhoco (Nycticorax nycticorax)\n\n💡 No século 20, o pesticida DDT derrubou populações do socó, que se recuperaram em muitos lugares após a proibição.",
+        "threads": "🐦 Socó-dorminhoco\n🔬 Nycticorax nycticorax\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Por estar no alto da cadeia alimentar e viver em muitos lugares, a situação das populações serve de indicador da qualidade do ambiente. Hoje a espécie é Pouco Preocupante, mas a poluição da água ainda é um problema em algumas áreas.",
+        "mastodon": "🐦 Socó-dorminhoco\n🔬 Nycticorax nycticorax\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Por estar no alto da cadeia alimentar e viver em muitos lugares, a situação das populações serve de indicador da qualidade do ambiente. Hoje a espécie é Pouco Preocupante, mas a poluição da água ainda é um problema em algumas áreas.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Socó-dorminhoco\n🔬 Nycticorax nycticorax\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Por estar no alto da cadeia alimentar e viver em muitos lugares, a situação das populações serve de indicador da qualidade do ambiente. Hoje a espécie é Pouco Preocupante, mas a poluição da água ainda é um problema em algumas áreas.\n\n📚 Fontes:\nAnimal Diversity Web (Univ. de Michigan): https://animaldiversity.org/accounts/Nycticorax_nycticorax/\nAudubon: https://www.audubon.org/field-guide/bird/black-crowned-night-heron\n📷 Rodrigo Paiva Lázaro (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "soco-dorminhoco-17",
+      "categoria": "habitat",
+      "curto": "Vive bem em lagos de cidade: em São Paulo aparece em parques como o Ibirapuera e a Aclimação.",
+      "longo": "A prefeitura de São Paulo o descreve como espécie cosmopolita que se adapta facilmente a ambientes aquáticos urbanos. Há registros nos parques Aclimação, Alfredo Volpi, Burle Marx, Cidade de Toronto, Guarapiranga e Ibirapuera.",
+      "fontes": [
+        {
+          "titulo": "Prefeitura de São Paulo – SVMA",
+          "url": "https://prefeitura.sp.gov.br/meio_ambiente/w/servicos/fauna/especies_da_cidade/11282"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "SVMA, espécies da cidade: cosmopolita, adapta-se facilmente a ambientes aquáticos urbanos; vida livre nos parques Aclimação, Alfredo Volpi, Burle Marx, Cidade Toronto, Guarapiranga, Ibirapuera"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/612130555/large.jpg",
+          "alt": "Um socó-dorminhoco adulto pousado num galho de árvore contra o céu azul, de perfil para a direita. Tem o alto da cabeça e as costas pretos, o rosto e o peito brancos, as asas cinzentas e o olho vermelho vivo.\n\nFoto: Donald Davesne (CC BY), via iNaturalist: https://www.inaturalist.org/observations/336808961"
+        },
+        "bluesky": {
+          "principal": "🐦 Socó-dorminhoco\n🔬 Nycticorax nycticorax\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Vive bem em lagos de cidade: em São Paulo aparece em parques como o Ibirapuera e a Aclimação.",
+          "resposta": "📚 Fonte: Prefeitura de São Paulo – SVMA\nhttps://prefeitura.sp.gov.br/meio_ambiente/w/servicos/fauna/especies_da_cidade/11282\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/4981\n📷 Donald Davesne (CC BY)"
+        },
+        "x": "🐦 Socó-dorminhoco (Nycticorax nycticorax)\n\n💡 Vive bem em lagos de cidade: em São Paulo aparece em parques como o Ibirapuera e a Aclimação.",
+        "threads": "🐦 Socó-dorminhoco\n🔬 Nycticorax nycticorax\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 A prefeitura de São Paulo o descreve como espécie cosmopolita que se adapta facilmente a ambientes aquáticos urbanos. Há registros nos parques Aclimação, Alfredo Volpi, Burle Marx, Cidade de Toronto, Guarapiranga e Ibirapuera.",
+        "mastodon": "🐦 Socó-dorminhoco\n🔬 Nycticorax nycticorax\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 A prefeitura de São Paulo o descreve como espécie cosmopolita que se adapta facilmente a ambientes aquáticos urbanos. Há registros nos parques Aclimação, Alfredo Volpi, Burle Marx, Cidade de Toronto, Guarapiranga e Ibirapuera.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Socó-dorminhoco\n🔬 Nycticorax nycticorax\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 A prefeitura de São Paulo o descreve como espécie cosmopolita que se adapta facilmente a ambientes aquáticos urbanos. Há registros nos parques Aclimação, Alfredo Volpi, Burle Marx, Cidade de Toronto, Guarapiranga e Ibirapuera.\n\n📚 Fontes:\nPrefeitura de São Paulo – SVMA: https://prefeitura.sp.gov.br/meio_ambiente/w/servicos/fauna/especies_da_cidade/11282\n📷 Donald Davesne (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "soco-dorminhoco-18",
+      "categoria": "reproducao",
+      "curto": "Põe até cinco ovos esverdeados, chocados por 21 a 24 dias; os filhotes ficam de 30 a 50 dias no ninho.",
+      "longo": "No Brasil, a reprodução vai de setembro a janeiro, e macho e fêmea constroem o ninho juntos. Os ovos não eclodem todos ao mesmo tempo, e as colônias costumam ser abandonadas em meados de janeiro.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/soco-dorminhoco"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves, Reprodução: setembro a janeiro, os dois sexos constroem o ninho, até 5 ovos esverdeados ou verde-azulados, eclosão assíncrona, incubação 21 a 24 dias, filhotes 30 a 50 dias no ninho, colônias abandonadas em meados de janeiro"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/376452351/large.jpg",
+          "alt": "Um socó-dorminhoco adulto sobre uma pedra à beira da água, segurando no bico um peixe grande e prateado. As pernas amareladas estão abertas, e há uma pena branca fina saindo da nuca.\n\nFoto: Lindolfo Souto (CC BY), via iNaturalist: https://www.inaturalist.org/observations/213021781"
+        },
+        "bluesky": {
+          "principal": "🐦 Socó-dorminhoco\n🔬 Nycticorax nycticorax\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Põe até cinco ovos esverdeados, chocados por 21 a 24 dias; os filhotes ficam de 30 a 50 dias no ninho.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/soco-dorminhoco\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/4981\n📷 Lindolfo Souto (CC BY)"
+        },
+        "x": "🐦 Socó-dorminhoco (Nycticorax nycticorax)\n\n💡 Põe até cinco ovos esverdeados, chocados por 21 a 24 dias; os filhotes ficam de 30 a 50 dias no ninho.",
+        "threads": "🐦 Socó-dorminhoco\n🔬 Nycticorax nycticorax\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 No Brasil, a reprodução vai de setembro a janeiro, e macho e fêmea constroem o ninho juntos. Os ovos não eclodem todos ao mesmo tempo, e as colônias costumam ser abandonadas em meados de janeiro.",
+        "mastodon": "🐦 Socó-dorminhoco\n🔬 Nycticorax nycticorax\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 No Brasil, a reprodução vai de setembro a janeiro, e macho e fêmea constroem o ninho juntos. Os ovos não eclodem todos ao mesmo tempo, e as colônias costumam ser abandonadas em meados de janeiro.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Socó-dorminhoco\n🔬 Nycticorax nycticorax\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 No Brasil, a reprodução vai de setembro a janeiro, e macho e fêmea constroem o ninho juntos. Os ovos não eclodem todos ao mesmo tempo, e as colônias costumam ser abandonadas em meados de janeiro.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/soco-dorminhoco\n📷 Lindolfo Souto (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "soco-dorminhoco-19",
+      "categoria": "comportamento",
+      "curto": "Em países frios ele migra em grandes bandos; nos trópicos, costuma ser solitário.",
+      "longo": "Populações do norte, como as da América do Norte, viajam para o sul no inverno. Aves anilhadas no leste dos Estados Unidos já foram encontradas no México, na América Central e nas Antilhas.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/soco-dorminhoco"
+        },
+        {
+          "titulo": "Audubon",
+          "url": "https://www.audubon.org/field-guide/bird/black-crowned-night-heron"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves: migratório e em grandes bandos em países frios, geralmente solitário em países tropicais; Audubon: populações do norte vão para o sul no inverno; anilhadas no leste da América do Norte recuperadas no México, América Central e Antilhas"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/479458185/large.jpg",
+          "alt": "Close da cabeça de um socó-dorminhoco jovem, de perfil para a esquerda. A plumagem é marrom com listras e pintas claras, o olho é amarelo-alaranjado e o bico é escuro e grosso.\n\nFoto: Luciano Silveira (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/266839960"
+        },
+        "bluesky": {
+          "principal": "🐦 Socó-dorminhoco\n🔬 Nycticorax nycticorax\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Em países frios ele migra em grandes bandos; nos trópicos, costuma ser solitário.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/soco-dorminhoco\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/4981\n📷 Luciano Silveira (CC BY-SA)"
+        },
+        "x": "🐦 Socó-dorminhoco (Nycticorax nycticorax)\n\n💡 Em países frios ele migra em grandes bandos; nos trópicos, costuma ser solitário.",
+        "threads": "🐦 Socó-dorminhoco\n🔬 Nycticorax nycticorax\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Populações do norte, como as da América do Norte, viajam para o sul no inverno. Aves anilhadas no leste dos Estados Unidos já foram encontradas no México, na América Central e nas Antilhas.",
+        "mastodon": "🐦 Socó-dorminhoco\n🔬 Nycticorax nycticorax\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Populações do norte, como as da América do Norte, viajam para o sul no inverno. Aves anilhadas no leste dos Estados Unidos já foram encontradas no México, na América Central e nas Antilhas.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Socó-dorminhoco\n🔬 Nycticorax nycticorax\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Populações do norte, como as da América do Norte, viajam para o sul no inverno. Aves anilhadas no leste dos Estados Unidos já foram encontradas no México, na América Central e nas Antilhas.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/soco-dorminhoco\nAudubon: https://www.audubon.org/field-guide/bird/black-crowned-night-heron\n📷 Luciano Silveira (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "soco-dorminhoco-20",
+      "categoria": "cultura",
+      "curto": "Pelo Brasil, ele ganhou muitos nomes: savacu, taquari no Pará, dorminhoco no Rio Grande do Sul, garça-da-noite.",
+      "longo": "Outros nomes populares são sabacu, garça-cinzenta, taiaçu, guacuru e arapapá-de-bico-comprido. Em inglês ele é chamado de Black-crowned Night-Heron, a garça-noturna-de-coroa-preta.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/soco-dorminhoco"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves: outros nomes garça-cinzenta, sabacu, savacu-de-coroa, taquari (Pará), taiaçu, dorminhoco (RS), guacuru, garça-da-noite, arapapá-de-bico-comprido; nome em inglês Black-crowned Night-Heron"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/196543027/large.jpeg",
+          "alt": "Um socó-dorminhoco adulto empoleirado num galho no meio de folhas verdes, com o corpo encolhido. A coroa e as costas são pretas, o peito é branco, o olho é vermelho e há uma pena branca longa na nuca.\n\nFoto: Rodrigo Paiva Lázaro (CC BY), via iNaturalist: https://www.inaturalist.org/observations/116434906"
+        },
+        "bluesky": {
+          "principal": "🐦 Socó-dorminhoco\n🔬 Nycticorax nycticorax\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Pelo Brasil, ele ganhou muitos nomes: savacu, taquari no Pará, dorminhoco no Rio Grande do Sul, garça-da-noite.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/soco-dorminhoco\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/4981\n📷 Rodrigo Paiva Lázaro (CC BY)"
+        },
+        "x": "🐦 Socó-dorminhoco (Nycticorax nycticorax)\n\n💡 Pelo Brasil, ele ganhou muitos nomes: savacu, taquari no Pará, dorminhoco no Rio Grande do Sul, garça-da-noite.",
+        "threads": "🐦 Socó-dorminhoco\n🔬 Nycticorax nycticorax\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Outros nomes populares são sabacu, garça-cinzenta, taiaçu, guacuru e arapapá-de-bico-comprido. Em inglês ele é chamado de Black-crowned Night-Heron, a garça-noturna-de-coroa-preta.",
+        "mastodon": "🐦 Socó-dorminhoco\n🔬 Nycticorax nycticorax\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Outros nomes populares são sabacu, garça-cinzenta, taiaçu, guacuru e arapapá-de-bico-comprido. Em inglês ele é chamado de Black-crowned Night-Heron, a garça-noturna-de-coroa-preta.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Socó-dorminhoco\n🔬 Nycticorax nycticorax\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Outros nomes populares são sabacu, garça-cinzenta, taiaçu, guacuru e arapapá-de-bico-comprido. Em inglês ele é chamado de Black-crowned Night-Heron, a garça-noturna-de-coroa-preta.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/soco-dorminhoco\n📷 Rodrigo Paiva Lázaro (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    }
+  ],
+  "atualizado_em": "2026-12-10",
+  "inaturalist_taxon_id": 4981,
+  "ids": {
+    "jbrj": "229586",
+    "inaturalist": 4981,
+    "wikidata": "Q126216"
+  },
+  "ficha": {
+    "medidas": [
+      {
+        "atributo": "peso",
+        "valor": 810,
+        "unidade": "g",
+        "nota": "casado pelo cientifico (BirdLife v5 2020) (nome na fonte: Nycticorax nycticorax)",
+        "fontes": [
+          {
+            "titulo": "AVONET",
+            "url": "https://doi.org/10.6084/m9.figshare.16586228.v7",
+            "licenca": "CC BY 4.0 (declarada pelos autores; o registro do figshare não preenche o campo de licença)",
+            "versao": "figshare v7 (05/12/2022)"
+          }
+        ],
+        "origem": "base"
+      },
+      {
+        "atributo": "longevidade",
+        "valor": 21.1,
+        "unidade": "anos",
+        "nota": "origem do registro: natureza; qualidade dos dados aceitável; amostra média",
+        "fontes": [
+          {
+            "titulo": "AnAge",
+            "url": "https://genomics.senescence.info/species/dataset.zip",
+            "licenca": "CC BY 3.0 (termos do HAGR: livre para qualquer fim, citando o HAGR)",
+            "versao": "Build 15 (03/07/2023)"
+          }
+        ],
+        "origem": "base"
+      },
+      {
+        "atributo": "incubacao",
+        "valor": 25,
+        "unidade": "dias",
+        "fontes": [
+          {
+            "titulo": "AnAge",
+            "url": "https://genomics.senescence.info/species/dataset.zip",
+            "licenca": "CC BY 3.0 (termos do HAGR: livre para qualquer fim, citando o HAGR)",
+            "versao": "Build 15 (03/07/2023)"
+          }
+        ],
+        "origem": "base"
+      },
+      {
+        "atributo": "filhotes_por_ninhada",
+        "valor": 4,
+        "unidade": "filhotes ou ovos por ninhada",
+        "fontes": [
+          {
+            "titulo": "AnAge",
+            "url": "https://genomics.senescence.info/species/dataset.zip",
+            "licenca": "CC BY 3.0 (termos do HAGR: livre para qualquer fim, citando o HAGR)",
+            "versao": "Build 15 (03/07/2023)"
+          }
+        ],
+        "origem": "base"
+      }
+    ],
+    "dieta": {
+      "valor": "vertebrados, peixes e carniça",
+      "fontes": [
+        {
+          "titulo": "EltonTraits 1.0",
+          "url": "https://doi.org/10.6084/m9.figshare.c.3306933.v1",
+          "licenca": "CC0 1.0 (registro do figshare)",
+          "versao": "1.0 (2014; figshare 2016)"
+        }
+      ],
+      "origem": "base"
+    },
+    "habitat": {
+      "valor": "área úmida",
+      "fontes": [
+        {
+          "titulo": "AVONET",
+          "url": "https://doi.org/10.6084/m9.figshare.16586228.v7",
+          "licenca": "CC BY 4.0 (declarada pelos autores; o registro do figshare não preenche o campo de licença)",
+          "versao": "figshare v7 (05/12/2022)"
+        }
+      ],
+      "nota": "casado pelo cientifico (BirdLife v5 2020) (nome na fonte: Nycticorax nycticorax)",
+      "origem": "base"
+    },
+    "verificacao": {
+      "status": "pendente",
+      "nota": "Preenchida por script (lotes/enriquecer.mjs) a partir de fontes/base/atributos.jsonl; valores das bases citadas, ainda não conferidos.",
+      "origem": "base"
+    }
+  }
+}

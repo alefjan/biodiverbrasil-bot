@@ -1,0 +1,642 @@
+{
+  "id": "soco-boi",
+  "nome": "socó-boi",
+  "artigo": "o",
+  "cientifico": "Tigrisoma lineatum",
+  "grupo": "ave",
+  "emoji": "🐦",
+  "tipo": "conhecida",
+  "outros_nomes": [
+    "socó-pintado",
+    "socó-boi-ferrugem",
+    "iocó-pinim (Pará)",
+    "taiaçu (tupi)",
+    "socó-onça (o jovem, na Amazônia)"
+  ],
+  "nomes_indigenas": [
+    {
+      "nome": "taiaçu",
+      "lingua": "tupi",
+      "significado": "riscado grande (tai = riscado, açu = grande)",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/soco-boi",
+          "trecho": "taiaçu (em tupi, tai = riscado + açu = grande)",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves, parágrafo de abertura (nomes populares); grafia copiada da fonte"
+      }
+    }
+  ],
+  "biomas": [
+    "Amazônia",
+    "Cerrado",
+    "Mata Atlântica",
+    "Pantanal"
+  ],
+  "endemica_brasil": false,
+  "status_brasil": {
+    "sigla": "LC",
+    "fonte": {
+      "titulo": "ICMBio – Livro Vermelho (via SiBBr)",
+      "url": "https://specieslist.sibbr.gov.br/speciesListItem/list/drt1572557301581"
+    },
+    "nota": "Pouco Preocupante (LC) na avaliação nacional do ICMBio de 2014, conferida na cópia local da lista do SiBBr drt1572557301581 (fontes/sibbr-cache, item 444723: status LC, statusSource 'Pouco Preocupante', year 2014). Não consta do Anexo I da Portaria MMA 1.704/2026 (busca por 'Tigrisoma' no texto extraído, lotes/fotos-tmp/_ag_onda02_erva4/p1704.txt, em 10/12/2026). IUCN: Pouco Preocupante (WikiAves). Biomas: a WikiAves diz que 'ocorre no Brasil em todas as regiões' e que vive em brejos, pântanos, veredas e matas, sem citar biomas; Amazônia pela raça lineatum da 'bacia amazônica' e exemplares de Santarém e do rio Eiru (Pinto 1946); Cerrado e Pantanal pelos exemplares de Pirapora e Rio Pandeiro (MG) e de Corumbá e Campo Grande (MS) da raça marmoratum (Pinto 1946); Mata Atlântica pelos exemplares de Itapura e Barretos (SP) e do Rio de Janeiro (Pinto 1946) e pelo destaque da WikiAves para a Região Sudeste. Inferência por localidade de exemplar, sem fonte que nomeie o bioma; Caatinga e Pampa ficaram de fora por falta de fonte lida. Não é endêmica (da América Central à Argentina)."
+  },
+  "fotos": [
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/708725655/large.jpg",
+      "autor": "Gustavo Sandres",
+      "licenca": "cc-by-sa",
+      "link": "https://www.inaturalist.org/observations/243306015",
+      "largura": 1487,
+      "altura": 1058,
+      "descricao": "Um socó-boi jovem, de plumagem amarelada com faixas e manchas escuras, está na beira de um barranco de terra e capim, junto à água. Segura no bico uma presa pequena e amarelada."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/229315152/large.jpeg",
+      "autor": "Enéas V. Gouvêa Junior",
+      "licenca": "cc-by-sa",
+      "link": "https://www.inaturalist.org/observations/134524954",
+      "largura": 2048,
+      "altura": 1644,
+      "descricao": "Um socó-boi de plumagem escura e finamente riscada de claro está de pé sobre um tronco caído, de perfil, com o bico longo apontado para a esquerda. Atrás há uma massa de plantas aquáticas verdes."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/48814018/large.jpeg",
+      "autor": "Millie Basden",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/31204207",
+      "largura": 2048,
+      "altura": 1287,
+      "descricao": "No meio de capim verde e seco, um socó-boi adulto de cabeça e pescoço castanho-avermelhados segura um peixe no bico. Uma faixa branca desce pela frente do pescoço."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/422347180/large.jpg",
+      "autor": "Eduardo Simioni",
+      "licenca": "cc0",
+      "link": "https://www.inaturalist.org/observations/237325632",
+      "largura": 2048,
+      "altura": 1365,
+      "descricao": "Close de um socó-boi adulto com um peixe escuro de pintas claras preso na ponta do bico. A cabeça e o pescoço são castanho-avermelhados, com uma faixa branca e preta na frente, e a pele perto do olho é amarela."
+    }
+  ],
+  "fatos": [
+    {
+      "id": "soco-boi-01",
+      "categoria": "comportamento",
+      "curto": "Na época de reprodução, solta um canto fortíssimo que lembra o esturro da onça-pintada ou o mugido de um boi.",
+      "longo": "A estrofe é um róko prolongado, que cresce, depois diminui e termina num gemido profundo. Ele também faz um o-a baixo, com timbre de bugio, e um mugido profundo, emitido pelos dois sexos.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/soco-boi",
+          "trecho": "Durante a época de reprodução o adulto emite uma forte voz , que lembra o esturro da onça-pintada ou o mugir de um boi.",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves, seções Reprodução e Vocalização (róko crescente e decrescente terminando em gemido; o-a com timbre de bugio; mugir monossilábico, ambos os sexos)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/708725655/large.jpg",
+          "alt": "Um socó-boi jovem, de plumagem amarelada com faixas e manchas escuras, está na beira de um barranco de terra e capim, junto à água. Segura no bico uma presa pequena e amarelada.\n\nFoto: Gustavo Sandres (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/243306015"
+        },
+        "bluesky": {
+          "principal": "🐦 Socó-boi\n🔬 Tigrisoma lineatum\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Na época de reprodução, solta um canto fortíssimo que lembra o esturro da onça-pintada ou o mugido de um boi.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/soco-boi\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/5048\n📷 Gustavo Sandres (CC BY-SA)"
+        },
+        "x": "🐦 Socó-boi (Tigrisoma lineatum)\n\n💡 Na época de reprodução, solta um canto fortíssimo que lembra o esturro da onça-pintada ou o mugido de um boi.",
+        "threads": "🐦 Socó-boi\n🔬 Tigrisoma lineatum\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A estrofe é um róko prolongado, que cresce, depois diminui e termina num gemido profundo. Ele também faz um o-a baixo, com timbre de bugio, e um mugido profundo, emitido pelos dois sexos.",
+        "mastodon": "🐦 Socó-boi\n🔬 Tigrisoma lineatum\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A estrofe é um róko prolongado, que cresce, depois diminui e termina num gemido profundo. Ele também faz um o-a baixo, com timbre de bugio, e um mugido profundo, emitido pelos dois sexos.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Socó-boi\n🔬 Tigrisoma lineatum\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A estrofe é um róko prolongado, que cresce, depois diminui e termina num gemido profundo. Ele também faz um o-a baixo, com timbre de bugio, e um mugido profundo, emitido pelos dois sexos.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/soco-boi\n📷 Gustavo Sandres (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "soco-boi-02",
+      "categoria": "ciencia",
+      "curto": "A plumagem muda tanto com a idade que um catálogo do Museu Britânico chegou a dividir o gênero em cinco espécies.",
+      "longo": "Em 1946, o ornitólogo Olivério Pinto examinou mais de 30 exemplares de vários pontos do Brasil para explicar essa confusão. Na época, das cinco espécies do catálogo de Sharpe, só duas eram aceitas.",
+      "fontes": [
+        {
+          "titulo": "Papéis Avulsos de Zoologia (Pinto, 1946)",
+          "url": "https://revistas.usp.br/paz/article/download/208179/191427/606863",
+          "trecho": "Iludido por aquela mutabilidade é que B. Sharpe, no clássico Catálogo das Aves do Museu Britânico, julgou reconhecer no gênero ... nada menos de cinco espécies, das quais hoje apenas duas são aceitas",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Pinto 1946, parágrafo inicial: mais de trinta exemplares de diferentes pontos do Brasil; Sharpe reconheceu cinco espécies no gênero, das quais (em 1946) só duas aceitas"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/229315152/large.jpeg",
+          "alt": "Um socó-boi de plumagem escura e finamente riscada de claro está de pé sobre um tronco caído, de perfil, com o bico longo apontado para a esquerda. Atrás há uma massa de plantas aquáticas verdes.\n\nFoto: Enéas V. Gouvêa Junior (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/134524954"
+        },
+        "bluesky": {
+          "principal": "🐦 Socó-boi\n🔬 Tigrisoma lineatum\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A plumagem muda tanto com a idade que um catálogo do Museu Britânico chegou a dividir o gênero em cinco espécies.",
+          "resposta": "📚 Fonte: Papéis Avulsos de Zoologia (Pinto, 1946)\nhttps://revistas.usp.br/paz/article/download/208179/191427/606863\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/5048\n📷 Enéas V. Gouvêa Junior (CC BY-SA)"
+        },
+        "x": "🐦 Socó-boi (Tigrisoma lineatum)\n\n💡 A plumagem muda tanto com a idade que um catálogo do Museu Britânico chegou a dividir o gênero em cinco espécies.",
+        "threads": "🐦 Socó-boi\n🔬 Tigrisoma lineatum\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Em 1946, o ornitólogo Olivério Pinto examinou mais de 30 exemplares de vários pontos do Brasil para explicar essa confusão. Na época, das cinco espécies do catálogo de Sharpe, só duas eram aceitas.",
+        "mastodon": "🐦 Socó-boi\n🔬 Tigrisoma lineatum\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Em 1946, o ornitólogo Olivério Pinto examinou mais de 30 exemplares de vários pontos do Brasil para explicar essa confusão. Na época, das cinco espécies do catálogo de Sharpe, só duas eram aceitas.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Socó-boi\n🔬 Tigrisoma lineatum\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Em 1946, o ornitólogo Olivério Pinto examinou mais de 30 exemplares de vários pontos do Brasil para explicar essa confusão. Na época, das cinco espécies do catálogo de Sharpe, só duas eram aceitas.\n\n📚 Fontes:\nPapéis Avulsos de Zoologia (Pinto, 1946): https://revistas.usp.br/paz/article/download/208179/191427/606863\n📷 Enéas V. Gouvêa Junior (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "soco-boi-03",
+      "categoria": "alimentacao",
+      "curto": "Em Buenos Aires, um socó-boi foi fotografado caçando e engolindo um estorninho, ave invasora nas Américas.",
+      "longo": "Ele atravessou a ave com o bico, mergulhou-a e a sacudiu na água várias vezes até ela parar de se mexer, e depois a engoliu. A cena, numa reserva da cidade em janeiro de 2021, durou cerca de 15 minutos.",
+      "fontes": [
+        {
+          "titulo": "Nuestras Aves (García & García, 2022)",
+          "url": "https://nuestrasaves.avesargentinas.org.ar/home/article/download/1025/1011/1986",
+          "trecho": "We report the first documented record of a Rufescent Tiger-Heron (Tigrisoma lineatum) preying on a European Starling (Sturnus vulgaris) in the Reserva Ecológica Costanera Sur, Buenos Aires",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "García & García 2022: 2/1/2021, Reserva Ecológica Costanera Sur; atravessou o estorninho juvenil com o bico, submergiu e sacudiu até parar de se mover, engoliu; sequência de ~15 min; estorninho é ave invasora na Argentina e no resto do continente americano"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/48814018/large.jpeg",
+          "alt": "No meio de capim verde e seco, um socó-boi adulto de cabeça e pescoço castanho-avermelhados segura um peixe no bico. Uma faixa branca desce pela frente do pescoço.\n\nFoto: Millie Basden (CC BY), via iNaturalist: https://www.inaturalist.org/observations/31204207"
+        },
+        "bluesky": {
+          "principal": "🐦 Socó-boi\n🔬 Tigrisoma lineatum\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Em Buenos Aires, um socó-boi foi fotografado caçando e engolindo um estorninho, ave invasora nas Américas.",
+          "resposta": "📚 Fonte: Nuestras Aves (García & García, 2022)\nhttps://nuestrasaves.avesargentinas.org.ar/home/article/download/1025/1011/1986\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/5048\n📷 Millie Basden (CC BY)"
+        },
+        "x": "🐦 Socó-boi (Tigrisoma lineatum)\n\n💡 Em Buenos Aires, um socó-boi foi fotografado caçando e engolindo um estorninho, ave invasora nas Américas.",
+        "threads": "🐦 Socó-boi\n🔬 Tigrisoma lineatum\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Ele atravessou a ave com o bico, mergulhou-a e a sacudiu na água várias vezes até ela parar de se mexer, e depois a engoliu. A cena, numa reserva da cidade em janeiro de 2021, durou cerca de 15 minutos.",
+        "mastodon": "🐦 Socó-boi\n🔬 Tigrisoma lineatum\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Ele atravessou a ave com o bico, mergulhou-a e a sacudiu na água várias vezes até ela parar de se mexer, e depois a engoliu. A cena, numa reserva da cidade em janeiro de 2021, durou cerca de 15 minutos.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Socó-boi\n🔬 Tigrisoma lineatum\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Ele atravessou a ave com o bico, mergulhou-a e a sacudiu na água várias vezes até ela parar de se mexer, e depois a engoliu. A cena, numa reserva da cidade em janeiro de 2021, durou cerca de 15 minutos.\n\n📚 Fontes:\nNuestras Aves (García & García, 2022): https://nuestrasaves.avesargentinas.org.ar/home/article/download/1025/1011/1986\n📷 Millie Basden (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "soco-boi-04",
+      "categoria": "aparencia",
+      "curto": "O jovem é amarelo-claro com faixas pretas transversais, bem diferente do adulto de pescoço castanho.",
+      "longo": "A plumagem adulta, igual em machos e fêmeas, só aparece aos dois anos: pescoço castanho com uma faixa branca vertical na frente e manto pardo-acinzentado. Na Amazônia, o jovem é chamado de socó-onça.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/soco-boi",
+          "trecho": "A plumagem do socó-boi jovem é amarelo-clara com faixas transversais negras, garganta e ventre brancos e o bico é relativamente curto.",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves, seção Características (plumagem adulta aos dois anos, idêntica nos sexos) e nomes populares (socó-onça na Amazônia quando jovem)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/422347180/large.jpg",
+          "alt": "Close de um socó-boi adulto com um peixe escuro de pintas claras preso na ponta do bico. A cabeça e o pescoço são castanho-avermelhados, com uma faixa branca e preta na frente, e a pele perto do olho é amarela.\n\nFoto: Eduardo Simioni (CC0), via iNaturalist: https://www.inaturalist.org/observations/237325632"
+        },
+        "bluesky": {
+          "principal": "🐦 Socó-boi\n🔬 Tigrisoma lineatum\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O jovem é amarelo-claro com faixas pretas transversais, bem diferente do adulto de pescoço castanho.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/soco-boi\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/5048\n📷 Eduardo Simioni (CC0)"
+        },
+        "x": "🐦 Socó-boi (Tigrisoma lineatum)\n\n💡 O jovem é amarelo-claro com faixas pretas transversais, bem diferente do adulto de pescoço castanho.",
+        "threads": "🐦 Socó-boi\n🔬 Tigrisoma lineatum\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A plumagem adulta, igual em machos e fêmeas, só aparece aos dois anos: pescoço castanho com uma faixa branca vertical na frente e manto pardo-acinzentado. Na Amazônia, o jovem é chamado de socó-onça.",
+        "mastodon": "🐦 Socó-boi\n🔬 Tigrisoma lineatum\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A plumagem adulta, igual em machos e fêmeas, só aparece aos dois anos: pescoço castanho com uma faixa branca vertical na frente e manto pardo-acinzentado. Na Amazônia, o jovem é chamado de socó-onça.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Socó-boi\n🔬 Tigrisoma lineatum\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A plumagem adulta, igual em machos e fêmeas, só aparece aos dois anos: pescoço castanho com uma faixa branca vertical na frente e manto pardo-acinzentado. Na Amazônia, o jovem é chamado de socó-onça.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/soco-boi\n📷 Eduardo Simioni (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "soco-boi-05",
+      "categoria": "cultura",
+      "curto": "Em tupi, um dos nomes dele é taiaçu: tai quer dizer riscado e açu, grande.",
+      "longo": "Também é conhecido como socó-pintado, socó-boi-ferrugem e, no Pará, iocó-pinim.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/soco-boi",
+          "trecho": "Conhecido também como socó-pintado, socó-boi-ferrugem, iocó-pinim (Pará) e taiaçu (em tupi, tai = riscado + açu = grande)",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves, parágrafo de abertura"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/708725655/large.jpg",
+          "alt": "Um socó-boi jovem, de plumagem amarelada com faixas e manchas escuras, está na beira de um barranco de terra e capim, junto à água. Segura no bico uma presa pequena e amarelada.\n\nFoto: Gustavo Sandres (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/243306015"
+        },
+        "bluesky": {
+          "principal": "🐦 Socó-boi\n🔬 Tigrisoma lineatum\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Em tupi, um dos nomes dele é taiaçu: tai quer dizer riscado e açu, grande.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/soco-boi\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/5048\n📷 Gustavo Sandres (CC BY-SA)"
+        },
+        "x": "🐦 Socó-boi (Tigrisoma lineatum)\n\n💡 Em tupi, um dos nomes dele é taiaçu: tai quer dizer riscado e açu, grande.",
+        "threads": "🐦 Socó-boi\n🔬 Tigrisoma lineatum\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Também é conhecido como socó-pintado, socó-boi-ferrugem e, no Pará, iocó-pinim.",
+        "mastodon": "🐦 Socó-boi\n🔬 Tigrisoma lineatum\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Também é conhecido como socó-pintado, socó-boi-ferrugem e, no Pará, iocó-pinim.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Socó-boi\n🔬 Tigrisoma lineatum\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Também é conhecido como socó-pintado, socó-boi-ferrugem e, no Pará, iocó-pinim.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/soco-boi\n📷 Gustavo Sandres (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "soco-boi-06",
+      "categoria": "comportamento",
+      "curto": "Para dormir, o socó-boi não vira a cabeça para trás: mantém o bico apontado para a frente.",
+      "longo": "Também fica de pé com as asas abertas na horizontal e viradas para cima, uma postura que provavelmente serve para regular a temperatura do corpo.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/soco-boi",
+          "trecho": "Para dormir, não volta a cabeça para trás, e sim mantém o bico dirigido para a frente.",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves, seção Hábitos (sono com bico para a frente; asas abertas na horizontal, provavelmente termorregulação). "
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/229315152/large.jpeg",
+          "alt": "Um socó-boi de plumagem escura e finamente riscada de claro está de pé sobre um tronco caído, de perfil, com o bico longo apontado para a esquerda. Atrás há uma massa de plantas aquáticas verdes.\n\nFoto: Enéas V. Gouvêa Junior (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/134524954"
+        },
+        "bluesky": {
+          "principal": "🐦 Socó-boi\n🔬 Tigrisoma lineatum\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Para dormir, o socó-boi não vira a cabeça para trás: mantém o bico apontado para a frente.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/soco-boi\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/5048\n📷 Enéas V. Gouvêa Junior (CC BY-SA)"
+        },
+        "x": "🐦 Socó-boi (Tigrisoma lineatum)\n\n💡 Para dormir, o socó-boi não vira a cabeça para trás: mantém o bico apontado para a frente.",
+        "threads": "🐦 Socó-boi\n🔬 Tigrisoma lineatum\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Também fica de pé com as asas abertas na horizontal e viradas para cima, uma postura que provavelmente serve para regular a temperatura do corpo.",
+        "mastodon": "🐦 Socó-boi\n🔬 Tigrisoma lineatum\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Também fica de pé com as asas abertas na horizontal e viradas para cima, uma postura que provavelmente serve para regular a temperatura do corpo.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Socó-boi\n🔬 Tigrisoma lineatum\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Também fica de pé com as asas abertas na horizontal e viradas para cima, uma postura que provavelmente serve para regular a temperatura do corpo.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/soco-boi\n📷 Enéas V. Gouvêa Junior (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "soco-boi-07",
+      "categoria": "papel-ecologico",
+      "curto": "É uma das poucas aves com registro de comer adultos e girinos da rã Pseudis platensis.",
+      "longo": "Uma revisão de 2019 sobre predadores dessas rãs na América do Sul diz que, antes dos novos registros feitos no Pantanal, só três aves tinham esse registro: Tigrisoma lineatum, Guira guira e Butorides striatus.",
+      "fontes": [
+        {
+          "titulo": "Acta Biológica Colombiana (Landgref Filho et al., 2019)",
+          "url": "https://www.redalyc.org/journal/3190/319060771020/",
+          "trecho": "only three species - Tigrisoma lineatum, Guira guira, and Butorides striatus - have been reported as predators of adults and tadpoles of Pseudis platensis",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Landgref Filho et al. 2019, Acta Biológica Colombiana 24(2): registros novos no Pantanal Sul (MS) e revisão; frase sobre as três aves já registradas"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/48814018/large.jpeg",
+          "alt": "No meio de capim verde e seco, um socó-boi adulto de cabeça e pescoço castanho-avermelhados segura um peixe no bico. Uma faixa branca desce pela frente do pescoço.\n\nFoto: Millie Basden (CC BY), via iNaturalist: https://www.inaturalist.org/observations/31204207"
+        },
+        "bluesky": {
+          "principal": "🐦 Socó-boi\n🔬 Tigrisoma lineatum\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 É uma das poucas aves com registro de comer adultos e girinos da rã Pseudis platensis.",
+          "resposta": "📚 Fonte: Acta Biológica Colombiana (Landgref Filho et al., 2019)\nhttps://www.redalyc.org/journal/3190/319060771020/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/5048\n📷 Millie Basden (CC BY)"
+        },
+        "x": "🐦 Socó-boi (Tigrisoma lineatum)\n\n💡 É uma das poucas aves com registro de comer adultos e girinos da rã Pseudis platensis.",
+        "threads": "🐦 Socó-boi\n🔬 Tigrisoma lineatum\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Uma revisão de 2019 sobre predadores dessas rãs na América do Sul diz que, antes dos novos registros feitos no Pantanal, só três aves tinham esse registro: Tigrisoma lineatum, Guira guira e Butorides striatus.",
+        "mastodon": "🐦 Socó-boi\n🔬 Tigrisoma lineatum\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Uma revisão de 2019 sobre predadores dessas rãs na América do Sul diz que, antes dos novos registros feitos no Pantanal, só três aves tinham esse registro: Tigrisoma lineatum, Guira guira e Butorides striatus.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Socó-boi\n🔬 Tigrisoma lineatum\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Uma revisão de 2019 sobre predadores dessas rãs na América do Sul diz que, antes dos novos registros feitos no Pantanal, só três aves tinham esse registro: Tigrisoma lineatum, Guira guira e Butorides striatus.\n\n📚 Fontes:\nActa Biológica Colombiana (Landgref Filho et al., 2019): https://www.redalyc.org/journal/3190/319060771020/\n📷 Millie Basden (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "soco-boi-08",
+      "categoria": "alimentacao",
+      "curto": "Escondido na vegetação, fica em total imobilidade na margem, à espreita de peixes e outros bichos aquáticos.",
+      "longo": "Também caça andando devagar em águas rasas e pântanos dentro da mata. Pega a presa com golpes certeiros do bico afilado. Come crustáceos, répteis, anfíbios, peixes e insetos.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/soco-boi",
+          "trecho": "Oculto na densa vegetação, espreita peixes e outros organismos aquáticos ficando em total imobilidade nas margens.",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves, seção Alimentação"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/422347180/large.jpg",
+          "alt": "Close de um socó-boi adulto com um peixe escuro de pintas claras preso na ponta do bico. A cabeça e o pescoço são castanho-avermelhados, com uma faixa branca e preta na frente, e a pele perto do olho é amarela.\n\nFoto: Eduardo Simioni (CC0), via iNaturalist: https://www.inaturalist.org/observations/237325632"
+        },
+        "bluesky": {
+          "principal": "🐦 Socó-boi\n🔬 Tigrisoma lineatum\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Escondido na vegetação, fica em total imobilidade na margem, à espreita de peixes e outros bichos aquáticos.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/soco-boi\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/5048\n📷 Eduardo Simioni (CC0)"
+        },
+        "x": "🐦 Socó-boi (Tigrisoma lineatum)\n\n💡 Escondido na vegetação, fica em total imobilidade na margem, à espreita de peixes e outros bichos aquáticos.",
+        "threads": "🐦 Socó-boi\n🔬 Tigrisoma lineatum\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Também caça andando devagar em águas rasas e pântanos dentro da mata. Pega a presa com golpes certeiros do bico afilado. Come crustáceos, répteis, anfíbios, peixes e insetos.",
+        "mastodon": "🐦 Socó-boi\n🔬 Tigrisoma lineatum\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Também caça andando devagar em águas rasas e pântanos dentro da mata. Pega a presa com golpes certeiros do bico afilado. Come crustáceos, répteis, anfíbios, peixes e insetos.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Socó-boi\n🔬 Tigrisoma lineatum\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Também caça andando devagar em águas rasas e pântanos dentro da mata. Pega a presa com golpes certeiros do bico afilado. Come crustáceos, répteis, anfíbios, peixes e insetos.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/soco-boi\n📷 Eduardo Simioni (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "soco-boi-09",
+      "categoria": "reproducao",
+      "curto": "Faz o ninho no alto de árvores e arbustos: uma grande plataforma de gravetos.",
+      "longo": "Põe geralmente dois a três ovos levemente manchados, chocados por 31 a 34 dias. Os adultos costumam buscar a comida dos filhotes longe do ninhal. A reprodução ocorre em geral no início ou no fim da estação seca.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/soco-boi",
+          "trecho": "Nidifica no alto de árvores e arbustos, sendo o ninho constituído de uma grande plataforma de gravetos.",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves, seção Reprodução (ninho, 2-3 ovos, incubação de 31 a 34 dias, alimento buscado longe, início ou fim da estação seca)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/708725655/large.jpg",
+          "alt": "Um socó-boi jovem, de plumagem amarelada com faixas e manchas escuras, está na beira de um barranco de terra e capim, junto à água. Segura no bico uma presa pequena e amarelada.\n\nFoto: Gustavo Sandres (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/243306015"
+        },
+        "bluesky": {
+          "principal": "🐦 Socó-boi\n🔬 Tigrisoma lineatum\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Faz o ninho no alto de árvores e arbustos: uma grande plataforma de gravetos.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/soco-boi\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/5048\n📷 Gustavo Sandres (CC BY-SA)"
+        },
+        "x": "🐦 Socó-boi (Tigrisoma lineatum)\n\n💡 Faz o ninho no alto de árvores e arbustos: uma grande plataforma de gravetos.",
+        "threads": "🐦 Socó-boi\n🔬 Tigrisoma lineatum\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Põe geralmente dois a três ovos levemente manchados, chocados por 31 a 34 dias. Os adultos costumam buscar a comida dos filhotes longe do ninhal. A reprodução ocorre em geral no início ou no fim da estação seca.",
+        "mastodon": "🐦 Socó-boi\n🔬 Tigrisoma lineatum\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Põe geralmente dois a três ovos levemente manchados, chocados por 31 a 34 dias. Os adultos costumam buscar a comida dos filhotes longe do ninhal. A reprodução ocorre em geral no início ou no fim da estação seca.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Socó-boi\n🔬 Tigrisoma lineatum\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Põe geralmente dois a três ovos levemente manchados, chocados por 31 a 34 dias. Os adultos costumam buscar a comida dos filhotes longe do ninhal. A reprodução ocorre em geral no início ou no fim da estação seca.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/soco-boi\n📷 Gustavo Sandres (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "soco-boi-10",
+      "categoria": "papel-ecologico",
+      "curto": "No Acre, um jacaretinga foi visto atacando um socó-boi na beira de um açude.",
+      "longo": "O jacaré investiu sobre a ave com uma mordida que decepou o pescoço dela. O caso foi no Parque Zoobotânico da Universidade Federal do Acre, em Rio Branco, e foi publicado em 2014.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/soco-boi",
+          "trecho": "Um indivíduo de jacaretinga Caiman crocodilus foi avistado predando um socó-boi na borda de um açude, onde o réptil investiu sobre a ave com uma mordida que decepou seu pescoço",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves, seção Predadores, citando Lima, Portela & Guilherme 2014 (Atualidades Ornitológicas 181: 25), registro no Parque Zoobotânico da UFAC, Rio Branco. A nota original não foi aberta (não achei cópia online)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/229315152/large.jpeg",
+          "alt": "Um socó-boi de plumagem escura e finamente riscada de claro está de pé sobre um tronco caído, de perfil, com o bico longo apontado para a esquerda. Atrás há uma massa de plantas aquáticas verdes.\n\nFoto: Enéas V. Gouvêa Junior (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/134524954"
+        },
+        "bluesky": {
+          "principal": "🐦 Socó-boi\n🔬 Tigrisoma lineatum\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 No Acre, um jacaretinga foi visto atacando um socó-boi na beira de um açude.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/soco-boi\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/5048\n📷 Enéas V. Gouvêa Junior (CC BY-SA)"
+        },
+        "x": "🐦 Socó-boi (Tigrisoma lineatum)\n\n💡 No Acre, um jacaretinga foi visto atacando um socó-boi na beira de um açude.",
+        "threads": "🐦 Socó-boi\n🔬 Tigrisoma lineatum\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O jacaré investiu sobre a ave com uma mordida que decepou o pescoço dela. O caso foi no Parque Zoobotânico da Universidade Federal do Acre, em Rio Branco, e foi publicado em 2014.",
+        "mastodon": "🐦 Socó-boi\n🔬 Tigrisoma lineatum\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O jacaré investiu sobre a ave com uma mordida que decepou o pescoço dela. O caso foi no Parque Zoobotânico da Universidade Federal do Acre, em Rio Branco, e foi publicado em 2014.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Socó-boi\n🔬 Tigrisoma lineatum\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O jacaré investiu sobre a ave com uma mordida que decepou o pescoço dela. O caso foi no Parque Zoobotânico da Universidade Federal do Acre, em Rio Branco, e foi publicado em 2014.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/soco-boi\n📷 Enéas V. Gouvêa Junior (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "soco-boi-11",
+      "categoria": "curiosidade",
+      "curto": "O nome científico quer dizer corpo de tigre marcado com linhas.",
+      "longo": "Tigrisoma vem do grego tigris (tigre) e söma (corpo). Lineatum vem do latim lineatus, marcado com linhas.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/soco-boi",
+          "trecho": "do grego tigris = tigre; e söma = corpo; e do latim lineatum, lineatus, linea = marcado com linhas, linha. Corpo de tigre lineado.",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves, seção Nome Científico"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/48814018/large.jpeg",
+          "alt": "No meio de capim verde e seco, um socó-boi adulto de cabeça e pescoço castanho-avermelhados segura um peixe no bico. Uma faixa branca desce pela frente do pescoço.\n\nFoto: Millie Basden (CC BY), via iNaturalist: https://www.inaturalist.org/observations/31204207"
+        },
+        "bluesky": {
+          "principal": "🐦 Socó-boi\n🔬 Tigrisoma lineatum\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O nome científico quer dizer corpo de tigre marcado com linhas.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/soco-boi\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/5048\n📷 Millie Basden (CC BY)"
+        },
+        "x": "🐦 Socó-boi (Tigrisoma lineatum)\n\n💡 O nome científico quer dizer corpo de tigre marcado com linhas.",
+        "threads": "🐦 Socó-boi\n🔬 Tigrisoma lineatum\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Tigrisoma vem do grego tigris (tigre) e söma (corpo). Lineatum vem do latim lineatus, marcado com linhas.",
+        "mastodon": "🐦 Socó-boi\n🔬 Tigrisoma lineatum\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Tigrisoma vem do grego tigris (tigre) e söma (corpo). Lineatum vem do latim lineatus, marcado com linhas.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Socó-boi\n🔬 Tigrisoma lineatum\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Tigrisoma vem do grego tigris (tigre) e söma (corpo). Lineatum vem do latim lineatus, marcado com linhas.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/soco-boi\n📷 Millie Basden (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "soco-boi-12",
+      "categoria": "comportamento",
+      "curto": "Quando desconfiado, estica o pescoço, arrepia as penas da nuca e balança a cauda.",
+      "longo": "Anda a passos largos, como se se esgueirasse. Se é perturbado, fica imóvel até voar e se empoleirar no alto das árvores. Voa devagar, com o pescoço encolhido e as pernas esticadas.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/soco-boi",
+          "trecho": "Quando está desconfiado, estica o pescoço, arrepiando as penas da nuca e balançando a cauda.",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves, seção Hábitos"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/422347180/large.jpg",
+          "alt": "Close de um socó-boi adulto com um peixe escuro de pintas claras preso na ponta do bico. A cabeça e o pescoço são castanho-avermelhados, com uma faixa branca e preta na frente, e a pele perto do olho é amarela.\n\nFoto: Eduardo Simioni (CC0), via iNaturalist: https://www.inaturalist.org/observations/237325632"
+        },
+        "bluesky": {
+          "principal": "🐦 Socó-boi\n🔬 Tigrisoma lineatum\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Quando desconfiado, estica o pescoço, arrepia as penas da nuca e balança a cauda.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/soco-boi\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/5048\n📷 Eduardo Simioni (CC0)"
+        },
+        "x": "🐦 Socó-boi (Tigrisoma lineatum)\n\n💡 Quando desconfiado, estica o pescoço, arrepia as penas da nuca e balança a cauda.",
+        "threads": "🐦 Socó-boi\n🔬 Tigrisoma lineatum\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Anda a passos largos, como se se esgueirasse. Se é perturbado, fica imóvel até voar e se empoleirar no alto das árvores. Voa devagar, com o pescoço encolhido e as pernas esticadas.",
+        "mastodon": "🐦 Socó-boi\n🔬 Tigrisoma lineatum\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Anda a passos largos, como se se esgueirasse. Se é perturbado, fica imóvel até voar e se empoleirar no alto das árvores. Voa devagar, com o pescoço encolhido e as pernas esticadas.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Socó-boi\n🔬 Tigrisoma lineatum\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Anda a passos largos, como se se esgueirasse. Se é perturbado, fica imóvel até voar e se empoleirar no alto das árvores. Voa devagar, com o pescoço encolhido e as pernas esticadas.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/soco-boi\n📷 Eduardo Simioni (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "soco-boi-13",
+      "categoria": "ciencia",
+      "curto": "No Brasil há duas raças: os socós-boi da Amazônia são um pouco menores e têm o dorso com riscos mais largos.",
+      "longo": "Segundo Olivério Pinto (1946), a raça da bacia amazônica é T. l. lineatum, e a do Brasil central e do leste e sul é T. l. marmoratum. Nas duas, a troca da plumagem de jovem para adulto passa por três estados.",
+      "fontes": [
+        {
+          "titulo": "Papéis Avulsos de Zoologia (Pinto, 1946)",
+          "url": "https://revistas.usp.br/paz/article/download/208179/191427/606863",
+          "trecho": "nas aves da bacia amazônica ... não só o porte é um pouco menor, como as vermiculações do dorso e das asas são mais largas",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Pinto 1946: duas raças no Brasil (amazônica menor, vermiculações mais largas; marmoratum no Brasil central e este-meridional); três estados de plumagem; 'não há diferenças apreciáveis entre as duas raças' na sucessão das plumagens"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/708725655/large.jpg",
+          "alt": "Um socó-boi jovem, de plumagem amarelada com faixas e manchas escuras, está na beira de um barranco de terra e capim, junto à água. Segura no bico uma presa pequena e amarelada.\n\nFoto: Gustavo Sandres (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/243306015"
+        },
+        "bluesky": {
+          "principal": "🐦 Socó-boi\n🔬 Tigrisoma lineatum\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 No Brasil há duas raças: os socós-boi da Amazônia são um pouco menores e têm o dorso com riscos mais largos.",
+          "resposta": "📚 Fonte: Papéis Avulsos de Zoologia (Pinto, 1946)\nhttps://revistas.usp.br/paz/article/download/208179/191427/606863\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/5048\n📷 Gustavo Sandres (CC BY-SA)"
+        },
+        "x": "🐦 Socó-boi (Tigrisoma lineatum)\n\n💡 No Brasil há duas raças: os socós-boi da Amazônia são um pouco menores e têm o dorso com riscos mais largos.",
+        "threads": "🐦 Socó-boi\n🔬 Tigrisoma lineatum\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Segundo Olivério Pinto (1946), a raça da bacia amazônica é T. l. lineatum, e a do Brasil central e do leste e sul é T. l. marmoratum. Nas duas, a troca da plumagem de jovem para adulto passa por três estados.",
+        "mastodon": "🐦 Socó-boi\n🔬 Tigrisoma lineatum\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Segundo Olivério Pinto (1946), a raça da bacia amazônica é T. l. lineatum, e a do Brasil central e do leste e sul é T. l. marmoratum. Nas duas, a troca da plumagem de jovem para adulto passa por três estados.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Socó-boi\n🔬 Tigrisoma lineatum\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Segundo Olivério Pinto (1946), a raça da bacia amazônica é T. l. lineatum, e a do Brasil central e do leste e sul é T. l. marmoratum. Nas duas, a troca da plumagem de jovem para adulto passa por três estados.\n\n📚 Fontes:\nPapéis Avulsos de Zoologia (Pinto, 1946): https://revistas.usp.br/paz/article/download/208179/191427/606863\n📷 Gustavo Sandres (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "soco-boi-14",
+      "categoria": "alimentacao",
+      "curto": "Come principalmente peixes, em especial Synbranchus marmoratus, mas também há registros dele caçando outras aves.",
+      "longo": "A informação vem de estudos feitos na Argentina, citados numa nota de 2022 da revista Nuestras Aves. A espécie também caça pequenos vertebrados e invertebrados.",
+      "fontes": [
+        {
+          "titulo": "Nuestras Aves (García & García, 2022)",
+          "url": "https://nuestrasaves.avesargentinas.org.ar/home/article/download/1025/1011/1986",
+          "trecho": "Si bien se alimenta principalmente de peces (en particular Synbranchus marmoratus; Beltzer 1990; Sovrano et al. 2020), se la ha registrado depredando otras aves",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "García & García 2022, introdução: predador de pequenos vertebrados e invertebrados; principalmente peixes (Synbranchus marmoratus), citando Beltzer 1990 (planície do médio rio Paraná, Argentina) e Sovrano et al. 2020 (Argentina)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/229315152/large.jpeg",
+          "alt": "Um socó-boi de plumagem escura e finamente riscada de claro está de pé sobre um tronco caído, de perfil, com o bico longo apontado para a esquerda. Atrás há uma massa de plantas aquáticas verdes.\n\nFoto: Enéas V. Gouvêa Junior (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/134524954"
+        },
+        "bluesky": {
+          "principal": "🐦 Socó-boi\n🔬 Tigrisoma lineatum\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Come principalmente peixes, em especial Synbranchus marmoratus, mas também há registros dele caçando outras aves.",
+          "resposta": "📚 Fonte: Nuestras Aves (García & García, 2022)\nhttps://nuestrasaves.avesargentinas.org.ar/home/article/download/1025/1011/1986\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/5048\n📷 Enéas V. Gouvêa Junior (CC BY-SA)"
+        },
+        "x": "🐦 Socó-boi (Tigrisoma lineatum)\n\n💡 Come principalmente peixes, em especial Synbranchus marmoratus, mas também há registros dele caçando outras aves.",
+        "threads": "🐦 Socó-boi\n🔬 Tigrisoma lineatum\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A informação vem de estudos feitos na Argentina, citados numa nota de 2022 da revista Nuestras Aves. A espécie também caça pequenos vertebrados e invertebrados.",
+        "mastodon": "🐦 Socó-boi\n🔬 Tigrisoma lineatum\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A informação vem de estudos feitos na Argentina, citados numa nota de 2022 da revista Nuestras Aves. A espécie também caça pequenos vertebrados e invertebrados.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Socó-boi\n🔬 Tigrisoma lineatum\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A informação vem de estudos feitos na Argentina, citados numa nota de 2022 da revista Nuestras Aves. A espécie também caça pequenos vertebrados e invertebrados.\n\n📚 Fontes:\nNuestras Aves (García & García, 2022): https://nuestrasaves.avesargentinas.org.ar/home/article/download/1025/1011/1986\n📷 Enéas V. Gouvêa Junior (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "soco-boi-15",
+      "categoria": "habitat",
+      "curto": "Vive em brejos, pântanos, veredas e matas, e costuma se esconder na vegetação da beira dos rios.",
+      "longo": "É de hábitos solitários e gosta de dias chuvosos e escuros. Ocorre em todas as regiões do Brasil, com destaque para o Sudeste, e também da América Central à Argentina.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/soco-boi",
+          "trecho": "Vive em áreas úmidas, como brejos, pântanos e veredas e também regiões florestais. Costuma esconder-se na vegetação ribeirinha.",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves, seções Hábitos e Distribuição Geográfica"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/48814018/large.jpeg",
+          "alt": "No meio de capim verde e seco, um socó-boi adulto de cabeça e pescoço castanho-avermelhados segura um peixe no bico. Uma faixa branca desce pela frente do pescoço.\n\nFoto: Millie Basden (CC BY), via iNaturalist: https://www.inaturalist.org/observations/31204207"
+        },
+        "bluesky": {
+          "principal": "🐦 Socó-boi\n🔬 Tigrisoma lineatum\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Vive em brejos, pântanos, veredas e matas, e costuma se esconder na vegetação da beira dos rios.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/soco-boi\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/5048\n📷 Millie Basden (CC BY)"
+        },
+        "x": "🐦 Socó-boi (Tigrisoma lineatum)\n\n💡 Vive em brejos, pântanos, veredas e matas, e costuma se esconder na vegetação da beira dos rios.",
+        "threads": "🐦 Socó-boi\n🔬 Tigrisoma lineatum\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 É de hábitos solitários e gosta de dias chuvosos e escuros. Ocorre em todas as regiões do Brasil, com destaque para o Sudeste, e também da América Central à Argentina.",
+        "mastodon": "🐦 Socó-boi\n🔬 Tigrisoma lineatum\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 É de hábitos solitários e gosta de dias chuvosos e escuros. Ocorre em todas as regiões do Brasil, com destaque para o Sudeste, e também da América Central à Argentina.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Socó-boi\n🔬 Tigrisoma lineatum\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 É de hábitos solitários e gosta de dias chuvosos e escuros. Ocorre em todas as regiões do Brasil, com destaque para o Sudeste, e também da América Central à Argentina.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/soco-boi\n📷 Millie Basden (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "soco-boi-16",
+      "categoria": "aparencia",
+      "curto": "Mede entre 66 e 76 cm de comprimento, pesa cerca de 840 gramas e tem um bico bastante longo.",
+      "longo": "Machos e fêmeas têm a mesma plumagem. O bico do jovem é relativamente curto.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/soco-boi",
+          "trecho": "Mede entre 66 e 76 centímetros de comprimento e pesa cerca de 840 gramas (Martínez-Vilalta, et al, 2016 em HBW).",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves, seção Características (medidas citando HBW; espécie sem dimorfismo sexual; bico longo no adulto e relativamente curto no jovem)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/422347180/large.jpg",
+          "alt": "Close de um socó-boi adulto com um peixe escuro de pintas claras preso na ponta do bico. A cabeça e o pescoço são castanho-avermelhados, com uma faixa branca e preta na frente, e a pele perto do olho é amarela.\n\nFoto: Eduardo Simioni (CC0), via iNaturalist: https://www.inaturalist.org/observations/237325632"
+        },
+        "bluesky": {
+          "principal": "🐦 Socó-boi\n🔬 Tigrisoma lineatum\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Mede entre 66 e 76 cm de comprimento, pesa cerca de 840 gramas e tem um bico bastante longo.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/soco-boi\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/5048\n📷 Eduardo Simioni (CC0)"
+        },
+        "x": "🐦 Socó-boi (Tigrisoma lineatum)\n\n💡 Mede entre 66 e 76 cm de comprimento, pesa cerca de 840 gramas e tem um bico bastante longo.",
+        "threads": "🐦 Socó-boi\n🔬 Tigrisoma lineatum\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Machos e fêmeas têm a mesma plumagem. O bico do jovem é relativamente curto.",
+        "mastodon": "🐦 Socó-boi\n🔬 Tigrisoma lineatum\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Machos e fêmeas têm a mesma plumagem. O bico do jovem é relativamente curto.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Socó-boi\n🔬 Tigrisoma lineatum\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Machos e fêmeas têm a mesma plumagem. O bico do jovem é relativamente curto.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/soco-boi\n📷 Eduardo Simioni (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "soco-boi-17",
+      "categoria": "conservacao",
+      "curto": "Na avaliação nacional do ICMBio, de 2014, o socó-boi ficou como Pouco Preocupante.",
+      "longo": "Também é Pouco Preocupante na lista da IUCN, segundo a WikiAves. Vive em áreas úmidas, como brejos, pântanos e veredas.",
+      "fontes": [
+        {
+          "titulo": "ICMBio – Livro Vermelho (via SiBBr)",
+          "url": "https://specieslist.sibbr.gov.br/speciesListItem/list/drt1572557301581",
+          "trecho": "Tigrisoma lineatum (Boddaert, 1783) ... socó-boi ... status LC ... statusSource Pouco Preocupante ... year 2014",
+          "acessado_em": "2026-12-10"
+        },
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/soco-boi",
+          "trecho": "Estado de Conservação ( IUCN 3.1 ) Pouco Preocupante",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "status LC 2014 na cópia local da lista SiBBr drt1572557301581, item 444723 (o site do SiBBr dá 403); IUCN e habitat na WikiAves."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/708725655/large.jpg",
+          "alt": "Um socó-boi jovem, de plumagem amarelada com faixas e manchas escuras, está na beira de um barranco de terra e capim, junto à água. Segura no bico uma presa pequena e amarelada.\n\nFoto: Gustavo Sandres (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/243306015"
+        },
+        "bluesky": {
+          "principal": "🐦 Socó-boi\n🔬 Tigrisoma lineatum\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Na avaliação nacional do ICMBio, de 2014, o socó-boi ficou como Pouco Preocupante.",
+          "resposta": "📚 Fonte: ICMBio – Livro Vermelho (via SiBBr)\nhttps://specieslist.sibbr.gov.br/speciesListItem/list/drt1572557301581\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/5048\n📷 Gustavo Sandres (CC BY-SA)"
+        },
+        "x": "🐦 Socó-boi (Tigrisoma lineatum)\n\n💡 Na avaliação nacional do ICMBio, de 2014, o socó-boi ficou como Pouco Preocupante.",
+        "threads": "🐦 Socó-boi\n🔬 Tigrisoma lineatum\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Também é Pouco Preocupante na lista da IUCN, segundo a WikiAves. Vive em áreas úmidas, como brejos, pântanos e veredas.",
+        "mastodon": "🐦 Socó-boi\n🔬 Tigrisoma lineatum\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Também é Pouco Preocupante na lista da IUCN, segundo a WikiAves. Vive em áreas úmidas, como brejos, pântanos e veredas.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Socó-boi\n🔬 Tigrisoma lineatum\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Também é Pouco Preocupante na lista da IUCN, segundo a WikiAves. Vive em áreas úmidas, como brejos, pântanos e veredas.\n\n📚 Fontes:\nICMBio – Livro Vermelho (via SiBBr): https://specieslist.sibbr.gov.br/speciesListItem/list/drt1572557301581\nWikiAves: https://www.wikiaves.com.br/wiki/soco-boi\n📷 Gustavo Sandres (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    }
+  ],
+  "atualizado_em": "2026-12-10",
+  "inaturalist_taxon_id": 5048
+}

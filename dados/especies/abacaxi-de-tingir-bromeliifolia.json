@@ -1,0 +1,463 @@
+{
+  "id": "abacaxi-de-tingir-bromeliifolia",
+  "nome": "abacaxi-de-tingir",
+  "artigo": "o",
+  "cientifico": "Aechmea bromeliifolia",
+  "grupo": "planta",
+  "emoji": "🍍",
+  "tipo": "conhecida",
+  "outros_nomes": [],
+  "biomas": [
+    "Amazônia",
+    "Caatinga",
+    "Cerrado",
+    "Mata Atlântica"
+  ],
+  "endemica_brasil": false,
+  "status_brasil": {
+    "sigla": "LC",
+    "fonte": {
+      "titulo": "CNCFlora (via SiBBr)",
+      "url": "https://specieslist.sibbr.gov.br/speciesListItem/list/drt1565629935045"
+    },
+    "nota": "Pouco Preocupante (LC) na avaliação do CNCFlora de 2014, conferida na cópia local da lista do SiBBr (fontes/sibbr-cache/drt1565629935045.json, item 408251: status LC, statusSource 'Pouco Preocupante', year 2014). Não consta da Portaria GM/MMA 1.783/2026 (busca por 'Aechmea brom' no texto extraído, lotes/fotos-tmp/_ag_onda02_erva4/p1783.txt, em 10/12/2026; https://dados.mma.gov.br/dataset/41a79b71-445f-4a6a-8c70-d46af991292a/resource/c724ad59-cf6d-4cf8-a513-997e927260e2/download/portaria_gm_mma_1783_2026_dou.pdf). Flora e Funga do Brasil (cópia local, fontes/base/jbrj.jsonl, FB5771): nome aceito Aechmea bromeliifolia (Rudge) Baker, nativa, não endêmica; erva epífita, rupícola e terrícola; domínios Amazônia, Caatinga, Cerrado e Mata Atlântica; 20 UFs. Hoehnea (2024) confirma os quatro domínios e a ocorrência do México/América Central à Argentina. Nome: 'abacaxi-de-tingir' é o nome comum em português do iNaturalist (taxon 276440, conferido pela API em 10/12/2026); a Flora e Funga não lista nome popular e não achei outra fonte para esse nome. Id com o epíteto conforme a lista do lote."
+  },
+  "fotos": [
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/221768932/large.jpeg",
+      "autor": "Lucas Kaminski",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/130406368",
+      "largura": 1536,
+      "altura": 2048,
+      "descricao": "Uma bromélia de folhas verde-acinzentadas sobe de um campo de arbustos. Do centro sai uma espiga branca e lanosa, com pontas pretas e flores amarelas no alto, cercada por brácteas cor-de-rosa."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/299053523/large.jpeg",
+      "autor": "Joey Santore",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/172279222",
+      "largura": 1080,
+      "altura": 1620,
+      "descricao": "Close de uma espiga de flores branco-acinzentada, com pontinhas amarelas e escuras, saindo de brácteas cor-de-rosa. Ao fundo há uma rocha clara e capim desfocados."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/60072944/large.jpeg",
+      "autor": "Carlos Otávio Gussoni",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/37844214",
+      "largura": 2048,
+      "altura": 1463,
+      "descricao": "Uma bromélia de folhas largas, verde-claras e com espinhos na margem, numa mata. A haste da flor se curva para a esquerda, com brácteas cor-de-rosa e uma espiga clara na ponta."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/551771786/large.jpg",
+      "autor": "Daniel Cavallari",
+      "licenca": "cc-by-sa",
+      "link": "https://www.inaturalist.org/observations/305993226",
+      "largura": 1153,
+      "altura": 2048,
+      "descricao": "Uma espiga de flores branco-esverdeada, com pontas pretas e algumas flores amarelas, aparece sobre brácteas cor-de-rosa, entre folhas verdes com espinhos na margem."
+    }
+  ],
+  "fatos": [
+    {
+      "id": "abacaxi-de-tingir-bromeliifolia-01",
+      "categoria": "papel-ecologico",
+      "curto": "Numa floresta nacional da Caatinga, a água guardada nas folhas dessa bromélia é o único recurso hídrico em certas épocas do ano.",
+      "longo": "As folhas em roseta formam um tanque que acumula água rica em nutrientes. Ali muitos invertebrados se reproduzem, se alimentam e crescem como larvas. O estudo foi feito na Floresta Nacional de Contendas do Sincorá, na Bahia.",
+      "fontes": [
+        {
+          "titulo": "Revista Biotemas (Islair et al., 2015)",
+          "url": "https://periodicos.ufsc.br/index.php/biotemas/article/download/2175-7925.2015v28n1p67/28673",
+          "trecho": "Bromeliads are the only water resource available during certain times of the year, and may act as small oasis for reproduction, feeding, and developing of many invertebrate species.",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Islair et al. 2015 ('Bromeliads in Caatinga: an oasis for invertebrates'), resumo e discussão; Flona de Contendas do Sincorá (BA); tanque de água rica em nutrientes"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/221768932/large.jpeg",
+          "alt": "Uma bromélia de folhas verde-acinzentadas sobe de um campo de arbustos. Do centro sai uma espiga branca e lanosa, com pontas pretas e flores amarelas no alto, cercada por brácteas cor-de-rosa.\n\nFoto: Lucas Kaminski (CC BY), via iNaturalist: https://www.inaturalist.org/observations/130406368"
+        },
+        "bluesky": {
+          "principal": "🍍 Abacaxi-de-tingir\n🔬 Aechmea bromeliifolia\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Numa floresta nacional da Caatinga, a água guardada nas folhas dessa bromélia é o único recurso hídrico em certas épocas do ano.",
+          "resposta": "📚 Fonte: Revista Biotemas (Islair et al., 2015)\nhttps://periodicos.ufsc.br/index.php/biotemas/article/download/2175-7925.2015v28n1p67/28673\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/276440\n📷 Lucas Kaminski (CC BY)"
+        },
+        "x": "🍍 Abacaxi-de-tingir (Aechmea bromeliifolia)\n\n💡 Numa floresta nacional da Caatinga, a água guardada nas folhas dessa bromélia é o único recurso hídrico em certas épocas do ano.",
+        "threads": "🍍 Abacaxi-de-tingir\n🔬 Aechmea bromeliifolia\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 As folhas em roseta formam um tanque que acumula água rica em nutrientes. Ali muitos invertebrados se reproduzem, se alimentam e crescem como larvas. O estudo foi feito na Floresta Nacional de Contendas do Sincorá, na Bahia.",
+        "mastodon": "🍍 Abacaxi-de-tingir\n🔬 Aechmea bromeliifolia\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 As folhas em roseta formam um tanque que acumula água rica em nutrientes. Ali muitos invertebrados se reproduzem, se alimentam e crescem como larvas. O estudo foi feito na Floresta Nacional de Contendas do Sincorá, na Bahia.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🍍 Abacaxi-de-tingir\n🔬 Aechmea bromeliifolia\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 As folhas em roseta formam um tanque que acumula água rica em nutrientes. Ali muitos invertebrados se reproduzem, se alimentam e crescem como larvas. O estudo foi feito na Floresta Nacional de Contendas do Sincorá, na Bahia.\n\n📚 Fontes:\nRevista Biotemas (Islair et al., 2015): https://periodicos.ufsc.br/index.php/biotemas/article/download/2175-7925.2015v28n1p67/28673\n📷 Lucas Kaminski (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "abacaxi-de-tingir-bromeliifolia-02",
+      "categoria": "ciencia",
+      "curto": "Em 32 dessas bromélias examinadas na Caatinga baiana, pesquisadores contaram 1.738 invertebrados, quase todos larvas.",
+      "longo": "Só 64 estavam em fase de pupa. Eram de 18 famílias, com destaque para moscas e mosquitos (Diptera) e besouros (Coleoptera). A abundância foi maior do que a registrada em estudos de bromélias na Mata Atlântica semidecídua e na restinga.",
+      "fontes": [
+        {
+          "titulo": "Revista Biotemas (Islair et al., 2015)",
+          "url": "https://periodicos.ufsc.br/index.php/biotemas/article/download/2175-7925.2015v28n1p67/28673",
+          "trecho": "In the 32 collected bromeliads, 1,738 invertebrates were recorded. Of all collected individuals, only 64 were in the pupal stage; the remaining individuals were in larval stages.",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Islair et al. 2015, Results (7 ordens com 17 famílias + 1 família de Oligochaeta; Diptera e Coleoptera mais abundantes) e Discussion (1.500 em mata atlântica semidecídua e 1.639 em restinga em outros estudos)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/299053523/large.jpeg",
+          "alt": "Close de uma espiga de flores branco-acinzentada, com pontinhas amarelas e escuras, saindo de brácteas cor-de-rosa. Ao fundo há uma rocha clara e capim desfocados.\n\nFoto: Joey Santore (CC BY), via iNaturalist: https://www.inaturalist.org/observations/172279222"
+        },
+        "bluesky": {
+          "principal": "🍍 Abacaxi-de-tingir\n🔬 Aechmea bromeliifolia\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Em 32 dessas bromélias examinadas na Caatinga baiana, pesquisadores contaram 1.738 invertebrados, quase todos larvas.",
+          "resposta": "📚 Fonte: Revista Biotemas (Islair et al., 2015)\nhttps://periodicos.ufsc.br/index.php/biotemas/article/download/2175-7925.2015v28n1p67/28673\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/276440\n📷 Joey Santore (CC BY)"
+        },
+        "x": "🍍 Abacaxi-de-tingir (Aechmea bromeliifolia)\n\n💡 Em 32 dessas bromélias examinadas na Caatinga baiana, pesquisadores contaram 1.738 invertebrados, quase todos larvas.",
+        "threads": "🍍 Abacaxi-de-tingir\n🔬 Aechmea bromeliifolia\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Só 64 estavam em fase de pupa. Eram de 18 famílias, com destaque para moscas e mosquitos (Diptera) e besouros (Coleoptera). A abundância foi maior do que a registrada em estudos de bromélias na Mata Atlântica semidecídua e na restinga.",
+        "mastodon": "🍍 Abacaxi-de-tingir\n🔬 Aechmea bromeliifolia\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Só 64 estavam em fase de pupa. Eram de 18 famílias, com destaque para moscas e mosquitos (Diptera) e besouros (Coleoptera). A abundância foi maior do que a registrada em estudos de bromélias na Mata Atlântica semidecídua e na restinga.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🍍 Abacaxi-de-tingir\n🔬 Aechmea bromeliifolia\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Só 64 estavam em fase de pupa. Eram de 18 famílias, com destaque para moscas e mosquitos (Diptera) e besouros (Coleoptera). A abundância foi maior do que a registrada em estudos de bromélias na Mata Atlântica semidecídua e na restinga.\n\n📚 Fontes:\nRevista Biotemas (Islair et al., 2015): https://periodicos.ufsc.br/index.php/biotemas/article/download/2175-7925.2015v28n1p67/28673\n📷 Joey Santore (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "abacaxi-de-tingir-bromeliifolia-03",
+      "categoria": "aparencia",
+      "curto": "Tem pétalas amarelas, e a espiga de flores no alto da haste é coberta por uma lanugem branca.",
+      "longo": "Num exemplar do Maranhão, a planta florida tinha cerca de 83 cm de altura, com uma haste vinácea de 64 cm. As folhas têm espinhos marrom-escuros na margem e formam uma roseta em funil que funciona como tanque.",
+      "fontes": [
+        {
+          "titulo": "Hoehnea (Bromeliaceae dos Lençóis Maranhenses)",
+          "url": "https://www.scielo.br/j/hoehnea/a/KmDB95vBJs3yTBZkHKJYLXH/?lang=en",
+          "trecho": "It can be easily recognized by presenting rosette-tank with terminal strobilaceous inflorescence with flowers of sepals asymmetricals and yellow corolla.",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Hoehnea, descrição de A. bromeliifolia: erva ca. 82,6 cm em flor; pedúnculo vináceo ca. 64,3 cm; parte fértil branco-lanuginosa; pétala amarela; acúleos marrom-escuros; roseta infundibuliforme (rosette-tank); material de Barreirinhas (MA)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/60072944/large.jpeg",
+          "alt": "Uma bromélia de folhas largas, verde-claras e com espinhos na margem, numa mata. A haste da flor se curva para a esquerda, com brácteas cor-de-rosa e uma espiga clara na ponta.\n\nFoto: Carlos Otávio Gussoni (CC BY), via iNaturalist: https://www.inaturalist.org/observations/37844214"
+        },
+        "bluesky": {
+          "principal": "🍍 Abacaxi-de-tingir\n🔬 Aechmea bromeliifolia\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Tem pétalas amarelas, e a espiga de flores no alto da haste é coberta por uma lanugem branca.",
+          "resposta": "📚 Fonte: Hoehnea (Bromeliaceae dos Lençóis Maranhenses)\nhttps://www.scielo.br/j/hoehnea/a/KmDB95vBJs3yTBZkHKJYLXH/?lang=en\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/276440\n📷 Carlos Otávio Gussoni (CC BY)"
+        },
+        "x": "🍍 Abacaxi-de-tingir (Aechmea bromeliifolia)\n\n💡 Tem pétalas amarelas, e a espiga de flores no alto da haste é coberta por uma lanugem branca.",
+        "threads": "🍍 Abacaxi-de-tingir\n🔬 Aechmea bromeliifolia\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Num exemplar do Maranhão, a planta florida tinha cerca de 83 cm de altura, com uma haste vinácea de 64 cm. As folhas têm espinhos marrom-escuros na margem e formam uma roseta em funil que funciona como tanque.",
+        "mastodon": "🍍 Abacaxi-de-tingir\n🔬 Aechmea bromeliifolia\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Num exemplar do Maranhão, a planta florida tinha cerca de 83 cm de altura, com uma haste vinácea de 64 cm. As folhas têm espinhos marrom-escuros na margem e formam uma roseta em funil que funciona como tanque.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🍍 Abacaxi-de-tingir\n🔬 Aechmea bromeliifolia\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Num exemplar do Maranhão, a planta florida tinha cerca de 83 cm de altura, com uma haste vinácea de 64 cm. As folhas têm espinhos marrom-escuros na margem e formam uma roseta em funil que funciona como tanque.\n\n📚 Fontes:\nHoehnea (Bromeliaceae dos Lençóis Maranhenses): https://www.scielo.br/j/hoehnea/a/KmDB95vBJs3yTBZkHKJYLXH/?lang=en\n📷 Carlos Otávio Gussoni (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "abacaxi-de-tingir-bromeliifolia-04",
+      "categoria": "habitat",
+      "curto": "Numa restinga do Rio de Janeiro, os tanques dessa bromélia na sombra tinham quase o dobro de tipos de bichos dos tanques ao sol.",
+      "longo": "Na restinga de Jacarepiá, a média foi de 3,7 tipos de organismos aquáticos por tanque na sombra, contra 1,95 ao sol. Para os autores, a exposição ao sol pesa mais do que a espécie de bromélia, provavelmente pela temperatura da água e pelo risco de secar.",
+      "fontes": [
+        {
+          "titulo": "Selbyana (Lopez & Rios, 2001)",
+          "url": "https://journals.flvc.org/selbyana/article/download/121668/120459/183292",
+          "trecho": "Exposure to sun played a key role in determining richness and composition, probably by affecting water temperatures and by increasing the probability of desiccation.",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Lopez & Rios 2001, Tabela 1 (A. bromeliifolia: sol N=20, riqueza média 1,95; sombra N=20, 3,70) e Methods (A. bromeliifolia amostrada na restinga de Jacarepiá, RJ); conclusão do resumo"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/551771786/large.jpg",
+          "alt": "Uma espiga de flores branco-esverdeada, com pontas pretas e algumas flores amarelas, aparece sobre brácteas cor-de-rosa, entre folhas verdes com espinhos na margem.\n\nFoto: Daniel Cavallari (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/305993226"
+        },
+        "bluesky": {
+          "principal": "🍍 Abacaxi-de-tingir\n🔬 Aechmea bromeliifolia\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Numa restinga do Rio de Janeiro, os tanques dessa bromélia na sombra tinham quase o dobro de tipos de bichos dos tanques ao sol.",
+          "resposta": "📚 Fonte: Selbyana (Lopez & Rios, 2001)\nhttps://journals.flvc.org/selbyana/article/download/121668/120459/183292\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/276440\n📷 Daniel Cavallari (CC BY-SA)"
+        },
+        "x": "🍍 Abacaxi-de-tingir (Aechmea bromeliifolia)\n\n💡 Numa restinga do Rio de Janeiro, os tanques dessa bromélia na sombra tinham quase o dobro de tipos de bichos dos tanques ao sol.",
+        "threads": "🍍 Abacaxi-de-tingir\n🔬 Aechmea bromeliifolia\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Na restinga de Jacarepiá, a média foi de 3,7 tipos de organismos aquáticos por tanque na sombra, contra 1,95 ao sol. Para os autores, a exposição ao sol pesa mais do que a espécie de bromélia, provavelmente pela temperatura da água e pelo risco de secar.",
+        "mastodon": "🍍 Abacaxi-de-tingir\n🔬 Aechmea bromeliifolia\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Na restinga de Jacarepiá, a média foi de 3,7 tipos de organismos aquáticos por tanque na sombra, contra 1,95 ao sol. Para os autores, a exposição ao sol pesa mais do que a espécie de bromélia, provavelmente pela temperatura da água e pelo risco de secar.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🍍 Abacaxi-de-tingir\n🔬 Aechmea bromeliifolia\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Na restinga de Jacarepiá, a média foi de 3,7 tipos de organismos aquáticos por tanque na sombra, contra 1,95 ao sol. Para os autores, a exposição ao sol pesa mais do que a espécie de bromélia, provavelmente pela temperatura da água e pelo risco de secar.\n\n📚 Fontes:\nSelbyana (Lopez & Rios, 2001): https://journals.flvc.org/selbyana/article/download/121668/120459/183292\n📷 Daniel Cavallari (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "abacaxi-de-tingir-bromeliifolia-05",
+      "categoria": "reproducao",
+      "curto": "Cresce em touceiras densas: na Caatinga baiana, cada grupo tinha cerca de 15 plantas.",
+      "longo": "Segundo os autores, a propagação vegetativa é o modo de reprodução mais comum dessa espécie, o que pode explicar o agrupamento. A densidade chegou a 1,36 planta por metro quadrado na seca.",
+      "fontes": [
+        {
+          "titulo": "Revista Biotemas (Islair et al., 2015)",
+          "url": "https://periodicos.ufsc.br/index.php/biotemas/article/download/2175-7925.2015v28n1p67/28673",
+          "trecho": "Aechmea bromelifolia individuals were arranged in dense clusters with an average of four groups of plants per plot, each with approximately 15 bromeliads.",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Islair et al. 2015, Results (densidade 1,36 e 1,04 planta/m² na seca e na chuva; distribuição agrupada, Morisita 2,46) e Discussion ('vegetative propagation, the most common mode of reproduction in this species', citando Henriques et al. 1984 e Cogliatti-Carvalho & Rocha 2001)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/221768932/large.jpeg",
+          "alt": "Uma bromélia de folhas verde-acinzentadas sobe de um campo de arbustos. Do centro sai uma espiga branca e lanosa, com pontas pretas e flores amarelas no alto, cercada por brácteas cor-de-rosa.\n\nFoto: Lucas Kaminski (CC BY), via iNaturalist: https://www.inaturalist.org/observations/130406368"
+        },
+        "bluesky": {
+          "principal": "🍍 Abacaxi-de-tingir\n🔬 Aechmea bromeliifolia\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Cresce em touceiras densas: na Caatinga baiana, cada grupo tinha cerca de 15 plantas.",
+          "resposta": "📚 Fonte: Revista Biotemas (Islair et al., 2015)\nhttps://periodicos.ufsc.br/index.php/biotemas/article/download/2175-7925.2015v28n1p67/28673\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/276440\n📷 Lucas Kaminski (CC BY)"
+        },
+        "x": "🍍 Abacaxi-de-tingir (Aechmea bromeliifolia)\n\n💡 Cresce em touceiras densas: na Caatinga baiana, cada grupo tinha cerca de 15 plantas.",
+        "threads": "🍍 Abacaxi-de-tingir\n🔬 Aechmea bromeliifolia\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Segundo os autores, a propagação vegetativa é o modo de reprodução mais comum dessa espécie, o que pode explicar o agrupamento. A densidade chegou a 1,36 planta por metro quadrado na seca.",
+        "mastodon": "🍍 Abacaxi-de-tingir\n🔬 Aechmea bromeliifolia\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Segundo os autores, a propagação vegetativa é o modo de reprodução mais comum dessa espécie, o que pode explicar o agrupamento. A densidade chegou a 1,36 planta por metro quadrado na seca.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🍍 Abacaxi-de-tingir\n🔬 Aechmea bromeliifolia\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Segundo os autores, a propagação vegetativa é o modo de reprodução mais comum dessa espécie, o que pode explicar o agrupamento. A densidade chegou a 1,36 planta por metro quadrado na seca.\n\n📚 Fontes:\nRevista Biotemas (Islair et al., 2015): https://periodicos.ufsc.br/index.php/biotemas/article/download/2175-7925.2015v28n1p67/28673\n📷 Lucas Kaminski (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "abacaxi-de-tingir-bromeliifolia-06",
+      "categoria": "curiosidade",
+      "curto": "Pequenos crustáceos do gênero Elpidium apareceram em 90% dos tanques de três bromélias de restinga estudadas no Rio.",
+      "longo": "São ostrácodes, um grupo de crustáceos. O estudo incluiu esta bromélia, Aechmea nudicaulis e Neoregelia cruenta. Já larvas do gênero Dasyhelea só apareceram nos tanques ao sol.",
+      "fontes": [
+        {
+          "titulo": "Selbyana (Lopez & Rios, 2001)",
+          "url": "https://journals.flvc.org/selbyana/article/download/121668/120459/183292",
+          "trecho": "The most frequent taxon was the ostracod (genus Elpidium), occurring in 90% of all the tanks analyzed",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Lopez & Rios 2001, Results e Tabela 2 (Elpidium em ~90% dos tanques das três espécies; Dasyhelea só em tanques expostos). Tabela 2 classifica Elpidium em Crustacea"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/299053523/large.jpeg",
+          "alt": "Close de uma espiga de flores branco-acinzentada, com pontinhas amarelas e escuras, saindo de brácteas cor-de-rosa. Ao fundo há uma rocha clara e capim desfocados.\n\nFoto: Joey Santore (CC BY), via iNaturalist: https://www.inaturalist.org/observations/172279222"
+        },
+        "bluesky": {
+          "principal": "🍍 Abacaxi-de-tingir\n🔬 Aechmea bromeliifolia\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Pequenos crustáceos do gênero Elpidium apareceram em 90% dos tanques de três bromélias de restinga estudadas no Rio.",
+          "resposta": "📚 Fonte: Selbyana (Lopez & Rios, 2001)\nhttps://journals.flvc.org/selbyana/article/download/121668/120459/183292\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/276440\n📷 Joey Santore (CC BY)"
+        },
+        "x": "🍍 Abacaxi-de-tingir (Aechmea bromeliifolia)\n\n💡 Pequenos crustáceos do gênero Elpidium apareceram em 90% dos tanques de três bromélias de restinga estudadas no Rio.",
+        "threads": "🍍 Abacaxi-de-tingir\n🔬 Aechmea bromeliifolia\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 São ostrácodes, um grupo de crustáceos. O estudo incluiu esta bromélia, Aechmea nudicaulis e Neoregelia cruenta. Já larvas do gênero Dasyhelea só apareceram nos tanques ao sol.",
+        "mastodon": "🍍 Abacaxi-de-tingir\n🔬 Aechmea bromeliifolia\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 São ostrácodes, um grupo de crustáceos. O estudo incluiu esta bromélia, Aechmea nudicaulis e Neoregelia cruenta. Já larvas do gênero Dasyhelea só apareceram nos tanques ao sol.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🍍 Abacaxi-de-tingir\n🔬 Aechmea bromeliifolia\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 São ostrácodes, um grupo de crustáceos. O estudo incluiu esta bromélia, Aechmea nudicaulis e Neoregelia cruenta. Já larvas do gênero Dasyhelea só apareceram nos tanques ao sol.\n\n📚 Fontes:\nSelbyana (Lopez & Rios, 2001): https://journals.flvc.org/selbyana/article/download/121668/120459/183292\n📷 Joey Santore (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "abacaxi-de-tingir-bromeliifolia-07",
+      "categoria": "habitat",
+      "curto": "Vai de Belize e Guatemala até a Argentina, e no Brasil ocorre em praticamente todos os estados.",
+      "longo": "Aqui ela aparece em quatro domínios: Amazônia, Caatinga, Cerrado e Mata Atlântica. Nos Lençóis Maranhenses, foi registrada como epífita numa restinga arbustiva.",
+      "fontes": [
+        {
+          "titulo": "Hoehnea (Bromeliaceae dos Lençóis Maranhenses)",
+          "url": "https://www.scielo.br/j/hoehnea/a/KmDB95vBJs3yTBZkHKJYLXH/?lang=en",
+          "trecho": "In the Brazil occors in practically all states, in the Phytogeographic Domains of the Amazônia, Caatinga, Cerrado and Mata Atlântica",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Hoehnea: ocorre em Argentina, Belize, Colômbia, Guatemala, Guiana, Guiana Francesa, Honduras, Paraguai, Peru, Suriname, Trinidad e Venezuela (Gouda et al. 2023); no Brasil, quase todos os estados, 4 domínios (Flora e Funga); epífita na Mata do Atoleiro, restinga arbustiva"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/60072944/large.jpeg",
+          "alt": "Uma bromélia de folhas largas, verde-claras e com espinhos na margem, numa mata. A haste da flor se curva para a esquerda, com brácteas cor-de-rosa e uma espiga clara na ponta.\n\nFoto: Carlos Otávio Gussoni (CC BY), via iNaturalist: https://www.inaturalist.org/observations/37844214"
+        },
+        "bluesky": {
+          "principal": "🍍 Abacaxi-de-tingir\n🔬 Aechmea bromeliifolia\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Vai de Belize e Guatemala até a Argentina, e no Brasil ocorre em praticamente todos os estados.",
+          "resposta": "📚 Fonte: Hoehnea (Bromeliaceae dos Lençóis Maranhenses)\nhttps://www.scielo.br/j/hoehnea/a/KmDB95vBJs3yTBZkHKJYLXH/?lang=en\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/276440\n📷 Carlos Otávio Gussoni (CC BY)"
+        },
+        "x": "🍍 Abacaxi-de-tingir (Aechmea bromeliifolia)\n\n💡 Vai de Belize e Guatemala até a Argentina, e no Brasil ocorre em praticamente todos os estados.",
+        "threads": "🍍 Abacaxi-de-tingir\n🔬 Aechmea bromeliifolia\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Aqui ela aparece em quatro domínios: Amazônia, Caatinga, Cerrado e Mata Atlântica. Nos Lençóis Maranhenses, foi registrada como epífita numa restinga arbustiva.",
+        "mastodon": "🍍 Abacaxi-de-tingir\n🔬 Aechmea bromeliifolia\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Aqui ela aparece em quatro domínios: Amazônia, Caatinga, Cerrado e Mata Atlântica. Nos Lençóis Maranhenses, foi registrada como epífita numa restinga arbustiva.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🍍 Abacaxi-de-tingir\n🔬 Aechmea bromeliifolia\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Aqui ela aparece em quatro domínios: Amazônia, Caatinga, Cerrado e Mata Atlântica. Nos Lençóis Maranhenses, foi registrada como epífita numa restinga arbustiva.\n\n📚 Fontes:\nHoehnea (Bromeliaceae dos Lençóis Maranhenses): https://www.scielo.br/j/hoehnea/a/KmDB95vBJs3yTBZkHKJYLXH/?lang=en\n📷 Carlos Otávio Gussoni (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "abacaxi-de-tingir-bromeliifolia-08",
+      "categoria": "papel-ecologico",
+      "curto": "Entre os bichos que vivem nos tanques dessa bromélia na Caatinga, os predadores foram o grupo mais comum.",
+      "longo": "Havia aranhas de cinco famílias. Estudos citados pelos autores mostram que aranhas, sobretudo as saltadoras, usam bromélias para acasalar, se reproduzir e se abrigar de predadores.",
+      "fontes": [
+        {
+          "titulo": "Revista Biotemas (Islair et al., 2015)",
+          "url": "https://periodicos.ufsc.br/index.php/biotemas/article/download/2175-7925.2015v28n1p67/28673",
+          "trecho": "Based to the classification in functional groups adopted in the present study, predators were the most represented group, followed by collectors",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Islair et al. 2015, Analysis of functional groups e Tabela 1 (Araneae: Dictynidae, Idiopidae, Salticidae, Symphytognathidae, Zodariidae); Discussion citando Romero 2005 sobre Salticidae. 'Saltadoras' traduz Salticidae"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/551771786/large.jpg",
+          "alt": "Uma espiga de flores branco-esverdeada, com pontas pretas e algumas flores amarelas, aparece sobre brácteas cor-de-rosa, entre folhas verdes com espinhos na margem.\n\nFoto: Daniel Cavallari (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/305993226"
+        },
+        "bluesky": {
+          "principal": "🍍 Abacaxi-de-tingir\n🔬 Aechmea bromeliifolia\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Entre os bichos que vivem nos tanques dessa bromélia na Caatinga, os predadores foram o grupo mais comum.",
+          "resposta": "📚 Fonte: Revista Biotemas (Islair et al., 2015)\nhttps://periodicos.ufsc.br/index.php/biotemas/article/download/2175-7925.2015v28n1p67/28673\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/276440\n📷 Daniel Cavallari (CC BY-SA)"
+        },
+        "x": "🍍 Abacaxi-de-tingir (Aechmea bromeliifolia)\n\n💡 Entre os bichos que vivem nos tanques dessa bromélia na Caatinga, os predadores foram o grupo mais comum.",
+        "threads": "🍍 Abacaxi-de-tingir\n🔬 Aechmea bromeliifolia\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Havia aranhas de cinco famílias. Estudos citados pelos autores mostram que aranhas, sobretudo as saltadoras, usam bromélias para acasalar, se reproduzir e se abrigar de predadores.",
+        "mastodon": "🍍 Abacaxi-de-tingir\n🔬 Aechmea bromeliifolia\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Havia aranhas de cinco famílias. Estudos citados pelos autores mostram que aranhas, sobretudo as saltadoras, usam bromélias para acasalar, se reproduzir e se abrigar de predadores.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🍍 Abacaxi-de-tingir\n🔬 Aechmea bromeliifolia\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Havia aranhas de cinco famílias. Estudos citados pelos autores mostram que aranhas, sobretudo as saltadoras, usam bromélias para acasalar, se reproduzir e se abrigar de predadores.\n\n📚 Fontes:\nRevista Biotemas (Islair et al., 2015): https://periodicos.ufsc.br/index.php/biotemas/article/download/2175-7925.2015v28n1p67/28673\n📷 Daniel Cavallari (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "abacaxi-de-tingir-bromeliifolia-09",
+      "categoria": "ciencia",
+      "curto": "Na chuva, os tanques dessas bromélias na Caatinga tinham 1.298 invertebrados; na seca, só 440.",
+      "longo": "Moscas e mosquitos (Diptera) dominaram na estação chuvosa, e besouros, na seca. As larvas da família dos pernilongos (Culicidae) passaram de 20 na seca para 362 na chuva.",
+      "fontes": [
+        {
+          "titulo": "Revista Biotemas (Islair et al., 2015)",
+          "url": "https://periodicos.ufsc.br/index.php/biotemas/article/download/2175-7925.2015v28n1p67/28673",
+          "trecho": "abundance differed between rainy and dry periods (1,298 and 440 individuals, respectively) ... Diptera was the most abundant order in the rainy season, and Coleoptera was the most abundant in the dry season.",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Islair et al. 2015, Results e Tabela 1 (Culicidae: 20 na seca, 362 na chuva). 'Pernilongos' traduz Culicidae"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/221768932/large.jpeg",
+          "alt": "Uma bromélia de folhas verde-acinzentadas sobe de um campo de arbustos. Do centro sai uma espiga branca e lanosa, com pontas pretas e flores amarelas no alto, cercada por brácteas cor-de-rosa.\n\nFoto: Lucas Kaminski (CC BY), via iNaturalist: https://www.inaturalist.org/observations/130406368"
+        },
+        "bluesky": {
+          "principal": "🍍 Abacaxi-de-tingir\n🔬 Aechmea bromeliifolia\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Na chuva, os tanques dessas bromélias na Caatinga tinham 1.298 invertebrados; na seca, só 440.",
+          "resposta": "📚 Fonte: Revista Biotemas (Islair et al., 2015)\nhttps://periodicos.ufsc.br/index.php/biotemas/article/download/2175-7925.2015v28n1p67/28673\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/276440\n📷 Lucas Kaminski (CC BY)"
+        },
+        "x": "🍍 Abacaxi-de-tingir (Aechmea bromeliifolia)\n\n💡 Na chuva, os tanques dessas bromélias na Caatinga tinham 1.298 invertebrados; na seca, só 440.",
+        "threads": "🍍 Abacaxi-de-tingir\n🔬 Aechmea bromeliifolia\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Moscas e mosquitos (Diptera) dominaram na estação chuvosa, e besouros, na seca. As larvas da família dos pernilongos (Culicidae) passaram de 20 na seca para 362 na chuva.",
+        "mastodon": "🍍 Abacaxi-de-tingir\n🔬 Aechmea bromeliifolia\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Moscas e mosquitos (Diptera) dominaram na estação chuvosa, e besouros, na seca. As larvas da família dos pernilongos (Culicidae) passaram de 20 na seca para 362 na chuva.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🍍 Abacaxi-de-tingir\n🔬 Aechmea bromeliifolia\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Moscas e mosquitos (Diptera) dominaram na estação chuvosa, e besouros, na seca. As larvas da família dos pernilongos (Culicidae) passaram de 20 na seca para 362 na chuva.\n\n📚 Fontes:\nRevista Biotemas (Islair et al., 2015): https://periodicos.ufsc.br/index.php/biotemas/article/download/2175-7925.2015v28n1p67/28673\n📷 Lucas Kaminski (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "abacaxi-de-tingir-bromeliifolia-10",
+      "categoria": "habitat",
+      "curto": "Pode viver sobre árvores, sobre rochas ou direto no chão.",
+      "longo": "A Flora e Funga do Brasil a registra em cerrado, campo rupestre, matas ciliares e florestas estacionais, de terra firme e ombrófilas. Na Caatinga baiana, foi estudada como bromélia terrestre; nos Lençóis Maranhenses, como epífita.",
+      "fontes": [
+        {
+          "titulo": "Flora e Funga do Brasil",
+          "url": "http://reflora.jbrj.gov.br/reflora/listaBrasil/FichaPublicaTaxonUC/FichaPublicaTaxonUC.do?id=FB5771",
+          "trecho": "\"forma_vida\": [\"Erva\"], \"habitat\": [\"Epífita\", \"Rupícola\", \"Terrícola\"], \"vegetacao\": [\"Campo rupestre\", \"Cerrado (lato sensu)\", \"Floresta Ciliar ou Galeria\"",
+          "acessado_em": "2026-12-10"
+        },
+        {
+          "titulo": "Revista Biotemas (Islair et al., 2015)",
+          "url": "https://periodicos.ufsc.br/index.php/biotemas/article/download/2175-7925.2015v28n1p67/28673",
+          "trecho": "Two terrestrial bromeliads (Aechmea bromeliifolia) were collected per plot.",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Flora e Funga lida na cópia local do DwC-A (fontes/base/jbrj.jsonl, FB5771), porque a ficha online é carregada por JavaScript; vegetação: campo rupestre, cerrado lato sensu, floresta ciliar ou galeria, estacional semidecidual, ombrófila, de terra firme. Biotemas 2015 (terrestre); Hoehnea (epífita)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/299053523/large.jpeg",
+          "alt": "Close de uma espiga de flores branco-acinzentada, com pontinhas amarelas e escuras, saindo de brácteas cor-de-rosa. Ao fundo há uma rocha clara e capim desfocados.\n\nFoto: Joey Santore (CC BY), via iNaturalist: https://www.inaturalist.org/observations/172279222"
+        },
+        "bluesky": {
+          "principal": "🍍 Abacaxi-de-tingir\n🔬 Aechmea bromeliifolia\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Pode viver sobre árvores, sobre rochas ou direto no chão.",
+          "resposta": "📚 Fonte: Flora e Funga do Brasil\nhttp://reflora.jbrj.gov.br/reflora/listaBrasil/FichaPublicaTaxonUC/FichaPublicaTaxonUC.do?id=FB5771\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/276440\n📷 Joey Santore (CC BY)"
+        },
+        "x": "🍍 Abacaxi-de-tingir (Aechmea bromeliifolia)\n\n💡 Pode viver sobre árvores, sobre rochas ou direto no chão.",
+        "threads": "🍍 Abacaxi-de-tingir\n🔬 Aechmea bromeliifolia\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 A Flora e Funga do Brasil a registra em cerrado, campo rupestre, matas ciliares e florestas estacionais, de terra firme e ombrófilas. Na Caatinga baiana, foi estudada como bromélia terrestre; nos Lençóis Maranhenses, como epífita.",
+        "mastodon": "🍍 Abacaxi-de-tingir\n🔬 Aechmea bromeliifolia\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 A Flora e Funga do Brasil a registra em cerrado, campo rupestre, matas ciliares e florestas estacionais, de terra firme e ombrófilas. Na Caatinga baiana, foi estudada como bromélia terrestre; nos Lençóis Maranhenses, como epífita.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🍍 Abacaxi-de-tingir\n🔬 Aechmea bromeliifolia\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 A Flora e Funga do Brasil a registra em cerrado, campo rupestre, matas ciliares e florestas estacionais, de terra firme e ombrófilas. Na Caatinga baiana, foi estudada como bromélia terrestre; nos Lençóis Maranhenses, como epífita.\n\n📚 Fontes:\nFlora e Funga do Brasil: http://reflora.jbrj.gov.br/reflora/listaBrasil/FichaPublicaTaxonUC/FichaPublicaTaxonUC.do?id=FB5771\nRevista Biotemas (Islair et al., 2015): https://periodicos.ufsc.br/index.php/biotemas/article/download/2175-7925.2015v28n1p67/28673\n📷 Joey Santore (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "abacaxi-de-tingir-bromeliifolia-11",
+      "categoria": "curiosidade",
+      "curto": "Numa das 32 bromélias examinadas na Caatinga baiana, os pesquisadores encontraram um ninho de formigas.",
+      "longo": "Foi o único caso, na estação seca. Por isso os autores consideram as formigas ocasionais nesses tanques, e não parte típica da fauna das bromélias.",
+      "fontes": [
+        {
+          "titulo": "Revista Biotemas (Islair et al., 2015)",
+          "url": "https://periodicos.ufsc.br/index.php/biotemas/article/download/2175-7925.2015v28n1p67/28673",
+          "trecho": "Hymenoptera was the fourth most abundant order, due to the presence of an ant nest in a single bromeliad.",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Islair et al. 2015, Results e Discussion (Formicidae incidental, só numa bromélia e só na seca; Oliveira et al. 1994 não consideram formigas fauna típica)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/60072944/large.jpeg",
+          "alt": "Uma bromélia de folhas largas, verde-claras e com espinhos na margem, numa mata. A haste da flor se curva para a esquerda, com brácteas cor-de-rosa e uma espiga clara na ponta.\n\nFoto: Carlos Otávio Gussoni (CC BY), via iNaturalist: https://www.inaturalist.org/observations/37844214"
+        },
+        "bluesky": {
+          "principal": "🍍 Abacaxi-de-tingir\n🔬 Aechmea bromeliifolia\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Numa das 32 bromélias examinadas na Caatinga baiana, os pesquisadores encontraram um ninho de formigas.",
+          "resposta": "📚 Fonte: Revista Biotemas (Islair et al., 2015)\nhttps://periodicos.ufsc.br/index.php/biotemas/article/download/2175-7925.2015v28n1p67/28673\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/276440\n📷 Carlos Otávio Gussoni (CC BY)"
+        },
+        "x": "🍍 Abacaxi-de-tingir (Aechmea bromeliifolia)\n\n💡 Numa das 32 bromélias examinadas na Caatinga baiana, os pesquisadores encontraram um ninho de formigas.",
+        "threads": "🍍 Abacaxi-de-tingir\n🔬 Aechmea bromeliifolia\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Foi o único caso, na estação seca. Por isso os autores consideram as formigas ocasionais nesses tanques, e não parte típica da fauna das bromélias.",
+        "mastodon": "🍍 Abacaxi-de-tingir\n🔬 Aechmea bromeliifolia\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Foi o único caso, na estação seca. Por isso os autores consideram as formigas ocasionais nesses tanques, e não parte típica da fauna das bromélias.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🍍 Abacaxi-de-tingir\n🔬 Aechmea bromeliifolia\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Foi o único caso, na estação seca. Por isso os autores consideram as formigas ocasionais nesses tanques, e não parte típica da fauna das bromélias.\n\n📚 Fontes:\nRevista Biotemas (Islair et al., 2015): https://periodicos.ufsc.br/index.php/biotemas/article/download/2175-7925.2015v28n1p67/28673\n📷 Carlos Otávio Gussoni (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "abacaxi-de-tingir-bromeliifolia-12",
+      "categoria": "conservacao",
+      "curto": "Na avaliação do CNCFlora de 2014, essa bromélia ficou como Pouco Preocupante.",
+      "longo": "Ela não está na lista nacional de flora ameaçada, a Portaria 1.783/2026. Os autores do estudo na Caatinga dizem que entender a fauna desses tanques pode ajudar a conservar plantas e animais do bioma.",
+      "fontes": [
+        {
+          "titulo": "CNCFlora (via SiBBr)",
+          "url": "https://specieslist.sibbr.gov.br/speciesListItem/list/drt1565629935045",
+          "trecho": "Aechmea bromeliifolia (Rudge) Baker ... status LC ... statusSource Pouco Preocupante ... year 2014",
+          "acessado_em": "2026-12-10"
+        },
+        {
+          "titulo": "Revista Biotemas (Islair et al., 2015)",
+          "url": "https://periodicos.ufsc.br/index.php/biotemas/article/download/2175-7925.2015v28n1p67/28673",
+          "trecho": "the present study may be a framework for more in-depth studies on this subject, and may contribute to the conservation of bromeliads and invertebrates of Caatinga.",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "LC 2014 na cópia local da lista SiBBr drt1565629935045, item 408251 (o site dá 403); ausência na Portaria 1.783/2026 conferida no texto extraído (p1783.txt); conclusão de Islair et al. 2015"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/551771786/large.jpg",
+          "alt": "Uma espiga de flores branco-esverdeada, com pontas pretas e algumas flores amarelas, aparece sobre brácteas cor-de-rosa, entre folhas verdes com espinhos na margem.\n\nFoto: Daniel Cavallari (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/305993226"
+        },
+        "bluesky": {
+          "principal": "🍍 Abacaxi-de-tingir\n🔬 Aechmea bromeliifolia\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Na avaliação do CNCFlora de 2014, essa bromélia ficou como Pouco Preocupante.",
+          "resposta": "📚 Fonte: CNCFlora (via SiBBr)\nhttps://specieslist.sibbr.gov.br/speciesListItem/list/drt1565629935045\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/276440\n📷 Daniel Cavallari (CC BY-SA)"
+        },
+        "x": "🍍 Abacaxi-de-tingir (Aechmea bromeliifolia)\n\n💡 Na avaliação do CNCFlora de 2014, essa bromélia ficou como Pouco Preocupante.",
+        "threads": "🍍 Abacaxi-de-tingir\n🔬 Aechmea bromeliifolia\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Ela não está na lista nacional de flora ameaçada, a Portaria 1.783/2026. Os autores do estudo na Caatinga dizem que entender a fauna desses tanques pode ajudar a conservar plantas e animais do bioma.",
+        "mastodon": "🍍 Abacaxi-de-tingir\n🔬 Aechmea bromeliifolia\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Ela não está na lista nacional de flora ameaçada, a Portaria 1.783/2026. Os autores do estudo na Caatinga dizem que entender a fauna desses tanques pode ajudar a conservar plantas e animais do bioma.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🍍 Abacaxi-de-tingir\n🔬 Aechmea bromeliifolia\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Ela não está na lista nacional de flora ameaçada, a Portaria 1.783/2026. Os autores do estudo na Caatinga dizem que entender a fauna desses tanques pode ajudar a conservar plantas e animais do bioma.\n\n📚 Fontes:\nCNCFlora (via SiBBr): https://specieslist.sibbr.gov.br/speciesListItem/list/drt1565629935045\nRevista Biotemas (Islair et al., 2015): https://periodicos.ufsc.br/index.php/biotemas/article/download/2175-7925.2015v28n1p67/28673\n📷 Daniel Cavallari (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    }
+  ],
+  "atualizado_em": "2026-12-10",
+  "inaturalist_taxon_id": 276440
+}

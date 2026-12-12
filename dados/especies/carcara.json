@@ -1,0 +1,759 @@
+{
+  "id": "carcara",
+  "nome": "carcará",
+  "artigo": "o",
+  "cientifico": "Caracara plancus",
+  "grupo": "ave",
+  "emoji": "🦅",
+  "tipo": "conhecida",
+  "outros_nomes": [
+    "caracará",
+    "carancho",
+    "gavião-de-queimada",
+    "caracaraí"
+  ],
+  "biomas": [
+    "Amazônia",
+    "Caatinga",
+    "Cerrado",
+    "Mata Atlântica",
+    "Pampa",
+    "Pantanal"
+  ],
+  "endemica_brasil": false,
+  "status_brasil": {
+    "sigla": "LC",
+    "fonte": {
+      "titulo": "ICMBio – Livro Vermelho (via SiBBr)",
+      "url": "https://specieslist.sibbr.gov.br/speciesListItem/list/drt1572557301581"
+    },
+    "nota": "Pouco Preocupante (LC) na avaliação nacional do ICMBio de 2014, registrada no Livro Vermelho da Fauna Brasileira Ameaçada de Extinção (2018), conferida no cache da lista do SiBBr em 09/12/2026. Não consta do Anexo I da Portaria MMA 1.704/2026 (lista nacional da fauna ameaçada vigente) nem das listas NT e DD 2026 do ICMBio (planilhas conferidas em 09/12/2026). Na IUCN também é LC (WikiAves). Taxonomia: o WikiAves e a Flora e Funga/Catálogo (JBRJ) tratam o carcará-do-norte (cheriway) como subespécie de C. plancus; outras listas internacionais o separam como espécie. Biomas: o WikiAves descreve campos, cerrado, bordas de mata, pastagens (inclusive no leste do Pará), manguezais e cidades em quase todo o país; distribuição ampla."
+  },
+  "fotos": [
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/711232072/large.jpg",
+      "autor": "willengarg",
+      "licenca": "cc-by-sa",
+      "link": "https://www.inaturalist.org/observations/388343601",
+      "largura": 1365,
+      "altura": 2048,
+      "descricao": "Um carcará pousa na ponta de um galho fino e seco, com as asas abertas para cima e a cauda aberta em leque, clara com faixas finas e ponta escura. O rosto é alaranjado e o céu ao fundo é branco."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/720798119/large.jpg",
+      "autor": "Wallace Carneiro Almeida",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/393261144",
+      "largura": 1920,
+      "altura": 1280,
+      "descricao": "Um carcará pousado num galho seco e claro de uma árvore sem folhas, de perfil, contra o céu azul. A luz do fim de tarde realça a cabeça alaranjada e o corpo marrom-escuro."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/711043733/large.jpg",
+      "autor": "Jessica Souza",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/384224489",
+      "largura": 2048,
+      "altura": 1638,
+      "descricao": "Dois carcarás num galho de árvore, um sobre o outro, com o de cima de asas abertas mostrando as penas listradas de cinza e preto. Ambos têm o rosto alaranjado, o boné preto e o bico claro e curvo."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/527212373/large.jpg",
+      "autor": "Luciano Silveira",
+      "licenca": "cc-by-sa",
+      "link": "https://www.inaturalist.org/observations/292957411",
+      "largura": 2048,
+      "altura": 1366,
+      "descricao": "Um carcará de pé na grama à beira de um lago, de frente, com o rosto alaranjado, o boné preto e o pescoço creme. O peito tem finas listras escuras, as costas são marrom-escuras e as pernas são amarelas e compridas."
+    }
+  ],
+  "fatos": [
+    {
+      "id": "carcara-01",
+      "categoria": "comportamento",
+      "curto": "Carcarás e urubus às vezes arrumam as penas uns dos outros, um raro \"cafuné\" entre aves de famílias diferentes.",
+      "longo": "Em Uberlândia (MG), um estudo de 90 horas de observação viu esse comportamento entre carcarás e urubus-de-cabeça-preta mais vezes do que o esperado. O autor sugere que isso ajuda a formar bandos mistos, em que a vigilância e o grito de alerta do carcará podem ser úteis.",
+      "fontes": [
+        {
+          "titulo": "Dissertação UFU (Souto, 2008)",
+          "url": "https://repositorio.ufu.br/handle/123456789/13299"
+        },
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/carcara"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo da dissertação de H. N. Souto (UFU, 2008): 90 h de observação (dez/2006 a dez/2007), alopreening interespecífico mais frequente que o esperado, ligado a bandos mistos, vigilância e grito de alerta dos carcarás; WikiAves cita o allopreening entre Cathartidae e Falconidae | validador 09/12: conferido na fonte"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/711232072/large.jpg",
+          "alt": "Um carcará pousa na ponta de um galho fino e seco, com as asas abertas para cima e a cauda aberta em leque, clara com faixas finas e ponta escura. O rosto é alaranjado e o céu ao fundo é branco.\n\nFoto: willengarg (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/388343601"
+        },
+        "bluesky": {
+          "principal": "🦅 Carcará\n🔬 Caracara plancus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Carcarás e urubus às vezes arrumam as penas uns dos outros, um raro \"cafuné\" entre aves de famílias diferentes.",
+          "resposta": "📚 Fonte: Dissertação UFU (Souto, 2008)\nhttps://repositorio.ufu.br/handle/123456789/13299\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/4715\n📷 willengarg (CC BY-SA)"
+        },
+        "x": "🦅 Carcará (Caracara plancus)\n\n💡 Carcarás e urubus às vezes arrumam as penas uns dos outros, um raro \"cafuné\" entre aves de famílias diferentes.",
+        "threads": "🦅 Carcará\n🔬 Caracara plancus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Em Uberlândia (MG), um estudo de 90 horas de observação viu esse comportamento entre carcarás e urubus-de-cabeça-preta mais vezes do que o esperado. O autor sugere que isso ajuda a formar bandos mistos, em que a vigilância e o grito de alerta do carcará podem ser úteis.",
+        "mastodon": "🦅 Carcará\n🔬 Caracara plancus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Em Uberlândia (MG), um estudo de 90 horas de observação viu esse comportamento entre carcarás e urubus-de-cabeça-preta mais vezes do que o esperado. O autor sugere que isso ajuda a formar bandos mistos, em que a vigilância e o grito de alerta do carcará podem ser úteis.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🦅 Carcará\n🔬 Caracara plancus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Em Uberlândia (MG), um estudo de 90 horas de observação viu esse comportamento entre carcarás e urubus-de-cabeça-preta mais vezes do que o esperado. O autor sugere que isso ajuda a formar bandos mistos, em que a vigilância e o grito de alerta do carcará podem ser úteis.\n\n📚 Fontes:\nDissertação UFU (Souto, 2008): https://repositorio.ufu.br/handle/123456789/13299\nWikiAves: https://www.wikiaves.com.br/wiki/carcara\n📷 willengarg (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "carcara-02",
+      "categoria": "papel-ecologico",
+      "curto": "O carcará já foi flagrado tirando carrapatos do pescoço de uma novilha e do traseiro de uma capivara.",
+      "longo": "Um levantamento de aves \"faxineiras\" no Brasil registrou um carcará pousado numa novilha deitada, catando carrapatos por cerca de 30 segundos, e outro arrancando um carrapato grande de uma capivara macho em Itatiba (SP).",
+      "fontes": [
+        {
+          "titulo": "Biota Neotropica (Sazima & Sazima, 2010)",
+          "url": "https://www.redalyc.org/pdf/1991/199115789028.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Sazima & Sazima 2010, 'Brazilian cleaner birds: update and brief reappraisal': carcará cata carrapatos em gado (novilha em Cambará, PR, ~30 s) e em capivara (Itatiba, SP); gado como novo tipo de cliente | validador 09/12: conferido na fonte"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/720798119/large.jpg",
+          "alt": "Um carcará pousado num galho seco e claro de uma árvore sem folhas, de perfil, contra o céu azul. A luz do fim de tarde realça a cabeça alaranjada e o corpo marrom-escuro.\n\nFoto: Wallace Carneiro Almeida (CC BY), via iNaturalist: https://www.inaturalist.org/observations/393261144"
+        },
+        "bluesky": {
+          "principal": "🦅 Carcará\n🔬 Caracara plancus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O carcará já foi flagrado tirando carrapatos do pescoço de uma novilha e do traseiro de uma capivara.",
+          "resposta": "📚 Fonte: Biota Neotropica (Sazima & Sazima, 2010)\nhttps://www.redalyc.org/pdf/1991/199115789028.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/4715\n📷 Wallace Carneiro Almeida (CC BY)"
+        },
+        "x": "🦅 Carcará (Caracara plancus)\n\n💡 O carcará já foi flagrado tirando carrapatos do pescoço de uma novilha e do traseiro de uma capivara.",
+        "threads": "🦅 Carcará\n🔬 Caracara plancus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Um levantamento de aves \"faxineiras\" no Brasil registrou um carcará pousado numa novilha deitada, catando carrapatos por cerca de 30 segundos, e outro arrancando um carrapato grande de uma capivara macho em Itatiba (SP).",
+        "mastodon": "🦅 Carcará\n🔬 Caracara plancus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Um levantamento de aves \"faxineiras\" no Brasil registrou um carcará pousado numa novilha deitada, catando carrapatos por cerca de 30 segundos, e outro arrancando um carrapato grande de uma capivara macho em Itatiba (SP).\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🦅 Carcará\n🔬 Caracara plancus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Um levantamento de aves \"faxineiras\" no Brasil registrou um carcará pousado numa novilha deitada, catando carrapatos por cerca de 30 segundos, e outro arrancando um carrapato grande de uma capivara macho em Itatiba (SP).\n\n📚 Fontes:\nBiota Neotropica (Sazima & Sazima, 2010): https://www.redalyc.org/pdf/1991/199115789028.pdf\n📷 Wallace Carneiro Almeida (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "carcara-03",
+      "categoria": "alimentacao",
+      "curto": "Na colheita de soja perto do Parque Nacional das Emas, juntaram-se bandos de 76 a 104 carcarás atrás das máquinas.",
+      "longo": "Em fevereiro de 2009 foram achados oito desses bandos a menos de 4 km do parque, em Goiás. As aves caçavam pequenos mamíferos, lagartos, aves e insetos grandes espantados pela colheitadeira, um exemplo de como o carcará aproveita a paisagem transformada pela agricultura.",
+      "fontes": [
+        {
+          "titulo": "Rev. Bras. de Ornitologia (Tubelis, 2019)",
+          "url": "https://bv.fapesp.br/pt/publicacao/168061/aggregations-of-southern-caracaras-caracara-plancus-in-soy"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo de Tubelis 2019 (Revista Brasileira de Ornitologia 27(1)) na BV FAPESP: oito agregações de 76 a 104 indivíduos em fev/2009, a menos de 4 km do PN das Emas, capturando pequenos mamíferos, lagartos, aves e insetos grandes; comportamento oportunista | validador 09/12: conferido na fonte"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/711043733/large.jpg",
+          "alt": "Dois carcarás num galho de árvore, um sobre o outro, com o de cima de asas abertas mostrando as penas listradas de cinza e preto. Ambos têm o rosto alaranjado, o boné preto e o bico claro e curvo.\n\nFoto: Jessica Souza (CC BY), via iNaturalist: https://www.inaturalist.org/observations/384224489"
+        },
+        "bluesky": {
+          "principal": "🦅 Carcará\n🔬 Caracara plancus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Na colheita de soja perto do Parque Nacional das Emas, juntaram-se bandos de 76 a 104 carcarás atrás das máquinas.",
+          "resposta": "📚 Fonte: Rev. Bras. de Ornitologia (Tubelis, 2019)\nhttps://bv.fapesp.br/pt/publicacao/168061/aggregations-of-southern-caracaras-caracara-plancus-in-soy\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/4715\n📷 Jessica Souza (CC BY)"
+        },
+        "x": "🦅 Carcará (Caracara plancus)\n\n💡 Na colheita de soja perto do Parque Nacional das Emas, juntaram-se bandos de 76 a 104 carcarás atrás das máquinas.",
+        "threads": "🦅 Carcará\n🔬 Caracara plancus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Em fevereiro de 2009 foram achados oito desses bandos a menos de 4 km do parque, em Goiás. As aves caçavam pequenos mamíferos, lagartos, aves e insetos grandes espantados pela colheitadeira, um exemplo de como o carcará aproveita a paisagem transformada pela agricultura.",
+        "mastodon": "🦅 Carcará\n🔬 Caracara plancus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Em fevereiro de 2009 foram achados oito desses bandos a menos de 4 km do parque, em Goiás. As aves caçavam pequenos mamíferos, lagartos, aves e insetos grandes espantados pela colheitadeira, um exemplo de como o carcará aproveita a paisagem transformada pela agricultura.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🦅 Carcará\n🔬 Caracara plancus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Em fevereiro de 2009 foram achados oito desses bandos a menos de 4 km do parque, em Goiás. As aves caçavam pequenos mamíferos, lagartos, aves e insetos grandes espantados pela colheitadeira, um exemplo de como o carcará aproveita a paisagem transformada pela agricultura.\n\n📚 Fontes:\nRev. Bras. de Ornitologia (Tubelis, 2019): https://bv.fapesp.br/pt/publicacao/168061/aggregations-of-southern-caracaras-caracara-plancus-in-soy\n📷 Jessica Souza (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "carcara-04",
+      "categoria": "cultura",
+      "curto": "O nome vem do tupi e imita o som que a própria ave faz: carcará é uma onomatopeia indígena.",
+      "longo": "Já o nome científico plancus vem do latim e quer dizer águia, embora o carcará seja parente dos falcões. Pelo país ele recebe outros nomes, como caracará, carancho e gavião-de-queimada.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/carcara"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves: 'do tupi caracará = onomatopeia indígena para o som emitido por esta ave'; plancus = águia; nomes caracará, carancho, gavião-de-queimada"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/527212373/large.jpg",
+          "alt": "Um carcará de pé na grama à beira de um lago, de frente, com o rosto alaranjado, o boné preto e o pescoço creme. O peito tem finas listras escuras, as costas são marrom-escuras e as pernas são amarelas e compridas.\n\nFoto: Luciano Silveira (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/292957411"
+        },
+        "bluesky": {
+          "principal": "🦅 Carcará\n🔬 Caracara plancus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O nome vem do tupi e imita o som que a própria ave faz: carcará é uma onomatopeia indígena.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/carcara\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/4715\n📷 Luciano Silveira (CC BY-SA)"
+        },
+        "x": "🦅 Carcará (Caracara plancus)\n\n💡 O nome vem do tupi e imita o som que a própria ave faz: carcará é uma onomatopeia indígena.",
+        "threads": "🦅 Carcará\n🔬 Caracara plancus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Já o nome científico plancus vem do latim e quer dizer águia, embora o carcará seja parente dos falcões. Pelo país ele recebe outros nomes, como caracará, carancho e gavião-de-queimada.",
+        "mastodon": "🦅 Carcará\n🔬 Caracara plancus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Já o nome científico plancus vem do latim e quer dizer águia, embora o carcará seja parente dos falcões. Pelo país ele recebe outros nomes, como caracará, carancho e gavião-de-queimada.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🦅 Carcará\n🔬 Caracara plancus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Já o nome científico plancus vem do latim e quer dizer águia, embora o carcará seja parente dos falcões. Pelo país ele recebe outros nomes, como caracará, carancho e gavião-de-queimada.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/carcara\n📷 Luciano Silveira (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "carcara-05",
+      "categoria": "comportamento",
+      "curto": "Para cantar, o carcará dobra o pescoço para trás até apoiar a cabeça nas costas.",
+      "longo": "É nessa pose curiosa que ele solta o chamado que deu nome à espécie. O som serve para marcar território e para a comunicação entre o casal.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/carcara"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves: 'Nesse chamado, dobra o pescoço e mantém a cabeça sobre as costas, enquanto emite o som'; usado para marcar território e na comunicação do casal"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/711232072/large.jpg",
+          "alt": "Um carcará pousa na ponta de um galho fino e seco, com as asas abertas para cima e a cauda aberta em leque, clara com faixas finas e ponta escura. O rosto é alaranjado e o céu ao fundo é branco.\n\nFoto: willengarg (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/388343601"
+        },
+        "bluesky": {
+          "principal": "🦅 Carcará\n🔬 Caracara plancus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Para cantar, o carcará dobra o pescoço para trás até apoiar a cabeça nas costas.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/carcara\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/4715\n📷 willengarg (CC BY-SA)"
+        },
+        "x": "🦅 Carcará (Caracara plancus)\n\n💡 Para cantar, o carcará dobra o pescoço para trás até apoiar a cabeça nas costas.",
+        "threads": "🦅 Carcará\n🔬 Caracara plancus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 É nessa pose curiosa que ele solta o chamado que deu nome à espécie. O som serve para marcar território e para a comunicação entre o casal.",
+        "mastodon": "🦅 Carcará\n🔬 Caracara plancus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 É nessa pose curiosa que ele solta o chamado que deu nome à espécie. O som serve para marcar território e para a comunicação entre o casal.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🦅 Carcará\n🔬 Caracara plancus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 É nessa pose curiosa que ele solta o chamado que deu nome à espécie. O som serve para marcar território e para a comunicação entre o casal.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/carcara\n📷 willengarg (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "carcara-06",
+      "categoria": "alimentacao",
+      "curto": "É um pirata do ar: persegue gaivotas e águias-pescadoras até que larguem o peixe, e apanha a presa no voo.",
+      "longo": "Esse roubo de comida de outras aves é só uma das estratégias do carcará. Ele também espera perto de ninhais de garças para pegar restos, ovos e filhotes que caem.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/carcara"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves: 'perseguir gaivotas e águias-pescadoras (Pandion haliaetus), forçando-as a deixar a presa cair' e apanhá-la no ar; aguarda perto de ninhais de garças"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/720798119/large.jpg",
+          "alt": "Um carcará pousado num galho seco e claro de uma árvore sem folhas, de perfil, contra o céu azul. A luz do fim de tarde realça a cabeça alaranjada e o corpo marrom-escuro.\n\nFoto: Wallace Carneiro Almeida (CC BY), via iNaturalist: https://www.inaturalist.org/observations/393261144"
+        },
+        "bluesky": {
+          "principal": "🦅 Carcará\n🔬 Caracara plancus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 É um pirata do ar: persegue gaivotas e águias-pescadoras até que larguem o peixe, e apanha a presa no voo.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/carcara\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/4715\n📷 Wallace Carneiro Almeida (CC BY)"
+        },
+        "x": "🦅 Carcará (Caracara plancus)\n\n💡 É um pirata do ar: persegue gaivotas e águias-pescadoras até que larguem o peixe, e apanha a presa no voo.",
+        "threads": "🦅 Carcará\n🔬 Caracara plancus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Esse roubo de comida de outras aves é só uma das estratégias do carcará. Ele também espera perto de ninhais de garças para pegar restos, ovos e filhotes que caem.",
+        "mastodon": "🦅 Carcará\n🔬 Caracara plancus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Esse roubo de comida de outras aves é só uma das estratégias do carcará. Ele também espera perto de ninhais de garças para pegar restos, ovos e filhotes que caem.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🦅 Carcará\n🔬 Caracara plancus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Esse roubo de comida de outras aves é só uma das estratégias do carcará. Ele também espera perto de ninhais de garças para pegar restos, ovos e filhotes que caem.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/carcara\n📷 Wallace Carneiro Almeida (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "carcara-07",
+      "categoria": "cultura",
+      "curto": "A ave virou canção: \"Carcará\", de João do Vale e José Cândido, estourou na voz de Maria Bethânia em 1965.",
+      "longo": "A música foi apresentada no show Opinião, espetáculo de protesto no Rio de Janeiro. Ela usa a ave do Nordeste, famosa por sobreviver em tempos difíceis, como símbolo de resistência, e cita o hábito do carcará de caçar nas queimadas.",
+      "fontes": [
+        {
+          "titulo": "Rolling Stone Brasil",
+          "url": "https://rollingstone.com.br/artigo/noticia-4015/"
+        },
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/carcara"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Rolling Stone Brasil: 'Carcará' de João do Vale/José Cândido, conhecida em 1965 no show Opinião, associada a Maria Bethânia, leitura de protesto social com a ave nordestina que sobrevive à adversidade; WikiAves: canção imortalizada por Bethânia descreve a caça nas queimadas. | validador 09/12: conferido na fonte"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/711043733/large.jpg",
+          "alt": "Dois carcarás num galho de árvore, um sobre o outro, com o de cima de asas abertas mostrando as penas listradas de cinza e preto. Ambos têm o rosto alaranjado, o boné preto e o bico claro e curvo.\n\nFoto: Jessica Souza (CC BY), via iNaturalist: https://www.inaturalist.org/observations/384224489"
+        },
+        "bluesky": {
+          "principal": "🦅 Carcará\n🔬 Caracara plancus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A ave virou canção: \"Carcará\", de João do Vale e José Cândido, estourou na voz de Maria Bethânia em 1965.",
+          "resposta": "📚 Fonte: Rolling Stone Brasil\nhttps://rollingstone.com.br/artigo/noticia-4015/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/4715\n📷 Jessica Souza (CC BY)"
+        },
+        "x": "🦅 Carcará (Caracara plancus)\n\n💡 A ave virou canção: \"Carcará\", de João do Vale e José Cândido, estourou na voz de Maria Bethânia em 1965.",
+        "threads": "🦅 Carcará\n🔬 Caracara plancus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A música foi apresentada no show Opinião, espetáculo de protesto no Rio de Janeiro. Ela usa a ave do Nordeste, famosa por sobreviver em tempos difíceis, como símbolo de resistência, e cita o hábito do carcará de caçar nas queimadas.",
+        "mastodon": "🦅 Carcará\n🔬 Caracara plancus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A música foi apresentada no show Opinião, espetáculo de protesto no Rio de Janeiro. Ela usa a ave do Nordeste, famosa por sobreviver em tempos difíceis, como símbolo de resistência, e cita o hábito do carcará de caçar nas queimadas.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🦅 Carcará\n🔬 Caracara plancus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A música foi apresentada no show Opinião, espetáculo de protesto no Rio de Janeiro. Ela usa a ave do Nordeste, famosa por sobreviver em tempos difíceis, como símbolo de resistência, e cita o hábito do carcará de caçar nas queimadas.\n\n📚 Fontes:\nRolling Stone Brasil: https://rollingstone.com.br/artigo/noticia-4015/\nWikiAves: https://www.wikiaves.com.br/wiki/carcara\n📷 Jessica Souza (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "carcara-08",
+      "categoria": "alimentacao",
+      "curto": "Onde há fogo no campo ou trator arando a terra, o carcará aparece para caçar os bichos que fogem.",
+      "longo": "Ele segue as queimadas e come nas áreas recém-queimadas, e acompanha tratores atrás de minhocas, larvas e pequenos vertebrados expostos. Também é visto em lixões e beiras de estrada, muitas vezes ao lado de urubus.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/carcara"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves: acompanha queimadas e se alimenta nas áreas queimadas; segue tratores arando para comer minhocas, larvas e pequenos vertebrados; frequenta lixões e rodovias junto de urubus"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/527212373/large.jpg",
+          "alt": "Um carcará de pé na grama à beira de um lago, de frente, com o rosto alaranjado, o boné preto e o pescoço creme. O peito tem finas listras escuras, as costas são marrom-escuras e as pernas são amarelas e compridas.\n\nFoto: Luciano Silveira (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/292957411"
+        },
+        "bluesky": {
+          "principal": "🦅 Carcará\n🔬 Caracara plancus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Onde há fogo no campo ou trator arando a terra, o carcará aparece para caçar os bichos que fogem.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/carcara\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/4715\n📷 Luciano Silveira (CC BY-SA)"
+        },
+        "x": "🦅 Carcará (Caracara plancus)\n\n💡 Onde há fogo no campo ou trator arando a terra, o carcará aparece para caçar os bichos que fogem.",
+        "threads": "🦅 Carcará\n🔬 Caracara plancus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Ele segue as queimadas e come nas áreas recém-queimadas, e acompanha tratores atrás de minhocas, larvas e pequenos vertebrados expostos. Também é visto em lixões e beiras de estrada, muitas vezes ao lado de urubus.",
+        "mastodon": "🦅 Carcará\n🔬 Caracara plancus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Ele segue as queimadas e come nas áreas recém-queimadas, e acompanha tratores atrás de minhocas, larvas e pequenos vertebrados expostos. Também é visto em lixões e beiras de estrada, muitas vezes ao lado de urubus.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🦅 Carcará\n🔬 Caracara plancus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Ele segue as queimadas e come nas áreas recém-queimadas, e acompanha tratores atrás de minhocas, larvas e pequenos vertebrados expostos. Também é visto em lixões e beiras de estrada, muitas vezes ao lado de urubus.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/carcara\n📷 Luciano Silveira (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "carcara-09",
+      "categoria": "aparencia",
+      "curto": "Tem boné preto, bico alto e curvo, rosto vermelho e pernas amarelas compridas, e mede de 50 a 60 cm.",
+      "longo": "O dorso é preto e o peito claro com listras pretas, padrão conhecido como carijó. Em voo lembra um urubu, mas tem asas mais estreitas, cauda mais longa e duas manchas claras perto das pontas das asas.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/carcara"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves, Características: 50–60 cm, boné preto, bico alto e adunco, face vermelha, pernas amarelas e longas, dorso preto, peito carijó; em voo parecido com urubu, asa mais estreita, cauda mais longa, duas manchas claras nas pontas das asas"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/711232072/large.jpg",
+          "alt": "Um carcará pousa na ponta de um galho fino e seco, com as asas abertas para cima e a cauda aberta em leque, clara com faixas finas e ponta escura. O rosto é alaranjado e o céu ao fundo é branco.\n\nFoto: willengarg (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/388343601"
+        },
+        "bluesky": {
+          "principal": "🦅 Carcará\n🔬 Caracara plancus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Tem boné preto, bico alto e curvo, rosto vermelho e pernas amarelas compridas, e mede de 50 a 60 cm.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/carcara\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/4715\n📷 willengarg (CC BY-SA)"
+        },
+        "x": "🦅 Carcará (Caracara plancus)\n\n💡 Tem boné preto, bico alto e curvo, rosto vermelho e pernas amarelas compridas, e mede de 50 a 60 cm.",
+        "threads": "🦅 Carcará\n🔬 Caracara plancus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O dorso é preto e o peito claro com listras pretas, padrão conhecido como carijó. Em voo lembra um urubu, mas tem asas mais estreitas, cauda mais longa e duas manchas claras perto das pontas das asas.",
+        "mastodon": "🦅 Carcará\n🔬 Caracara plancus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O dorso é preto e o peito claro com listras pretas, padrão conhecido como carijó. Em voo lembra um urubu, mas tem asas mais estreitas, cauda mais longa e duas manchas claras perto das pontas das asas.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🦅 Carcará\n🔬 Caracara plancus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O dorso é preto e o peito claro com listras pretas, padrão conhecido como carijó. Em voo lembra um urubu, mas tem asas mais estreitas, cauda mais longa e duas manchas claras perto das pontas das asas.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/carcara\n📷 willengarg (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "carcara-10",
+      "categoria": "comportamento",
+      "curto": "Às vezes sobe numa torre de telefonia e mergulha de asas fechadas sobre a presa, como um falcão.",
+      "longo": "Apesar de passar muito tempo andando no chão, o carcará é da família dos falcões. Ele também pode se juntar a outros carcarás para abater uma presa maior.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/carcara"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves: 'sobe em uma torre de telefonia e desce com as asas fechadas como um falcão'; 'Chega a reunir-se a outros carcarás para matar uma presa maior'; família Falconidae"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/720798119/large.jpg",
+          "alt": "Um carcará pousado num galho seco e claro de uma árvore sem folhas, de perfil, contra o céu azul. A luz do fim de tarde realça a cabeça alaranjada e o corpo marrom-escuro.\n\nFoto: Wallace Carneiro Almeida (CC BY), via iNaturalist: https://www.inaturalist.org/observations/393261144"
+        },
+        "bluesky": {
+          "principal": "🦅 Carcará\n🔬 Caracara plancus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Às vezes sobe numa torre de telefonia e mergulha de asas fechadas sobre a presa, como um falcão.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/carcara\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/4715\n📷 Wallace Carneiro Almeida (CC BY)"
+        },
+        "x": "🦅 Carcará (Caracara plancus)\n\n💡 Às vezes sobe numa torre de telefonia e mergulha de asas fechadas sobre a presa, como um falcão.",
+        "threads": "🦅 Carcará\n🔬 Caracara plancus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Apesar de passar muito tempo andando no chão, o carcará é da família dos falcões. Ele também pode se juntar a outros carcarás para abater uma presa maior.",
+        "mastodon": "🦅 Carcará\n🔬 Caracara plancus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Apesar de passar muito tempo andando no chão, o carcará é da família dos falcões. Ele também pode se juntar a outros carcarás para abater uma presa maior.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🦅 Carcará\n🔬 Caracara plancus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Apesar de passar muito tempo andando no chão, o carcará é da família dos falcões. Ele também pode se juntar a outros carcarás para abater uma presa maior.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/carcara\n📷 Wallace Carneiro Almeida (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "carcara-11",
+      "categoria": "alimentacao",
+      "curto": "Come quase de tudo: carniça, lixo, lagartos, cobras, sapos, caramujos e até amendoim, dendê e pequi.",
+      "longo": "Onívoro e oportunista, o carcará não é um predador especializado. Também revira o solo atrás de grãos, come caranguejos nos manguezais e aproveita restos de peixe deixados por pescadores.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/carcara"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves, Alimentação: onívoro generalista e oportunista; carniça, lixo, vísceras de peixe em acampamentos de pescadores, lagartos, cobras, rãs, caramujos, amendoim, feijão, dendê, pequi, crustáceos em manguezais"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/711043733/large.jpg",
+          "alt": "Dois carcarás num galho de árvore, um sobre o outro, com o de cima de asas abertas mostrando as penas listradas de cinza e preto. Ambos têm o rosto alaranjado, o boné preto e o bico claro e curvo.\n\nFoto: Jessica Souza (CC BY), via iNaturalist: https://www.inaturalist.org/observations/384224489"
+        },
+        "bluesky": {
+          "principal": "🦅 Carcará\n🔬 Caracara plancus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Come quase de tudo: carniça, lixo, lagartos, cobras, sapos, caramujos e até amendoim, dendê e pequi.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/carcara\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/4715\n📷 Jessica Souza (CC BY)"
+        },
+        "x": "🦅 Carcará (Caracara plancus)\n\n💡 Come quase de tudo: carniça, lixo, lagartos, cobras, sapos, caramujos e até amendoim, dendê e pequi.",
+        "threads": "🦅 Carcará\n🔬 Caracara plancus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Onívoro e oportunista, o carcará não é um predador especializado. Também revira o solo atrás de grãos, come caranguejos nos manguezais e aproveita restos de peixe deixados por pescadores.",
+        "mastodon": "🦅 Carcará\n🔬 Caracara plancus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Onívoro e oportunista, o carcará não é um predador especializado. Também revira o solo atrás de grãos, come caranguejos nos manguezais e aproveita restos de peixe deixados por pescadores.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🦅 Carcará\n🔬 Caracara plancus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Onívoro e oportunista, o carcará não é um predador especializado. Também revira o solo atrás de grãos, come caranguejos nos manguezais e aproveita restos de peixe deixados por pescadores.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/carcara\n📷 Jessica Souza (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "carcara-12",
+      "categoria": "reproducao",
+      "curto": "O casal faz um ninho de gravetos em palmeiras ou árvores e se reveza para chocar de 2 a 3 ovos por cerca de 28 dias.",
+      "longo": "Os ovos vão do branco ao marrom-avermelhado, com manchas. Às vezes o carcará aproveita ninhos construídos por outras aves em vez de fazer o seu.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/carcara"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves, Reprodução: ninho de gravetos em bainhas de palmeiras ou outras árvores, às vezes ninhos de outras aves; geralmente 2 ou 3 ovos (raramente 4), brancos a marrom-avermelhados com manchas; incubação de cerca de 28 dias pelo casal"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/527212373/large.jpg",
+          "alt": "Um carcará de pé na grama à beira de um lago, de frente, com o rosto alaranjado, o boné preto e o pescoço creme. O peito tem finas listras escuras, as costas são marrom-escuras e as pernas são amarelas e compridas.\n\nFoto: Luciano Silveira (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/292957411"
+        },
+        "bluesky": {
+          "principal": "🦅 Carcará\n🔬 Caracara plancus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O casal faz um ninho de gravetos em palmeiras ou árvores e se reveza para chocar de 2 a 3 ovos por cerca de 28 dias.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/carcara\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/4715\n📷 Luciano Silveira (CC BY-SA)"
+        },
+        "x": "🦅 Carcará (Caracara plancus)\n\n💡 O casal faz um ninho de gravetos em palmeiras ou árvores e se reveza para chocar de 2 a 3 ovos por cerca de 28 dias.",
+        "threads": "🦅 Carcará\n🔬 Caracara plancus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Os ovos vão do branco ao marrom-avermelhado, com manchas. Às vezes o carcará aproveita ninhos construídos por outras aves em vez de fazer o seu.",
+        "mastodon": "🦅 Carcará\n🔬 Caracara plancus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Os ovos vão do branco ao marrom-avermelhado, com manchas. Às vezes o carcará aproveita ninhos construídos por outras aves em vez de fazer o seu.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🦅 Carcará\n🔬 Caracara plancus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Os ovos vão do branco ao marrom-avermelhado, com manchas. Às vezes o carcará aproveita ninhos construídos por outras aves em vez de fazer o seu.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/carcara\n📷 Luciano Silveira (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "carcara-13",
+      "categoria": "habitat",
+      "curto": "Vive em campos, cerrados, beiras de mata e até no centro de grandes cidades brasileiras.",
+      "longo": "É comum vê-lo pousado em mourões de cerca à beira das estradas. À noite e nas horas mais quentes do dia, descansa em galhos altos.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/carcara"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves, Hábitos: campos, cerrado, bordas de mata, matas ciliares e centros urbanos de grandes cidades; pousado em cercas de rodovias; repousa em galhos altos à noite e nas horas quentes"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/711232072/large.jpg",
+          "alt": "Um carcará pousa na ponta de um galho fino e seco, com as asas abertas para cima e a cauda aberta em leque, clara com faixas finas e ponta escura. O rosto é alaranjado e o céu ao fundo é branco.\n\nFoto: willengarg (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/388343601"
+        },
+        "bluesky": {
+          "principal": "🦅 Carcará\n🔬 Caracara plancus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Vive em campos, cerrados, beiras de mata e até no centro de grandes cidades brasileiras.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/carcara\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/4715\n📷 willengarg (CC BY-SA)"
+        },
+        "x": "🦅 Carcará (Caracara plancus)\n\n💡 Vive em campos, cerrados, beiras de mata e até no centro de grandes cidades brasileiras.",
+        "threads": "🦅 Carcará\n🔬 Caracara plancus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 É comum vê-lo pousado em mourões de cerca à beira das estradas. À noite e nas horas mais quentes do dia, descansa em galhos altos.",
+        "mastodon": "🦅 Carcará\n🔬 Caracara plancus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 É comum vê-lo pousado em mourões de cerca à beira das estradas. À noite e nas horas mais quentes do dia, descansa em galhos altos.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🦅 Carcará\n🔬 Caracara plancus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 É comum vê-lo pousado em mourões de cerca à beira das estradas. À noite e nas horas mais quentes do dia, descansa em galhos altos.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/carcara\n📷 willengarg (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "carcara-14",
+      "categoria": "ciencia",
+      "curto": "Apesar do porte de gavião, o carcará é parente dos falcões, e seu primo mais próximo é o carrapateiro.",
+      "longo": "Ele não é uma águia verdadeira. Pertence à família Falconidae, a mesma dos falcões, e o parente mais próximo é o carrapateiro (Milvago chimachima), outra ave comum no país.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/carcara"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves: não é uma águia verdadeira, parente distante dos falcões, família Falconidae; espécie mais próxima é o carrapateiro (Milvago chimachima)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/720798119/large.jpg",
+          "alt": "Um carcará pousado num galho seco e claro de uma árvore sem folhas, de perfil, contra o céu azul. A luz do fim de tarde realça a cabeça alaranjada e o corpo marrom-escuro.\n\nFoto: Wallace Carneiro Almeida (CC BY), via iNaturalist: https://www.inaturalist.org/observations/393261144"
+        },
+        "bluesky": {
+          "principal": "🦅 Carcará\n🔬 Caracara plancus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Apesar do porte de gavião, o carcará é parente dos falcões, e seu primo mais próximo é o carrapateiro.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/carcara\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/4715\n📷 Wallace Carneiro Almeida (CC BY)"
+        },
+        "x": "🦅 Carcará (Caracara plancus)\n\n💡 Apesar do porte de gavião, o carcará é parente dos falcões, e seu primo mais próximo é o carrapateiro.",
+        "threads": "🦅 Carcará\n🔬 Caracara plancus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Ele não é uma águia verdadeira. Pertence à família Falconidae, a mesma dos falcões, e o parente mais próximo é o carrapateiro (Milvago chimachima), outra ave comum no país.",
+        "mastodon": "🦅 Carcará\n🔬 Caracara plancus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Ele não é uma águia verdadeira. Pertence à família Falconidae, a mesma dos falcões, e o parente mais próximo é o carrapateiro (Milvago chimachima), outra ave comum no país.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🦅 Carcará\n🔬 Caracara plancus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Ele não é uma águia verdadeira. Pertence à família Falconidae, a mesma dos falcões, e o parente mais próximo é o carrapateiro (Milvago chimachima), outra ave comum no país.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/carcara\n📷 Wallace Carneiro Almeida (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "carcara-15",
+      "categoria": "reproducao",
+      "curto": "Segundo ornitólogos, o casal costuma criar só um filhote por temporada, que deixa o ninho por volta do terceiro mês.",
+      "longo": "Mesmo depois de sair do ninho, o jovem ainda depende dos pais por um tempo. A informação vem de obras de referência da ornitologia brasileira citadas pelo WikiAves.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/carcara"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves: 'Segundo (Antas, 2005; Sick, 1997) os pais criam somente um filhote por temporada'; filhote sai do ninho por volta do terceiro mês e ainda depende dos pais"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/711043733/large.jpg",
+          "alt": "Dois carcarás num galho de árvore, um sobre o outro, com o de cima de asas abertas mostrando as penas listradas de cinza e preto. Ambos têm o rosto alaranjado, o boné preto e o bico claro e curvo.\n\nFoto: Jessica Souza (CC BY), via iNaturalist: https://www.inaturalist.org/observations/384224489"
+        },
+        "bluesky": {
+          "principal": "🦅 Carcará\n🔬 Caracara plancus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Segundo ornitólogos, o casal costuma criar só um filhote por temporada, que deixa o ninho por volta do terceiro mês.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/carcara\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/4715\n📷 Jessica Souza (CC BY)"
+        },
+        "x": "🦅 Carcará (Caracara plancus)\n\n💡 Segundo ornitólogos, o casal costuma criar só um filhote por temporada, que deixa o ninho por volta do terceiro mês.",
+        "threads": "🦅 Carcará\n🔬 Caracara plancus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Mesmo depois de sair do ninho, o jovem ainda depende dos pais por um tempo. A informação vem de obras de referência da ornitologia brasileira citadas pelo WikiAves.",
+        "mastodon": "🦅 Carcará\n🔬 Caracara plancus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Mesmo depois de sair do ninho, o jovem ainda depende dos pais por um tempo. A informação vem de obras de referência da ornitologia brasileira citadas pelo WikiAves.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🦅 Carcará\n🔬 Caracara plancus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Mesmo depois de sair do ninho, o jovem ainda depende dos pais por um tempo. A informação vem de obras de referência da ornitologia brasileira citadas pelo WikiAves.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/carcara\n📷 Jessica Souza (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "carcara-16",
+      "categoria": "recorde",
+      "curto": "Uma fêmea de carcará pode ter cerca de 1,23 m de asa a asa e pesar mais que o macho.",
+      "longo": "Os pesos citados são de 953 gramas para a fêmea e 834 gramas para o macho. Como em muitas aves de rapina, a fêmea é a maior do casal.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/carcara"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves: 'o peso do macho é de 834 g; a fêmea pesa 953 g e mede cerca de 123 centímetros de envergadura'. A frase sobre aves de rapina em geral é contexto, sem fonte específica: revisor pode cortar"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/527212373/large.jpg",
+          "alt": "Um carcará de pé na grama à beira de um lago, de frente, com o rosto alaranjado, o boné preto e o pescoço creme. O peito tem finas listras escuras, as costas são marrom-escuras e as pernas são amarelas e compridas.\n\nFoto: Luciano Silveira (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/292957411"
+        },
+        "bluesky": {
+          "principal": "🦅 Carcará\n🔬 Caracara plancus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Uma fêmea de carcará pode ter cerca de 1,23 m de asa a asa e pesar mais que o macho.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/carcara\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/4715\n📷 Luciano Silveira (CC BY-SA)"
+        },
+        "x": "🦅 Carcará (Caracara plancus)\n\n💡 Uma fêmea de carcará pode ter cerca de 1,23 m de asa a asa e pesar mais que o macho.",
+        "threads": "🦅 Carcará\n🔬 Caracara plancus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Os pesos citados são de 953 gramas para a fêmea e 834 gramas para o macho. Como em muitas aves de rapina, a fêmea é a maior do casal.",
+        "mastodon": "🦅 Carcará\n🔬 Caracara plancus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Os pesos citados são de 953 gramas para a fêmea e 834 gramas para o macho. Como em muitas aves de rapina, a fêmea é a maior do casal.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🦅 Carcará\n🔬 Caracara plancus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Os pesos citados são de 953 gramas para a fêmea e 834 gramas para o macho. Como em muitas aves de rapina, a fêmea é a maior do casal.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/carcara\n📷 Luciano Silveira (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "carcara-17",
+      "categoria": "conservacao",
+      "curto": "Ao contrário de muitas aves, o carcará ganha espaço quando a floresta vira pasto, como aconteceu no leste do Pará.",
+      "longo": "Por gostar de áreas abertas, ele se beneficia de mudanças que prejudicam espécies de floresta. É avaliado como Pouco Preocupante no Brasil e no mundo.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/carcara"
+        },
+        {
+          "titulo": "ICMBio – Livro Vermelho (via SiBBr)",
+          "url": "https://specieslist.sibbr.gov.br/speciesListItem/list/drt1572557301581"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves: 'beneficiando-se da conversão da floresta em áreas de pastagem, como aconteceu no leste do Pará'; IUCN Pouco Preocupante; lista do Livro Vermelho (SiBBr): LC, 2014"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/711232072/large.jpg",
+          "alt": "Um carcará pousa na ponta de um galho fino e seco, com as asas abertas para cima e a cauda aberta em leque, clara com faixas finas e ponta escura. O rosto é alaranjado e o céu ao fundo é branco.\n\nFoto: willengarg (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/388343601"
+        },
+        "bluesky": {
+          "principal": "🦅 Carcará\n🔬 Caracara plancus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Ao contrário de muitas aves, o carcará ganha espaço quando a floresta vira pasto, como aconteceu no leste do Pará.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/carcara\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/4715\n📷 willengarg (CC BY-SA)"
+        },
+        "x": "🦅 Carcará (Caracara plancus)\n\n💡 Ao contrário de muitas aves, o carcará ganha espaço quando a floresta vira pasto, como aconteceu no leste do Pará.",
+        "threads": "🦅 Carcará\n🔬 Caracara plancus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Por gostar de áreas abertas, ele se beneficia de mudanças que prejudicam espécies de floresta. É avaliado como Pouco Preocupante no Brasil e no mundo.",
+        "mastodon": "🦅 Carcará\n🔬 Caracara plancus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Por gostar de áreas abertas, ele se beneficia de mudanças que prejudicam espécies de floresta. É avaliado como Pouco Preocupante no Brasil e no mundo.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🦅 Carcará\n🔬 Caracara plancus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Por gostar de áreas abertas, ele se beneficia de mudanças que prejudicam espécies de floresta. É avaliado como Pouco Preocupante no Brasil e no mundo.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/carcara\nICMBio – Livro Vermelho (via SiBBr): https://specieslist.sibbr.gov.br/speciesListItem/list/drt1572557301581\n📷 willengarg (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "carcara-18",
+      "categoria": "curiosidade",
+      "curto": "Já foram fotografados carcarás leucísticos, quase brancos, e até albinos no Brasil.",
+      "longo": "O WikiAves reúne registros de variações de plumagem: indivíduos com perda parcial de melanina (flavismo), brancos por leucismo, que é genético, e albinos.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/carcara"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves documenta variantes de plumagem: flavístico (perda parcial de melanina), leucístico (genético, coloração branca) e albino"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/720798119/large.jpg",
+          "alt": "Um carcará pousado num galho seco e claro de uma árvore sem folhas, de perfil, contra o céu azul. A luz do fim de tarde realça a cabeça alaranjada e o corpo marrom-escuro.\n\nFoto: Wallace Carneiro Almeida (CC BY), via iNaturalist: https://www.inaturalist.org/observations/393261144"
+        },
+        "bluesky": {
+          "principal": "🦅 Carcará\n🔬 Caracara plancus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Já foram fotografados carcarás leucísticos, quase brancos, e até albinos no Brasil.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/carcara\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/4715\n📷 Wallace Carneiro Almeida (CC BY)"
+        },
+        "x": "🦅 Carcará (Caracara plancus)\n\n💡 Já foram fotografados carcarás leucísticos, quase brancos, e até albinos no Brasil.",
+        "threads": "🦅 Carcará\n🔬 Caracara plancus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O WikiAves reúne registros de variações de plumagem: indivíduos com perda parcial de melanina (flavismo), brancos por leucismo, que é genético, e albinos.",
+        "mastodon": "🦅 Carcará\n🔬 Caracara plancus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O WikiAves reúne registros de variações de plumagem: indivíduos com perda parcial de melanina (flavismo), brancos por leucismo, que é genético, e albinos.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🦅 Carcará\n🔬 Caracara plancus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O WikiAves reúne registros de variações de plumagem: indivíduos com perda parcial de melanina (flavismo), brancos por leucismo, que é genético, e albinos.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/carcara\n📷 Wallace Carneiro Almeida (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "carcara-19",
+      "categoria": "comportamento",
+      "curto": "Disputas por comida entre carcarás e urubus são comuns, mas sinais e sons de aviso costumam evitar a briga física.",
+      "longo": "No estudo em Uberlândia (MG), a área de transição entre cidade e campo foi onde carcarás e urubus mais usaram poleiros. Na hora de comer, a competição era frequente, mas resolvida quase sempre com ameaças.",
+      "fontes": [
+        {
+          "titulo": "Dissertação UFU (Souto, 2008)",
+          "url": "https://repositorio.ufu.br/handle/123456789/13299"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo de Souto 2008 (UFU): ambiente rural-urbano com maior uso de poleiros (5.646 registros); alimentação frequentemente competitiva, com exibições e sons de advertência reduzindo brigas físicas"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/711043733/large.jpg",
+          "alt": "Dois carcarás num galho de árvore, um sobre o outro, com o de cima de asas abertas mostrando as penas listradas de cinza e preto. Ambos têm o rosto alaranjado, o boné preto e o bico claro e curvo.\n\nFoto: Jessica Souza (CC BY), via iNaturalist: https://www.inaturalist.org/observations/384224489"
+        },
+        "bluesky": {
+          "principal": "🦅 Carcará\n🔬 Caracara plancus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Disputas por comida entre carcarás e urubus são comuns, mas sinais e sons de aviso costumam evitar a briga física.",
+          "resposta": "📚 Fonte: Dissertação UFU (Souto, 2008)\nhttps://repositorio.ufu.br/handle/123456789/13299\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/4715\n📷 Jessica Souza (CC BY)"
+        },
+        "x": "🦅 Carcará (Caracara plancus)\n\n💡 Disputas por comida entre carcarás e urubus são comuns, mas sinais e sons de aviso costumam evitar a briga física.",
+        "threads": "🦅 Carcará\n🔬 Caracara plancus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 No estudo em Uberlândia (MG), a área de transição entre cidade e campo foi onde carcarás e urubus mais usaram poleiros. Na hora de comer, a competição era frequente, mas resolvida quase sempre com ameaças.",
+        "mastodon": "🦅 Carcará\n🔬 Caracara plancus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 No estudo em Uberlândia (MG), a área de transição entre cidade e campo foi onde carcarás e urubus mais usaram poleiros. Na hora de comer, a competição era frequente, mas resolvida quase sempre com ameaças.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🦅 Carcará\n🔬 Caracara plancus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 No estudo em Uberlândia (MG), a área de transição entre cidade e campo foi onde carcarás e urubus mais usaram poleiros. Na hora de comer, a competição era frequente, mas resolvida quase sempre com ameaças.\n\n📚 Fontes:\nDissertação UFU (Souto, 2008): https://repositorio.ufu.br/handle/123456789/13299\n📷 Jessica Souza (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "carcara-20",
+      "categoria": "como-ajudar",
+      "curto": "Viu ou ouviu um carcará? Registre no WikiAves ou no iNaturalist: os dados ajudam a mapear as aves do Brasil.",
+      "longo": "As fotos e gravações enviadas por observadores formam o acervo de sites de ciência cidadã como o WikiAves e o iNaturalist, que ajudam a saber onde cada espécie vive e como se comporta.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/carcara"
+        },
+        {
+          "titulo": "iNaturalist",
+          "url": "https://www.inaturalist.org/taxa/Caracara-plancus"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "a página do WikiAves é construída com fotos e sons enviados por observadores (registros, mapa); iNaturalist aceita registros da espécie. Mesmo formato do fato de como-ajudar da seriema"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/527212373/large.jpg",
+          "alt": "Um carcará de pé na grama à beira de um lago, de frente, com o rosto alaranjado, o boné preto e o pescoço creme. O peito tem finas listras escuras, as costas são marrom-escuras e as pernas são amarelas e compridas.\n\nFoto: Luciano Silveira (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/292957411"
+        },
+        "bluesky": {
+          "principal": "🦅 Carcará\n🔬 Caracara plancus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Viu ou ouviu um carcará? Registre no WikiAves ou no iNaturalist: os dados ajudam a mapear as aves do Brasil.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/carcara\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/4715\n📷 Luciano Silveira (CC BY-SA)"
+        },
+        "x": "🦅 Carcará (Caracara plancus)\n\n💡 Viu ou ouviu um carcará? Registre no WikiAves ou no iNaturalist: os dados ajudam a mapear as aves do Brasil.",
+        "threads": "🦅 Carcará\n🔬 Caracara plancus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 As fotos e gravações enviadas por observadores formam o acervo de sites de ciência cidadã como o WikiAves e o iNaturalist, que ajudam a saber onde cada espécie vive e como se comporta.",
+        "mastodon": "🦅 Carcará\n🔬 Caracara plancus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 As fotos e gravações enviadas por observadores formam o acervo de sites de ciência cidadã como o WikiAves e o iNaturalist, que ajudam a saber onde cada espécie vive e como se comporta.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🦅 Carcará\n🔬 Caracara plancus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 As fotos e gravações enviadas por observadores formam o acervo de sites de ciência cidadã como o WikiAves e o iNaturalist, que ajudam a saber onde cada espécie vive e como se comporta.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/carcara\niNaturalist: https://www.inaturalist.org/taxa/Caracara-plancus\n📷 Luciano Silveira (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    }
+  ],
+  "atualizado_em": "2026-12-09",
+  "inaturalist_taxon_id": 4715,
+  "ids": {
+    "jbrj": "226367",
+    "inaturalist": 4715,
+    "wikidata": "Q755119"
+  },
+  "ficha": {
+    "medidas": [
+      {
+        "atributo": "peso",
+        "valor": 1.08,
+        "unidade": "kg",
+        "nota": "casado pelo cientifico (BirdLife v5 2020) (nome na fonte: Caracara plancus)",
+        "fontes": [
+          {
+            "titulo": "AVONET",
+            "url": "https://doi.org/10.6084/m9.figshare.16586228.v7",
+            "licenca": "CC BY 4.0 (declarada pelos autores; o registro do figshare não preenche o campo de licença)",
+            "versao": "figshare v7 (05/12/2022)"
+          }
+        ],
+        "origem": "base"
+      },
+      {
+        "atributo": "longevidade",
+        "valor": 37.6,
+        "unidade": "anos",
+        "nota": "origem do registro: cativeiro; qualidade dos dados aceitável; amostra pequena",
+        "fontes": [
+          {
+            "titulo": "AnAge",
+            "url": "https://genomics.senescence.info/species/dataset.zip",
+            "licenca": "CC BY 3.0 (termos do HAGR: livre para qualquer fim, citando o HAGR)",
+            "versao": "Build 15 (03/07/2023)"
+          }
+        ],
+        "origem": "base"
+      }
+    ],
+    "dieta": {
+      "valor": "vertebrados, peixes e carniça",
+      "fontes": [
+        {
+          "titulo": "EltonTraits 1.0",
+          "url": "https://doi.org/10.6084/m9.figshare.c.3306933.v1",
+          "licenca": "CC0 1.0 (registro do figshare)",
+          "versao": "1.0 (2014; figshare 2016)"
+        }
+      ],
+      "origem": "base"
+    },
+    "habitat": {
+      "valor": "arbustal",
+      "fontes": [
+        {
+          "titulo": "AVONET",
+          "url": "https://doi.org/10.6084/m9.figshare.16586228.v7",
+          "licenca": "CC BY 4.0 (declarada pelos autores; o registro do figshare não preenche o campo de licença)",
+          "versao": "figshare v7 (05/12/2022)"
+        }
+      ],
+      "nota": "casado pelo cientifico (BirdLife v5 2020) (nome na fonte: Caracara plancus)",
+      "origem": "base"
+    },
+    "verificacao": {
+      "status": "pendente",
+      "nota": "Preenchida por script (lotes/enriquecer.mjs) a partir de fontes/base/atributos.jsonl; valores das bases citadas, ainda não conferidos.",
+      "origem": "base"
+    }
+  }
+}

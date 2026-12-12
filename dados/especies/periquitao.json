@@ -1,0 +1,654 @@
+{
+  "id": "periquitao",
+  "nome": "periquitão",
+  "artigo": "o",
+  "cientifico": "Psittacara leucophthalmus",
+  "grupo": "ave",
+  "emoji": "🦜",
+  "tipo": "conhecida",
+  "outros_nomes": [
+    "periquitão-maracanã",
+    "aratinga-de-bando",
+    "araguaí",
+    "araguari",
+    "maracanã",
+    "maricatã"
+  ],
+  "biomas": [
+    "Amazônia",
+    "Cerrado",
+    "Mata Atlântica",
+    "Pantanal"
+  ],
+  "endemica_brasil": false,
+  "status_brasil": {
+    "sigla": "LC",
+    "fonte": {
+      "titulo": "ICMBio – Livro Vermelho (via SiBBr)",
+      "url": "https://specieslist.sibbr.gov.br/speciesListItem/list/drt1572557301581"
+    },
+    "nota": "Pouco Preocupante (LC) na avaliação nacional do ICMBio de 2014, registrada no Livro Vermelho da Fauna Brasileira Ameaçada de Extinção (2018), conferida na cópia local da lista do SiBBr drt1572557301581 (item 'Psittacara leucophthalmus (Statius Muller, 1776)', status LC, ano 2014). Não consta do Anexo I da Portaria MMA 1.704/2026 (conferido no texto extraído do PDF, lotes/fotos-tmp/_scripts_agente_onda01_c/p1704.txt). Regionalmente Extinto (RE) na lista do Ceará de 2022 (lista SiBBr drt1695046227631 e Diário do Nordeste); LC na lista do Paraná de 2025 (SiBBr). Está no Apêndice II da CITES como Aratinga leucophthalma (lista SiBBr drt1627667750870). Ocorre da Venezuela e das Guianas ao norte da Argentina e ao Uruguai (WikiAves, Birds of the World), por isso não é endêmica. Biomas: o WikiAves diz 'quase todo o Brasil', de florestas a cidades, sem lista por bioma; marquei Amazônia, Cerrado, Mata Atlântica e Pantanal, e faltam confirmar Caatinga e Pampa."
+  },
+  "fotos": [
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/371656842/large.jpg",
+      "autor": "Davidson Moreira",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/210086162",
+      "largura": 2048,
+      "altura": 1542,
+      "descricao": "Retrato de perfil de um periquitão com o bico claro e curvo aberto, contra um fundo escuro. As penas são de um verde vivo, com algumas manchas vermelhas no pescoço e na asa, e o olho escuro é cercado por um anel de pele clara sem penas."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/587072844/large.jpg",
+      "autor": "Francisco V. Bezerra Neto",
+      "licenca": "cc-by-sa",
+      "link": "https://www.inaturalist.org/observations/324367035",
+      "largura": 2048,
+      "altura": 1365,
+      "descricao": "Quatro periquitões voam juntos num céu azul-claro, com as caudas longas e pontudas esticadas. Em dois deles, a parte de baixo da asa aberta mostra penas amarelas com uma mancha vermelha."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/159263389/large.jpeg",
+      "autor": "Rodrigo Paiva Lázaro",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/95902134",
+      "largura": 1024,
+      "altura": 698,
+      "descricao": "Um periquitão verde pousado no meio de um cacho de palmeira, entre ramos alaranjados cheios de frutinhos e flores. Ele segura algo no bico, e o anel claro em volta do olho se destaca."
+    }
+  ],
+  "fatos": [
+    {
+      "id": "periquitao-01",
+      "categoria": "comportamento",
+      "curto": "Nas cidades, faz ninho sob telhados e chega e sai em silêncio, esperando num poleiro até poder entrar sem ser visto.",
+      "longo": "Além de ocos de árvores, buritis e paredões de pedra, o periquitão usa forros e telhados de prédios como ninho. Essa flexibilidade ajuda a espécie a viver em áreas urbanas, onde é muito comum.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/periquitao"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves (periquitão): ninhos em ocos de árvores, buritis, paredões rochosos e sob telhados de construções; discreto nos ninhos em construções, chega e sai em silêncio e espera num poleiro até poder voar para o ninho sem ser notado. | validador: conferido na fonte"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/371656842/large.jpg",
+          "alt": "Retrato de perfil de um periquitão com o bico claro e curvo aberto, contra um fundo escuro. As penas são de um verde vivo, com algumas manchas vermelhas no pescoço e na asa, e o olho escuro é cercado por um anel de pele clara sem penas.\n\nFoto: Davidson Moreira (CC BY), via iNaturalist: https://www.inaturalist.org/observations/210086162"
+        },
+        "bluesky": {
+          "principal": "🦜 Periquitão\n🔬 Psittacara leucophthalmus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Nas cidades, faz ninho sob telhados e chega e sai em silêncio, esperando num poleiro até poder entrar sem ser visto.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/periquitao\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/367573\n📷 Davidson Moreira (CC BY)"
+        },
+        "x": "🦜 Periquitão (Psittacara leucophthalmus)\n\n💡 Nas cidades, faz ninho sob telhados e chega e sai em silêncio, esperando num poleiro até poder entrar sem ser visto.",
+        "threads": "🦜 Periquitão\n🔬 Psittacara leucophthalmus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Além de ocos de árvores, buritis e paredões de pedra, o periquitão usa forros e telhados de prédios como ninho. Essa flexibilidade ajuda a espécie a viver em áreas urbanas, onde é muito comum.",
+        "mastodon": "🦜 Periquitão\n🔬 Psittacara leucophthalmus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Além de ocos de árvores, buritis e paredões de pedra, o periquitão usa forros e telhados de prédios como ninho. Essa flexibilidade ajuda a espécie a viver em áreas urbanas, onde é muito comum.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🦜 Periquitão\n🔬 Psittacara leucophthalmus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Além de ocos de árvores, buritis e paredões de pedra, o periquitão usa forros e telhados de prédios como ninho. Essa flexibilidade ajuda a espécie a viver em áreas urbanas, onde é muito comum.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/periquitao\n📷 Davidson Moreira (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "periquitao-02",
+      "categoria": "curiosidade",
+      "curto": "Quando faz ninho dentro de casas e prédios, costuma roer fios elétricos e pode até provocar curtos-circuitos.",
+      "longo": "Isso acontece quando o casal escolhe forros e telhados para o ninho, um dos locais que a espécie usa, ao lado de ocos de árvores, buritis e paredões de pedra.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/periquitao"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves: ao nidificar em construções, rói fios e pode causar curtos-circuitos; locais de ninho: ocos de árvores, buritis, paredões rochosos e sob telhados. | validador: conferido na fonte"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/587072844/large.jpg",
+          "alt": "Quatro periquitões voam juntos num céu azul-claro, com as caudas longas e pontudas esticadas. Em dois deles, a parte de baixo da asa aberta mostra penas amarelas com uma mancha vermelha.\n\nFoto: Francisco V. Bezerra Neto (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/324367035"
+        },
+        "bluesky": {
+          "principal": "🦜 Periquitão\n🔬 Psittacara leucophthalmus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Quando faz ninho dentro de casas e prédios, costuma roer fios elétricos e pode até provocar curtos-circuitos.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/periquitao\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/367573\n📷 Francisco V. Bezerra Neto (CC BY-SA)"
+        },
+        "x": "🦜 Periquitão (Psittacara leucophthalmus)\n\n💡 Quando faz ninho dentro de casas e prédios, costuma roer fios elétricos e pode até provocar curtos-circuitos.",
+        "threads": "🦜 Periquitão\n🔬 Psittacara leucophthalmus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Isso acontece quando o casal escolhe forros e telhados para o ninho, um dos locais que a espécie usa, ao lado de ocos de árvores, buritis e paredões de pedra.",
+        "mastodon": "🦜 Periquitão\n🔬 Psittacara leucophthalmus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Isso acontece quando o casal escolhe forros e telhados para o ninho, um dos locais que a espécie usa, ao lado de ocos de árvores, buritis e paredões de pedra.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🦜 Periquitão\n🔬 Psittacara leucophthalmus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Isso acontece quando o casal escolhe forros e telhados para o ninho, um dos locais que a espécie usa, ao lado de ocos de árvores, buritis e paredões de pedra.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/periquitao\n📷 Francisco V. Bezerra Neto (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "periquitao-03",
+      "categoria": "alimentacao",
+      "curto": "Bandos barulhentos de periquitões costumam ser vistos em barreiros, barrancos de argila visitados por papagaios.",
+      "longo": "A dieta é feita principalmente de frutos, e pode incluir flores, sementes e, às vezes, pequenos artrópodes. Os bandos barulhentos são vistos voando alto, nos barreiros ou em árvores carregadas de frutos.",
+      "fontes": [
+        {
+          "titulo": "Birds of the World",
+          "url": "https://birdsoftheworld.org/bow/species/whepar2/cur/introduction"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Birds of the World (introdução, White-eyed Parakeet): 'often occurs in noisy flocks', vistos 'visiting clay licks, or feeding in fruiting trees'; alimento 'primarily fruit', possivelmente flores, sementes e ocasionalmente artrópodes."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/159263389/large.jpeg",
+          "alt": "Um periquitão verde pousado no meio de um cacho de palmeira, entre ramos alaranjados cheios de frutinhos e flores. Ele segura algo no bico, e o anel claro em volta do olho se destaca.\n\nFoto: Rodrigo Paiva Lázaro (CC BY), via iNaturalist: https://www.inaturalist.org/observations/95902134"
+        },
+        "bluesky": {
+          "principal": "🦜 Periquitão\n🔬 Psittacara leucophthalmus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Bandos barulhentos de periquitões costumam ser vistos em barreiros, barrancos de argila visitados por papagaios.",
+          "resposta": "📚 Fonte: Birds of the World\nhttps://birdsoftheworld.org/bow/species/whepar2/cur/introduction\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/367573\n📷 Rodrigo Paiva Lázaro (CC BY)"
+        },
+        "x": "🦜 Periquitão (Psittacara leucophthalmus)\n\n💡 Bandos barulhentos de periquitões costumam ser vistos em barreiros, barrancos de argila visitados por papagaios.",
+        "threads": "🦜 Periquitão\n🔬 Psittacara leucophthalmus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A dieta é feita principalmente de frutos, e pode incluir flores, sementes e, às vezes, pequenos artrópodes. Os bandos barulhentos são vistos voando alto, nos barreiros ou em árvores carregadas de frutos.",
+        "mastodon": "🦜 Periquitão\n🔬 Psittacara leucophthalmus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A dieta é feita principalmente de frutos, e pode incluir flores, sementes e, às vezes, pequenos artrópodes. Os bandos barulhentos são vistos voando alto, nos barreiros ou em árvores carregadas de frutos.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🦜 Periquitão\n🔬 Psittacara leucophthalmus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A dieta é feita principalmente de frutos, e pode incluir flores, sementes e, às vezes, pequenos artrópodes. Os bandos barulhentos são vistos voando alto, nos barreiros ou em árvores carregadas de frutos.\n\n📚 Fontes:\nBirds of the World: https://birdsoftheworld.org/bow/species/whepar2/cur/introduction\n📷 Rodrigo Paiva Lázaro (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "periquitao-04",
+      "categoria": "conservacao",
+      "curto": "Comum em boa parte do Brasil, o periquitão foi considerado extinto no Ceará pela lista estadual de 2022.",
+      "longo": "Ele aparece entre as nove aves tidas como extintas no estado, numa avaliação de 461 espécies feita para o Livro Vermelho do Ceará. Caça, tráfico de animais e perda de habitat estão entre as causas apontadas para o sumiço da fauna.",
+      "fontes": [
+        {
+          "titulo": "Diário do Nordeste",
+          "url": "https://diariodonordeste.verdesmares.com.br/ceara/flamingo-arara-vermelha-tucano-9-aves-estao-extintas-no-ceara-apontam-pesquisadores-confira-lista-1.3276169"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Diário do Nordeste (8/9/2022): 'Periquitão (Psittacara leucophthalmus)' na lista de aves extintas no Ceará; 461 aves avaliadas no Programa Cientista-Chefe da Sema, coordenação de Weber Silva; causas gerais: caça, tráfico, mudanças climáticas e perda de habitat. A lista do Ceará no SiBBr (cache) dá RE."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/371656842/large.jpg",
+          "alt": "Retrato de perfil de um periquitão com o bico claro e curvo aberto, contra um fundo escuro. As penas são de um verde vivo, com algumas manchas vermelhas no pescoço e na asa, e o olho escuro é cercado por um anel de pele clara sem penas.\n\nFoto: Davidson Moreira (CC BY), via iNaturalist: https://www.inaturalist.org/observations/210086162"
+        },
+        "bluesky": {
+          "principal": "🦜 Periquitão\n🔬 Psittacara leucophthalmus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Comum em boa parte do Brasil, o periquitão foi considerado extinto no Ceará pela lista estadual de 2022.",
+          "resposta": "📚 Fonte: Diário do Nordeste\nhttps://diariodonordeste.verdesmares.com.br/ceara/flamingo-arara-vermelha-tucano-9-aves-estao-extintas-no-ceara-apontam-pesquisadores-confira-lista-1.3276169\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/367573\n📷 Davidson Moreira (CC BY)"
+        },
+        "x": "🦜 Periquitão (Psittacara leucophthalmus)\n\n💡 Comum em boa parte do Brasil, o periquitão foi considerado extinto no Ceará pela lista estadual de 2022.",
+        "threads": "🦜 Periquitão\n🔬 Psittacara leucophthalmus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Ele aparece entre as nove aves tidas como extintas no estado, numa avaliação de 461 espécies feita para o Livro Vermelho do Ceará. Caça, tráfico de animais e perda de habitat estão entre as causas apontadas para o sumiço da fauna.",
+        "mastodon": "🦜 Periquitão\n🔬 Psittacara leucophthalmus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Ele aparece entre as nove aves tidas como extintas no estado, numa avaliação de 461 espécies feita para o Livro Vermelho do Ceará. Caça, tráfico de animais e perda de habitat estão entre as causas apontadas para o sumiço da fauna.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🦜 Periquitão\n🔬 Psittacara leucophthalmus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Ele aparece entre as nove aves tidas como extintas no estado, numa avaliação de 461 espécies feita para o Livro Vermelho do Ceará. Caça, tráfico de animais e perda de habitat estão entre as causas apontadas para o sumiço da fauna.\n\n📚 Fontes:\nDiário do Nordeste: https://diariodonordeste.verdesmares.com.br/ceara/flamingo-arara-vermelha-tucano-9-aves-estao-extintas-no-ceara-apontam-pesquisadores-confira-lista-1.3276169\n📷 Davidson Moreira (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "periquitao-05",
+      "categoria": "aparencia",
+      "curto": "Parece todo verde, mas ao voar mostra embaixo das asas um contraste de penas amarelas e vermelhas.",
+      "longo": "As coberteiras pequenas da parte de baixo da asa são vermelhas e as grandes são amarelas, o que chama muita atenção em voo. Há também algumas penas vermelhas espalhadas na cabeça e no pescoço.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/periquitao"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves: plumagem verde, penas vermelhas nos lados da cabeça e pescoço; só as pequenas coberteiras inferiores da asa são vermelhas, as grandes são amarelas, 'chamando muito a atenção em voo'."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/587072844/large.jpg",
+          "alt": "Quatro periquitões voam juntos num céu azul-claro, com as caudas longas e pontudas esticadas. Em dois deles, a parte de baixo da asa aberta mostra penas amarelas com uma mancha vermelha.\n\nFoto: Francisco V. Bezerra Neto (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/324367035"
+        },
+        "bluesky": {
+          "principal": "🦜 Periquitão\n🔬 Psittacara leucophthalmus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Parece todo verde, mas ao voar mostra embaixo das asas um contraste de penas amarelas e vermelhas.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/periquitao\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/367573\n📷 Francisco V. Bezerra Neto (CC BY-SA)"
+        },
+        "x": "🦜 Periquitão (Psittacara leucophthalmus)\n\n💡 Parece todo verde, mas ao voar mostra embaixo das asas um contraste de penas amarelas e vermelhas.",
+        "threads": "🦜 Periquitão\n🔬 Psittacara leucophthalmus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 As coberteiras pequenas da parte de baixo da asa são vermelhas e as grandes são amarelas, o que chama muita atenção em voo. Há também algumas penas vermelhas espalhadas na cabeça e no pescoço.",
+        "mastodon": "🦜 Periquitão\n🔬 Psittacara leucophthalmus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 As coberteiras pequenas da parte de baixo da asa são vermelhas e as grandes são amarelas, o que chama muita atenção em voo. Há também algumas penas vermelhas espalhadas na cabeça e no pescoço.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🦜 Periquitão\n🔬 Psittacara leucophthalmus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 As coberteiras pequenas da parte de baixo da asa são vermelhas e as grandes são amarelas, o que chama muita atenção em voo. Há também algumas penas vermelhas espalhadas na cabeça e no pescoço.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/periquitao\n📷 Francisco V. Bezerra Neto (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "periquitao-06",
+      "categoria": "cultura",
+      "curto": "O nome científico quer dizer, em grego, algo como 'cabeça de papagaio de olho branco', por causa da pele nua em volta do olho.",
+      "longo": "Psittacara junta psittakë (papagaio) e kara (cabeça), e leucophthalmus quer dizer olho branco. O periquitão tem um anel de pele branca e sem penas em volta da íris, que é alaranjada.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/periquitao"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves, etimologia: do grego psittakë (papagaio), kara (cabeça) e leukophthalmos (olho branco); pele perioftálmica nua branca, íris laranja. | validador: conferido na fonte"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/159263389/large.jpeg",
+          "alt": "Um periquitão verde pousado no meio de um cacho de palmeira, entre ramos alaranjados cheios de frutinhos e flores. Ele segura algo no bico, e o anel claro em volta do olho se destaca.\n\nFoto: Rodrigo Paiva Lázaro (CC BY), via iNaturalist: https://www.inaturalist.org/observations/95902134"
+        },
+        "bluesky": {
+          "principal": "🦜 Periquitão\n🔬 Psittacara leucophthalmus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O nome científico quer dizer, em grego, algo como 'cabeça de papagaio de olho branco', por causa da pele nua em volta do olho.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/periquitao\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/367573\n📷 Rodrigo Paiva Lázaro (CC BY)"
+        },
+        "x": "🦜 Periquitão (Psittacara leucophthalmus)\n\n💡 O nome científico quer dizer, em grego, algo como 'cabeça de papagaio de olho branco', por causa da pele nua em volta do olho.",
+        "threads": "🦜 Periquitão\n🔬 Psittacara leucophthalmus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Psittacara junta psittakë (papagaio) e kara (cabeça), e leucophthalmus quer dizer olho branco. O periquitão tem um anel de pele branca e sem penas em volta da íris, que é alaranjada.",
+        "mastodon": "🦜 Periquitão\n🔬 Psittacara leucophthalmus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Psittacara junta psittakë (papagaio) e kara (cabeça), e leucophthalmus quer dizer olho branco. O periquitão tem um anel de pele branca e sem penas em volta da íris, que é alaranjada.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🦜 Periquitão\n🔬 Psittacara leucophthalmus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Psittacara junta psittakë (papagaio) e kara (cabeça), e leucophthalmus quer dizer olho branco. O periquitão tem um anel de pele branca e sem penas em volta da íris, que é alaranjada.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/periquitao\n📷 Rodrigo Paiva Lázaro (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "periquitao-07",
+      "categoria": "alimentacao",
+      "curto": "Em São Carlos (SP), periquitões foram vistos comendo 32 espécies de plantas, e o jerivá foi a preferida.",
+      "longo": "O estudo registrou 539 interações da espécie com plantas, a maior parte com o jerivá, seguido do salgueiro-chorão e da mangueira. Entre os quatro psitacídeos da cidade, foi o segundo mais importante na rede de alimentação.",
+      "fontes": [
+        {
+          "titulo": "Brazilian Journal of Biology (2023)",
+          "url": "https://www.scielo.br/j/bjb/a/YrGWyzzKy3vBDtrBpQdKfFt/?lang=en"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Leoni, Reis & Dias Filho 2023 (Braz. J. Biol. 83), rede alimentar de psitacídeos em São Carlos: P. leucophthalmus com 32 espécies vegetais e 539 interações; Syagrus romanzoffiana 137, Salix babylonica 79, Mangifera indica 42; 2º em relevância, depois de Brotogeris chiriri. | validador: conferido na fonte"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/371656842/large.jpg",
+          "alt": "Retrato de perfil de um periquitão com o bico claro e curvo aberto, contra um fundo escuro. As penas são de um verde vivo, com algumas manchas vermelhas no pescoço e na asa, e o olho escuro é cercado por um anel de pele clara sem penas.\n\nFoto: Davidson Moreira (CC BY), via iNaturalist: https://www.inaturalist.org/observations/210086162"
+        },
+        "bluesky": {
+          "principal": "🦜 Periquitão\n🔬 Psittacara leucophthalmus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Em São Carlos (SP), periquitões foram vistos comendo 32 espécies de plantas, e o jerivá foi a preferida.",
+          "resposta": "📚 Fonte: Brazilian Journal of Biology (2023)\nhttps://www.scielo.br/j/bjb/a/YrGWyzzKy3vBDtrBpQdKfFt/?lang=en\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/367573\n📷 Davidson Moreira (CC BY)"
+        },
+        "x": "🦜 Periquitão (Psittacara leucophthalmus)\n\n💡 Em São Carlos (SP), periquitões foram vistos comendo 32 espécies de plantas, e o jerivá foi a preferida.",
+        "threads": "🦜 Periquitão\n🔬 Psittacara leucophthalmus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O estudo registrou 539 interações da espécie com plantas, a maior parte com o jerivá, seguido do salgueiro-chorão e da mangueira. Entre os quatro psitacídeos da cidade, foi o segundo mais importante na rede de alimentação.",
+        "mastodon": "🦜 Periquitão\n🔬 Psittacara leucophthalmus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O estudo registrou 539 interações da espécie com plantas, a maior parte com o jerivá, seguido do salgueiro-chorão e da mangueira. Entre os quatro psitacídeos da cidade, foi o segundo mais importante na rede de alimentação.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🦜 Periquitão\n🔬 Psittacara leucophthalmus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O estudo registrou 539 interações da espécie com plantas, a maior parte com o jerivá, seguido do salgueiro-chorão e da mangueira. Entre os quatro psitacídeos da cidade, foi o segundo mais importante na rede de alimentação.\n\n📚 Fontes:\nBrazilian Journal of Biology (2023): https://www.scielo.br/j/bjb/a/YrGWyzzKy3vBDtrBpQdKfFt/?lang=en\n📷 Davidson Moreira (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "periquitao-08",
+      "categoria": "reproducao",
+      "curto": "Não leva gravetos nem folhas para o ninho: põe os ovos direto no fundo do oco que escolheu.",
+      "longo": "Como a maioria dos papagaios e periquitos, o periquitão não coleta material para forrar o ninho. O casal nidifica isolado, em cavidades de árvores, em palmeiras ou em vãos de construções.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/periquitao"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves: como a maioria dos psitacídeos, não coleta material para o ninho e põe e choca os ovos no chão da cavidade; casais nidificam isolados. Birds of the World: ninho em cavidade de árvore ou no topo de palmeira. | validador: conferido na fonte"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/587072844/large.jpg",
+          "alt": "Quatro periquitões voam juntos num céu azul-claro, com as caudas longas e pontudas esticadas. Em dois deles, a parte de baixo da asa aberta mostra penas amarelas com uma mancha vermelha.\n\nFoto: Francisco V. Bezerra Neto (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/324367035"
+        },
+        "bluesky": {
+          "principal": "🦜 Periquitão\n🔬 Psittacara leucophthalmus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Não leva gravetos nem folhas para o ninho: põe os ovos direto no fundo do oco que escolheu.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/periquitao\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/367573\n📷 Francisco V. Bezerra Neto (CC BY-SA)"
+        },
+        "x": "🦜 Periquitão (Psittacara leucophthalmus)\n\n💡 Não leva gravetos nem folhas para o ninho: põe os ovos direto no fundo do oco que escolheu.",
+        "threads": "🦜 Periquitão\n🔬 Psittacara leucophthalmus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Como a maioria dos papagaios e periquitos, o periquitão não coleta material para forrar o ninho. O casal nidifica isolado, em cavidades de árvores, em palmeiras ou em vãos de construções.",
+        "mastodon": "🦜 Periquitão\n🔬 Psittacara leucophthalmus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Como a maioria dos papagaios e periquitos, o periquitão não coleta material para forrar o ninho. O casal nidifica isolado, em cavidades de árvores, em palmeiras ou em vãos de construções.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🦜 Periquitão\n🔬 Psittacara leucophthalmus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Como a maioria dos papagaios e periquitos, o periquitão não coleta material para forrar o ninho. O casal nidifica isolado, em cavidades de árvores, em palmeiras ou em vãos de construções.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/periquitao\n📷 Francisco V. Bezerra Neto (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "periquitao-09",
+      "categoria": "comportamento",
+      "curto": "Vive em bandos de 5 a 40 aves e dorme em dormitórios coletivos; no Rio, grandes bandos cruzam o céu fora da época de reprodução.",
+      "longo": "Em bando, o periquitão vocaliza de um jeito característico, fácil de reconhecer. Em alguns lugares é considerado sinantrópico, ou seja, adaptado a ambientes modificados por pessoas.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/periquitao"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves: bandos de 5 a 40 indivíduos, dormitórios coletivos em locais variados; muito comum em áreas urbanas como o Rio de Janeiro, onde grandes bandos sobrevoam fora da época reprodutiva; vocaliza de forma característica em bando; sinantrópico em alguns locais. | validador: conferido na fonte"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/159263389/large.jpeg",
+          "alt": "Um periquitão verde pousado no meio de um cacho de palmeira, entre ramos alaranjados cheios de frutinhos e flores. Ele segura algo no bico, e o anel claro em volta do olho se destaca.\n\nFoto: Rodrigo Paiva Lázaro (CC BY), via iNaturalist: https://www.inaturalist.org/observations/95902134"
+        },
+        "bluesky": {
+          "principal": "🦜 Periquitão\n🔬 Psittacara leucophthalmus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Vive em bandos de 5 a 40 aves e dorme em dormitórios coletivos; no Rio, grandes bandos cruzam o céu fora da época de reprodução.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/periquitao\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/367573\n📷 Rodrigo Paiva Lázaro (CC BY)"
+        },
+        "x": "🦜 Periquitão (Psittacara leucophthalmus)\n\n💡 Vive em bandos de 5 a 40 aves e dorme em dormitórios coletivos; no Rio, grandes bandos cruzam o céu fora da época de reprodução.",
+        "threads": "🦜 Periquitão\n🔬 Psittacara leucophthalmus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Em bando, o periquitão vocaliza de um jeito característico, fácil de reconhecer. Em alguns lugares é considerado sinantrópico, ou seja, adaptado a ambientes modificados por pessoas.",
+        "mastodon": "🦜 Periquitão\n🔬 Psittacara leucophthalmus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Em bando, o periquitão vocaliza de um jeito característico, fácil de reconhecer. Em alguns lugares é considerado sinantrópico, ou seja, adaptado a ambientes modificados por pessoas.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🦜 Periquitão\n🔬 Psittacara leucophthalmus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Em bando, o periquitão vocaliza de um jeito característico, fácil de reconhecer. Em alguns lugares é considerado sinantrópico, ou seja, adaptado a ambientes modificados por pessoas.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/periquitao\n📷 Rodrigo Paiva Lázaro (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "periquitao-10",
+      "categoria": "curiosidade",
+      "curto": "Já foram registrados periquitões lutinos, amarelados, e cianísticos, azulados, por falhas nos pigmentos das penas.",
+      "longo": "No lutino falta a melanina, então sobram os tons amarelos e vermelhos. No cianístico falta o pigmento amarelo e vermelho, e o verde vira azul, porque a cor azul vem da estrutura da pena com a melanina.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/periquitao"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves: registro de indivíduo lutino (sem melanina, pigmentos amarelos/vermelhos presentes) e de indivíduo cianístico (sem pigmentos amarelos/vermelhos, com azul estrutural da melanina). | validador: conferido na fonte"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/371656842/large.jpg",
+          "alt": "Retrato de perfil de um periquitão com o bico claro e curvo aberto, contra um fundo escuro. As penas são de um verde vivo, com algumas manchas vermelhas no pescoço e na asa, e o olho escuro é cercado por um anel de pele clara sem penas.\n\nFoto: Davidson Moreira (CC BY), via iNaturalist: https://www.inaturalist.org/observations/210086162"
+        },
+        "bluesky": {
+          "principal": "🦜 Periquitão\n🔬 Psittacara leucophthalmus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Já foram registrados periquitões lutinos, amarelados, e cianísticos, azulados, por falhas nos pigmentos das penas.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/periquitao\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/367573\n📷 Davidson Moreira (CC BY)"
+        },
+        "x": "🦜 Periquitão (Psittacara leucophthalmus)\n\n💡 Já foram registrados periquitões lutinos, amarelados, e cianísticos, azulados, por falhas nos pigmentos das penas.",
+        "threads": "🦜 Periquitão\n🔬 Psittacara leucophthalmus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 No lutino falta a melanina, então sobram os tons amarelos e vermelhos. No cianístico falta o pigmento amarelo e vermelho, e o verde vira azul, porque a cor azul vem da estrutura da pena com a melanina.",
+        "mastodon": "🦜 Periquitão\n🔬 Psittacara leucophthalmus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 No lutino falta a melanina, então sobram os tons amarelos e vermelhos. No cianístico falta o pigmento amarelo e vermelho, e o verde vira azul, porque a cor azul vem da estrutura da pena com a melanina.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🦜 Periquitão\n🔬 Psittacara leucophthalmus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 No lutino falta a melanina, então sobram os tons amarelos e vermelhos. No cianístico falta o pigmento amarelo e vermelho, e o verde vira azul, porque a cor azul vem da estrutura da pena com a melanina.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/periquitao\n📷 Davidson Moreira (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "periquitao-11",
+      "categoria": "habitat",
+      "curto": "Vai da mata úmida ao buritizal e ao manguezal, e sobe até cerca de 2.500 m de altitude.",
+      "longo": "Ocupa florestas úmidas e semiúmidas, matas de galeria, brejos, veredas de buriti, cerrados e mangues, além de cidades. Prefere as terras baixas e costuma evitar áreas de rios de água preta.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/periquitao"
+        },
+        {
+          "titulo": "Birds of the World",
+          "url": "https://birdsoftheworld.org/bow/species/whepar2/cur/introduction"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves: florestas úmidas e semiúmidas, brejos, matas de galeria e buritizais até 2.500 m; geralmente em baixadas, evita áreas de rios de água preta. Birds of the World: floresta, savana, matagal, brejos de Mauritia e manguezais."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/587072844/large.jpg",
+          "alt": "Quatro periquitões voam juntos num céu azul-claro, com as caudas longas e pontudas esticadas. Em dois deles, a parte de baixo da asa aberta mostra penas amarelas com uma mancha vermelha.\n\nFoto: Francisco V. Bezerra Neto (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/324367035"
+        },
+        "bluesky": {
+          "principal": "🦜 Periquitão\n🔬 Psittacara leucophthalmus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Vai da mata úmida ao buritizal e ao manguezal, e sobe até cerca de 2.500 m de altitude.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/periquitao\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/367573\n📷 Francisco V. Bezerra Neto (CC BY-SA)"
+        },
+        "x": "🦜 Periquitão (Psittacara leucophthalmus)\n\n💡 Vai da mata úmida ao buritizal e ao manguezal, e sobe até cerca de 2.500 m de altitude.",
+        "threads": "🦜 Periquitão\n🔬 Psittacara leucophthalmus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Ocupa florestas úmidas e semiúmidas, matas de galeria, brejos, veredas de buriti, cerrados e mangues, além de cidades. Prefere as terras baixas e costuma evitar áreas de rios de água preta.",
+        "mastodon": "🦜 Periquitão\n🔬 Psittacara leucophthalmus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Ocupa florestas úmidas e semiúmidas, matas de galeria, brejos, veredas de buriti, cerrados e mangues, além de cidades. Prefere as terras baixas e costuma evitar áreas de rios de água preta.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🦜 Periquitão\n🔬 Psittacara leucophthalmus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Ocupa florestas úmidas e semiúmidas, matas de galeria, brejos, veredas de buriti, cerrados e mangues, além de cidades. Prefere as terras baixas e costuma evitar áreas de rios de água preta.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/periquitao\nBirds of the World: https://birdsoftheworld.org/bow/species/whepar2/cur/introduction\n📷 Francisco V. Bezerra Neto (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "periquitao-12",
+      "categoria": "aparencia",
+      "curto": "Os filhotes ainda não têm o vermelho da cabeça nem o de baixo das asas: as cores aparecem com a idade.",
+      "longo": "O adulto tem 30 a 32 cm de comprimento e pesa de 140 a 171 gramas. O bico é cor de chifre claro e os pés são acinzentados.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/periquitao"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves: jovens sem as penas vermelhas da cabeça e da parte inferior das asas; 30-32 cm; 140-171 g; bico córneo claro, pés acinzentados. | validador: conferido na fonte"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/159263389/large.jpeg",
+          "alt": "Um periquitão verde pousado no meio de um cacho de palmeira, entre ramos alaranjados cheios de frutinhos e flores. Ele segura algo no bico, e o anel claro em volta do olho se destaca.\n\nFoto: Rodrigo Paiva Lázaro (CC BY), via iNaturalist: https://www.inaturalist.org/observations/95902134"
+        },
+        "bluesky": {
+          "principal": "🦜 Periquitão\n🔬 Psittacara leucophthalmus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Os filhotes ainda não têm o vermelho da cabeça nem o de baixo das asas: as cores aparecem com a idade.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/periquitao\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/367573\n📷 Rodrigo Paiva Lázaro (CC BY)"
+        },
+        "x": "🦜 Periquitão (Psittacara leucophthalmus)\n\n💡 Os filhotes ainda não têm o vermelho da cabeça nem o de baixo das asas: as cores aparecem com a idade.",
+        "threads": "🦜 Periquitão\n🔬 Psittacara leucophthalmus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O adulto tem 30 a 32 cm de comprimento e pesa de 140 a 171 gramas. O bico é cor de chifre claro e os pés são acinzentados.",
+        "mastodon": "🦜 Periquitão\n🔬 Psittacara leucophthalmus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O adulto tem 30 a 32 cm de comprimento e pesa de 140 a 171 gramas. O bico é cor de chifre claro e os pés são acinzentados.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🦜 Periquitão\n🔬 Psittacara leucophthalmus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O adulto tem 30 a 32 cm de comprimento e pesa de 140 a 171 gramas. O bico é cor de chifre claro e os pés são acinzentados.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/periquitao\n📷 Rodrigo Paiva Lázaro (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "periquitao-13",
+      "categoria": "ciencia",
+      "curto": "Das três subespécies conhecidas, uma é conhecida por um único exemplar, coletado na Colômbia.",
+      "longo": "A subespécie nicefori, descrita em 1946, é conhecida somente pelo exemplar-tipo, de Guaicaramo, no centro da Colômbia. No Brasil vivem as outras duas, a leucophthalmus e a callogenys, esta no norte da Amazônia.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/periquitao"
+        },
+        {
+          "titulo": "Birds of the World",
+          "url": "https://birdsoftheworld.org/bow/species/whepar2/cur/introduction"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves e Birds of the World: P. l. nicefori (Meyer de Schauensee, 1946) conhecida só pelo espécime-tipo de Guaicaramo (Cundinamarca/Meta, Colômbia); leucophthalmus no Brasil; callogenys na Amazônia brasileira (WikiAves: extremo norte do Brasil ao sul do rio Amazonas; BOW: 'Amazonian Brazil'). | validador: conferido na fonte"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/371656842/large.jpg",
+          "alt": "Retrato de perfil de um periquitão com o bico claro e curvo aberto, contra um fundo escuro. As penas são de um verde vivo, com algumas manchas vermelhas no pescoço e na asa, e o olho escuro é cercado por um anel de pele clara sem penas.\n\nFoto: Davidson Moreira (CC BY), via iNaturalist: https://www.inaturalist.org/observations/210086162"
+        },
+        "bluesky": {
+          "principal": "🦜 Periquitão\n🔬 Psittacara leucophthalmus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Das três subespécies conhecidas, uma é conhecida por um único exemplar, coletado na Colômbia.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/periquitao\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/367573\n📷 Davidson Moreira (CC BY)"
+        },
+        "x": "🦜 Periquitão (Psittacara leucophthalmus)\n\n💡 Das três subespécies conhecidas, uma é conhecida por um único exemplar, coletado na Colômbia.",
+        "threads": "🦜 Periquitão\n🔬 Psittacara leucophthalmus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A subespécie nicefori, descrita em 1946, é conhecida somente pelo exemplar-tipo, de Guaicaramo, no centro da Colômbia. No Brasil vivem as outras duas, a leucophthalmus e a callogenys, esta no norte da Amazônia.",
+        "mastodon": "🦜 Periquitão\n🔬 Psittacara leucophthalmus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A subespécie nicefori, descrita em 1946, é conhecida somente pelo exemplar-tipo, de Guaicaramo, no centro da Colômbia. No Brasil vivem as outras duas, a leucophthalmus e a callogenys, esta no norte da Amazônia.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🦜 Periquitão\n🔬 Psittacara leucophthalmus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A subespécie nicefori, descrita em 1946, é conhecida somente pelo exemplar-tipo, de Guaicaramo, no centro da Colômbia. No Brasil vivem as outras duas, a leucophthalmus e a callogenys, esta no norte da Amazônia.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/periquitao\nBirds of the World: https://birdsoftheworld.org/bow/species/whepar2/cur/introduction\n📷 Davidson Moreira (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "periquitao-14",
+      "categoria": "conservacao",
+      "curto": "Não está ameaçado no país, mas o tráfico de animais silvestres afeta suas populações.",
+      "longo": "A avaliação nacional do ICMBio o classifica como Pouco Preocupante, e a IUCN também. Mesmo assim, o WikiAves alerta que o tráfico de animais está afetando as populações da espécie.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/periquitao"
+        },
+        {
+          "titulo": "ICMBio – Livro Vermelho (via SiBBr)",
+          "url": "https://specieslist.sibbr.gov.br/speciesListItem/list/drt1572557301581"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves: IUCN Pouco Preocupante, mas o tráfico está afetando as populações; Livro Vermelho/ICMBio via SiBBr (cache local): LC 2014. | validador: conferido na fonte"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/587072844/large.jpg",
+          "alt": "Quatro periquitões voam juntos num céu azul-claro, com as caudas longas e pontudas esticadas. Em dois deles, a parte de baixo da asa aberta mostra penas amarelas com uma mancha vermelha.\n\nFoto: Francisco V. Bezerra Neto (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/324367035"
+        },
+        "bluesky": {
+          "principal": "🦜 Periquitão\n🔬 Psittacara leucophthalmus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Não está ameaçado no país, mas o tráfico de animais silvestres afeta suas populações.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/periquitao\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/367573\n📷 Francisco V. Bezerra Neto (CC BY-SA)"
+        },
+        "x": "🦜 Periquitão (Psittacara leucophthalmus)\n\n💡 Não está ameaçado no país, mas o tráfico de animais silvestres afeta suas populações.",
+        "threads": "🦜 Periquitão\n🔬 Psittacara leucophthalmus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A avaliação nacional do ICMBio o classifica como Pouco Preocupante, e a IUCN também. Mesmo assim, o WikiAves alerta que o tráfico de animais está afetando as populações da espécie.",
+        "mastodon": "🦜 Periquitão\n🔬 Psittacara leucophthalmus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A avaliação nacional do ICMBio o classifica como Pouco Preocupante, e a IUCN também. Mesmo assim, o WikiAves alerta que o tráfico de animais está afetando as populações da espécie.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🦜 Periquitão\n🔬 Psittacara leucophthalmus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A avaliação nacional do ICMBio o classifica como Pouco Preocupante, e a IUCN também. Mesmo assim, o WikiAves alerta que o tráfico de animais está afetando as populações da espécie.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/periquitao\nICMBio – Livro Vermelho (via SiBBr): https://specieslist.sibbr.gov.br/speciesListItem/list/drt1572557301581\n📷 Francisco V. Bezerra Neto (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "periquitao-15",
+      "categoria": "como-ajudar",
+      "curto": "Quer periquitões por perto? Não compre ave silvestre, porque o tráfico afeta a espécie, e plante jerivá, uma das preferidas dele.",
+      "longo": "Comprar ave sem origem legal alimenta o tráfico, que afeta as populações do periquitão. Na cidade, árvores como o jerivá estão entre as plantas de que ele mais se alimenta.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/periquitao"
+        },
+        {
+          "titulo": "Brazilian Journal of Biology (2023)",
+          "url": "https://www.scielo.br/j/bjb/a/YrGWyzzKy3vBDtrBpQdKfFt/?lang=en"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves: tráfico afeta as populações; Leoni et al. 2023: jerivá foi a planta com mais interações do periquitão em São Carlos. Jerivá é palmeira nativa (ver jeriva.json). A recomendação de plantar é ação sugerida pela marca, não pela fonte."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/159263389/large.jpeg",
+          "alt": "Um periquitão verde pousado no meio de um cacho de palmeira, entre ramos alaranjados cheios de frutinhos e flores. Ele segura algo no bico, e o anel claro em volta do olho se destaca.\n\nFoto: Rodrigo Paiva Lázaro (CC BY), via iNaturalist: https://www.inaturalist.org/observations/95902134"
+        },
+        "bluesky": {
+          "principal": "🦜 Periquitão\n🔬 Psittacara leucophthalmus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Quer periquitões por perto? Não compre ave silvestre, porque o tráfico afeta a espécie, e plante jerivá, uma das preferidas dele.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/periquitao\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/367573\n📷 Rodrigo Paiva Lázaro (CC BY)"
+        },
+        "x": "🦜 Periquitão (Psittacara leucophthalmus)\n\n💡 Quer periquitões por perto? Não compre ave silvestre, porque o tráfico afeta a espécie, e plante jerivá, uma das preferidas dele.",
+        "threads": "🦜 Periquitão\n🔬 Psittacara leucophthalmus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Comprar ave sem origem legal alimenta o tráfico, que afeta as populações do periquitão. Na cidade, árvores como o jerivá estão entre as plantas de que ele mais se alimenta.",
+        "mastodon": "🦜 Periquitão\n🔬 Psittacara leucophthalmus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Comprar ave sem origem legal alimenta o tráfico, que afeta as populações do periquitão. Na cidade, árvores como o jerivá estão entre as plantas de que ele mais se alimenta.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🦜 Periquitão\n🔬 Psittacara leucophthalmus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Comprar ave sem origem legal alimenta o tráfico, que afeta as populações do periquitão. Na cidade, árvores como o jerivá estão entre as plantas de que ele mais se alimenta.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/periquitao\nBrazilian Journal of Biology (2023): https://www.scielo.br/j/bjb/a/YrGWyzzKy3vBDtrBpQdKfFt/?lang=en\n📷 Rodrigo Paiva Lázaro (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "periquitao-16",
+      "categoria": "cultura",
+      "curto": "Tem muitos nomes: periquitão-maracanã, aratinga-de-bando, araguari e, em Minas, maricatã.",
+      "longo": "O nome maritaca também é usado no dia a dia, mas ornitólogos o evitam porque serve para vários outros psitacídeos. A base Birds of the World lista 38 nomes comuns para a espécie em várias línguas.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/periquitao"
+        },
+        {
+          "titulo": "Birds of the World",
+          "url": "https://birdsoftheworld.org/bow/species/whepar2/cur/introduction"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves: periquitão-maracanã, aratinga-de-bando, araguaí, araguari, aratinga, cravo, maracanã, maricatã (MG); maritaca evitado por ornitólogos por ambiguidade. Birds of the World: 38 nomes comuns listados. | validador: conferido na fonte"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/371656842/large.jpg",
+          "alt": "Retrato de perfil de um periquitão com o bico claro e curvo aberto, contra um fundo escuro. As penas são de um verde vivo, com algumas manchas vermelhas no pescoço e na asa, e o olho escuro é cercado por um anel de pele clara sem penas.\n\nFoto: Davidson Moreira (CC BY), via iNaturalist: https://www.inaturalist.org/observations/210086162"
+        },
+        "bluesky": {
+          "principal": "🦜 Periquitão\n🔬 Psittacara leucophthalmus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Tem muitos nomes: periquitão-maracanã, aratinga-de-bando, araguari e, em Minas, maricatã.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/periquitao\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/367573\n📷 Davidson Moreira (CC BY)"
+        },
+        "x": "🦜 Periquitão (Psittacara leucophthalmus)\n\n💡 Tem muitos nomes: periquitão-maracanã, aratinga-de-bando, araguari e, em Minas, maricatã.",
+        "threads": "🦜 Periquitão\n🔬 Psittacara leucophthalmus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O nome maritaca também é usado no dia a dia, mas ornitólogos o evitam porque serve para vários outros psitacídeos. A base Birds of the World lista 38 nomes comuns para a espécie em várias línguas.",
+        "mastodon": "🦜 Periquitão\n🔬 Psittacara leucophthalmus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O nome maritaca também é usado no dia a dia, mas ornitólogos o evitam porque serve para vários outros psitacídeos. A base Birds of the World lista 38 nomes comuns para a espécie em várias línguas.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🦜 Periquitão\n🔬 Psittacara leucophthalmus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O nome maritaca também é usado no dia a dia, mas ornitólogos o evitam porque serve para vários outros psitacídeos. A base Birds of the World lista 38 nomes comuns para a espécie em várias línguas.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/periquitao\nBirds of the World: https://birdsoftheworld.org/bow/species/whepar2/cur/introduction\n📷 Davidson Moreira (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "periquitao-17",
+      "categoria": "habitat",
+      "curto": "Vive a leste dos Andes, da Venezuela e das Guianas ao norte da Argentina e ao Uruguai, e ocorre em quase todo o Brasil.",
+      "longo": "É uma ave das terras baixas do norte e do centro da América do Sul. No Brasil, aparece de florestas a cidades, incluindo parte da Amazônia.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/periquitao"
+        },
+        {
+          "titulo": "Birds of the World",
+          "url": "https://birdsoftheworld.org/bow/species/whepar2/cur/introduction"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves: leste dos Andes até o litoral, da Colômbia e Venezuela ao norte da Argentina e Uruguai, inclusive parte da Amazônia; quase todo o Brasil, das florestas às cidades. Birds of the World: 'widespread in the lowlands of northern and central South America'. | validador: conferido na fonte"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/587072844/large.jpg",
+          "alt": "Quatro periquitões voam juntos num céu azul-claro, com as caudas longas e pontudas esticadas. Em dois deles, a parte de baixo da asa aberta mostra penas amarelas com uma mancha vermelha.\n\nFoto: Francisco V. Bezerra Neto (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/324367035"
+        },
+        "bluesky": {
+          "principal": "🦜 Periquitão\n🔬 Psittacara leucophthalmus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Vive a leste dos Andes, da Venezuela e das Guianas ao norte da Argentina e ao Uruguai, e ocorre em quase todo o Brasil.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/periquitao\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/367573\n📷 Francisco V. Bezerra Neto (CC BY-SA)"
+        },
+        "x": "🦜 Periquitão (Psittacara leucophthalmus)\n\n💡 Vive a leste dos Andes, da Venezuela e das Guianas ao norte da Argentina e ao Uruguai, e ocorre em quase todo o Brasil.",
+        "threads": "🦜 Periquitão\n🔬 Psittacara leucophthalmus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 É uma ave das terras baixas do norte e do centro da América do Sul. No Brasil, aparece de florestas a cidades, incluindo parte da Amazônia.",
+        "mastodon": "🦜 Periquitão\n🔬 Psittacara leucophthalmus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 É uma ave das terras baixas do norte e do centro da América do Sul. No Brasil, aparece de florestas a cidades, incluindo parte da Amazônia.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🦜 Periquitão\n🔬 Psittacara leucophthalmus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 É uma ave das terras baixas do norte e do centro da América do Sul. No Brasil, aparece de florestas a cidades, incluindo parte da Amazônia.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/periquitao\nBirds of the World: https://birdsoftheworld.org/bow/species/whepar2/cur/introduction\n📷 Francisco V. Bezerra Neto (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    }
+  ],
+  "atualizado_em": "2026-12-10",
+  "inaturalist_taxon_id": 367573,
+  "ids": {
+    "jbrj": "230080",
+    "inaturalist": 367573,
+    "wikidata": "Q27075005"
+  },
+  "ficha": {
+    "medidas": [
+      {
+        "atributo": "peso",
+        "valor": 158,
+        "unidade": "g",
+        "nota": "casado pelo cientifico (BirdLife v5 2020) (nome na fonte: Psittacara leucophthalmus)",
+        "fontes": [
+          {
+            "titulo": "AVONET",
+            "url": "https://doi.org/10.6084/m9.figshare.16586228.v7",
+            "licenca": "CC BY 4.0 (declarada pelos autores; o registro do figshare não preenche o campo de licença)",
+            "versao": "figshare v7 (05/12/2022)"
+          }
+        ],
+        "origem": "base"
+      }
+    ],
+    "dieta": {
+      "valor": "onívoro",
+      "fontes": [
+        {
+          "titulo": "AVONET",
+          "url": "https://doi.org/10.6084/m9.figshare.16586228.v7",
+          "licenca": "CC BY 4.0 (declarada pelos autores; o registro do figshare não preenche o campo de licença)",
+          "versao": "figshare v7 (05/12/2022)"
+        }
+      ],
+      "nota": "casado pelo cientifico (BirdLife v5 2020) (nome na fonte: Psittacara leucophthalmus)",
+      "origem": "base"
+    },
+    "habitat": {
+      "valor": "floresta",
+      "fontes": [
+        {
+          "titulo": "AVONET",
+          "url": "https://doi.org/10.6084/m9.figshare.16586228.v7",
+          "licenca": "CC BY 4.0 (declarada pelos autores; o registro do figshare não preenche o campo de licença)",
+          "versao": "figshare v7 (05/12/2022)"
+        }
+      ],
+      "nota": "casado pelo cientifico (BirdLife v5 2020) (nome na fonte: Psittacara leucophthalmus)",
+      "origem": "base"
+    },
+    "verificacao": {
+      "status": "pendente",
+      "nota": "Preenchida por script (lotes/enriquecer.mjs) a partir de fontes/base/atributos.jsonl; valores das bases citadas, ainda não conferidos.",
+      "origem": "base"
+    }
+  }
+}

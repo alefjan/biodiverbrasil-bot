@@ -1,0 +1,603 @@
+{
+  "id": "catleia-tigrina",
+  "nome": "catleia-tigrina",
+  "artigo": "a",
+  "cientifico": "Cattleya tigrina",
+  "grupo": "planta",
+  "emoji": "🌸",
+  "tipo": "surpresa",
+  "outros_nomes": [
+    "orquídea",
+    "parasita",
+    "Cattleya leopoldii (nome antigo, ainda usado por orquidófilos)"
+  ],
+  "biomas": [
+    "Mata Atlântica"
+  ],
+  "endemica_brasil": true,
+  "status_brasil": {
+    "sigla": "VU",
+    "fonte": {
+      "titulo": "Portaria GM/MMA 1.783/2026",
+      "url": "https://dados.mma.gov.br/dataset/41a79b71-445f-4a6a-8c70-d46af991292a/resource/c724ad59-cf6d-4cf8-a513-997e927260e2/download/portaria_gm_mma_1783_2026_dou.pdf"
+    },
+    "nota": "Vulnerável (VU) no anexo da Portaria GM/MMA 1.783/2026 (lista nacional da flora ameaçada vigente, de 26/10/2026, que revogou a 148/2022), item 2781 ('Orchidaceae Cattleya tigrina VU'), conferido no texto extraído do PDF oficial (cópia de outro agente em lotes/fotos-tmp/_scripts_agente_onda01_c/p1783.txt) e na lista do SiBBr drt1793739037521 (cache local). Na avaliação do CNCFlora de 2014 também era VU, critério A3cd (cache SiBBr drt1565629935045). Nome aceito na Flora e Funga do Brasil (API do JBRJ, FB11345): nativa e endêmica do Brasil, epífita e rupícola, só Mata Atlântica, em BA, PE, SE, SP, SC e RS. Nas listas estaduais (cache SiBBr): EW em São Paulo (Res. SMA 57/2016) e EN no Rio Grande do Sul (Decreto 51.797/2014). Nome popular: não achei nome popular próprio com fonte; 'catleia-tigrina' segue o padrão de 'catleia-labiata' (catleia = nome popular do gênero, ver Buzatto et al. 2010)."
+  },
+  "fotos": [
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/28934025/large.jpeg",
+      "autor": "Kahio Tiberio Mazon",
+      "licenca": "cc0",
+      "link": "https://www.inaturalist.org/observations/18882117",
+      "largura": 2048,
+      "altura": 1536,
+      "descricao": "Flores de pétalas cor de vinho com pintinhas escuras e labelo rosa-choque aparecem entre galhos finos e acinzentados. Atrás, folhas largas e verdes da própria orquídea e o mato desfocado."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/379395853/large.jpeg",
+      "autor": "Fabrício Mil Homens Riella",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/214635728",
+      "largura": 551,
+      "altura": 552,
+      "descricao": "Um cacho de flores presas a um tronco grosso de árvore. As pétalas são marrom-claras salpicadas de pintas escuras, e o labelo de cada flor é roxo-vivo com a base mais clara."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/458477958/large.jpg",
+      "autor": "Giovanni Ribeiro Salvatori",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/255792040",
+      "largura": 2048,
+      "altura": 2048,
+      "descricao": "Close de um cacho cheio de flores de pétalas grossas, avermelhadas e pintadas de marrom-escuro, com labelos magenta. Embaixo, à direita, aparecem as folhas largas e verde-claras da planta, num ambiente de mata."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/108385458/large.jpeg",
+      "autor": "Lucas Kaminski",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/67131408",
+      "largura": 1536,
+      "altura": 2048,
+      "descricao": "Um buquê denso de flores vermelho-alaranjadas com pintas escuras e labelos lilás, iluminado pelo sol. Em primeiro plano há uma samambaia verde, e ao fundo, folhas e galhos da mata."
+    }
+  ],
+  "fatos": [
+    {
+      "id": "catleia-tigrina-01",
+      "categoria": "conservacao",
+      "curto": "No estado de São Paulo, a lista oficial de 2016 considera esta orquídea extinta na natureza.",
+      "longo": "Em 2004, a lista paulista ainda a tratava como Vulnerável. Na revisão de 2016, passou a 'extinta na natureza' no estado, ou seja, sem populações selvagens conhecidas ali. No Rio Grande do Sul, a lista estadual de 2014 a classifica como Em Perigo.",
+      "fontes": [
+        {
+          "titulo": "SiBBr – lista da flora ameaçada de SP (2016)",
+          "url": "https://specieslist.sibbr.gov.br/speciesListItem/list/drt1781797883240"
+        },
+        {
+          "titulo": "SiBBr – lista da flora ameaçada do RS (2014)",
+          "url": "https://specieslist.sibbr.gov.br/speciesListItem/list/drt1779112907987"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Cópia local do SiBBr (o site dá 403): drt1781797883240 (Res. SMA 57/2016, SP) Cattleya tigrina status EW; drt1781797285133 (Res. SMA 48/2004) VU; drt1779112907987 (Decreto RS 51.797/2014) EN, critério A3cd; B1ab(i,ii,iii). Não abri o PDF da resolução paulista (CETESB deu 403, SEMIL deu 404): conferir. | validador: conferido só na cópia local do SiBBr (site dá 403)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/28934025/large.jpeg",
+          "alt": "Flores de pétalas cor de vinho com pintinhas escuras e labelo rosa-choque aparecem entre galhos finos e acinzentados. Atrás, folhas largas e verdes da própria orquídea e o mato desfocado.\n\nFoto: Kahio Tiberio Mazon (CC0), via iNaturalist: https://www.inaturalist.org/observations/18882117"
+        },
+        "bluesky": {
+          "principal": "🌸 Catleia-tigrina\n🔬 Cattleya tigrina\n🌳 Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 No estado de São Paulo, a lista oficial de 2016 considera esta orquídea extinta na natureza.",
+          "resposta": "📚 Fonte: SiBBr – lista da flora ameaçada de SP (2016)\nhttps://specieslist.sibbr.gov.br/speciesListItem/list/drt1781797883240\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/861250\n📷 Kahio Tiberio Mazon (CC0)"
+        },
+        "x": "🌸 Catleia-tigrina (Cattleya tigrina)\n\n💡 No estado de São Paulo, a lista oficial de 2016 considera esta orquídea extinta na natureza.",
+        "threads": "🌸 Catleia-tigrina\n🔬 Cattleya tigrina\n🌳 Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 Em 2004, a lista paulista ainda a tratava como Vulnerável. Na revisão de 2016, passou a 'extinta na natureza' no estado, ou seja, sem populações selvagens conhecidas ali. No Rio Grande do Sul, a lista estadual de 2014 a classifica como Em Perigo.",
+        "mastodon": "🌸 Catleia-tigrina\n🔬 Cattleya tigrina\n🌳 Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 Em 2004, a lista paulista ainda a tratava como Vulnerável. Na revisão de 2016, passou a 'extinta na natureza' no estado, ou seja, sem populações selvagens conhecidas ali. No Rio Grande do Sul, a lista estadual de 2014 a classifica como Em Perigo.\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica",
+        "instagram": "🌸 Catleia-tigrina\n🔬 Cattleya tigrina\n🌳 Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 Em 2004, a lista paulista ainda a tratava como Vulnerável. Na revisão de 2016, passou a 'extinta na natureza' no estado, ou seja, sem populações selvagens conhecidas ali. No Rio Grande do Sul, a lista estadual de 2014 a classifica como Em Perigo.\n\n📚 Fontes:\nSiBBr – lista da flora ameaçada de SP (2016): https://specieslist.sibbr.gov.br/speciesListItem/list/drt1781797883240\nSiBBr – lista da flora ameaçada do RS (2014): https://specieslist.sibbr.gov.br/speciesListItem/list/drt1779112907987\n📷 Kahio Tiberio Mazon (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica"
+      }
+    },
+    {
+      "id": "catleia-tigrina-02",
+      "categoria": "cultura",
+      "curto": "Por muito tempo foi chamada de Cattleya leopoldii, em homenagem ao rei Leopoldo I da Bélgica.",
+      "longo": "Em 1850, o horticultor Verschaffelt coletou a planta em Santa Catarina e lhe deu o nome do rei belga. Mais tarde prevaleceu o nome Cattleya tigrina, publicado por Achille Richard em 1848, que é o aceito hoje.",
+      "fontes": [
+        {
+          "titulo": "American Orchid Society",
+          "url": "https://www.aos.org/blog/orchids-issues/cattleya-tigrina.aspx"
+        },
+        {
+          "titulo": "Flora e Funga do Brasil",
+          "url": "https://floradobrasil.jbrj.gov.br/FB11345"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "AOS: Richard publicou em 1848; Verschaffelt coletou em Santa Catarina em 1850 e a chamou C. leopoldii em homenagem a Leopoldo I; Lemaire formalizou em 1855; espécie longamente conhecida como C. leopoldii. API da Flora e Funga (FB11345): Cattleya tigrina A.Rich. é o nome aceito, com sinônimos 'leopoldii'. | validador: conferido na fonte"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/379395853/large.jpeg",
+          "alt": "Um cacho de flores presas a um tronco grosso de árvore. As pétalas são marrom-claras salpicadas de pintas escuras, e o labelo de cada flor é roxo-vivo com a base mais clara.\n\nFoto: Fabrício Mil Homens Riella (CC BY), via iNaturalist: https://www.inaturalist.org/observations/214635728"
+        },
+        "bluesky": {
+          "principal": "🌸 Catleia-tigrina\n🔬 Cattleya tigrina\n🌳 Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 Por muito tempo foi chamada de Cattleya leopoldii, em homenagem ao rei Leopoldo I da Bélgica.",
+          "resposta": "📚 Fonte: American Orchid Society\nhttps://www.aos.org/blog/orchids-issues/cattleya-tigrina.aspx\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/861250\n📷 Fabrício Mil Homens Riella (CC BY)"
+        },
+        "x": "🌸 Catleia-tigrina (Cattleya tigrina)\n\n💡 Por muito tempo foi chamada de Cattleya leopoldii, em homenagem ao rei Leopoldo I da Bélgica.",
+        "threads": "🌸 Catleia-tigrina\n🔬 Cattleya tigrina\n🌳 Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 Em 1850, o horticultor Verschaffelt coletou a planta em Santa Catarina e lhe deu o nome do rei belga. Mais tarde prevaleceu o nome Cattleya tigrina, publicado por Achille Richard em 1848, que é o aceito hoje.",
+        "mastodon": "🌸 Catleia-tigrina\n🔬 Cattleya tigrina\n🌳 Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 Em 1850, o horticultor Verschaffelt coletou a planta em Santa Catarina e lhe deu o nome do rei belga. Mais tarde prevaleceu o nome Cattleya tigrina, publicado por Achille Richard em 1848, que é o aceito hoje.\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica",
+        "instagram": "🌸 Catleia-tigrina\n🔬 Cattleya tigrina\n🌳 Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 Em 1850, o horticultor Verschaffelt coletou a planta em Santa Catarina e lhe deu o nome do rei belga. Mais tarde prevaleceu o nome Cattleya tigrina, publicado por Achille Richard em 1848, que é o aceito hoje.\n\n📚 Fontes:\nAmerican Orchid Society: https://www.aos.org/blog/orchids-issues/cattleya-tigrina.aspx\nFlora e Funga do Brasil: https://floradobrasil.jbrj.gov.br/FB11345\n📷 Fabrício Mil Homens Riella (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica"
+      }
+    },
+    {
+      "id": "catleia-tigrina-03",
+      "categoria": "aparencia",
+      "curto": "As pétalas são grossas, marrons e pintadas de preto, e contrastam com um labelo cor-de-rosa.",
+      "longo": "O labelo é a pétala modificada, em forma de lábio, típica das orquídeas. Nesta espécie, sépalas e pétalas carnosas e marrons com manchas pretas emolduram o labelo rosado de três lobos.",
+      "fontes": [
+        {
+          "titulo": "Rev. Bras. Biociências (Buzatto et al., 2010)",
+          "url": "https://seer.ufrgs.br/index.php/rbrasbioci/article/download/114961/62257/475403"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Buzatto et al. 2010, 'O gênero Cattleya no Rio Grande do Sul' (texto do PDF): chave e descrição de C. tigrina: sépalas e pétalas carnosas, marrons geralmente manchadas de preto; labelo róseo, conspicuamente trilobado. | validador: conferido na fonte"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/458477958/large.jpg",
+          "alt": "Close de um cacho cheio de flores de pétalas grossas, avermelhadas e pintadas de marrom-escuro, com labelos magenta. Embaixo, à direita, aparecem as folhas largas e verde-claras da planta, num ambiente de mata.\n\nFoto: Giovanni Ribeiro Salvatori (CC BY), via iNaturalist: https://www.inaturalist.org/observations/255792040"
+        },
+        "bluesky": {
+          "principal": "🌸 Catleia-tigrina\n🔬 Cattleya tigrina\n🌳 Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 As pétalas são grossas, marrons e pintadas de preto, e contrastam com um labelo cor-de-rosa.",
+          "resposta": "📚 Fonte: Rev. Bras. Biociências (Buzatto et al., 2010)\nhttps://seer.ufrgs.br/index.php/rbrasbioci/article/download/114961/62257/475403\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/861250\n📷 Giovanni Ribeiro Salvatori (CC BY)"
+        },
+        "x": "🌸 Catleia-tigrina (Cattleya tigrina)\n\n💡 As pétalas são grossas, marrons e pintadas de preto, e contrastam com um labelo cor-de-rosa.",
+        "threads": "🌸 Catleia-tigrina\n🔬 Cattleya tigrina\n🌳 Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 O labelo é a pétala modificada, em forma de lábio, típica das orquídeas. Nesta espécie, sépalas e pétalas carnosas e marrons com manchas pretas emolduram o labelo rosado de três lobos.",
+        "mastodon": "🌸 Catleia-tigrina\n🔬 Cattleya tigrina\n🌳 Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 O labelo é a pétala modificada, em forma de lábio, típica das orquídeas. Nesta espécie, sépalas e pétalas carnosas e marrons com manchas pretas emolduram o labelo rosado de três lobos.\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica",
+        "instagram": "🌸 Catleia-tigrina\n🔬 Cattleya tigrina\n🌳 Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 O labelo é a pétala modificada, em forma de lábio, típica das orquídeas. Nesta espécie, sépalas e pétalas carnosas e marrons com manchas pretas emolduram o labelo rosado de três lobos.\n\n📚 Fontes:\nRev. Bras. Biociências (Buzatto et al., 2010): https://seer.ufrgs.br/index.php/rbrasbioci/article/download/114961/62257/475403\n📷 Giovanni Ribeiro Salvatori (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica"
+      }
+    },
+    {
+      "id": "catleia-tigrina-04",
+      "categoria": "reproducao",
+      "curto": "As sementes são como pó: mil delas pesam só 0,023 grama, e cada uma tem cerca de 0,4 mm.",
+      "longo": "Num estudo com cinco catleias, as sementes desta espécie mediram em média 0,36 mm de comprimento e 0,13 mm de largura. Mais de 90% do volume de cada semente é espaço com ar.",
+      "fontes": [
+        {
+          "titulo": "Iheringia Sér. Bot. (Eggert & Pedroso-de-Moraes, 2017)",
+          "url": "https://isb.emnuvens.com.br/iheringia/article/download/660/378/2511"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Eggert & Pedroso-de-Moraes 2017, Iheringia 72(3): 432-440, Tab. 1 (texto do PDF): C. tigrina, peso de 1000 sementes 0,023 g, comprimento 0,36 mm, largura 0,13 mm, espaço aerífero 93,26%. Sementes de autopolinização manual. | validador: conferido na fonte"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/108385458/large.jpeg",
+          "alt": "Um buquê denso de flores vermelho-alaranjadas com pintas escuras e labelos lilás, iluminado pelo sol. Em primeiro plano há uma samambaia verde, e ao fundo, folhas e galhos da mata.\n\nFoto: Lucas Kaminski (CC BY), via iNaturalist: https://www.inaturalist.org/observations/67131408"
+        },
+        "bluesky": {
+          "principal": "🌸 Catleia-tigrina\n🔬 Cattleya tigrina\n🌳 Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 As sementes são como pó: mil delas pesam só 0,023 grama, e cada uma tem cerca de 0,4 mm.",
+          "resposta": "📚 Fonte: Iheringia Sér. Bot. (Eggert & Pedroso-de-Moraes, 2017)\nhttps://isb.emnuvens.com.br/iheringia/article/download/660/378/2511\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/861250\n📷 Lucas Kaminski (CC BY)"
+        },
+        "x": "🌸 Catleia-tigrina (Cattleya tigrina)\n\n💡 As sementes são como pó: mil delas pesam só 0,023 grama, e cada uma tem cerca de 0,4 mm.",
+        "threads": "🌸 Catleia-tigrina\n🔬 Cattleya tigrina\n🌳 Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 Num estudo com cinco catleias, as sementes desta espécie mediram em média 0,36 mm de comprimento e 0,13 mm de largura. Mais de 90% do volume de cada semente é espaço com ar.",
+        "mastodon": "🌸 Catleia-tigrina\n🔬 Cattleya tigrina\n🌳 Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 Num estudo com cinco catleias, as sementes desta espécie mediram em média 0,36 mm de comprimento e 0,13 mm de largura. Mais de 90% do volume de cada semente é espaço com ar.\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica",
+        "instagram": "🌸 Catleia-tigrina\n🔬 Cattleya tigrina\n🌳 Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 Num estudo com cinco catleias, as sementes desta espécie mediram em média 0,36 mm de comprimento e 0,13 mm de largura. Mais de 90% do volume de cada semente é espaço com ar.\n\n📚 Fontes:\nIheringia Sér. Bot. (Eggert & Pedroso-de-Moraes, 2017): https://isb.emnuvens.com.br/iheringia/article/download/660/378/2511\n📷 Lucas Kaminski (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica"
+      }
+    },
+    {
+      "id": "catleia-tigrina-05",
+      "categoria": "aparencia",
+      "curto": "As flores têm um perfume forte e picante, que um especialista comparou ao de chiclete.",
+      "longo": "Cada flor tem cerca de 7,5 cm de diâmetro. Na natureza, a haste floral leva de 5 a 14 flores, mas plantas grandes cultivadas podem abrir 30 ou mais de uma vez.",
+      "fontes": [
+        {
+          "titulo": "American Orchid Society",
+          "url": "https://www.aos.org/blog/orchids-issues/cattleya-tigrina.aspx"
+        },
+        {
+          "titulo": "Rev. Bras. Biociências (Buzatto et al., 2010)",
+          "url": "https://seer.ufrgs.br/index.php/rbrasbioci/article/download/114961/62257/475403"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "AOS: 'strong spicy fragrance' comparada a bubblegum; flores de cerca de 3 polegadas (~7,5 cm); plantas maduras com 30 ou mais flores por inflorescência (contexto de cultivo). Buzatto et al. 2010 (material do RS): inflorescência com 5 a 14 flores. | validador: conferido na fonte"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/28934025/large.jpeg",
+          "alt": "Flores de pétalas cor de vinho com pintinhas escuras e labelo rosa-choque aparecem entre galhos finos e acinzentados. Atrás, folhas largas e verdes da própria orquídea e o mato desfocado.\n\nFoto: Kahio Tiberio Mazon (CC0), via iNaturalist: https://www.inaturalist.org/observations/18882117"
+        },
+        "bluesky": {
+          "principal": "🌸 Catleia-tigrina\n🔬 Cattleya tigrina\n🌳 Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 As flores têm um perfume forte e picante, que um especialista comparou ao de chiclete.",
+          "resposta": "📚 Fonte: American Orchid Society\nhttps://www.aos.org/blog/orchids-issues/cattleya-tigrina.aspx\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/861250\n📷 Kahio Tiberio Mazon (CC0)"
+        },
+        "x": "🌸 Catleia-tigrina (Cattleya tigrina)\n\n💡 As flores têm um perfume forte e picante, que um especialista comparou ao de chiclete.",
+        "threads": "🌸 Catleia-tigrina\n🔬 Cattleya tigrina\n🌳 Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 Cada flor tem cerca de 7,5 cm de diâmetro. Na natureza, a haste floral leva de 5 a 14 flores, mas plantas grandes cultivadas podem abrir 30 ou mais de uma vez.",
+        "mastodon": "🌸 Catleia-tigrina\n🔬 Cattleya tigrina\n🌳 Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 Cada flor tem cerca de 7,5 cm de diâmetro. Na natureza, a haste floral leva de 5 a 14 flores, mas plantas grandes cultivadas podem abrir 30 ou mais de uma vez.\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica",
+        "instagram": "🌸 Catleia-tigrina\n🔬 Cattleya tigrina\n🌳 Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 Cada flor tem cerca de 7,5 cm de diâmetro. Na natureza, a haste floral leva de 5 a 14 flores, mas plantas grandes cultivadas podem abrir 30 ou mais de uma vez.\n\n📚 Fontes:\nAmerican Orchid Society: https://www.aos.org/blog/orchids-issues/cattleya-tigrina.aspx\nRev. Bras. Biociências (Buzatto et al., 2010): https://seer.ufrgs.br/index.php/rbrasbioci/article/download/114961/62257/475403\n📷 Kahio Tiberio Mazon (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica"
+      }
+    },
+    {
+      "id": "catleia-tigrina-06",
+      "categoria": "recorde",
+      "curto": "A planta pode passar de meio metro de altura, e só os caules engrossados chegam a 50 cm.",
+      "longo": "Esses caules, chamados pseudobulbos, são cilíndricos e têm duas folhas no topo. Nas plantas do Rio Grande do Sul, a orquídea inteira chega a 65 cm de altura.",
+      "fontes": [
+        {
+          "titulo": "Rev. Bras. Biociências (Buzatto et al., 2010)",
+          "url": "https://seer.ufrgs.br/index.php/rbrasbioci/article/download/114961/62257/475403"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Buzatto et al. 2010 (texto do PDF): epífita ou rupícola, até 65 cm de altura; pseudobulbo bifoliado, ereto, cilíndrico, 11,5-50 cm. 'Guardam água' é a função geral do pseudobulbo, não dita no artigo: revisar. | validador: tirado do curto o \"guardam água\", que o artigo não diz"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/379395853/large.jpeg",
+          "alt": "Um cacho de flores presas a um tronco grosso de árvore. As pétalas são marrom-claras salpicadas de pintas escuras, e o labelo de cada flor é roxo-vivo com a base mais clara.\n\nFoto: Fabrício Mil Homens Riella (CC BY), via iNaturalist: https://www.inaturalist.org/observations/214635728"
+        },
+        "bluesky": {
+          "principal": "🌸 Catleia-tigrina\n🔬 Cattleya tigrina\n🌳 Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 A planta pode passar de meio metro de altura, e só os caules engrossados chegam a 50 cm.",
+          "resposta": "📚 Fonte: Rev. Bras. Biociências (Buzatto et al., 2010)\nhttps://seer.ufrgs.br/index.php/rbrasbioci/article/download/114961/62257/475403\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/861250\n📷 Fabrício Mil Homens Riella (CC BY)"
+        },
+        "x": "🌸 Catleia-tigrina (Cattleya tigrina)\n\n💡 A planta pode passar de meio metro de altura, e só os caules engrossados chegam a 50 cm.",
+        "threads": "🌸 Catleia-tigrina\n🔬 Cattleya tigrina\n🌳 Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 Esses caules, chamados pseudobulbos, são cilíndricos e têm duas folhas no topo. Nas plantas do Rio Grande do Sul, a orquídea inteira chega a 65 cm de altura.",
+        "mastodon": "🌸 Catleia-tigrina\n🔬 Cattleya tigrina\n🌳 Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 Esses caules, chamados pseudobulbos, são cilíndricos e têm duas folhas no topo. Nas plantas do Rio Grande do Sul, a orquídea inteira chega a 65 cm de altura.\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica",
+        "instagram": "🌸 Catleia-tigrina\n🔬 Cattleya tigrina\n🌳 Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 Esses caules, chamados pseudobulbos, são cilíndricos e têm duas folhas no topo. Nas plantas do Rio Grande do Sul, a orquídea inteira chega a 65 cm de altura.\n\n📚 Fontes:\nRev. Bras. Biociências (Buzatto et al., 2010): https://seer.ufrgs.br/index.php/rbrasbioci/article/download/114961/62257/475403\n📷 Fabrício Mil Homens Riella (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica"
+      }
+    },
+    {
+      "id": "catleia-tigrina-07",
+      "categoria": "habitat",
+      "curto": "Vive presa a troncos de árvores e, às vezes, sobre rochas, só na Mata Atlântica brasileira.",
+      "longo": "É uma planta epífita: usa outras plantas como apoio, sem parasitá-las. Só existe no Brasil, com registros na Bahia, em Pernambuco, Sergipe, São Paulo, Santa Catarina e Rio Grande do Sul, em florestas úmidas e afloramentos rochosos.",
+      "fontes": [
+        {
+          "titulo": "Flora e Funga do Brasil",
+          "url": "https://floradobrasil.jbrj.gov.br/FB11345"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "API da Flora e Funga do Brasil (servicos.jbrj.gov.br, FB11345, consultada em 10/12/2026): nativa, endêmica, epífita e rupícola, Floresta Ombrófila e vegetação sobre afloramentos rochosos, domínio Mata Atlântica, BA, PE, SE, SP, SC, RS. | validador: conferido na fonte"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/458477958/large.jpg",
+          "alt": "Close de um cacho cheio de flores de pétalas grossas, avermelhadas e pintadas de marrom-escuro, com labelos magenta. Embaixo, à direita, aparecem as folhas largas e verde-claras da planta, num ambiente de mata.\n\nFoto: Giovanni Ribeiro Salvatori (CC BY), via iNaturalist: https://www.inaturalist.org/observations/255792040"
+        },
+        "bluesky": {
+          "principal": "🌸 Catleia-tigrina\n🔬 Cattleya tigrina\n🌳 Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 Vive presa a troncos de árvores e, às vezes, sobre rochas, só na Mata Atlântica brasileira.",
+          "resposta": "📚 Fonte: Flora e Funga do Brasil\nhttps://floradobrasil.jbrj.gov.br/FB11345\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/861250\n📷 Giovanni Ribeiro Salvatori (CC BY)"
+        },
+        "x": "🌸 Catleia-tigrina (Cattleya tigrina)\n\n💡 Vive presa a troncos de árvores e, às vezes, sobre rochas, só na Mata Atlântica brasileira.",
+        "threads": "🌸 Catleia-tigrina\n🔬 Cattleya tigrina\n🌳 Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 É uma planta epífita: usa outras plantas como apoio, sem parasitá-las. Só existe no Brasil, com registros na Bahia, em Pernambuco, Sergipe, São Paulo, Santa Catarina e Rio Grande do Sul, em florestas úmidas e afloramentos rochosos.",
+        "mastodon": "🌸 Catleia-tigrina\n🔬 Cattleya tigrina\n🌳 Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 É uma planta epífita: usa outras plantas como apoio, sem parasitá-las. Só existe no Brasil, com registros na Bahia, em Pernambuco, Sergipe, São Paulo, Santa Catarina e Rio Grande do Sul, em florestas úmidas e afloramentos rochosos.\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica",
+        "instagram": "🌸 Catleia-tigrina\n🔬 Cattleya tigrina\n🌳 Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 É uma planta epífita: usa outras plantas como apoio, sem parasitá-las. Só existe no Brasil, com registros na Bahia, em Pernambuco, Sergipe, São Paulo, Santa Catarina e Rio Grande do Sul, em florestas úmidas e afloramentos rochosos.\n\n📚 Fontes:\nFlora e Funga do Brasil: https://floradobrasil.jbrj.gov.br/FB11345\n📷 Giovanni Ribeiro Salvatori (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica"
+      }
+    },
+    {
+      "id": "catleia-tigrina-08",
+      "categoria": "cultura",
+      "curto": "Povos de língua tupi chamavam as catleias de Tupáypy yurakatu, nome que inclui a palavra Tupã.",
+      "longo": "Segundo o botânico Barbosa Rodrigues (1905), Tupáypy vem de Tupã e ypy (origem) e designava as orquídeas ornamentais em geral; yurakatu quer dizer 'boa boca', provavelmente pelo labelo grande. O nome vale para o gênero, não só para esta espécie.",
+      "fontes": [
+        {
+          "titulo": "Rev. Bras. Biociências (Buzatto et al., 2010)",
+          "url": "https://seer.ufrgs.br/index.php/rbrasbioci/article/download/114961/62257/475403"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Buzatto et al. 2010, introdução (texto do PDF): catleias entre as poucas orquídeas nativas com nomes populares ('orquídeas' ou 'parasitas'); Barbosa Rodrigues (1905): indígenas de língua tupi as chamavam Tupáypy yurakatu; Tupã + ypy; yurakatu = 'boa boca', provável alusão ao labelo. | validador: conferido na fonte"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/108385458/large.jpeg",
+          "alt": "Um buquê denso de flores vermelho-alaranjadas com pintas escuras e labelos lilás, iluminado pelo sol. Em primeiro plano há uma samambaia verde, e ao fundo, folhas e galhos da mata.\n\nFoto: Lucas Kaminski (CC BY), via iNaturalist: https://www.inaturalist.org/observations/67131408"
+        },
+        "bluesky": {
+          "principal": "🌸 Catleia-tigrina\n🔬 Cattleya tigrina\n🌳 Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 Povos de língua tupi chamavam as catleias de Tupáypy yurakatu, nome que inclui a palavra Tupã.",
+          "resposta": "📚 Fonte: Rev. Bras. Biociências (Buzatto et al., 2010)\nhttps://seer.ufrgs.br/index.php/rbrasbioci/article/download/114961/62257/475403\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/861250\n📷 Lucas Kaminski (CC BY)"
+        },
+        "x": "🌸 Catleia-tigrina (Cattleya tigrina)\n\n💡 Povos de língua tupi chamavam as catleias de Tupáypy yurakatu, nome que inclui a palavra Tupã.",
+        "threads": "🌸 Catleia-tigrina\n🔬 Cattleya tigrina\n🌳 Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 Segundo o botânico Barbosa Rodrigues (1905), Tupáypy vem de Tupã e ypy (origem) e designava as orquídeas ornamentais em geral; yurakatu quer dizer 'boa boca', provavelmente pelo labelo grande. O nome vale para o gênero, não só para esta espécie.",
+        "mastodon": "🌸 Catleia-tigrina\n🔬 Cattleya tigrina\n🌳 Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 Segundo o botânico Barbosa Rodrigues (1905), Tupáypy vem de Tupã e ypy (origem) e designava as orquídeas ornamentais em geral; yurakatu quer dizer 'boa boca', provavelmente pelo labelo grande. O nome vale para o gênero, não só para esta espécie.\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica",
+        "instagram": "🌸 Catleia-tigrina\n🔬 Cattleya tigrina\n🌳 Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 Segundo o botânico Barbosa Rodrigues (1905), Tupáypy vem de Tupã e ypy (origem) e designava as orquídeas ornamentais em geral; yurakatu quer dizer 'boa boca', provavelmente pelo labelo grande. O nome vale para o gênero, não só para esta espécie.\n\n📚 Fontes:\nRev. Bras. Biociências (Buzatto et al., 2010): https://seer.ufrgs.br/index.php/rbrasbioci/article/download/114961/62257/475403\n📷 Lucas Kaminski (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica"
+      }
+    },
+    {
+      "id": "catleia-tigrina-09",
+      "categoria": "papel-ecologico",
+      "curto": "Na natureza, cruza com outras duas catleias e forma híbridos naturais.",
+      "longo": "Parte da área dela se sobrepõe à de Cattleya intermedia e de Cattleya purpurata, e há híbridos naturais com as duas. O cruzamento com a C. purpurata recebeu nome próprio: Cattleya × elegans.",
+      "fontes": [
+        {
+          "titulo": "American Orchid Society",
+          "url": "https://www.aos.org/blog/orchids-issues/cattleya-tigrina.aspx"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "AOS: área sobreposta com C. intermedia e C. purpurata; híbridos naturais com ambas; C. × elegans (C. tigrina × C. purpurata). | validador: conferido na fonte"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/28934025/large.jpeg",
+          "alt": "Flores de pétalas cor de vinho com pintinhas escuras e labelo rosa-choque aparecem entre galhos finos e acinzentados. Atrás, folhas largas e verdes da própria orquídea e o mato desfocado.\n\nFoto: Kahio Tiberio Mazon (CC0), via iNaturalist: https://www.inaturalist.org/observations/18882117"
+        },
+        "bluesky": {
+          "principal": "🌸 Catleia-tigrina\n🔬 Cattleya tigrina\n🌳 Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 Na natureza, cruza com outras duas catleias e forma híbridos naturais.",
+          "resposta": "📚 Fonte: American Orchid Society\nhttps://www.aos.org/blog/orchids-issues/cattleya-tigrina.aspx\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/861250\n📷 Kahio Tiberio Mazon (CC0)"
+        },
+        "x": "🌸 Catleia-tigrina (Cattleya tigrina)\n\n💡 Na natureza, cruza com outras duas catleias e forma híbridos naturais.",
+        "threads": "🌸 Catleia-tigrina\n🔬 Cattleya tigrina\n🌳 Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 Parte da área dela se sobrepõe à de Cattleya intermedia e de Cattleya purpurata, e há híbridos naturais com as duas. O cruzamento com a C. purpurata recebeu nome próprio: Cattleya × elegans.",
+        "mastodon": "🌸 Catleia-tigrina\n🔬 Cattleya tigrina\n🌳 Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 Parte da área dela se sobrepõe à de Cattleya intermedia e de Cattleya purpurata, e há híbridos naturais com as duas. O cruzamento com a C. purpurata recebeu nome próprio: Cattleya × elegans.\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica",
+        "instagram": "🌸 Catleia-tigrina\n🔬 Cattleya tigrina\n🌳 Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 Parte da área dela se sobrepõe à de Cattleya intermedia e de Cattleya purpurata, e há híbridos naturais com as duas. O cruzamento com a C. purpurata recebeu nome próprio: Cattleya × elegans.\n\n📚 Fontes:\nAmerican Orchid Society: https://www.aos.org/blog/orchids-issues/cattleya-tigrina.aspx\n📷 Kahio Tiberio Mazon (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica"
+      }
+    },
+    {
+      "id": "catleia-tigrina-10",
+      "categoria": "conservacao",
+      "curto": "Está como Vulnerável na lista nacional de plantas ameaçadas, pela perda de habitat e pela coleta.",
+      "longo": "Na avaliação do CNCFlora, de 2014, ela entrou como Vulnerável por uma queda prevista da população ligada à perda de habitat e à exploração. A categoria foi mantida na lista nacional de 2026.",
+      "fontes": [
+        {
+          "titulo": "Portaria GM/MMA 1.783/2026",
+          "url": "https://dados.mma.gov.br/dataset/41a79b71-445f-4a6a-8c70-d46af991292a/resource/c724ad59-cf6d-4cf8-a513-997e927260e2/download/portaria_gm_mma_1783_2026_dou.pdf"
+        },
+        {
+          "titulo": "CNCFlora – Lista Vermelha 2014 (via SiBBr)",
+          "url": "https://specieslist.sibbr.gov.br/speciesListItem/list/drt1565629935045"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Portaria 1.783/2026, item 2781: VU (texto extraído do PDF). Cache local do SiBBr drt1565629935045 (Lista Vermelha CNCFlora 2014): VU, critério A3cd (A3 = redução projetada; c = perda de habitat; d = níveis de exploração, pela definição dos critérios da IUCN). Não abri a ficha do CNCFlora (404). | validador: conferido na fonte"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/379395853/large.jpeg",
+          "alt": "Um cacho de flores presas a um tronco grosso de árvore. As pétalas são marrom-claras salpicadas de pintas escuras, e o labelo de cada flor é roxo-vivo com a base mais clara.\n\nFoto: Fabrício Mil Homens Riella (CC BY), via iNaturalist: https://www.inaturalist.org/observations/214635728"
+        },
+        "bluesky": {
+          "principal": "🌸 Catleia-tigrina\n🔬 Cattleya tigrina\n🌳 Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 Está como Vulnerável na lista nacional de plantas ameaçadas, pela perda de habitat e pela coleta.",
+          "resposta": "📚 Fonte: Portaria GM/MMA 1.783/2026\nhttps://dados.mma.gov.br/dataset/41a79b71-445f-4a6a-8c70-d46af991292a/resource/c724ad59-cf6d-4cf8-a513-997e927260e2/download/portaria_gm_mma_1783_2026_dou.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/861250\n📷 Fabrício Mil Homens Riella (CC BY)"
+        },
+        "x": "🌸 Catleia-tigrina (Cattleya tigrina)\n\n💡 Está como Vulnerável na lista nacional de plantas ameaçadas, pela perda de habitat e pela coleta.",
+        "threads": "🌸 Catleia-tigrina\n🔬 Cattleya tigrina\n🌳 Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 Na avaliação do CNCFlora, de 2014, ela entrou como Vulnerável por uma queda prevista da população ligada à perda de habitat e à exploração. A categoria foi mantida na lista nacional de 2026.",
+        "mastodon": "🌸 Catleia-tigrina\n🔬 Cattleya tigrina\n🌳 Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 Na avaliação do CNCFlora, de 2014, ela entrou como Vulnerável por uma queda prevista da população ligada à perda de habitat e à exploração. A categoria foi mantida na lista nacional de 2026.\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica",
+        "instagram": "🌸 Catleia-tigrina\n🔬 Cattleya tigrina\n🌳 Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 Na avaliação do CNCFlora, de 2014, ela entrou como Vulnerável por uma queda prevista da população ligada à perda de habitat e à exploração. A categoria foi mantida na lista nacional de 2026.\n\n📚 Fontes:\nPortaria GM/MMA 1.783/2026: https://dados.mma.gov.br/dataset/41a79b71-445f-4a6a-8c70-d46af991292a/resource/c724ad59-cf6d-4cf8-a513-997e927260e2/download/portaria_gm_mma_1783_2026_dou.pdf\nCNCFlora – Lista Vermelha 2014 (via SiBBr): https://specieslist.sibbr.gov.br/speciesListItem/list/drt1565629935045\n📷 Fabrício Mil Homens Riella (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica"
+      }
+    },
+    {
+      "id": "catleia-tigrina-11",
+      "categoria": "aparencia",
+      "curto": "Existe uma forma de flores verdes e labelo branco, sem o pigmento que dá os tons rosa e roxo.",
+      "longo": "Essa forma, chamada alba, não tem antocianina, o pigmento das cores rosa e roxa. Há também uma forma de labelo azulado (coerulea) e outra mais escura, em que as pintas se juntam (immaculata).",
+      "fontes": [
+        {
+          "titulo": "American Orchid Society",
+          "url": "https://www.aos.org/blog/orchids-issues/cattleya-tigrina.aspx"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "AOS: formas immaculata (escura, pintas coalescidas), coerulea (labelo azulado) e alba (flores verdes, labelo branco, sem antocianina). 'Rara' não está na fonte: revisar. | validador: tirado o \"rara\", que a fonte não diz"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/458477958/large.jpg",
+          "alt": "Close de um cacho cheio de flores de pétalas grossas, avermelhadas e pintadas de marrom-escuro, com labelos magenta. Embaixo, à direita, aparecem as folhas largas e verde-claras da planta, num ambiente de mata.\n\nFoto: Giovanni Ribeiro Salvatori (CC BY), via iNaturalist: https://www.inaturalist.org/observations/255792040"
+        },
+        "bluesky": {
+          "principal": "🌸 Catleia-tigrina\n🔬 Cattleya tigrina\n🌳 Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 Existe uma forma de flores verdes e labelo branco, sem o pigmento que dá os tons rosa e roxo.",
+          "resposta": "📚 Fonte: American Orchid Society\nhttps://www.aos.org/blog/orchids-issues/cattleya-tigrina.aspx\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/861250\n📷 Giovanni Ribeiro Salvatori (CC BY)"
+        },
+        "x": "🌸 Catleia-tigrina (Cattleya tigrina)\n\n💡 Existe uma forma de flores verdes e labelo branco, sem o pigmento que dá os tons rosa e roxo.",
+        "threads": "🌸 Catleia-tigrina\n🔬 Cattleya tigrina\n🌳 Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 Essa forma, chamada alba, não tem antocianina, o pigmento das cores rosa e roxa. Há também uma forma de labelo azulado (coerulea) e outra mais escura, em que as pintas se juntam (immaculata).",
+        "mastodon": "🌸 Catleia-tigrina\n🔬 Cattleya tigrina\n🌳 Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 Essa forma, chamada alba, não tem antocianina, o pigmento das cores rosa e roxa. Há também uma forma de labelo azulado (coerulea) e outra mais escura, em que as pintas se juntam (immaculata).\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica",
+        "instagram": "🌸 Catleia-tigrina\n🔬 Cattleya tigrina\n🌳 Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 Essa forma, chamada alba, não tem antocianina, o pigmento das cores rosa e roxa. Há também uma forma de labelo azulado (coerulea) e outra mais escura, em que as pintas se juntam (immaculata).\n\n📚 Fontes:\nAmerican Orchid Society: https://www.aos.org/blog/orchids-issues/cattleya-tigrina.aspx\n📷 Giovanni Ribeiro Salvatori (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica"
+      }
+    },
+    {
+      "id": "catleia-tigrina-12",
+      "categoria": "ciencia",
+      "curto": "Mudas dela já foram guardadas em laboratório por dois anos, com cerca de 80% sobrevivendo.",
+      "longo": "Pesquisadores da Universidade Federal de Sergipe cultivaram a orquídea em frascos e testaram como conservá-la crescendo devagar. Depois, as mudas foram passadas para vasos, e todas sobreviveram à adaptação.",
+      "fontes": [
+        {
+          "titulo": "Ciência Rural (Menezes-Sá et al., 2022)",
+          "url": "https://www.scielo.br/j/cr/a/pXrHpCgSbPFmHPg3Q8hbCZv/?lang=en"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Menezes-Sá et al. 2022, Ciência Rural 52(5): conservação in vitro por 730 dias, sobrevivência média de cerca de 80% (73,3% a 96,7% conforme o tratamento); aclimatização com 100% de sobrevivência em todos os substratos. 'Universidade Federal de Sergipe' vem da afiliação dos autores (Arrigoni-Blank, Blank): conferir."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/108385458/large.jpeg",
+          "alt": "Um buquê denso de flores vermelho-alaranjadas com pintas escuras e labelos lilás, iluminado pelo sol. Em primeiro plano há uma samambaia verde, e ao fundo, folhas e galhos da mata.\n\nFoto: Lucas Kaminski (CC BY), via iNaturalist: https://www.inaturalist.org/observations/67131408"
+        },
+        "bluesky": {
+          "principal": "🌸 Catleia-tigrina\n🔬 Cattleya tigrina\n🌳 Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 Mudas dela já foram guardadas em laboratório por dois anos, com cerca de 80% sobrevivendo.",
+          "resposta": "📚 Fonte: Ciência Rural (Menezes-Sá et al., 2022)\nhttps://www.scielo.br/j/cr/a/pXrHpCgSbPFmHPg3Q8hbCZv/?lang=en\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/861250\n📷 Lucas Kaminski (CC BY)"
+        },
+        "x": "🌸 Catleia-tigrina (Cattleya tigrina)\n\n💡 Mudas dela já foram guardadas em laboratório por dois anos, com cerca de 80% sobrevivendo.",
+        "threads": "🌸 Catleia-tigrina\n🔬 Cattleya tigrina\n🌳 Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 Pesquisadores da Universidade Federal de Sergipe cultivaram a orquídea em frascos e testaram como conservá-la crescendo devagar. Depois, as mudas foram passadas para vasos, e todas sobreviveram à adaptação.",
+        "mastodon": "🌸 Catleia-tigrina\n🔬 Cattleya tigrina\n🌳 Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 Pesquisadores da Universidade Federal de Sergipe cultivaram a orquídea em frascos e testaram como conservá-la crescendo devagar. Depois, as mudas foram passadas para vasos, e todas sobreviveram à adaptação.\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica",
+        "instagram": "🌸 Catleia-tigrina\n🔬 Cattleya tigrina\n🌳 Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 Pesquisadores da Universidade Federal de Sergipe cultivaram a orquídea em frascos e testaram como conservá-la crescendo devagar. Depois, as mudas foram passadas para vasos, e todas sobreviveram à adaptação.\n\n📚 Fontes:\nCiência Rural (Menezes-Sá et al., 2022): https://www.scielo.br/j/cr/a/pXrHpCgSbPFmHPg3Q8hbCZv/?lang=en\n📷 Lucas Kaminski (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica"
+      }
+    },
+    {
+      "id": "catleia-tigrina-13",
+      "categoria": "habitat",
+      "curto": "Do Sudeste ao Sul, cresce em matas alagadiças perto do litoral, raramente acima de uns 120 metros de altitude.",
+      "longo": "Uma fonte de orquidófilos descreve essas populações costeiras do sul do Rio de Janeiro ao Rio Grande do Sul. No RS, ela foi registrada na Depressão Central, na Encosta Inferior do Nordeste e no Litoral.",
+      "fontes": [
+        {
+          "titulo": "American Orchid Society",
+          "url": "https://www.aos.org/blog/orchids-issues/cattleya-tigrina.aspx"
+        },
+        {
+          "titulo": "Rev. Bras. Biociências (Buzatto et al., 2010)",
+          "url": "https://seer.ufrgs.br/index.php/rbrasbioci/article/download/114961/62257/475403"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "AOS: 'coastal swamps' do sul do RJ ao RS, raramente muito acima de 300-400 pés (~90-120 m). Buzatto et al. 2010: no RS, Depressão Central, Encosta Inferior do Nordeste e Litoral; altitudes moderadas. A Flora e Funga não lista RJ; a AOS fala da faixa costeira em geral. | validador: conferido na fonte"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/28934025/large.jpeg",
+          "alt": "Flores de pétalas cor de vinho com pintinhas escuras e labelo rosa-choque aparecem entre galhos finos e acinzentados. Atrás, folhas largas e verdes da própria orquídea e o mato desfocado.\n\nFoto: Kahio Tiberio Mazon (CC0), via iNaturalist: https://www.inaturalist.org/observations/18882117"
+        },
+        "bluesky": {
+          "principal": "🌸 Catleia-tigrina\n🔬 Cattleya tigrina\n🌳 Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 Do Sudeste ao Sul, cresce em matas alagadiças perto do litoral, raramente acima de uns 120 metros de altitude.",
+          "resposta": "📚 Fonte: American Orchid Society\nhttps://www.aos.org/blog/orchids-issues/cattleya-tigrina.aspx\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/861250\n📷 Kahio Tiberio Mazon (CC0)"
+        },
+        "x": "🌸 Catleia-tigrina (Cattleya tigrina)\n\n💡 Do Sudeste ao Sul, cresce em matas alagadiças perto do litoral, raramente acima de uns 120 metros de altitude.",
+        "threads": "🌸 Catleia-tigrina\n🔬 Cattleya tigrina\n🌳 Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 Uma fonte de orquidófilos descreve essas populações costeiras do sul do Rio de Janeiro ao Rio Grande do Sul. No RS, ela foi registrada na Depressão Central, na Encosta Inferior do Nordeste e no Litoral.",
+        "mastodon": "🌸 Catleia-tigrina\n🔬 Cattleya tigrina\n🌳 Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 Uma fonte de orquidófilos descreve essas populações costeiras do sul do Rio de Janeiro ao Rio Grande do Sul. No RS, ela foi registrada na Depressão Central, na Encosta Inferior do Nordeste e no Litoral.\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica",
+        "instagram": "🌸 Catleia-tigrina\n🔬 Cattleya tigrina\n🌳 Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 Uma fonte de orquidófilos descreve essas populações costeiras do sul do Rio de Janeiro ao Rio Grande do Sul. No RS, ela foi registrada na Depressão Central, na Encosta Inferior do Nordeste e no Litoral.\n\n📚 Fontes:\nAmerican Orchid Society: https://www.aos.org/blog/orchids-issues/cattleya-tigrina.aspx\nRev. Bras. Biociências (Buzatto et al., 2010): https://seer.ufrgs.br/index.php/rbrasbioci/article/download/114961/62257/475403\n📷 Kahio Tiberio Mazon (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica"
+      }
+    },
+    {
+      "id": "catleia-tigrina-14",
+      "categoria": "ciencia",
+      "curto": "Sem flor, é quase igual à Cattleya intermedia; dá para separar pelos caules maiores e mais robustos.",
+      "longo": "Os pseudobulbos adultos desta espécie passam de 40 cm, e os da C. intermedia ficam em até 35 cm. Floridas, as duas são fáceis de distinguir.",
+      "fontes": [
+        {
+          "titulo": "Rev. Bras. Biociências (Buzatto et al., 2010)",
+          "url": "https://seer.ufrgs.br/index.php/rbrasbioci/article/download/114961/62257/475403"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Buzatto et al. 2010, chave e observações: morfologia vegetativa muito semelhante à de C. intermedia, separada pelos pseudobulbos maiores e mais robustos (adultos com mais de 40 cm vs. até 35 cm); floridas, fáceis de diferenciar."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/379395853/large.jpeg",
+          "alt": "Um cacho de flores presas a um tronco grosso de árvore. As pétalas são marrom-claras salpicadas de pintas escuras, e o labelo de cada flor é roxo-vivo com a base mais clara.\n\nFoto: Fabrício Mil Homens Riella (CC BY), via iNaturalist: https://www.inaturalist.org/observations/214635728"
+        },
+        "bluesky": {
+          "principal": "🌸 Catleia-tigrina\n🔬 Cattleya tigrina\n🌳 Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 Sem flor, é quase igual à Cattleya intermedia; dá para separar pelos caules maiores e mais robustos.",
+          "resposta": "📚 Fonte: Rev. Bras. Biociências (Buzatto et al., 2010)\nhttps://seer.ufrgs.br/index.php/rbrasbioci/article/download/114961/62257/475403\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/861250\n📷 Fabrício Mil Homens Riella (CC BY)"
+        },
+        "x": "🌸 Catleia-tigrina (Cattleya tigrina)\n\n💡 Sem flor, é quase igual à Cattleya intermedia; dá para separar pelos caules maiores e mais robustos.",
+        "threads": "🌸 Catleia-tigrina\n🔬 Cattleya tigrina\n🌳 Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 Os pseudobulbos adultos desta espécie passam de 40 cm, e os da C. intermedia ficam em até 35 cm. Floridas, as duas são fáceis de distinguir.",
+        "mastodon": "🌸 Catleia-tigrina\n🔬 Cattleya tigrina\n🌳 Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 Os pseudobulbos adultos desta espécie passam de 40 cm, e os da C. intermedia ficam em até 35 cm. Floridas, as duas são fáceis de distinguir.\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica",
+        "instagram": "🌸 Catleia-tigrina\n🔬 Cattleya tigrina\n🌳 Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 Os pseudobulbos adultos desta espécie passam de 40 cm, e os da C. intermedia ficam em até 35 cm. Floridas, as duas são fáceis de distinguir.\n\n📚 Fontes:\nRev. Bras. Biociências (Buzatto et al., 2010): https://seer.ufrgs.br/index.php/rbrasbioci/article/download/114961/62257/475403\n📷 Fabrício Mil Homens Riella (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica"
+      }
+    },
+    {
+      "id": "catleia-tigrina-15",
+      "categoria": "curiosidade",
+      "curto": "Costuma ser confundida com a Cattleya guttata, mas floresce antes e de um jeito diferente.",
+      "longo": "Os botões desta espécie saem de uma bainha ainda verde, e a florada vem antes da C. guttata, cujas flores saem de uma bainha já seca. Plantas de flor verde vendidas como 'guttata alba' eram, na verdade, desta espécie.",
+      "fontes": [
+        {
+          "titulo": "American Orchid Society",
+          "url": "https://www.aos.org/blog/orchids-issues/cattleya-tigrina.aspx"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "AOS: flores saem de bainha verde no início do verão; C. guttata, com que é confundida, floresce no fim do verão/início do outono de bainha seca; formas alba vendidas como C. guttata var. alba. Estações referidas ao hemisfério norte no texto (floração de fim de maio a junho lá): revisar se 'verão' faz sentido aqui. | validador: tiradas as estações do ano (a AOS fala do hemisfério norte)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/458477958/large.jpg",
+          "alt": "Close de um cacho cheio de flores de pétalas grossas, avermelhadas e pintadas de marrom-escuro, com labelos magenta. Embaixo, à direita, aparecem as folhas largas e verde-claras da planta, num ambiente de mata.\n\nFoto: Giovanni Ribeiro Salvatori (CC BY), via iNaturalist: https://www.inaturalist.org/observations/255792040"
+        },
+        "bluesky": {
+          "principal": "🌸 Catleia-tigrina\n🔬 Cattleya tigrina\n🌳 Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 Costuma ser confundida com a Cattleya guttata, mas floresce antes e de um jeito diferente.",
+          "resposta": "📚 Fonte: American Orchid Society\nhttps://www.aos.org/blog/orchids-issues/cattleya-tigrina.aspx\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/861250\n📷 Giovanni Ribeiro Salvatori (CC BY)"
+        },
+        "x": "🌸 Catleia-tigrina (Cattleya tigrina)\n\n💡 Costuma ser confundida com a Cattleya guttata, mas floresce antes e de um jeito diferente.",
+        "threads": "🌸 Catleia-tigrina\n🔬 Cattleya tigrina\n🌳 Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 Os botões desta espécie saem de uma bainha ainda verde, e a florada vem antes da C. guttata, cujas flores saem de uma bainha já seca. Plantas de flor verde vendidas como 'guttata alba' eram, na verdade, desta espécie.",
+        "mastodon": "🌸 Catleia-tigrina\n🔬 Cattleya tigrina\n🌳 Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 Os botões desta espécie saem de uma bainha ainda verde, e a florada vem antes da C. guttata, cujas flores saem de uma bainha já seca. Plantas de flor verde vendidas como 'guttata alba' eram, na verdade, desta espécie.\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica",
+        "instagram": "🌸 Catleia-tigrina\n🔬 Cattleya tigrina\n🌳 Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 Os botões desta espécie saem de uma bainha ainda verde, e a florada vem antes da C. guttata, cujas flores saem de uma bainha já seca. Plantas de flor verde vendidas como 'guttata alba' eram, na verdade, desta espécie.\n\n📚 Fontes:\nAmerican Orchid Society: https://www.aos.org/blog/orchids-issues/cattleya-tigrina.aspx\n📷 Giovanni Ribeiro Salvatori (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica"
+      }
+    },
+    {
+      "id": "catleia-tigrina-16",
+      "categoria": "conservacao",
+      "curto": "Como todas as orquídeas, está no Apêndice II da CITES, que controla o comércio internacional.",
+      "longo": "O Apêndice II reúne espécies que podem ficar ameaçadas se o comércio não for regulado. Para sair do país, a planta precisa de licença. Na lista da CITES ela ainda aparece com o nome antigo, Cattleya leopoldii.",
+      "fontes": [
+        {
+          "titulo": "CITES – orquídeas (via SiBBr)",
+          "url": "https://specieslist.sibbr.gov.br/speciesListItem/list/drt1627918745098"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Cache local do SiBBr drt1627918745098 ('Lista CITES. Plantae_orquídeas_Appendix II'): item 'Cattleya leopoldii', nome científico aceito Cattleya tigrina A.Rich., Current Listing II. 'Todas as orquídeas' e a explicação do Apêndice II são do texto geral da CITES (página bloqueada, 403): revisar. | validador: conferido só na cópia local do SiBBr (site dá 403)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/108385458/large.jpeg",
+          "alt": "Um buquê denso de flores vermelho-alaranjadas com pintas escuras e labelos lilás, iluminado pelo sol. Em primeiro plano há uma samambaia verde, e ao fundo, folhas e galhos da mata.\n\nFoto: Lucas Kaminski (CC BY), via iNaturalist: https://www.inaturalist.org/observations/67131408"
+        },
+        "bluesky": {
+          "principal": "🌸 Catleia-tigrina\n🔬 Cattleya tigrina\n🌳 Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 Como todas as orquídeas, está no Apêndice II da CITES, que controla o comércio internacional.",
+          "resposta": "📚 Fonte: CITES – orquídeas (via SiBBr)\nhttps://specieslist.sibbr.gov.br/speciesListItem/list/drt1627918745098\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/861250\n📷 Lucas Kaminski (CC BY)"
+        },
+        "x": "🌸 Catleia-tigrina (Cattleya tigrina)\n\n💡 Como todas as orquídeas, está no Apêndice II da CITES, que controla o comércio internacional.",
+        "threads": "🌸 Catleia-tigrina\n🔬 Cattleya tigrina\n🌳 Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 O Apêndice II reúne espécies que podem ficar ameaçadas se o comércio não for regulado. Para sair do país, a planta precisa de licença. Na lista da CITES ela ainda aparece com o nome antigo, Cattleya leopoldii.",
+        "mastodon": "🌸 Catleia-tigrina\n🔬 Cattleya tigrina\n🌳 Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 O Apêndice II reúne espécies que podem ficar ameaçadas se o comércio não for regulado. Para sair do país, a planta precisa de licença. Na lista da CITES ela ainda aparece com o nome antigo, Cattleya leopoldii.\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica",
+        "instagram": "🌸 Catleia-tigrina\n🔬 Cattleya tigrina\n🌳 Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 O Apêndice II reúne espécies que podem ficar ameaçadas se o comércio não for regulado. Para sair do país, a planta precisa de licença. Na lista da CITES ela ainda aparece com o nome antigo, Cattleya leopoldii.\n\n📚 Fontes:\nCITES – orquídeas (via SiBBr): https://specieslist.sibbr.gov.br/speciesListItem/list/drt1627918745098\n📷 Lucas Kaminski (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica"
+      }
+    },
+    {
+      "id": "catleia-tigrina-17",
+      "categoria": "como-ajudar",
+      "curto": "Quer uma catleia em casa? Prefira mudas feitas em laboratório e nunca tire orquídeas da mata.",
+      "longo": "A espécie vem sofrendo grandes perdas na natureza, e a beleza das flores atrai colecionadores e extrativistas. Técnicas de cultivo em frasco produzem mudas sem retirar plantas do ambiente.",
+      "fontes": [
+        {
+          "titulo": "Ciência Rural (Menezes-Sá et al., 2022)",
+          "url": "https://www.scielo.br/j/cr/a/pXrHpCgSbPFmHPg3Q8hbCZv/?lang=en"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Menezes-Sá et al. 2022: espécie com perdas severas no habitat natural; exuberância das flores atrai decoradores, colecionadores, orquidófilos e extrativistas; propagação in vitro como forma de conservação. A recomendação de compra é síntese do agente: revisar."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/28934025/large.jpeg",
+          "alt": "Flores de pétalas cor de vinho com pintinhas escuras e labelo rosa-choque aparecem entre galhos finos e acinzentados. Atrás, folhas largas e verdes da própria orquídea e o mato desfocado.\n\nFoto: Kahio Tiberio Mazon (CC0), via iNaturalist: https://www.inaturalist.org/observations/18882117"
+        },
+        "bluesky": {
+          "principal": "🌸 Catleia-tigrina\n🔬 Cattleya tigrina\n🌳 Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 Quer uma catleia em casa? Prefira mudas feitas em laboratório e nunca tire orquídeas da mata.",
+          "resposta": "📚 Fonte: Ciência Rural (Menezes-Sá et al., 2022)\nhttps://www.scielo.br/j/cr/a/pXrHpCgSbPFmHPg3Q8hbCZv/?lang=en\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/861250\n📷 Kahio Tiberio Mazon (CC0)"
+        },
+        "x": "🌸 Catleia-tigrina (Cattleya tigrina)\n\n💡 Quer uma catleia em casa? Prefira mudas feitas em laboratório e nunca tire orquídeas da mata.",
+        "threads": "🌸 Catleia-tigrina\n🔬 Cattleya tigrina\n🌳 Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 A espécie vem sofrendo grandes perdas na natureza, e a beleza das flores atrai colecionadores e extrativistas. Técnicas de cultivo em frasco produzem mudas sem retirar plantas do ambiente.",
+        "mastodon": "🌸 Catleia-tigrina\n🔬 Cattleya tigrina\n🌳 Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 A espécie vem sofrendo grandes perdas na natureza, e a beleza das flores atrai colecionadores e extrativistas. Técnicas de cultivo em frasco produzem mudas sem retirar plantas do ambiente.\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica",
+        "instagram": "🌸 Catleia-tigrina\n🔬 Cattleya tigrina\n🌳 Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 A espécie vem sofrendo grandes perdas na natureza, e a beleza das flores atrai colecionadores e extrativistas. Técnicas de cultivo em frasco produzem mudas sem retirar plantas do ambiente.\n\n📚 Fontes:\nCiência Rural (Menezes-Sá et al., 2022): https://www.scielo.br/j/cr/a/pXrHpCgSbPFmHPg3Q8hbCZv/?lang=en\n📷 Kahio Tiberio Mazon (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica"
+      }
+    }
+  ],
+  "atualizado_em": "2026-12-10",
+  "inaturalist_taxon_id": 861250,
+  "ids": {
+    "jbrj": "11345",
+    "inaturalist": 861250,
+    "wikidata": "Q1596365"
+  }
+}

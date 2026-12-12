@@ -1,0 +1,519 @@
+{
+  "id": "coroa-de-frade-glauca",
+  "nome": "coroa-de-frade-glauca",
+  "artigo": "a",
+  "cientifico": "Melocactus glaucescens",
+  "grupo": "planta",
+  "emoji": "🌵",
+  "tipo": "surpresa",
+  "outros_nomes": [
+    "coroa-de-frade"
+  ],
+  "biomas": [
+    "Caatinga"
+  ],
+  "endemica_brasil": true,
+  "status_brasil": {
+    "sigla": "EN",
+    "fonte": {
+      "titulo": "Portaria GM/MMA 1.783/2026",
+      "url": "https://dados.mma.gov.br/dataset/41a79b71-445f-4a6a-8c70-d46af991292a/resource/c724ad59-cf6d-4cf8-a513-997e927260e2/download/portaria_gm_mma_1783_2026_dou.pdf"
+    },
+    "nota": "Em Perigo (EN) na lista nacional da flora ameaçada vigente (Portaria GM/MMA 1.783/2026), conferido em 10/12/2026 na cópia em texto da portaria (lotes/fotos-tmp/_scripts_agente_onda01_c/p1783.txt: 'Melocactus glaucescens EN', família Cactaceae). Nome aceito (Melocactus glaucescens Buining & Brederoo), endemismo, estado (BA), domínio (Caatinga), forma de vida (subarbusto suculento), substrato (rupícola e terrícola) e vegetação (Caatinga stricto sensu, carrasco, vegetação sobre afloramentos rochosos) pelos dados da Flora e Funga do Brasil (FB1573, cópia local do IPT do JBRJ em fontes/jbrj-cache). O PAN Cactáceas (ICMBio, 2011) a trata como Criticamente em Perigo (avaliação antiga) e endêmica da Bahia. 'Coroa-de-frade-glauca' é o nome da base (SiBBr); 'coroa-de-frade' é o nome genérico do gênero (usado no PAN), sem fonte específica para esta espécie: conferir."
+  },
+  "inaturalist_taxon_id": 440354,
+  "fotos": [
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/245151256/large.jpeg",
+      "autor": "Alexandre S. Michelotto",
+      "licenca": "cc-by-sa",
+      "link": "https://www.inaturalist.org/observations/142951988",
+      "largura": 1932,
+      "altura": 2048,
+      "descricao": "Uma coroa-de-frade arredondada, de corpo verde-azulado com costelas cobertas de espinhos claros e finos, cresce entre pedras avermelhadas. No topo, um cefálio pequeno e escuro tem frutos cor-de-rosa em forma de dedo."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/312011193/large.jpg",
+      "autor": "Rosario Douglas",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/179234217",
+      "largura": 2048,
+      "altura": 1371,
+      "descricao": "Uma coroa-de-frade verde-clara, com costelas largas e espinhos acinzentados, cresce no chão entre lajes de pedra e capim seco. No alto, o cefálio forma uma cúpula alta e esbranquiçada, de aspecto lanoso."
+    }
+  ],
+  "fatos": [
+    {
+      "id": "coroa-de-frade-glauca-01",
+      "categoria": "ciencia",
+      "curto": "O DNA do cloroplasto desta coroa-de-frade perdeu genes considerados essenciais para as plantas.",
+      "longo": "Em 2022, pesquisadores sequenciaram o plastoma, o genoma do cloroplasto, da espécie. O estudo, publicado na revista Planta, descreve traços evolutivos únicos e a perda de genes de RNA transportador (tRNA) tidos como essenciais.",
+      "fontes": [
+        {
+          "titulo": "Planta (Dalla Costa et al., 2022)",
+          "url": "https://doi.org/10.1007/s00425-022-03841-2"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "metadados do artigo na Crossref (api.crossref.org/works/10.1007/s00425-022-03841-2): título 'The plastome of Melocactus glaucescens... reveals unique evolutionary features and loss of essential tRNA genes', Planta 255:57, 2022. Só título e metadados lidos; o resumo não abriu (Springer/EBI fora) | validador: conferido na fonte: resumo lido pela API da Europe PMC (perda de três genes de tRNA, o que sugere importação de tRNAs do citosol, e de genes ndh; plastoma mais divergente de Cactaceae sequenciado)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/245151256/large.jpeg",
+          "alt": "Uma coroa-de-frade arredondada, de corpo verde-azulado com costelas cobertas de espinhos claros e finos, cresce entre pedras avermelhadas. No topo, um cefálio pequeno e escuro tem frutos cor-de-rosa em forma de dedo.\n\nFoto: Alexandre S. Michelotto (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/142951988"
+        },
+        "bluesky": {
+          "principal": "🌵 Coroa-de-frade-glauca\n🔬 Melocactus glaucescens\n🌳 Caatinga\n🛡️ Em perigo no Brasil\n\n💡 O DNA do cloroplasto desta coroa-de-frade perdeu genes considerados essenciais para as plantas.",
+          "resposta": "📚 Fonte: Planta (Dalla Costa et al., 2022)\nhttps://doi.org/10.1007/s00425-022-03841-2\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/440354\n📷 Alexandre S. Michelotto (CC BY-SA)"
+        },
+        "x": "🌵 Coroa-de-frade-glauca (Melocactus glaucescens)\n\n💡 O DNA do cloroplasto desta coroa-de-frade perdeu genes considerados essenciais para as plantas.",
+        "threads": "🌵 Coroa-de-frade-glauca\n🔬 Melocactus glaucescens\n🌳 Caatinga\n🛡️ Em perigo no Brasil\n\n💡 Em 2022, pesquisadores sequenciaram o plastoma, o genoma do cloroplasto, da espécie. O estudo, publicado na revista Planta, descreve traços evolutivos únicos e a perda de genes de RNA transportador (tRNA) tidos como essenciais.",
+        "mastodon": "🌵 Coroa-de-frade-glauca\n🔬 Melocactus glaucescens\n🌳 Caatinga\n🛡️ Em perigo no Brasil\n\n💡 Em 2022, pesquisadores sequenciaram o plastoma, o genoma do cloroplasto, da espécie. O estudo, publicado na revista Planta, descreve traços evolutivos únicos e a perda de genes de RNA transportador (tRNA) tidos como essenciais.\n\n#BiodiversidadeBrasileira #Plantas #Caatinga",
+        "instagram": "🌵 Coroa-de-frade-glauca\n🔬 Melocactus glaucescens\n🌳 Caatinga\n🛡️ Em perigo no Brasil\n\n💡 Em 2022, pesquisadores sequenciaram o plastoma, o genoma do cloroplasto, da espécie. O estudo, publicado na revista Planta, descreve traços evolutivos únicos e a perda de genes de RNA transportador (tRNA) tidos como essenciais.\n\n📚 Fontes:\nPlanta (Dalla Costa et al., 2022): https://doi.org/10.1007/s00425-022-03841-2\n📷 Alexandre S. Michelotto (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Caatinga"
+      }
+    },
+    {
+      "id": "coroa-de-frade-glauca-02",
+      "categoria": "aparencia",
+      "curto": "No alto do caule verde-claro cresce o cefálio, uma coroa branca que dá à planta grande valor ornamental.",
+      "longo": "Na natureza ela não se ramifica nem solta brotos laterais, a não ser quando é ferida. Por isso, cada planta arrancada é um indivíduo inteiro a menos na população.",
+      "fontes": [
+        {
+          "titulo": "Frontiers in Plant Science (2021)",
+          "url": "https://www.frontiersin.org/articles/10.3389/fpls.2021.697556/full"
+        },
+        {
+          "titulo": "ICMBio – PAN Cactáceas",
+          "url": "https://ava.icmbio.gov.br/pluginfile.php/4592/mod_data/content/13825/livro_cactaceas_web.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Torres-Silva et al. 2021, Introdução: caule verde-claro, cefálio branco, alto valor ornamental, não ramifica sem lesão; PAN Cactáceas: extrativismo remove indivíduos inteiros (Fonseca 2004), afetando M. glaucescens"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/312011193/large.jpg",
+          "alt": "Uma coroa-de-frade verde-clara, com costelas largas e espinhos acinzentados, cresce no chão entre lajes de pedra e capim seco. No alto, o cefálio forma uma cúpula alta e esbranquiçada, de aspecto lanoso.\n\nFoto: Rosario Douglas (CC BY), via iNaturalist: https://www.inaturalist.org/observations/179234217"
+        },
+        "bluesky": {
+          "principal": "🌵 Coroa-de-frade-glauca\n🔬 Melocactus glaucescens\n🌳 Caatinga\n🛡️ Em perigo no Brasil\n\n💡 No alto do caule verde-claro cresce o cefálio, uma coroa branca que dá à planta grande valor ornamental.",
+          "resposta": "📚 Fonte: Frontiers in Plant Science (2021)\nhttps://www.frontiersin.org/articles/10.3389/fpls.2021.697556/full\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/440354\n📷 Rosario Douglas (CC BY)"
+        },
+        "x": "🌵 Coroa-de-frade-glauca (Melocactus glaucescens)\n\n💡 No alto do caule verde-claro cresce o cefálio, uma coroa branca que dá à planta grande valor ornamental.",
+        "threads": "🌵 Coroa-de-frade-glauca\n🔬 Melocactus glaucescens\n🌳 Caatinga\n🛡️ Em perigo no Brasil\n\n💡 Na natureza ela não se ramifica nem solta brotos laterais, a não ser quando é ferida. Por isso, cada planta arrancada é um indivíduo inteiro a menos na população.",
+        "mastodon": "🌵 Coroa-de-frade-glauca\n🔬 Melocactus glaucescens\n🌳 Caatinga\n🛡️ Em perigo no Brasil\n\n💡 Na natureza ela não se ramifica nem solta brotos laterais, a não ser quando é ferida. Por isso, cada planta arrancada é um indivíduo inteiro a menos na população.\n\n#BiodiversidadeBrasileira #Plantas #Caatinga",
+        "instagram": "🌵 Coroa-de-frade-glauca\n🔬 Melocactus glaucescens\n🌳 Caatinga\n🛡️ Em perigo no Brasil\n\n💡 Na natureza ela não se ramifica nem solta brotos laterais, a não ser quando é ferida. Por isso, cada planta arrancada é um indivíduo inteiro a menos na população.\n\n📚 Fontes:\nFrontiers in Plant Science (2021): https://www.frontiersin.org/articles/10.3389/fpls.2021.697556/full\nICMBio – PAN Cactáceas: https://ava.icmbio.gov.br/pluginfile.php/4592/mod_data/content/13825/livro_cactaceas_web.pdf\n📷 Rosario Douglas (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Caatinga"
+      }
+    },
+    {
+      "id": "coroa-de-frade-glauca-03",
+      "categoria": "curiosidade",
+      "curto": "A Bahia é o maior centro de diversidade das coroas-de-frade: tem 18 espécies, e esta só existe lá.",
+      "longo": "O gênero Melocactus tem cerca de 37 espécies, e sua maior diversidade está na Bahia e no norte de Minas Gerais. Das 18 espécies baianas, onze são exclusivas do estado, entre elas a coroa-de-frade-glauca.",
+      "fontes": [
+        {
+          "titulo": "ICMBio – PAN Cactáceas",
+          "url": "https://ava.icmbio.gov.br/pluginfile.php/4592/mod_data/content/13825/livro_cactaceas_web.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "PAN Cactáceas (ICMBio 2011), texto extraído do PDF: gênero com 37 espécies, maior centro de diversidade Bahia e norte de MG; na Bahia 18 espécies e seis subespécies, onze e quatro endêmicas, incluindo M. glaucescens (Machado 2009)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/245151256/large.jpeg",
+          "alt": "Uma coroa-de-frade arredondada, de corpo verde-azulado com costelas cobertas de espinhos claros e finos, cresce entre pedras avermelhadas. No topo, um cefálio pequeno e escuro tem frutos cor-de-rosa em forma de dedo.\n\nFoto: Alexandre S. Michelotto (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/142951988"
+        },
+        "bluesky": {
+          "principal": "🌵 Coroa-de-frade-glauca\n🔬 Melocactus glaucescens\n🌳 Caatinga\n🛡️ Em perigo no Brasil\n\n💡 A Bahia é o maior centro de diversidade das coroas-de-frade: tem 18 espécies, e esta só existe lá.",
+          "resposta": "📚 Fonte: ICMBio – PAN Cactáceas\nhttps://ava.icmbio.gov.br/pluginfile.php/4592/mod_data/content/13825/livro_cactaceas_web.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/440354\n📷 Alexandre S. Michelotto (CC BY-SA)"
+        },
+        "x": "🌵 Coroa-de-frade-glauca (Melocactus glaucescens)\n\n💡 A Bahia é o maior centro de diversidade das coroas-de-frade: tem 18 espécies, e esta só existe lá.",
+        "threads": "🌵 Coroa-de-frade-glauca\n🔬 Melocactus glaucescens\n🌳 Caatinga\n🛡️ Em perigo no Brasil\n\n💡 O gênero Melocactus tem cerca de 37 espécies, e sua maior diversidade está na Bahia e no norte de Minas Gerais. Das 18 espécies baianas, onze são exclusivas do estado, entre elas a coroa-de-frade-glauca.",
+        "mastodon": "🌵 Coroa-de-frade-glauca\n🔬 Melocactus glaucescens\n🌳 Caatinga\n🛡️ Em perigo no Brasil\n\n💡 O gênero Melocactus tem cerca de 37 espécies, e sua maior diversidade está na Bahia e no norte de Minas Gerais. Das 18 espécies baianas, onze são exclusivas do estado, entre elas a coroa-de-frade-glauca.\n\n#BiodiversidadeBrasileira #Plantas #Caatinga",
+        "instagram": "🌵 Coroa-de-frade-glauca\n🔬 Melocactus glaucescens\n🌳 Caatinga\n🛡️ Em perigo no Brasil\n\n💡 O gênero Melocactus tem cerca de 37 espécies, e sua maior diversidade está na Bahia e no norte de Minas Gerais. Das 18 espécies baianas, onze são exclusivas do estado, entre elas a coroa-de-frade-glauca.\n\n📚 Fontes:\nICMBio – PAN Cactáceas: https://ava.icmbio.gov.br/pluginfile.php/4592/mod_data/content/13825/livro_cactaceas_web.pdf\n📷 Alexandre S. Michelotto (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Caatinga"
+      }
+    },
+    {
+      "id": "coroa-de-frade-glauca-04",
+      "categoria": "reproducao",
+      "curto": "Floresce quase o ano inteiro, com pequenas pausas, e dá frutos em dois ciclos por ano.",
+      "longo": "O padrão foi descrito em estudos de fenologia das coroas-de-frade da Bahia. Uma parente da mesma região, M. ernestii, floresce e frutifica só uma vez por ano.",
+      "fontes": [
+        {
+          "titulo": "ICMBio – PAN Cactáceas",
+          "url": "https://ava.icmbio.gov.br/pluginfile.php/4592/mod_data/content/13825/livro_cactaceas_web.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "PAN Cactáceas: 'Melocactus glaucescens produz flores durante todo o ano, com pequenas interrupções', frutificação subanual com dois ciclos por ano; M. ernestii anual (Fonseca et al. 2008; Locatelli & Machado 1999)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/312011193/large.jpg",
+          "alt": "Uma coroa-de-frade verde-clara, com costelas largas e espinhos acinzentados, cresce no chão entre lajes de pedra e capim seco. No alto, o cefálio forma uma cúpula alta e esbranquiçada, de aspecto lanoso.\n\nFoto: Rosario Douglas (CC BY), via iNaturalist: https://www.inaturalist.org/observations/179234217"
+        },
+        "bluesky": {
+          "principal": "🌵 Coroa-de-frade-glauca\n🔬 Melocactus glaucescens\n🌳 Caatinga\n🛡️ Em perigo no Brasil\n\n💡 Floresce quase o ano inteiro, com pequenas pausas, e dá frutos em dois ciclos por ano.",
+          "resposta": "📚 Fonte: ICMBio – PAN Cactáceas\nhttps://ava.icmbio.gov.br/pluginfile.php/4592/mod_data/content/13825/livro_cactaceas_web.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/440354\n📷 Rosario Douglas (CC BY)"
+        },
+        "x": "🌵 Coroa-de-frade-glauca (Melocactus glaucescens)\n\n💡 Floresce quase o ano inteiro, com pequenas pausas, e dá frutos em dois ciclos por ano.",
+        "threads": "🌵 Coroa-de-frade-glauca\n🔬 Melocactus glaucescens\n🌳 Caatinga\n🛡️ Em perigo no Brasil\n\n💡 O padrão foi descrito em estudos de fenologia das coroas-de-frade da Bahia. Uma parente da mesma região, M. ernestii, floresce e frutifica só uma vez por ano.",
+        "mastodon": "🌵 Coroa-de-frade-glauca\n🔬 Melocactus glaucescens\n🌳 Caatinga\n🛡️ Em perigo no Brasil\n\n💡 O padrão foi descrito em estudos de fenologia das coroas-de-frade da Bahia. Uma parente da mesma região, M. ernestii, floresce e frutifica só uma vez por ano.\n\n#BiodiversidadeBrasileira #Plantas #Caatinga",
+        "instagram": "🌵 Coroa-de-frade-glauca\n🔬 Melocactus glaucescens\n🌳 Caatinga\n🛡️ Em perigo no Brasil\n\n💡 O padrão foi descrito em estudos de fenologia das coroas-de-frade da Bahia. Uma parente da mesma região, M. ernestii, floresce e frutifica só uma vez por ano.\n\n📚 Fontes:\nICMBio – PAN Cactáceas: https://ava.icmbio.gov.br/pluginfile.php/4592/mod_data/content/13825/livro_cactaceas_web.pdf\n📷 Rosario Douglas (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Caatinga"
+      }
+    },
+    {
+      "id": "coroa-de-frade-glauca-05",
+      "categoria": "conservacao",
+      "curto": "Só é conhecida em poucas áreas pequenas perto de Morro do Chapéu, na Bahia, e está Em Perigo na lista nacional.",
+      "longo": "O plano nacional para as cactáceas a descreve como conhecida em poucas áreas pequenas. Entre 2000 e 2003, quatro novas localidades foram achadas a 40 e 80 km da área conhecida, o que trouxe algum otimismo.",
+      "fontes": [
+        {
+          "titulo": "ICMBio – PAN Cactáceas",
+          "url": "https://ava.icmbio.gov.br/pluginfile.php/4592/mod_data/content/13825/livro_cactaceas_web.pdf"
+        },
+        {
+          "titulo": "Portaria GM/MMA 1.783/2026",
+          "url": "https://dados.mma.gov.br/dataset/41a79b71-445f-4a6a-8c70-d46af991292a/resource/c724ad59-cf6d-4cf8-a513-997e927260e2/download/portaria_gm_mma_1783_2026_dou.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "PAN: 'conhecidos a partir de uma a cinco pequenas áreas cada um' (grupo que inclui M. glaucescens); descoberta entre 2000 e 2003 de quatro localidades a 40 e 80 km; Portaria 1.783/2026: EN (texto da portaria). Proximidade de Morro do Chapéu pelo PAN (localidade típica no parque estadual e Lajedo Bordado)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/245151256/large.jpeg",
+          "alt": "Uma coroa-de-frade arredondada, de corpo verde-azulado com costelas cobertas de espinhos claros e finos, cresce entre pedras avermelhadas. No topo, um cefálio pequeno e escuro tem frutos cor-de-rosa em forma de dedo.\n\nFoto: Alexandre S. Michelotto (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/142951988"
+        },
+        "bluesky": {
+          "principal": "🌵 Coroa-de-frade-glauca\n🔬 Melocactus glaucescens\n🌳 Caatinga\n🛡️ Em perigo no Brasil\n\n💡 Só é conhecida em poucas áreas pequenas perto de Morro do Chapéu, na Bahia, e está Em Perigo na lista nacional.",
+          "resposta": "📚 Fonte: ICMBio – PAN Cactáceas\nhttps://ava.icmbio.gov.br/pluginfile.php/4592/mod_data/content/13825/livro_cactaceas_web.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/440354\n📷 Alexandre S. Michelotto (CC BY-SA)"
+        },
+        "x": "🌵 Coroa-de-frade-glauca (Melocactus glaucescens)\n\n💡 Só é conhecida em poucas áreas pequenas perto de Morro do Chapéu, na Bahia, e está Em Perigo na lista nacional.",
+        "threads": "🌵 Coroa-de-frade-glauca\n🔬 Melocactus glaucescens\n🌳 Caatinga\n🛡️ Em perigo no Brasil\n\n💡 O plano nacional para as cactáceas a descreve como conhecida em poucas áreas pequenas. Entre 2000 e 2003, quatro novas localidades foram achadas a 40 e 80 km da área conhecida, o que trouxe algum otimismo.",
+        "mastodon": "🌵 Coroa-de-frade-glauca\n🔬 Melocactus glaucescens\n🌳 Caatinga\n🛡️ Em perigo no Brasil\n\n💡 O plano nacional para as cactáceas a descreve como conhecida em poucas áreas pequenas. Entre 2000 e 2003, quatro novas localidades foram achadas a 40 e 80 km da área conhecida, o que trouxe algum otimismo.\n\n#BiodiversidadeBrasileira #Plantas #Caatinga",
+        "instagram": "🌵 Coroa-de-frade-glauca\n🔬 Melocactus glaucescens\n🌳 Caatinga\n🛡️ Em perigo no Brasil\n\n💡 O plano nacional para as cactáceas a descreve como conhecida em poucas áreas pequenas. Entre 2000 e 2003, quatro novas localidades foram achadas a 40 e 80 km da área conhecida, o que trouxe algum otimismo.\n\n📚 Fontes:\nICMBio – PAN Cactáceas: https://ava.icmbio.gov.br/pluginfile.php/4592/mod_data/content/13825/livro_cactaceas_web.pdf\nPortaria GM/MMA 1.783/2026: https://dados.mma.gov.br/dataset/41a79b71-445f-4a6a-8c70-d46af991292a/resource/c724ad59-cf6d-4cf8-a513-997e927260e2/download/portaria_gm_mma_1783_2026_dou.pdf\n📷 Alexandre S. Michelotto (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Caatinga"
+      }
+    },
+    {
+      "id": "coroa-de-frade-glauca-06",
+      "categoria": "aparencia",
+      "curto": "Por dentro, o caule é formado sobretudo por um tecido que armazena água.",
+      "longo": "Um estudo de anatomia mostrou que esse parênquima aquífero, junto com a epiderme e a camada logo abaixo dela, dá sustentação ao corpo da planta. Os espinhos foram a única parte em que os pesquisadores detectaram lignina, a substância que endurece a madeira.",
+      "fontes": [
+        {
+          "titulo": "Frontiers in Plant Science (2020)",
+          "url": "https://www.frontiersin.org/articles/10.3389/fpls.2020.01314/full"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Torres-Silva et al. 2020: caule 'consists mostly of water-storage aquifer parenchyma tissue'; sustentação atribuída à água do parênquima, epiderme e hipoderme; lignina detectada só nos espinhos de M. glaucescens (Fig. 3D). Plantas cultivadas in vitro"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/312011193/large.jpg",
+          "alt": "Uma coroa-de-frade verde-clara, com costelas largas e espinhos acinzentados, cresce no chão entre lajes de pedra e capim seco. No alto, o cefálio forma uma cúpula alta e esbranquiçada, de aspecto lanoso.\n\nFoto: Rosario Douglas (CC BY), via iNaturalist: https://www.inaturalist.org/observations/179234217"
+        },
+        "bluesky": {
+          "principal": "🌵 Coroa-de-frade-glauca\n🔬 Melocactus glaucescens\n🌳 Caatinga\n🛡️ Em perigo no Brasil\n\n💡 Por dentro, o caule é formado sobretudo por um tecido que armazena água.",
+          "resposta": "📚 Fonte: Frontiers in Plant Science (2020)\nhttps://www.frontiersin.org/articles/10.3389/fpls.2020.01314/full\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/440354\n📷 Rosario Douglas (CC BY)"
+        },
+        "x": "🌵 Coroa-de-frade-glauca (Melocactus glaucescens)\n\n💡 Por dentro, o caule é formado sobretudo por um tecido que armazena água.",
+        "threads": "🌵 Coroa-de-frade-glauca\n🔬 Melocactus glaucescens\n🌳 Caatinga\n🛡️ Em perigo no Brasil\n\n💡 Um estudo de anatomia mostrou que esse parênquima aquífero, junto com a epiderme e a camada logo abaixo dela, dá sustentação ao corpo da planta. Os espinhos foram a única parte em que os pesquisadores detectaram lignina, a substância que endurece a madeira.",
+        "mastodon": "🌵 Coroa-de-frade-glauca\n🔬 Melocactus glaucescens\n🌳 Caatinga\n🛡️ Em perigo no Brasil\n\n💡 Um estudo de anatomia mostrou que esse parênquima aquífero, junto com a epiderme e a camada logo abaixo dela, dá sustentação ao corpo da planta. Os espinhos foram a única parte em que os pesquisadores detectaram lignina, a substância que endurece a madeira.\n\n#BiodiversidadeBrasileira #Plantas #Caatinga",
+        "instagram": "🌵 Coroa-de-frade-glauca\n🔬 Melocactus glaucescens\n🌳 Caatinga\n🛡️ Em perigo no Brasil\n\n💡 Um estudo de anatomia mostrou que esse parênquima aquífero, junto com a epiderme e a camada logo abaixo dela, dá sustentação ao corpo da planta. Os espinhos foram a única parte em que os pesquisadores detectaram lignina, a substância que endurece a madeira.\n\n📚 Fontes:\nFrontiers in Plant Science (2020): https://www.frontiersin.org/articles/10.3389/fpls.2020.01314/full\n📷 Rosario Douglas (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Caatinga"
+      }
+    },
+    {
+      "id": "coroa-de-frade-glauca-07",
+      "categoria": "ciencia",
+      "curto": "Na Bahia, pesquisadores criaram técnicas para multiplicar a espécie em laboratório e guardá-la viva em tubos de ensaio.",
+      "longo": "Pontas de brotos foram mantidas in vitro por cerca de 180 dias, com açúcar e manitol no meio de cultura e temperatura de 25 °C. É uma forma de produzir mudas e guardar a diversidade da espécie sem tirar plantas da natureza.",
+      "fontes": [
+        {
+          "titulo": "ICMBio – PAN Cactáceas",
+          "url": "https://ava.icmbio.gov.br/pluginfile.php/4592/mod_data/content/13825/livro_cactaceas_web.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "PAN Cactáceas: protocolos de micropropagação e conservação in vitro (Resende 2010, UEFS), ápices de M. glaucescens conservados por 180 dias com reguladores e agentes osmóticos (manitol com sacarose), 25 °C"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/245151256/large.jpeg",
+          "alt": "Uma coroa-de-frade arredondada, de corpo verde-azulado com costelas cobertas de espinhos claros e finos, cresce entre pedras avermelhadas. No topo, um cefálio pequeno e escuro tem frutos cor-de-rosa em forma de dedo.\n\nFoto: Alexandre S. Michelotto (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/142951988"
+        },
+        "bluesky": {
+          "principal": "🌵 Coroa-de-frade-glauca\n🔬 Melocactus glaucescens\n🌳 Caatinga\n🛡️ Em perigo no Brasil\n\n💡 Na Bahia, pesquisadores criaram técnicas para multiplicar a espécie em laboratório e guardá-la viva em tubos de ensaio.",
+          "resposta": "📚 Fonte: ICMBio – PAN Cactáceas\nhttps://ava.icmbio.gov.br/pluginfile.php/4592/mod_data/content/13825/livro_cactaceas_web.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/440354\n📷 Alexandre S. Michelotto (CC BY-SA)"
+        },
+        "x": "🌵 Coroa-de-frade-glauca (Melocactus glaucescens)\n\n💡 Na Bahia, pesquisadores criaram técnicas para multiplicar a espécie em laboratório e guardá-la viva em tubos de ensaio.",
+        "threads": "🌵 Coroa-de-frade-glauca\n🔬 Melocactus glaucescens\n🌳 Caatinga\n🛡️ Em perigo no Brasil\n\n💡 Pontas de brotos foram mantidas in vitro por cerca de 180 dias, com açúcar e manitol no meio de cultura e temperatura de 25 °C. É uma forma de produzir mudas e guardar a diversidade da espécie sem tirar plantas da natureza.",
+        "mastodon": "🌵 Coroa-de-frade-glauca\n🔬 Melocactus glaucescens\n🌳 Caatinga\n🛡️ Em perigo no Brasil\n\n💡 Pontas de brotos foram mantidas in vitro por cerca de 180 dias, com açúcar e manitol no meio de cultura e temperatura de 25 °C. É uma forma de produzir mudas e guardar a diversidade da espécie sem tirar plantas da natureza.\n\n#BiodiversidadeBrasileira #Plantas #Caatinga",
+        "instagram": "🌵 Coroa-de-frade-glauca\n🔬 Melocactus glaucescens\n🌳 Caatinga\n🛡️ Em perigo no Brasil\n\n💡 Pontas de brotos foram mantidas in vitro por cerca de 180 dias, com açúcar e manitol no meio de cultura e temperatura de 25 °C. É uma forma de produzir mudas e guardar a diversidade da espécie sem tirar plantas da natureza.\n\n📚 Fontes:\nICMBio – PAN Cactáceas: https://ava.icmbio.gov.br/pluginfile.php/4592/mod_data/content/13825/livro_cactaceas_web.pdf\n📷 Alexandre S. Michelotto (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Caatinga"
+      }
+    },
+    {
+      "id": "coroa-de-frade-glauca-08",
+      "categoria": "conservacao",
+      "curto": "Coroas-de-frade são arrancadas inteiras para venda em beira de estrada e feiras, e espécies raras como esta sofrem mais.",
+      "longo": "O plano nacional cita a exploração de areais, a degradação do habitat, as queimadas na Caatinga e a coleta para comércio como ameaças ao gênero. Para espécies de distribuição restrita, como esta, a retirada de plantas inteiras pesa ainda mais.",
+      "fontes": [
+        {
+          "titulo": "ICMBio – PAN Cactáceas",
+          "url": "https://ava.icmbio.gov.br/pluginfile.php/4592/mod_data/content/13825/livro_cactaceas_web.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "PAN Cactáceas: ameaças ao gênero (areais, degradação, queimadas, coleta para comercialização em margens de rodovias e feiras livres); impacto potencializado por remoção de indivíduos inteiros, afetando M. glaucescens e M. paucispinus pela distribuição restrita"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/312011193/large.jpg",
+          "alt": "Uma coroa-de-frade verde-clara, com costelas largas e espinhos acinzentados, cresce no chão entre lajes de pedra e capim seco. No alto, o cefálio forma uma cúpula alta e esbranquiçada, de aspecto lanoso.\n\nFoto: Rosario Douglas (CC BY), via iNaturalist: https://www.inaturalist.org/observations/179234217"
+        },
+        "bluesky": {
+          "principal": "🌵 Coroa-de-frade-glauca\n🔬 Melocactus glaucescens\n🌳 Caatinga\n🛡️ Em perigo no Brasil\n\n💡 Coroas-de-frade são arrancadas inteiras para venda em beira de estrada e feiras, e espécies raras como esta sofrem mais.",
+          "resposta": "📚 Fonte: ICMBio – PAN Cactáceas\nhttps://ava.icmbio.gov.br/pluginfile.php/4592/mod_data/content/13825/livro_cactaceas_web.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/440354\n📷 Rosario Douglas (CC BY)"
+        },
+        "x": "🌵 Coroa-de-frade-glauca (Melocactus glaucescens)\n\n💡 Coroas-de-frade são arrancadas inteiras para venda em beira de estrada e feiras, e espécies raras como esta sofrem mais.",
+        "threads": "🌵 Coroa-de-frade-glauca\n🔬 Melocactus glaucescens\n🌳 Caatinga\n🛡️ Em perigo no Brasil\n\n💡 O plano nacional cita a exploração de areais, a degradação do habitat, as queimadas na Caatinga e a coleta para comércio como ameaças ao gênero. Para espécies de distribuição restrita, como esta, a retirada de plantas inteiras pesa ainda mais.",
+        "mastodon": "🌵 Coroa-de-frade-glauca\n🔬 Melocactus glaucescens\n🌳 Caatinga\n🛡️ Em perigo no Brasil\n\n💡 O plano nacional cita a exploração de areais, a degradação do habitat, as queimadas na Caatinga e a coleta para comércio como ameaças ao gênero. Para espécies de distribuição restrita, como esta, a retirada de plantas inteiras pesa ainda mais.\n\n#BiodiversidadeBrasileira #Plantas #Caatinga",
+        "instagram": "🌵 Coroa-de-frade-glauca\n🔬 Melocactus glaucescens\n🌳 Caatinga\n🛡️ Em perigo no Brasil\n\n💡 O plano nacional cita a exploração de areais, a degradação do habitat, as queimadas na Caatinga e a coleta para comércio como ameaças ao gênero. Para espécies de distribuição restrita, como esta, a retirada de plantas inteiras pesa ainda mais.\n\n📚 Fontes:\nICMBio – PAN Cactáceas: https://ava.icmbio.gov.br/pluginfile.php/4592/mod_data/content/13825/livro_cactaceas_web.pdf\n📷 Rosario Douglas (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Caatinga"
+      }
+    },
+    {
+      "id": "coroa-de-frade-glauca-09",
+      "categoria": "habitat",
+      "curto": "Cresce na Caatinga baiana, sobre afloramentos rochosos e em áreas de carrasco, tanto na rocha quanto no solo.",
+      "longo": "Segundo a Flora e Funga do Brasil, é uma suculenta de pequeno porte, classificada como subarbusto, e só ocorre na Bahia. Na região de Morro do Chapéu ela divide espaço com outras coroas-de-frade, como M. ernestii.",
+      "fontes": [
+        {
+          "titulo": "Flora e Funga do Brasil",
+          "url": "https://floradobrasil.jbrj.gov.br/FB1573"
+        },
+        {
+          "titulo": "ICMBio – PAN Cactáceas",
+          "url": "https://ava.icmbio.gov.br/pluginfile.php/4592/mod_data/content/13825/livro_cactaceas_web.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Flora e Funga (FB1573, dados do IPT em cópia local): BA, Caatinga, subarbusto suculento, rupícola e terrícola, Caatinga stricto sensu, carrasco, vegetação sobre afloramentos rochosos; PAN: M. ernestii e M. glaucescens em Morro do Chapéu"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/245151256/large.jpeg",
+          "alt": "Uma coroa-de-frade arredondada, de corpo verde-azulado com costelas cobertas de espinhos claros e finos, cresce entre pedras avermelhadas. No topo, um cefálio pequeno e escuro tem frutos cor-de-rosa em forma de dedo.\n\nFoto: Alexandre S. Michelotto (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/142951988"
+        },
+        "bluesky": {
+          "principal": "🌵 Coroa-de-frade-glauca\n🔬 Melocactus glaucescens\n🌳 Caatinga\n🛡️ Em perigo no Brasil\n\n💡 Cresce na Caatinga baiana, sobre afloramentos rochosos e em áreas de carrasco, tanto na rocha quanto no solo.",
+          "resposta": "📚 Fonte: Flora e Funga do Brasil\nhttps://floradobrasil.jbrj.gov.br/FB1573\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/440354\n📷 Alexandre S. Michelotto (CC BY-SA)"
+        },
+        "x": "🌵 Coroa-de-frade-glauca (Melocactus glaucescens)\n\n💡 Cresce na Caatinga baiana, sobre afloramentos rochosos e em áreas de carrasco, tanto na rocha quanto no solo.",
+        "threads": "🌵 Coroa-de-frade-glauca\n🔬 Melocactus glaucescens\n🌳 Caatinga\n🛡️ Em perigo no Brasil\n\n💡 Segundo a Flora e Funga do Brasil, é uma suculenta de pequeno porte, classificada como subarbusto, e só ocorre na Bahia. Na região de Morro do Chapéu ela divide espaço com outras coroas-de-frade, como M. ernestii.",
+        "mastodon": "🌵 Coroa-de-frade-glauca\n🔬 Melocactus glaucescens\n🌳 Caatinga\n🛡️ Em perigo no Brasil\n\n💡 Segundo a Flora e Funga do Brasil, é uma suculenta de pequeno porte, classificada como subarbusto, e só ocorre na Bahia. Na região de Morro do Chapéu ela divide espaço com outras coroas-de-frade, como M. ernestii.\n\n#BiodiversidadeBrasileira #Plantas #Caatinga",
+        "instagram": "🌵 Coroa-de-frade-glauca\n🔬 Melocactus glaucescens\n🌳 Caatinga\n🛡️ Em perigo no Brasil\n\n💡 Segundo a Flora e Funga do Brasil, é uma suculenta de pequeno porte, classificada como subarbusto, e só ocorre na Bahia. Na região de Morro do Chapéu ela divide espaço com outras coroas-de-frade, como M. ernestii.\n\n📚 Fontes:\nFlora e Funga do Brasil: https://floradobrasil.jbrj.gov.br/FB1573\nICMBio – PAN Cactáceas: https://ava.icmbio.gov.br/pluginfile.php/4592/mod_data/content/13825/livro_cactaceas_web.pdf\n📷 Alexandre S. Michelotto (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Caatinga"
+      }
+    },
+    {
+      "id": "coroa-de-frade-glauca-10",
+      "categoria": "conservacao",
+      "curto": "Levantamentos acharam poucas plantas por área e poucos jovens nascendo, sinal de que a população se renova devagar.",
+      "longo": "A avaliação ainda é preliminar. Já a parente M. ernestii, na mesma região, aparece em alta densidade e com jovens em vários microambientes, sobretudo sobre rocha exposta.",
+      "fontes": [
+        {
+          "titulo": "ICMBio – PAN Cactáceas",
+          "url": "https://ava.icmbio.gov.br/pluginfile.php/4592/mod_data/content/13825/livro_cactaceas_web.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "PAN Cactáceas: 'avaliação preliminar tem indicado uma densidade baixa de indivíduos de Melocactus glaucescens e pouco recrutamento'; M. ernestii em alta densidade (Romão et al. 2007)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/312011193/large.jpg",
+          "alt": "Uma coroa-de-frade verde-clara, com costelas largas e espinhos acinzentados, cresce no chão entre lajes de pedra e capim seco. No alto, o cefálio forma uma cúpula alta e esbranquiçada, de aspecto lanoso.\n\nFoto: Rosario Douglas (CC BY), via iNaturalist: https://www.inaturalist.org/observations/179234217"
+        },
+        "bluesky": {
+          "principal": "🌵 Coroa-de-frade-glauca\n🔬 Melocactus glaucescens\n🌳 Caatinga\n🛡️ Em perigo no Brasil\n\n💡 Levantamentos acharam poucas plantas por área e poucos jovens nascendo, sinal de que a população se renova devagar.",
+          "resposta": "📚 Fonte: ICMBio – PAN Cactáceas\nhttps://ava.icmbio.gov.br/pluginfile.php/4592/mod_data/content/13825/livro_cactaceas_web.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/440354\n📷 Rosario Douglas (CC BY)"
+        },
+        "x": "🌵 Coroa-de-frade-glauca (Melocactus glaucescens)\n\n💡 Levantamentos acharam poucas plantas por área e poucos jovens nascendo, sinal de que a população se renova devagar.",
+        "threads": "🌵 Coroa-de-frade-glauca\n🔬 Melocactus glaucescens\n🌳 Caatinga\n🛡️ Em perigo no Brasil\n\n💡 A avaliação ainda é preliminar. Já a parente M. ernestii, na mesma região, aparece em alta densidade e com jovens em vários microambientes, sobretudo sobre rocha exposta.",
+        "mastodon": "🌵 Coroa-de-frade-glauca\n🔬 Melocactus glaucescens\n🌳 Caatinga\n🛡️ Em perigo no Brasil\n\n💡 A avaliação ainda é preliminar. Já a parente M. ernestii, na mesma região, aparece em alta densidade e com jovens em vários microambientes, sobretudo sobre rocha exposta.\n\n#BiodiversidadeBrasileira #Plantas #Caatinga",
+        "instagram": "🌵 Coroa-de-frade-glauca\n🔬 Melocactus glaucescens\n🌳 Caatinga\n🛡️ Em perigo no Brasil\n\n💡 A avaliação ainda é preliminar. Já a parente M. ernestii, na mesma região, aparece em alta densidade e com jovens em vários microambientes, sobretudo sobre rocha exposta.\n\n📚 Fontes:\nICMBio – PAN Cactáceas: https://ava.icmbio.gov.br/pluginfile.php/4592/mod_data/content/13825/livro_cactaceas_web.pdf\n📷 Rosario Douglas (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Caatinga"
+      }
+    },
+    {
+      "id": "coroa-de-frade-glauca-11",
+      "categoria": "ciencia",
+      "curto": "Em testes, cerca de 64% das sementes germinaram com a temperatura alternando entre 25 °C e 30 °C.",
+      "longo": "Foi a condição que melhor estimulou a germinação nas coroas-de-frade de Morro do Chapéu testadas. Para guardar as sementes por até seis meses, o melhor resultado veio em temperatura ambiente, com sílica para manter tudo seco.",
+      "fontes": [
+        {
+          "titulo": "ICMBio – PAN Cactáceas",
+          "url": "https://ava.icmbio.gov.br/pluginfile.php/4592/mod_data/content/13825/livro_cactaceas_web.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "PAN Cactáceas: 25/30 °C alternada, germinabilidade média de 64% para M. glaucescens; armazenamento até seis meses melhor em temperatura ambiente com sílica (M. ernestii, M. glaucescens, M. × albicephalus)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/245151256/large.jpeg",
+          "alt": "Uma coroa-de-frade arredondada, de corpo verde-azulado com costelas cobertas de espinhos claros e finos, cresce entre pedras avermelhadas. No topo, um cefálio pequeno e escuro tem frutos cor-de-rosa em forma de dedo.\n\nFoto: Alexandre S. Michelotto (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/142951988"
+        },
+        "bluesky": {
+          "principal": "🌵 Coroa-de-frade-glauca\n🔬 Melocactus glaucescens\n🌳 Caatinga\n🛡️ Em perigo no Brasil\n\n💡 Em testes, cerca de 64% das sementes germinaram com a temperatura alternando entre 25 °C e 30 °C.",
+          "resposta": "📚 Fonte: ICMBio – PAN Cactáceas\nhttps://ava.icmbio.gov.br/pluginfile.php/4592/mod_data/content/13825/livro_cactaceas_web.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/440354\n📷 Alexandre S. Michelotto (CC BY-SA)"
+        },
+        "x": "🌵 Coroa-de-frade-glauca (Melocactus glaucescens)\n\n💡 Em testes, cerca de 64% das sementes germinaram com a temperatura alternando entre 25 °C e 30 °C.",
+        "threads": "🌵 Coroa-de-frade-glauca\n🔬 Melocactus glaucescens\n🌳 Caatinga\n🛡️ Em perigo no Brasil\n\n💡 Foi a condição que melhor estimulou a germinação nas coroas-de-frade de Morro do Chapéu testadas. Para guardar as sementes por até seis meses, o melhor resultado veio em temperatura ambiente, com sílica para manter tudo seco.",
+        "mastodon": "🌵 Coroa-de-frade-glauca\n🔬 Melocactus glaucescens\n🌳 Caatinga\n🛡️ Em perigo no Brasil\n\n💡 Foi a condição que melhor estimulou a germinação nas coroas-de-frade de Morro do Chapéu testadas. Para guardar as sementes por até seis meses, o melhor resultado veio em temperatura ambiente, com sílica para manter tudo seco.\n\n#BiodiversidadeBrasileira #Plantas #Caatinga",
+        "instagram": "🌵 Coroa-de-frade-glauca\n🔬 Melocactus glaucescens\n🌳 Caatinga\n🛡️ Em perigo no Brasil\n\n💡 Foi a condição que melhor estimulou a germinação nas coroas-de-frade de Morro do Chapéu testadas. Para guardar as sementes por até seis meses, o melhor resultado veio em temperatura ambiente, com sílica para manter tudo seco.\n\n📚 Fontes:\nICMBio – PAN Cactáceas: https://ava.icmbio.gov.br/pluginfile.php/4592/mod_data/content/13825/livro_cactaceas_web.pdf\n📷 Alexandre S. Michelotto (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Caatinga"
+      }
+    },
+    {
+      "id": "coroa-de-frade-glauca-12",
+      "categoria": "conservacao",
+      "curto": "Parte da pequena população do lugar onde ela foi descrita está protegida no Parque Estadual de Morro do Chapéu.",
+      "longo": "O plano nacional registra que ali a planta precisa ser protegida das queimadas. Também conta que, em 2011, houve uma tentativa do governo da Bahia de revogar o decreto de criação do parque.",
+      "fontes": [
+        {
+          "titulo": "ICMBio – PAN Cactáceas",
+          "url": "https://ava.icmbio.gov.br/pluginfile.php/4592/mod_data/content/13825/livro_cactaceas_web.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "PAN Cactáceas: proteção pelo Parque Estadual de Morro do Chapéu, que inclui parte da pequena população remanescente na localidade típica; proteção contra queimadas; tentativa de revogar o decreto (Decretos 12.744 e 12.810 de 2011); a tabela de UCs também lista a espécie no parque"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/312011193/large.jpg",
+          "alt": "Uma coroa-de-frade verde-clara, com costelas largas e espinhos acinzentados, cresce no chão entre lajes de pedra e capim seco. No alto, o cefálio forma uma cúpula alta e esbranquiçada, de aspecto lanoso.\n\nFoto: Rosario Douglas (CC BY), via iNaturalist: https://www.inaturalist.org/observations/179234217"
+        },
+        "bluesky": {
+          "principal": "🌵 Coroa-de-frade-glauca\n🔬 Melocactus glaucescens\n🌳 Caatinga\n🛡️ Em perigo no Brasil\n\n💡 Parte da pequena população do lugar onde ela foi descrita está protegida no Parque Estadual de Morro do Chapéu.",
+          "resposta": "📚 Fonte: ICMBio – PAN Cactáceas\nhttps://ava.icmbio.gov.br/pluginfile.php/4592/mod_data/content/13825/livro_cactaceas_web.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/440354\n📷 Rosario Douglas (CC BY)"
+        },
+        "x": "🌵 Coroa-de-frade-glauca (Melocactus glaucescens)\n\n💡 Parte da pequena população do lugar onde ela foi descrita está protegida no Parque Estadual de Morro do Chapéu.",
+        "threads": "🌵 Coroa-de-frade-glauca\n🔬 Melocactus glaucescens\n🌳 Caatinga\n🛡️ Em perigo no Brasil\n\n💡 O plano nacional registra que ali a planta precisa ser protegida das queimadas. Também conta que, em 2011, houve uma tentativa do governo da Bahia de revogar o decreto de criação do parque.",
+        "mastodon": "🌵 Coroa-de-frade-glauca\n🔬 Melocactus glaucescens\n🌳 Caatinga\n🛡️ Em perigo no Brasil\n\n💡 O plano nacional registra que ali a planta precisa ser protegida das queimadas. Também conta que, em 2011, houve uma tentativa do governo da Bahia de revogar o decreto de criação do parque.\n\n#BiodiversidadeBrasileira #Plantas #Caatinga",
+        "instagram": "🌵 Coroa-de-frade-glauca\n🔬 Melocactus glaucescens\n🌳 Caatinga\n🛡️ Em perigo no Brasil\n\n💡 O plano nacional registra que ali a planta precisa ser protegida das queimadas. Também conta que, em 2011, houve uma tentativa do governo da Bahia de revogar o decreto de criação do parque.\n\n📚 Fontes:\nICMBio – PAN Cactáceas: https://ava.icmbio.gov.br/pluginfile.php/4592/mod_data/content/13825/livro_cactaceas_web.pdf\n📷 Rosario Douglas (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Caatinga"
+      }
+    },
+    {
+      "id": "coroa-de-frade-glauca-13",
+      "categoria": "curiosidade",
+      "curto": "Está no Anexo I da CITES, o nível mais rígido de controle do comércio internacional de espécies.",
+      "longo": "Desde 1992, as coroas-de-frade mais ameaçadas do leste do Brasil, como esta, aparecem no Anexo I da convenção, junto com espécies de Discocactus e Uebelmannia. Muitas delas são conhecidas em uma ou poucas localidades.",
+      "fontes": [
+        {
+          "titulo": "ICMBio – PAN Cactáceas",
+          "url": "https://ava.icmbio.gov.br/pluginfile.php/4592/mod_data/content/13825/livro_cactaceas_web.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "PAN Cactáceas: Discocactus, Uebelmannia e Melocactus (M. conoideus, M. deinacanthus, M. glaucescens, M. paucispinus) listados no Apêndice I da CITES a partir de 1992; não conferi a lista atual da CITES"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/245151256/large.jpeg",
+          "alt": "Uma coroa-de-frade arredondada, de corpo verde-azulado com costelas cobertas de espinhos claros e finos, cresce entre pedras avermelhadas. No topo, um cefálio pequeno e escuro tem frutos cor-de-rosa em forma de dedo.\n\nFoto: Alexandre S. Michelotto (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/142951988"
+        },
+        "bluesky": {
+          "principal": "🌵 Coroa-de-frade-glauca\n🔬 Melocactus glaucescens\n🌳 Caatinga\n🛡️ Em perigo no Brasil\n\n💡 Está no Anexo I da CITES, o nível mais rígido de controle do comércio internacional de espécies.",
+          "resposta": "📚 Fonte: ICMBio – PAN Cactáceas\nhttps://ava.icmbio.gov.br/pluginfile.php/4592/mod_data/content/13825/livro_cactaceas_web.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/440354\n📷 Alexandre S. Michelotto (CC BY-SA)"
+        },
+        "x": "🌵 Coroa-de-frade-glauca (Melocactus glaucescens)\n\n💡 Está no Anexo I da CITES, o nível mais rígido de controle do comércio internacional de espécies.",
+        "threads": "🌵 Coroa-de-frade-glauca\n🔬 Melocactus glaucescens\n🌳 Caatinga\n🛡️ Em perigo no Brasil\n\n💡 Desde 1992, as coroas-de-frade mais ameaçadas do leste do Brasil, como esta, aparecem no Anexo I da convenção, junto com espécies de Discocactus e Uebelmannia. Muitas delas são conhecidas em uma ou poucas localidades.",
+        "mastodon": "🌵 Coroa-de-frade-glauca\n🔬 Melocactus glaucescens\n🌳 Caatinga\n🛡️ Em perigo no Brasil\n\n💡 Desde 1992, as coroas-de-frade mais ameaçadas do leste do Brasil, como esta, aparecem no Anexo I da convenção, junto com espécies de Discocactus e Uebelmannia. Muitas delas são conhecidas em uma ou poucas localidades.\n\n#BiodiversidadeBrasileira #Plantas #Caatinga",
+        "instagram": "🌵 Coroa-de-frade-glauca\n🔬 Melocactus glaucescens\n🌳 Caatinga\n🛡️ Em perigo no Brasil\n\n💡 Desde 1992, as coroas-de-frade mais ameaçadas do leste do Brasil, como esta, aparecem no Anexo I da convenção, junto com espécies de Discocactus e Uebelmannia. Muitas delas são conhecidas em uma ou poucas localidades.\n\n📚 Fontes:\nICMBio – PAN Cactáceas: https://ava.icmbio.gov.br/pluginfile.php/4592/mod_data/content/13825/livro_cactaceas_web.pdf\n📷 Alexandre S. Michelotto (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Caatinga"
+      }
+    },
+    {
+      "id": "coroa-de-frade-glauca-14",
+      "categoria": "conservacao",
+      "curto": "O plano nacional propôs uma área protegida no Lajedo Bordado, em Morro do Chapéu, para populações recém-achadas da espécie.",
+      "longo": "A proposta, no curso do rio Salitre, também protegeria populações vizinhas de outra coroa-de-frade ameaçada, M. pachyacanthus subsp. viridis. Elaborar estudos para criar a unidade foi uma das ações do plano.",
+      "fontes": [
+        {
+          "titulo": "ICMBio – PAN Cactáceas",
+          "url": "https://ava.icmbio.gov.br/pluginfile.php/4592/mod_data/content/13825/livro_cactaceas_web.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "PAN Cactáceas: designação de UC no Lajedo Bordado e arredores, rio Salitre, Morro do Chapéu, para populações contíguas e recém-descobertas de M. pachyacanthus subsp. viridis e M. glaucescens; ação 9 da meta de UCs. Não conferi se a UC foi criada"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/312011193/large.jpg",
+          "alt": "Uma coroa-de-frade verde-clara, com costelas largas e espinhos acinzentados, cresce no chão entre lajes de pedra e capim seco. No alto, o cefálio forma uma cúpula alta e esbranquiçada, de aspecto lanoso.\n\nFoto: Rosario Douglas (CC BY), via iNaturalist: https://www.inaturalist.org/observations/179234217"
+        },
+        "bluesky": {
+          "principal": "🌵 Coroa-de-frade-glauca\n🔬 Melocactus glaucescens\n🌳 Caatinga\n🛡️ Em perigo no Brasil\n\n💡 O plano nacional propôs uma área protegida no Lajedo Bordado, em Morro do Chapéu, para populações recém-achadas da espécie.",
+          "resposta": "📚 Fonte: ICMBio – PAN Cactáceas\nhttps://ava.icmbio.gov.br/pluginfile.php/4592/mod_data/content/13825/livro_cactaceas_web.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/440354\n📷 Rosario Douglas (CC BY)"
+        },
+        "x": "🌵 Coroa-de-frade-glauca (Melocactus glaucescens)\n\n💡 O plano nacional propôs uma área protegida no Lajedo Bordado, em Morro do Chapéu, para populações recém-achadas da espécie.",
+        "threads": "🌵 Coroa-de-frade-glauca\n🔬 Melocactus glaucescens\n🌳 Caatinga\n🛡️ Em perigo no Brasil\n\n💡 A proposta, no curso do rio Salitre, também protegeria populações vizinhas de outra coroa-de-frade ameaçada, M. pachyacanthus subsp. viridis. Elaborar estudos para criar a unidade foi uma das ações do plano.",
+        "mastodon": "🌵 Coroa-de-frade-glauca\n🔬 Melocactus glaucescens\n🌳 Caatinga\n🛡️ Em perigo no Brasil\n\n💡 A proposta, no curso do rio Salitre, também protegeria populações vizinhas de outra coroa-de-frade ameaçada, M. pachyacanthus subsp. viridis. Elaborar estudos para criar a unidade foi uma das ações do plano.\n\n#BiodiversidadeBrasileira #Plantas #Caatinga",
+        "instagram": "🌵 Coroa-de-frade-glauca\n🔬 Melocactus glaucescens\n🌳 Caatinga\n🛡️ Em perigo no Brasil\n\n💡 A proposta, no curso do rio Salitre, também protegeria populações vizinhas de outra coroa-de-frade ameaçada, M. pachyacanthus subsp. viridis. Elaborar estudos para criar a unidade foi uma das ações do plano.\n\n📚 Fontes:\nICMBio – PAN Cactáceas: https://ava.icmbio.gov.br/pluginfile.php/4592/mod_data/content/13825/livro_cactaceas_web.pdf\n📷 Rosario Douglas (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Caatinga"
+      }
+    },
+    {
+      "id": "coroa-de-frade-glauca-15",
+      "categoria": "como-ajudar",
+      "curto": "Quer uma coroa-de-frade? Procure mudas produzidas a partir de sementes, nunca plantas arrancadas da natureza.",
+      "longo": "A propagação em viveiro e em laboratório é apontada como alternativa à retirada de plantas silvestres. Comprar exemplares tirados de lajedos e beiras de estrada alimenta a coleta que ameaça as espécies raras.",
+      "fontes": [
+        {
+          "titulo": "Frontiers in Plant Science (2021)",
+          "url": "https://www.frontiersin.org/articles/10.3389/fpls.2021.697556/full"
+        },
+        {
+          "titulo": "ICMBio – PAN Cactáceas",
+          "url": "https://ava.icmbio.gov.br/pluginfile.php/4592/mod_data/content/13825/livro_cactaceas_web.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Torres-Silva et al. 2021: propagação in vitro como 'sustainable alternative to overharvesting from the wild'; PAN: coleta para comércio em rodovias e feiras como ameaça"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/245151256/large.jpeg",
+          "alt": "Uma coroa-de-frade arredondada, de corpo verde-azulado com costelas cobertas de espinhos claros e finos, cresce entre pedras avermelhadas. No topo, um cefálio pequeno e escuro tem frutos cor-de-rosa em forma de dedo.\n\nFoto: Alexandre S. Michelotto (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/142951988"
+        },
+        "bluesky": {
+          "principal": "🌵 Coroa-de-frade-glauca\n🔬 Melocactus glaucescens\n🌳 Caatinga\n🛡️ Em perigo no Brasil\n\n💡 Quer uma coroa-de-frade? Procure mudas produzidas a partir de sementes, nunca plantas arrancadas da natureza.",
+          "resposta": "📚 Fonte: Frontiers in Plant Science (2021)\nhttps://www.frontiersin.org/articles/10.3389/fpls.2021.697556/full\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/440354\n📷 Alexandre S. Michelotto (CC BY-SA)"
+        },
+        "x": "🌵 Coroa-de-frade-glauca (Melocactus glaucescens)\n\n💡 Quer uma coroa-de-frade? Procure mudas produzidas a partir de sementes, nunca plantas arrancadas da natureza.",
+        "threads": "🌵 Coroa-de-frade-glauca\n🔬 Melocactus glaucescens\n🌳 Caatinga\n🛡️ Em perigo no Brasil\n\n💡 A propagação em viveiro e em laboratório é apontada como alternativa à retirada de plantas silvestres. Comprar exemplares tirados de lajedos e beiras de estrada alimenta a coleta que ameaça as espécies raras.",
+        "mastodon": "🌵 Coroa-de-frade-glauca\n🔬 Melocactus glaucescens\n🌳 Caatinga\n🛡️ Em perigo no Brasil\n\n💡 A propagação em viveiro e em laboratório é apontada como alternativa à retirada de plantas silvestres. Comprar exemplares tirados de lajedos e beiras de estrada alimenta a coleta que ameaça as espécies raras.\n\n#BiodiversidadeBrasileira #Plantas #Caatinga",
+        "instagram": "🌵 Coroa-de-frade-glauca\n🔬 Melocactus glaucescens\n🌳 Caatinga\n🛡️ Em perigo no Brasil\n\n💡 A propagação em viveiro e em laboratório é apontada como alternativa à retirada de plantas silvestres. Comprar exemplares tirados de lajedos e beiras de estrada alimenta a coleta que ameaça as espécies raras.\n\n📚 Fontes:\nFrontiers in Plant Science (2021): https://www.frontiersin.org/articles/10.3389/fpls.2021.697556/full\nICMBio – PAN Cactáceas: https://ava.icmbio.gov.br/pluginfile.php/4592/mod_data/content/13825/livro_cactaceas_web.pdf\n📷 Alexandre S. Michelotto (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Caatinga"
+      }
+    }
+  ],
+  "atualizado_em": "2026-12-10",
+  "ids": {
+    "jbrj": "1573",
+    "inaturalist": 440354,
+    "wikidata": "Q138406"
+  }
+}

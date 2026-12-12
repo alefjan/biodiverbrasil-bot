@@ -1,0 +1,713 @@
+{
+  "id": "sargento",
+  "nome": "sargento",
+  "artigo": "o",
+  "cientifico": "Abudefduf saxatilis",
+  "grupo": "peixe",
+  "emoji": "🐟",
+  "tipo": "conhecida",
+  "outros_nomes": [
+    "sargentinho",
+    "saberé",
+    "sinhá-rosa"
+  ],
+  "biomas": [
+    "Marinho-costeiro"
+  ],
+  "endemica_brasil": false,
+  "status_brasil": {
+    "sigla": "LC",
+    "fonte": {
+      "titulo": "ICMBio – Livro Vermelho (via SiBBr)",
+      "url": "https://specieslist.sibbr.gov.br/speciesListItem/list/drt1572557301581"
+    },
+    "nota": "Pouco Preocupante (LC) na avaliação nacional do ICMBio de 2013, conferida em 10/12/2026 na cópia local da lista do SiBBr (fontes/sibbr-cache/drt1572557301581.json: 'Abudefduf saxatilis', status LC, 'Pouco Preocupante', ano 2013). Não consta da Portaria GM/MMA 1.667/2026 (peixes e invertebrados aquáticos ameaçados; busca no texto do PDF) nem das listas NT/DD 2026 do ICMBio. IUCN: LC (2010, via FishBase). Ocorre do Atlântico ocidental (Rhode Island ao Uruguai) à África ocidental (FishBase), por isso não é endêmica. 'Sargentinho' é o nome usado nos trabalhos da UFPE citados; 'saberé' e 'sinhá-rosa' vêm da base (SiBBr/JBRJ) e não foram conferidos em fonte aberta; 'petaca rayada' (nome em espanhol da lista do SiBBr) ficou de fora."
+  },
+  "fotos": [
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/767194834/large.jpg",
+      "autor": "Giovanni Ribeiro Salvatori",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/416567310",
+      "largura": 2048,
+      "altura": 1536,
+      "descricao": "Um sargento de perto, de perfil, com corpo prateado, faixa amarela no dorso e cinco listras pretas verticais. Ao fundo há água azul-esverdeada, rochas de recife e mergulhadores desfocados."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/706277970/large.jpg",
+      "autor": "Donald Davesne",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/385780102",
+      "largura": 1536,
+      "altura": 2048,
+      "descricao": "Um sargento visto de cima, nadando junto a uma rocha coberta de corais e algas em água rasa e clara. Dá para ver as listras escuras no corpo claro."
+    }
+  ],
+  "fatos": [
+    {
+      "id": "sargento-01",
+      "categoria": "reproducao",
+      "curto": "Quem cuida dos ovos é o pai: ele guarda o ninho, abana os ovos com as nadadeiras e muda de cor, ficando azulado.",
+      "longo": "O macho prepara o ninho em pedras, naufrágios ou pilares e corteja as fêmeas, quase sempre de manhã. Depois da desova, vigia e areja os ovos até eles eclodirem. Cuidar dos ovos é incomum entre peixes de recife.",
+      "fontes": [
+        {
+          "titulo": "Florida Museum",
+          "url": "https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/abudefduf-saxatilis/"
+        },
+        {
+          "titulo": "FishBase",
+          "url": "https://www.fishbase.se/summary/Abudefduf-saxatilis.html"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Florida Museum: macho prepara o ninho e persegue fêmeas de manhã, guarda os ovos e fica azulado; guardar ovos é incomum em peixes de recife. FishBase: machos guardam e arejam os ovos e ficam azulados"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/767194834/large.jpg",
+          "alt": "Um sargento de perto, de perfil, com corpo prateado, faixa amarela no dorso e cinco listras pretas verticais. Ao fundo há água azul-esverdeada, rochas de recife e mergulhadores desfocados.\n\nFoto: Giovanni Ribeiro Salvatori (CC BY), via iNaturalist: https://www.inaturalist.org/observations/416567310"
+        },
+        "bluesky": {
+          "principal": "🐟 Sargento\n🔬 Abudefduf saxatilis\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Quem cuida dos ovos é o pai: ele guarda o ninho, abana os ovos com as nadadeiras e muda de cor, ficando azulado.",
+          "resposta": "📚 Fonte: Florida Museum\nhttps://www.floridamuseum.ufl.edu/discover-fish/species-profiles/abudefduf-saxatilis/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/49402\n📷 Giovanni Ribeiro Salvatori (CC BY)"
+        },
+        "x": "🐟 Sargento (Abudefduf saxatilis)\n\n💡 Quem cuida dos ovos é o pai: ele guarda o ninho, abana os ovos com as nadadeiras e muda de cor, ficando azulado.",
+        "threads": "🐟 Sargento\n🔬 Abudefduf saxatilis\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 O macho prepara o ninho em pedras, naufrágios ou pilares e corteja as fêmeas, quase sempre de manhã. Depois da desova, vigia e areja os ovos até eles eclodirem. Cuidar dos ovos é incomum entre peixes de recife.",
+        "mastodon": "🐟 Sargento\n🔬 Abudefduf saxatilis\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 O macho prepara o ninho em pedras, naufrágios ou pilares e corteja as fêmeas, quase sempre de manhã. Depois da desova, vigia e areja os ovos até eles eclodirem. Cuidar dos ovos é incomum entre peixes de recife.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Sargento\n🔬 Abudefduf saxatilis\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 O macho prepara o ninho em pedras, naufrágios ou pilares e corteja as fêmeas, quase sempre de manhã. Depois da desova, vigia e areja os ovos até eles eclodirem. Cuidar dos ovos é incomum entre peixes de recife.\n\n📚 Fontes:\nFlorida Museum: https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/abudefduf-saxatilis/\nFishBase: https://www.fishbase.se/summary/Abudefduf-saxatilis.html\n📷 Giovanni Ribeiro Salvatori (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "sargento-02",
+      "categoria": "comportamento",
+      "curto": "Em Fernando de Noronha, sargentos limpam tartarugas-de-pente, beliscando o que cresce no casco e na pele delas.",
+      "longo": "Pesquisadores viram as tartarugas sendo limpas por peixes-donzela, o sargento e uma espécie de Stegastes, enquanto se alimentavam no recife. Filhotes de sargento também participam de estações de limpeza de tartarugas-verdes.",
+      "fontes": [
+        {
+          "titulo": "Chelonian Conservation and Biology (2006)",
+          "url": "https://repositorio.unesp.br/entities/publication/5aa5090a-728e-4912-a6cf-e356cf2fd610/full"
+        },
+        {
+          "titulo": "FishBase",
+          "url": "https://www.fishbase.se/summary/Abudefduf-saxatilis.html"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Grossman, Sazima, Bellini & Sazima 2006 (repositório UNESP): tartarugas-de-pente limpas por Abudefduf saxatilis e Stegastes rocasensis em Noronha; FishBase: juvenis em estações de limpeza retiram pele e parasitas de tartarugas-verdes"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/706277970/large.jpg",
+          "alt": "Um sargento visto de cima, nadando junto a uma rocha coberta de corais e algas em água rasa e clara. Dá para ver as listras escuras no corpo claro.\n\nFoto: Donald Davesne (CC BY), via iNaturalist: https://www.inaturalist.org/observations/385780102"
+        },
+        "bluesky": {
+          "principal": "🐟 Sargento\n🔬 Abudefduf saxatilis\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Em Fernando de Noronha, sargentos limpam tartarugas-de-pente, beliscando o que cresce no casco e na pele delas.",
+          "resposta": "📚 Fonte: Chelonian Conservation and Biology (2006)\nhttps://repositorio.unesp.br/entities/publication/5aa5090a-728e-4912-a6cf-e356cf2fd610/full\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/49402\n📷 Donald Davesne (CC BY)"
+        },
+        "x": "🐟 Sargento (Abudefduf saxatilis)\n\n💡 Em Fernando de Noronha, sargentos limpam tartarugas-de-pente, beliscando o que cresce no casco e na pele delas.",
+        "threads": "🐟 Sargento\n🔬 Abudefduf saxatilis\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Pesquisadores viram as tartarugas sendo limpas por peixes-donzela, o sargento e uma espécie de Stegastes, enquanto se alimentavam no recife. Filhotes de sargento também participam de estações de limpeza de tartarugas-verdes.",
+        "mastodon": "🐟 Sargento\n🔬 Abudefduf saxatilis\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Pesquisadores viram as tartarugas sendo limpas por peixes-donzela, o sargento e uma espécie de Stegastes, enquanto se alimentavam no recife. Filhotes de sargento também participam de estações de limpeza de tartarugas-verdes.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Sargento\n🔬 Abudefduf saxatilis\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Pesquisadores viram as tartarugas sendo limpas por peixes-donzela, o sargento e uma espécie de Stegastes, enquanto se alimentavam no recife. Filhotes de sargento também participam de estações de limpeza de tartarugas-verdes.\n\n📚 Fontes:\nChelonian Conservation and Biology (2006): https://repositorio.unesp.br/entities/publication/5aa5090a-728e-4912-a6cf-e356cf2fd610/full\nFishBase: https://www.fishbase.se/summary/Abudefduf-saxatilis.html\n📷 Donald Davesne (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "sargento-03",
+      "categoria": "alimentacao",
+      "curto": "Em Fernando de Noronha, o sargento também aproveita as fezes e o vômito dos golfinhos-rotadores como comida.",
+      "longo": "Os golfinhos-rotadores descansam em baías rasas do arquipélago, e vários peixes que comem plâncton se juntam para pegar o que eles eliminam. O FishBase cita o sargento entre os que se alimentam desses restos.",
+      "fontes": [
+        {
+          "titulo": "FishBase",
+          "url": "https://www.fishbase.se/summary/Abudefduf-saxatilis.html"
+        },
+        {
+          "titulo": "Bulletin of Marine Science (Sazima et al., 2003)",
+          "url": "https://repositorio.unesp.br/handle/11449/20995"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "FishBase (Biology): em Fernando de Noronha come fezes e vômito de golfinho-rotador. O resumo de Sazima, Sazima & Silva 2003 (UNESP) confirma 12 espécies de peixes comendo fezes e vômito de rotadores numa enseada rasa, mas não nomeia o sargento no resumo"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/767194834/large.jpg",
+          "alt": "Um sargento de perto, de perfil, com corpo prateado, faixa amarela no dorso e cinco listras pretas verticais. Ao fundo há água azul-esverdeada, rochas de recife e mergulhadores desfocados.\n\nFoto: Giovanni Ribeiro Salvatori (CC BY), via iNaturalist: https://www.inaturalist.org/observations/416567310"
+        },
+        "bluesky": {
+          "principal": "🐟 Sargento\n🔬 Abudefduf saxatilis\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Em Fernando de Noronha, o sargento também aproveita as fezes e o vômito dos golfinhos-rotadores como comida.",
+          "resposta": "📚 Fonte: FishBase\nhttps://www.fishbase.se/summary/Abudefduf-saxatilis.html\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/49402\n📷 Giovanni Ribeiro Salvatori (CC BY)"
+        },
+        "x": "🐟 Sargento (Abudefduf saxatilis)\n\n💡 Em Fernando de Noronha, o sargento também aproveita as fezes e o vômito dos golfinhos-rotadores como comida.",
+        "threads": "🐟 Sargento\n🔬 Abudefduf saxatilis\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Os golfinhos-rotadores descansam em baías rasas do arquipélago, e vários peixes que comem plâncton se juntam para pegar o que eles eliminam. O FishBase cita o sargento entre os que se alimentam desses restos.",
+        "mastodon": "🐟 Sargento\n🔬 Abudefduf saxatilis\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Os golfinhos-rotadores descansam em baías rasas do arquipélago, e vários peixes que comem plâncton se juntam para pegar o que eles eliminam. O FishBase cita o sargento entre os que se alimentam desses restos.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Sargento\n🔬 Abudefduf saxatilis\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Os golfinhos-rotadores descansam em baías rasas do arquipélago, e vários peixes que comem plâncton se juntam para pegar o que eles eliminam. O FishBase cita o sargento entre os que se alimentam desses restos.\n\n📚 Fontes:\nFishBase: https://www.fishbase.se/summary/Abudefduf-saxatilis.html\nBulletin of Marine Science (Sazima et al., 2003): https://repositorio.unesp.br/handle/11449/20995\n📷 Giovanni Ribeiro Salvatori (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "sargento-04",
+      "categoria": "reproducao",
+      "curto": "Às vezes o próprio pai morde os ovos que guarda, e esse canibalismo reduz o sucesso da desova.",
+      "longo": "No Arquipélago de São Pedro e São Paulo, uma pesquisa da UFPB viu que brigas com invasores, mordidas do macho no próprio ninho e o tamanho do macho diminuíram o sucesso das desovas. Ninhos mais fundos tiveram mais sucesso.",
+      "fontes": [
+        {
+          "titulo": "UFPB (Rodrigues, 2013)",
+          "url": "https://repositorio.ufpb.br/jspui/handle/tede/4141"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Resumo da dissertação de Laís Silva Rodrigues (UFPB, 2013): interações agonísticas, canibalismo filial e tamanho do macho reduziram o sucesso da desova; profundidade foi o único fator que o aumentou"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/706277970/large.jpg",
+          "alt": "Um sargento visto de cima, nadando junto a uma rocha coberta de corais e algas em água rasa e clara. Dá para ver as listras escuras no corpo claro.\n\nFoto: Donald Davesne (CC BY), via iNaturalist: https://www.inaturalist.org/observations/385780102"
+        },
+        "bluesky": {
+          "principal": "🐟 Sargento\n🔬 Abudefduf saxatilis\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Às vezes o próprio pai morde os ovos que guarda, e esse canibalismo reduz o sucesso da desova.",
+          "resposta": "📚 Fonte: UFPB (Rodrigues, 2013)\nhttps://repositorio.ufpb.br/jspui/handle/tede/4141\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/49402\n📷 Donald Davesne (CC BY)"
+        },
+        "x": "🐟 Sargento (Abudefduf saxatilis)\n\n💡 Às vezes o próprio pai morde os ovos que guarda, e esse canibalismo reduz o sucesso da desova.",
+        "threads": "🐟 Sargento\n🔬 Abudefduf saxatilis\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 No Arquipélago de São Pedro e São Paulo, uma pesquisa da UFPB viu que brigas com invasores, mordidas do macho no próprio ninho e o tamanho do macho diminuíram o sucesso das desovas. Ninhos mais fundos tiveram mais sucesso.",
+        "mastodon": "🐟 Sargento\n🔬 Abudefduf saxatilis\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 No Arquipélago de São Pedro e São Paulo, uma pesquisa da UFPB viu que brigas com invasores, mordidas do macho no próprio ninho e o tamanho do macho diminuíram o sucesso das desovas. Ninhos mais fundos tiveram mais sucesso.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Sargento\n🔬 Abudefduf saxatilis\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 No Arquipélago de São Pedro e São Paulo, uma pesquisa da UFPB viu que brigas com invasores, mordidas do macho no próprio ninho e o tamanho do macho diminuíram o sucesso das desovas. Ninhos mais fundos tiveram mais sucesso.\n\n📚 Fontes:\nUFPB (Rodrigues, 2013): https://repositorio.ufpb.br/jspui/handle/tede/4141\n📷 Donald Davesne (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "sargento-05",
+      "categoria": "aparencia",
+      "curto": "As cinco listras pretas lembram as divisas de um militar; em inglês, o peixe se chama sergeant major (sargento-mor).",
+      "longo": "O corpo é prateado, com o dorso amarelado e cinco faixas verticais pretas, às vezes com uma sexta fraquinha perto da cauda. O Florida Museum explica que o nome em inglês vem dessas listras, parecidas com uma insígnia militar.",
+      "fontes": [
+        {
+          "titulo": "Florida Museum",
+          "url": "https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/abudefduf-saxatilis/"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Florida Museum: nome 'sergeant major' pelas listras que lembram insígnia militar; cinco barras pretas verticais, às vezes uma sexta perto da cauda; fase clara prateada com parte de cima amarela. A origem do nome em português não foi conferida em fonte brasileira: o fato fala do padrão de listras e do nome em inglês"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/767194834/large.jpg",
+          "alt": "Um sargento de perto, de perfil, com corpo prateado, faixa amarela no dorso e cinco listras pretas verticais. Ao fundo há água azul-esverdeada, rochas de recife e mergulhadores desfocados.\n\nFoto: Giovanni Ribeiro Salvatori (CC BY), via iNaturalist: https://www.inaturalist.org/observations/416567310"
+        },
+        "bluesky": {
+          "principal": "🐟 Sargento\n🔬 Abudefduf saxatilis\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 As cinco listras pretas lembram as divisas de um militar; em inglês, o peixe se chama sergeant major (sargento-mor).",
+          "resposta": "📚 Fonte: Florida Museum\nhttps://www.floridamuseum.ufl.edu/discover-fish/species-profiles/abudefduf-saxatilis/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/49402\n📷 Giovanni Ribeiro Salvatori (CC BY)"
+        },
+        "x": "🐟 Sargento (Abudefduf saxatilis)\n\n💡 As cinco listras pretas lembram as divisas de um militar; em inglês, o peixe se chama sergeant major (sargento-mor).",
+        "threads": "🐟 Sargento\n🔬 Abudefduf saxatilis\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 O corpo é prateado, com o dorso amarelado e cinco faixas verticais pretas, às vezes com uma sexta fraquinha perto da cauda. O Florida Museum explica que o nome em inglês vem dessas listras, parecidas com uma insígnia militar.",
+        "mastodon": "🐟 Sargento\n🔬 Abudefduf saxatilis\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 O corpo é prateado, com o dorso amarelado e cinco faixas verticais pretas, às vezes com uma sexta fraquinha perto da cauda. O Florida Museum explica que o nome em inglês vem dessas listras, parecidas com uma insígnia militar.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Sargento\n🔬 Abudefduf saxatilis\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 O corpo é prateado, com o dorso amarelado e cinco faixas verticais pretas, às vezes com uma sexta fraquinha perto da cauda. O Florida Museum explica que o nome em inglês vem dessas listras, parecidas com uma insígnia militar.\n\n📚 Fontes:\nFlorida Museum: https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/abudefduf-saxatilis/\n📷 Giovanni Ribeiro Salvatori (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "sargento-06",
+      "categoria": "conservacao",
+      "curto": "Onde turistas dão comida aos peixes, o sargento fica mais abundante e agressivo, e espanta outras espécies.",
+      "longo": "No recife do Picãozinho, em João Pessoa (PB), ele foi a única espécie que aumentou de forma significativa com a presença de visitantes que jogavam pão e biscoito. Em Porto de Galinhas (PE), havia mais sargentos onde atracavam mais jangadas.",
+      "fontes": [
+        {
+          "titulo": "Neotropical Ichthyology (Ilarri et al., 2008)",
+          "url": "https://scielo.br/j/ni/a/WxjFgCjBvtXhDmq6cYZczdp/?lang=en"
+        },
+        {
+          "titulo": "UFPE (Macedo, 2014)",
+          "url": "https://repositorio.ufpe.br/jspui/bitstream/123456789/18916/1/disserta%c3%a7%c3%a3o%20Cl%c3%a1udio%20Oceanografia.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Ilarri et al. 2008 (SciELO): recife do Picãozinho, João Pessoa; A. saxatilis a única espécie significativamente mais abundante com turistas (pão, biscoito, ração). Dissertação de Macedo (UFPE, 2014): efeito positivo do número de jangadas sobre a abundância; a oferta de ração estimula a agressividade de espécies como o sargentinho, que afugenta as demais"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/706277970/large.jpg",
+          "alt": "Um sargento visto de cima, nadando junto a uma rocha coberta de corais e algas em água rasa e clara. Dá para ver as listras escuras no corpo claro.\n\nFoto: Donald Davesne (CC BY), via iNaturalist: https://www.inaturalist.org/observations/385780102"
+        },
+        "bluesky": {
+          "principal": "🐟 Sargento\n🔬 Abudefduf saxatilis\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Onde turistas dão comida aos peixes, o sargento fica mais abundante e agressivo, e espanta outras espécies.",
+          "resposta": "📚 Fonte: Neotropical Ichthyology (Ilarri et al., 2008)\nhttps://scielo.br/j/ni/a/WxjFgCjBvtXhDmq6cYZczdp/?lang=en\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/49402\n📷 Donald Davesne (CC BY)"
+        },
+        "x": "🐟 Sargento (Abudefduf saxatilis)\n\n💡 Onde turistas dão comida aos peixes, o sargento fica mais abundante e agressivo, e espanta outras espécies.",
+        "threads": "🐟 Sargento\n🔬 Abudefduf saxatilis\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 No recife do Picãozinho, em João Pessoa (PB), ele foi a única espécie que aumentou de forma significativa com a presença de visitantes que jogavam pão e biscoito. Em Porto de Galinhas (PE), havia mais sargentos onde atracavam mais jangadas.",
+        "mastodon": "🐟 Sargento\n🔬 Abudefduf saxatilis\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 No recife do Picãozinho, em João Pessoa (PB), ele foi a única espécie que aumentou de forma significativa com a presença de visitantes que jogavam pão e biscoito. Em Porto de Galinhas (PE), havia mais sargentos onde atracavam mais jangadas.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Sargento\n🔬 Abudefduf saxatilis\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 No recife do Picãozinho, em João Pessoa (PB), ele foi a única espécie que aumentou de forma significativa com a presença de visitantes que jogavam pão e biscoito. Em Porto de Galinhas (PE), havia mais sargentos onde atracavam mais jangadas.\n\n📚 Fontes:\nNeotropical Ichthyology (Ilarri et al., 2008): https://scielo.br/j/ni/a/WxjFgCjBvtXhDmq6cYZczdp/?lang=en\nUFPE (Macedo, 2014): https://repositorio.ufpe.br/jspui/bitstream/123456789/18916/1/disserta%c3%a7%c3%a3o%20Cl%c3%a1udio%20Oceanografia.pdf\n📷 Donald Davesne (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "sargento-07",
+      "categoria": "habitat",
+      "curto": "Os filhotes menores, com menos de 2 cm, ficam nas poças de maré, que funcionam como berçário sem predadores.",
+      "longo": "No Arquipélago de São Pedro e São Paulo, os sargentos de 2 a 10 cm vivem até 10 metros de profundidade, e os de 10 a 20 cm descem para áreas mais fundas e cheias de esconderijos.",
+      "fontes": [
+        {
+          "titulo": "UFPB (Rodrigues, 2013)",
+          "url": "https://repositorio.ufpb.br/jspui/handle/tede/4141"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Resumo da dissertação (UFPB, 2013): menores de 2 cm só nas piscinas de maré, livres de predadores e possivelmente berçários; 2 a 10 cm até 10 m; 10 a 20 cm em áreas mais profundas"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/767194834/large.jpg",
+          "alt": "Um sargento de perto, de perfil, com corpo prateado, faixa amarela no dorso e cinco listras pretas verticais. Ao fundo há água azul-esverdeada, rochas de recife e mergulhadores desfocados.\n\nFoto: Giovanni Ribeiro Salvatori (CC BY), via iNaturalist: https://www.inaturalist.org/observations/416567310"
+        },
+        "bluesky": {
+          "principal": "🐟 Sargento\n🔬 Abudefduf saxatilis\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Os filhotes menores, com menos de 2 cm, ficam nas poças de maré, que funcionam como berçário sem predadores.",
+          "resposta": "📚 Fonte: UFPB (Rodrigues, 2013)\nhttps://repositorio.ufpb.br/jspui/handle/tede/4141\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/49402\n📷 Giovanni Ribeiro Salvatori (CC BY)"
+        },
+        "x": "🐟 Sargento (Abudefduf saxatilis)\n\n💡 Os filhotes menores, com menos de 2 cm, ficam nas poças de maré, que funcionam como berçário sem predadores.",
+        "threads": "🐟 Sargento\n🔬 Abudefduf saxatilis\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 No Arquipélago de São Pedro e São Paulo, os sargentos de 2 a 10 cm vivem até 10 metros de profundidade, e os de 10 a 20 cm descem para áreas mais fundas e cheias de esconderijos.",
+        "mastodon": "🐟 Sargento\n🔬 Abudefduf saxatilis\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 No Arquipélago de São Pedro e São Paulo, os sargentos de 2 a 10 cm vivem até 10 metros de profundidade, e os de 10 a 20 cm descem para áreas mais fundas e cheias de esconderijos.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Sargento\n🔬 Abudefduf saxatilis\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 No Arquipélago de São Pedro e São Paulo, os sargentos de 2 a 10 cm vivem até 10 metros de profundidade, e os de 10 a 20 cm descem para áreas mais fundas e cheias de esconderijos.\n\n📚 Fontes:\nUFPB (Rodrigues, 2013): https://repositorio.ufpb.br/jspui/handle/tede/4141\n📷 Giovanni Ribeiro Salvatori (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "sargento-08",
+      "categoria": "curiosidade",
+      "curto": "Em 2009, um sargento apareceu na costa da Espanha, no Mediterrâneo, e quem avisou foi um mergulhador amador.",
+      "longo": "O peixe foi fotografado em Tarragona e só identificado anos depois, quando o mergulhador enviou a imagem a um projeto de ciência cidadã. Foi o primeiro registro da espécie, típica do Atlântico tropical, naquele mar.",
+      "fontes": [
+        {
+          "titulo": "Management of Biological Invasions (2013)",
+          "url": "https://www.reabic.net/journals/mbi/2013/2/MBI_2013_2_Azzurro_etal.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Azzurro et al. 2013 (texto do PDF): mergulhador recreativo relatou em novembro de 2012 ao projeto Seawatchers um peixe visto em agosto de 2009 em Tarragona, identificado como A. saxatilis, primeiro registro no Mediterrâneo"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/706277970/large.jpg",
+          "alt": "Um sargento visto de cima, nadando junto a uma rocha coberta de corais e algas em água rasa e clara. Dá para ver as listras escuras no corpo claro.\n\nFoto: Donald Davesne (CC BY), via iNaturalist: https://www.inaturalist.org/observations/385780102"
+        },
+        "bluesky": {
+          "principal": "🐟 Sargento\n🔬 Abudefduf saxatilis\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Em 2009, um sargento apareceu na costa da Espanha, no Mediterrâneo, e quem avisou foi um mergulhador amador.",
+          "resposta": "📚 Fonte: Management of Biological Invasions (2013)\nhttps://www.reabic.net/journals/mbi/2013/2/MBI_2013_2_Azzurro_etal.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/49402\n📷 Donald Davesne (CC BY)"
+        },
+        "x": "🐟 Sargento (Abudefduf saxatilis)\n\n💡 Em 2009, um sargento apareceu na costa da Espanha, no Mediterrâneo, e quem avisou foi um mergulhador amador.",
+        "threads": "🐟 Sargento\n🔬 Abudefduf saxatilis\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 O peixe foi fotografado em Tarragona e só identificado anos depois, quando o mergulhador enviou a imagem a um projeto de ciência cidadã. Foi o primeiro registro da espécie, típica do Atlântico tropical, naquele mar.",
+        "mastodon": "🐟 Sargento\n🔬 Abudefduf saxatilis\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 O peixe foi fotografado em Tarragona e só identificado anos depois, quando o mergulhador enviou a imagem a um projeto de ciência cidadã. Foi o primeiro registro da espécie, típica do Atlântico tropical, naquele mar.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Sargento\n🔬 Abudefduf saxatilis\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 O peixe foi fotografado em Tarragona e só identificado anos depois, quando o mergulhador enviou a imagem a um projeto de ciência cidadã. Foi o primeiro registro da espécie, típica do Atlântico tropical, naquele mar.\n\n📚 Fontes:\nManagement of Biological Invasions (2013): https://www.reabic.net/journals/mbi/2013/2/MBI_2013_2_Azzurro_etal.pdf\n📷 Donald Davesne (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "sargento-09",
+      "categoria": "comportamento",
+      "curto": "De dia forma cardumes de até algumas centenas de peixes; ao anoitecer, cada um se esconde numa toca do recife.",
+      "longo": "Os adultos se alimentam em grupo sobre o topo raso dos recifes. No fim da tarde entram em cavernas e frestas: dentro das cavernas ficam virados para fora, e nos buracos estreitos ficam inclinados de lado.",
+      "fontes": [
+        {
+          "titulo": "Florida Museum",
+          "url": "https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/abudefduf-saxatilis/"
+        },
+        {
+          "titulo": "FishBase",
+          "url": "https://www.fishbase.se/summary/Abudefduf-saxatilis.html"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Florida Museum: cardumes de alimentação de até algumas centenas sobre o topo raso dos recifes; ao anoitecer recolhem-se em cavernas e frestas, voltados para fora nas cavernas e inclinados de lado nos buracos. FishBase: agregações de várias centenas"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/767194834/large.jpg",
+          "alt": "Um sargento de perto, de perfil, com corpo prateado, faixa amarela no dorso e cinco listras pretas verticais. Ao fundo há água azul-esverdeada, rochas de recife e mergulhadores desfocados.\n\nFoto: Giovanni Ribeiro Salvatori (CC BY), via iNaturalist: https://www.inaturalist.org/observations/416567310"
+        },
+        "bluesky": {
+          "principal": "🐟 Sargento\n🔬 Abudefduf saxatilis\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 De dia forma cardumes de até algumas centenas de peixes; ao anoitecer, cada um se esconde numa toca do recife.",
+          "resposta": "📚 Fonte: Florida Museum\nhttps://www.floridamuseum.ufl.edu/discover-fish/species-profiles/abudefduf-saxatilis/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/49402\n📷 Giovanni Ribeiro Salvatori (CC BY)"
+        },
+        "x": "🐟 Sargento (Abudefduf saxatilis)\n\n💡 De dia forma cardumes de até algumas centenas de peixes; ao anoitecer, cada um se esconde numa toca do recife.",
+        "threads": "🐟 Sargento\n🔬 Abudefduf saxatilis\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Os adultos se alimentam em grupo sobre o topo raso dos recifes. No fim da tarde entram em cavernas e frestas: dentro das cavernas ficam virados para fora, e nos buracos estreitos ficam inclinados de lado.",
+        "mastodon": "🐟 Sargento\n🔬 Abudefduf saxatilis\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Os adultos se alimentam em grupo sobre o topo raso dos recifes. No fim da tarde entram em cavernas e frestas: dentro das cavernas ficam virados para fora, e nos buracos estreitos ficam inclinados de lado.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Sargento\n🔬 Abudefduf saxatilis\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Os adultos se alimentam em grupo sobre o topo raso dos recifes. No fim da tarde entram em cavernas e frestas: dentro das cavernas ficam virados para fora, e nos buracos estreitos ficam inclinados de lado.\n\n📚 Fontes:\nFlorida Museum: https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/abudefduf-saxatilis/\nFishBase: https://www.fishbase.se/summary/Abudefduf-saxatilis.html\n📷 Giovanni Ribeiro Salvatori (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "sargento-10",
+      "categoria": "reproducao",
+      "curto": "Uma fêmea pode soltar cerca de 200 mil ovos, cor de salmão, com menos de 1 mm cada.",
+      "longo": "Os ovos ficam presos ao fundo por um filamento grudento e ficam esverdeados com cerca de 96 horas. A eclosão acontece entre 155 e 160 horas depois da fecundação, sempre sob a guarda do macho.",
+      "fontes": [
+        {
+          "titulo": "Florida Museum",
+          "url": "https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/abudefduf-saxatilis/"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Florida Museum: fêmeas liberam cerca de 200.000 ovos, salmão ou vermelhos, ovais, 0,5–0,9 mm; esverdeados às 96 horas; filamento adesivo; eclosão 155–160 horas após a fecundação"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/706277970/large.jpg",
+          "alt": "Um sargento visto de cima, nadando junto a uma rocha coberta de corais e algas em água rasa e clara. Dá para ver as listras escuras no corpo claro.\n\nFoto: Donald Davesne (CC BY), via iNaturalist: https://www.inaturalist.org/observations/385780102"
+        },
+        "bluesky": {
+          "principal": "🐟 Sargento\n🔬 Abudefduf saxatilis\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Uma fêmea pode soltar cerca de 200 mil ovos, cor de salmão, com menos de 1 mm cada.",
+          "resposta": "📚 Fonte: Florida Museum\nhttps://www.floridamuseum.ufl.edu/discover-fish/species-profiles/abudefduf-saxatilis/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/49402\n📷 Donald Davesne (CC BY)"
+        },
+        "x": "🐟 Sargento (Abudefduf saxatilis)\n\n💡 Uma fêmea pode soltar cerca de 200 mil ovos, cor de salmão, com menos de 1 mm cada.",
+        "threads": "🐟 Sargento\n🔬 Abudefduf saxatilis\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Os ovos ficam presos ao fundo por um filamento grudento e ficam esverdeados com cerca de 96 horas. A eclosão acontece entre 155 e 160 horas depois da fecundação, sempre sob a guarda do macho.",
+        "mastodon": "🐟 Sargento\n🔬 Abudefduf saxatilis\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Os ovos ficam presos ao fundo por um filamento grudento e ficam esverdeados com cerca de 96 horas. A eclosão acontece entre 155 e 160 horas depois da fecundação, sempre sob a guarda do macho.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Sargento\n🔬 Abudefduf saxatilis\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Os ovos ficam presos ao fundo por um filamento grudento e ficam esverdeados com cerca de 96 horas. A eclosão acontece entre 155 e 160 horas depois da fecundação, sempre sob a guarda do macho.\n\n📚 Fontes:\nFlorida Museum: https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/abudefduf-saxatilis/\n📷 Donald Davesne (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "sargento-11",
+      "categoria": "papel-ecologico",
+      "curto": "Até um peixe limpador come os ovos do sargento quando o pai sai correndo atrás de outro invasor.",
+      "longo": "Numa poça de maré em Serrambi (PE), um gobião-limpador (Elacatinus figaro) aproveitou cada vez que o macho de sargento perseguia um peixe-donzela que também comia a desova. Foi o primeiro registro desse gobião comendo ovos.",
+      "fontes": [
+        {
+          "titulo": "Tropical Oceanography (Araújo et al., 2004)",
+          "url": "https://periodicos.ufpe.br/revistas/TROPICALOCEANOGRAPHY/article/download/8022/8082/15285"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Araújo, Paiva & Mattos 2004, Tropical Oceanography 32(2) (texto do PDF): E. figaro comeu ovos de A. saxatilis quando o macho guardião perseguia um Stegastes fuscus que também predava os ovos; oofagia inédita para a espécie; poça de maré em Serrambi, PE"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/767194834/large.jpg",
+          "alt": "Um sargento de perto, de perfil, com corpo prateado, faixa amarela no dorso e cinco listras pretas verticais. Ao fundo há água azul-esverdeada, rochas de recife e mergulhadores desfocados.\n\nFoto: Giovanni Ribeiro Salvatori (CC BY), via iNaturalist: https://www.inaturalist.org/observations/416567310"
+        },
+        "bluesky": {
+          "principal": "🐟 Sargento\n🔬 Abudefduf saxatilis\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Até um peixe limpador come os ovos do sargento quando o pai sai correndo atrás de outro invasor.",
+          "resposta": "📚 Fonte: Tropical Oceanography (Araújo et al., 2004)\nhttps://periodicos.ufpe.br/revistas/TROPICALOCEANOGRAPHY/article/download/8022/8082/15285\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/49402\n📷 Giovanni Ribeiro Salvatori (CC BY)"
+        },
+        "x": "🐟 Sargento (Abudefduf saxatilis)\n\n💡 Até um peixe limpador come os ovos do sargento quando o pai sai correndo atrás de outro invasor.",
+        "threads": "🐟 Sargento\n🔬 Abudefduf saxatilis\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Numa poça de maré em Serrambi (PE), um gobião-limpador (Elacatinus figaro) aproveitou cada vez que o macho de sargento perseguia um peixe-donzela que também comia a desova. Foi o primeiro registro desse gobião comendo ovos.",
+        "mastodon": "🐟 Sargento\n🔬 Abudefduf saxatilis\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Numa poça de maré em Serrambi (PE), um gobião-limpador (Elacatinus figaro) aproveitou cada vez que o macho de sargento perseguia um peixe-donzela que também comia a desova. Foi o primeiro registro desse gobião comendo ovos.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Sargento\n🔬 Abudefduf saxatilis\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Numa poça de maré em Serrambi (PE), um gobião-limpador (Elacatinus figaro) aproveitou cada vez que o macho de sargento perseguia um peixe-donzela que também comia a desova. Foi o primeiro registro desse gobião comendo ovos.\n\n📚 Fontes:\nTropical Oceanography (Araújo et al., 2004): https://periodicos.ufpe.br/revistas/TROPICALOCEANOGRAPHY/article/download/8022/8082/15285\n📷 Giovanni Ribeiro Salvatori (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "sargento-12",
+      "categoria": "aparencia",
+      "curto": "Pode trocar de tom: fica claro e amarelado em áreas abertas e escuro, quase azulado, quando se esconde nas pedras.",
+      "longo": "Na fase clara, sobre areia ou recife aberto, é prateado com dorso amarelo. Na fase escura, as listras quase somem no fundo cinza-azulado. Machos costumam ficar escuros na desova e na guarda do ninho.",
+      "fontes": [
+        {
+          "titulo": "Florida Museum",
+          "url": "https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/abudefduf-saxatilis/"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Florida Museum: fase clara (prateada com parte superior amarela, sobre areia ou recife aberto) e fase escura (cinza-escuro ou azulada, escondendo as barras, entre rochas); machos na fase escura durante desova e guarda do ninho"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/706277970/large.jpg",
+          "alt": "Um sargento visto de cima, nadando junto a uma rocha coberta de corais e algas em água rasa e clara. Dá para ver as listras escuras no corpo claro.\n\nFoto: Donald Davesne (CC BY), via iNaturalist: https://www.inaturalist.org/observations/385780102"
+        },
+        "bluesky": {
+          "principal": "🐟 Sargento\n🔬 Abudefduf saxatilis\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Pode trocar de tom: fica claro e amarelado em áreas abertas e escuro, quase azulado, quando se esconde nas pedras.",
+          "resposta": "📚 Fonte: Florida Museum\nhttps://www.floridamuseum.ufl.edu/discover-fish/species-profiles/abudefduf-saxatilis/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/49402\n📷 Donald Davesne (CC BY)"
+        },
+        "x": "🐟 Sargento (Abudefduf saxatilis)\n\n💡 Pode trocar de tom: fica claro e amarelado em áreas abertas e escuro, quase azulado, quando se esconde nas pedras.",
+        "threads": "🐟 Sargento\n🔬 Abudefduf saxatilis\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Na fase clara, sobre areia ou recife aberto, é prateado com dorso amarelo. Na fase escura, as listras quase somem no fundo cinza-azulado. Machos costumam ficar escuros na desova e na guarda do ninho.",
+        "mastodon": "🐟 Sargento\n🔬 Abudefduf saxatilis\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Na fase clara, sobre areia ou recife aberto, é prateado com dorso amarelo. Na fase escura, as listras quase somem no fundo cinza-azulado. Machos costumam ficar escuros na desova e na guarda do ninho.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Sargento\n🔬 Abudefduf saxatilis\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Na fase clara, sobre areia ou recife aberto, é prateado com dorso amarelo. Na fase escura, as listras quase somem no fundo cinza-azulado. Machos costumam ficar escuros na desova e na guarda do ninho.\n\n📚 Fontes:\nFlorida Museum: https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/abudefduf-saxatilis/\n📷 Donald Davesne (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "sargento-13",
+      "categoria": "alimentacao",
+      "curto": "Come quase de tudo: algas, plâncton, larvas de camarão, pequenos peixes e até tunicados que flutuam na água.",
+      "longo": "Análises de estômago encontraram algas do fundo e da coluna d'água, copépodes, larvas de camarão, peixes e tunicados. Esse cardápio variado ajuda a explicar por que ele é tão comum nos recifes, inclusive nos muito visitados.",
+      "fontes": [
+        {
+          "titulo": "Florida Museum",
+          "url": "https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/abudefduf-saxatilis/"
+        },
+        {
+          "titulo": "UFPE (Macedo, 2014)",
+          "url": "https://repositorio.ufpe.br/jspui/bitstream/123456789/18916/1/disserta%c3%a7%c3%a3o%20Cl%c3%a1udio%20Oceanografia.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Florida Museum: conteúdo estomacal com algas bentônicas e pelágicas, copépodes, larvas de camarão, peixes e tunicados pelágicos. Macedo (UFPE, 2014): comportamento oportunista e onívoro explica sua abundância mesmo em recifes com turismo"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/767194834/large.jpg",
+          "alt": "Um sargento de perto, de perfil, com corpo prateado, faixa amarela no dorso e cinco listras pretas verticais. Ao fundo há água azul-esverdeada, rochas de recife e mergulhadores desfocados.\n\nFoto: Giovanni Ribeiro Salvatori (CC BY), via iNaturalist: https://www.inaturalist.org/observations/416567310"
+        },
+        "bluesky": {
+          "principal": "🐟 Sargento\n🔬 Abudefduf saxatilis\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Come quase de tudo: algas, plâncton, larvas de camarão, pequenos peixes e até tunicados que flutuam na água.",
+          "resposta": "📚 Fonte: Florida Museum\nhttps://www.floridamuseum.ufl.edu/discover-fish/species-profiles/abudefduf-saxatilis/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/49402\n📷 Giovanni Ribeiro Salvatori (CC BY)"
+        },
+        "x": "🐟 Sargento (Abudefduf saxatilis)\n\n💡 Come quase de tudo: algas, plâncton, larvas de camarão, pequenos peixes e até tunicados que flutuam na água.",
+        "threads": "🐟 Sargento\n🔬 Abudefduf saxatilis\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Análises de estômago encontraram algas do fundo e da coluna d'água, copépodes, larvas de camarão, peixes e tunicados. Esse cardápio variado ajuda a explicar por que ele é tão comum nos recifes, inclusive nos muito visitados.",
+        "mastodon": "🐟 Sargento\n🔬 Abudefduf saxatilis\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Análises de estômago encontraram algas do fundo e da coluna d'água, copépodes, larvas de camarão, peixes e tunicados. Esse cardápio variado ajuda a explicar por que ele é tão comum nos recifes, inclusive nos muito visitados.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Sargento\n🔬 Abudefduf saxatilis\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Análises de estômago encontraram algas do fundo e da coluna d'água, copépodes, larvas de camarão, peixes e tunicados. Esse cardápio variado ajuda a explicar por que ele é tão comum nos recifes, inclusive nos muito visitados.\n\n📚 Fontes:\nFlorida Museum: https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/abudefduf-saxatilis/\nUFPE (Macedo, 2014): https://repositorio.ufpe.br/jspui/bitstream/123456789/18916/1/disserta%c3%a7%c3%a3o%20Cl%c3%a1udio%20Oceanografia.pdf\n📷 Giovanni Ribeiro Salvatori (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "sargento-14",
+      "categoria": "habitat",
+      "curto": "Vive dos dois lados do Atlântico: nas Américas, dos Estados Unidos ao Uruguai, e na África, de Cabo Verde a Angola.",
+      "longo": "É um peixe de recife de águas rasas, geralmente até uns 10 a 15 metros. No Brasil, há estudos com ele em recifes do Nordeste e nas ilhas oceânicas de Fernando de Noronha e São Pedro e São Paulo.",
+      "fontes": [
+        {
+          "titulo": "FishBase",
+          "url": "https://www.fishbase.se/summary/Abudefduf-saxatilis.html"
+        },
+        {
+          "titulo": "Florida Museum",
+          "url": "https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/abudefduf-saxatilis/"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "FishBase: Atlântico ocidental de Rhode Island (EUA) ao Uruguai, ilhas do meio do Atlântico, Cabo Verde e África ocidental até Angola; 0–20 m, geralmente até 10 m. Florida Museum: 1–15 m. Presença em Noronha e São Pedro e São Paulo: Grossman et al. 2006 e Rodrigues 2013 (fatos 02 e 04)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/706277970/large.jpg",
+          "alt": "Um sargento visto de cima, nadando junto a uma rocha coberta de corais e algas em água rasa e clara. Dá para ver as listras escuras no corpo claro.\n\nFoto: Donald Davesne (CC BY), via iNaturalist: https://www.inaturalist.org/observations/385780102"
+        },
+        "bluesky": {
+          "principal": "🐟 Sargento\n🔬 Abudefduf saxatilis\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Vive dos dois lados do Atlântico: nas Américas, dos Estados Unidos ao Uruguai, e na África, de Cabo Verde a Angola.",
+          "resposta": "📚 Fonte: FishBase\nhttps://www.fishbase.se/summary/Abudefduf-saxatilis.html\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/49402\n📷 Donald Davesne (CC BY)"
+        },
+        "x": "🐟 Sargento (Abudefduf saxatilis)\n\n💡 Vive dos dois lados do Atlântico: nas Américas, dos Estados Unidos ao Uruguai, e na África, de Cabo Verde a Angola.",
+        "threads": "🐟 Sargento\n🔬 Abudefduf saxatilis\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 É um peixe de recife de águas rasas, geralmente até uns 10 a 15 metros. No Brasil, há estudos com ele em recifes do Nordeste e nas ilhas oceânicas de Fernando de Noronha e São Pedro e São Paulo.",
+        "mastodon": "🐟 Sargento\n🔬 Abudefduf saxatilis\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 É um peixe de recife de águas rasas, geralmente até uns 10 a 15 metros. No Brasil, há estudos com ele em recifes do Nordeste e nas ilhas oceânicas de Fernando de Noronha e São Pedro e São Paulo.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Sargento\n🔬 Abudefduf saxatilis\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 É um peixe de recife de águas rasas, geralmente até uns 10 a 15 metros. No Brasil, há estudos com ele em recifes do Nordeste e nas ilhas oceânicas de Fernando de Noronha e São Pedro e São Paulo.\n\n📚 Fontes:\nFishBase: https://www.fishbase.se/summary/Abudefduf-saxatilis.html\nFlorida Museum: https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/abudefduf-saxatilis/\n📷 Donald Davesne (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "sargento-15",
+      "categoria": "conservacao",
+      "curto": "Perto das jangadas de Porto de Galinhas, pesquisadores notaram sargentos com as cores apagadas, provável sinal de estresse.",
+      "longo": "A dissertação da UFPE observou que as jangadas raspam o recife e que a oferta de ração muda o equilíbrio entre as espécies. O colorido forte de parte dos sargentinhos parecia empalidecido, o que o autor atribui ao provável estresse pela presença humana.",
+      "fontes": [
+        {
+          "titulo": "UFPE (Macedo, 2014)",
+          "url": "https://repositorio.ufpe.br/jspui/bitstream/123456789/18916/1/disserta%c3%a7%c3%a3o%20Cl%c3%a1udio%20Oceanografia.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Macedo (UFPE, 2014), Discussão: 'o colorido contrastante e brilhoso de alguns indivíduos (principalmente dos sargentinhos) estão empalidecido, em decorrência do provável estresse à presença humana'; jangadas removem parte do recife; ração altera o equilíbrio da comunidade"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/767194834/large.jpg",
+          "alt": "Um sargento de perto, de perfil, com corpo prateado, faixa amarela no dorso e cinco listras pretas verticais. Ao fundo há água azul-esverdeada, rochas de recife e mergulhadores desfocados.\n\nFoto: Giovanni Ribeiro Salvatori (CC BY), via iNaturalist: https://www.inaturalist.org/observations/416567310"
+        },
+        "bluesky": {
+          "principal": "🐟 Sargento\n🔬 Abudefduf saxatilis\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Perto das jangadas de Porto de Galinhas, pesquisadores notaram sargentos com as cores apagadas, provável sinal de estresse.",
+          "resposta": "📚 Fonte: UFPE (Macedo, 2014)\nhttps://repositorio.ufpe.br/jspui/bitstream/123456789/18916/1/disserta%c3%a7%c3%a3o%20Cl%c3%a1udio%20Oceanografia.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/49402\n📷 Giovanni Ribeiro Salvatori (CC BY)"
+        },
+        "x": "🐟 Sargento (Abudefduf saxatilis)\n\n💡 Perto das jangadas de Porto de Galinhas, pesquisadores notaram sargentos com as cores apagadas, provável sinal de estresse.",
+        "threads": "🐟 Sargento\n🔬 Abudefduf saxatilis\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 A dissertação da UFPE observou que as jangadas raspam o recife e que a oferta de ração muda o equilíbrio entre as espécies. O colorido forte de parte dos sargentinhos parecia empalidecido, o que o autor atribui ao provável estresse pela presença humana.",
+        "mastodon": "🐟 Sargento\n🔬 Abudefduf saxatilis\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 A dissertação da UFPE observou que as jangadas raspam o recife e que a oferta de ração muda o equilíbrio entre as espécies. O colorido forte de parte dos sargentinhos parecia empalidecido, o que o autor atribui ao provável estresse pela presença humana.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Sargento\n🔬 Abudefduf saxatilis\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 A dissertação da UFPE observou que as jangadas raspam o recife e que a oferta de ração muda o equilíbrio entre as espécies. O colorido forte de parte dos sargentinhos parecia empalidecido, o que o autor atribui ao provável estresse pela presença humana.\n\n📚 Fontes:\nUFPE (Macedo, 2014): https://repositorio.ufpe.br/jspui/bitstream/123456789/18916/1/disserta%c3%a7%c3%a3o%20Cl%c3%a1udio%20Oceanografia.pdf\n📷 Giovanni Ribeiro Salvatori (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "sargento-16",
+      "categoria": "como-ajudar",
+      "curto": "Nas piscinas naturais, não dê pão, biscoito nem ração aos peixes: isso desequilibra a vida do recife.",
+      "longo": "Estudos em recifes da Paraíba e de Pernambuco mostraram que a comida oferecida por turistas favorece poucas espécies, como o sargento, deixa algumas mais agressivas e afasta as outras. Observar sem alimentar é o melhor jeito de aproveitar o passeio.",
+      "fontes": [
+        {
+          "titulo": "Neotropical Ichthyology (Ilarri et al., 2008)",
+          "url": "https://scielo.br/j/ni/a/WxjFgCjBvtXhDmq6cYZczdp/?lang=en"
+        },
+        {
+          "titulo": "UFPE (Macedo, 2014)",
+          "url": "https://repositorio.ufpe.br/jspui/bitstream/123456789/18916/1/disserta%c3%a7%c3%a3o%20Cl%c3%a1udio%20Oceanografia.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Ilarri et al. 2008: visitantes alimentam peixes com pão, biscoito ou ração no Picãozinho; alteração da assembleia. Macedo 2014: ração estimula agressividade e favorece umas espécies em detrimento de outras. As normas da APA Costa dos Corais que proíbem alimentar peixes não abriram (403) e não foram citadas"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/706277970/large.jpg",
+          "alt": "Um sargento visto de cima, nadando junto a uma rocha coberta de corais e algas em água rasa e clara. Dá para ver as listras escuras no corpo claro.\n\nFoto: Donald Davesne (CC BY), via iNaturalist: https://www.inaturalist.org/observations/385780102"
+        },
+        "bluesky": {
+          "principal": "🐟 Sargento\n🔬 Abudefduf saxatilis\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Nas piscinas naturais, não dê pão, biscoito nem ração aos peixes: isso desequilibra a vida do recife.",
+          "resposta": "📚 Fonte: Neotropical Ichthyology (Ilarri et al., 2008)\nhttps://scielo.br/j/ni/a/WxjFgCjBvtXhDmq6cYZczdp/?lang=en\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/49402\n📷 Donald Davesne (CC BY)"
+        },
+        "x": "🐟 Sargento (Abudefduf saxatilis)\n\n💡 Nas piscinas naturais, não dê pão, biscoito nem ração aos peixes: isso desequilibra a vida do recife.",
+        "threads": "🐟 Sargento\n🔬 Abudefduf saxatilis\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Estudos em recifes da Paraíba e de Pernambuco mostraram que a comida oferecida por turistas favorece poucas espécies, como o sargento, deixa algumas mais agressivas e afasta as outras. Observar sem alimentar é o melhor jeito de aproveitar o passeio.",
+        "mastodon": "🐟 Sargento\n🔬 Abudefduf saxatilis\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Estudos em recifes da Paraíba e de Pernambuco mostraram que a comida oferecida por turistas favorece poucas espécies, como o sargento, deixa algumas mais agressivas e afasta as outras. Observar sem alimentar é o melhor jeito de aproveitar o passeio.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Sargento\n🔬 Abudefduf saxatilis\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Estudos em recifes da Paraíba e de Pernambuco mostraram que a comida oferecida por turistas favorece poucas espécies, como o sargento, deixa algumas mais agressivas e afasta as outras. Observar sem alimentar é o melhor jeito de aproveitar o passeio.\n\n📚 Fontes:\nNeotropical Ichthyology (Ilarri et al., 2008): https://scielo.br/j/ni/a/WxjFgCjBvtXhDmq6cYZczdp/?lang=en\nUFPE (Macedo, 2014): https://repositorio.ufpe.br/jspui/bitstream/123456789/18916/1/disserta%c3%a7%c3%a3o%20Cl%c3%a1udio%20Oceanografia.pdf\n📷 Donald Davesne (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "sargento-17",
+      "categoria": "recorde",
+      "curto": "Chega a cerca de 23 cm e 200 gramas, mas os machos já se reproduzem com uns 10 cm, e as fêmeas com 8 cm.",
+      "longo": "O tamanho mais comum fica por volta de 15 cm. O FishBase considera média a resiliência da espécie, com população que pode dobrar em 1,4 a 4,4 anos.",
+      "fontes": [
+        {
+          "titulo": "Florida Museum",
+          "url": "https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/abudefduf-saxatilis/"
+        },
+        {
+          "titulo": "FishBase",
+          "url": "https://www.fishbase.se/summary/Abudefduf-saxatilis.html"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Florida Museum: máximo de cerca de 23 cm e 0,2 kg; machos maduros com cerca de 10 cm e fêmeas com 8 cm. FishBase: máx. 22,9 cm, comum 15 cm, peso máx. 200 g, resiliência média (tempo de duplicação 1,4–4,4 anos)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/767194834/large.jpg",
+          "alt": "Um sargento de perto, de perfil, com corpo prateado, faixa amarela no dorso e cinco listras pretas verticais. Ao fundo há água azul-esverdeada, rochas de recife e mergulhadores desfocados.\n\nFoto: Giovanni Ribeiro Salvatori (CC BY), via iNaturalist: https://www.inaturalist.org/observations/416567310"
+        },
+        "bluesky": {
+          "principal": "🐟 Sargento\n🔬 Abudefduf saxatilis\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Chega a cerca de 23 cm e 200 gramas, mas os machos já se reproduzem com uns 10 cm, e as fêmeas com 8 cm.",
+          "resposta": "📚 Fonte: Florida Museum\nhttps://www.floridamuseum.ufl.edu/discover-fish/species-profiles/abudefduf-saxatilis/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/49402\n📷 Giovanni Ribeiro Salvatori (CC BY)"
+        },
+        "x": "🐟 Sargento (Abudefduf saxatilis)\n\n💡 Chega a cerca de 23 cm e 200 gramas, mas os machos já se reproduzem com uns 10 cm, e as fêmeas com 8 cm.",
+        "threads": "🐟 Sargento\n🔬 Abudefduf saxatilis\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 O tamanho mais comum fica por volta de 15 cm. O FishBase considera média a resiliência da espécie, com população que pode dobrar em 1,4 a 4,4 anos.",
+        "mastodon": "🐟 Sargento\n🔬 Abudefduf saxatilis\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 O tamanho mais comum fica por volta de 15 cm. O FishBase considera média a resiliência da espécie, com população que pode dobrar em 1,4 a 4,4 anos.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Sargento\n🔬 Abudefduf saxatilis\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 O tamanho mais comum fica por volta de 15 cm. O FishBase considera média a resiliência da espécie, com população que pode dobrar em 1,4 a 4,4 anos.\n\n📚 Fontes:\nFlorida Museum: https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/abudefduf-saxatilis/\nFishBase: https://www.fishbase.se/summary/Abudefduf-saxatilis.html\n📷 Giovanni Ribeiro Salvatori (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "sargento-18",
+      "categoria": "curiosidade",
+      "curto": "Nas piscinas naturais de Porto de Galinhas (PE), foi o segundo peixe mais abundante num censo da UFPE.",
+      "longo": "Só ficou atrás de outro peixe-donzela, o Stegastes fuscus (64% e 13% dos 3.508 peixes contados). O sargento também costuma se aproximar de mergulhadores que dão comida aos peixes.",
+      "fontes": [
+        {
+          "titulo": "UFPE (Macedo, 2014)",
+          "url": "https://repositorio.ufpe.br/jspui/bitstream/123456789/18916/1/disserta%c3%a7%c3%a3o%20Cl%c3%a1udio%20Oceanografia.pdf"
+        },
+        {
+          "titulo": "FishBase",
+          "url": "https://www.fishbase.se/summary/Abudefduf-saxatilis.html"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Macedo (UFPE, 2014): 3.508 indivíduos identificados; S. fuscus e A. saxatilis com 64% e 13%, as maiores abundâncias; FishBase e Florida Museum: atraído por mergulhadores que alimentam peixes"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/706277970/large.jpg",
+          "alt": "Um sargento visto de cima, nadando junto a uma rocha coberta de corais e algas em água rasa e clara. Dá para ver as listras escuras no corpo claro.\n\nFoto: Donald Davesne (CC BY), via iNaturalist: https://www.inaturalist.org/observations/385780102"
+        },
+        "bluesky": {
+          "principal": "🐟 Sargento\n🔬 Abudefduf saxatilis\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Nas piscinas naturais de Porto de Galinhas (PE), foi o segundo peixe mais abundante num censo da UFPE.",
+          "resposta": "📚 Fonte: UFPE (Macedo, 2014)\nhttps://repositorio.ufpe.br/jspui/bitstream/123456789/18916/1/disserta%c3%a7%c3%a3o%20Cl%c3%a1udio%20Oceanografia.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/49402\n📷 Donald Davesne (CC BY)"
+        },
+        "x": "🐟 Sargento (Abudefduf saxatilis)\n\n💡 Nas piscinas naturais de Porto de Galinhas (PE), foi o segundo peixe mais abundante num censo da UFPE.",
+        "threads": "🐟 Sargento\n🔬 Abudefduf saxatilis\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Só ficou atrás de outro peixe-donzela, o Stegastes fuscus (64% e 13% dos 3.508 peixes contados). O sargento também costuma se aproximar de mergulhadores que dão comida aos peixes.",
+        "mastodon": "🐟 Sargento\n🔬 Abudefduf saxatilis\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Só ficou atrás de outro peixe-donzela, o Stegastes fuscus (64% e 13% dos 3.508 peixes contados). O sargento também costuma se aproximar de mergulhadores que dão comida aos peixes.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Sargento\n🔬 Abudefduf saxatilis\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Só ficou atrás de outro peixe-donzela, o Stegastes fuscus (64% e 13% dos 3.508 peixes contados). O sargento também costuma se aproximar de mergulhadores que dão comida aos peixes.\n\n📚 Fontes:\nUFPE (Macedo, 2014): https://repositorio.ufpe.br/jspui/bitstream/123456789/18916/1/disserta%c3%a7%c3%a3o%20Cl%c3%a1udio%20Oceanografia.pdf\nFishBase: https://www.fishbase.se/summary/Abudefduf-saxatilis.html\n📷 Donald Davesne (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    }
+  ],
+  "atualizado_em": "2026-12-10",
+  "inaturalist_taxon_id": 49402,
+  "ids": {
+    "jbrj": "89111",
+    "inaturalist": 49402,
+    "wikidata": "Q2070648"
+  },
+  "ficha": {
+    "medidas": [
+      {
+        "atributo": "peso_maximo",
+        "valor": 200,
+        "unidade": "g",
+        "nota": "maior peso publicado",
+        "fontes": [
+          {
+            "titulo": "FishBase",
+            "url": "https://huggingface.co/datasets/cboettig/fishbase",
+            "licenca": "CC BY-NC 4.0 (uso não comercial; FishBase.org Team)",
+            "versao": "v24.07 (instantâneo de jul/2024, CSV do rfishbase no Hugging Face; a v25.04 só existe em parquet)"
+          }
+        ],
+        "origem": "base"
+      },
+      {
+        "atributo": "comprimento",
+        "valor": 22.9,
+        "unidade": "cm",
+        "nota": "tipo de medida: comprimento total",
+        "fontes": [
+          {
+            "titulo": "FishBase",
+            "url": "https://huggingface.co/datasets/cboettig/fishbase",
+            "licenca": "CC BY-NC 4.0 (uso não comercial; FishBase.org Team)",
+            "versao": "v24.07 (instantâneo de jul/2024, CSV do rfishbase no Hugging Face; a v25.04 só existe em parquet)"
+          }
+        ],
+        "origem": "base"
+      },
+      {
+        "atributo": "longevidade",
+        "valor": 8,
+        "unidade": "anos",
+        "nota": "origem do registro: cativeiro",
+        "fontes": [
+          {
+            "titulo": "FishBase",
+            "url": "https://huggingface.co/datasets/cboettig/fishbase",
+            "licenca": "CC BY-NC 4.0 (uso não comercial; FishBase.org Team)",
+            "versao": "v24.07 (instantâneo de jul/2024, CSV do rfishbase no Hugging Face; a v25.04 só existe em parquet)"
+          }
+        ],
+        "origem": "base"
+      }
+    ],
+    "dieta": {
+      "valor": "plantas/detritos e animais",
+      "fontes": [
+        {
+          "titulo": "FishBase",
+          "url": "https://huggingface.co/datasets/cboettig/fishbase",
+          "licenca": "CC BY-NC 4.0 (uso não comercial; FishBase.org Team)",
+          "versao": "v24.07 (instantâneo de jul/2024, CSV do rfishbase no Hugging Face; a v25.04 só existe em parquet)"
+        }
+      ],
+      "origem": "base"
+    },
+    "habitat": {
+      "valor": "associado a recifes",
+      "fontes": [
+        {
+          "titulo": "FishBase",
+          "url": "https://huggingface.co/datasets/cboettig/fishbase",
+          "licenca": "CC BY-NC 4.0 (uso não comercial; FishBase.org Team)",
+          "versao": "v24.07 (instantâneo de jul/2024, CSV do rfishbase no Hugging Face; a v25.04 só existe em parquet)"
+        }
+      ],
+      "origem": "base"
+    },
+    "verificacao": {
+      "status": "pendente",
+      "nota": "Preenchida por script (lotes/enriquecer.mjs) a partir de fontes/base/atributos.jsonl; valores das bases citadas, ainda não conferidos.",
+      "origem": "base"
+    }
+  }
+}

@@ -1,0 +1,638 @@
+{
+  "id": "dama-brasileira",
+  "nome": "dama-brasileira",
+  "artigo": "a",
+  "cientifico": "Vanessa braziliensis",
+  "grupo": "inseto",
+  "emoji": "🦋",
+  "tipo": "conhecida",
+  "outros_nomes": [],
+  "biomas": [
+    "Mata Atlântica",
+    "Pampa"
+  ],
+  "endemica_brasil": false,
+  "status_brasil": {
+    "sigla": "NE",
+    "fonte": {
+      "titulo": "Portaria MMA 1.704/2026",
+      "url": "https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/saiba-mais/documentos-e-downloads/10-portaria-mma-no-1-704-de-16-de-junho-de-2026.pdf"
+    },
+    "nota": "Não consta do Anexo I da Portaria MMA 1.704/2026 (lista nacional da fauna ameaçada vigente; texto do PDF conferido em 10/12/2026, sem Vanessa) nem da cópia local da lista LC do Livro Vermelho no SiBBr (drt1572557301581). As planilhas NT e DD 2026 não foram conferidas por este agente. Sem avaliação nacional encontrada, por isso NE. Nome aceito Vanessa braziliensis (Moore, 1883) no Catálogo Taxonômico da Fauna do Brasil (cópia local, id 150400); Field (1971) a pôs em Cynthia. Nome popular: a base trazia 'mariposa' e 'borboleta' (genéricos, do Catálogo; 'mariposa' é a palavra espanhola para borboleta); usei 'dama-brasileira', nome em português no GBIF (via Catalogue of Life) e no iNaturalist. Biomas: Field (1971) cita material de Blumenau, Santa Catarina, Pelotas (RS), Petrópolis, Rio de Janeiro e São Paulo; Sackis & Morais (2008) a registram em Santa Maria (RS), típica de campos e ambientes abertos. Não achei fonte por bioma: conferir Cerrado e outros."
+  },
+  "fotos": [
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/22653374/large.jpg",
+      "autor": "alessandradalia",
+      "licenca": "cc-by-sa",
+      "link": "https://www.inaturalist.org/observations/15153496",
+      "largura": 2048,
+      "altura": 1120,
+      "descricao": "Uma borboleta de asas abertas, vista de cima, pousada sobre flores lilás e brancas. As asas são alaranjadas com manchas pretas, pintas brancas nas pontas das asas da frente e uma fileira de pontos escuros perto da borda das asas de trás."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/334118546/large.jpeg",
+      "autor": "Carlos Alexandre Mattos Raposo",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/190573716",
+      "largura": 2048,
+      "altura": 1365,
+      "descricao": "Uma borboleta de asas fechadas, de perfil, pousada num cacho de florzinhas brancas. Por baixo, a asa da frente tem uma mancha rosada no meio, e a asa de trás é marrom-clara com linhas finas e dois ocelos, manchas redondas como olhos."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/453734863/large.jpeg",
+      "autor": "André Nogueira Thomas",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/253410179",
+      "largura": 1797,
+      "altura": 2048,
+      "descricao": "Uma borboleta pousada sobre flores amarelas e espetadas, com as asas semiabertas mostrando o lado de cima alaranjado e preto e o lado de baixo com ocelos. Ao fundo há um campo verde desfocado com outras flores amarelas."
+    }
+  ],
+  "fatos": [
+    {
+      "id": "dama-brasileira-01",
+      "categoria": "reproducao",
+      "curto": "A fêmea tem no ovipositor cerdas em forma de dentes, que podem ajudar a pôr o ovo sob os pelos das folhas.",
+      "longo": "Numa espécie parente, Vanessa virginiensis, já se descreveu a fêmea escondendo o ovo sob o \"tapete\" de pelos da folha. Em 1971, o pesquisador William D. Field esperava que a dama-brasileira fizesse o mesmo, mas isso ainda não tinha sido descrito.",
+      "fontes": [
+        {
+          "titulo": "Smithsonian Contrib. Zool. (Field, 1971)",
+          "url": "https://repository.si.edu/bitstream/handle/10088/5367/SCtZ-0084-Lo_res.pdf?sequence=2",
+          "trecho": "These modified setae [...] may be an aid in stabilizing or anchoring the ovipositor as it is worked carefully through the thickly matted hairs on the surface of the leaf",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Field 1971 (PDF lido, texto extraído), introdução: ovipositores de C. virginiensis, C. altissima, C. braziliensis e C. myrinna com cerdas 'teethlike'; Scudder (1889) descreveu a postura sob os pelos em C. virginiensis; 'I would, however, expect C. altissima, C. braziliensis, and C. myrinna to act similarly'"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/22653374/large.jpg",
+          "alt": "Uma borboleta de asas abertas, vista de cima, pousada sobre flores lilás e brancas. As asas são alaranjadas com manchas pretas, pintas brancas nas pontas das asas da frente e uma fileira de pontos escuros perto da borda das asas de trás.\n\nFoto: alessandradalia (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/15153496"
+        },
+        "bluesky": {
+          "principal": "🦋 Dama-brasileira\n🔬 Vanessa braziliensis\n🌳 Mata Atlântica · Pampa\n\n💡 A fêmea tem no ovipositor cerdas em forma de dentes, que podem ajudar a pôr o ovo sob os pelos das folhas.",
+          "resposta": "📚 Fonte: Smithsonian Contrib. Zool. (Field, 1971)\nhttps://repository.si.edu/bitstream/handle/10088/5367/SCtZ-0084-Lo_res.pdf?sequence=2\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/62502\n📷 alessandradalia (CC BY-SA)"
+        },
+        "x": "🦋 Dama-brasileira (Vanessa braziliensis)\n\n💡 A fêmea tem no ovipositor cerdas em forma de dentes, que podem ajudar a pôr o ovo sob os pelos das folhas.",
+        "threads": "🦋 Dama-brasileira\n🔬 Vanessa braziliensis\n🌳 Mata Atlântica · Pampa\n\n💡 Numa espécie parente, Vanessa virginiensis, já se descreveu a fêmea escondendo o ovo sob o \"tapete\" de pelos da folha. Em 1971, o pesquisador William D. Field esperava que a dama-brasileira fizesse o mesmo, mas isso ainda não tinha sido descrito.",
+        "mastodon": "🦋 Dama-brasileira\n🔬 Vanessa braziliensis\n🌳 Mata Atlântica · Pampa\n\n💡 Numa espécie parente, Vanessa virginiensis, já se descreveu a fêmea escondendo o ovo sob o \"tapete\" de pelos da folha. Em 1971, o pesquisador William D. Field esperava que a dama-brasileira fizesse o mesmo, mas isso ainda não tinha sido descrito.\n\n#BiodiversidadeBrasileira #Insetos #MataAtlântica",
+        "instagram": "🦋 Dama-brasileira\n🔬 Vanessa braziliensis\n🌳 Mata Atlântica · Pampa\n\n💡 Numa espécie parente, Vanessa virginiensis, já se descreveu a fêmea escondendo o ovo sob o \"tapete\" de pelos da folha. Em 1971, o pesquisador William D. Field esperava que a dama-brasileira fizesse o mesmo, mas isso ainda não tinha sido descrito.\n\n📚 Fontes:\nSmithsonian Contrib. Zool. (Field, 1971): https://repository.si.edu/bitstream/handle/10088/5367/SCtZ-0084-Lo_res.pdf?sequence=2\n📷 alessandradalia (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Insetos #MataAtlântica"
+      }
+    },
+    {
+      "id": "dama-brasileira-02",
+      "categoria": "curiosidade",
+      "curto": "Só em 2012 foi registrada pela primeira vez no Chile, a cerca de 3.300 metros de altitude nos Andes.",
+      "longo": "Um macho foi capturado perto de Socoroma, no norte do país. Em 2013, fêmeas e lagartas foram achadas em plantinhas de Gnaphalium, e a criação até a fase adulta mostrou que a região sustenta uma população que se reproduz ali.",
+      "fontes": [
+        {
+          "titulo": "Gayana (Vargas, 2013)",
+          "url": "https://scielo.conicyt.cl/scielo.php?script=sci_arttext&pid=S0717-65382013000200009",
+          "trecho": "In January 2012, many Vanessa butterflies were observed flying around a group of Baccharis alnifolia (Asteraceae) shrubs, at about 3,300 m on the western slopes of the northern Chilean Andes",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "texto completo na SciELO Chile: um macho em jan/2012 perto de Socoroma (Parinacota); três fêmeas em jan/2013 visitando Gnaphalium sp., com larvas criadas até adulto; 'adequacy of this geographic area for sustaining a local breeding population'; 'This is the first report of this butterfly from Chile'"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/334118546/large.jpeg",
+          "alt": "Uma borboleta de asas fechadas, de perfil, pousada num cacho de florzinhas brancas. Por baixo, a asa da frente tem uma mancha rosada no meio, e a asa de trás é marrom-clara com linhas finas e dois ocelos, manchas redondas como olhos.\n\nFoto: Carlos Alexandre Mattos Raposo (CC BY), via iNaturalist: https://www.inaturalist.org/observations/190573716"
+        },
+        "bluesky": {
+          "principal": "🦋 Dama-brasileira\n🔬 Vanessa braziliensis\n🌳 Mata Atlântica · Pampa\n\n💡 Só em 2012 foi registrada pela primeira vez no Chile, a cerca de 3.300 metros de altitude nos Andes.",
+          "resposta": "📚 Fonte: Gayana (Vargas, 2013)\nhttps://scielo.conicyt.cl/scielo.php?script=sci_arttext&pid=S0717-65382013000200009\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/62502\n📷 Carlos Alexandre Mattos Raposo (CC BY)"
+        },
+        "x": "🦋 Dama-brasileira (Vanessa braziliensis)\n\n💡 Só em 2012 foi registrada pela primeira vez no Chile, a cerca de 3.300 metros de altitude nos Andes.",
+        "threads": "🦋 Dama-brasileira\n🔬 Vanessa braziliensis\n🌳 Mata Atlântica · Pampa\n\n💡 Um macho foi capturado perto de Socoroma, no norte do país. Em 2013, fêmeas e lagartas foram achadas em plantinhas de Gnaphalium, e a criação até a fase adulta mostrou que a região sustenta uma população que se reproduz ali.",
+        "mastodon": "🦋 Dama-brasileira\n🔬 Vanessa braziliensis\n🌳 Mata Atlântica · Pampa\n\n💡 Um macho foi capturado perto de Socoroma, no norte do país. Em 2013, fêmeas e lagartas foram achadas em plantinhas de Gnaphalium, e a criação até a fase adulta mostrou que a região sustenta uma população que se reproduz ali.\n\n#BiodiversidadeBrasileira #Insetos #MataAtlântica",
+        "instagram": "🦋 Dama-brasileira\n🔬 Vanessa braziliensis\n🌳 Mata Atlântica · Pampa\n\n💡 Um macho foi capturado perto de Socoroma, no norte do país. Em 2013, fêmeas e lagartas foram achadas em plantinhas de Gnaphalium, e a criação até a fase adulta mostrou que a região sustenta uma população que se reproduz ali.\n\n📚 Fontes:\nGayana (Vargas, 2013): https://scielo.conicyt.cl/scielo.php?script=sci_arttext&pid=S0717-65382013000200009\n📷 Carlos Alexandre Mattos Raposo (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Insetos #MataAtlântica"
+      }
+    },
+    {
+      "id": "dama-brasileira-03",
+      "categoria": "alimentacao",
+      "curto": "As lagartas comem plantas da família das compostas, como Achyrocline satureioides e espécies de Gnaphalium.",
+      "longo": "Field registrou como alimento das lagartas Achyrocline satureioides, Gnaphalium spicatum, G. stachydifolium e G. obtusifolium. A descrição da lagarta foi publicada em 1883.",
+      "fontes": [
+        {
+          "titulo": "Smithsonian Contrib. Zool. (Field, 1971)",
+          "url": "https://repository.si.edu/bitstream/handle/10088/5367/SCtZ-0084-Lo_res.pdf?sequence=2",
+          "trecho": "The larvae feed upon the following Compositae: Achyrocline satureioides, Gnaph- alium spicatum, G. stachydifolium, and G. obtusi- folium.",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Field 1971, LIFE HISTORY de Cynthia braziliensis: Compositae listadas; 'A description of the larva and brief life-history notes were given by Dukinfield Jones (1883, p. 237)'"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/453734863/large.jpeg",
+          "alt": "Uma borboleta pousada sobre flores amarelas e espetadas, com as asas semiabertas mostrando o lado de cima alaranjado e preto e o lado de baixo com ocelos. Ao fundo há um campo verde desfocado com outras flores amarelas.\n\nFoto: André Nogueira Thomas (CC BY), via iNaturalist: https://www.inaturalist.org/observations/253410179"
+        },
+        "bluesky": {
+          "principal": "🦋 Dama-brasileira\n🔬 Vanessa braziliensis\n🌳 Mata Atlântica · Pampa\n\n💡 As lagartas comem plantas da família das compostas, como Achyrocline satureioides e espécies de Gnaphalium.",
+          "resposta": "📚 Fonte: Smithsonian Contrib. Zool. (Field, 1971)\nhttps://repository.si.edu/bitstream/handle/10088/5367/SCtZ-0084-Lo_res.pdf?sequence=2\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/62502\n📷 André Nogueira Thomas (CC BY)"
+        },
+        "x": "🦋 Dama-brasileira (Vanessa braziliensis)\n\n💡 As lagartas comem plantas da família das compostas, como Achyrocline satureioides e espécies de Gnaphalium.",
+        "threads": "🦋 Dama-brasileira\n🔬 Vanessa braziliensis\n🌳 Mata Atlântica · Pampa\n\n💡 Field registrou como alimento das lagartas Achyrocline satureioides, Gnaphalium spicatum, G. stachydifolium e G. obtusifolium. A descrição da lagarta foi publicada em 1883.",
+        "mastodon": "🦋 Dama-brasileira\n🔬 Vanessa braziliensis\n🌳 Mata Atlântica · Pampa\n\n💡 Field registrou como alimento das lagartas Achyrocline satureioides, Gnaphalium spicatum, G. stachydifolium e G. obtusifolium. A descrição da lagarta foi publicada em 1883.\n\n#BiodiversidadeBrasileira #Insetos #MataAtlântica",
+        "instagram": "🦋 Dama-brasileira\n🔬 Vanessa braziliensis\n🌳 Mata Atlântica · Pampa\n\n💡 Field registrou como alimento das lagartas Achyrocline satureioides, Gnaphalium spicatum, G. stachydifolium e G. obtusifolium. A descrição da lagarta foi publicada em 1883.\n\n📚 Fontes:\nSmithsonian Contrib. Zool. (Field, 1971): https://repository.si.edu/bitstream/handle/10088/5367/SCtZ-0084-Lo_res.pdf?sequence=2\n📷 André Nogueira Thomas (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Insetos #MataAtlântica"
+      }
+    },
+    {
+      "id": "dama-brasileira-04",
+      "categoria": "aparencia",
+      "curto": "Na asa da frente, uma faixa branca contorna por dentro uma barra preta: traço que nenhuma das parentes próximas tem.",
+      "longo": "Por cima, as áreas claras das asas são alaranjadas, com leve tom rosado. A asa de trás tem uma faixa escura sinuosa e dois ocelos, as manchas em forma de olho, perto da borda.",
+      "fontes": [
+        {
+          "titulo": "Smithsonian Contrib. Zool. (Field, 1971)",
+          "url": "https://repository.si.edu/bitstream/handle/10088/5367/SCtZ-0084-Lo_res.pdf?sequence=2",
+          "trecho": "This species differs from all other species of Cynthia in having on the forewing above a white band outlining inner surface of the black bar found at the end of cell",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Field 1971: diagnose (faixa branca na barra do fim da célula, única no grupo Cynthia, hoje subgênero/grupo de Vanessa); macho: 'light areas of wing tawny, with a slight pinkish hue'; asa posterior com 'sinuous fuscous band' e 'two submarginal ocular markings'. 'Parentes próximas' = as outras espécies de Cynthia comparadas por Field"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/22653374/large.jpg",
+          "alt": "Uma borboleta de asas abertas, vista de cima, pousada sobre flores lilás e brancas. As asas são alaranjadas com manchas pretas, pintas brancas nas pontas das asas da frente e uma fileira de pontos escuros perto da borda das asas de trás.\n\nFoto: alessandradalia (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/15153496"
+        },
+        "bluesky": {
+          "principal": "🦋 Dama-brasileira\n🔬 Vanessa braziliensis\n🌳 Mata Atlântica · Pampa\n\n💡 Na asa da frente, uma faixa branca contorna por dentro uma barra preta: traço que nenhuma das parentes próximas tem.",
+          "resposta": "📚 Fonte: Smithsonian Contrib. Zool. (Field, 1971)\nhttps://repository.si.edu/bitstream/handle/10088/5367/SCtZ-0084-Lo_res.pdf?sequence=2\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/62502\n📷 alessandradalia (CC BY-SA)"
+        },
+        "x": "🦋 Dama-brasileira (Vanessa braziliensis)\n\n💡 Na asa da frente, uma faixa branca contorna por dentro uma barra preta: traço que nenhuma das parentes próximas tem.",
+        "threads": "🦋 Dama-brasileira\n🔬 Vanessa braziliensis\n🌳 Mata Atlântica · Pampa\n\n💡 Por cima, as áreas claras das asas são alaranjadas, com leve tom rosado. A asa de trás tem uma faixa escura sinuosa e dois ocelos, as manchas em forma de olho, perto da borda.",
+        "mastodon": "🦋 Dama-brasileira\n🔬 Vanessa braziliensis\n🌳 Mata Atlântica · Pampa\n\n💡 Por cima, as áreas claras das asas são alaranjadas, com leve tom rosado. A asa de trás tem uma faixa escura sinuosa e dois ocelos, as manchas em forma de olho, perto da borda.\n\n#BiodiversidadeBrasileira #Insetos #MataAtlântica",
+        "instagram": "🦋 Dama-brasileira\n🔬 Vanessa braziliensis\n🌳 Mata Atlântica · Pampa\n\n💡 Por cima, as áreas claras das asas são alaranjadas, com leve tom rosado. A asa de trás tem uma faixa escura sinuosa e dois ocelos, as manchas em forma de olho, perto da borda.\n\n📚 Fontes:\nSmithsonian Contrib. Zool. (Field, 1971): https://repository.si.edu/bitstream/handle/10088/5367/SCtZ-0084-Lo_res.pdf?sequence=2\n📷 alessandradalia (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Insetos #MataAtlântica"
+      }
+    },
+    {
+      "id": "dama-brasileira-05",
+      "categoria": "habitat",
+      "curto": "No campus da UFSM, em Santa Maria (RS), foi uma das cinco borboletas mais abundantes entre 89 espécies.",
+      "longo": "Foram 51 indivíduos registrados entre 2005 e 2006. Os autores a consideram comum em campos e ambientes abertos, e não característica de ambientes perturbados.",
+      "fontes": [
+        {
+          "titulo": "Biota Neotropica (Sackis & Morais, 2008)",
+          "url": "https://www.redalyc.org/pdf/1991/199114297018.pdf",
+          "trecho": "Vanessa braziliensis (Moore, 1883) (N = 51) e Heliconius erato phyllis (Fabricius, 1775) (N = 51). Destas, apenas H. hermes e V. braziliensis, consideradas comuns em campos ou ambientes abertos",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "PDF lido (texto extraído): 872 indivíduos de 89 espécies, set/2005 a set/2006; V. braziliensis entre as cinco mais abundantes (N = 51); 'não são características de ambientes perturbados'"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/334118546/large.jpeg",
+          "alt": "Uma borboleta de asas fechadas, de perfil, pousada num cacho de florzinhas brancas. Por baixo, a asa da frente tem uma mancha rosada no meio, e a asa de trás é marrom-clara com linhas finas e dois ocelos, manchas redondas como olhos.\n\nFoto: Carlos Alexandre Mattos Raposo (CC BY), via iNaturalist: https://www.inaturalist.org/observations/190573716"
+        },
+        "bluesky": {
+          "principal": "🦋 Dama-brasileira\n🔬 Vanessa braziliensis\n🌳 Mata Atlântica · Pampa\n\n💡 No campus da UFSM, em Santa Maria (RS), foi uma das cinco borboletas mais abundantes entre 89 espécies.",
+          "resposta": "📚 Fonte: Biota Neotropica (Sackis & Morais, 2008)\nhttps://www.redalyc.org/pdf/1991/199114297018.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/62502\n📷 Carlos Alexandre Mattos Raposo (CC BY)"
+        },
+        "x": "🦋 Dama-brasileira (Vanessa braziliensis)\n\n💡 No campus da UFSM, em Santa Maria (RS), foi uma das cinco borboletas mais abundantes entre 89 espécies.",
+        "threads": "🦋 Dama-brasileira\n🔬 Vanessa braziliensis\n🌳 Mata Atlântica · Pampa\n\n💡 Foram 51 indivíduos registrados entre 2005 e 2006. Os autores a consideram comum em campos e ambientes abertos, e não característica de ambientes perturbados.",
+        "mastodon": "🦋 Dama-brasileira\n🔬 Vanessa braziliensis\n🌳 Mata Atlântica · Pampa\n\n💡 Foram 51 indivíduos registrados entre 2005 e 2006. Os autores a consideram comum em campos e ambientes abertos, e não característica de ambientes perturbados.\n\n#BiodiversidadeBrasileira #Insetos #MataAtlântica",
+        "instagram": "🦋 Dama-brasileira\n🔬 Vanessa braziliensis\n🌳 Mata Atlântica · Pampa\n\n💡 Foram 51 indivíduos registrados entre 2005 e 2006. Os autores a consideram comum em campos e ambientes abertos, e não característica de ambientes perturbados.\n\n📚 Fontes:\nBiota Neotropica (Sackis & Morais, 2008): https://www.redalyc.org/pdf/1991/199114297018.pdf\n📷 Carlos Alexandre Mattos Raposo (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Insetos #MataAtlântica"
+      }
+    },
+    {
+      "id": "dama-brasileira-06",
+      "categoria": "ciencia",
+      "curto": "Foi descrita em 1883 por Moore, a partir de um exemplar de São Paulo, com o nome Pyrameis braziliensis.",
+      "longo": "O exemplar-tipo, que serve de referência para o nome, aparentemente está na coleção do museu público de Liverpool, na Inglaterra.",
+      "fontes": [
+        {
+          "titulo": "Smithsonian Contrib. Zool. (Field, 1971)",
+          "url": "https://repository.si.edu/bitstream/handle/10088/5367/SCtZ-0084-Lo_res.pdf?sequence=2",
+          "trecho": "The type locality is Sao Paulo, Brazil. The type specimen of this species is apparently in the collection of the Liverpool Free Public Museum, Liverpool, England.",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Field 1971: 'Pyrameis braziliensis Moore, 1883, pp. 236'; localidade-tipo São Paulo; tipo aparentemente no Liverpool Free Public Museum"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/453734863/large.jpeg",
+          "alt": "Uma borboleta pousada sobre flores amarelas e espetadas, com as asas semiabertas mostrando o lado de cima alaranjado e preto e o lado de baixo com ocelos. Ao fundo há um campo verde desfocado com outras flores amarelas.\n\nFoto: André Nogueira Thomas (CC BY), via iNaturalist: https://www.inaturalist.org/observations/253410179"
+        },
+        "bluesky": {
+          "principal": "🦋 Dama-brasileira\n🔬 Vanessa braziliensis\n🌳 Mata Atlântica · Pampa\n\n💡 Foi descrita em 1883 por Moore, a partir de um exemplar de São Paulo, com o nome Pyrameis braziliensis.",
+          "resposta": "📚 Fonte: Smithsonian Contrib. Zool. (Field, 1971)\nhttps://repository.si.edu/bitstream/handle/10088/5367/SCtZ-0084-Lo_res.pdf?sequence=2\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/62502\n📷 André Nogueira Thomas (CC BY)"
+        },
+        "x": "🦋 Dama-brasileira (Vanessa braziliensis)\n\n💡 Foi descrita em 1883 por Moore, a partir de um exemplar de São Paulo, com o nome Pyrameis braziliensis.",
+        "threads": "🦋 Dama-brasileira\n🔬 Vanessa braziliensis\n🌳 Mata Atlântica · Pampa\n\n💡 O exemplar-tipo, que serve de referência para o nome, aparentemente está na coleção do museu público de Liverpool, na Inglaterra.",
+        "mastodon": "🦋 Dama-brasileira\n🔬 Vanessa braziliensis\n🌳 Mata Atlântica · Pampa\n\n💡 O exemplar-tipo, que serve de referência para o nome, aparentemente está na coleção do museu público de Liverpool, na Inglaterra.\n\n#BiodiversidadeBrasileira #Insetos #MataAtlântica",
+        "instagram": "🦋 Dama-brasileira\n🔬 Vanessa braziliensis\n🌳 Mata Atlântica · Pampa\n\n💡 O exemplar-tipo, que serve de referência para o nome, aparentemente está na coleção do museu público de Liverpool, na Inglaterra.\n\n📚 Fontes:\nSmithsonian Contrib. Zool. (Field, 1971): https://repository.si.edu/bitstream/handle/10088/5367/SCtZ-0084-Lo_res.pdf?sequence=2\n📷 André Nogueira Thomas (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Insetos #MataAtlântica"
+      }
+    },
+    {
+      "id": "dama-brasileira-07",
+      "categoria": "reproducao",
+      "curto": "As fêmeas põem os ovos em plantas herbáceas da família das compostas, segundo um estudo no Rio Grande do Sul.",
+      "longo": "Os autores acham que isso explica por que ela foi tão comum no campus da UFSM, embora não esteja entre as dez borboletas mais abundantes do estado.",
+      "fontes": [
+        {
+          "titulo": "Biota Neotropica (Sackis & Morais, 2008)",
+          "url": "https://www.redalyc.org/pdf/1991/199114297018.pdf",
+          "trecho": "provavelmente porque suas fêmeas ovipositam em gramíneas e compostas herbáceas, respectivamente. Ainda, V. braziliensis é a única espécie dentre as mais abundantes do campus que não se encontra relacionada entre as dez mais abundantes",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "PDF lido: 'respectivamente' liga gramíneas a H. hermes e compostas herbáceas a V. braziliensis; dez mais abundantes do RS segundo Morais et al. 2007"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/22653374/large.jpg",
+          "alt": "Uma borboleta de asas abertas, vista de cima, pousada sobre flores lilás e brancas. As asas são alaranjadas com manchas pretas, pintas brancas nas pontas das asas da frente e uma fileira de pontos escuros perto da borda das asas de trás.\n\nFoto: alessandradalia (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/15153496"
+        },
+        "bluesky": {
+          "principal": "🦋 Dama-brasileira\n🔬 Vanessa braziliensis\n🌳 Mata Atlântica · Pampa\n\n💡 As fêmeas põem os ovos em plantas herbáceas da família das compostas, segundo um estudo no Rio Grande do Sul.",
+          "resposta": "📚 Fonte: Biota Neotropica (Sackis & Morais, 2008)\nhttps://www.redalyc.org/pdf/1991/199114297018.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/62502\n📷 alessandradalia (CC BY-SA)"
+        },
+        "x": "🦋 Dama-brasileira (Vanessa braziliensis)\n\n💡 As fêmeas põem os ovos em plantas herbáceas da família das compostas, segundo um estudo no Rio Grande do Sul.",
+        "threads": "🦋 Dama-brasileira\n🔬 Vanessa braziliensis\n🌳 Mata Atlântica · Pampa\n\n💡 Os autores acham que isso explica por que ela foi tão comum no campus da UFSM, embora não esteja entre as dez borboletas mais abundantes do estado.",
+        "mastodon": "🦋 Dama-brasileira\n🔬 Vanessa braziliensis\n🌳 Mata Atlântica · Pampa\n\n💡 Os autores acham que isso explica por que ela foi tão comum no campus da UFSM, embora não esteja entre as dez borboletas mais abundantes do estado.\n\n#BiodiversidadeBrasileira #Insetos #MataAtlântica",
+        "instagram": "🦋 Dama-brasileira\n🔬 Vanessa braziliensis\n🌳 Mata Atlântica · Pampa\n\n💡 Os autores acham que isso explica por que ela foi tão comum no campus da UFSM, embora não esteja entre as dez borboletas mais abundantes do estado.\n\n📚 Fontes:\nBiota Neotropica (Sackis & Morais, 2008): https://www.redalyc.org/pdf/1991/199114297018.pdf\n📷 alessandradalia (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Insetos #MataAtlântica"
+      }
+    },
+    {
+      "id": "dama-brasileira-08",
+      "categoria": "habitat",
+      "curto": "Vive das montanhas da Venezuela, Colômbia, Equador, Peru e Bolívia até o Rio de Janeiro e quase toda a Argentina.",
+      "longo": "No Brasil, Field estudou exemplares de Blumenau (SC), Pelotas (RS), Petrópolis, Rio de Janeiro e São Paulo. Ela também ocorre no Paraguai e no Uruguai.",
+      "fontes": [
+        {
+          "titulo": "Smithsonian Contrib. Zool. (Field, 1971)",
+          "url": "https://repository.si.edu/bitstream/handle/10088/5367/SCtZ-0084-Lo_res.pdf?sequence=2",
+          "trecho": "This species occurs from Merida, Venezuela, south through the mountains of Colom- bia, Ecuador, Peru, and Bolivia and east to Rio de Janeiro, Brazil, south through Paraguay, Uruguay, and throughout most of Argentina.",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Field 1971, DISTRIBUTION e MATERIAL STUDIED (Brasil: Blumenau e Cauna, SC; Pelotas, RS; Petrópolis; Rio de Janeiro; São Paulo; Tijuca)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/334118546/large.jpeg",
+          "alt": "Uma borboleta de asas fechadas, de perfil, pousada num cacho de florzinhas brancas. Por baixo, a asa da frente tem uma mancha rosada no meio, e a asa de trás é marrom-clara com linhas finas e dois ocelos, manchas redondas como olhos.\n\nFoto: Carlos Alexandre Mattos Raposo (CC BY), via iNaturalist: https://www.inaturalist.org/observations/190573716"
+        },
+        "bluesky": {
+          "principal": "🦋 Dama-brasileira\n🔬 Vanessa braziliensis\n🌳 Mata Atlântica · Pampa\n\n💡 Vive das montanhas da Venezuela, Colômbia, Equador, Peru e Bolívia até o Rio de Janeiro e quase toda a Argentina.",
+          "resposta": "📚 Fonte: Smithsonian Contrib. Zool. (Field, 1971)\nhttps://repository.si.edu/bitstream/handle/10088/5367/SCtZ-0084-Lo_res.pdf?sequence=2\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/62502\n📷 Carlos Alexandre Mattos Raposo (CC BY)"
+        },
+        "x": "🦋 Dama-brasileira (Vanessa braziliensis)\n\n💡 Vive das montanhas da Venezuela, Colômbia, Equador, Peru e Bolívia até o Rio de Janeiro e quase toda a Argentina.",
+        "threads": "🦋 Dama-brasileira\n🔬 Vanessa braziliensis\n🌳 Mata Atlântica · Pampa\n\n💡 No Brasil, Field estudou exemplares de Blumenau (SC), Pelotas (RS), Petrópolis, Rio de Janeiro e São Paulo. Ela também ocorre no Paraguai e no Uruguai.",
+        "mastodon": "🦋 Dama-brasileira\n🔬 Vanessa braziliensis\n🌳 Mata Atlântica · Pampa\n\n💡 No Brasil, Field estudou exemplares de Blumenau (SC), Pelotas (RS), Petrópolis, Rio de Janeiro e São Paulo. Ela também ocorre no Paraguai e no Uruguai.\n\n#BiodiversidadeBrasileira #Insetos #MataAtlântica",
+        "instagram": "🦋 Dama-brasileira\n🔬 Vanessa braziliensis\n🌳 Mata Atlântica · Pampa\n\n💡 No Brasil, Field estudou exemplares de Blumenau (SC), Pelotas (RS), Petrópolis, Rio de Janeiro e São Paulo. Ela também ocorre no Paraguai e no Uruguai.\n\n📚 Fontes:\nSmithsonian Contrib. Zool. (Field, 1971): https://repository.si.edu/bitstream/handle/10088/5367/SCtZ-0084-Lo_res.pdf?sequence=2\n📷 Carlos Alexandre Mattos Raposo (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Insetos #MataAtlântica"
+      }
+    },
+    {
+      "id": "dama-brasileira-09",
+      "categoria": "ciencia",
+      "curto": "Já trocou de gênero e de nome várias vezes: foi Pyrameis, Cynthia e hoje é aceita como Vanessa braziliensis.",
+      "longo": "Também já foi tratada como subespécie de outras borboletas, com nomes como Pyrameis huntera braziliensis e Vanessa virginiensis braziliensis. Em 1971, Field a colocou no gênero Cynthia; o Catálogo Taxonômico da Fauna do Brasil aceita hoje Vanessa braziliensis.",
+      "fontes": [
+        {
+          "titulo": "Smithsonian Contrib. Zool. (Field, 1971)",
+          "url": "https://repository.si.edu/bitstream/handle/10088/5367/SCtZ-0084-Lo_res.pdf?sequence=2",
+          "trecho": "5. Cynthia braziliensis (Moore), new combination [...] Pyrameis huntera braziliensis.—Seitz, 1914a [...] Vanessa virginiensis braziliensis.—d'Almeida, 1941",
+          "acessado_em": "2026-12-10"
+        },
+        {
+          "titulo": "Catálogo Taxonômico da Fauna do Brasil",
+          "url": "http://fauna.jbrj.gov.br/fauna/faunadobrasil/150400",
+          "trecho": "Vanessa braziliensis (Moore, 1883) [...] species (Moore, 1883) accepted",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Field 1971 (sinonímia completa) e cópia local do Catálogo Taxonômico da Fauna do Brasil (fontes/jbrj-cache/fauna/taxon.txt, id 150400, Nymphalini, Casagrande et al. 2026: accepted). A página on-line do Catálogo não foi aberta"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/453734863/large.jpeg",
+          "alt": "Uma borboleta pousada sobre flores amarelas e espetadas, com as asas semiabertas mostrando o lado de cima alaranjado e preto e o lado de baixo com ocelos. Ao fundo há um campo verde desfocado com outras flores amarelas.\n\nFoto: André Nogueira Thomas (CC BY), via iNaturalist: https://www.inaturalist.org/observations/253410179"
+        },
+        "bluesky": {
+          "principal": "🦋 Dama-brasileira\n🔬 Vanessa braziliensis\n🌳 Mata Atlântica · Pampa\n\n💡 Já trocou de gênero e de nome várias vezes: foi Pyrameis, Cynthia e hoje é aceita como Vanessa braziliensis.",
+          "resposta": "📚 Fonte: Smithsonian Contrib. Zool. (Field, 1971)\nhttps://repository.si.edu/bitstream/handle/10088/5367/SCtZ-0084-Lo_res.pdf?sequence=2\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/62502\n📷 André Nogueira Thomas (CC BY)"
+        },
+        "x": "🦋 Dama-brasileira (Vanessa braziliensis)\n\n💡 Já trocou de gênero e de nome várias vezes: foi Pyrameis, Cynthia e hoje é aceita como Vanessa braziliensis.",
+        "threads": "🦋 Dama-brasileira\n🔬 Vanessa braziliensis\n🌳 Mata Atlântica · Pampa\n\n💡 Também já foi tratada como subespécie de outras borboletas, com nomes como Pyrameis huntera braziliensis e Vanessa virginiensis braziliensis. Em 1971, Field a colocou no gênero Cynthia; o Catálogo Taxonômico da Fauna do Brasil aceita hoje Vanessa braziliensis.",
+        "mastodon": "🦋 Dama-brasileira\n🔬 Vanessa braziliensis\n🌳 Mata Atlântica · Pampa\n\n💡 Também já foi tratada como subespécie de outras borboletas, com nomes como Pyrameis huntera braziliensis e Vanessa virginiensis braziliensis. Em 1971, Field a colocou no gênero Cynthia; o Catálogo Taxonômico da Fauna do Brasil aceita hoje Vanessa braziliensis.\n\n#BiodiversidadeBrasileira #Insetos #MataAtlântica",
+        "instagram": "🦋 Dama-brasileira\n🔬 Vanessa braziliensis\n🌳 Mata Atlântica · Pampa\n\n💡 Também já foi tratada como subespécie de outras borboletas, com nomes como Pyrameis huntera braziliensis e Vanessa virginiensis braziliensis. Em 1971, Field a colocou no gênero Cynthia; o Catálogo Taxonômico da Fauna do Brasil aceita hoje Vanessa braziliensis.\n\n📚 Fontes:\nSmithsonian Contrib. Zool. (Field, 1971): https://repository.si.edu/bitstream/handle/10088/5367/SCtZ-0084-Lo_res.pdf?sequence=2\nCatálogo Taxonômico da Fauna do Brasil: http://fauna.jbrj.gov.br/fauna/faunadobrasil/150400\n📷 André Nogueira Thomas (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Insetos #MataAtlântica"
+      }
+    },
+    {
+      "id": "dama-brasileira-10",
+      "categoria": "curiosidade",
+      "curto": "Ainda não se sabe se a população do Chile chegou migrando ou sempre esteve lá, rara demais para ser notada.",
+      "longo": "Algumas borboletas do mesmo gênero, como a Vanessa cardui, voam centenas de quilômetros. O autor do registro chileno levanta duas hipóteses: expansões esporádicas pela migração ou uma população residente com poucos indivíduos.",
+      "fontes": [
+        {
+          "titulo": "Gayana (Vargas, 2013)",
+          "url": "https://scielo.conicyt.cl/scielo.php?script=sci_arttext&pid=S0717-65382013000200009",
+          "trecho": "Alternatively, this may be a permanent resident butterfly, but with too low population levels for easy detection",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "texto completo na SciELO Chile: V. atalanta e V. cardui 'are able to move hundreds of kilometers'; migrações poderiam explicar expansões esporádicas, ou residente com população baixa"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/22653374/large.jpg",
+          "alt": "Uma borboleta de asas abertas, vista de cima, pousada sobre flores lilás e brancas. As asas são alaranjadas com manchas pretas, pintas brancas nas pontas das asas da frente e uma fileira de pontos escuros perto da borda das asas de trás.\n\nFoto: alessandradalia (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/15153496"
+        },
+        "bluesky": {
+          "principal": "🦋 Dama-brasileira\n🔬 Vanessa braziliensis\n🌳 Mata Atlântica · Pampa\n\n💡 Ainda não se sabe se a população do Chile chegou migrando ou sempre esteve lá, rara demais para ser notada.",
+          "resposta": "📚 Fonte: Gayana (Vargas, 2013)\nhttps://scielo.conicyt.cl/scielo.php?script=sci_arttext&pid=S0717-65382013000200009\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/62502\n📷 alessandradalia (CC BY-SA)"
+        },
+        "x": "🦋 Dama-brasileira (Vanessa braziliensis)\n\n💡 Ainda não se sabe se a população do Chile chegou migrando ou sempre esteve lá, rara demais para ser notada.",
+        "threads": "🦋 Dama-brasileira\n🔬 Vanessa braziliensis\n🌳 Mata Atlântica · Pampa\n\n💡 Algumas borboletas do mesmo gênero, como a Vanessa cardui, voam centenas de quilômetros. O autor do registro chileno levanta duas hipóteses: expansões esporádicas pela migração ou uma população residente com poucos indivíduos.",
+        "mastodon": "🦋 Dama-brasileira\n🔬 Vanessa braziliensis\n🌳 Mata Atlântica · Pampa\n\n💡 Algumas borboletas do mesmo gênero, como a Vanessa cardui, voam centenas de quilômetros. O autor do registro chileno levanta duas hipóteses: expansões esporádicas pela migração ou uma população residente com poucos indivíduos.\n\n#BiodiversidadeBrasileira #Insetos #MataAtlântica",
+        "instagram": "🦋 Dama-brasileira\n🔬 Vanessa braziliensis\n🌳 Mata Atlântica · Pampa\n\n💡 Algumas borboletas do mesmo gênero, como a Vanessa cardui, voam centenas de quilômetros. O autor do registro chileno levanta duas hipóteses: expansões esporádicas pela migração ou uma população residente com poucos indivíduos.\n\n📚 Fontes:\nGayana (Vargas, 2013): https://scielo.conicyt.cl/scielo.php?script=sci_arttext&pid=S0717-65382013000200009\n📷 alessandradalia (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Insetos #MataAtlântica"
+      }
+    },
+    {
+      "id": "dama-brasileira-11",
+      "categoria": "conservacao",
+      "curto": "Mesmo sob forte ação humana, o campus da UFSM, em Santa Maria (RS), abriga 89 espécies de borboletas, ela inclusive.",
+      "longo": "Somando estudos anteriores, a riqueza do campus chega a 101 espécies. Para os autores, áreas como essa ainda conseguem manter uma fauna expressiva de borboletas.",
+      "fontes": [
+        {
+          "titulo": "Biota Neotropica (Sackis & Morais, 2008)",
+          "url": "https://www.redalyc.org/pdf/1991/199114297018.pdf",
+          "trecho": "Apesar de estar sujeito a forte ação antrópica, o campus Camobi ainda é capaz de abrigar uma fauna expressiva de borboletas.",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "PDF lido: 89 espécies amostradas; 'Estudos anteriores registraram mais 12 espécies de borboletas, elevando a riqueza local de espécies para 101'"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/334118546/large.jpeg",
+          "alt": "Uma borboleta de asas fechadas, de perfil, pousada num cacho de florzinhas brancas. Por baixo, a asa da frente tem uma mancha rosada no meio, e a asa de trás é marrom-clara com linhas finas e dois ocelos, manchas redondas como olhos.\n\nFoto: Carlos Alexandre Mattos Raposo (CC BY), via iNaturalist: https://www.inaturalist.org/observations/190573716"
+        },
+        "bluesky": {
+          "principal": "🦋 Dama-brasileira\n🔬 Vanessa braziliensis\n🌳 Mata Atlântica · Pampa\n\n💡 Mesmo sob forte ação humana, o campus da UFSM, em Santa Maria (RS), abriga 89 espécies de borboletas, ela inclusive.",
+          "resposta": "📚 Fonte: Biota Neotropica (Sackis & Morais, 2008)\nhttps://www.redalyc.org/pdf/1991/199114297018.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/62502\n📷 Carlos Alexandre Mattos Raposo (CC BY)"
+        },
+        "x": "🦋 Dama-brasileira (Vanessa braziliensis)\n\n💡 Mesmo sob forte ação humana, o campus da UFSM, em Santa Maria (RS), abriga 89 espécies de borboletas, ela inclusive.",
+        "threads": "🦋 Dama-brasileira\n🔬 Vanessa braziliensis\n🌳 Mata Atlântica · Pampa\n\n💡 Somando estudos anteriores, a riqueza do campus chega a 101 espécies. Para os autores, áreas como essa ainda conseguem manter uma fauna expressiva de borboletas.",
+        "mastodon": "🦋 Dama-brasileira\n🔬 Vanessa braziliensis\n🌳 Mata Atlântica · Pampa\n\n💡 Somando estudos anteriores, a riqueza do campus chega a 101 espécies. Para os autores, áreas como essa ainda conseguem manter uma fauna expressiva de borboletas.\n\n#BiodiversidadeBrasileira #Insetos #MataAtlântica",
+        "instagram": "🦋 Dama-brasileira\n🔬 Vanessa braziliensis\n🌳 Mata Atlântica · Pampa\n\n💡 Somando estudos anteriores, a riqueza do campus chega a 101 espécies. Para os autores, áreas como essa ainda conseguem manter uma fauna expressiva de borboletas.\n\n📚 Fontes:\nBiota Neotropica (Sackis & Morais, 2008): https://www.redalyc.org/pdf/1991/199114297018.pdf\n📷 Carlos Alexandre Mattos Raposo (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Insetos #MataAtlântica"
+      }
+    },
+    {
+      "id": "dama-brasileira-12",
+      "categoria": "aparencia",
+      "curto": "A asa da frente mede de 20 a 30 mm; em média, a das fêmeas é um pouco maior que a dos machos.",
+      "longo": "Nos machos estudados por Field, a asa da frente media de 20 a 28 mm; nas fêmeas, de 21 a 30 mm. As fêmeas também têm a asa de trás mais arredondada na borda.",
+      "fontes": [
+        {
+          "titulo": "Smithsonian Contrib. Zool. (Field, 1971)",
+          "url": "https://repository.si.edu/bitstream/handle/10088/5367/SCtZ-0084-Lo_res.pdf?sequence=2",
+          "trecho": "Length of forewing, 20-28 mm (average 24.36 mm). [...] Length of forewing, 21-30 mm (average 25.41 mm).",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Field 1971: machos 20–28 mm (média 24,36), fêmeas 21–30 mm (média 25,41); 'females ... have a more rounded hindwing along the outer margin'; 60 machos e 65 fêmeas estudados"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/453734863/large.jpeg",
+          "alt": "Uma borboleta pousada sobre flores amarelas e espetadas, com as asas semiabertas mostrando o lado de cima alaranjado e preto e o lado de baixo com ocelos. Ao fundo há um campo verde desfocado com outras flores amarelas.\n\nFoto: André Nogueira Thomas (CC BY), via iNaturalist: https://www.inaturalist.org/observations/253410179"
+        },
+        "bluesky": {
+          "principal": "🦋 Dama-brasileira\n🔬 Vanessa braziliensis\n🌳 Mata Atlântica · Pampa\n\n💡 A asa da frente mede de 20 a 30 mm; em média, a das fêmeas é um pouco maior que a dos machos.",
+          "resposta": "📚 Fonte: Smithsonian Contrib. Zool. (Field, 1971)\nhttps://repository.si.edu/bitstream/handle/10088/5367/SCtZ-0084-Lo_res.pdf?sequence=2\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/62502\n📷 André Nogueira Thomas (CC BY)"
+        },
+        "x": "🦋 Dama-brasileira (Vanessa braziliensis)\n\n💡 A asa da frente mede de 20 a 30 mm; em média, a das fêmeas é um pouco maior que a dos machos.",
+        "threads": "🦋 Dama-brasileira\n🔬 Vanessa braziliensis\n🌳 Mata Atlântica · Pampa\n\n💡 Nos machos estudados por Field, a asa da frente media de 20 a 28 mm; nas fêmeas, de 21 a 30 mm. As fêmeas também têm a asa de trás mais arredondada na borda.",
+        "mastodon": "🦋 Dama-brasileira\n🔬 Vanessa braziliensis\n🌳 Mata Atlântica · Pampa\n\n💡 Nos machos estudados por Field, a asa da frente media de 20 a 28 mm; nas fêmeas, de 21 a 30 mm. As fêmeas também têm a asa de trás mais arredondada na borda.\n\n#BiodiversidadeBrasileira #Insetos #MataAtlântica",
+        "instagram": "🦋 Dama-brasileira\n🔬 Vanessa braziliensis\n🌳 Mata Atlântica · Pampa\n\n💡 Nos machos estudados por Field, a asa da frente media de 20 a 28 mm; nas fêmeas, de 21 a 30 mm. As fêmeas também têm a asa de trás mais arredondada na borda.\n\n📚 Fontes:\nSmithsonian Contrib. Zool. (Field, 1971): https://repository.si.edu/bitstream/handle/10088/5367/SCtZ-0084-Lo_res.pdf?sequence=2\n📷 André Nogueira Thomas (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Insetos #MataAtlântica"
+      }
+    },
+    {
+      "id": "dama-brasileira-13",
+      "categoria": "cultura",
+      "curto": "Em português é chamada de dama-brasileira; em inglês, Brazilian lady, e em espanhol, dama pintada.",
+      "longo": "Os nomes aparecem no Catalogue of Life, reunidos pelo GBIF. Em alemão, ela é a Brasilianischer Distelfalter.",
+      "fontes": [
+        {
+          "titulo": "GBIF",
+          "url": "https://www.gbif.org/species/9563837",
+          "trecho": "\"vernacularName\":\"Dama-brasileira\",\"language\":\"por\",\"source\":\"Catalogue of Life\"",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "API do GBIF (species/9563837/vernacularNames): Dama-brasileira (por), Brazilian Lady (eng), Dama Pintada (spa), Brasilianischer Distelfalter (deu), todos do Catalogue of Life; o Catálogo da Fauna do Brasil dá só 'borboleta' e 'mariposa'. O iNaturalist também usa Dama-brasileira"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/22653374/large.jpg",
+          "alt": "Uma borboleta de asas abertas, vista de cima, pousada sobre flores lilás e brancas. As asas são alaranjadas com manchas pretas, pintas brancas nas pontas das asas da frente e uma fileira de pontos escuros perto da borda das asas de trás.\n\nFoto: alessandradalia (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/15153496"
+        },
+        "bluesky": {
+          "principal": "🦋 Dama-brasileira\n🔬 Vanessa braziliensis\n🌳 Mata Atlântica · Pampa\n\n💡 Em português é chamada de dama-brasileira; em inglês, Brazilian lady, e em espanhol, dama pintada.",
+          "resposta": "📚 Fonte: GBIF\nhttps://www.gbif.org/species/9563837\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/62502\n📷 alessandradalia (CC BY-SA)"
+        },
+        "x": "🦋 Dama-brasileira (Vanessa braziliensis)\n\n💡 Em português é chamada de dama-brasileira; em inglês, Brazilian lady, e em espanhol, dama pintada.",
+        "threads": "🦋 Dama-brasileira\n🔬 Vanessa braziliensis\n🌳 Mata Atlântica · Pampa\n\n💡 Os nomes aparecem no Catalogue of Life, reunidos pelo GBIF. Em alemão, ela é a Brasilianischer Distelfalter.",
+        "mastodon": "🦋 Dama-brasileira\n🔬 Vanessa braziliensis\n🌳 Mata Atlântica · Pampa\n\n💡 Os nomes aparecem no Catalogue of Life, reunidos pelo GBIF. Em alemão, ela é a Brasilianischer Distelfalter.\n\n#BiodiversidadeBrasileira #Insetos #MataAtlântica",
+        "instagram": "🦋 Dama-brasileira\n🔬 Vanessa braziliensis\n🌳 Mata Atlântica · Pampa\n\n💡 Os nomes aparecem no Catalogue of Life, reunidos pelo GBIF. Em alemão, ela é a Brasilianischer Distelfalter.\n\n📚 Fontes:\nGBIF: https://www.gbif.org/species/9563837\n📷 alessandradalia (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Insetos #MataAtlântica"
+      }
+    },
+    {
+      "id": "dama-brasileira-14",
+      "categoria": "aparencia",
+      "curto": "Por baixo, a asa de trás tem uma faixa amarelada salpicada de escuro e dois ocelos, as manchas em forma de olho.",
+      "longo": "A faixa cruza a asa de trás pelo meio. Os ocelos ficam em dois espaços entre as nervuras, e o de baixo é um pouco maior.",
+      "fontes": [
+        {
+          "titulo": "Smithsonian Contrib. Zool. (Field, 1971)",
+          "url": "https://repository.si.edu/bitstream/handle/10088/5367/SCtZ-0084-Lo_res.pdf?sequence=2",
+          "trecho": "Under surface of hindwing with yellowish band, peppered with fuscous, crossing middle of wing from costa to anal angle",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Field 1971: 'with two ocular markings in interspaces M1 and Cu1 [...] with the one in interspace Cu1 slightly larger'"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/334118546/large.jpeg",
+          "alt": "Uma borboleta de asas fechadas, de perfil, pousada num cacho de florzinhas brancas. Por baixo, a asa da frente tem uma mancha rosada no meio, e a asa de trás é marrom-clara com linhas finas e dois ocelos, manchas redondas como olhos.\n\nFoto: Carlos Alexandre Mattos Raposo (CC BY), via iNaturalist: https://www.inaturalist.org/observations/190573716"
+        },
+        "bluesky": {
+          "principal": "🦋 Dama-brasileira\n🔬 Vanessa braziliensis\n🌳 Mata Atlântica · Pampa\n\n💡 Por baixo, a asa de trás tem uma faixa amarelada salpicada de escuro e dois ocelos, as manchas em forma de olho.",
+          "resposta": "📚 Fonte: Smithsonian Contrib. Zool. (Field, 1971)\nhttps://repository.si.edu/bitstream/handle/10088/5367/SCtZ-0084-Lo_res.pdf?sequence=2\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/62502\n📷 Carlos Alexandre Mattos Raposo (CC BY)"
+        },
+        "x": "🦋 Dama-brasileira (Vanessa braziliensis)\n\n💡 Por baixo, a asa de trás tem uma faixa amarelada salpicada de escuro e dois ocelos, as manchas em forma de olho.",
+        "threads": "🦋 Dama-brasileira\n🔬 Vanessa braziliensis\n🌳 Mata Atlântica · Pampa\n\n💡 A faixa cruza a asa de trás pelo meio. Os ocelos ficam em dois espaços entre as nervuras, e o de baixo é um pouco maior.",
+        "mastodon": "🦋 Dama-brasileira\n🔬 Vanessa braziliensis\n🌳 Mata Atlântica · Pampa\n\n💡 A faixa cruza a asa de trás pelo meio. Os ocelos ficam em dois espaços entre as nervuras, e o de baixo é um pouco maior.\n\n#BiodiversidadeBrasileira #Insetos #MataAtlântica",
+        "instagram": "🦋 Dama-brasileira\n🔬 Vanessa braziliensis\n🌳 Mata Atlântica · Pampa\n\n💡 A faixa cruza a asa de trás pelo meio. Os ocelos ficam em dois espaços entre as nervuras, e o de baixo é um pouco maior.\n\n📚 Fontes:\nSmithsonian Contrib. Zool. (Field, 1971): https://repository.si.edu/bitstream/handle/10088/5367/SCtZ-0084-Lo_res.pdf?sequence=2\n📷 Carlos Alexandre Mattos Raposo (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Insetos #MataAtlântica"
+      }
+    },
+    {
+      "id": "dama-brasileira-15",
+      "categoria": "reproducao",
+      "curto": "No norte do Chile, lagartas achadas no campo viraram borboletas no laboratório e mostraram que ela se reproduz por lá.",
+      "longo": "Em 2013, lagartas foram coletadas com as plantas de Gnaphalium em que estavam e criadas em laboratório até virarem adultos. Para o autor, isso mostra que a região sustenta uma população que se reproduz ali, e não só borboletas adultas de passagem.",
+      "fontes": [
+        {
+          "titulo": "Gayana (Vargas, 2013)",
+          "url": "https://scielo.conicyt.cl/scielo.php?script=sci_arttext&pid=S0717-65382013000200009",
+          "trecho": "the rearing records here documented demonstrate the adequacy of this geographic area for sustaining a local breeding population, dismissing the possibility of just some vagrant adult specimens",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Vargas 2013 (Gayana 77(2)) aberto por WebFetch em 10/12/2026: larvas em Gnaphalium sp. levadas ao laboratório, criadas até a emergência dos adultos; trecho sobre população local que se reproduz."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/453734863/large.jpeg",
+          "alt": "Uma borboleta pousada sobre flores amarelas e espetadas, com as asas semiabertas mostrando o lado de cima alaranjado e preto e o lado de baixo com ocelos. Ao fundo há um campo verde desfocado com outras flores amarelas.\n\nFoto: André Nogueira Thomas (CC BY), via iNaturalist: https://www.inaturalist.org/observations/253410179"
+        },
+        "bluesky": {
+          "principal": "🦋 Dama-brasileira\n🔬 Vanessa braziliensis\n🌳 Mata Atlântica · Pampa\n\n💡 No norte do Chile, lagartas achadas no campo viraram borboletas no laboratório e mostraram que ela se reproduz por lá.",
+          "resposta": "📚 Fonte: Gayana (Vargas, 2013)\nhttps://scielo.conicyt.cl/scielo.php?script=sci_arttext&pid=S0717-65382013000200009\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/62502\n📷 André Nogueira Thomas (CC BY)"
+        },
+        "x": "🦋 Dama-brasileira (Vanessa braziliensis)\n\n💡 No norte do Chile, lagartas achadas no campo viraram borboletas no laboratório e mostraram que ela se reproduz por lá.",
+        "threads": "🦋 Dama-brasileira\n🔬 Vanessa braziliensis\n🌳 Mata Atlântica · Pampa\n\n💡 Em 2013, lagartas foram coletadas com as plantas de Gnaphalium em que estavam e criadas em laboratório até virarem adultos. Para o autor, isso mostra que a região sustenta uma população que se reproduz ali, e não só borboletas adultas de passagem.",
+        "mastodon": "🦋 Dama-brasileira\n🔬 Vanessa braziliensis\n🌳 Mata Atlântica · Pampa\n\n💡 Em 2013, lagartas foram coletadas com as plantas de Gnaphalium em que estavam e criadas em laboratório até virarem adultos. Para o autor, isso mostra que a região sustenta uma população que se reproduz ali, e não só borboletas adultas de passagem.\n\n#BiodiversidadeBrasileira #Insetos #MataAtlântica",
+        "instagram": "🦋 Dama-brasileira\n🔬 Vanessa braziliensis\n🌳 Mata Atlântica · Pampa\n\n💡 Em 2013, lagartas foram coletadas com as plantas de Gnaphalium em que estavam e criadas em laboratório até virarem adultos. Para o autor, isso mostra que a região sustenta uma população que se reproduz ali, e não só borboletas adultas de passagem.\n\n📚 Fontes:\nGayana (Vargas, 2013): https://scielo.conicyt.cl/scielo.php?script=sci_arttext&pid=S0717-65382013000200009\n📷 André Nogueira Thomas (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Insetos #MataAtlântica"
+      }
+    },
+    {
+      "id": "dama-brasileira-16",
+      "categoria": "aparencia",
+      "curto": "Na asa da frente, uma das manchinhas perto da borda é azul, não branca como nas parentes próximas.",
+      "longo": "Entre as espécies do grupo que Field estudou em 1971 (que ele chamou de gênero Cynthia), só ela e Cynthia myrinna têm essa mancha azul na asa da frente, vista por cima.",
+      "fontes": [
+        {
+          "titulo": "Smithsonian Contrib. Zool. (Field, 1971)",
+          "url": "https://repository.si.edu/bitstream/handle/10088/5367/SCtZ-0084-Lo_res.pdf?sequence=2",
+          "trecho": "it also differs from all species of Cynthia, except C. myrinna, in having the submarginal spot in interspace M1 blue, not white",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Field 1971, seção de C. braziliensis (texto extraído do PDF em lotes/fotos-tmp/_ag_onda02_erva4/vb-field.txt, linhas 5125-5132; o repositório do Smithsonian deu 403 ao WebFetch nesta sessão)."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/22653374/large.jpg",
+          "alt": "Uma borboleta de asas abertas, vista de cima, pousada sobre flores lilás e brancas. As asas são alaranjadas com manchas pretas, pintas brancas nas pontas das asas da frente e uma fileira de pontos escuros perto da borda das asas de trás.\n\nFoto: alessandradalia (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/15153496"
+        },
+        "bluesky": {
+          "principal": "🦋 Dama-brasileira\n🔬 Vanessa braziliensis\n🌳 Mata Atlântica · Pampa\n\n💡 Na asa da frente, uma das manchinhas perto da borda é azul, não branca como nas parentes próximas.",
+          "resposta": "📚 Fonte: Smithsonian Contrib. Zool. (Field, 1971)\nhttps://repository.si.edu/bitstream/handle/10088/5367/SCtZ-0084-Lo_res.pdf?sequence=2\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/62502\n📷 alessandradalia (CC BY-SA)"
+        },
+        "x": "🦋 Dama-brasileira (Vanessa braziliensis)\n\n💡 Na asa da frente, uma das manchinhas perto da borda é azul, não branca como nas parentes próximas.",
+        "threads": "🦋 Dama-brasileira\n🔬 Vanessa braziliensis\n🌳 Mata Atlântica · Pampa\n\n💡 Entre as espécies do grupo que Field estudou em 1971 (que ele chamou de gênero Cynthia), só ela e Cynthia myrinna têm essa mancha azul na asa da frente, vista por cima.",
+        "mastodon": "🦋 Dama-brasileira\n🔬 Vanessa braziliensis\n🌳 Mata Atlântica · Pampa\n\n💡 Entre as espécies do grupo que Field estudou em 1971 (que ele chamou de gênero Cynthia), só ela e Cynthia myrinna têm essa mancha azul na asa da frente, vista por cima.\n\n#BiodiversidadeBrasileira #Insetos #MataAtlântica",
+        "instagram": "🦋 Dama-brasileira\n🔬 Vanessa braziliensis\n🌳 Mata Atlântica · Pampa\n\n💡 Entre as espécies do grupo que Field estudou em 1971 (que ele chamou de gênero Cynthia), só ela e Cynthia myrinna têm essa mancha azul na asa da frente, vista por cima.\n\n📚 Fontes:\nSmithsonian Contrib. Zool. (Field, 1971): https://repository.si.edu/bitstream/handle/10088/5367/SCtZ-0084-Lo_res.pdf?sequence=2\n📷 alessandradalia (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Insetos #MataAtlântica"
+      }
+    },
+    {
+      "id": "dama-brasileira-17",
+      "categoria": "ciencia",
+      "curto": "O gênero Vanessa tem 21 espécies descritas no mundo, e 10 delas estão na região Neotropical, que inclui o Brasil.",
+      "longo": "Vanessa é um gênero de borboletas cosmopolita, isto é, espalhado pelo mundo. Das 21 espécies descritas, 10 ocorrem na região Neotropical; a dama-brasileira é uma delas.",
+      "fontes": [
+        {
+          "titulo": "Gayana (Vargas, 2013)",
+          "url": "https://scielo.conicyt.cl/scielo.php?script=sci_arttext&pid=S0717-65382013000200009",
+          "trecho": "Vanessa Fabricius, 1807 is a cosmopolitan butterfly genus, with twenty one species described, ten of which are represented in the Neotropical Region",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Vargas 2013, primeiro parágrafo, aberto por WebFetch em 10/12/2026 (cita Lamas 2004 e Wahlberg & Rubinoff 2011). 'Que inclui o Brasil' é geografia da região Neotropical, não dita no artigo."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/334118546/large.jpeg",
+          "alt": "Uma borboleta de asas fechadas, de perfil, pousada num cacho de florzinhas brancas. Por baixo, a asa da frente tem uma mancha rosada no meio, e a asa de trás é marrom-clara com linhas finas e dois ocelos, manchas redondas como olhos.\n\nFoto: Carlos Alexandre Mattos Raposo (CC BY), via iNaturalist: https://www.inaturalist.org/observations/190573716"
+        },
+        "bluesky": {
+          "principal": "🦋 Dama-brasileira\n🔬 Vanessa braziliensis\n🌳 Mata Atlântica · Pampa\n\n💡 O gênero Vanessa tem 21 espécies descritas no mundo, e 10 delas estão na região Neotropical, que inclui o Brasil.",
+          "resposta": "📚 Fonte: Gayana (Vargas, 2013)\nhttps://scielo.conicyt.cl/scielo.php?script=sci_arttext&pid=S0717-65382013000200009\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/62502\n📷 Carlos Alexandre Mattos Raposo (CC BY)"
+        },
+        "x": "🦋 Dama-brasileira (Vanessa braziliensis)\n\n💡 O gênero Vanessa tem 21 espécies descritas no mundo, e 10 delas estão na região Neotropical, que inclui o Brasil.",
+        "threads": "🦋 Dama-brasileira\n🔬 Vanessa braziliensis\n🌳 Mata Atlântica · Pampa\n\n💡 Vanessa é um gênero de borboletas cosmopolita, isto é, espalhado pelo mundo. Das 21 espécies descritas, 10 ocorrem na região Neotropical; a dama-brasileira é uma delas.",
+        "mastodon": "🦋 Dama-brasileira\n🔬 Vanessa braziliensis\n🌳 Mata Atlântica · Pampa\n\n💡 Vanessa é um gênero de borboletas cosmopolita, isto é, espalhado pelo mundo. Das 21 espécies descritas, 10 ocorrem na região Neotropical; a dama-brasileira é uma delas.\n\n#BiodiversidadeBrasileira #Insetos #MataAtlântica",
+        "instagram": "🦋 Dama-brasileira\n🔬 Vanessa braziliensis\n🌳 Mata Atlântica · Pampa\n\n💡 Vanessa é um gênero de borboletas cosmopolita, isto é, espalhado pelo mundo. Das 21 espécies descritas, 10 ocorrem na região Neotropical; a dama-brasileira é uma delas.\n\n📚 Fontes:\nGayana (Vargas, 2013): https://scielo.conicyt.cl/scielo.php?script=sci_arttext&pid=S0717-65382013000200009\n📷 Carlos Alexandre Mattos Raposo (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Insetos #MataAtlântica"
+      }
+    },
+    {
+      "id": "dama-brasileira-18",
+      "categoria": "curiosidade",
+      "curto": "No campus da UFSM foi uma das mais comuns, mas não está entre as dez borboletas mais abundantes do Rio Grande do Sul.",
+      "longo": "Das cinco espécies mais abundantes no campus de Santa Maria, ela foi a única fora da lista das dez mais abundantes do estado. Os autores a consideram típica de campos e ambientes abertos.",
+      "fontes": [
+        {
+          "titulo": "Biota Neotropica (Sackis & Morais, 2008)",
+          "url": "https://www.redalyc.org/pdf/1991/199114297018.pdf",
+          "trecho": "V. braziliensis é a única espécie dentre as mais abundantes do campus que não se encontra relacionada entre as dez mais abundantes do estado do Rio Grande do Sul",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Sackis & Morais 2008, discussão; conferido no texto extraído do PDF (lotes/fotos-tmp/_ag_onda02_erva4/vb-ufsm.txt, linhas 634-641). O WebFetch baixou o PDF mas não leu o texto comprimido."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/453734863/large.jpeg",
+          "alt": "Uma borboleta pousada sobre flores amarelas e espetadas, com as asas semiabertas mostrando o lado de cima alaranjado e preto e o lado de baixo com ocelos. Ao fundo há um campo verde desfocado com outras flores amarelas.\n\nFoto: André Nogueira Thomas (CC BY), via iNaturalist: https://www.inaturalist.org/observations/253410179"
+        },
+        "bluesky": {
+          "principal": "🦋 Dama-brasileira\n🔬 Vanessa braziliensis\n🌳 Mata Atlântica · Pampa\n\n💡 No campus da UFSM foi uma das mais comuns, mas não está entre as dez borboletas mais abundantes do Rio Grande do Sul.",
+          "resposta": "📚 Fonte: Biota Neotropica (Sackis & Morais, 2008)\nhttps://www.redalyc.org/pdf/1991/199114297018.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/62502\n📷 André Nogueira Thomas (CC BY)"
+        },
+        "x": "🦋 Dama-brasileira (Vanessa braziliensis)\n\n💡 No campus da UFSM foi uma das mais comuns, mas não está entre as dez borboletas mais abundantes do Rio Grande do Sul.",
+        "threads": "🦋 Dama-brasileira\n🔬 Vanessa braziliensis\n🌳 Mata Atlântica · Pampa\n\n💡 Das cinco espécies mais abundantes no campus de Santa Maria, ela foi a única fora da lista das dez mais abundantes do estado. Os autores a consideram típica de campos e ambientes abertos.",
+        "mastodon": "🦋 Dama-brasileira\n🔬 Vanessa braziliensis\n🌳 Mata Atlântica · Pampa\n\n💡 Das cinco espécies mais abundantes no campus de Santa Maria, ela foi a única fora da lista das dez mais abundantes do estado. Os autores a consideram típica de campos e ambientes abertos.\n\n#BiodiversidadeBrasileira #Insetos #MataAtlântica",
+        "instagram": "🦋 Dama-brasileira\n🔬 Vanessa braziliensis\n🌳 Mata Atlântica · Pampa\n\n💡 Das cinco espécies mais abundantes no campus de Santa Maria, ela foi a única fora da lista das dez mais abundantes do estado. Os autores a consideram típica de campos e ambientes abertos.\n\n📚 Fontes:\nBiota Neotropica (Sackis & Morais, 2008): https://www.redalyc.org/pdf/1991/199114297018.pdf\n📷 André Nogueira Thomas (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Insetos #MataAtlântica"
+      }
+    }
+  ],
+  "atualizado_em": "2026-12-10",
+  "inaturalist_taxon_id": 62502
+}

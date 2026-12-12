@@ -1,0 +1,645 @@
+{
+  "id": "paineira",
+  "nome": "paineira",
+  "artigo": "a",
+  "cientifico": "Ceiba speciosa",
+  "grupo": "arvore",
+  "emoji": "🌸",
+  "tipo": "conhecida",
+  "outros_nomes": [
+    "paineira-rosa",
+    "árvore-de-paina",
+    "árvore-de-lã",
+    "paineira-de-espinho",
+    "paina-de-seda",
+    "barriguda"
+  ],
+  "biomas": [
+    "Amazônia",
+    "Caatinga",
+    "Cerrado",
+    "Mata Atlântica",
+    "Pampa",
+    "Pantanal"
+  ],
+  "endemica_brasil": false,
+  "status_brasil": {
+    "sigla": "NE",
+    "fonte": {
+      "titulo": "Portaria GM/MMA 1.783/2026",
+      "url": "https://dados.mma.gov.br/dataset/41a79b71-445f-4a6a-8c70-d46af991292a/resource/c724ad59-cf6d-4cf8-a513-997e927260e2/download/portaria_gm_mma_1783_2026_dou.pdf"
+    },
+    "nota": "Não consta da lista nacional da flora ameaçada (Portaria GM/MMA 1.783/2026, de 26/10/2026, que revogou a 148/2022; conferido no texto do PDF em 10/12/2026: do gênero só C. crispiflora EN, C. jasminodora VU e C. rubriflora EN). Não achei avaliação do CNCFlora aberta para a espécie, por isso NE. Nome aceito Ceiba speciosa (A.St.-Hil.) Ravenna, com Chorisia speciosa como sinônimo, e biomas (Amazônia, Caatinga, Cerrado, Mata Atlântica, Pampa e Pantanal; 'Não endêmica') pela cópia local da Flora e Funga do Brasil (FB9037, fontes/jbrj-cache). O IPÊ lista só Amazônia, Caatinga, Cerrado e Mata Atlântica: conferir Pampa e Pantanal. Na lista estadual do RS de 2014 (SiBBr) aparece como VU."
+  },
+  "fotos": [
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/415338264/large.jpeg",
+      "autor": "Conrado Pável de Oliveira",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/233691684",
+      "largura": 1365,
+      "altura": 2048,
+      "descricao": "Um periquito verde com uma mancha amarela na asa pousado num galho sem folhas, acima de um fruto de paineira aberto, de onde sai a paina branca. O céu está azul."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/484456072/large.jpeg",
+      "autor": "Vitoria Fortes",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/269438151",
+      "largura": 1451,
+      "altura": 2048,
+      "descricao": "Uma paineira alta num parque, com a copa coberta de flores cor-de-rosa e o tronco grosso e acinzentado. Pétalas caídas formam um tapete rosa no chão de terra."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/266367512/large.jpeg",
+      "autor": "Frank Thomas Sautter",
+      "licenca": "cc0",
+      "link": "https://www.inaturalist.org/observations/154176153",
+      "largura": 2048,
+      "altura": 1365,
+      "descricao": "Uma flor de paineira aberta contra o céu azul, com cinco pétalas rosa nas pontas e brancas com pintinhas vinho no centro, entre galhos finos sem folhas."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/219005635/large.jpg",
+      "autor": "Diogo Luiz",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/128914629",
+      "largura": 1500,
+      "altura": 1125,
+      "descricao": "Periquitos verdes em galhos sem folhas e cheios de acúleos; um deles está pendurado comendo um fruto verde de paineira aberto, com a paina à mostra. Outros frutos pendem dos galhos."
+    }
+  ],
+  "fatos": [
+    {
+      "id": "paineira-01",
+      "categoria": "curiosidade",
+      "curto": "A paina que envolve as sementes não é fibra, e sim pelo, e já enchia travesseiros e boias salva-vidas.",
+      "longo": "A paina nasce de células da parede interna do fruto e se solta quando ele amadurece. Leve e isolante, foi usada em colchões, almofadas, agasalhos e equipamentos de flutuação, e chegou a ser exportada.",
+      "fontes": [
+        {
+          "titulo": "Embrapa – Espécies Arbóreas Brasileiras",
+          "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1140100/1/Especies-Arboreas-Brasileiras-vol-1-Paineira.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Carvalho (Embrapa), Produtos e Utilizações, Paina: 'não é uma fibra... mas um pêlo', apêndices das células epidérmicas internas do fruto; substitui o kapok e a espuma de travesseiros; enchimento de almofadas, colchões, agasalhos, flutuação e salva-vidas; já foi exportada. | validador: conferido na fonte"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/415338264/large.jpeg",
+          "alt": "Um periquito verde com uma mancha amarela na asa pousado num galho sem folhas, acima de um fruto de paineira aberto, de onde sai a paina branca. O céu está azul.\n\nFoto: Conrado Pável de Oliveira (CC BY), via iNaturalist: https://www.inaturalist.org/observations/233691684"
+        },
+        "bluesky": {
+          "principal": "🌸 Paineira\n🔬 Ceiba speciosa\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 A paina que envolve as sementes não é fibra, e sim pelo, e já enchia travesseiros e boias salva-vidas.",
+          "resposta": "📚 Fonte: Embrapa – Espécies Arbóreas Brasileiras\nhttps://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1140100/1/Especies-Arboreas-Brasileiras-vol-1-Paineira.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/154290\n📷 Conrado Pável de Oliveira (CC BY)"
+        },
+        "x": "🌸 Paineira (Ceiba speciosa)\n\n💡 A paina que envolve as sementes não é fibra, e sim pelo, e já enchia travesseiros e boias salva-vidas.",
+        "threads": "🌸 Paineira\n🔬 Ceiba speciosa\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 A paina nasce de células da parede interna do fruto e se solta quando ele amadurece. Leve e isolante, foi usada em colchões, almofadas, agasalhos e equipamentos de flutuação, e chegou a ser exportada.",
+        "mastodon": "🌸 Paineira\n🔬 Ceiba speciosa\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 A paina nasce de células da parede interna do fruto e se solta quando ele amadurece. Leve e isolante, foi usada em colchões, almofadas, agasalhos e equipamentos de flutuação, e chegou a ser exportada.\n\n#BiodiversidadeBrasileira #Árvores #Amazônia",
+        "instagram": "🌸 Paineira\n🔬 Ceiba speciosa\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 A paina nasce de células da parede interna do fruto e se solta quando ele amadurece. Leve e isolante, foi usada em colchões, almofadas, agasalhos e equipamentos de flutuação, e chegou a ser exportada.\n\n📚 Fontes:\nEmbrapa – Espécies Arbóreas Brasileiras: https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1140100/1/Especies-Arboreas-Brasileiras-vol-1-Paineira.pdf\n📷 Conrado Pável de Oliveira (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Amazônia"
+      }
+    },
+    {
+      "id": "paineira-02",
+      "categoria": "aparencia",
+      "curto": "O tronco pode ser barrigudo, em forma de garrafa, e é coberto de acúleos grossos e pontudos.",
+      "longo": "Nas árvores jovens a casca é verde; nas adultas fica cinza-claro com estrias verdes. Os acúleos se espalham pelo tronco, e nas árvores velhas a base pode ter ocos onde animais se abrigam.",
+      "fontes": [
+        {
+          "titulo": "Embrapa – Espécies Arbóreas Brasileiras",
+          "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1140100/1/Especies-Arboreas-Brasileiras-vol-1-Paineira.pdf"
+        },
+        {
+          "titulo": "IPÊ – Flora",
+          "url": "https://flora.ipe.org.br/sp/148"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Embrapa, Descrição: tronco às vezes barrigudo e em forma de garrafa, armado de fortes acúleos; ocos na base de árvores velhas abrigam animais; casca verde nas jovens, cinza-claro com estrias verdes nas adultas. IPÊ: tronco com formato de garrafa e fortes acúleos. | validador: conferido na fonte"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/484456072/large.jpeg",
+          "alt": "Uma paineira alta num parque, com a copa coberta de flores cor-de-rosa e o tronco grosso e acinzentado. Pétalas caídas formam um tapete rosa no chão de terra.\n\nFoto: Vitoria Fortes (CC BY), via iNaturalist: https://www.inaturalist.org/observations/269438151"
+        },
+        "bluesky": {
+          "principal": "🌸 Paineira\n🔬 Ceiba speciosa\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 O tronco pode ser barrigudo, em forma de garrafa, e é coberto de acúleos grossos e pontudos.",
+          "resposta": "📚 Fonte: Embrapa – Espécies Arbóreas Brasileiras\nhttps://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1140100/1/Especies-Arboreas-Brasileiras-vol-1-Paineira.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/154290\n📷 Vitoria Fortes (CC BY)"
+        },
+        "x": "🌸 Paineira (Ceiba speciosa)\n\n💡 O tronco pode ser barrigudo, em forma de garrafa, e é coberto de acúleos grossos e pontudos.",
+        "threads": "🌸 Paineira\n🔬 Ceiba speciosa\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Nas árvores jovens a casca é verde; nas adultas fica cinza-claro com estrias verdes. Os acúleos se espalham pelo tronco, e nas árvores velhas a base pode ter ocos onde animais se abrigam.",
+        "mastodon": "🌸 Paineira\n🔬 Ceiba speciosa\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Nas árvores jovens a casca é verde; nas adultas fica cinza-claro com estrias verdes. Os acúleos se espalham pelo tronco, e nas árvores velhas a base pode ter ocos onde animais se abrigam.\n\n#BiodiversidadeBrasileira #Árvores #Amazônia",
+        "instagram": "🌸 Paineira\n🔬 Ceiba speciosa\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Nas árvores jovens a casca é verde; nas adultas fica cinza-claro com estrias verdes. Os acúleos se espalham pelo tronco, e nas árvores velhas a base pode ter ocos onde animais se abrigam.\n\n📚 Fontes:\nEmbrapa – Espécies Arbóreas Brasileiras: https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1140100/1/Especies-Arboreas-Brasileiras-vol-1-Paineira.pdf\nIPÊ – Flora: https://flora.ipe.org.br/sp/148\n📷 Vitoria Fortes (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Amazônia"
+      }
+    },
+    {
+      "id": "paineira-03",
+      "categoria": "papel-ecologico",
+      "curto": "Periquitos rasgam os frutos ainda verdes para comer as sementes escondidas na paina úmida.",
+      "longo": "A paineira atrai muitas aves, sobretudo periquitos, que visitam a árvore antes de os frutos se abrirem e despedaçam as cápsulas imaturas atrás das sementes. As folhas também entram no cardápio do bugio.",
+      "fontes": [
+        {
+          "titulo": "Embrapa – Espécies Arbóreas Brasileiras",
+          "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1140100/1/Especies-Arboreas-Brasileiras-vol-1-Paineira.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Embrapa, Reflorestamento: atrai muitas aves, principalmente periquitos, que estraçalham as cápsulas imaturas à cata das sementes sob a paina úmida (Kuhlmann & Kuhn 1947); folhas na alimentação do bugio Alouatta fusca (Vasconcelos & Aguiar 1982). | validador: conferido na fonte"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/266367512/large.jpeg",
+          "alt": "Uma flor de paineira aberta contra o céu azul, com cinco pétalas rosa nas pontas e brancas com pintinhas vinho no centro, entre galhos finos sem folhas.\n\nFoto: Frank Thomas Sautter (CC0), via iNaturalist: https://www.inaturalist.org/observations/154176153"
+        },
+        "bluesky": {
+          "principal": "🌸 Paineira\n🔬 Ceiba speciosa\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Periquitos rasgam os frutos ainda verdes para comer as sementes escondidas na paina úmida.",
+          "resposta": "📚 Fonte: Embrapa – Espécies Arbóreas Brasileiras\nhttps://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1140100/1/Especies-Arboreas-Brasileiras-vol-1-Paineira.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/154290\n📷 Frank Thomas Sautter (CC0)"
+        },
+        "x": "🌸 Paineira (Ceiba speciosa)\n\n💡 Periquitos rasgam os frutos ainda verdes para comer as sementes escondidas na paina úmida.",
+        "threads": "🌸 Paineira\n🔬 Ceiba speciosa\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 A paineira atrai muitas aves, sobretudo periquitos, que visitam a árvore antes de os frutos se abrirem e despedaçam as cápsulas imaturas atrás das sementes. As folhas também entram no cardápio do bugio.",
+        "mastodon": "🌸 Paineira\n🔬 Ceiba speciosa\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 A paineira atrai muitas aves, sobretudo periquitos, que visitam a árvore antes de os frutos se abrirem e despedaçam as cápsulas imaturas atrás das sementes. As folhas também entram no cardápio do bugio.\n\n#BiodiversidadeBrasileira #Árvores #Amazônia",
+        "instagram": "🌸 Paineira\n🔬 Ceiba speciosa\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 A paineira atrai muitas aves, sobretudo periquitos, que visitam a árvore antes de os frutos se abrirem e despedaçam as cápsulas imaturas atrás das sementes. As folhas também entram no cardápio do bugio.\n\n📚 Fontes:\nEmbrapa – Espécies Arbóreas Brasileiras: https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1140100/1/Especies-Arboreas-Brasileiras-vol-1-Paineira.pdf\n📷 Frank Thomas Sautter (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Amazônia"
+      }
+    },
+    {
+      "id": "paineira-04",
+      "categoria": "reproducao",
+      "curto": "Presas à paina, as sementes voam com o vento e costumam pousar a uns 160 metros da árvore-mãe.",
+      "longo": "A dispersão é feita pelo vento. Um estudo observou que as sementes chegam com frequência a 160 m da matriz e, em certas ocasiões, vão bem mais longe. Cada fruto tem em média 120 sementes.",
+      "fontes": [
+        {
+          "titulo": "Embrapa – Espécies Arbóreas Brasileiras",
+          "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1140100/1/Especies-Arboreas-Brasileiras-vol-1-Paineira.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Embrapa: dispersão anemocórica; Ramirez Castilho (1986) observou sementes a 160 m da matriz frequentemente e às vezes bem mais longe; 120 sementes por fruto em média. | validador: conferido na fonte"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/219005635/large.jpg",
+          "alt": "Periquitos verdes em galhos sem folhas e cheios de acúleos; um deles está pendurado comendo um fruto verde de paineira aberto, com a paina à mostra. Outros frutos pendem dos galhos.\n\nFoto: Diogo Luiz (CC BY), via iNaturalist: https://www.inaturalist.org/observations/128914629"
+        },
+        "bluesky": {
+          "principal": "🌸 Paineira\n🔬 Ceiba speciosa\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Presas à paina, as sementes voam com o vento e costumam pousar a uns 160 metros da árvore-mãe.",
+          "resposta": "📚 Fonte: Embrapa – Espécies Arbóreas Brasileiras\nhttps://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1140100/1/Especies-Arboreas-Brasileiras-vol-1-Paineira.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/154290\n📷 Diogo Luiz (CC BY)"
+        },
+        "x": "🌸 Paineira (Ceiba speciosa)\n\n💡 Presas à paina, as sementes voam com o vento e costumam pousar a uns 160 metros da árvore-mãe.",
+        "threads": "🌸 Paineira\n🔬 Ceiba speciosa\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 A dispersão é feita pelo vento. Um estudo observou que as sementes chegam com frequência a 160 m da matriz e, em certas ocasiões, vão bem mais longe. Cada fruto tem em média 120 sementes.",
+        "mastodon": "🌸 Paineira\n🔬 Ceiba speciosa\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 A dispersão é feita pelo vento. Um estudo observou que as sementes chegam com frequência a 160 m da matriz e, em certas ocasiões, vão bem mais longe. Cada fruto tem em média 120 sementes.\n\n#BiodiversidadeBrasileira #Árvores #Amazônia",
+        "instagram": "🌸 Paineira\n🔬 Ceiba speciosa\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 A dispersão é feita pelo vento. Um estudo observou que as sementes chegam com frequência a 160 m da matriz e, em certas ocasiões, vão bem mais longe. Cada fruto tem em média 120 sementes.\n\n📚 Fontes:\nEmbrapa – Espécies Arbóreas Brasileiras: https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1140100/1/Especies-Arboreas-Brasileiras-vol-1-Paineira.pdf\n📷 Diogo Luiz (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Amazônia"
+      }
+    },
+    {
+      "id": "paineira-05",
+      "categoria": "recorde",
+      "curto": "A madeira é tão leve que é comparada à da balsa, a famosa madeira de aeromodelo.",
+      "longo": "A densidade fica entre 0,22 e 0,34 g/cm³. Por ser leve e pouco resistente, serve para aeromodelismo, material isolante, flutuadores, caixas e até canoas, mas apodrece rápido e é péssima como lenha.",
+      "fontes": [
+        {
+          "titulo": "Embrapa – Espécies Arbóreas Brasileiras",
+          "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1140100/1/Especies-Arboreas-Brasileiras-vol-1-Paineira.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Embrapa, Características da Madeira: massa específica 0,22 a 0,34 g/cm³; similar à balsa (Ochroma lagopus); fraca resistência e rápido apodrecimento; usos em aeromodelismo, isolante, flutuadores, canoas; lenha de péssima qualidade. | validador: conferido na fonte"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/415338264/large.jpeg",
+          "alt": "Um periquito verde com uma mancha amarela na asa pousado num galho sem folhas, acima de um fruto de paineira aberto, de onde sai a paina branca. O céu está azul.\n\nFoto: Conrado Pável de Oliveira (CC BY), via iNaturalist: https://www.inaturalist.org/observations/233691684"
+        },
+        "bluesky": {
+          "principal": "🌸 Paineira\n🔬 Ceiba speciosa\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 A madeira é tão leve que é comparada à da balsa, a famosa madeira de aeromodelo.",
+          "resposta": "📚 Fonte: Embrapa – Espécies Arbóreas Brasileiras\nhttps://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1140100/1/Especies-Arboreas-Brasileiras-vol-1-Paineira.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/154290\n📷 Conrado Pável de Oliveira (CC BY)"
+        },
+        "x": "🌸 Paineira (Ceiba speciosa)\n\n💡 A madeira é tão leve que é comparada à da balsa, a famosa madeira de aeromodelo.",
+        "threads": "🌸 Paineira\n🔬 Ceiba speciosa\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 A densidade fica entre 0,22 e 0,34 g/cm³. Por ser leve e pouco resistente, serve para aeromodelismo, material isolante, flutuadores, caixas e até canoas, mas apodrece rápido e é péssima como lenha.",
+        "mastodon": "🌸 Paineira\n🔬 Ceiba speciosa\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 A densidade fica entre 0,22 e 0,34 g/cm³. Por ser leve e pouco resistente, serve para aeromodelismo, material isolante, flutuadores, caixas e até canoas, mas apodrece rápido e é péssima como lenha.\n\n#BiodiversidadeBrasileira #Árvores #Amazônia",
+        "instagram": "🌸 Paineira\n🔬 Ceiba speciosa\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 A densidade fica entre 0,22 e 0,34 g/cm³. Por ser leve e pouco resistente, serve para aeromodelismo, material isolante, flutuadores, caixas e até canoas, mas apodrece rápido e é péssima como lenha.\n\n📚 Fontes:\nEmbrapa – Espécies Arbóreas Brasileiras: https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1140100/1/Especies-Arboreas-Brasileiras-vol-1-Paineira.pdf\n📷 Conrado Pável de Oliveira (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Amazônia"
+      }
+    },
+    {
+      "id": "paineira-06",
+      "categoria": "papel-ecologico",
+      "curto": "As flores são visitadas por borboletas, beija-flores e morcegos, que levam o pólen de uma árvore a outra.",
+      "longo": "A paineira depende de polinização cruzada, e as borboletas são apontadas como as principais polinizadoras. Beija-flores e morcegos também atuam. As flores ainda produzem néctar e pólen usados por abelhas.",
+      "fontes": [
+        {
+          "titulo": "Embrapa – Espécies Arbóreas Brasileiras",
+          "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1140100/1/Especies-Arboreas-Brasileiras-vol-1-Paineira.pdf"
+        },
+        {
+          "titulo": "IPÊ – Flora",
+          "url": "https://flora.ipe.org.br/sp/148"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Embrapa, Biologia Reprodutiva: fecundação cruzada; polinização principalmente por borboletas (Ramirez Castillo 1986), também beija-flores e morcegos (Morellato 1991); flores melíferas com produção de pólen. IPÊ: polinização por borboletas, aves (beija-flores) e morcegos. | validador: conferido na fonte"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/484456072/large.jpeg",
+          "alt": "Uma paineira alta num parque, com a copa coberta de flores cor-de-rosa e o tronco grosso e acinzentado. Pétalas caídas formam um tapete rosa no chão de terra.\n\nFoto: Vitoria Fortes (CC BY), via iNaturalist: https://www.inaturalist.org/observations/269438151"
+        },
+        "bluesky": {
+          "principal": "🌸 Paineira\n🔬 Ceiba speciosa\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 As flores são visitadas por borboletas, beija-flores e morcegos, que levam o pólen de uma árvore a outra.",
+          "resposta": "📚 Fonte: Embrapa – Espécies Arbóreas Brasileiras\nhttps://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1140100/1/Especies-Arboreas-Brasileiras-vol-1-Paineira.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/154290\n📷 Vitoria Fortes (CC BY)"
+        },
+        "x": "🌸 Paineira (Ceiba speciosa)\n\n💡 As flores são visitadas por borboletas, beija-flores e morcegos, que levam o pólen de uma árvore a outra.",
+        "threads": "🌸 Paineira\n🔬 Ceiba speciosa\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 A paineira depende de polinização cruzada, e as borboletas são apontadas como as principais polinizadoras. Beija-flores e morcegos também atuam. As flores ainda produzem néctar e pólen usados por abelhas.",
+        "mastodon": "🌸 Paineira\n🔬 Ceiba speciosa\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 A paineira depende de polinização cruzada, e as borboletas são apontadas como as principais polinizadoras. Beija-flores e morcegos também atuam. As flores ainda produzem néctar e pólen usados por abelhas.\n\n#BiodiversidadeBrasileira #Árvores #Amazônia",
+        "instagram": "🌸 Paineira\n🔬 Ceiba speciosa\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 A paineira depende de polinização cruzada, e as borboletas são apontadas como as principais polinizadoras. Beija-flores e morcegos também atuam. As flores ainda produzem néctar e pólen usados por abelhas.\n\n📚 Fontes:\nEmbrapa – Espécies Arbóreas Brasileiras: https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1140100/1/Especies-Arboreas-Brasileiras-vol-1-Paineira.pdf\nIPÊ – Flora: https://flora.ipe.org.br/sp/148\n📷 Vitoria Fortes (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Amazônia"
+      }
+    },
+    {
+      "id": "paineira-07",
+      "categoria": "aparencia",
+      "curto": "A cor das flores muda muito de árvore para árvore: do rosa-forte com estrias ao quase branco.",
+      "longo": "As flores são grandes, com até 9 cm de comprimento, vistosas e aveludadas. Por isso a paineira é uma das árvores mais usadas para enfeitar praças, avenidas e estradas no Brasil, inclusive em Brasília.",
+      "fontes": [
+        {
+          "titulo": "Embrapa – Espécies Arbóreas Brasileiras",
+          "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1140100/1/Especies-Arboreas-Brasileiras-vol-1-Paineira.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Embrapa: flores até 9 cm, vistosas, aveludadas, grande variação de cor do rosa-intenso com estrias ao rosa-claro quase branco; cultivada em parques, praças e avenidas, entre elas Brasília e Foz do Iguaçu; arborização rodoviária. | validador: conferido na fonte"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/266367512/large.jpeg",
+          "alt": "Uma flor de paineira aberta contra o céu azul, com cinco pétalas rosa nas pontas e brancas com pintinhas vinho no centro, entre galhos finos sem folhas.\n\nFoto: Frank Thomas Sautter (CC0), via iNaturalist: https://www.inaturalist.org/observations/154176153"
+        },
+        "bluesky": {
+          "principal": "🌸 Paineira\n🔬 Ceiba speciosa\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 A cor das flores muda muito de árvore para árvore: do rosa-forte com estrias ao quase branco.",
+          "resposta": "📚 Fonte: Embrapa – Espécies Arbóreas Brasileiras\nhttps://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1140100/1/Especies-Arboreas-Brasileiras-vol-1-Paineira.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/154290\n📷 Frank Thomas Sautter (CC0)"
+        },
+        "x": "🌸 Paineira (Ceiba speciosa)\n\n💡 A cor das flores muda muito de árvore para árvore: do rosa-forte com estrias ao quase branco.",
+        "threads": "🌸 Paineira\n🔬 Ceiba speciosa\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 As flores são grandes, com até 9 cm de comprimento, vistosas e aveludadas. Por isso a paineira é uma das árvores mais usadas para enfeitar praças, avenidas e estradas no Brasil, inclusive em Brasília.",
+        "mastodon": "🌸 Paineira\n🔬 Ceiba speciosa\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 As flores são grandes, com até 9 cm de comprimento, vistosas e aveludadas. Por isso a paineira é uma das árvores mais usadas para enfeitar praças, avenidas e estradas no Brasil, inclusive em Brasília.\n\n#BiodiversidadeBrasileira #Árvores #Amazônia",
+        "instagram": "🌸 Paineira\n🔬 Ceiba speciosa\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 As flores são grandes, com até 9 cm de comprimento, vistosas e aveludadas. Por isso a paineira é uma das árvores mais usadas para enfeitar praças, avenidas e estradas no Brasil, inclusive em Brasília.\n\n📚 Fontes:\nEmbrapa – Espécies Arbóreas Brasileiras: https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1140100/1/Especies-Arboreas-Brasileiras-vol-1-Paineira.pdf\n📷 Frank Thomas Sautter (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Amazônia"
+      }
+    },
+    {
+      "id": "paineira-08",
+      "categoria": "cultura",
+      "curto": "Povos indígenas usavam as fibras resistentes da casca para fazer sacos e bolsas.",
+      "longo": "A parte interna da casca tem fibras longas e muito resistentes. Elas eram aproveitadas por indígenas para confeccionar sacos, bolsas e outros objetos do dia a dia.",
+      "fontes": [
+        {
+          "titulo": "Embrapa – Espécies Arbóreas Brasileiras",
+          "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1140100/1/Especies-Arboreas-Brasileiras-vol-1-Paineira.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Embrapa, Fibras: casca interna com fibras longas e resistentes, usadas pelos indígenas para sacos, bolsas e objetos domésticos. | validador: conferido na fonte"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/219005635/large.jpg",
+          "alt": "Periquitos verdes em galhos sem folhas e cheios de acúleos; um deles está pendurado comendo um fruto verde de paineira aberto, com a paina à mostra. Outros frutos pendem dos galhos.\n\nFoto: Diogo Luiz (CC BY), via iNaturalist: https://www.inaturalist.org/observations/128914629"
+        },
+        "bluesky": {
+          "principal": "🌸 Paineira\n🔬 Ceiba speciosa\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Povos indígenas usavam as fibras resistentes da casca para fazer sacos e bolsas.",
+          "resposta": "📚 Fonte: Embrapa – Espécies Arbóreas Brasileiras\nhttps://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1140100/1/Especies-Arboreas-Brasileiras-vol-1-Paineira.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/154290\n📷 Diogo Luiz (CC BY)"
+        },
+        "x": "🌸 Paineira (Ceiba speciosa)\n\n💡 Povos indígenas usavam as fibras resistentes da casca para fazer sacos e bolsas.",
+        "threads": "🌸 Paineira\n🔬 Ceiba speciosa\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 A parte interna da casca tem fibras longas e muito resistentes. Elas eram aproveitadas por indígenas para confeccionar sacos, bolsas e outros objetos do dia a dia.",
+        "mastodon": "🌸 Paineira\n🔬 Ceiba speciosa\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 A parte interna da casca tem fibras longas e muito resistentes. Elas eram aproveitadas por indígenas para confeccionar sacos, bolsas e outros objetos do dia a dia.\n\n#BiodiversidadeBrasileira #Árvores #Amazônia",
+        "instagram": "🌸 Paineira\n🔬 Ceiba speciosa\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 A parte interna da casca tem fibras longas e muito resistentes. Elas eram aproveitadas por indígenas para confeccionar sacos, bolsas e outros objetos do dia a dia.\n\n📚 Fontes:\nEmbrapa – Espécies Arbóreas Brasileiras: https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1140100/1/Especies-Arboreas-Brasileiras-vol-1-Paineira.pdf\n📷 Diogo Luiz (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Amazônia"
+      }
+    },
+    {
+      "id": "paineira-09",
+      "categoria": "recorde",
+      "curto": "Costuma ter 10 a 15 metros, mas pode chegar a 30 metros de altura e mais de 1 metro de diâmetro.",
+      "longo": "A copa é ampla e arredondada, com 8 a 20 m de diâmetro. Apesar do porte, a paineira não é considerada uma árvore muito longeva, e cresce de forma moderada a rápida.",
+      "fontes": [
+        {
+          "titulo": "Embrapa – Espécies Arbóreas Brasileiras",
+          "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1140100/1/Especies-Arboreas-Brasileiras-vol-1-Paineira.pdf"
+        },
+        {
+          "titulo": "IPÊ – Flora",
+          "url": "https://flora.ipe.org.br/sp/148"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Embrapa: 10 a 15 m e 30 a 60 cm de DAP, podendo atingir 30 m e 120 cm ou mais; não muito longeva; crescimento moderado a rápido. IPÊ: copa globosa de 8 a 20 m de diâmetro. | validador: conferido na fonte"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/415338264/large.jpeg",
+          "alt": "Um periquito verde com uma mancha amarela na asa pousado num galho sem folhas, acima de um fruto de paineira aberto, de onde sai a paina branca. O céu está azul.\n\nFoto: Conrado Pável de Oliveira (CC BY), via iNaturalist: https://www.inaturalist.org/observations/233691684"
+        },
+        "bluesky": {
+          "principal": "🌸 Paineira\n🔬 Ceiba speciosa\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Costuma ter 10 a 15 metros, mas pode chegar a 30 metros de altura e mais de 1 metro de diâmetro.",
+          "resposta": "📚 Fonte: Embrapa – Espécies Arbóreas Brasileiras\nhttps://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1140100/1/Especies-Arboreas-Brasileiras-vol-1-Paineira.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/154290\n📷 Conrado Pável de Oliveira (CC BY)"
+        },
+        "x": "🌸 Paineira (Ceiba speciosa)\n\n💡 Costuma ter 10 a 15 metros, mas pode chegar a 30 metros de altura e mais de 1 metro de diâmetro.",
+        "threads": "🌸 Paineira\n🔬 Ceiba speciosa\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 A copa é ampla e arredondada, com 8 a 20 m de diâmetro. Apesar do porte, a paineira não é considerada uma árvore muito longeva, e cresce de forma moderada a rápida.",
+        "mastodon": "🌸 Paineira\n🔬 Ceiba speciosa\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 A copa é ampla e arredondada, com 8 a 20 m de diâmetro. Apesar do porte, a paineira não é considerada uma árvore muito longeva, e cresce de forma moderada a rápida.\n\n#BiodiversidadeBrasileira #Árvores #Amazônia",
+        "instagram": "🌸 Paineira\n🔬 Ceiba speciosa\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 A copa é ampla e arredondada, com 8 a 20 m de diâmetro. Apesar do porte, a paineira não é considerada uma árvore muito longeva, e cresce de forma moderada a rápida.\n\n📚 Fontes:\nEmbrapa – Espécies Arbóreas Brasileiras: https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1140100/1/Especies-Arboreas-Brasileiras-vol-1-Paineira.pdf\nIPÊ – Flora: https://flora.ipe.org.br/sp/148\n📷 Conrado Pável de Oliveira (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Amazônia"
+      }
+    },
+    {
+      "id": "paineira-10",
+      "categoria": "curiosidade",
+      "curto": "Cada árvore pode produzir de 300 a 700 frutos, e cada fruto rende em média 12 gramas de paina.",
+      "longo": "Os frutos são cápsulas de 12 a 22 cm que se abrem em cinco partes e soltam a paina com as sementes. A planta começa a dar flores e frutos entre 5 e 8 anos de idade, em plantios.",
+      "fontes": [
+        {
+          "titulo": "Embrapa – Espécies Arbóreas Brasileiras",
+          "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1140100/1/Especies-Arboreas-Brasileiras-vol-1-Paineira.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Embrapa: produção média de 300 a 700 frutos por árvore, 12 g de paina cada (Salgado & Ciaramello 1990); cápsula de 12 a 22 cm com cinco lóculos; reprodução entre 5 e 8 anos em plantio. | validador: conferido na fonte"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/484456072/large.jpeg",
+          "alt": "Uma paineira alta num parque, com a copa coberta de flores cor-de-rosa e o tronco grosso e acinzentado. Pétalas caídas formam um tapete rosa no chão de terra.\n\nFoto: Vitoria Fortes (CC BY), via iNaturalist: https://www.inaturalist.org/observations/269438151"
+        },
+        "bluesky": {
+          "principal": "🌸 Paineira\n🔬 Ceiba speciosa\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Cada árvore pode produzir de 300 a 700 frutos, e cada fruto rende em média 12 gramas de paina.",
+          "resposta": "📚 Fonte: Embrapa – Espécies Arbóreas Brasileiras\nhttps://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1140100/1/Especies-Arboreas-Brasileiras-vol-1-Paineira.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/154290\n📷 Vitoria Fortes (CC BY)"
+        },
+        "x": "🌸 Paineira (Ceiba speciosa)\n\n💡 Cada árvore pode produzir de 300 a 700 frutos, e cada fruto rende em média 12 gramas de paina.",
+        "threads": "🌸 Paineira\n🔬 Ceiba speciosa\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Os frutos são cápsulas de 12 a 22 cm que se abrem em cinco partes e soltam a paina com as sementes. A planta começa a dar flores e frutos entre 5 e 8 anos de idade, em plantios.",
+        "mastodon": "🌸 Paineira\n🔬 Ceiba speciosa\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Os frutos são cápsulas de 12 a 22 cm que se abrem em cinco partes e soltam a paina com as sementes. A planta começa a dar flores e frutos entre 5 e 8 anos de idade, em plantios.\n\n#BiodiversidadeBrasileira #Árvores #Amazônia",
+        "instagram": "🌸 Paineira\n🔬 Ceiba speciosa\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Os frutos são cápsulas de 12 a 22 cm que se abrem em cinco partes e soltam a paina com as sementes. A planta começa a dar flores e frutos entre 5 e 8 anos de idade, em plantios.\n\n📚 Fontes:\nEmbrapa – Espécies Arbóreas Brasileiras: https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1140100/1/Especies-Arboreas-Brasileiras-vol-1-Paineira.pdf\n📷 Vitoria Fortes (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Amazônia"
+      }
+    },
+    {
+      "id": "paineira-11",
+      "categoria": "curiosidade",
+      "curto": "As sementes têm de 15% a 20% de óleo, parecido com o de algodão.",
+      "longo": "O óleo das sementes pode ser aproveitado para fins industriais e alimentares. As sementes são pequenas, escuras e ficam enfileiradas dentro do fruto, envoltas pela paina.",
+      "fontes": [
+        {
+          "titulo": "Embrapa – Espécies Arbóreas Brasileiras",
+          "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1140100/1/Especies-Arboreas-Brasileiras-vol-1-Paineira.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Embrapa, Óleo: semente com 15% a 20% de óleo, semelhante ao de algodão, aproveitável para fins industriais e alimentares (Wahnschaffe 1931); sementes marrom-escuras a pretas em cinco fileiras. | validador: conferido na fonte"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/266367512/large.jpeg",
+          "alt": "Uma flor de paineira aberta contra o céu azul, com cinco pétalas rosa nas pontas e brancas com pintinhas vinho no centro, entre galhos finos sem folhas.\n\nFoto: Frank Thomas Sautter (CC0), via iNaturalist: https://www.inaturalist.org/observations/154176153"
+        },
+        "bluesky": {
+          "principal": "🌸 Paineira\n🔬 Ceiba speciosa\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 As sementes têm de 15% a 20% de óleo, parecido com o de algodão.",
+          "resposta": "📚 Fonte: Embrapa – Espécies Arbóreas Brasileiras\nhttps://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1140100/1/Especies-Arboreas-Brasileiras-vol-1-Paineira.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/154290\n📷 Frank Thomas Sautter (CC0)"
+        },
+        "x": "🌸 Paineira (Ceiba speciosa)\n\n💡 As sementes têm de 15% a 20% de óleo, parecido com o de algodão.",
+        "threads": "🌸 Paineira\n🔬 Ceiba speciosa\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 O óleo das sementes pode ser aproveitado para fins industriais e alimentares. As sementes são pequenas, escuras e ficam enfileiradas dentro do fruto, envoltas pela paina.",
+        "mastodon": "🌸 Paineira\n🔬 Ceiba speciosa\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 O óleo das sementes pode ser aproveitado para fins industriais e alimentares. As sementes são pequenas, escuras e ficam enfileiradas dentro do fruto, envoltas pela paina.\n\n#BiodiversidadeBrasileira #Árvores #Amazônia",
+        "instagram": "🌸 Paineira\n🔬 Ceiba speciosa\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 O óleo das sementes pode ser aproveitado para fins industriais e alimentares. As sementes são pequenas, escuras e ficam enfileiradas dentro do fruto, envoltas pela paina.\n\n📚 Fontes:\nEmbrapa – Espécies Arbóreas Brasileiras: https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1140100/1/Especies-Arboreas-Brasileiras-vol-1-Paineira.pdf\n📷 Frank Thomas Sautter (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Amazônia"
+      }
+    },
+    {
+      "id": "paineira-12",
+      "categoria": "habitat",
+      "curto": "Vive do nível do mar a cerca de 1.200 m de altitude e aguenta frio forte: na sua área já se mediu -11,6 °C.",
+      "longo": "Na área de ocorrência natural, a mínima absoluta registrada foi de -11,6 °C, em Xanxerê (SC). Além do Brasil, é nativa do nordeste da Argentina, da Bolívia e do Paraguai. Não tolera solos encharcados nem várzeas.",
+      "fontes": [
+        {
+          "titulo": "Embrapa – Espécies Arbóreas Brasileiras",
+          "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1140100/1/Especies-Arboreas-Brasileiras-vol-1-Paineira.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Embrapa, Ocorrência Natural e Clima: 7° S (PB) a 30° S (RS); 30 m (ES) a 1.200 m (DF); Argentina, Bolívia e Paraguai; temperatura mínima absoluta -11,6 °C (Xanxerê, SC); não tolera lençol freático superficial ou várzeas (a fonte também cita indicação para solo encharcado por outro autor). | validador: conferido na fonte; retirado \"da Paraíba ao Rio Grande do Sul\": é a faixa da Embrapa (7° S a 30° S), mas a Flora e Funga (cópia local, FB9037) lista também PA, RO, TO, MT e CE como nativa"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/219005635/large.jpg",
+          "alt": "Periquitos verdes em galhos sem folhas e cheios de acúleos; um deles está pendurado comendo um fruto verde de paineira aberto, com a paina à mostra. Outros frutos pendem dos galhos.\n\nFoto: Diogo Luiz (CC BY), via iNaturalist: https://www.inaturalist.org/observations/128914629"
+        },
+        "bluesky": {
+          "principal": "🌸 Paineira\n🔬 Ceiba speciosa\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Vive do nível do mar a cerca de 1.200 m de altitude e aguenta frio forte: na sua área já se mediu -11,6 °C.",
+          "resposta": "📚 Fonte: Embrapa – Espécies Arbóreas Brasileiras\nhttps://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1140100/1/Especies-Arboreas-Brasileiras-vol-1-Paineira.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/154290\n📷 Diogo Luiz (CC BY)"
+        },
+        "x": "🌸 Paineira (Ceiba speciosa)\n\n💡 Vive do nível do mar a cerca de 1.200 m de altitude e aguenta frio forte: na sua área já se mediu -11,6 °C.",
+        "threads": "🌸 Paineira\n🔬 Ceiba speciosa\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Na área de ocorrência natural, a mínima absoluta registrada foi de -11,6 °C, em Xanxerê (SC). Além do Brasil, é nativa do nordeste da Argentina, da Bolívia e do Paraguai. Não tolera solos encharcados nem várzeas.",
+        "mastodon": "🌸 Paineira\n🔬 Ceiba speciosa\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Na área de ocorrência natural, a mínima absoluta registrada foi de -11,6 °C, em Xanxerê (SC). Além do Brasil, é nativa do nordeste da Argentina, da Bolívia e do Paraguai. Não tolera solos encharcados nem várzeas.\n\n#BiodiversidadeBrasileira #Árvores #Amazônia",
+        "instagram": "🌸 Paineira\n🔬 Ceiba speciosa\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Na área de ocorrência natural, a mínima absoluta registrada foi de -11,6 °C, em Xanxerê (SC). Além do Brasil, é nativa do nordeste da Argentina, da Bolívia e do Paraguai. Não tolera solos encharcados nem várzeas.\n\n📚 Fontes:\nEmbrapa – Espécies Arbóreas Brasileiras: https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1140100/1/Especies-Arboreas-Brasileiras-vol-1-Paineira.pdf\n📷 Diogo Luiz (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Amazônia"
+      }
+    },
+    {
+      "id": "paineira-14",
+      "categoria": "ciencia",
+      "curto": "Poucos dias depois de molhada, a semente fica coberta por um gel, e a plantinha nasce com caule vermelho.",
+      "longo": "Três a quatro dias depois de começar a absorver água, a semente rompe a casca e fica envolvida por um gel mucilaginoso. Na germinação, as primeiras folhas são grandes e em forma de coração, e o caulezinho é vermelho.",
+      "fontes": [
+        {
+          "titulo": "Embrapa – Espécies Arbóreas Brasileiras",
+          "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1140100/1/Especies-Arboreas-Brasileiras-vol-1-Paineira.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Embrapa: sementes ficam cobertas por gel mucilaginoso 3 a 4 dias após o início da embebição (Joly & Crawford 1983); folhas cotiledonares grandes e cordiformes, hipocótilo vermelho. | validador: conferido na fonte"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/415338264/large.jpeg",
+          "alt": "Um periquito verde com uma mancha amarela na asa pousado num galho sem folhas, acima de um fruto de paineira aberto, de onde sai a paina branca. O céu está azul.\n\nFoto: Conrado Pável de Oliveira (CC BY), via iNaturalist: https://www.inaturalist.org/observations/233691684"
+        },
+        "bluesky": {
+          "principal": "🌸 Paineira\n🔬 Ceiba speciosa\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Poucos dias depois de molhada, a semente fica coberta por um gel, e a plantinha nasce com caule vermelho.",
+          "resposta": "📚 Fonte: Embrapa – Espécies Arbóreas Brasileiras\nhttps://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1140100/1/Especies-Arboreas-Brasileiras-vol-1-Paineira.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/154290\n📷 Conrado Pável de Oliveira (CC BY)"
+        },
+        "x": "🌸 Paineira (Ceiba speciosa)\n\n💡 Poucos dias depois de molhada, a semente fica coberta por um gel, e a plantinha nasce com caule vermelho.",
+        "threads": "🌸 Paineira\n🔬 Ceiba speciosa\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Três a quatro dias depois de começar a absorver água, a semente rompe a casca e fica envolvida por um gel mucilaginoso. Na germinação, as primeiras folhas são grandes e em forma de coração, e o caulezinho é vermelho.",
+        "mastodon": "🌸 Paineira\n🔬 Ceiba speciosa\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Três a quatro dias depois de começar a absorver água, a semente rompe a casca e fica envolvida por um gel mucilaginoso. Na germinação, as primeiras folhas são grandes e em forma de coração, e o caulezinho é vermelho.\n\n#BiodiversidadeBrasileira #Árvores #Amazônia",
+        "instagram": "🌸 Paineira\n🔬 Ceiba speciosa\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Três a quatro dias depois de começar a absorver água, a semente rompe a casca e fica envolvida por um gel mucilaginoso. Na germinação, as primeiras folhas são grandes e em forma de coração, e o caulezinho é vermelho.\n\n📚 Fontes:\nEmbrapa – Espécies Arbóreas Brasileiras: https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1140100/1/Especies-Arboreas-Brasileiras-vol-1-Paineira.pdf\n📷 Conrado Pável de Oliveira (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Amazônia"
+      }
+    },
+    {
+      "id": "paineira-15",
+      "categoria": "curiosidade",
+      "curto": "O nome speciosa se refere à beleza das flores; o antigo nome Chorisia homenageava um desenhista de viagem.",
+      "longo": "Chorisia, como a espécie foi chamada por muito tempo, lembrava Luis Choris, que ilustrou uma expedição russa ao redor do mundo no começo do século 19. Hoje o nome aceito é Ceiba speciosa, no mesmo gênero da sumaúma.",
+      "fontes": [
+        {
+          "titulo": "Embrapa – Espécies Arbóreas Brasileiras",
+          "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1140100/1/Especies-Arboreas-Brasileiras-vol-1-Paineira.pdf"
+        },
+        {
+          "titulo": "IPÊ – Flora",
+          "url": "https://flora.ipe.org.br/sp/148"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Embrapa, Etimologia: Chorisia homenageia Luis J. Choris (1795-1828), desenhista da expedição de Otto von Kotzebue; speciosa refere-se à beleza das flores. IPÊ: Ceiba speciosa, sinônimo Chorisia speciosa. Sumaúma = Ceiba pentandra (Embrapa, paina da sumaúma)."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/484456072/large.jpeg",
+          "alt": "Uma paineira alta num parque, com a copa coberta de flores cor-de-rosa e o tronco grosso e acinzentado. Pétalas caídas formam um tapete rosa no chão de terra.\n\nFoto: Vitoria Fortes (CC BY), via iNaturalist: https://www.inaturalist.org/observations/269438151"
+        },
+        "bluesky": {
+          "principal": "🌸 Paineira\n🔬 Ceiba speciosa\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 O nome speciosa se refere à beleza das flores; o antigo nome Chorisia homenageava um desenhista de viagem.",
+          "resposta": "📚 Fonte: Embrapa – Espécies Arbóreas Brasileiras\nhttps://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1140100/1/Especies-Arboreas-Brasileiras-vol-1-Paineira.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/154290\n📷 Vitoria Fortes (CC BY)"
+        },
+        "x": "🌸 Paineira (Ceiba speciosa)\n\n💡 O nome speciosa se refere à beleza das flores; o antigo nome Chorisia homenageava um desenhista de viagem.",
+        "threads": "🌸 Paineira\n🔬 Ceiba speciosa\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Chorisia, como a espécie foi chamada por muito tempo, lembrava Luis Choris, que ilustrou uma expedição russa ao redor do mundo no começo do século 19. Hoje o nome aceito é Ceiba speciosa, no mesmo gênero da sumaúma.",
+        "mastodon": "🌸 Paineira\n🔬 Ceiba speciosa\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Chorisia, como a espécie foi chamada por muito tempo, lembrava Luis Choris, que ilustrou uma expedição russa ao redor do mundo no começo do século 19. Hoje o nome aceito é Ceiba speciosa, no mesmo gênero da sumaúma.\n\n#BiodiversidadeBrasileira #Árvores #Amazônia",
+        "instagram": "🌸 Paineira\n🔬 Ceiba speciosa\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Chorisia, como a espécie foi chamada por muito tempo, lembrava Luis Choris, que ilustrou uma expedição russa ao redor do mundo no começo do século 19. Hoje o nome aceito é Ceiba speciosa, no mesmo gênero da sumaúma.\n\n📚 Fontes:\nEmbrapa – Espécies Arbóreas Brasileiras: https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1140100/1/Especies-Arboreas-Brasileiras-vol-1-Paineira.pdf\nIPÊ – Flora: https://flora.ipe.org.br/sp/148\n📷 Vitoria Fortes (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Amazônia"
+      }
+    },
+    {
+      "id": "paineira-16",
+      "categoria": "habitat",
+      "curto": "Costuma aparecer isolada, fora da mata, e nunca é muito abundante, embora ocorra numa área enorme.",
+      "longo": "Em Perdizes (MG), foram contadas de 2 a 4 paineiras por hectare. É uma árvore de luz, que tolera sombra só quando jovem, e cresce até em solos pobres, secos e arenosos, desde que bem drenados.",
+      "fontes": [
+        {
+          "titulo": "Embrapa – Espécies Arbóreas Brasileiras",
+          "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1140100/1/Especies-Arboreas-Brasileiras-vol-1-Paineira.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Embrapa: comum encontrar exemplares isolados fora da mata; nunca muito abundante, mas distribuição ampla; 2 a 4 indivíduos/ha em Perdizes, MG (Werneck et al. 2000); heliófila, tolera sombra no início; pouco exigente quanto ao solo, prefere bem drenados. | validador: conferido na fonte"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/266367512/large.jpeg",
+          "alt": "Uma flor de paineira aberta contra o céu azul, com cinco pétalas rosa nas pontas e brancas com pintinhas vinho no centro, entre galhos finos sem folhas.\n\nFoto: Frank Thomas Sautter (CC0), via iNaturalist: https://www.inaturalist.org/observations/154176153"
+        },
+        "bluesky": {
+          "principal": "🌸 Paineira\n🔬 Ceiba speciosa\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Costuma aparecer isolada, fora da mata, e nunca é muito abundante, embora ocorra numa área enorme.",
+          "resposta": "📚 Fonte: Embrapa – Espécies Arbóreas Brasileiras\nhttps://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1140100/1/Especies-Arboreas-Brasileiras-vol-1-Paineira.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/154290\n📷 Frank Thomas Sautter (CC0)"
+        },
+        "x": "🌸 Paineira (Ceiba speciosa)\n\n💡 Costuma aparecer isolada, fora da mata, e nunca é muito abundante, embora ocorra numa área enorme.",
+        "threads": "🌸 Paineira\n🔬 Ceiba speciosa\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Em Perdizes (MG), foram contadas de 2 a 4 paineiras por hectare. É uma árvore de luz, que tolera sombra só quando jovem, e cresce até em solos pobres, secos e arenosos, desde que bem drenados.",
+        "mastodon": "🌸 Paineira\n🔬 Ceiba speciosa\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Em Perdizes (MG), foram contadas de 2 a 4 paineiras por hectare. É uma árvore de luz, que tolera sombra só quando jovem, e cresce até em solos pobres, secos e arenosos, desde que bem drenados.\n\n#BiodiversidadeBrasileira #Árvores #Amazônia",
+        "instagram": "🌸 Paineira\n🔬 Ceiba speciosa\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Em Perdizes (MG), foram contadas de 2 a 4 paineiras por hectare. É uma árvore de luz, que tolera sombra só quando jovem, e cresce até em solos pobres, secos e arenosos, desde que bem drenados.\n\n📚 Fontes:\nEmbrapa – Espécies Arbóreas Brasileiras: https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1140100/1/Especies-Arboreas-Brasileiras-vol-1-Paineira.pdf\n📷 Frank Thomas Sautter (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Amazônia"
+      }
+    },
+    {
+      "id": "paineira-17",
+      "categoria": "conservacao",
+      "curto": "Não está na lista nacional de ameaçadas, mas já constou entre as espécies raras ou ameaçadas do Distrito Federal.",
+      "longo": "A paineira tem distribuição ampla, porém aparece em baixa densidade, e na Floresta com Araucária é rara. A Embrapa registra que ela já esteve na lista de espécies raras ou ameaçadas do Distrito Federal.",
+      "fontes": [
+        {
+          "titulo": "Embrapa – Espécies Arbóreas Brasileiras",
+          "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1140100/1/Especies-Arboreas-Brasileiras-vol-1-Paineira.pdf"
+        },
+        {
+          "titulo": "Portaria GM/MMA 1.783/2026",
+          "url": "https://dados.mma.gov.br/dataset/41a79b71-445f-4a6a-8c70-d46af991292a/resource/c724ad59-cf6d-4cf8-a513-997e927260e2/download/portaria_gm_mma_1783_2026_dou.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Embrapa, Conservação de Recursos Genéticos: presente na lista das espécies raras ou ameaçadas do DF (Filgueiras & Pereira 1990); rara na Floresta Ombrófila Mista. Portaria 1.783/2026 conferida no PDF: C. speciosa não consta. | validador: conferido na fonte"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/219005635/large.jpg",
+          "alt": "Periquitos verdes em galhos sem folhas e cheios de acúleos; um deles está pendurado comendo um fruto verde de paineira aberto, com a paina à mostra. Outros frutos pendem dos galhos.\n\nFoto: Diogo Luiz (CC BY), via iNaturalist: https://www.inaturalist.org/observations/128914629"
+        },
+        "bluesky": {
+          "principal": "🌸 Paineira\n🔬 Ceiba speciosa\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Não está na lista nacional de ameaçadas, mas já constou entre as espécies raras ou ameaçadas do Distrito Federal.",
+          "resposta": "📚 Fonte: Embrapa – Espécies Arbóreas Brasileiras\nhttps://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1140100/1/Especies-Arboreas-Brasileiras-vol-1-Paineira.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/154290\n📷 Diogo Luiz (CC BY)"
+        },
+        "x": "🌸 Paineira (Ceiba speciosa)\n\n💡 Não está na lista nacional de ameaçadas, mas já constou entre as espécies raras ou ameaçadas do Distrito Federal.",
+        "threads": "🌸 Paineira\n🔬 Ceiba speciosa\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 A paineira tem distribuição ampla, porém aparece em baixa densidade, e na Floresta com Araucária é rara. A Embrapa registra que ela já esteve na lista de espécies raras ou ameaçadas do Distrito Federal.",
+        "mastodon": "🌸 Paineira\n🔬 Ceiba speciosa\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 A paineira tem distribuição ampla, porém aparece em baixa densidade, e na Floresta com Araucária é rara. A Embrapa registra que ela já esteve na lista de espécies raras ou ameaçadas do Distrito Federal.\n\n#BiodiversidadeBrasileira #Árvores #Amazônia",
+        "instagram": "🌸 Paineira\n🔬 Ceiba speciosa\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 A paineira tem distribuição ampla, porém aparece em baixa densidade, e na Floresta com Araucária é rara. A Embrapa registra que ela já esteve na lista de espécies raras ou ameaçadas do Distrito Federal.\n\n📚 Fontes:\nEmbrapa – Espécies Arbóreas Brasileiras: https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1140100/1/Especies-Arboreas-Brasileiras-vol-1-Paineira.pdf\nPortaria GM/MMA 1.783/2026: https://dados.mma.gov.br/dataset/41a79b71-445f-4a6a-8c70-d46af991292a/resource/c724ad59-cf6d-4cf8-a513-997e927260e2/download/portaria_gm_mma_1783_2026_dou.pdf\n📷 Diogo Luiz (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Amazônia"
+      }
+    },
+    {
+      "id": "paineira-18",
+      "categoria": "como-ajudar",
+      "curto": "É uma boa nativa para plantar: indicada para restaurar matas e arborizar ruas e praças.",
+      "longo": "A paineira cresce bem a pleno sol, tolera seca depois de plantada e é recomendada para recuperar matas ciliares em locais sem inundação. Em reflorestamentos, a Embrapa sugere no máximo 20 plantas por hectare.",
+      "fontes": [
+        {
+          "titulo": "IPÊ – Flora",
+          "url": "https://flora.ipe.org.br/sp/148"
+        },
+        {
+          "titulo": "Embrapa – Espécies Arbóreas Brasileiras",
+          "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1140100/1/Especies-Arboreas-Brasileiras-vol-1-Paineira.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "IPÊ: recomendação de uso para restauração e arborização urbana. Embrapa: plantio a pleno sol, suporta longos períodos de seca quando plantada, restauração de mata ciliar sem inundação, no máximo 20 plantas por hectare."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/415338264/large.jpeg",
+          "alt": "Um periquito verde com uma mancha amarela na asa pousado num galho sem folhas, acima de um fruto de paineira aberto, de onde sai a paina branca. O céu está azul.\n\nFoto: Conrado Pável de Oliveira (CC BY), via iNaturalist: https://www.inaturalist.org/observations/233691684"
+        },
+        "bluesky": {
+          "principal": "🌸 Paineira\n🔬 Ceiba speciosa\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 É uma boa nativa para plantar: indicada para restaurar matas e arborizar ruas e praças.",
+          "resposta": "📚 Fonte: IPÊ – Flora\nhttps://flora.ipe.org.br/sp/148\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/154290\n📷 Conrado Pável de Oliveira (CC BY)"
+        },
+        "x": "🌸 Paineira (Ceiba speciosa)\n\n💡 É uma boa nativa para plantar: indicada para restaurar matas e arborizar ruas e praças.",
+        "threads": "🌸 Paineira\n🔬 Ceiba speciosa\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 A paineira cresce bem a pleno sol, tolera seca depois de plantada e é recomendada para recuperar matas ciliares em locais sem inundação. Em reflorestamentos, a Embrapa sugere no máximo 20 plantas por hectare.",
+        "mastodon": "🌸 Paineira\n🔬 Ceiba speciosa\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 A paineira cresce bem a pleno sol, tolera seca depois de plantada e é recomendada para recuperar matas ciliares em locais sem inundação. Em reflorestamentos, a Embrapa sugere no máximo 20 plantas por hectare.\n\n#BiodiversidadeBrasileira #Árvores #Amazônia",
+        "instagram": "🌸 Paineira\n🔬 Ceiba speciosa\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 A paineira cresce bem a pleno sol, tolera seca depois de plantada e é recomendada para recuperar matas ciliares em locais sem inundação. Em reflorestamentos, a Embrapa sugere no máximo 20 plantas por hectare.\n\n📚 Fontes:\nIPÊ – Flora: https://flora.ipe.org.br/sp/148\nEmbrapa – Espécies Arbóreas Brasileiras: https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1140100/1/Especies-Arboreas-Brasileiras-vol-1-Paineira.pdf\n📷 Conrado Pável de Oliveira (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Amazônia"
+      }
+    },
+    {
+      "id": "paineira-19",
+      "categoria": "cultura",
+      "curto": "Em comunidades indígenas do Paraná e de Santa Catarina, as flores são usadas contra a tosse da coqueluche.",
+      "longo": "A Embrapa registra esse uso tradicional, além de emplastros de casca e resina na medicina popular. São práticas culturais descritas em levantamentos, não recomendações de tratamento.",
+      "fontes": [
+        {
+          "titulo": "Embrapa – Espécies Arbóreas Brasileiras",
+          "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1140100/1/Especies-Arboreas-Brasileiras-vol-1-Paineira.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Embrapa, Medicinal: índios de várias etnias do PR e SC usam as flores no tratamento da coqueluche, como calmante da tosse (Marquesini 1995); emplastro de resina e casca na medicina popular (Lopes 1986). | validador: conferido na fonte"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/484456072/large.jpeg",
+          "alt": "Uma paineira alta num parque, com a copa coberta de flores cor-de-rosa e o tronco grosso e acinzentado. Pétalas caídas formam um tapete rosa no chão de terra.\n\nFoto: Vitoria Fortes (CC BY), via iNaturalist: https://www.inaturalist.org/observations/269438151"
+        },
+        "bluesky": {
+          "principal": "🌸 Paineira\n🔬 Ceiba speciosa\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Em comunidades indígenas do Paraná e de Santa Catarina, as flores são usadas contra a tosse da coqueluche.",
+          "resposta": "📚 Fonte: Embrapa – Espécies Arbóreas Brasileiras\nhttps://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1140100/1/Especies-Arboreas-Brasileiras-vol-1-Paineira.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/154290\n📷 Vitoria Fortes (CC BY)"
+        },
+        "x": "🌸 Paineira (Ceiba speciosa)\n\n💡 Em comunidades indígenas do Paraná e de Santa Catarina, as flores são usadas contra a tosse da coqueluche.",
+        "threads": "🌸 Paineira\n🔬 Ceiba speciosa\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 A Embrapa registra esse uso tradicional, além de emplastros de casca e resina na medicina popular. São práticas culturais descritas em levantamentos, não recomendações de tratamento.",
+        "mastodon": "🌸 Paineira\n🔬 Ceiba speciosa\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 A Embrapa registra esse uso tradicional, além de emplastros de casca e resina na medicina popular. São práticas culturais descritas em levantamentos, não recomendações de tratamento.\n\n#BiodiversidadeBrasileira #Árvores #Amazônia",
+        "instagram": "🌸 Paineira\n🔬 Ceiba speciosa\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 A Embrapa registra esse uso tradicional, além de emplastros de casca e resina na medicina popular. São práticas culturais descritas em levantamentos, não recomendações de tratamento.\n\n📚 Fontes:\nEmbrapa – Espécies Arbóreas Brasileiras: https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1140100/1/Especies-Arboreas-Brasileiras-vol-1-Paineira.pdf\n📷 Vitoria Fortes (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Amazônia"
+      }
+    }
+  ],
+  "atualizado_em": "2026-12-10",
+  "inaturalist_taxon_id": 154290,
+  "ids": {
+    "jbrj": "9037",
+    "inaturalist": 154290,
+    "wikidata": "Q1031120"
+  }
+}

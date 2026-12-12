@@ -1,0 +1,733 @@
+{
+  "id": "saracura-do-mato",
+  "nome": "saracura-do-mato",
+  "artigo": "a",
+  "cientifico": "Aramides saracura",
+  "grupo": "ave",
+  "emoji": "🐦",
+  "tipo": "conhecida",
+  "outros_nomes": [
+    "siricoia",
+    "saracura",
+    "saracura-do-brejo"
+  ],
+  "biomas": [
+    "Mata Atlântica"
+  ],
+  "endemica_brasil": false,
+  "status_brasil": {
+    "sigla": "LC",
+    "fonte": {
+      "titulo": "ICMBio – Livro Vermelho (via SiBBr)",
+      "url": "https://specieslist.sibbr.gov.br/speciesListItem/list/drt1572557301581"
+    },
+    "nota": "Pouco Preocupante (LC) na avaliação nacional do ICMBio de 2014, conferida na cópia local da lista do SiBBr (fontes/sibbr-cache/drt1572557301581.json: 'Aramides saracura (Spix, 1825)', 'saracura-do-mato', LC, 2014) em 10/12/2026. Não consta do Anexo I da Portaria MMA 1.704/2026 (busca por 'Aramides' no texto do PDF, sem ocorrências). Na IUCN é LC (WikiAves). Bioma: Vasconcelos et al. (Lundiana, 2008) a chamam de endêmica do domínio da Mata Atlântica, do sudeste do Brasil (de Minas Gerais ao Rio Grande do Sul) ao leste do Paraguai e nordeste da Argentina; por isso não é endêmica do Brasil."
+  },
+  "nomes_indigenas": [
+    {
+      "nome": "saracura",
+      "lingua": "tupi",
+      "significado": "nome indígena para esta espécie que vive nos pântanos",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/saracura-do-mato",
+          "trecho": "do tupi saracura = nome indígena para esta espécie que vive nos pântanos",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves, seção Nome Científico; a grafia tupi exata (o Dicionário de tupi antigo de Navarro, citado pela Wikipédia como 'sarakura') não foi aberta"
+      }
+    }
+  ],
+  "fotos": [
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/110523596/large.jpg",
+      "autor": "Morten Ross",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/68288745",
+      "largura": 1139,
+      "altura": 780,
+      "descricao": "Close da cabeça e do peito de uma saracura-do-mato, de perfil. O olho é vermelho com um anel vermelho em volta, o bico é verde-amarelado, a cabeça e o peito são cinza-azulados e a nuca e o dorso são castanhos; o fundo é verde desfocado."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/561995175/large.jpg",
+      "autor": "NINA WENÓLI",
+      "licenca": "cc0",
+      "link": "https://www.inaturalist.org/observations/311329363",
+      "largura": 1024,
+      "altura": 819,
+      "descricao": "Uma saracura-do-mato caminha pela grama entre plantas baixas, com a cauda escura erguida. Dá para ver o corpo cinza-azulado, as costas marrons, o bico esverdeado e as pernas rosadas; ao fundo há um mato seco."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/595925840/large.jpg",
+      "autor": "Luciano Silveira",
+      "licenca": "cc-by-sa",
+      "link": "https://www.inaturalist.org/observations/328821701",
+      "largura": 2048,
+      "altura": 1365,
+      "descricao": "Uma saracura-do-mato anda de perfil num gramado, com uma pata erguida. O pescoço e o peito são cinza-azulados, as asas marrons, o olho vermelho e as pernas avermelhadas."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/737583122/large.jpg",
+      "autor": "Donald Davesne",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/401833353",
+      "largura": 2048,
+      "altura": 1536,
+      "descricao": "Uma saracura-do-mato em pé no chão de terra, entre galhos caídos, com a cauda preta levantada. Tem o pescoço e o peito cinza-azulados, a nuca castanha, o olho vermelho e as pernas vermelhas; atrás há grama verde."
+    }
+  ],
+  "fatos": [
+    {
+      "id": "saracura-do-mato-01",
+      "categoria": "ciencia",
+      "curto": "No Sudeste, onde vive a saracura-do-mato quase não há saracura-três-potes, e vice-versa: as duas quase não se sobrepõem.",
+      "longo": "Ao mapear as duas espécies, pesquisadores do Museu de Zoologia da USP viram distribuições quase perfeitamente vizinhas, praticamente sem sobreposição. Eles levantaram a hipótese de que a saracura-do-mato tenha servido de barreira entre populações da três-potes do interior e do litoral.",
+      "fontes": [
+        {
+          "titulo": "ZooKeys (Marcondes & Silveira, 2015)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4432243/",
+          "trecho": "it is notable they have almost perfectly parapatric distributions, a pattern never before remarked on",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "artigo no PMC, seção 'The distribution of Aramides cajaneus in southeastern Brazil': distribuição parapátrica de A. cajaneus, A. avicenniae e A. saracura; A. cajaneus ausente do interior do Sudeste, área que corresponde quase exatamente à de A. saracura; hipótese de barreira ecológica e especiação peripátrica de A. avicenniae"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/110523596/large.jpg",
+          "alt": "Close da cabeça e do peito de uma saracura-do-mato, de perfil. O olho é vermelho com um anel vermelho em volta, o bico é verde-amarelado, a cabeça e o peito são cinza-azulados e a nuca e o dorso são castanhos; o fundo é verde desfocado.\n\nFoto: Morten Ross (CC BY), via iNaturalist: https://www.inaturalist.org/observations/68288745"
+        },
+        "bluesky": {
+          "principal": "🐦 Saracura-do-mato\n🔬 Aramides saracura\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 No Sudeste, onde vive a saracura-do-mato quase não há saracura-três-potes, e vice-versa: as duas quase não se sobrepõem.",
+          "resposta": "📚 Fonte: ZooKeys (Marcondes & Silveira, 2015)\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC4432243/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/458\n📷 Morten Ross (CC BY)"
+        },
+        "x": "🐦 Saracura-do-mato (Aramides saracura)\n\n💡 No Sudeste, onde vive a saracura-do-mato quase não há saracura-três-potes, e vice-versa: as duas quase não se sobrepõem.",
+        "threads": "🐦 Saracura-do-mato\n🔬 Aramides saracura\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Ao mapear as duas espécies, pesquisadores do Museu de Zoologia da USP viram distribuições quase perfeitamente vizinhas, praticamente sem sobreposição. Eles levantaram a hipótese de que a saracura-do-mato tenha servido de barreira entre populações da três-potes do interior e do litoral.",
+        "mastodon": "🐦 Saracura-do-mato\n🔬 Aramides saracura\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Ao mapear as duas espécies, pesquisadores do Museu de Zoologia da USP viram distribuições quase perfeitamente vizinhas, praticamente sem sobreposição. Eles levantaram a hipótese de que a saracura-do-mato tenha servido de barreira entre populações da três-potes do interior e do litoral.\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica",
+        "instagram": "🐦 Saracura-do-mato\n🔬 Aramides saracura\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Ao mapear as duas espécies, pesquisadores do Museu de Zoologia da USP viram distribuições quase perfeitamente vizinhas, praticamente sem sobreposição. Eles levantaram a hipótese de que a saracura-do-mato tenha servido de barreira entre populações da três-potes do interior e do litoral.\n\n📚 Fontes:\nZooKeys (Marcondes & Silveira, 2015): https://pmc.ncbi.nlm.nih.gov/articles/PMC4432243/\n📷 Morten Ross (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica"
+      }
+    },
+    {
+      "id": "saracura-do-mato-02",
+      "categoria": "alimentacao",
+      "curto": "Come desovas de pererecas: já foi vista se alimentando dos ovos da perereca Phyllomedusa distincta.",
+      "longo": "O registro é do Instituto Rã-Bugio. Segundo o instituto, ovos de rãs fazem parte do cardápio da saracura-do-mato, e girinos também.",
+      "fontes": [
+        {
+          "titulo": "Instituto Rã-Bugio",
+          "url": "http://www.ra-bugio.org.br/anfibios_ospredadores.php",
+          "trecho": "conforme observado na espécie Saracura-do-mato (Aramides saracura), que se alimenta dos ovos da perereca Filomedusa (Phyllomedusa distincta)",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "página 'Predação de Anfíbios', seção Predadores de Ovos; legenda da foto (Germano Woehl Jr., Guaramirim, SC, dez. 2003): 'Ovos das rãs fazem parte de seu cardápio; girinos também'"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/561995175/large.jpg",
+          "alt": "Uma saracura-do-mato caminha pela grama entre plantas baixas, com a cauda escura erguida. Dá para ver o corpo cinza-azulado, as costas marrons, o bico esverdeado e as pernas rosadas; ao fundo há um mato seco.\n\nFoto: NINA WENÓLI (CC0), via iNaturalist: https://www.inaturalist.org/observations/311329363"
+        },
+        "bluesky": {
+          "principal": "🐦 Saracura-do-mato\n🔬 Aramides saracura\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Come desovas de pererecas: já foi vista se alimentando dos ovos da perereca Phyllomedusa distincta.",
+          "resposta": "📚 Fonte: Instituto Rã-Bugio\nhttp://www.ra-bugio.org.br/anfibios_ospredadores.php\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/458\n📷 NINA WENÓLI (CC0)"
+        },
+        "x": "🐦 Saracura-do-mato (Aramides saracura)\n\n💡 Come desovas de pererecas: já foi vista se alimentando dos ovos da perereca Phyllomedusa distincta.",
+        "threads": "🐦 Saracura-do-mato\n🔬 Aramides saracura\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 O registro é do Instituto Rã-Bugio. Segundo o instituto, ovos de rãs fazem parte do cardápio da saracura-do-mato, e girinos também.",
+        "mastodon": "🐦 Saracura-do-mato\n🔬 Aramides saracura\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 O registro é do Instituto Rã-Bugio. Segundo o instituto, ovos de rãs fazem parte do cardápio da saracura-do-mato, e girinos também.\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica",
+        "instagram": "🐦 Saracura-do-mato\n🔬 Aramides saracura\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 O registro é do Instituto Rã-Bugio. Segundo o instituto, ovos de rãs fazem parte do cardápio da saracura-do-mato, e girinos também.\n\n📚 Fontes:\nInstituto Rã-Bugio: http://www.ra-bugio.org.br/anfibios_ospredadores.php\n📷 NINA WENÓLI (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica"
+      }
+    },
+    {
+      "id": "saracura-do-mato-03",
+      "categoria": "reproducao",
+      "curto": "Os filhotes recém-nascidos são cobertos de penugem quase toda preta, só com o alto da cabeça amarronzado.",
+      "longo": "O filhote de penugem só foi descrito em detalhe num estudo publicado em 2008, com cinco aves capturadas no Rio Grande do Sul e em Minas Gerais. Eles diferem dos filhotes da saracura-três-potes por não terem tons ferrugem ou amarronzados na parte de baixo do corpo.",
+      "fontes": [
+        {
+          "titulo": "Lundiana (Vasconcelos et al., 2008)",
+          "url": "https://periodicos.ufmg.br/index.php/lundiana/article/download/23217/18780",
+          "trecho": "The downy plumage is predominantly black, with the top of the head brownish.",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo do artigo (PDF): penugem predominantemente preta, alto da cabeça amarronzado; difere de A. cajanea pela ausência de tons ferrugem e marrons na parte inferior; filhote antes não descrito adequadamente; 5 indivíduos (3 RS, 2 MG)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/595925840/large.jpg",
+          "alt": "Uma saracura-do-mato anda de perfil num gramado, com uma pata erguida. O pescoço e o peito são cinza-azulados, as asas marrons, o olho vermelho e as pernas avermelhadas.\n\nFoto: Luciano Silveira (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/328821701"
+        },
+        "bluesky": {
+          "principal": "🐦 Saracura-do-mato\n🔬 Aramides saracura\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Os filhotes recém-nascidos são cobertos de penugem quase toda preta, só com o alto da cabeça amarronzado.",
+          "resposta": "📚 Fonte: Lundiana (Vasconcelos et al., 2008)\nhttps://periodicos.ufmg.br/index.php/lundiana/article/download/23217/18780\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/458\n📷 Luciano Silveira (CC BY-SA)"
+        },
+        "x": "🐦 Saracura-do-mato (Aramides saracura)\n\n💡 Os filhotes recém-nascidos são cobertos de penugem quase toda preta, só com o alto da cabeça amarronzado.",
+        "threads": "🐦 Saracura-do-mato\n🔬 Aramides saracura\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 O filhote de penugem só foi descrito em detalhe num estudo publicado em 2008, com cinco aves capturadas no Rio Grande do Sul e em Minas Gerais. Eles diferem dos filhotes da saracura-três-potes por não terem tons ferrugem ou amarronzados na parte de baixo do corpo.",
+        "mastodon": "🐦 Saracura-do-mato\n🔬 Aramides saracura\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 O filhote de penugem só foi descrito em detalhe num estudo publicado em 2008, com cinco aves capturadas no Rio Grande do Sul e em Minas Gerais. Eles diferem dos filhotes da saracura-três-potes por não terem tons ferrugem ou amarronzados na parte de baixo do corpo.\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica",
+        "instagram": "🐦 Saracura-do-mato\n🔬 Aramides saracura\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 O filhote de penugem só foi descrito em detalhe num estudo publicado em 2008, com cinco aves capturadas no Rio Grande do Sul e em Minas Gerais. Eles diferem dos filhotes da saracura-três-potes por não terem tons ferrugem ou amarronzados na parte de baixo do corpo.\n\n📚 Fontes:\nLundiana (Vasconcelos et al., 2008): https://periodicos.ufmg.br/index.php/lundiana/article/download/23217/18780\n📷 Luciano Silveira (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica"
+      }
+    },
+    {
+      "id": "saracura-do-mato-04",
+      "categoria": "habitat",
+      "curto": "É a saracura mais comum nas matas serranas do Sudeste e a única que aparece nas maiores altitudes.",
+      "longo": "A ave é associada sobretudo à Mata Atlântica do Sudeste do Brasil, onde é comum em matas de serra. Entre as saracuras, só ela é encontrada nas altitudes mais elevadas.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/saracura-do-mato",
+          "trecho": "A saracura mais comum nas matas serranas do sudeste do Brasil, e a única em maiores altitudes.",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves, seções Hábitos e Distribuição Geográfica"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/737583122/large.jpg",
+          "alt": "Uma saracura-do-mato em pé no chão de terra, entre galhos caídos, com a cauda preta levantada. Tem o pescoço e o peito cinza-azulados, a nuca castanha, o olho vermelho e as pernas vermelhas; atrás há grama verde.\n\nFoto: Donald Davesne (CC BY), via iNaturalist: https://www.inaturalist.org/observations/401833353"
+        },
+        "bluesky": {
+          "principal": "🐦 Saracura-do-mato\n🔬 Aramides saracura\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 É a saracura mais comum nas matas serranas do Sudeste e a única que aparece nas maiores altitudes.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/saracura-do-mato\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/458\n📷 Donald Davesne (CC BY)"
+        },
+        "x": "🐦 Saracura-do-mato (Aramides saracura)\n\n💡 É a saracura mais comum nas matas serranas do Sudeste e a única que aparece nas maiores altitudes.",
+        "threads": "🐦 Saracura-do-mato\n🔬 Aramides saracura\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 A ave é associada sobretudo à Mata Atlântica do Sudeste do Brasil, onde é comum em matas de serra. Entre as saracuras, só ela é encontrada nas altitudes mais elevadas.",
+        "mastodon": "🐦 Saracura-do-mato\n🔬 Aramides saracura\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 A ave é associada sobretudo à Mata Atlântica do Sudeste do Brasil, onde é comum em matas de serra. Entre as saracuras, só ela é encontrada nas altitudes mais elevadas.\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica",
+        "instagram": "🐦 Saracura-do-mato\n🔬 Aramides saracura\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 A ave é associada sobretudo à Mata Atlântica do Sudeste do Brasil, onde é comum em matas de serra. Entre as saracuras, só ela é encontrada nas altitudes mais elevadas.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/saracura-do-mato\n📷 Donald Davesne (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica"
+      }
+    },
+    {
+      "id": "saracura-do-mato-05",
+      "categoria": "reproducao",
+      "curto": "Só um ninho dela é conhecido pela ciência: estava a 2 metros do chão, num mato denso no Rio Grande do Sul.",
+      "longo": "Segundo o Birds of the World, do Laboratório de Ornitologia de Cornell, esse ninho no sul do Brasil é o único ninho conhecido da espécie.",
+      "fontes": [
+        {
+          "titulo": "Birds of the World (Taylor & Bonan, 2020)",
+          "url": "https://birdsoftheworld.org/bow/species/sbwrai1/cur/introduction",
+          "trecho": "A nest found 2 m above the ground in thick brush in Rio Grande do Sul, southern Brazil represents the only nest known nest of the Slaty-breasted Wood-Rails.",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Birds of the World, Introduction (texto aberto sem assinatura)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/110523596/large.jpg",
+          "alt": "Close da cabeça e do peito de uma saracura-do-mato, de perfil. O olho é vermelho com um anel vermelho em volta, o bico é verde-amarelado, a cabeça e o peito são cinza-azulados e a nuca e o dorso são castanhos; o fundo é verde desfocado.\n\nFoto: Morten Ross (CC BY), via iNaturalist: https://www.inaturalist.org/observations/68288745"
+        },
+        "bluesky": {
+          "principal": "🐦 Saracura-do-mato\n🔬 Aramides saracura\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Só um ninho dela é conhecido pela ciência: estava a 2 metros do chão, num mato denso no Rio Grande do Sul.",
+          "resposta": "📚 Fonte: Birds of the World (Taylor & Bonan, 2020)\nhttps://birdsoftheworld.org/bow/species/sbwrai1/cur/introduction\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/458\n📷 Morten Ross (CC BY)"
+        },
+        "x": "🐦 Saracura-do-mato (Aramides saracura)\n\n💡 Só um ninho dela é conhecido pela ciência: estava a 2 metros do chão, num mato denso no Rio Grande do Sul.",
+        "threads": "🐦 Saracura-do-mato\n🔬 Aramides saracura\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Segundo o Birds of the World, do Laboratório de Ornitologia de Cornell, esse ninho no sul do Brasil é o único ninho conhecido da espécie.",
+        "mastodon": "🐦 Saracura-do-mato\n🔬 Aramides saracura\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Segundo o Birds of the World, do Laboratório de Ornitologia de Cornell, esse ninho no sul do Brasil é o único ninho conhecido da espécie.\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica",
+        "instagram": "🐦 Saracura-do-mato\n🔬 Aramides saracura\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Segundo o Birds of the World, do Laboratório de Ornitologia de Cornell, esse ninho no sul do Brasil é o único ninho conhecido da espécie.\n\n📚 Fontes:\nBirds of the World (Taylor & Bonan, 2020): https://birdsoftheworld.org/bow/species/sbwrai1/cur/introduction\n📷 Morten Ross (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica"
+      }
+    },
+    {
+      "id": "saracura-do-mato-06",
+      "categoria": "aparencia",
+      "curto": "Tem olhos vermelho-carmim, com um anel da mesma cor em volta, bico verde-amarelado e pés rosa-avermelhados.",
+      "longo": "A íris e o anel ao redor do olho são vermelho-carmim. O bico é verde-amarelado com a base azulada, e os tarsos e pés são rosa-avermelhados.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/saracura-do-mato",
+          "trecho": "Íris e anel periocular vermelho-carmim. Bico verde-amarelado com a base azulada. Tarsos e pés rosa-avermelhado.",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves, seção Características"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/561995175/large.jpg",
+          "alt": "Uma saracura-do-mato caminha pela grama entre plantas baixas, com a cauda escura erguida. Dá para ver o corpo cinza-azulado, as costas marrons, o bico esverdeado e as pernas rosadas; ao fundo há um mato seco.\n\nFoto: NINA WENÓLI (CC0), via iNaturalist: https://www.inaturalist.org/observations/311329363"
+        },
+        "bluesky": {
+          "principal": "🐦 Saracura-do-mato\n🔬 Aramides saracura\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Tem olhos vermelho-carmim, com um anel da mesma cor em volta, bico verde-amarelado e pés rosa-avermelhados.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/saracura-do-mato\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/458\n📷 NINA WENÓLI (CC0)"
+        },
+        "x": "🐦 Saracura-do-mato (Aramides saracura)\n\n💡 Tem olhos vermelho-carmim, com um anel da mesma cor em volta, bico verde-amarelado e pés rosa-avermelhados.",
+        "threads": "🐦 Saracura-do-mato\n🔬 Aramides saracura\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 A íris e o anel ao redor do olho são vermelho-carmim. O bico é verde-amarelado com a base azulada, e os tarsos e pés são rosa-avermelhados.",
+        "mastodon": "🐦 Saracura-do-mato\n🔬 Aramides saracura\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 A íris e o anel ao redor do olho são vermelho-carmim. O bico é verde-amarelado com a base azulada, e os tarsos e pés são rosa-avermelhados.\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica",
+        "instagram": "🐦 Saracura-do-mato\n🔬 Aramides saracura\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 A íris e o anel ao redor do olho são vermelho-carmim. O bico é verde-amarelado com a base azulada, e os tarsos e pés são rosa-avermelhados.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/saracura-do-mato\n📷 NINA WENÓLI (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica"
+      }
+    },
+    {
+      "id": "saracura-do-mato-07",
+      "categoria": "habitat",
+      "curto": "No litoral, a prima saracura-três-potes fica nos manguezais, um ambiente que a saracura-do-mato não ocupa.",
+      "longo": "As duas espécies aparecem na costa do Sudeste, mas ali a três-potes e sua parente Aramides avicenniae vivem principalmente nos manguezais. A saracura-do-mato costuma ser considerada mais florestal que a três-potes.",
+      "fontes": [
+        {
+          "titulo": "ZooKeys (Marcondes & Silveira, 2015)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4432243/",
+          "trecho": "Aramides cajaneus and Aramides avicenniae are mainly found in mangroves, a habitat not occupied by Aramides saracura",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "artigo no PMC, mesma seção do fato 01 (cita Taylor 1998): manguezal não ocupado por A. saracura; A. saracura 'usually considered more of a forest dweller'"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/595925840/large.jpg",
+          "alt": "Uma saracura-do-mato anda de perfil num gramado, com uma pata erguida. O pescoço e o peito são cinza-azulados, as asas marrons, o olho vermelho e as pernas avermelhadas.\n\nFoto: Luciano Silveira (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/328821701"
+        },
+        "bluesky": {
+          "principal": "🐦 Saracura-do-mato\n🔬 Aramides saracura\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 No litoral, a prima saracura-três-potes fica nos manguezais, um ambiente que a saracura-do-mato não ocupa.",
+          "resposta": "📚 Fonte: ZooKeys (Marcondes & Silveira, 2015)\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC4432243/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/458\n📷 Luciano Silveira (CC BY-SA)"
+        },
+        "x": "🐦 Saracura-do-mato (Aramides saracura)\n\n💡 No litoral, a prima saracura-três-potes fica nos manguezais, um ambiente que a saracura-do-mato não ocupa.",
+        "threads": "🐦 Saracura-do-mato\n🔬 Aramides saracura\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 As duas espécies aparecem na costa do Sudeste, mas ali a três-potes e sua parente Aramides avicenniae vivem principalmente nos manguezais. A saracura-do-mato costuma ser considerada mais florestal que a três-potes.",
+        "mastodon": "🐦 Saracura-do-mato\n🔬 Aramides saracura\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 As duas espécies aparecem na costa do Sudeste, mas ali a três-potes e sua parente Aramides avicenniae vivem principalmente nos manguezais. A saracura-do-mato costuma ser considerada mais florestal que a três-potes.\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica",
+        "instagram": "🐦 Saracura-do-mato\n🔬 Aramides saracura\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 As duas espécies aparecem na costa do Sudeste, mas ali a três-potes e sua parente Aramides avicenniae vivem principalmente nos manguezais. A saracura-do-mato costuma ser considerada mais florestal que a três-potes.\n\n📚 Fontes:\nZooKeys (Marcondes & Silveira, 2015): https://pmc.ncbi.nlm.nih.gov/articles/PMC4432243/\n📷 Luciano Silveira (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica"
+      }
+    },
+    {
+      "id": "saracura-do-mato-08",
+      "categoria": "cultura",
+      "curto": "Saracura vem do tupi: era o nome indígena desta ave que vive nos pântanos.",
+      "longo": "O nome científico junta o grego aramos, um tipo de garça, e -öides, semelhante, com o tupi saracura. Uma tradução possível é 'saracura semelhante a uma garça'. Ela também é chamada de siricoia e saracura-do-brejo.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/saracura-do-mato",
+          "trecho": "do tupi saracura = nome indígena para esta espécie que vive nos pântanos. ⇒ (Ave) saracura semelhante a uma garça",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves, abertura (outros nomes: siricoia, saracura, saracura-do-brejo) e seção Nome Científico"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/737583122/large.jpg",
+          "alt": "Uma saracura-do-mato em pé no chão de terra, entre galhos caídos, com a cauda preta levantada. Tem o pescoço e o peito cinza-azulados, a nuca castanha, o olho vermelho e as pernas vermelhas; atrás há grama verde.\n\nFoto: Donald Davesne (CC BY), via iNaturalist: https://www.inaturalist.org/observations/401833353"
+        },
+        "bluesky": {
+          "principal": "🐦 Saracura-do-mato\n🔬 Aramides saracura\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Saracura vem do tupi: era o nome indígena desta ave que vive nos pântanos.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/saracura-do-mato\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/458\n📷 Donald Davesne (CC BY)"
+        },
+        "x": "🐦 Saracura-do-mato (Aramides saracura)\n\n💡 Saracura vem do tupi: era o nome indígena desta ave que vive nos pântanos.",
+        "threads": "🐦 Saracura-do-mato\n🔬 Aramides saracura\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 O nome científico junta o grego aramos, um tipo de garça, e -öides, semelhante, com o tupi saracura. Uma tradução possível é 'saracura semelhante a uma garça'. Ela também é chamada de siricoia e saracura-do-brejo.",
+        "mastodon": "🐦 Saracura-do-mato\n🔬 Aramides saracura\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 O nome científico junta o grego aramos, um tipo de garça, e -öides, semelhante, com o tupi saracura. Uma tradução possível é 'saracura semelhante a uma garça'. Ela também é chamada de siricoia e saracura-do-brejo.\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica",
+        "instagram": "🐦 Saracura-do-mato\n🔬 Aramides saracura\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 O nome científico junta o grego aramos, um tipo de garça, e -öides, semelhante, com o tupi saracura. Uma tradução possível é 'saracura semelhante a uma garça'. Ela também é chamada de siricoia e saracura-do-brejo.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/saracura-do-mato\n📷 Donald Davesne (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica"
+      }
+    },
+    {
+      "id": "saracura-do-mato-09",
+      "categoria": "reproducao",
+      "curto": "Dois filhotes recém-nascidos de Minas Gerais pesavam só 22,5 e 24 gramas e ainda tinham o dente de ovo no bico.",
+      "longo": "Os filhotes, coletados perto de um riacho num fragmento de mata em Santa Bárbara (MG), mediam cerca de 11 cm. Os dois tinham o dente de ovo, esbranquiçado, na parte de cima do bico, e foram guardados na coleção da UFMG.",
+      "fontes": [
+        {
+          "titulo": "Lundiana (Vasconcelos et al., 2008)",
+          "url": "https://periodicos.ufmg.br/index.php/lundiana/article/download/23217/18780",
+          "trecho": "Body masses (in g) of these specimens were, respectively: 24 and 22.5.",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "PDF: 2 filhotes em 4/1/2006, Fazenda do Engenho, Santa Bárbara (MG), perto de riacho em fragmento florestal; comprimento total 111,0 e 108,0 mm; massas 24 e 22,5 g; 'A whitish egg tooth is also present in the upper mandible of each specimen'; DZUFMG 4794 e 4795"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/110523596/large.jpg",
+          "alt": "Close da cabeça e do peito de uma saracura-do-mato, de perfil. O olho é vermelho com um anel vermelho em volta, o bico é verde-amarelado, a cabeça e o peito são cinza-azulados e a nuca e o dorso são castanhos; o fundo é verde desfocado.\n\nFoto: Morten Ross (CC BY), via iNaturalist: https://www.inaturalist.org/observations/68288745"
+        },
+        "bluesky": {
+          "principal": "🐦 Saracura-do-mato\n🔬 Aramides saracura\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Dois filhotes recém-nascidos de Minas Gerais pesavam só 22,5 e 24 gramas e ainda tinham o dente de ovo no bico.",
+          "resposta": "📚 Fonte: Lundiana (Vasconcelos et al., 2008)\nhttps://periodicos.ufmg.br/index.php/lundiana/article/download/23217/18780\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/458\n📷 Morten Ross (CC BY)"
+        },
+        "x": "🐦 Saracura-do-mato (Aramides saracura)\n\n💡 Dois filhotes recém-nascidos de Minas Gerais pesavam só 22,5 e 24 gramas e ainda tinham o dente de ovo no bico.",
+        "threads": "🐦 Saracura-do-mato\n🔬 Aramides saracura\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Os filhotes, coletados perto de um riacho num fragmento de mata em Santa Bárbara (MG), mediam cerca de 11 cm. Os dois tinham o dente de ovo, esbranquiçado, na parte de cima do bico, e foram guardados na coleção da UFMG.",
+        "mastodon": "🐦 Saracura-do-mato\n🔬 Aramides saracura\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Os filhotes, coletados perto de um riacho num fragmento de mata em Santa Bárbara (MG), mediam cerca de 11 cm. Os dois tinham o dente de ovo, esbranquiçado, na parte de cima do bico, e foram guardados na coleção da UFMG.\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica",
+        "instagram": "🐦 Saracura-do-mato\n🔬 Aramides saracura\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Os filhotes, coletados perto de um riacho num fragmento de mata em Santa Bárbara (MG), mediam cerca de 11 cm. Os dois tinham o dente de ovo, esbranquiçado, na parte de cima do bico, e foram guardados na coleção da UFMG.\n\n📚 Fontes:\nLundiana (Vasconcelos et al., 2008): https://periodicos.ufmg.br/index.php/lundiana/article/download/23217/18780\n📷 Morten Ross (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica"
+      }
+    },
+    {
+      "id": "saracura-do-mato-10",
+      "categoria": "aparencia",
+      "curto": "Macho e fêmea são iguais por fora: a espécie não tem diferença visível entre os sexos.",
+      "longo": "Não há dimorfismo sexual na plumagem. Também não há subespécies reconhecidas: é uma espécie monotípica.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/saracura-do-mato",
+          "trecho": "ESPÉCIE SEM DIMORFISMO SEXUAL",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves, seções Características e Subespécies ('Espécie monotípica (não são reconhecidas subespécies)', Clements 2014)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/561995175/large.jpg",
+          "alt": "Uma saracura-do-mato caminha pela grama entre plantas baixas, com a cauda escura erguida. Dá para ver o corpo cinza-azulado, as costas marrons, o bico esverdeado e as pernas rosadas; ao fundo há um mato seco.\n\nFoto: NINA WENÓLI (CC0), via iNaturalist: https://www.inaturalist.org/observations/311329363"
+        },
+        "bluesky": {
+          "principal": "🐦 Saracura-do-mato\n🔬 Aramides saracura\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Macho e fêmea são iguais por fora: a espécie não tem diferença visível entre os sexos.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/saracura-do-mato\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/458\n📷 NINA WENÓLI (CC0)"
+        },
+        "x": "🐦 Saracura-do-mato (Aramides saracura)\n\n💡 Macho e fêmea são iguais por fora: a espécie não tem diferença visível entre os sexos.",
+        "threads": "🐦 Saracura-do-mato\n🔬 Aramides saracura\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Não há dimorfismo sexual na plumagem. Também não há subespécies reconhecidas: é uma espécie monotípica.",
+        "mastodon": "🐦 Saracura-do-mato\n🔬 Aramides saracura\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Não há dimorfismo sexual na plumagem. Também não há subespécies reconhecidas: é uma espécie monotípica.\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica",
+        "instagram": "🐦 Saracura-do-mato\n🔬 Aramides saracura\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Não há dimorfismo sexual na plumagem. Também não há subespécies reconhecidas: é uma espécie monotípica.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/saracura-do-mato\n📷 NINA WENÓLI (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica"
+      }
+    },
+    {
+      "id": "saracura-do-mato-11",
+      "categoria": "comportamento",
+      "curto": "Vive em matas secundárias e capoeiras alagadas, muitas vezes à beira de rios, e às vezes sai para comer em áreas abertas.",
+      "longo": "É comum em matas secundárias e capoeiras alagadas, muitas vezes junto a rios, mas nem sempre. De vez em quando deixa a mata para se alimentar em áreas abertas próximas.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/saracura-do-mato",
+          "trecho": "geralmente em matas secundárias e capoeiras alagadas, muitas vezes à beira de rios (mas nem sempre); às vezes sai da mata para se alimentar em áreas abertas próximas",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves, seção Hábitos"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/595925840/large.jpg",
+          "alt": "Uma saracura-do-mato anda de perfil num gramado, com uma pata erguida. O pescoço e o peito são cinza-azulados, as asas marrons, o olho vermelho e as pernas avermelhadas.\n\nFoto: Luciano Silveira (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/328821701"
+        },
+        "bluesky": {
+          "principal": "🐦 Saracura-do-mato\n🔬 Aramides saracura\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Vive em matas secundárias e capoeiras alagadas, muitas vezes à beira de rios, e às vezes sai para comer em áreas abertas.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/saracura-do-mato\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/458\n📷 Luciano Silveira (CC BY-SA)"
+        },
+        "x": "🐦 Saracura-do-mato (Aramides saracura)\n\n💡 Vive em matas secundárias e capoeiras alagadas, muitas vezes à beira de rios, e às vezes sai para comer em áreas abertas.",
+        "threads": "🐦 Saracura-do-mato\n🔬 Aramides saracura\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 É comum em matas secundárias e capoeiras alagadas, muitas vezes junto a rios, mas nem sempre. De vez em quando deixa a mata para se alimentar em áreas abertas próximas.",
+        "mastodon": "🐦 Saracura-do-mato\n🔬 Aramides saracura\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 É comum em matas secundárias e capoeiras alagadas, muitas vezes junto a rios, mas nem sempre. De vez em quando deixa a mata para se alimentar em áreas abertas próximas.\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica",
+        "instagram": "🐦 Saracura-do-mato\n🔬 Aramides saracura\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 É comum em matas secundárias e capoeiras alagadas, muitas vezes junto a rios, mas nem sempre. De vez em quando deixa a mata para se alimentar em áreas abertas próximas.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/saracura-do-mato\n📷 Luciano Silveira (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica"
+      }
+    },
+    {
+      "id": "saracura-do-mato-12",
+      "categoria": "alimentacao",
+      "curto": "O cardápio inclui moluscos, artrópodes e até pequenos mamíferos.",
+      "longo": "Além de ovos de anfíbios, a saracura-do-mato consome moluscos, artrópodes e, às vezes, pequenos mamíferos.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/saracura-do-mato",
+          "trecho": "Também consome moluscos, artrópodes e até pequenos mamíferos.",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves, seção Alimentação (que também cita os ovos de Phyllomedusa distincta)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/737583122/large.jpg",
+          "alt": "Uma saracura-do-mato em pé no chão de terra, entre galhos caídos, com a cauda preta levantada. Tem o pescoço e o peito cinza-azulados, a nuca castanha, o olho vermelho e as pernas vermelhas; atrás há grama verde.\n\nFoto: Donald Davesne (CC BY), via iNaturalist: https://www.inaturalist.org/observations/401833353"
+        },
+        "bluesky": {
+          "principal": "🐦 Saracura-do-mato\n🔬 Aramides saracura\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 O cardápio inclui moluscos, artrópodes e até pequenos mamíferos.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/saracura-do-mato\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/458\n📷 Donald Davesne (CC BY)"
+        },
+        "x": "🐦 Saracura-do-mato (Aramides saracura)\n\n💡 O cardápio inclui moluscos, artrópodes e até pequenos mamíferos.",
+        "threads": "🐦 Saracura-do-mato\n🔬 Aramides saracura\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Além de ovos de anfíbios, a saracura-do-mato consome moluscos, artrópodes e, às vezes, pequenos mamíferos.",
+        "mastodon": "🐦 Saracura-do-mato\n🔬 Aramides saracura\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Além de ovos de anfíbios, a saracura-do-mato consome moluscos, artrópodes e, às vezes, pequenos mamíferos.\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica",
+        "instagram": "🐦 Saracura-do-mato\n🔬 Aramides saracura\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Além de ovos de anfíbios, a saracura-do-mato consome moluscos, artrópodes e, às vezes, pequenos mamíferos.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/saracura-do-mato\n📷 Donald Davesne (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica"
+      }
+    },
+    {
+      "id": "saracura-do-mato-13",
+      "categoria": "ciencia",
+      "curto": "Tímida e raramente vista, é uma ave pouco conhecida: sabe-se pouco sobre como se reproduz e procura comida.",
+      "longo": "O Birds of the World a descreve como uma habitante tímida e pouco conhecida de florestas e brejos de água doce do sul do Brasil e do norte da Argentina.",
+      "fontes": [
+        {
+          "titulo": "Birds of the World (Taylor & Bonan, 2020)",
+          "url": "https://birdsoftheworld.org/bow/species/sbwrai1/cur/introduction",
+          "trecho": "A rarely seen bird, little is known about the rail's breeding or foraging behavior.",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Birds of the World, Introduction: 'shy and little-known inhabitant of forest and freshwater marshes in southern Brazil and northern Argentina'"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/110523596/large.jpg",
+          "alt": "Close da cabeça e do peito de uma saracura-do-mato, de perfil. O olho é vermelho com um anel vermelho em volta, o bico é verde-amarelado, a cabeça e o peito são cinza-azulados e a nuca e o dorso são castanhos; o fundo é verde desfocado.\n\nFoto: Morten Ross (CC BY), via iNaturalist: https://www.inaturalist.org/observations/68288745"
+        },
+        "bluesky": {
+          "principal": "🐦 Saracura-do-mato\n🔬 Aramides saracura\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Tímida e raramente vista, é uma ave pouco conhecida: sabe-se pouco sobre como se reproduz e procura comida.",
+          "resposta": "📚 Fonte: Birds of the World (Taylor & Bonan, 2020)\nhttps://birdsoftheworld.org/bow/species/sbwrai1/cur/introduction\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/458\n📷 Morten Ross (CC BY)"
+        },
+        "x": "🐦 Saracura-do-mato (Aramides saracura)\n\n💡 Tímida e raramente vista, é uma ave pouco conhecida: sabe-se pouco sobre como se reproduz e procura comida.",
+        "threads": "🐦 Saracura-do-mato\n🔬 Aramides saracura\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 O Birds of the World a descreve como uma habitante tímida e pouco conhecida de florestas e brejos de água doce do sul do Brasil e do norte da Argentina.",
+        "mastodon": "🐦 Saracura-do-mato\n🔬 Aramides saracura\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 O Birds of the World a descreve como uma habitante tímida e pouco conhecida de florestas e brejos de água doce do sul do Brasil e do norte da Argentina.\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica",
+        "instagram": "🐦 Saracura-do-mato\n🔬 Aramides saracura\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 O Birds of the World a descreve como uma habitante tímida e pouco conhecida de florestas e brejos de água doce do sul do Brasil e do norte da Argentina.\n\n📚 Fontes:\nBirds of the World (Taylor & Bonan, 2020): https://birdsoftheworld.org/bow/species/sbwrai1/cur/introduction\n📷 Morten Ross (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica"
+      }
+    },
+    {
+      "id": "saracura-do-mato-14",
+      "categoria": "curiosidade",
+      "curto": "Já foram fotografadas saracuras-do-mato com leucismo, condição genética que deixa branca a plumagem de animais geralmente escuros.",
+      "longo": "O WikiAves mostra o registro de um indivíduo leucístico da espécie. O leucismo é diferente do albinismo: os animais leucísticos não são mais sensíveis ao sol que os outros.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/saracura-do-mato",
+          "trecho": "O leucismo (do grego λευκοσ, leucos, branco) é uma particularidade genética devida a um gene recessivo, que confere a cor branca a animais geralmente escuros.",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves, seção 'Indivíduos com plumagem leucística', com foto de saracura-do-mato leucística e a explicação do leucismo"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/561995175/large.jpg",
+          "alt": "Uma saracura-do-mato caminha pela grama entre plantas baixas, com a cauda escura erguida. Dá para ver o corpo cinza-azulado, as costas marrons, o bico esverdeado e as pernas rosadas; ao fundo há um mato seco.\n\nFoto: NINA WENÓLI (CC0), via iNaturalist: https://www.inaturalist.org/observations/311329363"
+        },
+        "bluesky": {
+          "principal": "🐦 Saracura-do-mato\n🔬 Aramides saracura\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Já foram fotografadas saracuras-do-mato com leucismo, condição genética que deixa branca a plumagem de animais geralmente escuros.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/saracura-do-mato\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/458\n📷 NINA WENÓLI (CC0)"
+        },
+        "x": "🐦 Saracura-do-mato (Aramides saracura)\n\n💡 Já foram fotografadas saracuras-do-mato com leucismo, condição genética que deixa branca a plumagem de animais geralmente escuros.",
+        "threads": "🐦 Saracura-do-mato\n🔬 Aramides saracura\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 O WikiAves mostra o registro de um indivíduo leucístico da espécie. O leucismo é diferente do albinismo: os animais leucísticos não são mais sensíveis ao sol que os outros.",
+        "mastodon": "🐦 Saracura-do-mato\n🔬 Aramides saracura\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 O WikiAves mostra o registro de um indivíduo leucístico da espécie. O leucismo é diferente do albinismo: os animais leucísticos não são mais sensíveis ao sol que os outros.\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica",
+        "instagram": "🐦 Saracura-do-mato\n🔬 Aramides saracura\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 O WikiAves mostra o registro de um indivíduo leucístico da espécie. O leucismo é diferente do albinismo: os animais leucísticos não são mais sensíveis ao sol que os outros.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/saracura-do-mato\n📷 NINA WENÓLI (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica"
+      }
+    },
+    {
+      "id": "saracura-do-mato-15",
+      "categoria": "aparencia",
+      "curto": "Para diferenciar das primas, olhe o corpo: garganta, peito e barriga são cinza, e a nuca e o manto têm cor de telha.",
+      "longo": "Ela pode ser confundida com a saracura-três-potes, a saracura-do-mangue e a saracuruçu. Na saracura-do-mangue, as cores são invertidas em relação às dela, e a saracuruçu tem a barriga marrom-clara.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/saracura-do-mato",
+          "trecho": "sua garganta, peito e barriga são na cor cinza e sua nuca e manto são na cor de telha",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves, seção Espécies semelhantes: cores invertidas em relação à saracura-do-mangue (exceto a cabeça); saracuruçu com barriga marrom-clara"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/595925840/large.jpg",
+          "alt": "Uma saracura-do-mato anda de perfil num gramado, com uma pata erguida. O pescoço e o peito são cinza-azulados, as asas marrons, o olho vermelho e as pernas avermelhadas.\n\nFoto: Luciano Silveira (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/328821701"
+        },
+        "bluesky": {
+          "principal": "🐦 Saracura-do-mato\n🔬 Aramides saracura\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Para diferenciar das primas, olhe o corpo: garganta, peito e barriga são cinza, e a nuca e o manto têm cor de telha.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/saracura-do-mato\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/458\n📷 Luciano Silveira (CC BY-SA)"
+        },
+        "x": "🐦 Saracura-do-mato (Aramides saracura)\n\n💡 Para diferenciar das primas, olhe o corpo: garganta, peito e barriga são cinza, e a nuca e o manto têm cor de telha.",
+        "threads": "🐦 Saracura-do-mato\n🔬 Aramides saracura\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Ela pode ser confundida com a saracura-três-potes, a saracura-do-mangue e a saracuruçu. Na saracura-do-mangue, as cores são invertidas em relação às dela, e a saracuruçu tem a barriga marrom-clara.",
+        "mastodon": "🐦 Saracura-do-mato\n🔬 Aramides saracura\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Ela pode ser confundida com a saracura-três-potes, a saracura-do-mangue e a saracuruçu. Na saracura-do-mangue, as cores são invertidas em relação às dela, e a saracuruçu tem a barriga marrom-clara.\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica",
+        "instagram": "🐦 Saracura-do-mato\n🔬 Aramides saracura\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Ela pode ser confundida com a saracura-três-potes, a saracura-do-mangue e a saracuruçu. Na saracura-do-mangue, as cores são invertidas em relação às dela, e a saracuruçu tem a barriga marrom-clara.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/saracura-do-mato\n📷 Luciano Silveira (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica"
+      }
+    },
+    {
+      "id": "saracura-do-mato-16",
+      "categoria": "curiosidade",
+      "curto": "No Rio Grande do Sul, três filhotes caíram numa armadilha de queda de pesquisadores, com os adultos por perto.",
+      "longo": "Foi em novembro de 1999, na borda de um fragmento de mata em Dona Francisca (RS). Os adultos foram ouvidos e vistos nas proximidades enquanto os pesquisadores manuseavam os filhotes, que não foram coletados.",
+      "fontes": [
+        {
+          "titulo": "Lundiana (Vasconcelos et al., 2008)",
+          "url": "https://periodicos.ufmg.br/index.php/lundiana/article/download/23217/18780",
+          "trecho": "three downy chicks of A. saracura were caught in a pitfall trap in the edge of a forest fragment",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "PDF: 24/11/1999, Dona Francisca (RS), pitfall trap; 'Adult birds were heard and observed nearby, while we handled their chicks. Although we did not collect these birds'"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/737583122/large.jpg",
+          "alt": "Uma saracura-do-mato em pé no chão de terra, entre galhos caídos, com a cauda preta levantada. Tem o pescoço e o peito cinza-azulados, a nuca castanha, o olho vermelho e as pernas vermelhas; atrás há grama verde.\n\nFoto: Donald Davesne (CC BY), via iNaturalist: https://www.inaturalist.org/observations/401833353"
+        },
+        "bluesky": {
+          "principal": "🐦 Saracura-do-mato\n🔬 Aramides saracura\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 No Rio Grande do Sul, três filhotes caíram numa armadilha de queda de pesquisadores, com os adultos por perto.",
+          "resposta": "📚 Fonte: Lundiana (Vasconcelos et al., 2008)\nhttps://periodicos.ufmg.br/index.php/lundiana/article/download/23217/18780\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/458\n📷 Donald Davesne (CC BY)"
+        },
+        "x": "🐦 Saracura-do-mato (Aramides saracura)\n\n💡 No Rio Grande do Sul, três filhotes caíram numa armadilha de queda de pesquisadores, com os adultos por perto.",
+        "threads": "🐦 Saracura-do-mato\n🔬 Aramides saracura\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Foi em novembro de 1999, na borda de um fragmento de mata em Dona Francisca (RS). Os adultos foram ouvidos e vistos nas proximidades enquanto os pesquisadores manuseavam os filhotes, que não foram coletados.",
+        "mastodon": "🐦 Saracura-do-mato\n🔬 Aramides saracura\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Foi em novembro de 1999, na borda de um fragmento de mata em Dona Francisca (RS). Os adultos foram ouvidos e vistos nas proximidades enquanto os pesquisadores manuseavam os filhotes, que não foram coletados.\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica",
+        "instagram": "🐦 Saracura-do-mato\n🔬 Aramides saracura\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Foi em novembro de 1999, na borda de um fragmento de mata em Dona Francisca (RS). Os adultos foram ouvidos e vistos nas proximidades enquanto os pesquisadores manuseavam os filhotes, que não foram coletados.\n\n📚 Fontes:\nLundiana (Vasconcelos et al., 2008): https://periodicos.ufmg.br/index.php/lundiana/article/download/23217/18780\n📷 Donald Davesne (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica"
+      }
+    },
+    {
+      "id": "saracura-do-mato-17",
+      "categoria": "conservacao",
+      "curto": "No Brasil, foi avaliada como Pouco Preocupante, mas vive só no domínio da Mata Atlântica.",
+      "longo": "A avaliação nacional do ICMBio de 2014 classificou a espécie como Pouco Preocupante (LC). Ela é considerada endêmica do domínio da Mata Atlântica, que se estende do Sudeste do Brasil ao Paraguai e à Argentina.",
+      "fontes": [
+        {
+          "titulo": "ICMBio – Livro Vermelho (via SiBBr)",
+          "url": "https://specieslist.sibbr.gov.br/speciesListItem/list/drt1572557301581",
+          "trecho": "Aramides saracura (Spix, 1825) | saracura-do-mato | status LC | Pouco Preocupante | year 2014",
+          "acessado_em": "2026-12-10"
+        },
+        {
+          "titulo": "Lundiana (Vasconcelos et al., 2008)",
+          "url": "https://periodicos.ufmg.br/index.php/lundiana/article/download/23217/18780",
+          "trecho": "is an endemic species of the Atlantic Forest domain",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "SiBBr dá 403; conferido na cópia local fontes/sibbr-cache/drt1572557301581.json (LC, Pouco Preocupante, 2014); endemismo no domínio atlântico no 1º parágrafo do artigo da Lundiana"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/110523596/large.jpg",
+          "alt": "Close da cabeça e do peito de uma saracura-do-mato, de perfil. O olho é vermelho com um anel vermelho em volta, o bico é verde-amarelado, a cabeça e o peito são cinza-azulados e a nuca e o dorso são castanhos; o fundo é verde desfocado.\n\nFoto: Morten Ross (CC BY), via iNaturalist: https://www.inaturalist.org/observations/68288745"
+        },
+        "bluesky": {
+          "principal": "🐦 Saracura-do-mato\n🔬 Aramides saracura\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 No Brasil, foi avaliada como Pouco Preocupante, mas vive só no domínio da Mata Atlântica.",
+          "resposta": "📚 Fonte: ICMBio – Livro Vermelho (via SiBBr)\nhttps://specieslist.sibbr.gov.br/speciesListItem/list/drt1572557301581\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/458\n📷 Morten Ross (CC BY)"
+        },
+        "x": "🐦 Saracura-do-mato (Aramides saracura)\n\n💡 No Brasil, foi avaliada como Pouco Preocupante, mas vive só no domínio da Mata Atlântica.",
+        "threads": "🐦 Saracura-do-mato\n🔬 Aramides saracura\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 A avaliação nacional do ICMBio de 2014 classificou a espécie como Pouco Preocupante (LC). Ela é considerada endêmica do domínio da Mata Atlântica, que se estende do Sudeste do Brasil ao Paraguai e à Argentina.",
+        "mastodon": "🐦 Saracura-do-mato\n🔬 Aramides saracura\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 A avaliação nacional do ICMBio de 2014 classificou a espécie como Pouco Preocupante (LC). Ela é considerada endêmica do domínio da Mata Atlântica, que se estende do Sudeste do Brasil ao Paraguai e à Argentina.\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica",
+        "instagram": "🐦 Saracura-do-mato\n🔬 Aramides saracura\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 A avaliação nacional do ICMBio de 2014 classificou a espécie como Pouco Preocupante (LC). Ela é considerada endêmica do domínio da Mata Atlântica, que se estende do Sudeste do Brasil ao Paraguai e à Argentina.\n\n📚 Fontes:\nICMBio – Livro Vermelho (via SiBBr): https://specieslist.sibbr.gov.br/speciesListItem/list/drt1572557301581\nLundiana (Vasconcelos et al., 2008): https://periodicos.ufmg.br/index.php/lundiana/article/download/23217/18780\n📷 Morten Ross (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica"
+      }
+    },
+    {
+      "id": "saracura-do-mato-18",
+      "categoria": "habitat",
+      "curto": "Ocorre de Minas Gerais ao Rio Grande do Sul e também no leste do Paraguai e no nordeste da Argentina.",
+      "longo": "A distribuição vai do Sudeste do Brasil, de Minas Gerais ao Rio Grande do Sul, até o leste do Paraguai e o nordeste da Argentina.",
+      "fontes": [
+        {
+          "titulo": "Lundiana (Vasconcelos et al., 2008)",
+          "url": "https://periodicos.ufmg.br/index.php/lundiana/article/download/23217/18780",
+          "trecho": "ranging from southeastern Brazil (from Minas Gerais to Rio Grande do Sul) to eastern Paraguay and northeastern Argentina",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "1º parágrafo do artigo (cita Sick 1997; Taylor & van Perlo 1998; Brooks et al. 1999)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/561995175/large.jpg",
+          "alt": "Uma saracura-do-mato caminha pela grama entre plantas baixas, com a cauda escura erguida. Dá para ver o corpo cinza-azulado, as costas marrons, o bico esverdeado e as pernas rosadas; ao fundo há um mato seco.\n\nFoto: NINA WENÓLI (CC0), via iNaturalist: https://www.inaturalist.org/observations/311329363"
+        },
+        "bluesky": {
+          "principal": "🐦 Saracura-do-mato\n🔬 Aramides saracura\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Ocorre de Minas Gerais ao Rio Grande do Sul e também no leste do Paraguai e no nordeste da Argentina.",
+          "resposta": "📚 Fonte: Lundiana (Vasconcelos et al., 2008)\nhttps://periodicos.ufmg.br/index.php/lundiana/article/download/23217/18780\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/458\n📷 NINA WENÓLI (CC0)"
+        },
+        "x": "🐦 Saracura-do-mato (Aramides saracura)\n\n💡 Ocorre de Minas Gerais ao Rio Grande do Sul e também no leste do Paraguai e no nordeste da Argentina.",
+        "threads": "🐦 Saracura-do-mato\n🔬 Aramides saracura\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 A distribuição vai do Sudeste do Brasil, de Minas Gerais ao Rio Grande do Sul, até o leste do Paraguai e o nordeste da Argentina.",
+        "mastodon": "🐦 Saracura-do-mato\n🔬 Aramides saracura\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 A distribuição vai do Sudeste do Brasil, de Minas Gerais ao Rio Grande do Sul, até o leste do Paraguai e o nordeste da Argentina.\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica",
+        "instagram": "🐦 Saracura-do-mato\n🔬 Aramides saracura\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 A distribuição vai do Sudeste do Brasil, de Minas Gerais ao Rio Grande do Sul, até o leste do Paraguai e o nordeste da Argentina.\n\n📚 Fontes:\nLundiana (Vasconcelos et al., 2008): https://periodicos.ufmg.br/index.php/lundiana/article/download/23217/18780\n📷 NINA WENÓLI (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica"
+      }
+    },
+    {
+      "id": "saracura-do-mato-19",
+      "categoria": "cultura",
+      "curto": "No começo do século XIX, o naturalista Félix de Azara descreveu um 'chiricote aplomado' que, na verdade, era esta espécie.",
+      "longo": "Vieillot, em 1819, tratou essa ave de Azara como uma variante de outra saracura. Uma revisão do gênero, de 2015, esclareceu que o 'chiricote aplomado' é a saracura-do-mato.",
+      "fontes": [
+        {
+          "titulo": "ZooKeys (Marcondes & Silveira, 2015)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4432243/",
+          "trecho": "Azara's \"Chiricóte aplomado\" which Vieillot (1819) considered a variant of his Rallus chiricote , is actually Aramides saracura .",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "artigo no PMC, sinonímia de Aramides cajaneus (Rallus chiricote Vieillot, 1819, baseado no 'Chiricóte' de Azara, 1805)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/595925840/large.jpg",
+          "alt": "Uma saracura-do-mato anda de perfil num gramado, com uma pata erguida. O pescoço e o peito são cinza-azulados, as asas marrons, o olho vermelho e as pernas avermelhadas.\n\nFoto: Luciano Silveira (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/328821701"
+        },
+        "bluesky": {
+          "principal": "🐦 Saracura-do-mato\n🔬 Aramides saracura\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 No começo do século XIX, o naturalista Félix de Azara descreveu um 'chiricote aplomado' que, na verdade, era esta espécie.",
+          "resposta": "📚 Fonte: ZooKeys (Marcondes & Silveira, 2015)\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC4432243/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/458\n📷 Luciano Silveira (CC BY-SA)"
+        },
+        "x": "🐦 Saracura-do-mato (Aramides saracura)\n\n💡 No começo do século XIX, o naturalista Félix de Azara descreveu um 'chiricote aplomado' que, na verdade, era esta espécie.",
+        "threads": "🐦 Saracura-do-mato\n🔬 Aramides saracura\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Vieillot, em 1819, tratou essa ave de Azara como uma variante de outra saracura. Uma revisão do gênero, de 2015, esclareceu que o 'chiricote aplomado' é a saracura-do-mato.",
+        "mastodon": "🐦 Saracura-do-mato\n🔬 Aramides saracura\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Vieillot, em 1819, tratou essa ave de Azara como uma variante de outra saracura. Uma revisão do gênero, de 2015, esclareceu que o 'chiricote aplomado' é a saracura-do-mato.\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica",
+        "instagram": "🐦 Saracura-do-mato\n🔬 Aramides saracura\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Vieillot, em 1819, tratou essa ave de Azara como uma variante de outra saracura. Uma revisão do gênero, de 2015, esclareceu que o 'chiricote aplomado' é a saracura-do-mato.\n\n📚 Fontes:\nZooKeys (Marcondes & Silveira, 2015): https://pmc.ncbi.nlm.nih.gov/articles/PMC4432243/\n📷 Luciano Silveira (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica"
+      }
+    },
+    {
+      "id": "saracura-do-mato-20",
+      "categoria": "aparencia",
+      "curto": "Mede de 34 a 37 cm, pesa cerca de 550 gramas e muitas vezes mantém erguida a cauda preta.",
+      "longo": "O dorso é verde-oliváceo, a nuca é acastanhada e a lateral do pescoço, o peito e a barriga são cinza-azulados. A cauda é preta e frequentemente fica erguida.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/saracura-do-mato",
+          "trecho": "Mede entre 34 e 37 centímetros de comprimento e pesa cerca de 550 gramas.",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves, seção Características: 'a cauda, que frequentemente se encontra em riste, é preta'; coberteiras verde-oliváceas, nuca acastanhada, lateral do pescoço, peito e ventre cinza-azulado"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/737583122/large.jpg",
+          "alt": "Uma saracura-do-mato em pé no chão de terra, entre galhos caídos, com a cauda preta levantada. Tem o pescoço e o peito cinza-azulados, a nuca castanha, o olho vermelho e as pernas vermelhas; atrás há grama verde.\n\nFoto: Donald Davesne (CC BY), via iNaturalist: https://www.inaturalist.org/observations/401833353"
+        },
+        "bluesky": {
+          "principal": "🐦 Saracura-do-mato\n🔬 Aramides saracura\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Mede de 34 a 37 cm, pesa cerca de 550 gramas e muitas vezes mantém erguida a cauda preta.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/saracura-do-mato\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/458\n📷 Donald Davesne (CC BY)"
+        },
+        "x": "🐦 Saracura-do-mato (Aramides saracura)\n\n💡 Mede de 34 a 37 cm, pesa cerca de 550 gramas e muitas vezes mantém erguida a cauda preta.",
+        "threads": "🐦 Saracura-do-mato\n🔬 Aramides saracura\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 O dorso é verde-oliváceo, a nuca é acastanhada e a lateral do pescoço, o peito e a barriga são cinza-azulados. A cauda é preta e frequentemente fica erguida.",
+        "mastodon": "🐦 Saracura-do-mato\n🔬 Aramides saracura\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 O dorso é verde-oliváceo, a nuca é acastanhada e a lateral do pescoço, o peito e a barriga são cinza-azulados. A cauda é preta e frequentemente fica erguida.\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica",
+        "instagram": "🐦 Saracura-do-mato\n🔬 Aramides saracura\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 O dorso é verde-oliváceo, a nuca é acastanhada e a lateral do pescoço, o peito e a barriga são cinza-azulados. A cauda é preta e frequentemente fica erguida.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/saracura-do-mato\n📷 Donald Davesne (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica"
+      }
+    }
+  ],
+  "atualizado_em": "2026-12-10",
+  "inaturalist_taxon_id": 458
+}

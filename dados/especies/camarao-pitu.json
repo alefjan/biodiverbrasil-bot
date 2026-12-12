@@ -1,0 +1,607 @@
+{
+  "id": "camarao-pitu",
+  "nome": "camarão pitu",
+  "artigo": "o",
+  "cientifico": "Macrobrachium carcinus",
+  "grupo": "invertebrado",
+  "emoji": "🦐",
+  "tipo": "surpresa",
+  "outros_nomes": [
+    "pitu",
+    "lagosta-de-água-doce",
+    "lagosta-de-são-fidélis"
+  ],
+  "biomas": [
+    "Amazônia",
+    "Caatinga",
+    "Mata Atlântica",
+    "Pampa"
+  ],
+  "endemica_brasil": false,
+  "status_brasil": {
+    "sigla": "LC",
+    "fonte": {
+      "titulo": "ICMBio – SALVE",
+      "url": "https://doi.org/10.37002/salve.ficha.24127.2"
+    },
+    "nota": "Menos Preocupante (LC) na ficha do SALVE/ICMBio publicada em 05/02/2024 (DOI 10.37002/salve.ficha.24127.2; justificativa lida no OpenAlex, porque o PDF do SALVE dá 403). Não consta da Portaria GM/MMA 1.667/2026 (peixes e invertebrados aquáticos ameaçados): no Anexo I, o único Macrobrachium é M. denticulatum (VU), conferido em 10/12/2026 no texto extraído do PDF baixado do ICMBio. Avaliações anteriores: DD em 2012 (Livro Vermelho, cópia local do SiBBr) e 'vulnerável' segundo Ibama/((o))eco (anos 2000, ligado à IN MMA 05/2004). A pista 'EN' da base vem da lista regional da Biodiversitas para o rio Doce (2021), não da lista nacional; há listas estaduais que a dão como VU (ES, PA, PR, RJ, SC, SP). Biomas: o ((o))eco cita Amazônia, Caatinga, Cerrado, Mata Atlântica e Pampa, mas a espécie vive em bacias costeiras e no curso baixo dos rios, raramente acima de 200 m; ficaram os biomas das UFs costeiras da base (AP e PA a RS); o Cerrado saiu por falta de registro claro. Não é endêmica: vai da Flórida ao Sul do Brasil."
+  },
+  "fotos": [
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/605484673/large.jpg",
+      "autor": "Júlio Castellain",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/333502488",
+      "largura": 1536,
+      "altura": 2048,
+      "descricao": "Um camarão pitu adulto visto de cima, à noite, sobre um piso claro iluminado por lanterna. O corpo é marrom-escuro e as duas garras, muito longas e cobertas de pequenos espinhos, se curvam à frente do corpo."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/377965410/large.jpg",
+      "autor": "Lindolfo Souto",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/213859523",
+      "largura": 2048,
+      "altura": 1360,
+      "descricao": "Um camarão pitu jovem, de corpo alaranjado e translúcido com faixas mais escuras, sobre areia molhada com raízes finas. Os olhos são pretos e as antenas longas se estendem para a frente."
+    }
+  ],
+  "fatos": [
+    {
+      "categoria": "reproducao",
+      "curto": "Vive em rio, mas as larvas precisam de água salobra, como a dos estuários, para completar o desenvolvimento.",
+      "longo": "Os ovos são pequenos, típicos das espécies de Macrobrachium que dependem de água salobra para completar o desenvolvimento das larvas. Os adultos vivem em água doce e preferem trechos de correnteza com fundo de pedra ou areia.",
+      "fontes": [
+        {
+          "titulo": "((o))eco",
+          "url": "https://oeco.org.br/blogs/especies-em-risco/27140-pitu-nao-a-cachaca-o-camarao/"
+        },
+        {
+          "titulo": "Journal of Crustacean Biology (2009)",
+          "url": "https://doi.org/10.1651/08-3109.1"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "((o))eco: larvas precisam de água salobra, adultos em água doce corrente com fundo rochoso ou arenoso; resumo do estudo na Costa Rica (OpenAlex): ovos pequenos, típicos de espécies que dependem de água salobra | validador: conferido na fonte"
+      },
+      "id": "camarao-pitu-01",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/605484673/large.jpg",
+          "alt": "Um camarão pitu adulto visto de cima, à noite, sobre um piso claro iluminado por lanterna. O corpo é marrom-escuro e as duas garras, muito longas e cobertas de pequenos espinhos, se curvam à frente do corpo.\n\nFoto: Júlio Castellain (CC BY), via iNaturalist: https://www.inaturalist.org/observations/333502488"
+        },
+        "bluesky": {
+          "principal": "🦐 Camarão pitu\n🔬 Macrobrachium carcinus\n🌳 Amazônia · Caatinga · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Vive em rio, mas as larvas precisam de água salobra, como a dos estuários, para completar o desenvolvimento.",
+          "resposta": "📚 Fonte: ((o))eco\nhttps://oeco.org.br/blogs/especies-em-risco/27140-pitu-nao-a-cachaca-o-camarao/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/224298\n📷 Júlio Castellain (CC BY)"
+        },
+        "x": "🦐 Camarão pitu (Macrobrachium carcinus)\n\n💡 Vive em rio, mas as larvas precisam de água salobra, como a dos estuários, para completar o desenvolvimento.",
+        "threads": "🦐 Camarão pitu\n🔬 Macrobrachium carcinus\n🌳 Amazônia · Caatinga · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Os ovos são pequenos, típicos das espécies de Macrobrachium que dependem de água salobra para completar o desenvolvimento das larvas. Os adultos vivem em água doce e preferem trechos de correnteza com fundo de pedra ou areia.",
+        "mastodon": "🦐 Camarão pitu\n🔬 Macrobrachium carcinus\n🌳 Amazônia · Caatinga · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Os ovos são pequenos, típicos das espécies de Macrobrachium que dependem de água salobra para completar o desenvolvimento das larvas. Os adultos vivem em água doce e preferem trechos de correnteza com fundo de pedra ou areia.\n\n#BiodiversidadeBrasileira #Invertebrados #Amazônia",
+        "instagram": "🦐 Camarão pitu\n🔬 Macrobrachium carcinus\n🌳 Amazônia · Caatinga · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Os ovos são pequenos, típicos das espécies de Macrobrachium que dependem de água salobra para completar o desenvolvimento das larvas. Os adultos vivem em água doce e preferem trechos de correnteza com fundo de pedra ou areia.\n\n📚 Fontes:\n((o))eco: https://oeco.org.br/blogs/especies-em-risco/27140-pitu-nao-a-cachaca-o-camarao/\nJournal of Crustacean Biology (2009): https://doi.org/10.1651/08-3109.1\n📷 Júlio Castellain (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Invertebrados #Amazônia"
+      }
+    },
+    {
+      "categoria": "recorde",
+      "curto": "É o maior camarão de água doce nativo do Brasil, e há exemplares do tamanho de uma lagosta.",
+      "longo": "Há registros de indivíduos com 23 cm de comprimento. Os machos são maiores e mais robustos que as fêmeas e têm as garras mais desenvolvidas. Um dos seus nomes populares é lagosta-de-água-doce.",
+      "fontes": [
+        {
+          "titulo": "((o))eco",
+          "url": "https://oeco.org.br/blogs/especies-em-risco/27140-pitu-nao-a-cachaca-o-camarao/"
+        },
+        {
+          "titulo": "Crustaceana (Choudhury, 1971)",
+          "url": "https://doi.org/10.1163/156854071X00526"
+        },
+        {
+          "titulo": "Journal of Crustacean Biology (2000)",
+          "url": "https://doi.org/10.1163/20021975-99990025"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "((o))eco: maior camarão de água doce nativo do Brasil, machos maiores com garras mais desenvolvidas; Choudhury 1971 (trecho no OpenAlex): exemplares de 23 cm registrados por Holthuis (1952); revisão de 2000: os maiores podem ter o tamanho de lagostas. O ((o))eco cita quase 50 cm e mais de 300 g, valor não usado por ser bem maior que o das outras fontes | validador: conferido na fonte"
+      },
+      "id": "camarao-pitu-02",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/377965410/large.jpg",
+          "alt": "Um camarão pitu jovem, de corpo alaranjado e translúcido com faixas mais escuras, sobre areia molhada com raízes finas. Os olhos são pretos e as antenas longas se estendem para a frente.\n\nFoto: Lindolfo Souto (CC BY), via iNaturalist: https://www.inaturalist.org/observations/213859523"
+        },
+        "bluesky": {
+          "principal": "🦐 Camarão pitu\n🔬 Macrobrachium carcinus\n🌳 Amazônia · Caatinga · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 É o maior camarão de água doce nativo do Brasil, e há exemplares do tamanho de uma lagosta.",
+          "resposta": "📚 Fonte: ((o))eco\nhttps://oeco.org.br/blogs/especies-em-risco/27140-pitu-nao-a-cachaca-o-camarao/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/224298\n📷 Lindolfo Souto (CC BY)"
+        },
+        "x": "🦐 Camarão pitu (Macrobrachium carcinus)\n\n💡 É o maior camarão de água doce nativo do Brasil, e há exemplares do tamanho de uma lagosta.",
+        "threads": "🦐 Camarão pitu\n🔬 Macrobrachium carcinus\n🌳 Amazônia · Caatinga · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Há registros de indivíduos com 23 cm de comprimento. Os machos são maiores e mais robustos que as fêmeas e têm as garras mais desenvolvidas. Um dos seus nomes populares é lagosta-de-água-doce.",
+        "mastodon": "🦐 Camarão pitu\n🔬 Macrobrachium carcinus\n🌳 Amazônia · Caatinga · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Há registros de indivíduos com 23 cm de comprimento. Os machos são maiores e mais robustos que as fêmeas e têm as garras mais desenvolvidas. Um dos seus nomes populares é lagosta-de-água-doce.\n\n#BiodiversidadeBrasileira #Invertebrados #Amazônia",
+        "instagram": "🦐 Camarão pitu\n🔬 Macrobrachium carcinus\n🌳 Amazônia · Caatinga · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Há registros de indivíduos com 23 cm de comprimento. Os machos são maiores e mais robustos que as fêmeas e têm as garras mais desenvolvidas. Um dos seus nomes populares é lagosta-de-água-doce.\n\n📚 Fontes:\n((o))eco: https://oeco.org.br/blogs/especies-em-risco/27140-pitu-nao-a-cachaca-o-camarao/\nCrustaceana (Choudhury, 1971): https://doi.org/10.1163/156854071X00526\nJournal of Crustacean Biology (2000): https://doi.org/10.1163/20021975-99990025\n📷 Lindolfo Souto (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Invertebrados #Amazônia"
+      }
+    },
+    {
+      "categoria": "curiosidade",
+      "curto": "Na natureza, só 2 ou 3 de cada 100 mil ovos chegam à fase de pós-larva, quando o camarão já tem a forma de adulto.",
+      "longo": "Esse número ajuda a entender por que a criação em laboratório chamou tanta atenção: em cativeiro, pesquisadores conseguiram que a grande maioria das larvas chegasse a essa fase.",
+      "fontes": [
+        {
+          "titulo": "Agência FAPESP",
+          "url": "https://agencia.fapesp.br/index.php/sucesso-reprodutivo/3346"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Agência FAPESP (28/02/2005): na natureza, só 2 ou 3 de cada 100 mil ovos chegam a pós-larva | validador: conferido na fonte"
+      },
+      "id": "camarao-pitu-03",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/605484673/large.jpg",
+          "alt": "Um camarão pitu adulto visto de cima, à noite, sobre um piso claro iluminado por lanterna. O corpo é marrom-escuro e as duas garras, muito longas e cobertas de pequenos espinhos, se curvam à frente do corpo.\n\nFoto: Júlio Castellain (CC BY), via iNaturalist: https://www.inaturalist.org/observations/333502488"
+        },
+        "bluesky": {
+          "principal": "🦐 Camarão pitu\n🔬 Macrobrachium carcinus\n🌳 Amazônia · Caatinga · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Na natureza, só 2 ou 3 de cada 100 mil ovos chegam à fase de pós-larva, quando o camarão já tem a forma de adulto.",
+          "resposta": "📚 Fonte: Agência FAPESP\nhttps://agencia.fapesp.br/index.php/sucesso-reprodutivo/3346\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/224298\n📷 Júlio Castellain (CC BY)"
+        },
+        "x": "🦐 Camarão pitu (Macrobrachium carcinus)\n\n💡 Na natureza, só 2 ou 3 de cada 100 mil ovos chegam à fase de pós-larva, quando o camarão já tem a forma de adulto.",
+        "threads": "🦐 Camarão pitu\n🔬 Macrobrachium carcinus\n🌳 Amazônia · Caatinga · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Esse número ajuda a entender por que a criação em laboratório chamou tanta atenção: em cativeiro, pesquisadores conseguiram que a grande maioria das larvas chegasse a essa fase.",
+        "mastodon": "🦐 Camarão pitu\n🔬 Macrobrachium carcinus\n🌳 Amazônia · Caatinga · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Esse número ajuda a entender por que a criação em laboratório chamou tanta atenção: em cativeiro, pesquisadores conseguiram que a grande maioria das larvas chegasse a essa fase.\n\n#BiodiversidadeBrasileira #Invertebrados #Amazônia",
+        "instagram": "🦐 Camarão pitu\n🔬 Macrobrachium carcinus\n🌳 Amazônia · Caatinga · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Esse número ajuda a entender por que a criação em laboratório chamou tanta atenção: em cativeiro, pesquisadores conseguiram que a grande maioria das larvas chegasse a essa fase.\n\n📚 Fontes:\nAgência FAPESP: https://agencia.fapesp.br/index.php/sucesso-reprodutivo/3346\n📷 Júlio Castellain (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Invertebrados #Amazônia"
+      }
+    },
+    {
+      "categoria": "recorde",
+      "curto": "Uma única fêmea pode carregar mais de 240 mil ovos presos ao corpo.",
+      "longo": "Num estudo no rio San Juan, na Costa Rica, a quantidade de ovos cresceu com o tamanho da fêmea e chegou a 242.437. Esse número é alto quando comparado ao de outras espécies do mesmo gênero.",
+      "fontes": [
+        {
+          "titulo": "Journal of Crustacean Biology (2009)",
+          "url": "https://doi.org/10.1651/08-3109.1"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo lido no OpenAlex: fecundidade até 242.437 ovos, aumenta com o tamanho; fêmeas ovígeras de 120 a 190 mm | validador: conferido na fonte"
+      },
+      "id": "camarao-pitu-04",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/377965410/large.jpg",
+          "alt": "Um camarão pitu jovem, de corpo alaranjado e translúcido com faixas mais escuras, sobre areia molhada com raízes finas. Os olhos são pretos e as antenas longas se estendem para a frente.\n\nFoto: Lindolfo Souto (CC BY), via iNaturalist: https://www.inaturalist.org/observations/213859523"
+        },
+        "bluesky": {
+          "principal": "🦐 Camarão pitu\n🔬 Macrobrachium carcinus\n🌳 Amazônia · Caatinga · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Uma única fêmea pode carregar mais de 240 mil ovos presos ao corpo.",
+          "resposta": "📚 Fonte: Journal of Crustacean Biology (2009)\nhttps://doi.org/10.1651/08-3109.1\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/224298\n📷 Lindolfo Souto (CC BY)"
+        },
+        "x": "🦐 Camarão pitu (Macrobrachium carcinus)\n\n💡 Uma única fêmea pode carregar mais de 240 mil ovos presos ao corpo.",
+        "threads": "🦐 Camarão pitu\n🔬 Macrobrachium carcinus\n🌳 Amazônia · Caatinga · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Num estudo no rio San Juan, na Costa Rica, a quantidade de ovos cresceu com o tamanho da fêmea e chegou a 242.437. Esse número é alto quando comparado ao de outras espécies do mesmo gênero.",
+        "mastodon": "🦐 Camarão pitu\n🔬 Macrobrachium carcinus\n🌳 Amazônia · Caatinga · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Num estudo no rio San Juan, na Costa Rica, a quantidade de ovos cresceu com o tamanho da fêmea e chegou a 242.437. Esse número é alto quando comparado ao de outras espécies do mesmo gênero.\n\n#BiodiversidadeBrasileira #Invertebrados #Amazônia",
+        "instagram": "🦐 Camarão pitu\n🔬 Macrobrachium carcinus\n🌳 Amazônia · Caatinga · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Num estudo no rio San Juan, na Costa Rica, a quantidade de ovos cresceu com o tamanho da fêmea e chegou a 242.437. Esse número é alto quando comparado ao de outras espécies do mesmo gênero.\n\n📚 Fontes:\nJournal of Crustacean Biology (2009): https://doi.org/10.1651/08-3109.1\n📷 Lindolfo Souto (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Invertebrados #Amazônia"
+      }
+    },
+    {
+      "categoria": "cultura",
+      "curto": "A cachaça Pitú leva o nome do camarão: no engenho de origem, em Pernambuco, eles eram tantos que viravam tira-gosto.",
+      "longo": "Segundo o ((o))eco, o nome vem do Engenho Pitú, em Vitória de Santo Antão, onde camarões de água doce eram servidos como petisco nas provas da bebida.",
+      "fontes": [
+        {
+          "titulo": "((o))eco",
+          "url": "https://oeco.org.br/blogs/especies-em-risco/27140-pitu-nao-a-cachaca-o-camarao/"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "((o))eco: o nome da cachaça viria do Engenho Pitú, em Vitória de Santo Antão (PE), onde os camarões abundantes eram servidos como tira-gosto nas degustações | validador: conferido na fonte"
+      },
+      "id": "camarao-pitu-05",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/605484673/large.jpg",
+          "alt": "Um camarão pitu adulto visto de cima, à noite, sobre um piso claro iluminado por lanterna. O corpo é marrom-escuro e as duas garras, muito longas e cobertas de pequenos espinhos, se curvam à frente do corpo.\n\nFoto: Júlio Castellain (CC BY), via iNaturalist: https://www.inaturalist.org/observations/333502488"
+        },
+        "bluesky": {
+          "principal": "🦐 Camarão pitu\n🔬 Macrobrachium carcinus\n🌳 Amazônia · Caatinga · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 A cachaça Pitú leva o nome do camarão: no engenho de origem, em Pernambuco, eles eram tantos que viravam tira-gosto.",
+          "resposta": "📚 Fonte: ((o))eco\nhttps://oeco.org.br/blogs/especies-em-risco/27140-pitu-nao-a-cachaca-o-camarao/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/224298\n📷 Júlio Castellain (CC BY)"
+        },
+        "x": "🦐 Camarão pitu (Macrobrachium carcinus)\n\n💡 A cachaça Pitú leva o nome do camarão: no engenho de origem, em Pernambuco, eles eram tantos que viravam tira-gosto.",
+        "threads": "🦐 Camarão pitu\n🔬 Macrobrachium carcinus\n🌳 Amazônia · Caatinga · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Segundo o ((o))eco, o nome vem do Engenho Pitú, em Vitória de Santo Antão, onde camarões de água doce eram servidos como petisco nas provas da bebida.",
+        "mastodon": "🦐 Camarão pitu\n🔬 Macrobrachium carcinus\n🌳 Amazônia · Caatinga · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Segundo o ((o))eco, o nome vem do Engenho Pitú, em Vitória de Santo Antão, onde camarões de água doce eram servidos como petisco nas provas da bebida.\n\n#BiodiversidadeBrasileira #Invertebrados #Amazônia",
+        "instagram": "🦐 Camarão pitu\n🔬 Macrobrachium carcinus\n🌳 Amazônia · Caatinga · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Segundo o ((o))eco, o nome vem do Engenho Pitú, em Vitória de Santo Antão, onde camarões de água doce eram servidos como petisco nas provas da bebida.\n\n📚 Fontes:\n((o))eco: https://oeco.org.br/blogs/especies-em-risco/27140-pitu-nao-a-cachaca-o-camarao/\n📷 Júlio Castellain (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Invertebrados #Amazônia"
+      }
+    },
+    {
+      "categoria": "comportamento",
+      "curto": "Tem hábitos noturnos: de dia se esconde em qualquer abrigo e prefere lugares com água sempre correndo.",
+      "longo": "É um camarão de comportamento agressivo. Sai à noite para se alimentar e passa o dia entocado entre pedras, galhos ou vegetação.",
+      "fontes": [
+        {
+          "titulo": "((o))eco",
+          "url": "https://oeco.org.br/blogs/especies-em-risco/27140-pitu-nao-a-cachaca-o-camarao/"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "((o))eco: agressivo, principalmente noturno, esconde-se de dia em qualquer abrigo, prefere fluxo constante de água | validador: conferido na fonte"
+      },
+      "id": "camarao-pitu-06",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/377965410/large.jpg",
+          "alt": "Um camarão pitu jovem, de corpo alaranjado e translúcido com faixas mais escuras, sobre areia molhada com raízes finas. Os olhos são pretos e as antenas longas se estendem para a frente.\n\nFoto: Lindolfo Souto (CC BY), via iNaturalist: https://www.inaturalist.org/observations/213859523"
+        },
+        "bluesky": {
+          "principal": "🦐 Camarão pitu\n🔬 Macrobrachium carcinus\n🌳 Amazônia · Caatinga · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Tem hábitos noturnos: de dia se esconde em qualquer abrigo e prefere lugares com água sempre correndo.",
+          "resposta": "📚 Fonte: ((o))eco\nhttps://oeco.org.br/blogs/especies-em-risco/27140-pitu-nao-a-cachaca-o-camarao/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/224298\n📷 Lindolfo Souto (CC BY)"
+        },
+        "x": "🦐 Camarão pitu (Macrobrachium carcinus)\n\n💡 Tem hábitos noturnos: de dia se esconde em qualquer abrigo e prefere lugares com água sempre correndo.",
+        "threads": "🦐 Camarão pitu\n🔬 Macrobrachium carcinus\n🌳 Amazônia · Caatinga · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 É um camarão de comportamento agressivo. Sai à noite para se alimentar e passa o dia entocado entre pedras, galhos ou vegetação.",
+        "mastodon": "🦐 Camarão pitu\n🔬 Macrobrachium carcinus\n🌳 Amazônia · Caatinga · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 É um camarão de comportamento agressivo. Sai à noite para se alimentar e passa o dia entocado entre pedras, galhos ou vegetação.\n\n#BiodiversidadeBrasileira #Invertebrados #Amazônia",
+        "instagram": "🦐 Camarão pitu\n🔬 Macrobrachium carcinus\n🌳 Amazônia · Caatinga · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 É um camarão de comportamento agressivo. Sai à noite para se alimentar e passa o dia entocado entre pedras, galhos ou vegetação.\n\n📚 Fontes:\n((o))eco: https://oeco.org.br/blogs/especies-em-risco/27140-pitu-nao-a-cachaca-o-camarao/\n📷 Lindolfo Souto (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Invertebrados #Amazônia"
+      }
+    },
+    {
+      "categoria": "conservacao",
+      "curto": "Barragens são a principal ameaça: elas cortam o caminho entre o rio, onde vivem os adultos, e o estuário, onde crescem as larvas.",
+      "longo": "Como o ciclo de vida depende de ir e voltar entre água doce e salobra, represas, poluição, redução da vazão e pesca excessiva afetam a espécie. Nos EUA, dados preliminares mostraram camarões desse gênero limitados por represas.",
+      "fontes": [
+        {
+          "titulo": "((o))eco",
+          "url": "https://oeco.org.br/blogs/especies-em-risco/27140-pitu-nao-a-cachaca-o-camarao/"
+        },
+        {
+          "titulo": "Journal of Crustacean Biology (2000)",
+          "url": "https://doi.org/10.1163/20021975-99990025"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "((o))eco: barramento de rios e destruição de habitat como principal ameaça, além de qualidade da água, vazão e sobrepesca; revisão de 2000 (OpenAlex): ciclo anfídromo vulnerável a represas, poluição e pesca; populações restritas por represamentos no Mississippi e no Texas | validador: conferido na fonte"
+      },
+      "id": "camarao-pitu-07",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/605484673/large.jpg",
+          "alt": "Um camarão pitu adulto visto de cima, à noite, sobre um piso claro iluminado por lanterna. O corpo é marrom-escuro e as duas garras, muito longas e cobertas de pequenos espinhos, se curvam à frente do corpo.\n\nFoto: Júlio Castellain (CC BY), via iNaturalist: https://www.inaturalist.org/observations/333502488"
+        },
+        "bluesky": {
+          "principal": "🦐 Camarão pitu\n🔬 Macrobrachium carcinus\n🌳 Amazônia · Caatinga · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Barragens são a principal ameaça: elas cortam o caminho entre o rio, onde vivem os adultos, e o estuário, onde crescem as larvas.",
+          "resposta": "📚 Fonte: ((o))eco\nhttps://oeco.org.br/blogs/especies-em-risco/27140-pitu-nao-a-cachaca-o-camarao/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/224298\n📷 Júlio Castellain (CC BY)"
+        },
+        "x": "🦐 Camarão pitu (Macrobrachium carcinus)\n\n💡 Barragens são a principal ameaça: elas cortam o caminho entre o rio, onde vivem os adultos, e o estuário, onde crescem as larvas.",
+        "threads": "🦐 Camarão pitu\n🔬 Macrobrachium carcinus\n🌳 Amazônia · Caatinga · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Como o ciclo de vida depende de ir e voltar entre água doce e salobra, represas, poluição, redução da vazão e pesca excessiva afetam a espécie. Nos EUA, dados preliminares mostraram camarões desse gênero limitados por represas.",
+        "mastodon": "🦐 Camarão pitu\n🔬 Macrobrachium carcinus\n🌳 Amazônia · Caatinga · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Como o ciclo de vida depende de ir e voltar entre água doce e salobra, represas, poluição, redução da vazão e pesca excessiva afetam a espécie. Nos EUA, dados preliminares mostraram camarões desse gênero limitados por represas.\n\n#BiodiversidadeBrasileira #Invertebrados #Amazônia",
+        "instagram": "🦐 Camarão pitu\n🔬 Macrobrachium carcinus\n🌳 Amazônia · Caatinga · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Como o ciclo de vida depende de ir e voltar entre água doce e salobra, represas, poluição, redução da vazão e pesca excessiva afetam a espécie. Nos EUA, dados preliminares mostraram camarões desse gênero limitados por represas.\n\n📚 Fontes:\n((o))eco: https://oeco.org.br/blogs/especies-em-risco/27140-pitu-nao-a-cachaca-o-camarao/\nJournal of Crustacean Biology (2000): https://doi.org/10.1163/20021975-99990025\n📷 Júlio Castellain (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Invertebrados #Amazônia"
+      }
+    },
+    {
+      "categoria": "ciencia",
+      "curto": "Pesquisadores da UFPE conseguiram que 90% das larvas virassem pós-larvas em cativeiro, quando antes o máximo era 10%.",
+      "longo": "O trabalho foi liderado por Petrônio Coelho, do Departamento de Oceanografia da UFPE. Camarões criados assim foram soltos de forma simbólica no rio Una, no sul de Pernambuco, e no rio São Francisco.",
+      "fontes": [
+        {
+          "titulo": "Agência FAPESP",
+          "url": "https://agencia.fapesp.br/index.php/sucesso-reprodutivo/3346"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Agência FAPESP (2005): 90% de pós-larvas em cativeiro contra no máximo 10% antes; Petrônio Coelho (UFPE); repovoamento simbólico dos rios Una e São Francisco | validador: conferido na fonte"
+      },
+      "id": "camarao-pitu-08",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/377965410/large.jpg",
+          "alt": "Um camarão pitu jovem, de corpo alaranjado e translúcido com faixas mais escuras, sobre areia molhada com raízes finas. Os olhos são pretos e as antenas longas se estendem para a frente.\n\nFoto: Lindolfo Souto (CC BY), via iNaturalist: https://www.inaturalist.org/observations/213859523"
+        },
+        "bluesky": {
+          "principal": "🦐 Camarão pitu\n🔬 Macrobrachium carcinus\n🌳 Amazônia · Caatinga · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Pesquisadores da UFPE conseguiram que 90% das larvas virassem pós-larvas em cativeiro, quando antes o máximo era 10%.",
+          "resposta": "📚 Fonte: Agência FAPESP\nhttps://agencia.fapesp.br/index.php/sucesso-reprodutivo/3346\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/224298\n📷 Lindolfo Souto (CC BY)"
+        },
+        "x": "🦐 Camarão pitu (Macrobrachium carcinus)\n\n💡 Pesquisadores da UFPE conseguiram que 90% das larvas virassem pós-larvas em cativeiro, quando antes o máximo era 10%.",
+        "threads": "🦐 Camarão pitu\n🔬 Macrobrachium carcinus\n🌳 Amazônia · Caatinga · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 O trabalho foi liderado por Petrônio Coelho, do Departamento de Oceanografia da UFPE. Camarões criados assim foram soltos de forma simbólica no rio Una, no sul de Pernambuco, e no rio São Francisco.",
+        "mastodon": "🦐 Camarão pitu\n🔬 Macrobrachium carcinus\n🌳 Amazônia · Caatinga · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 O trabalho foi liderado por Petrônio Coelho, do Departamento de Oceanografia da UFPE. Camarões criados assim foram soltos de forma simbólica no rio Una, no sul de Pernambuco, e no rio São Francisco.\n\n#BiodiversidadeBrasileira #Invertebrados #Amazônia",
+        "instagram": "🦐 Camarão pitu\n🔬 Macrobrachium carcinus\n🌳 Amazônia · Caatinga · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 O trabalho foi liderado por Petrônio Coelho, do Departamento de Oceanografia da UFPE. Camarões criados assim foram soltos de forma simbólica no rio Una, no sul de Pernambuco, e no rio São Francisco.\n\n📚 Fontes:\nAgência FAPESP: https://agencia.fapesp.br/index.php/sucesso-reprodutivo/3346\n📷 Lindolfo Souto (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Invertebrados #Amazônia"
+      }
+    },
+    {
+      "categoria": "alimentacao",
+      "curto": "Come peixes e outros camarões, mas também algas e animais mortos.",
+      "longo": "É um camarão de dieta variada: caça outros animais do rio, mas também aproveita vegetais e carcaças. Ele sai para comer principalmente à noite.",
+      "fontes": [
+        {
+          "titulo": "((o))eco",
+          "url": "https://oeco.org.br/blogs/especies-em-risco/27140-pitu-nao-a-cachaca-o-camarao/"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "((o))eco: preda peixes e outros camarões e come algas e animais mortos | validador: conferido na fonte"
+      },
+      "id": "camarao-pitu-09",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/605484673/large.jpg",
+          "alt": "Um camarão pitu adulto visto de cima, à noite, sobre um piso claro iluminado por lanterna. O corpo é marrom-escuro e as duas garras, muito longas e cobertas de pequenos espinhos, se curvam à frente do corpo.\n\nFoto: Júlio Castellain (CC BY), via iNaturalist: https://www.inaturalist.org/observations/333502488"
+        },
+        "bluesky": {
+          "principal": "🦐 Camarão pitu\n🔬 Macrobrachium carcinus\n🌳 Amazônia · Caatinga · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Come peixes e outros camarões, mas também algas e animais mortos.",
+          "resposta": "📚 Fonte: ((o))eco\nhttps://oeco.org.br/blogs/especies-em-risco/27140-pitu-nao-a-cachaca-o-camarao/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/224298\n📷 Júlio Castellain (CC BY)"
+        },
+        "x": "🦐 Camarão pitu (Macrobrachium carcinus)\n\n💡 Come peixes e outros camarões, mas também algas e animais mortos.",
+        "threads": "🦐 Camarão pitu\n🔬 Macrobrachium carcinus\n🌳 Amazônia · Caatinga · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 É um camarão de dieta variada: caça outros animais do rio, mas também aproveita vegetais e carcaças. Ele sai para comer principalmente à noite.",
+        "mastodon": "🦐 Camarão pitu\n🔬 Macrobrachium carcinus\n🌳 Amazônia · Caatinga · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 É um camarão de dieta variada: caça outros animais do rio, mas também aproveita vegetais e carcaças. Ele sai para comer principalmente à noite.\n\n#BiodiversidadeBrasileira #Invertebrados #Amazônia",
+        "instagram": "🦐 Camarão pitu\n🔬 Macrobrachium carcinus\n🌳 Amazônia · Caatinga · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 É um camarão de dieta variada: caça outros animais do rio, mas também aproveita vegetais e carcaças. Ele sai para comer principalmente à noite.\n\n📚 Fontes:\n((o))eco: https://oeco.org.br/blogs/especies-em-risco/27140-pitu-nao-a-cachaca-o-camarao/\n📷 Júlio Castellain (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Invertebrados #Amazônia"
+      }
+    },
+    {
+      "categoria": "reproducao",
+      "curto": "A larva passa por 12 estágios antes de virar pós-larva, e no primeiro ainda não come nada.",
+      "longo": "Num estudo de criação em laboratório, as larvas do estágio I não se alimentaram. A partir do estágio II já comiam náuplios de artêmia e ração úmida, e do estágio IX em diante aceitavam só a ração.",
+      "fontes": [
+        {
+          "titulo": "Boletim do Instituto de Pesca (2021)",
+          "url": "https://doi.org/10.20950/1678-2305/bip.2021.47.e666"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo lido no OpenAlex: estágios larvais I a XII; estágio I não se alimenta; a partir do II come artêmia e dieta inerte; a partir do IX pode receber só dieta inerte"
+      },
+      "id": "camarao-pitu-10",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/377965410/large.jpg",
+          "alt": "Um camarão pitu jovem, de corpo alaranjado e translúcido com faixas mais escuras, sobre areia molhada com raízes finas. Os olhos são pretos e as antenas longas se estendem para a frente.\n\nFoto: Lindolfo Souto (CC BY), via iNaturalist: https://www.inaturalist.org/observations/213859523"
+        },
+        "bluesky": {
+          "principal": "🦐 Camarão pitu\n🔬 Macrobrachium carcinus\n🌳 Amazônia · Caatinga · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 A larva passa por 12 estágios antes de virar pós-larva, e no primeiro ainda não come nada.",
+          "resposta": "📚 Fonte: Boletim do Instituto de Pesca (2021)\nhttps://doi.org/10.20950/1678-2305/bip.2021.47.e666\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/224298\n📷 Lindolfo Souto (CC BY)"
+        },
+        "x": "🦐 Camarão pitu (Macrobrachium carcinus)\n\n💡 A larva passa por 12 estágios antes de virar pós-larva, e no primeiro ainda não come nada.",
+        "threads": "🦐 Camarão pitu\n🔬 Macrobrachium carcinus\n🌳 Amazônia · Caatinga · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Num estudo de criação em laboratório, as larvas do estágio I não se alimentaram. A partir do estágio II já comiam náuplios de artêmia e ração úmida, e do estágio IX em diante aceitavam só a ração.",
+        "mastodon": "🦐 Camarão pitu\n🔬 Macrobrachium carcinus\n🌳 Amazônia · Caatinga · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Num estudo de criação em laboratório, as larvas do estágio I não se alimentaram. A partir do estágio II já comiam náuplios de artêmia e ração úmida, e do estágio IX em diante aceitavam só a ração.\n\n#BiodiversidadeBrasileira #Invertebrados #Amazônia",
+        "instagram": "🦐 Camarão pitu\n🔬 Macrobrachium carcinus\n🌳 Amazônia · Caatinga · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Num estudo de criação em laboratório, as larvas do estágio I não se alimentaram. A partir do estágio II já comiam náuplios de artêmia e ração úmida, e do estágio IX em diante aceitavam só a ração.\n\n📚 Fontes:\nBoletim do Instituto de Pesca (2021): https://doi.org/10.20950/1678-2305/bip.2021.47.e666\n📷 Lindolfo Souto (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Invertebrados #Amazônia"
+      }
+    },
+    {
+      "categoria": "conservacao",
+      "curto": "Na avaliação mais recente do ICMBio, de 2024, saiu da lista de ameaçados: hoje é Menos Preocupante.",
+      "longo": "A espécie tem ampla distribuição e é abundante em alguns rios. Há sinais de queda em trechos do Nordeste e do Rio de Janeiro, mas, segundo a avaliação, isso não põe a espécie em risco de extinção no futuro próximo.",
+      "fontes": [
+        {
+          "titulo": "ICMBio – SALVE",
+          "url": "https://doi.org/10.37002/salve.ficha.24127.2"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "justificativa da ficha SALVE (05/02/2024) lida no OpenAlex: ampla distribuição, abundante em alguns rios, declínio pontual no Nordeste e no RJ, categoria LC; ausente da Portaria 1.667/2026. 'Saiu da lista' se refere ao status de vulnerável citado pelo Ibama/((o))eco | validador: conferido na fonte"
+      },
+      "id": "camarao-pitu-11",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/605484673/large.jpg",
+          "alt": "Um camarão pitu adulto visto de cima, à noite, sobre um piso claro iluminado por lanterna. O corpo é marrom-escuro e as duas garras, muito longas e cobertas de pequenos espinhos, se curvam à frente do corpo.\n\nFoto: Júlio Castellain (CC BY), via iNaturalist: https://www.inaturalist.org/observations/333502488"
+        },
+        "bluesky": {
+          "principal": "🦐 Camarão pitu\n🔬 Macrobrachium carcinus\n🌳 Amazônia · Caatinga · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Na avaliação mais recente do ICMBio, de 2024, saiu da lista de ameaçados: hoje é Menos Preocupante.",
+          "resposta": "📚 Fonte: ICMBio – SALVE\nhttps://doi.org/10.37002/salve.ficha.24127.2\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/224298\n📷 Júlio Castellain (CC BY)"
+        },
+        "x": "🦐 Camarão pitu (Macrobrachium carcinus)\n\n💡 Na avaliação mais recente do ICMBio, de 2024, saiu da lista de ameaçados: hoje é Menos Preocupante.",
+        "threads": "🦐 Camarão pitu\n🔬 Macrobrachium carcinus\n🌳 Amazônia · Caatinga · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 A espécie tem ampla distribuição e é abundante em alguns rios. Há sinais de queda em trechos do Nordeste e do Rio de Janeiro, mas, segundo a avaliação, isso não põe a espécie em risco de extinção no futuro próximo.",
+        "mastodon": "🦐 Camarão pitu\n🔬 Macrobrachium carcinus\n🌳 Amazônia · Caatinga · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 A espécie tem ampla distribuição e é abundante em alguns rios. Há sinais de queda em trechos do Nordeste e do Rio de Janeiro, mas, segundo a avaliação, isso não põe a espécie em risco de extinção no futuro próximo.\n\n#BiodiversidadeBrasileira #Invertebrados #Amazônia",
+        "instagram": "🦐 Camarão pitu\n🔬 Macrobrachium carcinus\n🌳 Amazônia · Caatinga · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 A espécie tem ampla distribuição e é abundante em alguns rios. Há sinais de queda em trechos do Nordeste e do Rio de Janeiro, mas, segundo a avaliação, isso não põe a espécie em risco de extinção no futuro próximo.\n\n📚 Fontes:\nICMBio – SALVE: https://doi.org/10.37002/salve.ficha.24127.2\n📷 Júlio Castellain (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Invertebrados #Amazônia"
+      }
+    },
+    {
+      "categoria": "cultura",
+      "curto": "No Norte e no Nordeste, a pesca artesanal do pitu faz parte da culinária tradicional e da renda de comunidades ribeirinhas.",
+      "longo": "A avaliação do ICMBio destaca a grande importância da espécie para as populações ribeirinhas, sobretudo no Nordeste. O pitu é pescado de forma artesanal em muitos rios da região.",
+      "fontes": [
+        {
+          "titulo": "ICMBio – SALVE",
+          "url": "https://doi.org/10.37002/salve.ficha.24127.2"
+        },
+        {
+          "titulo": "((o))eco",
+          "url": "https://oeco.org.br/blogs/especies-em-risco/27140-pitu-nao-a-cachaca-o-camarao/"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "SALVE (OpenAlex): grande importância para populações ribeirinhas, particularmente no Nordeste; ((o))eco: pesca artesanal no Norte e no Nordeste, parte da culinária tradicional | validador: conferido na fonte"
+      },
+      "id": "camarao-pitu-12",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/377965410/large.jpg",
+          "alt": "Um camarão pitu jovem, de corpo alaranjado e translúcido com faixas mais escuras, sobre areia molhada com raízes finas. Os olhos são pretos e as antenas longas se estendem para a frente.\n\nFoto: Lindolfo Souto (CC BY), via iNaturalist: https://www.inaturalist.org/observations/213859523"
+        },
+        "bluesky": {
+          "principal": "🦐 Camarão pitu\n🔬 Macrobrachium carcinus\n🌳 Amazônia · Caatinga · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 No Norte e no Nordeste, a pesca artesanal do pitu faz parte da culinária tradicional e da renda de comunidades ribeirinhas.",
+          "resposta": "📚 Fonte: ICMBio – SALVE\nhttps://doi.org/10.37002/salve.ficha.24127.2\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/224298\n📷 Lindolfo Souto (CC BY)"
+        },
+        "x": "🦐 Camarão pitu (Macrobrachium carcinus)\n\n💡 No Norte e no Nordeste, a pesca artesanal do pitu faz parte da culinária tradicional e da renda de comunidades ribeirinhas.",
+        "threads": "🦐 Camarão pitu\n🔬 Macrobrachium carcinus\n🌳 Amazônia · Caatinga · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 A avaliação do ICMBio destaca a grande importância da espécie para as populações ribeirinhas, sobretudo no Nordeste. O pitu é pescado de forma artesanal em muitos rios da região.",
+        "mastodon": "🦐 Camarão pitu\n🔬 Macrobrachium carcinus\n🌳 Amazônia · Caatinga · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 A avaliação do ICMBio destaca a grande importância da espécie para as populações ribeirinhas, sobretudo no Nordeste. O pitu é pescado de forma artesanal em muitos rios da região.\n\n#BiodiversidadeBrasileira #Invertebrados #Amazônia",
+        "instagram": "🦐 Camarão pitu\n🔬 Macrobrachium carcinus\n🌳 Amazônia · Caatinga · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 A avaliação do ICMBio destaca a grande importância da espécie para as populações ribeirinhas, sobretudo no Nordeste. O pitu é pescado de forma artesanal em muitos rios da região.\n\n📚 Fontes:\nICMBio – SALVE: https://doi.org/10.37002/salve.ficha.24127.2\n((o))eco: https://oeco.org.br/blogs/especies-em-risco/27140-pitu-nao-a-cachaca-o-camarao/\n📷 Lindolfo Souto (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Invertebrados #Amazônia"
+      }
+    },
+    {
+      "categoria": "curiosidade",
+      "curto": "O nome científico fala das garras: Macrobrachium quer dizer 'braço grande' e carcinus vem da palavra grega para caranguejo.",
+      "longo": "As pinças longas do macho são a marca mais visível da espécie. O corpo é liso, marrom-escuro com manchas mais claras.",
+      "fontes": [
+        {
+          "titulo": "((o))eco",
+          "url": "https://oeco.org.br/blogs/especies-em-risco/27140-pitu-nao-a-cachaca-o-camarao/"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "((o))eco: etimologia de Macrobrachium (longo/grande + braço) e carcinus (caranguejo, pelas garras longas); corpo liso, marrom-escuro com manchas claras | validador: conferido na fonte"
+      },
+      "id": "camarao-pitu-13",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/605484673/large.jpg",
+          "alt": "Um camarão pitu adulto visto de cima, à noite, sobre um piso claro iluminado por lanterna. O corpo é marrom-escuro e as duas garras, muito longas e cobertas de pequenos espinhos, se curvam à frente do corpo.\n\nFoto: Júlio Castellain (CC BY), via iNaturalist: https://www.inaturalist.org/observations/333502488"
+        },
+        "bluesky": {
+          "principal": "🦐 Camarão pitu\n🔬 Macrobrachium carcinus\n🌳 Amazônia · Caatinga · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 O nome científico fala das garras: Macrobrachium quer dizer 'braço grande' e carcinus vem da palavra grega para caranguejo.",
+          "resposta": "📚 Fonte: ((o))eco\nhttps://oeco.org.br/blogs/especies-em-risco/27140-pitu-nao-a-cachaca-o-camarao/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/224298\n📷 Júlio Castellain (CC BY)"
+        },
+        "x": "🦐 Camarão pitu (Macrobrachium carcinus)\n\n💡 O nome científico fala das garras: Macrobrachium quer dizer 'braço grande' e carcinus vem da palavra grega para caranguejo.",
+        "threads": "🦐 Camarão pitu\n🔬 Macrobrachium carcinus\n🌳 Amazônia · Caatinga · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 As pinças longas do macho são a marca mais visível da espécie. O corpo é liso, marrom-escuro com manchas mais claras.",
+        "mastodon": "🦐 Camarão pitu\n🔬 Macrobrachium carcinus\n🌳 Amazônia · Caatinga · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 As pinças longas do macho são a marca mais visível da espécie. O corpo é liso, marrom-escuro com manchas mais claras.\n\n#BiodiversidadeBrasileira #Invertebrados #Amazônia",
+        "instagram": "🦐 Camarão pitu\n🔬 Macrobrachium carcinus\n🌳 Amazônia · Caatinga · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 As pinças longas do macho são a marca mais visível da espécie. O corpo é liso, marrom-escuro com manchas mais claras.\n\n📚 Fontes:\n((o))eco: https://oeco.org.br/blogs/especies-em-risco/27140-pitu-nao-a-cachaca-o-camarao/\n📷 Júlio Castellain (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Invertebrados #Amazônia"
+      }
+    },
+    {
+      "categoria": "ciencia",
+      "curto": "Num rio, leva cerca de dois anos e meio para chegar a 90 gramas; num tanque com ração, foram 225 dias.",
+      "longo": "No rio, isso equivale a uns 900 dias. Os tanques receberam ração comercial para camarão, o que mostra o potencial da espécie para a criação.",
+      "fontes": [
+        {
+          "titulo": "Agência FAPESP",
+          "url": "https://agencia.fapesp.br/index.php/sucesso-reprodutivo/3346"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Agência FAPESP (2005): cerca de 900 dias no rio para 90 g; 225 dias em tanques com ração comercial; repovoamento de rios | validador: conferido na fonte"
+      },
+      "id": "camarao-pitu-14",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/377965410/large.jpg",
+          "alt": "Um camarão pitu jovem, de corpo alaranjado e translúcido com faixas mais escuras, sobre areia molhada com raízes finas. Os olhos são pretos e as antenas longas se estendem para a frente.\n\nFoto: Lindolfo Souto (CC BY), via iNaturalist: https://www.inaturalist.org/observations/213859523"
+        },
+        "bluesky": {
+          "principal": "🦐 Camarão pitu\n🔬 Macrobrachium carcinus\n🌳 Amazônia · Caatinga · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Num rio, leva cerca de dois anos e meio para chegar a 90 gramas; num tanque com ração, foram 225 dias.",
+          "resposta": "📚 Fonte: Agência FAPESP\nhttps://agencia.fapesp.br/index.php/sucesso-reprodutivo/3346\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/224298\n📷 Lindolfo Souto (CC BY)"
+        },
+        "x": "🦐 Camarão pitu (Macrobrachium carcinus)\n\n💡 Num rio, leva cerca de dois anos e meio para chegar a 90 gramas; num tanque com ração, foram 225 dias.",
+        "threads": "🦐 Camarão pitu\n🔬 Macrobrachium carcinus\n🌳 Amazônia · Caatinga · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 No rio, isso equivale a uns 900 dias. Os tanques receberam ração comercial para camarão, o que mostra o potencial da espécie para a criação.",
+        "mastodon": "🦐 Camarão pitu\n🔬 Macrobrachium carcinus\n🌳 Amazônia · Caatinga · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 No rio, isso equivale a uns 900 dias. Os tanques receberam ração comercial para camarão, o que mostra o potencial da espécie para a criação.\n\n#BiodiversidadeBrasileira #Invertebrados #Amazônia",
+        "instagram": "🦐 Camarão pitu\n🔬 Macrobrachium carcinus\n🌳 Amazônia · Caatinga · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 No rio, isso equivale a uns 900 dias. Os tanques receberam ração comercial para camarão, o que mostra o potencial da espécie para a criação.\n\n📚 Fontes:\nAgência FAPESP: https://agencia.fapesp.br/index.php/sucesso-reprodutivo/3346\n📷 Lindolfo Souto (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Invertebrados #Amazônia"
+      }
+    },
+    {
+      "categoria": "habitat",
+      "curto": "Vive em pequenas bacias da costa e no trecho baixo dos grandes rios, e raramente aparece acima de 200 metros de altitude.",
+      "longo": "A espécie vai da Flórida e da América Central às Antilhas e à costa norte da América do Sul. No Brasil, ocorre do Amapá ao Rio Grande do Sul.",
+      "fontes": [
+        {
+          "titulo": "((o))eco",
+          "url": "https://oeco.org.br/blogs/especies-em-risco/27140-pitu-nao-a-cachaca-o-camarao/"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "((o))eco: bacias costeiras pequenas e curso baixo de rios grandes, raramente acima de 200 m; da Flórida e América Central às Antilhas, Colômbia, Venezuela, Suriname e Brasil (AP ao RS) | validador: conferido na fonte"
+      },
+      "id": "camarao-pitu-15",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/605484673/large.jpg",
+          "alt": "Um camarão pitu adulto visto de cima, à noite, sobre um piso claro iluminado por lanterna. O corpo é marrom-escuro e as duas garras, muito longas e cobertas de pequenos espinhos, se curvam à frente do corpo.\n\nFoto: Júlio Castellain (CC BY), via iNaturalist: https://www.inaturalist.org/observations/333502488"
+        },
+        "bluesky": {
+          "principal": "🦐 Camarão pitu\n🔬 Macrobrachium carcinus\n🌳 Amazônia · Caatinga · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Vive em pequenas bacias da costa e no trecho baixo dos grandes rios, e raramente aparece acima de 200 metros de altitude.",
+          "resposta": "📚 Fonte: ((o))eco\nhttps://oeco.org.br/blogs/especies-em-risco/27140-pitu-nao-a-cachaca-o-camarao/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/224298\n📷 Júlio Castellain (CC BY)"
+        },
+        "x": "🦐 Camarão pitu (Macrobrachium carcinus)\n\n💡 Vive em pequenas bacias da costa e no trecho baixo dos grandes rios, e raramente aparece acima de 200 metros de altitude.",
+        "threads": "🦐 Camarão pitu\n🔬 Macrobrachium carcinus\n🌳 Amazônia · Caatinga · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 A espécie vai da Flórida e da América Central às Antilhas e à costa norte da América do Sul. No Brasil, ocorre do Amapá ao Rio Grande do Sul.",
+        "mastodon": "🦐 Camarão pitu\n🔬 Macrobrachium carcinus\n🌳 Amazônia · Caatinga · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 A espécie vai da Flórida e da América Central às Antilhas e à costa norte da América do Sul. No Brasil, ocorre do Amapá ao Rio Grande do Sul.\n\n#BiodiversidadeBrasileira #Invertebrados #Amazônia",
+        "instagram": "🦐 Camarão pitu\n🔬 Macrobrachium carcinus\n🌳 Amazônia · Caatinga · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 A espécie vai da Flórida e da América Central às Antilhas e à costa norte da América do Sul. No Brasil, ocorre do Amapá ao Rio Grande do Sul.\n\n📚 Fontes:\n((o))eco: https://oeco.org.br/blogs/especies-em-risco/27140-pitu-nao-a-cachaca-o-camarao/\n📷 Júlio Castellain (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Invertebrados #Amazônia"
+      }
+    },
+    {
+      "categoria": "ciencia",
+      "curto": "O estômago tem 21 peças duras, como pequenos ossos, que ajudam a separar e moer a comida.",
+      "longo": "Um estudo descreveu em detalhe o aparelho digestivo do pitu. As peças e as cerdas dentro do estômago parecem conduzir o alimento e separá-lo pelo tamanho durante a digestão, informação útil para criar a espécie.",
+      "fontes": [
+        {
+          "titulo": "Acta Amazonica (2016)",
+          "url": "https://doi.org/10.1590/1809-4392201501214"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo lido no OpenAlex: 21 ossículos básicos no estômago, em sete categorias; ossículos e cerdas direcionam e separam o alimento por tamanho"
+      },
+      "id": "camarao-pitu-16",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/377965410/large.jpg",
+          "alt": "Um camarão pitu jovem, de corpo alaranjado e translúcido com faixas mais escuras, sobre areia molhada com raízes finas. Os olhos são pretos e as antenas longas se estendem para a frente.\n\nFoto: Lindolfo Souto (CC BY), via iNaturalist: https://www.inaturalist.org/observations/213859523"
+        },
+        "bluesky": {
+          "principal": "🦐 Camarão pitu\n🔬 Macrobrachium carcinus\n🌳 Amazônia · Caatinga · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 O estômago tem 21 peças duras, como pequenos ossos, que ajudam a separar e moer a comida.",
+          "resposta": "📚 Fonte: Acta Amazonica (2016)\nhttps://doi.org/10.1590/1809-4392201501214\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/224298\n📷 Lindolfo Souto (CC BY)"
+        },
+        "x": "🦐 Camarão pitu (Macrobrachium carcinus)\n\n💡 O estômago tem 21 peças duras, como pequenos ossos, que ajudam a separar e moer a comida.",
+        "threads": "🦐 Camarão pitu\n🔬 Macrobrachium carcinus\n🌳 Amazônia · Caatinga · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Um estudo descreveu em detalhe o aparelho digestivo do pitu. As peças e as cerdas dentro do estômago parecem conduzir o alimento e separá-lo pelo tamanho durante a digestão, informação útil para criar a espécie.",
+        "mastodon": "🦐 Camarão pitu\n🔬 Macrobrachium carcinus\n🌳 Amazônia · Caatinga · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Um estudo descreveu em detalhe o aparelho digestivo do pitu. As peças e as cerdas dentro do estômago parecem conduzir o alimento e separá-lo pelo tamanho durante a digestão, informação útil para criar a espécie.\n\n#BiodiversidadeBrasileira #Invertebrados #Amazônia",
+        "instagram": "🦐 Camarão pitu\n🔬 Macrobrachium carcinus\n🌳 Amazônia · Caatinga · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Um estudo descreveu em detalhe o aparelho digestivo do pitu. As peças e as cerdas dentro do estômago parecem conduzir o alimento e separá-lo pelo tamanho durante a digestão, informação útil para criar a espécie.\n\n📚 Fontes:\nActa Amazonica (2016): https://doi.org/10.1590/1809-4392201501214\n📷 Lindolfo Souto (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Invertebrados #Amazônia"
+      }
+    },
+    {
+      "categoria": "aparencia",
+      "curto": "As fêmeas têm segmentos do corpo arqueados que formam uma câmara onde carregam os ovos.",
+      "longo": "Nos machos, o corpo é maior e mais robusto, com garras mais desenvolvidas. Nas fêmeas, a parte de baixo do corpo se alonga e forma uma espécie de bolsa para incubar os ovos.",
+      "fontes": [
+        {
+          "titulo": "((o))eco",
+          "url": "https://oeco.org.br/blogs/especies-em-risco/27140-pitu-nao-a-cachaca-o-camarao/"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "((o))eco: machos maiores e robustos com garras mais desenvolvidas; fêmeas com segmentos torácicos arqueados e alongados formando câmara de incubação | validador: conferido na fonte"
+      },
+      "id": "camarao-pitu-17",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/605484673/large.jpg",
+          "alt": "Um camarão pitu adulto visto de cima, à noite, sobre um piso claro iluminado por lanterna. O corpo é marrom-escuro e as duas garras, muito longas e cobertas de pequenos espinhos, se curvam à frente do corpo.\n\nFoto: Júlio Castellain (CC BY), via iNaturalist: https://www.inaturalist.org/observations/333502488"
+        },
+        "bluesky": {
+          "principal": "🦐 Camarão pitu\n🔬 Macrobrachium carcinus\n🌳 Amazônia · Caatinga · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 As fêmeas têm segmentos do corpo arqueados que formam uma câmara onde carregam os ovos.",
+          "resposta": "📚 Fonte: ((o))eco\nhttps://oeco.org.br/blogs/especies-em-risco/27140-pitu-nao-a-cachaca-o-camarao/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/224298\n📷 Júlio Castellain (CC BY)"
+        },
+        "x": "🦐 Camarão pitu (Macrobrachium carcinus)\n\n💡 As fêmeas têm segmentos do corpo arqueados que formam uma câmara onde carregam os ovos.",
+        "threads": "🦐 Camarão pitu\n🔬 Macrobrachium carcinus\n🌳 Amazônia · Caatinga · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Nos machos, o corpo é maior e mais robusto, com garras mais desenvolvidas. Nas fêmeas, a parte de baixo do corpo se alonga e forma uma espécie de bolsa para incubar os ovos.",
+        "mastodon": "🦐 Camarão pitu\n🔬 Macrobrachium carcinus\n🌳 Amazônia · Caatinga · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Nos machos, o corpo é maior e mais robusto, com garras mais desenvolvidas. Nas fêmeas, a parte de baixo do corpo se alonga e forma uma espécie de bolsa para incubar os ovos.\n\n#BiodiversidadeBrasileira #Invertebrados #Amazônia",
+        "instagram": "🦐 Camarão pitu\n🔬 Macrobrachium carcinus\n🌳 Amazônia · Caatinga · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Nos machos, o corpo é maior e mais robusto, com garras mais desenvolvidas. Nas fêmeas, a parte de baixo do corpo se alonga e forma uma espécie de bolsa para incubar os ovos.\n\n📚 Fontes:\n((o))eco: https://oeco.org.br/blogs/especies-em-risco/27140-pitu-nao-a-cachaca-o-camarao/\n📷 Júlio Castellain (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Invertebrados #Amazônia"
+      }
+    }
+  ],
+  "atualizado_em": "2026-12-10",
+  "inaturalist_taxon_id": 224298,
+  "ids": {
+    "jbrj": "186984",
+    "inaturalist": 224298,
+    "wikidata": "Q3932093"
+  },
+  "ficha": {
+    "habitat": {
+      "valor": "bentônico (vive no fundo)",
+      "fontes": [
+        {
+          "titulo": "SeaLifeBase",
+          "url": "https://huggingface.co/datasets/cboettig/fishbase",
+          "licenca": "CC BY-NC 4.0 (uso não comercial; FishBase.org Team / SeaLifeBase)",
+          "versao": "v24.07 (instantâneo de jul/2024, CSV do rfishbase no Hugging Face; a v25.04 só existe em parquet)"
+        }
+      ],
+      "origem": "base"
+    },
+    "verificacao": {
+      "status": "pendente",
+      "nota": "Preenchida por script (lotes/enriquecer.mjs) a partir de fontes/base/atributos.jsonl; valores das bases citadas, ainda não conferidos.",
+      "origem": "base"
+    }
+  }
+}

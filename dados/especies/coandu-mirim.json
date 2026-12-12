@@ -1,0 +1,755 @@
+{
+  "id": "coandu-mirim",
+  "nome": "coandu-mirim",
+  "artigo": "o",
+  "cientifico": "Coendou speratus",
+  "grupo": "mamifero",
+  "emoji": "🦔",
+  "tipo": "surpresa",
+  "outros_nomes": [
+    "ouriço",
+    "cuandu-mirim"
+  ],
+  "biomas": [
+    "Mata Atlântica"
+  ],
+  "endemica_brasil": true,
+  "status_brasil": {
+    "sigla": "VU",
+    "fonte": {
+      "titulo": "Portaria MMA 1.704/2026",
+      "url": "https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/saiba-mais/documentos-e-downloads/10-portaria-mma-no-1-704-de-16-de-junho-de-2026.pdf"
+    },
+    "nota": "Vulnerável (VU) no Anexo I da Portaria MMA 1.704/2026 (lista nacional da fauna ameaçada vigente; nº 665: Rodentia, Erethizontidae, Coendou speratus, VU), conferido no texto extraído da portaria (lotes/fotos-tmp/_scripts_agente_onda01_c/p1704.txt) em 10/12/2026. Antes, na avaliação nacional de 2014 (Portaria MMA 444/2014 e Livro Vermelho), estava Em Perigo (EN, critério B1ab(iii)), como mostra o cache local da lista do SiBBr (fontes/sibbr-cache/drt1572557301581.json); ou seja, a categoria nacional caiu de EN para VU em 2026. Na IUCN há divergência entre fontes secundárias (Wikipédia: EN, avaliação de 2020; Mammal Diversity Database: VU); não usei. Nome: 'coandu-mirim' é o nome local registrado na descrição original (Zootaxa, 2013), nas notas da Check List (2014 e 2017) e na imprensa (AP; Diário de Pernambuco). 'Ouriço' e 'cuandu-mirim' vêm da base (outros_nomes_base), sem fonte aberta. Endêmica do Brasil: só conhecida no Nordeste brasileiro (PE e AL; Mammal Diversity Database: país Brasil). Bioma: Mata Atlântica do Centro de Endemismo Pernambuco; o registro de Garanhuns fica num brejo de altitude cercado pela Caatinga, mas os autores dizem que, pelo mapa de biomas do IBGE, o ponto ainda está no bioma Mata Atlântica. | validador: conferido no texto da portaria (p1704.txt); o número do item é 665, não 666"
+  },
+  "fotos": [
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/60025725/large.jpeg",
+      "autor": "Carlos Otávio Gussoni",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/37815492",
+      "largura": 2048,
+      "altura": 1463,
+      "descricao": "Um ouriço de costas, agarrado a um galho de árvore com a cauda longa pendurada e a ponta enrolada. O corpo é coberto de espinhos escuros com pontas claras, e a cabeça está voltada para baixo, entre folhas verdes iluminadas pelo sol."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/484962570/large.jpeg",
+      "autor": "Gustavo Sandres",
+      "licenca": "cc-by-sa",
+      "link": "https://www.inaturalist.org/observations/269705314",
+      "largura": 2048,
+      "altura": 1151,
+      "descricao": "Um ouriço de perfil no chão da mata, entre folhas verdes e galhos secos, à noite. Os espinhos das costas são escuros com pontas alaranjadas e amareladas, e o focinho rosado aponta para a direita."
+    }
+  ],
+  "fatos": [
+    {
+      "categoria": "ciencia",
+      "curto": "Os moradores já o chamavam de coandu-mirim, mas a ciência só o descreveu em 2013, num fragmento de mata em Pernambuco.",
+      "longo": "A equipe da UFPE que o descreveu revisou relatos sobre a fauna da região desde os primeiros colonizadores e não achou nenhuma menção a esse ouriço. Para o líder do estudo, com tanta floresta destruída, outras espécies podem ter sumido antes de serem conhecidas.",
+      "fontes": [
+        {
+          "titulo": "Phys.org (Associated Press, 2013)",
+          "url": "https://phys.org/news/2013-04-brazilian-team-porcupine-species.pdf"
+        },
+        {
+          "titulo": "Zootaxa (Pontes et al., 2013)",
+          "url": "https://tb.plazi.org/GgServer/xhtml/03B487BFA406FFC7B1FC39CB454EFC84"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "AP via Phys.org (PDF lido): nome local coandu-mirim, descoberta pela equipe de A. R. Mendes Pontes (UFPE), espécie ausente da literatura antiga; Zootaxa 3636(3) na Plazi: descrição de 2013 | validador: conferido na fonte"
+      },
+      "id": "coandu-mirim-01",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/60025725/large.jpeg",
+          "alt": "Um ouriço de costas, agarrado a um galho de árvore com a cauda longa pendurada e a ponta enrolada. O corpo é coberto de espinhos escuros com pontas claras, e a cabeça está voltada para baixo, entre folhas verdes iluminadas pelo sol.\n\nFoto: Carlos Otávio Gussoni (CC BY), via iNaturalist: https://www.inaturalist.org/observations/37815492"
+        },
+        "bluesky": {
+          "principal": "🦔 Coandu-mirim\n🔬 Coendou speratus\n🌳 Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 Os moradores já o chamavam de coandu-mirim, mas a ciência só o descreveu em 2013, num fragmento de mata em Pernambuco.",
+          "resposta": "📚 Fonte: Phys.org (Associated Press, 2013)\nhttps://phys.org/news/2013-04-brazilian-team-porcupine-species.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/850984\n📷 Carlos Otávio Gussoni (CC BY)"
+        },
+        "x": "🦔 Coandu-mirim (Coendou speratus)\n\n💡 Os moradores já o chamavam de coandu-mirim, mas a ciência só o descreveu em 2013, num fragmento de mata em Pernambuco.",
+        "threads": "🦔 Coandu-mirim\n🔬 Coendou speratus\n🌳 Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 A equipe da UFPE que o descreveu revisou relatos sobre a fauna da região desde os primeiros colonizadores e não achou nenhuma menção a esse ouriço. Para o líder do estudo, com tanta floresta destruída, outras espécies podem ter sumido antes de serem conhecidas.",
+        "mastodon": "🦔 Coandu-mirim\n🔬 Coendou speratus\n🌳 Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 A equipe da UFPE que o descreveu revisou relatos sobre a fauna da região desde os primeiros colonizadores e não achou nenhuma menção a esse ouriço. Para o líder do estudo, com tanta floresta destruída, outras espécies podem ter sumido antes de serem conhecidas.\n\n#BiodiversidadeBrasileira #Mamíferos #MataAtlântica",
+        "instagram": "🦔 Coandu-mirim\n🔬 Coendou speratus\n🌳 Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 A equipe da UFPE que o descreveu revisou relatos sobre a fauna da região desde os primeiros colonizadores e não achou nenhuma menção a esse ouriço. Para o líder do estudo, com tanta floresta destruída, outras espécies podem ter sumido antes de serem conhecidas.\n\n📚 Fontes:\nPhys.org (Associated Press, 2013): https://phys.org/news/2013-04-brazilian-team-porcupine-species.pdf\nZootaxa (Pontes et al., 2013): https://tb.plazi.org/GgServer/xhtml/03B487BFA406FFC7B1FC39CB454EFC84\n📷 Carlos Otávio Gussoni (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #MataAtlântica"
+      }
+    },
+    {
+      "categoria": "comportamento",
+      "curto": "Não consegue saltar: quando os galhos de duas árvores não se tocam, desce, anda pelo chão e sobe na outra.",
+      "longo": "O focinho pontudo e a cauda longa e flexível ajudam o coandu-mirim a se deslocar pelas árvores. Como não pula de um galho para outro, a falta de copas ligadas o obriga a descer ao solo para atravessar.",
+      "fontes": [
+        {
+          "titulo": "Phys.org (Associated Press, 2013)",
+          "url": "https://phys.org/news/2013-04-brazilian-team-porcupine-species.pdf"
+        },
+        {
+          "titulo": "Diário de Pernambuco",
+          "url": "https://www.diariodepernambuco.com.br/noticia/vidaurbana/2022/04/amp/mata-do-parque-estadual-dois-irmaos-recebe-animal-ameacado-de-extincao.html"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "AP (Phys.org) cita Pontes: não salta, desce, anda pelo chão e sobe em outra árvore se os galhos não são contíguos; Diário de Pernambuco repete que não salta e precisa escalar | validador: conferido na fonte"
+      },
+      "id": "coandu-mirim-02",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/484962570/large.jpeg",
+          "alt": "Um ouriço de perfil no chão da mata, entre folhas verdes e galhos secos, à noite. Os espinhos das costas são escuros com pontas alaranjadas e amareladas, e o focinho rosado aponta para a direita.\n\nFoto: Gustavo Sandres (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/269705314"
+        },
+        "bluesky": {
+          "principal": "🦔 Coandu-mirim\n🔬 Coendou speratus\n🌳 Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 Não consegue saltar: quando os galhos de duas árvores não se tocam, desce, anda pelo chão e sobe na outra.",
+          "resposta": "📚 Fonte: Phys.org (Associated Press, 2013)\nhttps://phys.org/news/2013-04-brazilian-team-porcupine-species.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/850984\n📷 Gustavo Sandres (CC BY-SA)"
+        },
+        "x": "🦔 Coandu-mirim (Coendou speratus)\n\n💡 Não consegue saltar: quando os galhos de duas árvores não se tocam, desce, anda pelo chão e sobe na outra.",
+        "threads": "🦔 Coandu-mirim\n🔬 Coendou speratus\n🌳 Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 O focinho pontudo e a cauda longa e flexível ajudam o coandu-mirim a se deslocar pelas árvores. Como não pula de um galho para outro, a falta de copas ligadas o obriga a descer ao solo para atravessar.",
+        "mastodon": "🦔 Coandu-mirim\n🔬 Coendou speratus\n🌳 Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 O focinho pontudo e a cauda longa e flexível ajudam o coandu-mirim a se deslocar pelas árvores. Como não pula de um galho para outro, a falta de copas ligadas o obriga a descer ao solo para atravessar.\n\n#BiodiversidadeBrasileira #Mamíferos #MataAtlântica",
+        "instagram": "🦔 Coandu-mirim\n🔬 Coendou speratus\n🌳 Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 O focinho pontudo e a cauda longa e flexível ajudam o coandu-mirim a se deslocar pelas árvores. Como não pula de um galho para outro, a falta de copas ligadas o obriga a descer ao solo para atravessar.\n\n📚 Fontes:\nPhys.org (Associated Press, 2013): https://phys.org/news/2013-04-brazilian-team-porcupine-species.pdf\nDiário de Pernambuco: https://www.diariodepernambuco.com.br/noticia/vidaurbana/2022/04/amp/mata-do-parque-estadual-dois-irmaos-recebe-animal-ameacado-de-extincao.html\n📷 Gustavo Sandres (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #MataAtlântica"
+      }
+    },
+    {
+      "categoria": "aparencia",
+      "curto": "Os espinhos das costas têm três cores: base amarela, meio preto e ponta castanho-avermelhada.",
+      "longo": "Esse padrão de três cores, da cabeça até o meio das costas, é o que o separa de um parente parecido, o Coendou nycthemera, de espinhos com duas cores. Na garupa e nas coxas, os espinhos são amarelos na base e pretos na ponta.",
+      "fontes": [
+        {
+          "titulo": "Zootaxa (Pontes et al., 2013)",
+          "url": "https://tb.plazi.org/GgServer/xhtml/03B487BFA406FFC7B1FC39CB454EFC84"
+        },
+        {
+          "titulo": "Check List (Leal et al., 2017)",
+          "url": "https://doi.org/10.15560/13.6.951"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "descrição original (Plazi): espinhos dorsais tricolores (amarelo, preto, castanho-avermelhado), bicolores na garupa e coxas, diferença de C. nycthemera; Check List 2017 (PDF lido) repete a diagnose"
+      },
+      "id": "coandu-mirim-03",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/60025725/large.jpeg",
+          "alt": "Um ouriço de costas, agarrado a um galho de árvore com a cauda longa pendurada e a ponta enrolada. O corpo é coberto de espinhos escuros com pontas claras, e a cabeça está voltada para baixo, entre folhas verdes iluminadas pelo sol.\n\nFoto: Carlos Otávio Gussoni (CC BY), via iNaturalist: https://www.inaturalist.org/observations/37815492"
+        },
+        "bluesky": {
+          "principal": "🦔 Coandu-mirim\n🔬 Coendou speratus\n🌳 Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 Os espinhos das costas têm três cores: base amarela, meio preto e ponta castanho-avermelhada.",
+          "resposta": "📚 Fonte: Zootaxa (Pontes et al., 2013)\nhttps://tb.plazi.org/GgServer/xhtml/03B487BFA406FFC7B1FC39CB454EFC84\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/850984\n📷 Carlos Otávio Gussoni (CC BY)"
+        },
+        "x": "🦔 Coandu-mirim (Coendou speratus)\n\n💡 Os espinhos das costas têm três cores: base amarela, meio preto e ponta castanho-avermelhada.",
+        "threads": "🦔 Coandu-mirim\n🔬 Coendou speratus\n🌳 Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 Esse padrão de três cores, da cabeça até o meio das costas, é o que o separa de um parente parecido, o Coendou nycthemera, de espinhos com duas cores. Na garupa e nas coxas, os espinhos são amarelos na base e pretos na ponta.",
+        "mastodon": "🦔 Coandu-mirim\n🔬 Coendou speratus\n🌳 Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 Esse padrão de três cores, da cabeça até o meio das costas, é o que o separa de um parente parecido, o Coendou nycthemera, de espinhos com duas cores. Na garupa e nas coxas, os espinhos são amarelos na base e pretos na ponta.\n\n#BiodiversidadeBrasileira #Mamíferos #MataAtlântica",
+        "instagram": "🦔 Coandu-mirim\n🔬 Coendou speratus\n🌳 Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 Esse padrão de três cores, da cabeça até o meio das costas, é o que o separa de um parente parecido, o Coendou nycthemera, de espinhos com duas cores. Na garupa e nas coxas, os espinhos são amarelos na base e pretos na ponta.\n\n📚 Fontes:\nZootaxa (Pontes et al., 2013): https://tb.plazi.org/GgServer/xhtml/03B487BFA406FFC7B1FC39CB454EFC84\nCheck List (Leal et al., 2017): https://doi.org/10.15560/13.6.951\n📷 Carlos Otávio Gussoni (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #MataAtlântica"
+      }
+    },
+    {
+      "categoria": "curiosidade",
+      "curto": "O nome científico speratus vem do latim e quer dizer esperança, pela esperança no futuro da espécie.",
+      "longo": "Os autores escolheram o nome para chamar atenção para a destruição da floresta no Centro de Endemismo Pernambuco, onde ele vive. Nas palavras do líder do estudo, é preciso ter esperança no futuro desse ouriço.",
+      "fontes": [
+        {
+          "titulo": "Zootaxa (Pontes et al., 2013)",
+          "url": "https://tb.plazi.org/GgServer/xhtml/03B487BFA406FFC7B1FC39CB454EFC84"
+        },
+        {
+          "titulo": "Phys.org (Associated Press, 2013)",
+          "url": "https://phys.org/news/2013-04-brazilian-team-porcupine-species.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "etimologia na descrição original (Plazi) e citação de Pontes na AP: 'speratus means hope' | validador: conferido na fonte"
+      },
+      "id": "coandu-mirim-04",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/484962570/large.jpeg",
+          "alt": "Um ouriço de perfil no chão da mata, entre folhas verdes e galhos secos, à noite. Os espinhos das costas são escuros com pontas alaranjadas e amareladas, e o focinho rosado aponta para a direita.\n\nFoto: Gustavo Sandres (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/269705314"
+        },
+        "bluesky": {
+          "principal": "🦔 Coandu-mirim\n🔬 Coendou speratus\n🌳 Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 O nome científico speratus vem do latim e quer dizer esperança, pela esperança no futuro da espécie.",
+          "resposta": "📚 Fonte: Zootaxa (Pontes et al., 2013)\nhttps://tb.plazi.org/GgServer/xhtml/03B487BFA406FFC7B1FC39CB454EFC84\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/850984\n📷 Gustavo Sandres (CC BY-SA)"
+        },
+        "x": "🦔 Coandu-mirim (Coendou speratus)\n\n💡 O nome científico speratus vem do latim e quer dizer esperança, pela esperança no futuro da espécie.",
+        "threads": "🦔 Coandu-mirim\n🔬 Coendou speratus\n🌳 Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 Os autores escolheram o nome para chamar atenção para a destruição da floresta no Centro de Endemismo Pernambuco, onde ele vive. Nas palavras do líder do estudo, é preciso ter esperança no futuro desse ouriço.",
+        "mastodon": "🦔 Coandu-mirim\n🔬 Coendou speratus\n🌳 Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 Os autores escolheram o nome para chamar atenção para a destruição da floresta no Centro de Endemismo Pernambuco, onde ele vive. Nas palavras do líder do estudo, é preciso ter esperança no futuro desse ouriço.\n\n#BiodiversidadeBrasileira #Mamíferos #MataAtlântica",
+        "instagram": "🦔 Coandu-mirim\n🔬 Coendou speratus\n🌳 Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 Os autores escolheram o nome para chamar atenção para a destruição da floresta no Centro de Endemismo Pernambuco, onde ele vive. Nas palavras do líder do estudo, é preciso ter esperança no futuro desse ouriço.\n\n📚 Fontes:\nZootaxa (Pontes et al., 2013): https://tb.plazi.org/GgServer/xhtml/03B487BFA406FFC7B1FC39CB454EFC84\nPhys.org (Associated Press, 2013): https://phys.org/news/2013-04-brazilian-team-porcupine-species.pdf\n📷 Gustavo Sandres (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #MataAtlântica"
+      }
+    },
+    {
+      "categoria": "curiosidade",
+      "curto": "Em 2016, um coandu-mirim apareceu dentro de uma casa em Garanhuns, a 167 km da área onde a espécie foi descoberta.",
+      "longo": "Os bombeiros recolheram o animal na zona urbana da cidade, que fica a cerca de 900 m de altitude, num brejo de altitude cercado pela Caatinga. Ele foi solto numa mata protegida do município vizinho, e o achado virou o ponto mais a oeste conhecido da espécie.",
+      "fontes": [
+        {
+          "titulo": "Check List (Leal et al., 2017)",
+          "url": "https://doi.org/10.15560/13.6.951"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "PDF do artigo lido: macho adulto recolhido por bombeiros às 19h de 27/04/2016 numa casa do bairro Boa Vista, Garanhuns; 167 km a oeste da localidade-tipo; altitude média de 896 m; solto na Fazenda Mata do Mel (Brejão); limite oeste da distribuição | validador: conferido na fonte"
+      },
+      "id": "coandu-mirim-05",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/60025725/large.jpeg",
+          "alt": "Um ouriço de costas, agarrado a um galho de árvore com a cauda longa pendurada e a ponta enrolada. O corpo é coberto de espinhos escuros com pontas claras, e a cabeça está voltada para baixo, entre folhas verdes iluminadas pelo sol.\n\nFoto: Carlos Otávio Gussoni (CC BY), via iNaturalist: https://www.inaturalist.org/observations/37815492"
+        },
+        "bluesky": {
+          "principal": "🦔 Coandu-mirim\n🔬 Coendou speratus\n🌳 Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 Em 2016, um coandu-mirim apareceu dentro de uma casa em Garanhuns, a 167 km da área onde a espécie foi descoberta.",
+          "resposta": "📚 Fonte: Check List (Leal et al., 2017)\nhttps://doi.org/10.15560/13.6.951\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/850984\n📷 Carlos Otávio Gussoni (CC BY)"
+        },
+        "x": "🦔 Coandu-mirim (Coendou speratus)\n\n💡 Em 2016, um coandu-mirim apareceu dentro de uma casa em Garanhuns, a 167 km da área onde a espécie foi descoberta.",
+        "threads": "🦔 Coandu-mirim\n🔬 Coendou speratus\n🌳 Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 Os bombeiros recolheram o animal na zona urbana da cidade, que fica a cerca de 900 m de altitude, num brejo de altitude cercado pela Caatinga. Ele foi solto numa mata protegida do município vizinho, e o achado virou o ponto mais a oeste conhecido da espécie.",
+        "mastodon": "🦔 Coandu-mirim\n🔬 Coendou speratus\n🌳 Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 Os bombeiros recolheram o animal na zona urbana da cidade, que fica a cerca de 900 m de altitude, num brejo de altitude cercado pela Caatinga. Ele foi solto numa mata protegida do município vizinho, e o achado virou o ponto mais a oeste conhecido da espécie.\n\n#BiodiversidadeBrasileira #Mamíferos #MataAtlântica",
+        "instagram": "🦔 Coandu-mirim\n🔬 Coendou speratus\n🌳 Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 Os bombeiros recolheram o animal na zona urbana da cidade, que fica a cerca de 900 m de altitude, num brejo de altitude cercado pela Caatinga. Ele foi solto numa mata protegida do município vizinho, e o achado virou o ponto mais a oeste conhecido da espécie.\n\n📚 Fontes:\nCheck List (Leal et al., 2017): https://doi.org/10.15560/13.6.951\n📷 Carlos Otávio Gussoni (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #MataAtlântica"
+      }
+    },
+    {
+      "categoria": "comportamento",
+      "curto": "Quando se sente observado, fica parado ou anda bem devagar, ao contrário do ouriço maior da mesma mata, que foge rápido.",
+      "longo": "Nos levantamentos noturnos que levaram à descoberta, o coandu-mirim ficava imóvel ou se movia lentamente diante dos pesquisadores. Já o ouriço-cacheiro Coendou prehensilis, que vive nas mesmas matas, fugia depressa.",
+      "fontes": [
+        {
+          "titulo": "Zootaxa (Pontes et al., 2013)",
+          "url": "https://tb.plazi.org/GgServer/xhtml/03B487BFA406FFC7B1FC39CB454EFC84"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "descrição original (Plazi), história natural: imóvel ou lento quando avistado, enquanto C. prehensilis fugia rapidamente | validador: conferido na fonte"
+      },
+      "id": "coandu-mirim-06",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/484962570/large.jpeg",
+          "alt": "Um ouriço de perfil no chão da mata, entre folhas verdes e galhos secos, à noite. Os espinhos das costas são escuros com pontas alaranjadas e amareladas, e o focinho rosado aponta para a direita.\n\nFoto: Gustavo Sandres (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/269705314"
+        },
+        "bluesky": {
+          "principal": "🦔 Coandu-mirim\n🔬 Coendou speratus\n🌳 Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 Quando se sente observado, fica parado ou anda bem devagar, ao contrário do ouriço maior da mesma mata, que foge rápido.",
+          "resposta": "📚 Fonte: Zootaxa (Pontes et al., 2013)\nhttps://tb.plazi.org/GgServer/xhtml/03B487BFA406FFC7B1FC39CB454EFC84\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/850984\n📷 Gustavo Sandres (CC BY-SA)"
+        },
+        "x": "🦔 Coandu-mirim (Coendou speratus)\n\n💡 Quando se sente observado, fica parado ou anda bem devagar, ao contrário do ouriço maior da mesma mata, que foge rápido.",
+        "threads": "🦔 Coandu-mirim\n🔬 Coendou speratus\n🌳 Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 Nos levantamentos noturnos que levaram à descoberta, o coandu-mirim ficava imóvel ou se movia lentamente diante dos pesquisadores. Já o ouriço-cacheiro Coendou prehensilis, que vive nas mesmas matas, fugia depressa.",
+        "mastodon": "🦔 Coandu-mirim\n🔬 Coendou speratus\n🌳 Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 Nos levantamentos noturnos que levaram à descoberta, o coandu-mirim ficava imóvel ou se movia lentamente diante dos pesquisadores. Já o ouriço-cacheiro Coendou prehensilis, que vive nas mesmas matas, fugia depressa.\n\n#BiodiversidadeBrasileira #Mamíferos #MataAtlântica",
+        "instagram": "🦔 Coandu-mirim\n🔬 Coendou speratus\n🌳 Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 Nos levantamentos noturnos que levaram à descoberta, o coandu-mirim ficava imóvel ou se movia lentamente diante dos pesquisadores. Já o ouriço-cacheiro Coendou prehensilis, que vive nas mesmas matas, fugia depressa.\n\n📚 Fontes:\nZootaxa (Pontes et al., 2013): https://tb.plazi.org/GgServer/xhtml/03B487BFA406FFC7B1FC39CB454EFC84\n📷 Gustavo Sandres (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #MataAtlântica"
+      }
+    },
+    {
+      "categoria": "conservacao",
+      "curto": "O Centro de Endemismo Pernambuco, onde ele vive, perdeu 94,4% da floresta, e a maioria dos fragmentos tem menos de 10 hectares.",
+      "longo": "Um estudo em 21 fragmentos dessa parte da Mata Atlântica, ao norte do rio São Francisco, concluiu que cerca de metade dos mamíferos de médio e grande porte já desapareceu dali. O coandu-mirim vive em manchas pequenas e isoladas, e os autores temem que ele também possa sumir.",
+      "fontes": [
+        {
+          "titulo": "PLOS ONE (Mendes Pontes et al., 2016)",
+          "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0150887"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "artigo lido: perda de 94,4% da cobertura florestal, maioria dos fragmentos < 10 ha, 21 fragmentos estudados, metade dos mamíferos estudados extintos; C. speratus em manchas pequenas e isoladas, pode se extinguir em breve"
+      },
+      "id": "coandu-mirim-07",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/60025725/large.jpeg",
+          "alt": "Um ouriço de costas, agarrado a um galho de árvore com a cauda longa pendurada e a ponta enrolada. O corpo é coberto de espinhos escuros com pontas claras, e a cabeça está voltada para baixo, entre folhas verdes iluminadas pelo sol.\n\nFoto: Carlos Otávio Gussoni (CC BY), via iNaturalist: https://www.inaturalist.org/observations/37815492"
+        },
+        "bluesky": {
+          "principal": "🦔 Coandu-mirim\n🔬 Coendou speratus\n🌳 Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 O Centro de Endemismo Pernambuco, onde ele vive, perdeu 94,4% da floresta, e a maioria dos fragmentos tem menos de 10 hectares.",
+          "resposta": "📚 Fonte: PLOS ONE (Mendes Pontes et al., 2016)\nhttps://journals.plos.org/plosone/article?id=10.1371/journal.pone.0150887\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/850984\n📷 Carlos Otávio Gussoni (CC BY)"
+        },
+        "x": "🦔 Coandu-mirim (Coendou speratus)\n\n💡 O Centro de Endemismo Pernambuco, onde ele vive, perdeu 94,4% da floresta, e a maioria dos fragmentos tem menos de 10 hectares.",
+        "threads": "🦔 Coandu-mirim\n🔬 Coendou speratus\n🌳 Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 Um estudo em 21 fragmentos dessa parte da Mata Atlântica, ao norte do rio São Francisco, concluiu que cerca de metade dos mamíferos de médio e grande porte já desapareceu dali. O coandu-mirim vive em manchas pequenas e isoladas, e os autores temem que ele também possa sumir.",
+        "mastodon": "🦔 Coandu-mirim\n🔬 Coendou speratus\n🌳 Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 Um estudo em 21 fragmentos dessa parte da Mata Atlântica, ao norte do rio São Francisco, concluiu que cerca de metade dos mamíferos de médio e grande porte já desapareceu dali. O coandu-mirim vive em manchas pequenas e isoladas, e os autores temem que ele também possa sumir.\n\n#BiodiversidadeBrasileira #Mamíferos #MataAtlântica",
+        "instagram": "🦔 Coandu-mirim\n🔬 Coendou speratus\n🌳 Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 Um estudo em 21 fragmentos dessa parte da Mata Atlântica, ao norte do rio São Francisco, concluiu que cerca de metade dos mamíferos de médio e grande porte já desapareceu dali. O coandu-mirim vive em manchas pequenas e isoladas, e os autores temem que ele também possa sumir.\n\n📚 Fontes:\nPLOS ONE (Mendes Pontes et al., 2016): https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0150887\n📷 Carlos Otávio Gussoni (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #MataAtlântica"
+      }
+    },
+    {
+      "categoria": "aparencia",
+      "curto": "Tem o bigode longo: os pelos do focinho medem cerca de 9 cm e alguns passam da altura do ombro.",
+      "longo": "Ao contrário de muitos ouriços, não tem pelagem longa por cima dos espinhos, por isso parece todo espinhento. A barriga é coberta de pelos macios, acinzentados a esbranquiçados, e o focinho é arredondado.",
+      "fontes": [
+        {
+          "titulo": "Zootaxa (Pontes et al., 2013)",
+          "url": "https://tb.plazi.org/GgServer/xhtml/03B487BFA406FFC7B1FC39CB454EFC84"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "descrição original (Plazi): vibrissas místicas longas (~90 mm), algumas além do ombro; sem pelagem longa, aparência toda espinhosa; ventre com pelos macios acinzentados a esbranquiçados (~14 mm); focinho bulboso"
+      },
+      "id": "coandu-mirim-08",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/484962570/large.jpeg",
+          "alt": "Um ouriço de perfil no chão da mata, entre folhas verdes e galhos secos, à noite. Os espinhos das costas são escuros com pontas alaranjadas e amareladas, e o focinho rosado aponta para a direita.\n\nFoto: Gustavo Sandres (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/269705314"
+        },
+        "bluesky": {
+          "principal": "🦔 Coandu-mirim\n🔬 Coendou speratus\n🌳 Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 Tem o bigode longo: os pelos do focinho medem cerca de 9 cm e alguns passam da altura do ombro.",
+          "resposta": "📚 Fonte: Zootaxa (Pontes et al., 2013)\nhttps://tb.plazi.org/GgServer/xhtml/03B487BFA406FFC7B1FC39CB454EFC84\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/850984\n📷 Gustavo Sandres (CC BY-SA)"
+        },
+        "x": "🦔 Coandu-mirim (Coendou speratus)\n\n💡 Tem o bigode longo: os pelos do focinho medem cerca de 9 cm e alguns passam da altura do ombro.",
+        "threads": "🦔 Coandu-mirim\n🔬 Coendou speratus\n🌳 Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 Ao contrário de muitos ouriços, não tem pelagem longa por cima dos espinhos, por isso parece todo espinhento. A barriga é coberta de pelos macios, acinzentados a esbranquiçados, e o focinho é arredondado.",
+        "mastodon": "🦔 Coandu-mirim\n🔬 Coendou speratus\n🌳 Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 Ao contrário de muitos ouriços, não tem pelagem longa por cima dos espinhos, por isso parece todo espinhento. A barriga é coberta de pelos macios, acinzentados a esbranquiçados, e o focinho é arredondado.\n\n#BiodiversidadeBrasileira #Mamíferos #MataAtlântica",
+        "instagram": "🦔 Coandu-mirim\n🔬 Coendou speratus\n🌳 Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 Ao contrário de muitos ouriços, não tem pelagem longa por cima dos espinhos, por isso parece todo espinhento. A barriga é coberta de pelos macios, acinzentados a esbranquiçados, e o focinho é arredondado.\n\n📚 Fontes:\nZootaxa (Pontes et al., 2013): https://tb.plazi.org/GgServer/xhtml/03B487BFA406FFC7B1FC39CB454EFC84\n📷 Gustavo Sandres (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #MataAtlântica"
+      }
+    },
+    {
+      "categoria": "habitat",
+      "curto": "Usa o andar do meio da floresta, enquanto um ouriço maior da mesma região ocupa as copas mais altas.",
+      "longo": "No Nordeste, o coandu-mirim divide a mata com o ouriço-cacheiro Coendou prehensilis, que é maior. Os pesquisadores o avistaram em galhos de 10 a 20 m de altura.",
+      "fontes": [
+        {
+          "titulo": "Mongabay (2013)",
+          "url": "http://news.mongabay.com/2013/04/new-species-tree-dwelling-porcupine-discovered-in-critically-threatened-brazilian-habitat/"
+        },
+        {
+          "titulo": "Zootaxa (Pontes et al., 2013)",
+          "url": "https://tb.plazi.org/GgServer/xhtml/03B487BFA406FFC7B1FC39CB454EFC84"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Mongabay e AP: vive na altura média da floresta, divide o hábitat com uma espécie maior que usa o dossel; Zootaxa: avistamentos em galhos de 10–20 m, simpatria com C. prehensilis | validador: conferido na fonte"
+      },
+      "id": "coandu-mirim-09",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/60025725/large.jpeg",
+          "alt": "Um ouriço de costas, agarrado a um galho de árvore com a cauda longa pendurada e a ponta enrolada. O corpo é coberto de espinhos escuros com pontas claras, e a cabeça está voltada para baixo, entre folhas verdes iluminadas pelo sol.\n\nFoto: Carlos Otávio Gussoni (CC BY), via iNaturalist: https://www.inaturalist.org/observations/37815492"
+        },
+        "bluesky": {
+          "principal": "🦔 Coandu-mirim\n🔬 Coendou speratus\n🌳 Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 Usa o andar do meio da floresta, enquanto um ouriço maior da mesma região ocupa as copas mais altas.",
+          "resposta": "📚 Fonte: Mongabay (2013)\nhttp://news.mongabay.com/2013/04/new-species-tree-dwelling-porcupine-discovered-in-critically-threatened-brazilian-habitat/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/850984\n📷 Carlos Otávio Gussoni (CC BY)"
+        },
+        "x": "🦔 Coandu-mirim (Coendou speratus)\n\n💡 Usa o andar do meio da floresta, enquanto um ouriço maior da mesma região ocupa as copas mais altas.",
+        "threads": "🦔 Coandu-mirim\n🔬 Coendou speratus\n🌳 Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 No Nordeste, o coandu-mirim divide a mata com o ouriço-cacheiro Coendou prehensilis, que é maior. Os pesquisadores o avistaram em galhos de 10 a 20 m de altura.",
+        "mastodon": "🦔 Coandu-mirim\n🔬 Coendou speratus\n🌳 Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 No Nordeste, o coandu-mirim divide a mata com o ouriço-cacheiro Coendou prehensilis, que é maior. Os pesquisadores o avistaram em galhos de 10 a 20 m de altura.\n\n#BiodiversidadeBrasileira #Mamíferos #MataAtlântica",
+        "instagram": "🦔 Coandu-mirim\n🔬 Coendou speratus\n🌳 Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 No Nordeste, o coandu-mirim divide a mata com o ouriço-cacheiro Coendou prehensilis, que é maior. Os pesquisadores o avistaram em galhos de 10 a 20 m de altura.\n\n📚 Fontes:\nMongabay (2013): http://news.mongabay.com/2013/04/new-species-tree-dwelling-porcupine-discovered-in-critically-threatened-brazilian-habitat/\nZootaxa (Pontes et al., 2013): https://tb.plazi.org/GgServer/xhtml/03B487BFA406FFC7B1FC39CB454EFC84\n📷 Carlos Otávio Gussoni (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #MataAtlântica"
+      }
+    },
+    {
+      "categoria": "comportamento",
+      "curto": "É noturno: passa o dia dormindo em ocos de árvores e foi visto ativo entre o começo da noite e a madrugada.",
+      "longo": "Os registros da descrição original foram feitos de cerca de 19h50 até pouco depois da meia-noite. Parece viver sozinho, embora uma vez dois tenham sido vistos juntos, e um deles chegou a vocalizar ao ser observado.",
+      "fontes": [
+        {
+          "titulo": "Zootaxa (Pontes et al., 2013)",
+          "url": "https://tb.plazi.org/GgServer/xhtml/03B487BFA406FFC7B1FC39CB454EFC84"
+        },
+        {
+          "titulo": "Phys.org (Associated Press, 2013)",
+          "url": "https://phys.org/news/2013-04-brazilian-team-porcupine-species.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Zootaxa (Plazi): avistamentos à noite, de ~19h50 a 00h38; toca em ocos de árvore; aparentemente solitário, dois vistos juntos uma vez, um vocalizou; AP: ativo à noite, dorme em ocos de troncos"
+      },
+      "id": "coandu-mirim-10",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/484962570/large.jpeg",
+          "alt": "Um ouriço de perfil no chão da mata, entre folhas verdes e galhos secos, à noite. Os espinhos das costas são escuros com pontas alaranjadas e amareladas, e o focinho rosado aponta para a direita.\n\nFoto: Gustavo Sandres (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/269705314"
+        },
+        "bluesky": {
+          "principal": "🦔 Coandu-mirim\n🔬 Coendou speratus\n🌳 Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 É noturno: passa o dia dormindo em ocos de árvores e foi visto ativo entre o começo da noite e a madrugada.",
+          "resposta": "📚 Fonte: Zootaxa (Pontes et al., 2013)\nhttps://tb.plazi.org/GgServer/xhtml/03B487BFA406FFC7B1FC39CB454EFC84\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/850984\n📷 Gustavo Sandres (CC BY-SA)"
+        },
+        "x": "🦔 Coandu-mirim (Coendou speratus)\n\n💡 É noturno: passa o dia dormindo em ocos de árvores e foi visto ativo entre o começo da noite e a madrugada.",
+        "threads": "🦔 Coandu-mirim\n🔬 Coendou speratus\n🌳 Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 Os registros da descrição original foram feitos de cerca de 19h50 até pouco depois da meia-noite. Parece viver sozinho, embora uma vez dois tenham sido vistos juntos, e um deles chegou a vocalizar ao ser observado.",
+        "mastodon": "🦔 Coandu-mirim\n🔬 Coendou speratus\n🌳 Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 Os registros da descrição original foram feitos de cerca de 19h50 até pouco depois da meia-noite. Parece viver sozinho, embora uma vez dois tenham sido vistos juntos, e um deles chegou a vocalizar ao ser observado.\n\n#BiodiversidadeBrasileira #Mamíferos #MataAtlântica",
+        "instagram": "🦔 Coandu-mirim\n🔬 Coendou speratus\n🌳 Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 Os registros da descrição original foram feitos de cerca de 19h50 até pouco depois da meia-noite. Parece viver sozinho, embora uma vez dois tenham sido vistos juntos, e um deles chegou a vocalizar ao ser observado.\n\n📚 Fontes:\nZootaxa (Pontes et al., 2013): https://tb.plazi.org/GgServer/xhtml/03B487BFA406FFC7B1FC39CB454EFC84\nPhys.org (Associated Press, 2013): https://phys.org/news/2013-04-brazilian-team-porcupine-species.pdf\n📷 Gustavo Sandres (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #MataAtlântica"
+      }
+    },
+    {
+      "categoria": "curiosidade",
+      "curto": "Tem um cheiro forte e característico, bem mais intenso que o do ouriço-cacheiro que vive nas mesmas matas.",
+      "longo": "Os pesquisadores que descreveram a espécie notaram esse odor forte e pungente ao encontrar os animais. A comparação é com o Coendou prehensilis, o ouriço maior que ocorre na mesma região.",
+      "fontes": [
+        {
+          "titulo": "Zootaxa (Pontes et al., 2013)",
+          "url": "https://tb.plazi.org/GgServer/xhtml/03B487BFA406FFC7B1FC39CB454EFC84"
+        },
+        {
+          "titulo": "Handbook of the Mammals of the World (2016)",
+          "url": "https://tb.plazi.org/GgServer/xhtml/7347878F8F343E41FAAAFC1EFB77FBEA"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Zootaxa e HMW vol. 6 (ambos na Plazi): odor forte, mais forte que o de C. prehensilis | validador: conferido na fonte"
+      },
+      "id": "coandu-mirim-11",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/60025725/large.jpeg",
+          "alt": "Um ouriço de costas, agarrado a um galho de árvore com a cauda longa pendurada e a ponta enrolada. O corpo é coberto de espinhos escuros com pontas claras, e a cabeça está voltada para baixo, entre folhas verdes iluminadas pelo sol.\n\nFoto: Carlos Otávio Gussoni (CC BY), via iNaturalist: https://www.inaturalist.org/observations/37815492"
+        },
+        "bluesky": {
+          "principal": "🦔 Coandu-mirim\n🔬 Coendou speratus\n🌳 Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 Tem um cheiro forte e característico, bem mais intenso que o do ouriço-cacheiro que vive nas mesmas matas.",
+          "resposta": "📚 Fonte: Zootaxa (Pontes et al., 2013)\nhttps://tb.plazi.org/GgServer/xhtml/03B487BFA406FFC7B1FC39CB454EFC84\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/850984\n📷 Carlos Otávio Gussoni (CC BY)"
+        },
+        "x": "🦔 Coandu-mirim (Coendou speratus)\n\n💡 Tem um cheiro forte e característico, bem mais intenso que o do ouriço-cacheiro que vive nas mesmas matas.",
+        "threads": "🦔 Coandu-mirim\n🔬 Coendou speratus\n🌳 Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 Os pesquisadores que descreveram a espécie notaram esse odor forte e pungente ao encontrar os animais. A comparação é com o Coendou prehensilis, o ouriço maior que ocorre na mesma região.",
+        "mastodon": "🦔 Coandu-mirim\n🔬 Coendou speratus\n🌳 Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 Os pesquisadores que descreveram a espécie notaram esse odor forte e pungente ao encontrar os animais. A comparação é com o Coendou prehensilis, o ouriço maior que ocorre na mesma região.\n\n#BiodiversidadeBrasileira #Mamíferos #MataAtlântica",
+        "instagram": "🦔 Coandu-mirim\n🔬 Coendou speratus\n🌳 Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 Os pesquisadores que descreveram a espécie notaram esse odor forte e pungente ao encontrar os animais. A comparação é com o Coendou prehensilis, o ouriço maior que ocorre na mesma região.\n\n📚 Fontes:\nZootaxa (Pontes et al., 2013): https://tb.plazi.org/GgServer/xhtml/03B487BFA406FFC7B1FC39CB454EFC84\nHandbook of the Mammals of the World (2016): https://tb.plazi.org/GgServer/xhtml/7347878F8F343E41FAAAFC1EFB77FBEA\n📷 Carlos Otávio Gussoni (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #MataAtlântica"
+      }
+    },
+    {
+      "categoria": "conservacao",
+      "curto": "Na lista nacional de 2014 era Em Perigo; na lista revisada de 2026 passou a Vulnerável, ainda ameaçado de extinção.",
+      "longo": "A avaliação de 2014 o considerou Em Perigo pela distribuição muito restrita e pelas populações fragmentadas e em declínio. Na Portaria MMA 1.704/2026, que atualizou a lista oficial da fauna ameaçada, ele aparece como Vulnerável.",
+      "fontes": [
+        {
+          "titulo": "Portaria MMA 1.704/2026",
+          "url": "https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/saiba-mais/documentos-e-downloads/10-portaria-mma-no-1-704-de-16-de-junho-de-2026.pdf"
+        },
+        {
+          "titulo": "Check List (Leal et al., 2017)",
+          "url": "https://doi.org/10.15560/13.6.951"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Portaria 1.704/2026, Anexo I, nº 665: Coendou speratus VU (texto extraído em p1704.txt); Check List 2017: listado como em perigo pelo MMA 2014 por distribuição restrita e populações fragmentadas em declínio; cache do SiBBr: EN 2014, B1ab(iii) | validador: conferido na fonte; número do item corrigido para 665 (no texto da portaria o número vem antes do nome)"
+      },
+      "id": "coandu-mirim-12",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/484962570/large.jpeg",
+          "alt": "Um ouriço de perfil no chão da mata, entre folhas verdes e galhos secos, à noite. Os espinhos das costas são escuros com pontas alaranjadas e amareladas, e o focinho rosado aponta para a direita.\n\nFoto: Gustavo Sandres (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/269705314"
+        },
+        "bluesky": {
+          "principal": "🦔 Coandu-mirim\n🔬 Coendou speratus\n🌳 Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 Na lista nacional de 2014 era Em Perigo; na lista revisada de 2026 passou a Vulnerável, ainda ameaçado de extinção.",
+          "resposta": "📚 Fonte: Portaria MMA 1.704/2026\nhttps://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/saiba-mais/documentos-e-downloads/10-portaria-mma-no-1-704-de-16-de-junho-de-2026.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/850984\n📷 Gustavo Sandres (CC BY-SA)"
+        },
+        "x": "🦔 Coandu-mirim (Coendou speratus)\n\n💡 Na lista nacional de 2014 era Em Perigo; na lista revisada de 2026 passou a Vulnerável, ainda ameaçado de extinção.",
+        "threads": "🦔 Coandu-mirim\n🔬 Coendou speratus\n🌳 Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 A avaliação de 2014 o considerou Em Perigo pela distribuição muito restrita e pelas populações fragmentadas e em declínio. Na Portaria MMA 1.704/2026, que atualizou a lista oficial da fauna ameaçada, ele aparece como Vulnerável.",
+        "mastodon": "🦔 Coandu-mirim\n🔬 Coendou speratus\n🌳 Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 A avaliação de 2014 o considerou Em Perigo pela distribuição muito restrita e pelas populações fragmentadas e em declínio. Na Portaria MMA 1.704/2026, que atualizou a lista oficial da fauna ameaçada, ele aparece como Vulnerável.\n\n#BiodiversidadeBrasileira #Mamíferos #MataAtlântica",
+        "instagram": "🦔 Coandu-mirim\n🔬 Coendou speratus\n🌳 Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 A avaliação de 2014 o considerou Em Perigo pela distribuição muito restrita e pelas populações fragmentadas e em declínio. Na Portaria MMA 1.704/2026, que atualizou a lista oficial da fauna ameaçada, ele aparece como Vulnerável.\n\n📚 Fontes:\nPortaria MMA 1.704/2026: https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/saiba-mais/documentos-e-downloads/10-portaria-mma-no-1-704-de-16-de-junho-de-2026.pdf\nCheck List (Leal et al., 2017): https://doi.org/10.15560/13.6.951\n📷 Gustavo Sandres (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #MataAtlântica"
+      }
+    },
+    {
+      "categoria": "aparencia",
+      "curto": "É um ouriço pequeno: o corpo mede de 33 a 44 cm, a cauda quase o mesmo, e o peso fica entre 1 e 1,65 kg.",
+      "longo": "Nos exemplares da descrição original, a cauda tinha de 28,6 a 32 cm. A metade final dela tem cerdas marrom-escuras a avermelhadas e a ponta é nua, o que ajuda a cauda a se enrolar nos galhos.",
+      "fontes": [
+        {
+          "titulo": "Zootaxa (Pontes et al., 2013)",
+          "url": "https://tb.plazi.org/GgServer/xhtml/03B487BFA406FFC7B1FC39CB454EFC84"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Zootaxa, Tabela 2 (Plazi): cabeça-corpo 330–440 mm, cauda 286–320 mm, peso 1.050–1.650 g; cauda preênsil com metade distal de cerdas marrom-escuras a avermelhadas e ponta nua | validador: conferido na fonte"
+      },
+      "id": "coandu-mirim-13",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/60025725/large.jpeg",
+          "alt": "Um ouriço de costas, agarrado a um galho de árvore com a cauda longa pendurada e a ponta enrolada. O corpo é coberto de espinhos escuros com pontas claras, e a cabeça está voltada para baixo, entre folhas verdes iluminadas pelo sol.\n\nFoto: Carlos Otávio Gussoni (CC BY), via iNaturalist: https://www.inaturalist.org/observations/37815492"
+        },
+        "bluesky": {
+          "principal": "🦔 Coandu-mirim\n🔬 Coendou speratus\n🌳 Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 É um ouriço pequeno: o corpo mede de 33 a 44 cm, a cauda quase o mesmo, e o peso fica entre 1 e 1,65 kg.",
+          "resposta": "📚 Fonte: Zootaxa (Pontes et al., 2013)\nhttps://tb.plazi.org/GgServer/xhtml/03B487BFA406FFC7B1FC39CB454EFC84\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/850984\n📷 Carlos Otávio Gussoni (CC BY)"
+        },
+        "x": "🦔 Coandu-mirim (Coendou speratus)\n\n💡 É um ouriço pequeno: o corpo mede de 33 a 44 cm, a cauda quase o mesmo, e o peso fica entre 1 e 1,65 kg.",
+        "threads": "🦔 Coandu-mirim\n🔬 Coendou speratus\n🌳 Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 Nos exemplares da descrição original, a cauda tinha de 28,6 a 32 cm. A metade final dela tem cerdas marrom-escuras a avermelhadas e a ponta é nua, o que ajuda a cauda a se enrolar nos galhos.",
+        "mastodon": "🦔 Coandu-mirim\n🔬 Coendou speratus\n🌳 Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 Nos exemplares da descrição original, a cauda tinha de 28,6 a 32 cm. A metade final dela tem cerdas marrom-escuras a avermelhadas e a ponta é nua, o que ajuda a cauda a se enrolar nos galhos.\n\n#BiodiversidadeBrasileira #Mamíferos #MataAtlântica",
+        "instagram": "🦔 Coandu-mirim\n🔬 Coendou speratus\n🌳 Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 Nos exemplares da descrição original, a cauda tinha de 28,6 a 32 cm. A metade final dela tem cerdas marrom-escuras a avermelhadas e a ponta é nua, o que ajuda a cauda a se enrolar nos galhos.\n\n📚 Fontes:\nZootaxa (Pontes et al., 2013): https://tb.plazi.org/GgServer/xhtml/03B487BFA406FFC7B1FC39CB454EFC84\n📷 Carlos Otávio Gussoni (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #MataAtlântica"
+      }
+    },
+    {
+      "categoria": "habitat",
+      "curto": "Só é conhecido na Mata Atlântica ao norte do rio São Francisco, em Pernambuco e Alagoas.",
+      "longo": "A espécie parece restrita ao Centro de Endemismo Pernambuco. Na pesquisa que levou à descrição, ela não foi encontrada em outros 23 remanescentes de floresta de Pernambuco estudados ao longo de cinco anos.",
+      "fontes": [
+        {
+          "titulo": "Zootaxa (Pontes et al., 2013)",
+          "url": "https://tb.plazi.org/GgServer/xhtml/03B487BFA406FFC7B1FC39CB454EFC84"
+        },
+        {
+          "titulo": "Check List (Nascimento & Santos, 2014)",
+          "url": "https://doi.org/10.15560/10.5.1223"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Zootaxa: provavelmente endêmica do Centro de Endemismo Pernambuco, ausente em 23 áreas; Check List 2014 (PDF lido): não encontrada em 23 remanescentes em cinco anos de levantamentos desde 2002; registros em PE e AL | validador: conferido na fonte"
+      },
+      "id": "coandu-mirim-14",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/484962570/large.jpeg",
+          "alt": "Um ouriço de perfil no chão da mata, entre folhas verdes e galhos secos, à noite. Os espinhos das costas são escuros com pontas alaranjadas e amareladas, e o focinho rosado aponta para a direita.\n\nFoto: Gustavo Sandres (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/269705314"
+        },
+        "bluesky": {
+          "principal": "🦔 Coandu-mirim\n🔬 Coendou speratus\n🌳 Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 Só é conhecido na Mata Atlântica ao norte do rio São Francisco, em Pernambuco e Alagoas.",
+          "resposta": "📚 Fonte: Zootaxa (Pontes et al., 2013)\nhttps://tb.plazi.org/GgServer/xhtml/03B487BFA406FFC7B1FC39CB454EFC84\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/850984\n📷 Gustavo Sandres (CC BY-SA)"
+        },
+        "x": "🦔 Coandu-mirim (Coendou speratus)\n\n💡 Só é conhecido na Mata Atlântica ao norte do rio São Francisco, em Pernambuco e Alagoas.",
+        "threads": "🦔 Coandu-mirim\n🔬 Coendou speratus\n🌳 Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 A espécie parece restrita ao Centro de Endemismo Pernambuco. Na pesquisa que levou à descrição, ela não foi encontrada em outros 23 remanescentes de floresta de Pernambuco estudados ao longo de cinco anos.",
+        "mastodon": "🦔 Coandu-mirim\n🔬 Coendou speratus\n🌳 Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 A espécie parece restrita ao Centro de Endemismo Pernambuco. Na pesquisa que levou à descrição, ela não foi encontrada em outros 23 remanescentes de floresta de Pernambuco estudados ao longo de cinco anos.\n\n#BiodiversidadeBrasileira #Mamíferos #MataAtlântica",
+        "instagram": "🦔 Coandu-mirim\n🔬 Coendou speratus\n🌳 Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 A espécie parece restrita ao Centro de Endemismo Pernambuco. Na pesquisa que levou à descrição, ela não foi encontrada em outros 23 remanescentes de floresta de Pernambuco estudados ao longo de cinco anos.\n\n📚 Fontes:\nZootaxa (Pontes et al., 2013): https://tb.plazi.org/GgServer/xhtml/03B487BFA406FFC7B1FC39CB454EFC84\nCheck List (Nascimento & Santos, 2014): https://doi.org/10.15560/10.5.1223\n📷 Gustavo Sandres (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #MataAtlântica"
+      }
+    },
+    {
+      "categoria": "conservacao",
+      "curto": "Caça, corte de árvores, queimadas e cães domésticos estão entre as pressões que ameaçam as matas onde ele vive.",
+      "longo": "Os autores da descrição citam corte seletivo, incêndios provocados, animais domésticos e, sobretudo, a caça, com pouca fiscalização. Também alertam que populações isoladas em fragmentos têm pouca troca genética entre si.",
+      "fontes": [
+        {
+          "titulo": "Zootaxa (Pontes et al., 2013)",
+          "url": "https://tb.plazi.org/GgServer/xhtml/03B487BFA406FFC7B1FC39CB454EFC84"
+        },
+        {
+          "titulo": "Phys.org (Associated Press, 2013)",
+          "url": "https://phys.org/news/2013-04-brazilian-team-porcupine-species.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Zootaxa (Plazi): ameaças ao hábitat (corte seletivo, fogo intencional, animais domésticos e especialmente caça; patrulha limitada); AP: Pontes cita corte, desmatamento, fogo e caça, e risco de endogamia | validador: conferido na fonte"
+      },
+      "id": "coandu-mirim-15",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/60025725/large.jpeg",
+          "alt": "Um ouriço de costas, agarrado a um galho de árvore com a cauda longa pendurada e a ponta enrolada. O corpo é coberto de espinhos escuros com pontas claras, e a cabeça está voltada para baixo, entre folhas verdes iluminadas pelo sol.\n\nFoto: Carlos Otávio Gussoni (CC BY), via iNaturalist: https://www.inaturalist.org/observations/37815492"
+        },
+        "bluesky": {
+          "principal": "🦔 Coandu-mirim\n🔬 Coendou speratus\n🌳 Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 Caça, corte de árvores, queimadas e cães domésticos estão entre as pressões que ameaçam as matas onde ele vive.",
+          "resposta": "📚 Fonte: Zootaxa (Pontes et al., 2013)\nhttps://tb.plazi.org/GgServer/xhtml/03B487BFA406FFC7B1FC39CB454EFC84\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/850984\n📷 Carlos Otávio Gussoni (CC BY)"
+        },
+        "x": "🦔 Coandu-mirim (Coendou speratus)\n\n💡 Caça, corte de árvores, queimadas e cães domésticos estão entre as pressões que ameaçam as matas onde ele vive.",
+        "threads": "🦔 Coandu-mirim\n🔬 Coendou speratus\n🌳 Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 Os autores da descrição citam corte seletivo, incêndios provocados, animais domésticos e, sobretudo, a caça, com pouca fiscalização. Também alertam que populações isoladas em fragmentos têm pouca troca genética entre si.",
+        "mastodon": "🦔 Coandu-mirim\n🔬 Coendou speratus\n🌳 Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 Os autores da descrição citam corte seletivo, incêndios provocados, animais domésticos e, sobretudo, a caça, com pouca fiscalização. Também alertam que populações isoladas em fragmentos têm pouca troca genética entre si.\n\n#BiodiversidadeBrasileira #Mamíferos #MataAtlântica",
+        "instagram": "🦔 Coandu-mirim\n🔬 Coendou speratus\n🌳 Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 Os autores da descrição citam corte seletivo, incêndios provocados, animais domésticos e, sobretudo, a caça, com pouca fiscalização. Também alertam que populações isoladas em fragmentos têm pouca troca genética entre si.\n\n📚 Fontes:\nZootaxa (Pontes et al., 2013): https://tb.plazi.org/GgServer/xhtml/03B487BFA406FFC7B1FC39CB454EFC84\nPhys.org (Associated Press, 2013): https://phys.org/news/2013-04-brazilian-team-porcupine-species.pdf\n📷 Carlos Otávio Gussoni (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #MataAtlântica"
+      }
+    },
+    {
+      "categoria": "ciencia",
+      "curto": "Em 2013, um filhote achado numa árvore em Murici confirmou que a espécie ainda vivia em Alagoas.",
+      "longo": "O único registro anterior no estado era uma fêmea coletada perto de Viçosa nos anos 1950, guardada no Museu Nacional. O novo achado, na Estação Ecológica de Murici, ficou a 105 km da localidade-tipo e mostrou que ela resistiu a mais de 50 anos de desmatamento.",
+      "fontes": [
+        {
+          "titulo": "Check List (Nascimento & Santos, 2014)",
+          "url": "https://doi.org/10.15560/10.5.1223"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "PDF do artigo lido: macho juvenil capturado às 8h de 21/06/2013 numa árvore a 5 m do chão na borda da ESEC Murici; exemplar anterior de Viçosa coletado nos anos 1950 (Serviço Nacional da Peste, Museu Nacional); 105 km da localidade-tipo; sobrevivência após mais de 50 anos"
+      },
+      "id": "coandu-mirim-16",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/484962570/large.jpeg",
+          "alt": "Um ouriço de perfil no chão da mata, entre folhas verdes e galhos secos, à noite. Os espinhos das costas são escuros com pontas alaranjadas e amareladas, e o focinho rosado aponta para a direita.\n\nFoto: Gustavo Sandres (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/269705314"
+        },
+        "bluesky": {
+          "principal": "🦔 Coandu-mirim\n🔬 Coendou speratus\n🌳 Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 Em 2013, um filhote achado numa árvore em Murici confirmou que a espécie ainda vivia em Alagoas.",
+          "resposta": "📚 Fonte: Check List (Nascimento & Santos, 2014)\nhttps://doi.org/10.15560/10.5.1223\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/850984\n📷 Gustavo Sandres (CC BY-SA)"
+        },
+        "x": "🦔 Coandu-mirim (Coendou speratus)\n\n💡 Em 2013, um filhote achado numa árvore em Murici confirmou que a espécie ainda vivia em Alagoas.",
+        "threads": "🦔 Coandu-mirim\n🔬 Coendou speratus\n🌳 Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 O único registro anterior no estado era uma fêmea coletada perto de Viçosa nos anos 1950, guardada no Museu Nacional. O novo achado, na Estação Ecológica de Murici, ficou a 105 km da localidade-tipo e mostrou que ela resistiu a mais de 50 anos de desmatamento.",
+        "mastodon": "🦔 Coandu-mirim\n🔬 Coendou speratus\n🌳 Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 O único registro anterior no estado era uma fêmea coletada perto de Viçosa nos anos 1950, guardada no Museu Nacional. O novo achado, na Estação Ecológica de Murici, ficou a 105 km da localidade-tipo e mostrou que ela resistiu a mais de 50 anos de desmatamento.\n\n#BiodiversidadeBrasileira #Mamíferos #MataAtlântica",
+        "instagram": "🦔 Coandu-mirim\n🔬 Coendou speratus\n🌳 Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 O único registro anterior no estado era uma fêmea coletada perto de Viçosa nos anos 1950, guardada no Museu Nacional. O novo achado, na Estação Ecológica de Murici, ficou a 105 km da localidade-tipo e mostrou que ela resistiu a mais de 50 anos de desmatamento.\n\n📚 Fontes:\nCheck List (Nascimento & Santos, 2014): https://doi.org/10.15560/10.5.1223\n📷 Gustavo Sandres (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #MataAtlântica"
+      }
+    },
+    {
+      "categoria": "alimentacao",
+      "curto": "Come principalmente sementes, e moradores contam que ele também come os frutos do dendezeiro.",
+      "longo": "As sementes são citadas pelo pesquisador que descreveu a espécie. O consumo de frutos do dendê, uma palmeira de origem africana, foi relatado por moradores e não chegou a ser confirmado pelos cientistas.",
+      "fontes": [
+        {
+          "titulo": "Phys.org (Associated Press, 2013)",
+          "url": "https://phys.org/news/2013-04-brazilian-team-porcupine-species.pdf"
+        },
+        {
+          "titulo": "Zootaxa (Pontes et al., 2013)",
+          "url": "https://tb.plazi.org/GgServer/xhtml/03B487BFA406FFC7B1FC39CB454EFC84"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "AP: alimenta-se principalmente de sementes; Zootaxa: moradores relatam frutos de Elaeis guineensis (dendezeiro), anedótico, não verificado pelos autores | validador: conferido na fonte"
+      },
+      "id": "coandu-mirim-17",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/60025725/large.jpeg",
+          "alt": "Um ouriço de costas, agarrado a um galho de árvore com a cauda longa pendurada e a ponta enrolada. O corpo é coberto de espinhos escuros com pontas claras, e a cabeça está voltada para baixo, entre folhas verdes iluminadas pelo sol.\n\nFoto: Carlos Otávio Gussoni (CC BY), via iNaturalist: https://www.inaturalist.org/observations/37815492"
+        },
+        "bluesky": {
+          "principal": "🦔 Coandu-mirim\n🔬 Coendou speratus\n🌳 Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 Come principalmente sementes, e moradores contam que ele também come os frutos do dendezeiro.",
+          "resposta": "📚 Fonte: Phys.org (Associated Press, 2013)\nhttps://phys.org/news/2013-04-brazilian-team-porcupine-species.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/850984\n📷 Carlos Otávio Gussoni (CC BY)"
+        },
+        "x": "🦔 Coandu-mirim (Coendou speratus)\n\n💡 Come principalmente sementes, e moradores contam que ele também come os frutos do dendezeiro.",
+        "threads": "🦔 Coandu-mirim\n🔬 Coendou speratus\n🌳 Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 As sementes são citadas pelo pesquisador que descreveu a espécie. O consumo de frutos do dendê, uma palmeira de origem africana, foi relatado por moradores e não chegou a ser confirmado pelos cientistas.",
+        "mastodon": "🦔 Coandu-mirim\n🔬 Coendou speratus\n🌳 Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 As sementes são citadas pelo pesquisador que descreveu a espécie. O consumo de frutos do dendê, uma palmeira de origem africana, foi relatado por moradores e não chegou a ser confirmado pelos cientistas.\n\n#BiodiversidadeBrasileira #Mamíferos #MataAtlântica",
+        "instagram": "🦔 Coandu-mirim\n🔬 Coendou speratus\n🌳 Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 As sementes são citadas pelo pesquisador que descreveu a espécie. O consumo de frutos do dendê, uma palmeira de origem africana, foi relatado por moradores e não chegou a ser confirmado pelos cientistas.\n\n📚 Fontes:\nPhys.org (Associated Press, 2013): https://phys.org/news/2013-04-brazilian-team-porcupine-species.pdf\nZootaxa (Pontes et al., 2013): https://tb.plazi.org/GgServer/xhtml/03B487BFA406FFC7B1FC39CB454EFC84\n📷 Carlos Otávio Gussoni (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #MataAtlântica"
+      }
+    },
+    {
+      "categoria": "conservacao",
+      "curto": "No Recife, uma fêmea ferida passou por cirurgia e dois meses de tratamento antes de voltar à mata em 2022.",
+      "longo": "Ela foi encontrada com um corte grave numa das patas no Parque Estadual Dois Irmãos, na Zona Norte da cidade. Depois de reabilitada, foi solta na mata do próprio parque.",
+      "fontes": [
+        {
+          "titulo": "Diário de Pernambuco",
+          "url": "https://www.diariodepernambuco.com.br/noticia/vidaurbana/2022/04/amp/mata-do-parque-estadual-dois-irmaos-recebe-animal-ameacado-de-extincao.html"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "reportagem de 20/04/2022: fêmea adulta encontrada em 12/02 no PEDI com laceração grave em um membro, cirurgia de reconstrução, dois meses de tratamento, reintroduzida na mata do PEDI"
+      },
+      "id": "coandu-mirim-18",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/484962570/large.jpeg",
+          "alt": "Um ouriço de perfil no chão da mata, entre folhas verdes e galhos secos, à noite. Os espinhos das costas são escuros com pontas alaranjadas e amareladas, e o focinho rosado aponta para a direita.\n\nFoto: Gustavo Sandres (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/269705314"
+        },
+        "bluesky": {
+          "principal": "🦔 Coandu-mirim\n🔬 Coendou speratus\n🌳 Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 No Recife, uma fêmea ferida passou por cirurgia e dois meses de tratamento antes de voltar à mata em 2022.",
+          "resposta": "📚 Fonte: Diário de Pernambuco\nhttps://www.diariodepernambuco.com.br/noticia/vidaurbana/2022/04/amp/mata-do-parque-estadual-dois-irmaos-recebe-animal-ameacado-de-extincao.html\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/850984\n📷 Gustavo Sandres (CC BY-SA)"
+        },
+        "x": "🦔 Coandu-mirim (Coendou speratus)\n\n💡 No Recife, uma fêmea ferida passou por cirurgia e dois meses de tratamento antes de voltar à mata em 2022.",
+        "threads": "🦔 Coandu-mirim\n🔬 Coendou speratus\n🌳 Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 Ela foi encontrada com um corte grave numa das patas no Parque Estadual Dois Irmãos, na Zona Norte da cidade. Depois de reabilitada, foi solta na mata do próprio parque.",
+        "mastodon": "🦔 Coandu-mirim\n🔬 Coendou speratus\n🌳 Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 Ela foi encontrada com um corte grave numa das patas no Parque Estadual Dois Irmãos, na Zona Norte da cidade. Depois de reabilitada, foi solta na mata do próprio parque.\n\n#BiodiversidadeBrasileira #Mamíferos #MataAtlântica",
+        "instagram": "🦔 Coandu-mirim\n🔬 Coendou speratus\n🌳 Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 Ela foi encontrada com um corte grave numa das patas no Parque Estadual Dois Irmãos, na Zona Norte da cidade. Depois de reabilitada, foi solta na mata do próprio parque.\n\n📚 Fontes:\nDiário de Pernambuco: https://www.diariodepernambuco.com.br/noticia/vidaurbana/2022/04/amp/mata-do-parque-estadual-dois-irmaos-recebe-animal-ameacado-de-extincao.html\n📷 Gustavo Sandres (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #MataAtlântica"
+      }
+    },
+    {
+      "categoria": "ciencia",
+      "curto": "O DNA mostra que é uma espécie à parte: difere em cerca de 7,7% do parente mais parecido na aparência.",
+      "longo": "A análise do gene citocromo b colocou o coandu-mirim ao lado de Coendou nycthemera, a 7,7% de distância genética média. O par formado pelos dois fica a 7,2% do grupo de C. spinosus e C. insidiosus.",
+      "fontes": [
+        {
+          "titulo": "Zootaxa (Pontes et al., 2013)",
+          "url": "https://tb.plazi.org/GgServer/xhtml/03B487BFA406FFC7B1FC39CB454EFC84"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "descrição original (Plazi), filogenia por citocromo b: distâncias médias de 7,7% (C. nycthemera) e 7,2% (C. spinosus + C. insidiosus) | validador: conferido na fonte; longo corrigido: os 7,2% são a distância do par speratus + nycthemera ao grupo spinosus + insidiosus, não do coandu-mirim sozinho"
+      },
+      "id": "coandu-mirim-19",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/60025725/large.jpeg",
+          "alt": "Um ouriço de costas, agarrado a um galho de árvore com a cauda longa pendurada e a ponta enrolada. O corpo é coberto de espinhos escuros com pontas claras, e a cabeça está voltada para baixo, entre folhas verdes iluminadas pelo sol.\n\nFoto: Carlos Otávio Gussoni (CC BY), via iNaturalist: https://www.inaturalist.org/observations/37815492"
+        },
+        "bluesky": {
+          "principal": "🦔 Coandu-mirim\n🔬 Coendou speratus\n🌳 Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 O DNA mostra que é uma espécie à parte: difere em cerca de 7,7% do parente mais parecido na aparência.",
+          "resposta": "📚 Fonte: Zootaxa (Pontes et al., 2013)\nhttps://tb.plazi.org/GgServer/xhtml/03B487BFA406FFC7B1FC39CB454EFC84\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/850984\n📷 Carlos Otávio Gussoni (CC BY)"
+        },
+        "x": "🦔 Coandu-mirim (Coendou speratus)\n\n💡 O DNA mostra que é uma espécie à parte: difere em cerca de 7,7% do parente mais parecido na aparência.",
+        "threads": "🦔 Coandu-mirim\n🔬 Coendou speratus\n🌳 Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 A análise do gene citocromo b colocou o coandu-mirim ao lado de Coendou nycthemera, a 7,7% de distância genética média. O par formado pelos dois fica a 7,2% do grupo de C. spinosus e C. insidiosus.",
+        "mastodon": "🦔 Coandu-mirim\n🔬 Coendou speratus\n🌳 Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 A análise do gene citocromo b colocou o coandu-mirim ao lado de Coendou nycthemera, a 7,7% de distância genética média. O par formado pelos dois fica a 7,2% do grupo de C. spinosus e C. insidiosus.\n\n#BiodiversidadeBrasileira #Mamíferos #MataAtlântica",
+        "instagram": "🦔 Coandu-mirim\n🔬 Coendou speratus\n🌳 Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 A análise do gene citocromo b colocou o coandu-mirim ao lado de Coendou nycthemera, a 7,7% de distância genética média. O par formado pelos dois fica a 7,2% do grupo de C. spinosus e C. insidiosus.\n\n📚 Fontes:\nZootaxa (Pontes et al., 2013): https://tb.plazi.org/GgServer/xhtml/03B487BFA406FFC7B1FC39CB454EFC84\n📷 Carlos Otávio Gussoni (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #MataAtlântica"
+      }
+    },
+    {
+      "categoria": "reproducao",
+      "curto": "Pouco se sabe sobre sua reprodução: dos cinco exemplares usados para descrever a espécie, três eram fêmeas prenhes.",
+      "longo": "O holótipo, o exemplar de referência da espécie, era uma fêmea adulta prenhe coletada em março de 2009, e outras duas fêmeas da série também estavam. Um manual de mamíferos de 2016 ainda registrava não haver informação sobre a reprodução.",
+      "fontes": [
+        {
+          "titulo": "Zootaxa (Pontes et al., 2013)",
+          "url": "https://tb.plazi.org/GgServer/xhtml/03B487BFA406FFC7B1FC39CB454EFC84"
+        },
+        {
+          "titulo": "Handbook of the Mammals of the World (2016)",
+          "url": "https://tb.plazi.org/GgServer/xhtml/7347878F8F343E41FAAAFC1EFB77FBEA"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Zootaxa (Plazi), material examinado: holótipo MN 72045 fêmea prenhe (25/03/2009), parátipos MN 72046 e UFPE 1709 fêmeas prenhes, UFPE 1708 e UFES 1184 machos; HMW vol. 6: 'no information' sobre reprodução | validador: conferido na fonte"
+      },
+      "id": "coandu-mirim-20",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/484962570/large.jpeg",
+          "alt": "Um ouriço de perfil no chão da mata, entre folhas verdes e galhos secos, à noite. Os espinhos das costas são escuros com pontas alaranjadas e amareladas, e o focinho rosado aponta para a direita.\n\nFoto: Gustavo Sandres (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/269705314"
+        },
+        "bluesky": {
+          "principal": "🦔 Coandu-mirim\n🔬 Coendou speratus\n🌳 Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 Pouco se sabe sobre sua reprodução: dos cinco exemplares usados para descrever a espécie, três eram fêmeas prenhes.",
+          "resposta": "📚 Fonte: Zootaxa (Pontes et al., 2013)\nhttps://tb.plazi.org/GgServer/xhtml/03B487BFA406FFC7B1FC39CB454EFC84\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/850984\n📷 Gustavo Sandres (CC BY-SA)"
+        },
+        "x": "🦔 Coandu-mirim (Coendou speratus)\n\n💡 Pouco se sabe sobre sua reprodução: dos cinco exemplares usados para descrever a espécie, três eram fêmeas prenhes.",
+        "threads": "🦔 Coandu-mirim\n🔬 Coendou speratus\n🌳 Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 O holótipo, o exemplar de referência da espécie, era uma fêmea adulta prenhe coletada em março de 2009, e outras duas fêmeas da série também estavam. Um manual de mamíferos de 2016 ainda registrava não haver informação sobre a reprodução.",
+        "mastodon": "🦔 Coandu-mirim\n🔬 Coendou speratus\n🌳 Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 O holótipo, o exemplar de referência da espécie, era uma fêmea adulta prenhe coletada em março de 2009, e outras duas fêmeas da série também estavam. Um manual de mamíferos de 2016 ainda registrava não haver informação sobre a reprodução.\n\n#BiodiversidadeBrasileira #Mamíferos #MataAtlântica",
+        "instagram": "🦔 Coandu-mirim\n🔬 Coendou speratus\n🌳 Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 O holótipo, o exemplar de referência da espécie, era uma fêmea adulta prenhe coletada em março de 2009, e outras duas fêmeas da série também estavam. Um manual de mamíferos de 2016 ainda registrava não haver informação sobre a reprodução.\n\n📚 Fontes:\nZootaxa (Pontes et al., 2013): https://tb.plazi.org/GgServer/xhtml/03B487BFA406FFC7B1FC39CB454EFC84\nHandbook of the Mammals of the World (2016): https://tb.plazi.org/GgServer/xhtml/7347878F8F343E41FAAAFC1EFB77FBEA\n📷 Gustavo Sandres (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #MataAtlântica"
+      }
+    },
+    {
+      "categoria": "como-ajudar",
+      "curto": "Achou um ouriço em casa ou no quintal? Não tente pegá-lo: chame a Polícia Ambiental (190) ou os Bombeiros (193).",
+      "longo": "Os espinhos se soltam com facilidade ao toque. Em Alagoas, a orientação é acionar o Batalhão de Polícia Ambiental, com apoio dos Bombeiros. Foi assim que o coandu-mirim de Garanhuns foi recolhido e devolvido a uma mata protegida.",
+      "fontes": [
+        {
+          "titulo": "Tribuna do Sertão (2025)",
+          "url": "https://www.tribunadosertao.com.br/alagoas/2025/02/13/717507-bombeiros-resgatam-porco-espinho-encontrado-no-bairro-do-pinheiro-em-maceio"
+        },
+        {
+          "titulo": "Check List (Leal et al., 2017)",
+          "url": "https://doi.org/10.15560/13.6.951"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Tribuna do Sertão (Maceió): acionar o Batalhão de Polícia Ambiental pelo 190, Bombeiros (193) apoiam; espinhos se soltam ao toque (espécie do caso não identificada); Check List 2017: bombeiros recolheram o animal de Garanhuns e ele foi solto na Fazenda Mata do Mel"
+      },
+      "id": "coandu-mirim-21",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/60025725/large.jpeg",
+          "alt": "Um ouriço de costas, agarrado a um galho de árvore com a cauda longa pendurada e a ponta enrolada. O corpo é coberto de espinhos escuros com pontas claras, e a cabeça está voltada para baixo, entre folhas verdes iluminadas pelo sol.\n\nFoto: Carlos Otávio Gussoni (CC BY), via iNaturalist: https://www.inaturalist.org/observations/37815492"
+        },
+        "bluesky": {
+          "principal": "🦔 Coandu-mirim\n🔬 Coendou speratus\n🌳 Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 Achou um ouriço em casa ou no quintal? Não tente pegá-lo: chame a Polícia Ambiental (190) ou os Bombeiros (193).",
+          "resposta": "📚 Fonte: Tribuna do Sertão (2025)\nhttps://www.tribunadosertao.com.br/alagoas/2025/02/13/717507-bombeiros-resgatam-porco-espinho-encontrado-no-bairro-do-pinheiro-em-maceio\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/850984\n📷 Carlos Otávio Gussoni (CC BY)"
+        },
+        "x": "🦔 Coandu-mirim (Coendou speratus)\n\n💡 Achou um ouriço em casa ou no quintal? Não tente pegá-lo: chame a Polícia Ambiental (190) ou os Bombeiros (193).",
+        "threads": "🦔 Coandu-mirim\n🔬 Coendou speratus\n🌳 Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 Os espinhos se soltam com facilidade ao toque. Em Alagoas, a orientação é acionar o Batalhão de Polícia Ambiental, com apoio dos Bombeiros. Foi assim que o coandu-mirim de Garanhuns foi recolhido e devolvido a uma mata protegida.",
+        "mastodon": "🦔 Coandu-mirim\n🔬 Coendou speratus\n🌳 Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 Os espinhos se soltam com facilidade ao toque. Em Alagoas, a orientação é acionar o Batalhão de Polícia Ambiental, com apoio dos Bombeiros. Foi assim que o coandu-mirim de Garanhuns foi recolhido e devolvido a uma mata protegida.\n\n#BiodiversidadeBrasileira #Mamíferos #MataAtlântica",
+        "instagram": "🦔 Coandu-mirim\n🔬 Coendou speratus\n🌳 Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 Os espinhos se soltam com facilidade ao toque. Em Alagoas, a orientação é acionar o Batalhão de Polícia Ambiental, com apoio dos Bombeiros. Foi assim que o coandu-mirim de Garanhuns foi recolhido e devolvido a uma mata protegida.\n\n📚 Fontes:\nTribuna do Sertão (2025): https://www.tribunadosertao.com.br/alagoas/2025/02/13/717507-bombeiros-resgatam-porco-espinho-encontrado-no-bairro-do-pinheiro-em-maceio\nCheck List (Leal et al., 2017): https://doi.org/10.15560/13.6.951\n📷 Carlos Otávio Gussoni (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #MataAtlântica"
+      }
+    }
+  ],
+  "atualizado_em": "2026-12-10",
+  "inaturalist_taxon_id": 850984,
+  "ids": {
+    "jbrj": "181075",
+    "inaturalist": 850984,
+    "wikidata": "Q14942983"
+  },
+  "ficha": {
+    "dieta": {
+      "valor": "frugívoro, folívoro",
+      "fontes": [
+        {
+          "titulo": "Lista de Mamíferos do Brasil (SBMz)",
+          "url": "https://doi.org/10.5281/zenodo.18378485",
+          "licenca": "CC BY 4.0",
+          "versao": "v2025-1 (31/12/2025, publicada em jan/2026)"
+        }
+      ],
+      "origem": "base"
+    },
+    "verificacao": {
+      "status": "pendente",
+      "nota": "Preenchida por script (lotes/enriquecer.mjs) a partir de fontes/base/atributos.jsonl; valores das bases citadas, ainda não conferidos.",
+      "origem": "base"
+    }
+  }
+}

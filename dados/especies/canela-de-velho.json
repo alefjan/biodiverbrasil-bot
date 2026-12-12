@@ -1,0 +1,626 @@
+{
+  "id": "canela-de-velho",
+  "nome": "canela-de-velho",
+  "artigo": "a",
+  "cientifico": "Miconia albicans",
+  "grupo": "planta",
+  "emoji": "🌿",
+  "tipo": "conhecida",
+  "outros_nomes": [
+    "abranda-fogo (RJ)",
+    "camará-mirim (ES)"
+  ],
+  "biomas": [
+    "Amazônia",
+    "Caatinga",
+    "Cerrado",
+    "Mata Atlântica"
+  ],
+  "endemica_brasil": false,
+  "status_brasil": {
+    "sigla": "NE",
+    "fonte": {
+      "titulo": "Portaria GM/MMA 1.783/2026",
+      "url": "https://dados.mma.gov.br/dataset/41a79b71-445f-4a6a-8c70-d46af991292a/resource/c724ad59-cf6d-4cf8-a513-997e927260e2/download/portaria_gm_mma_1783_2026_dou.pdf"
+    },
+    "nota": "Não consta da lista nacional da flora ameaçada vigente (Portaria GM/MMA 1.783/2026; busca no texto extraído do PDF em 10/12/2026, onde o OCR grafa o gênero como 'Oiconia' e há 20 Miconia, nenhuma albicans). Não achei avaliação nacional LC aberta no CNCFlora, por isso NE. A Flora e Funga do Brasil bloqueia acesso automático (desafio anti-robô); nome aceito, distribuição e endemismo conferidos no cache local da Flora e Funga (JBRJ, id 9668, nome aceito Miconia albicans (Sw.) Steud.; a grafia (Sw.) Triana aparece como sinônimo ilegítimo): nativa, não endêmica, com domínios Amazônia, Caatinga, Cerrado e Mata Atlântica e ocorrência em 25 UFs. Forma de vida: arbusto ou árvore pequena (arvoreta de até 3 m, segundo Allenspach e Dias 2012)."
+  },
+  "fotos": [
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/592949770/large.jpg",
+      "autor": "Donald Davesne",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/327308395",
+      "largura": 1365,
+      "altura": 2048,
+      "descricao": "Um ramo esbranquiçado ergue um cacho de botões florais pequenos e rosados, em ramificações curvas, acima de folhas verdes, grandes e lustrosas, algumas com furos. O fundo é de mata seca desfocada."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/333524435/large.jpg",
+      "autor": "Cecilia Arguelo",
+      "licenca": "cc0",
+      "link": "https://www.inaturalist.org/observations/190281950",
+      "largura": 1536,
+      "altura": 2048,
+      "descricao": "Close de um cacho de bolinhas acinzentadas com a abertura rosa-avermelhada, algumas com restos secos de flores, presas a ramos claros e ramificados. Ao fundo, folhas grandes desfocadas."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/278545669/large.jpeg",
+      "autor": "Daniel Schelesky",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/161160201",
+      "largura": 2048,
+      "altura": 1536,
+      "descricao": "Um arbusto baixo, de folhas alongadas verde-escuras e brilhantes por cima, com a borda e o verso esbranquiçados. Um ramo claro com botões sai para o lado, e o chão é de terra vermelha com capim seco."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/586209605/large.jpg",
+      "autor": "Thomaz Ricardo Favreto Sinani",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/323930340",
+      "largura": 1347,
+      "altura": 1347,
+      "descricao": "Close de flores brancas pequenas, com pétalas enroladas e estames curvos, e um estilete fino que se projeta para fora. À direita, botões arredondados com pelos acastanhados."
+    }
+  ],
+  "fatos": [
+    {
+      "id": "canela-de-velho-01",
+      "categoria": "reproducao",
+      "curto": "Forma sementes sem fecundação: o pólen da canela-de-velho não é viável.",
+      "longo": "Um estudo da Unicamp descreveu a espécie como de agamospermia obrigatória: o embrião surge dentro do óvulo, a partir da oosfera ou de uma sinérgide, sem fecundação. O pólen foi inviável tanto em populações do Cerrado quanto da Mata Atlântica.",
+      "fontes": [
+        {
+          "titulo": "Unicamp – dissertação (Cortez, 2007)",
+          "url": "https://bv.fapesp.br/en/dissertacoes-teses/212155/embriology-of-miconia-albicans-sw-melastomataceae-agam",
+          "trecho": "Miconia albicans (Melastomataceae) is a species with diplosporic obligate agamospermy and no pollen viability in \"Cerrado\" and Atlantic Forest vegetations.",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo da dissertação de Priscila A. Cortez (Unicamp, 2007), na Biblioteca Virtual da FAPESP: agamospermia diplospórica obrigatória; pólen inviável no Cerrado e na Mata Atlântica; embriões originados da oosfera ou de uma das sinérgides"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/592949770/large.jpg",
+          "alt": "Um ramo esbranquiçado ergue um cacho de botões florais pequenos e rosados, em ramificações curvas, acima de folhas verdes, grandes e lustrosas, algumas com furos. O fundo é de mata seca desfocada.\n\nFoto: Donald Davesne (CC BY), via iNaturalist: https://www.inaturalist.org/observations/327308395"
+        },
+        "bluesky": {
+          "principal": "🌿 Canela-de-velho\n🔬 Miconia albicans\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Forma sementes sem fecundação: o pólen da canela-de-velho não é viável.",
+          "resposta": "📚 Fonte: Unicamp – dissertação (Cortez, 2007)\nhttps://bv.fapesp.br/en/dissertacoes-teses/212155/embriology-of-miconia-albicans-sw-melastomataceae-agam\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/285566\n📷 Donald Davesne (CC BY)"
+        },
+        "x": "🌿 Canela-de-velho (Miconia albicans)\n\n💡 Forma sementes sem fecundação: o pólen da canela-de-velho não é viável.",
+        "threads": "🌿 Canela-de-velho\n🔬 Miconia albicans\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Um estudo da Unicamp descreveu a espécie como de agamospermia obrigatória: o embrião surge dentro do óvulo, a partir da oosfera ou de uma sinérgide, sem fecundação. O pólen foi inviável tanto em populações do Cerrado quanto da Mata Atlântica.",
+        "mastodon": "🌿 Canela-de-velho\n🔬 Miconia albicans\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Um estudo da Unicamp descreveu a espécie como de agamospermia obrigatória: o embrião surge dentro do óvulo, a partir da oosfera ou de uma sinérgide, sem fecundação. O pólen foi inviável tanto em populações do Cerrado quanto da Mata Atlântica.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌿 Canela-de-velho\n🔬 Miconia albicans\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Um estudo da Unicamp descreveu a espécie como de agamospermia obrigatória: o embrião surge dentro do óvulo, a partir da oosfera ou de uma sinérgide, sem fecundação. O pólen foi inviável tanto em populações do Cerrado quanto da Mata Atlântica.\n\n📚 Fontes:\nUnicamp – dissertação (Cortez, 2007): https://bv.fapesp.br/en/dissertacoes-teses/212155/embriology-of-miconia-albicans-sw-melastomataceae-agam\n📷 Donald Davesne (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "canela-de-velho-02",
+      "categoria": "curiosidade",
+      "curto": "De 19 amostras vendidas como canela-de-velho em feiras de Minas Gerais, 8 eram de outras espécies.",
+      "longo": "Pesquisadores da UFMG acharam três plantas parecidas no lugar dela: Miconia macrothyrsa, M. rubiginosa e M. cinerascens. No Cerrado há 13 espécies semelhantes à canela-de-velho, e a confusão acontece até entre especialistas.",
+      "fontes": [
+        {
+          "titulo": "Caderno de Ciências Agrárias (UFMG, 2022)",
+          "url": "https://periodicos.ufmg.br/index.php/ccaufmg/article/download/38438/31112/135828",
+          "trecho": "four distinct species were recognized: M. albicans (11), M. macrothyrsa (4), M. rubiginosa (3), and M. cinerascens (1).",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Iglesias e Fonseca 2022 (UFMG, Montes Claros): 19 amostras de feiras de seis municípios de MG; 11 eram M. albicans; 13 espécies similares no Cerrado; erros de identificação 'inclusive por especialistas' (resumo)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/333524435/large.jpg",
+          "alt": "Close de um cacho de bolinhas acinzentadas com a abertura rosa-avermelhada, algumas com restos secos de flores, presas a ramos claros e ramificados. Ao fundo, folhas grandes desfocadas.\n\nFoto: Cecilia Arguelo (CC0), via iNaturalist: https://www.inaturalist.org/observations/190281950"
+        },
+        "bluesky": {
+          "principal": "🌿 Canela-de-velho\n🔬 Miconia albicans\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 De 19 amostras vendidas como canela-de-velho em feiras de Minas Gerais, 8 eram de outras espécies.",
+          "resposta": "📚 Fonte: Caderno de Ciências Agrárias (UFMG, 2022)\nhttps://periodicos.ufmg.br/index.php/ccaufmg/article/download/38438/31112/135828\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/285566\n📷 Cecilia Arguelo (CC0)"
+        },
+        "x": "🌿 Canela-de-velho (Miconia albicans)\n\n💡 De 19 amostras vendidas como canela-de-velho em feiras de Minas Gerais, 8 eram de outras espécies.",
+        "threads": "🌿 Canela-de-velho\n🔬 Miconia albicans\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Pesquisadores da UFMG acharam três plantas parecidas no lugar dela: Miconia macrothyrsa, M. rubiginosa e M. cinerascens. No Cerrado há 13 espécies semelhantes à canela-de-velho, e a confusão acontece até entre especialistas.",
+        "mastodon": "🌿 Canela-de-velho\n🔬 Miconia albicans\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Pesquisadores da UFMG acharam três plantas parecidas no lugar dela: Miconia macrothyrsa, M. rubiginosa e M. cinerascens. No Cerrado há 13 espécies semelhantes à canela-de-velho, e a confusão acontece até entre especialistas.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌿 Canela-de-velho\n🔬 Miconia albicans\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Pesquisadores da UFMG acharam três plantas parecidas no lugar dela: Miconia macrothyrsa, M. rubiginosa e M. cinerascens. No Cerrado há 13 espécies semelhantes à canela-de-velho, e a confusão acontece até entre especialistas.\n\n📚 Fontes:\nCaderno de Ciências Agrárias (UFMG, 2022): https://periodicos.ufmg.br/index.php/ccaufmg/article/download/38438/31112/135828\n📷 Cecilia Arguelo (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "canela-de-velho-03",
+      "categoria": "curiosidade",
+      "curto": "Durante um estudo, saguis capturaram um sanhaço que comia frutos de uma canela-de-velho.",
+      "longo": "Três saguis adultos entraram na copa densa da arvoreta às 6h45, quando muitos sanhaços a visitavam. Minutos depois, um deles saiu com a ave morta e a comeu numa árvore vizinha, mais alta.",
+      "fontes": [
+        {
+          "titulo": "Brazilian Journal of Biology (Allenspach e Dias, 2012)",
+          "url": "https://www.scielo.br/j/bjb/a/yLT5hKVqNKjj5Vwk9sW75hr/?lang=en",
+          "trecho": "During the survey, the predation of a Tangara sayaca that was consuming M. albicans fruits, by a Callithrix jaccus (Linnaeus) (Cebidae) was observed.",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Allenspach e Dias 2012 (SciELO, texto completo), seção Resultados: sagui (Callithrix jacchus) predando sanhaço (Tangara sayaca); três saguis adultos às 6h45; ave levada para árvore vizinha de cerca de 5 m. Os nomes populares sagui e sanhaço são tradução dos nomes científicos citados"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/278545669/large.jpeg",
+          "alt": "Um arbusto baixo, de folhas alongadas verde-escuras e brilhantes por cima, com a borda e o verso esbranquiçados. Um ramo claro com botões sai para o lado, e o chão é de terra vermelha com capim seco.\n\nFoto: Daniel Schelesky (CC BY), via iNaturalist: https://www.inaturalist.org/observations/161160201"
+        },
+        "bluesky": {
+          "principal": "🌿 Canela-de-velho\n🔬 Miconia albicans\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Durante um estudo, saguis capturaram um sanhaço que comia frutos de uma canela-de-velho.",
+          "resposta": "📚 Fonte: Brazilian Journal of Biology (Allenspach e Dias, 2012)\nhttps://www.scielo.br/j/bjb/a/yLT5hKVqNKjj5Vwk9sW75hr/?lang=en\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/285566\n📷 Daniel Schelesky (CC BY)"
+        },
+        "x": "🌿 Canela-de-velho (Miconia albicans)\n\n💡 Durante um estudo, saguis capturaram um sanhaço que comia frutos de uma canela-de-velho.",
+        "threads": "🌿 Canela-de-velho\n🔬 Miconia albicans\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Três saguis adultos entraram na copa densa da arvoreta às 6h45, quando muitos sanhaços a visitavam. Minutos depois, um deles saiu com a ave morta e a comeu numa árvore vizinha, mais alta.",
+        "mastodon": "🌿 Canela-de-velho\n🔬 Miconia albicans\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Três saguis adultos entraram na copa densa da arvoreta às 6h45, quando muitos sanhaços a visitavam. Minutos depois, um deles saiu com a ave morta e a comeu numa árvore vizinha, mais alta.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌿 Canela-de-velho\n🔬 Miconia albicans\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Três saguis adultos entraram na copa densa da arvoreta às 6h45, quando muitos sanhaços a visitavam. Minutos depois, um deles saiu com a ave morta e a comeu numa árvore vizinha, mais alta.\n\n📚 Fontes:\nBrazilian Journal of Biology (Allenspach e Dias, 2012): https://www.scielo.br/j/bjb/a/yLT5hKVqNKjj5Vwk9sW75hr/?lang=en\n📷 Daniel Schelesky (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "canela-de-velho-04",
+      "categoria": "recorde",
+      "curto": "Uma só arvoreta, de 1,5 a 3 metros, pode carregar de 600 a 9.000 frutos.",
+      "longo": "No estudo, feito num cerrado de São Carlos (SP), as arvoretas mais altas receberam mais visitas de aves; a quantidade de frutos disponíveis não fez diferença.",
+      "fontes": [
+        {
+          "titulo": "Brazilian Journal of Biology (Allenspach e Dias, 2012)",
+          "url": "https://www.scielo.br/j/bjb/a/yLT5hKVqNKjj5Vwk9sW75hr/?lang=en",
+          "trecho": "Miconia albicans treelets used for focal observations varied from 1.5 to 3.0 m, and hold between 600 and 9000 available fruits (ripe and immature).",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Allenspach e Dias 2012, Resultados: oito arvoretas focais de 1,5 a 3 m com 600 a 9.000 frutos; correlação entre altura e visitas, sem correlação com frutos disponíveis"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/586209605/large.jpg",
+          "alt": "Close de flores brancas pequenas, com pétalas enroladas e estames curvos, e um estilete fino que se projeta para fora. À direita, botões arredondados com pelos acastanhados.\n\nFoto: Thomaz Ricardo Favreto Sinani (CC BY), via iNaturalist: https://www.inaturalist.org/observations/323930340"
+        },
+        "bluesky": {
+          "principal": "🌿 Canela-de-velho\n🔬 Miconia albicans\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Uma só arvoreta, de 1,5 a 3 metros, pode carregar de 600 a 9.000 frutos.",
+          "resposta": "📚 Fonte: Brazilian Journal of Biology (Allenspach e Dias, 2012)\nhttps://www.scielo.br/j/bjb/a/yLT5hKVqNKjj5Vwk9sW75hr/?lang=en\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/285566\n📷 Thomaz Ricardo Favreto Sinani (CC BY)"
+        },
+        "x": "🌿 Canela-de-velho (Miconia albicans)\n\n💡 Uma só arvoreta, de 1,5 a 3 metros, pode carregar de 600 a 9.000 frutos.",
+        "threads": "🌿 Canela-de-velho\n🔬 Miconia albicans\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 No estudo, feito num cerrado de São Carlos (SP), as arvoretas mais altas receberam mais visitas de aves; a quantidade de frutos disponíveis não fez diferença.",
+        "mastodon": "🌿 Canela-de-velho\n🔬 Miconia albicans\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 No estudo, feito num cerrado de São Carlos (SP), as arvoretas mais altas receberam mais visitas de aves; a quantidade de frutos disponíveis não fez diferença.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌿 Canela-de-velho\n🔬 Miconia albicans\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 No estudo, feito num cerrado de São Carlos (SP), as arvoretas mais altas receberam mais visitas de aves; a quantidade de frutos disponíveis não fez diferença.\n\n📚 Fontes:\nBrazilian Journal of Biology (Allenspach e Dias, 2012): https://www.scielo.br/j/bjb/a/yLT5hKVqNKjj5Vwk9sW75hr/?lang=en\n📷 Thomaz Ricardo Favreto Sinani (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "canela-de-velho-05",
+      "categoria": "ciencia",
+      "curto": "Folhas velhas e casca acumulam mais alumínio que as folhas maduras, um possível jeito de a planta se livrar do metal.",
+      "longo": "Para os autores do estudo, publicado na revista Flora, a espécie usa as folhas senescentes, que estão envelhecendo, e a casca para eliminar alumínio da planta.",
+      "fontes": [
+        {
+          "titulo": "Flora (Timpone e Habermann, 2022)",
+          "url": "https://repositorio.unesp.br/entities/publication/94bb9f5d-806b-4a86-9333-866b0b2bde36",
+          "trecho": "Senescent leaf and bark accumulated more Al than mature leaves",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo de Timpone e Habermann 2022 (Flora, v. 289) no repositório da Unesp: folha senescente e casca acumulam mais Al que folhas maduras; sugere uso dessas estruturas para eliminar Al"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/592949770/large.jpg",
+          "alt": "Um ramo esbranquiçado ergue um cacho de botões florais pequenos e rosados, em ramificações curvas, acima de folhas verdes, grandes e lustrosas, algumas com furos. O fundo é de mata seca desfocada.\n\nFoto: Donald Davesne (CC BY), via iNaturalist: https://www.inaturalist.org/observations/327308395"
+        },
+        "bluesky": {
+          "principal": "🌿 Canela-de-velho\n🔬 Miconia albicans\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Folhas velhas e casca acumulam mais alumínio que as folhas maduras, um possível jeito de a planta se livrar do metal.",
+          "resposta": "📚 Fonte: Flora (Timpone e Habermann, 2022)\nhttps://repositorio.unesp.br/entities/publication/94bb9f5d-806b-4a86-9333-866b0b2bde36\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/285566\n📷 Donald Davesne (CC BY)"
+        },
+        "x": "🌿 Canela-de-velho (Miconia albicans)\n\n💡 Folhas velhas e casca acumulam mais alumínio que as folhas maduras, um possível jeito de a planta se livrar do metal.",
+        "threads": "🌿 Canela-de-velho\n🔬 Miconia albicans\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Para os autores do estudo, publicado na revista Flora, a espécie usa as folhas senescentes, que estão envelhecendo, e a casca para eliminar alumínio da planta.",
+        "mastodon": "🌿 Canela-de-velho\n🔬 Miconia albicans\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Para os autores do estudo, publicado na revista Flora, a espécie usa as folhas senescentes, que estão envelhecendo, e a casca para eliminar alumínio da planta.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌿 Canela-de-velho\n🔬 Miconia albicans\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Para os autores do estudo, publicado na revista Flora, a espécie usa as folhas senescentes, que estão envelhecendo, e a casca para eliminar alumínio da planta.\n\n📚 Fontes:\nFlora (Timpone e Habermann, 2022): https://repositorio.unesp.br/entities/publication/94bb9f5d-806b-4a86-9333-866b0b2bde36\n📷 Donald Davesne (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "canela-de-velho-06",
+      "categoria": "papel-ecologico",
+      "curto": "Nem toda ave que visita ajuda: comedoras de grãos, como tiziu e coleirinho, tiram as sementes e jogam fora a polpa.",
+      "longo": "Por isso, os autores acham que elas não são boas dispersoras. Já aves mais pesadas, como o sabiá-do-campo e as pombas, responderam por boa parte dos frutos comidos.",
+      "fontes": [
+        {
+          "titulo": "Brazilian Journal of Biology (Allenspach e Dias, 2012)",
+          "url": "https://www.scielo.br/j/bjb/a/yLT5hKVqNKjj5Vwk9sW75hr/?lang=en",
+          "trecho": "they were seen in the majority of the visits taking the seeds out of the fruits and rejecting pulp and skin.",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Allenspach e Dias 2012: Emberizidae (Sporophila caerulescens = coleirinho, Volatinia jacarina = tiziu, Zonotrichia capensis) tiravam as sementes e rejeitavam polpa e casca, provavelmente não boas dispersoras; Mimidae (Mimus saturninus = sabiá-do-campo) e Columbidae, mais pesadas, responderam por muitos frutos consumidos (resumo). Nomes populares traduzidos dos científicos citados"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/333524435/large.jpg",
+          "alt": "Close de um cacho de bolinhas acinzentadas com a abertura rosa-avermelhada, algumas com restos secos de flores, presas a ramos claros e ramificados. Ao fundo, folhas grandes desfocadas.\n\nFoto: Cecilia Arguelo (CC0), via iNaturalist: https://www.inaturalist.org/observations/190281950"
+        },
+        "bluesky": {
+          "principal": "🌿 Canela-de-velho\n🔬 Miconia albicans\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Nem toda ave que visita ajuda: comedoras de grãos, como tiziu e coleirinho, tiram as sementes e jogam fora a polpa.",
+          "resposta": "📚 Fonte: Brazilian Journal of Biology (Allenspach e Dias, 2012)\nhttps://www.scielo.br/j/bjb/a/yLT5hKVqNKjj5Vwk9sW75hr/?lang=en\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/285566\n📷 Cecilia Arguelo (CC0)"
+        },
+        "x": "🌿 Canela-de-velho (Miconia albicans)\n\n💡 Nem toda ave que visita ajuda: comedoras de grãos, como tiziu e coleirinho, tiram as sementes e jogam fora a polpa.",
+        "threads": "🌿 Canela-de-velho\n🔬 Miconia albicans\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Por isso, os autores acham que elas não são boas dispersoras. Já aves mais pesadas, como o sabiá-do-campo e as pombas, responderam por boa parte dos frutos comidos.",
+        "mastodon": "🌿 Canela-de-velho\n🔬 Miconia albicans\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Por isso, os autores acham que elas não são boas dispersoras. Já aves mais pesadas, como o sabiá-do-campo e as pombas, responderam por boa parte dos frutos comidos.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌿 Canela-de-velho\n🔬 Miconia albicans\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Por isso, os autores acham que elas não são boas dispersoras. Já aves mais pesadas, como o sabiá-do-campo e as pombas, responderam por boa parte dos frutos comidos.\n\n📚 Fontes:\nBrazilian Journal of Biology (Allenspach e Dias, 2012): https://www.scielo.br/j/bjb/a/yLT5hKVqNKjj5Vwk9sW75hr/?lang=en\n📷 Cecilia Arguelo (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "canela-de-velho-07",
+      "categoria": "cultura",
+      "curto": "Virou a planta medicinal da moda no Cerrado: suas folhas são vendidas para chá, usado sobretudo contra o reumatismo.",
+      "longo": "Comunidades do Cerrado usam o chá também para problemas digestivos. O nome canela-de-velho ganhou propaganda e vídeos na internet, alguns mostrando a planta errada.",
+      "fontes": [
+        {
+          "titulo": "Caderno de Ciências Agrárias (UFMG, 2022)",
+          "url": "https://periodicos.ufmg.br/index.php/ccaufmg/article/download/38438/31112/135828",
+          "trecho": "the leaf infusion of M. albicans has been widely used by cerrado communities to relief digestive disturbances and mainly rheumatism",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Iglesias e Fonseca 2022, Introdução ('the trend medicinal plant in the Brazilian cerrado'; chá para distúrbios digestivos e principalmente reumatismo) e Aspectos farmacológicos (propaganda digital e vídeos, alguns com a planta mal identificada)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/278545669/large.jpeg",
+          "alt": "Um arbusto baixo, de folhas alongadas verde-escuras e brilhantes por cima, com a borda e o verso esbranquiçados. Um ramo claro com botões sai para o lado, e o chão é de terra vermelha com capim seco.\n\nFoto: Daniel Schelesky (CC BY), via iNaturalist: https://www.inaturalist.org/observations/161160201"
+        },
+        "bluesky": {
+          "principal": "🌿 Canela-de-velho\n🔬 Miconia albicans\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Virou a planta medicinal da moda no Cerrado: suas folhas são vendidas para chá, usado sobretudo contra o reumatismo.",
+          "resposta": "📚 Fonte: Caderno de Ciências Agrárias (UFMG, 2022)\nhttps://periodicos.ufmg.br/index.php/ccaufmg/article/download/38438/31112/135828\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/285566\n📷 Daniel Schelesky (CC BY)"
+        },
+        "x": "🌿 Canela-de-velho (Miconia albicans)\n\n💡 Virou a planta medicinal da moda no Cerrado: suas folhas são vendidas para chá, usado sobretudo contra o reumatismo.",
+        "threads": "🌿 Canela-de-velho\n🔬 Miconia albicans\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Comunidades do Cerrado usam o chá também para problemas digestivos. O nome canela-de-velho ganhou propaganda e vídeos na internet, alguns mostrando a planta errada.",
+        "mastodon": "🌿 Canela-de-velho\n🔬 Miconia albicans\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Comunidades do Cerrado usam o chá também para problemas digestivos. O nome canela-de-velho ganhou propaganda e vídeos na internet, alguns mostrando a planta errada.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌿 Canela-de-velho\n🔬 Miconia albicans\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Comunidades do Cerrado usam o chá também para problemas digestivos. O nome canela-de-velho ganhou propaganda e vídeos na internet, alguns mostrando a planta errada.\n\n📚 Fontes:\nCaderno de Ciências Agrárias (UFMG, 2022): https://periodicos.ufmg.br/index.php/ccaufmg/article/download/38438/31112/135828\n📷 Daniel Schelesky (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "canela-de-velho-08",
+      "categoria": "papel-ecologico",
+      "curto": "Dezenove espécies de aves foram vistas comendo seus frutos num cerrado de São Carlos (SP).",
+      "longo": "Em 96 horas de observação, só aves comeram os frutos, em 212 visitas. As visitas foram mais frequentes entre 6h e 7h da manhã e diminuíram ao longo do dia.",
+      "fontes": [
+        {
+          "titulo": "Brazilian Journal of Biology (Allenspach e Dias, 2012)",
+          "url": "https://www.scielo.br/j/bjb/a/yLT5hKVqNKjj5Vwk9sW75hr/?lang=en",
+          "trecho": "Only birds were observed consuming M. albicans fruits. A total of 212 visits with fruit consumption were registered, performed by 19 bird species, from eight families",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Allenspach e Dias 2012: resumo (19 espécies em 96 h) e Resultados (só aves; 212 visitas; pico de 5,4 visitas/h entre 6h e 7h, mínimo entre 17h e 18h)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/586209605/large.jpg",
+          "alt": "Close de flores brancas pequenas, com pétalas enroladas e estames curvos, e um estilete fino que se projeta para fora. À direita, botões arredondados com pelos acastanhados.\n\nFoto: Thomaz Ricardo Favreto Sinani (CC BY), via iNaturalist: https://www.inaturalist.org/observations/323930340"
+        },
+        "bluesky": {
+          "principal": "🌿 Canela-de-velho\n🔬 Miconia albicans\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Dezenove espécies de aves foram vistas comendo seus frutos num cerrado de São Carlos (SP).",
+          "resposta": "📚 Fonte: Brazilian Journal of Biology (Allenspach e Dias, 2012)\nhttps://www.scielo.br/j/bjb/a/yLT5hKVqNKjj5Vwk9sW75hr/?lang=en\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/285566\n📷 Thomaz Ricardo Favreto Sinani (CC BY)"
+        },
+        "x": "🌿 Canela-de-velho (Miconia albicans)\n\n💡 Dezenove espécies de aves foram vistas comendo seus frutos num cerrado de São Carlos (SP).",
+        "threads": "🌿 Canela-de-velho\n🔬 Miconia albicans\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Em 96 horas de observação, só aves comeram os frutos, em 212 visitas. As visitas foram mais frequentes entre 6h e 7h da manhã e diminuíram ao longo do dia.",
+        "mastodon": "🌿 Canela-de-velho\n🔬 Miconia albicans\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Em 96 horas de observação, só aves comeram os frutos, em 212 visitas. As visitas foram mais frequentes entre 6h e 7h da manhã e diminuíram ao longo do dia.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌿 Canela-de-velho\n🔬 Miconia albicans\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Em 96 horas de observação, só aves comeram os frutos, em 212 visitas. As visitas foram mais frequentes entre 6h e 7h da manhã e diminuíram ao longo do dia.\n\n📚 Fontes:\nBrazilian Journal of Biology (Allenspach e Dias, 2012): https://www.scielo.br/j/bjb/a/yLT5hKVqNKjj5Vwk9sW75hr/?lang=en\n📷 Thomaz Ricardo Favreto Sinani (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "canela-de-velho-09",
+      "categoria": "aparencia",
+      "curto": "Os frutos são bolinhas de cerca de 6 mm, avermelhadas quando verdes e cor de jade quando maduras.",
+      "longo": "Cada fruto tem em média cerca de 19 sementes. São ricos em água (cerca de 77%) e carboidratos (cerca de 13%), mas pobres em proteína (cerca de 2%).",
+      "fontes": [
+        {
+          "titulo": "Brazilian Journal of Biology (Allenspach e Dias, 2012)",
+          "url": "https://www.scielo.br/j/bjb/a/yLT5hKVqNKjj5Vwk9sW75hr/?lang=en",
+          "trecho": "Its fruits are small and numerous rosy berries that become jade-green during ripening, with high levels of water and carbohydrates",
+          "acessado_em": "2026-12-10"
+        },
+        {
+          "titulo": "Caderno de Ciências Agrárias (UFMG, 2022)",
+          "url": "https://periodicos.ufmg.br/index.php/ccaufmg/article/download/38438/31112/135828",
+          "trecho": "Fruit unripe red; fruit ripe jade green.",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Allenspach e Dias 2012: Introdução (bagas rosadas que ficam verde-jade; água 76,63%, carboidratos 13,38%, proteína 2,17%, Maruyama et al. 2007) e Resultados (diâmetro 6,3 mm; média de 19,52 sementes por fruto); Iglesias e Fonseca 2022 (fruto imaturo vermelho, maduro verde-jade)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/592949770/large.jpg",
+          "alt": "Um ramo esbranquiçado ergue um cacho de botões florais pequenos e rosados, em ramificações curvas, acima de folhas verdes, grandes e lustrosas, algumas com furos. O fundo é de mata seca desfocada.\n\nFoto: Donald Davesne (CC BY), via iNaturalist: https://www.inaturalist.org/observations/327308395"
+        },
+        "bluesky": {
+          "principal": "🌿 Canela-de-velho\n🔬 Miconia albicans\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Os frutos são bolinhas de cerca de 6 mm, avermelhadas quando verdes e cor de jade quando maduras.",
+          "resposta": "📚 Fonte: Brazilian Journal of Biology (Allenspach e Dias, 2012)\nhttps://www.scielo.br/j/bjb/a/yLT5hKVqNKjj5Vwk9sW75hr/?lang=en\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/285566\n📷 Donald Davesne (CC BY)"
+        },
+        "x": "🌿 Canela-de-velho (Miconia albicans)\n\n💡 Os frutos são bolinhas de cerca de 6 mm, avermelhadas quando verdes e cor de jade quando maduras.",
+        "threads": "🌿 Canela-de-velho\n🔬 Miconia albicans\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Cada fruto tem em média cerca de 19 sementes. São ricos em água (cerca de 77%) e carboidratos (cerca de 13%), mas pobres em proteína (cerca de 2%).",
+        "mastodon": "🌿 Canela-de-velho\n🔬 Miconia albicans\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Cada fruto tem em média cerca de 19 sementes. São ricos em água (cerca de 77%) e carboidratos (cerca de 13%), mas pobres em proteína (cerca de 2%).\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌿 Canela-de-velho\n🔬 Miconia albicans\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Cada fruto tem em média cerca de 19 sementes. São ricos em água (cerca de 77%) e carboidratos (cerca de 13%), mas pobres em proteína (cerca de 2%).\n\n📚 Fontes:\nBrazilian Journal of Biology (Allenspach e Dias, 2012): https://www.scielo.br/j/bjb/a/yLT5hKVqNKjj5Vwk9sW75hr/?lang=en\nCaderno de Ciências Agrárias (UFMG, 2022): https://periodicos.ufmg.br/index.php/ccaufmg/article/download/38438/31112/135828\n📷 Donald Davesne (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "canela-de-velho-10",
+      "categoria": "ciencia",
+      "curto": "Não há testes clínicos que comprovem o uso medicinal, e a venda de um remédio chamado canela-de-velho foi proibida no Brasil.",
+      "longo": "Só um estudo indicou ação anti-inflamatória da espécie. Em concentrações altas, extratos dela se mostraram tóxicos para células em testes de laboratório.",
+      "fontes": [
+        {
+          "titulo": "Caderno de Ciências Agrárias (UFMG, 2022)",
+          "url": "https://periodicos.ufmg.br/index.php/ccaufmg/article/download/38438/31112/135828",
+          "trecho": "Therefore, the sale of the medicine called “canela-de-velho” has been banned in Brazil",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Iglesias e Fonseca 2022: resumo (só um estudo com atividade anti-inflamatória; citotoxicidade em concentrações altas; não há ensaios clínicos) e Introdução (venda do medicamento proibida, Ministério da Saúde 2018)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/333524435/large.jpg",
+          "alt": "Close de um cacho de bolinhas acinzentadas com a abertura rosa-avermelhada, algumas com restos secos de flores, presas a ramos claros e ramificados. Ao fundo, folhas grandes desfocadas.\n\nFoto: Cecilia Arguelo (CC0), via iNaturalist: https://www.inaturalist.org/observations/190281950"
+        },
+        "bluesky": {
+          "principal": "🌿 Canela-de-velho\n🔬 Miconia albicans\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Não há testes clínicos que comprovem o uso medicinal, e a venda de um remédio chamado canela-de-velho foi proibida no Brasil.",
+          "resposta": "📚 Fonte: Caderno de Ciências Agrárias (UFMG, 2022)\nhttps://periodicos.ufmg.br/index.php/ccaufmg/article/download/38438/31112/135828\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/285566\n📷 Cecilia Arguelo (CC0)"
+        },
+        "x": "🌿 Canela-de-velho (Miconia albicans)\n\n💡 Não há testes clínicos que comprovem o uso medicinal, e a venda de um remédio chamado canela-de-velho foi proibida no Brasil.",
+        "threads": "🌿 Canela-de-velho\n🔬 Miconia albicans\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Só um estudo indicou ação anti-inflamatória da espécie. Em concentrações altas, extratos dela se mostraram tóxicos para células em testes de laboratório.",
+        "mastodon": "🌿 Canela-de-velho\n🔬 Miconia albicans\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Só um estudo indicou ação anti-inflamatória da espécie. Em concentrações altas, extratos dela se mostraram tóxicos para células em testes de laboratório.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌿 Canela-de-velho\n🔬 Miconia albicans\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Só um estudo indicou ação anti-inflamatória da espécie. Em concentrações altas, extratos dela se mostraram tóxicos para células em testes de laboratório.\n\n📚 Fontes:\nCaderno de Ciências Agrárias (UFMG, 2022): https://periodicos.ufmg.br/index.php/ccaufmg/article/download/38438/31112/135828\n📷 Cecilia Arguelo (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "canela-de-velho-11",
+      "categoria": "cultura",
+      "curto": "No Rio de Janeiro é chamada de abranda-fogo, e no Espírito Santo, de camará-mirim.",
+      "longo": "No Rio, as folhas são usadas em banhos; no Espírito Santo, os frutos são comidos e a planta serve de lenha. No México, recebe o nome indígena paktesua e é usada contra inflamações na boca.",
+      "fontes": [
+        {
+          "titulo": "Caderno de Ciências Agrárias (UFMG, 2022)",
+          "url": "https://periodicos.ufmg.br/index.php/ccaufmg/article/download/38438/31112/135828",
+          "trecho": "In Espirito Santo, it is called “camará-mirim” (small camará) and is used for fruit consumption and firewood",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Iglesias e Fonseca 2022, Aspectos farmacológicos: 'abranda-fogo' no RJ (banhos; Maioli-Azevedo e Fonseca-Kruel 2007), 'camará-mirim' no ES (frutos e lenha; Crepaldi e Peixoto 2010), 'paktesua' no México (inflamações orais; Leonti et al. 2001)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/278545669/large.jpeg",
+          "alt": "Um arbusto baixo, de folhas alongadas verde-escuras e brilhantes por cima, com a borda e o verso esbranquiçados. Um ramo claro com botões sai para o lado, e o chão é de terra vermelha com capim seco.\n\nFoto: Daniel Schelesky (CC BY), via iNaturalist: https://www.inaturalist.org/observations/161160201"
+        },
+        "bluesky": {
+          "principal": "🌿 Canela-de-velho\n🔬 Miconia albicans\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 No Rio de Janeiro é chamada de abranda-fogo, e no Espírito Santo, de camará-mirim.",
+          "resposta": "📚 Fonte: Caderno de Ciências Agrárias (UFMG, 2022)\nhttps://periodicos.ufmg.br/index.php/ccaufmg/article/download/38438/31112/135828\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/285566\n📷 Daniel Schelesky (CC BY)"
+        },
+        "x": "🌿 Canela-de-velho (Miconia albicans)\n\n💡 No Rio de Janeiro é chamada de abranda-fogo, e no Espírito Santo, de camará-mirim.",
+        "threads": "🌿 Canela-de-velho\n🔬 Miconia albicans\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 No Rio, as folhas são usadas em banhos; no Espírito Santo, os frutos são comidos e a planta serve de lenha. No México, recebe o nome indígena paktesua e é usada contra inflamações na boca.",
+        "mastodon": "🌿 Canela-de-velho\n🔬 Miconia albicans\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 No Rio, as folhas são usadas em banhos; no Espírito Santo, os frutos são comidos e a planta serve de lenha. No México, recebe o nome indígena paktesua e é usada contra inflamações na boca.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌿 Canela-de-velho\n🔬 Miconia albicans\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 No Rio, as folhas são usadas em banhos; no Espírito Santo, os frutos são comidos e a planta serve de lenha. No México, recebe o nome indígena paktesua e é usada contra inflamações na boca.\n\n📚 Fontes:\nCaderno de Ciências Agrárias (UFMG, 2022): https://periodicos.ufmg.br/index.php/ccaufmg/article/download/38438/31112/135828\n📷 Daniel Schelesky (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "canela-de-velho-12",
+      "categoria": "papel-ecologico",
+      "curto": "A pomba Patagioenas picazuro foi a que mais comeu por visita: em média, cerca de 33 frutos de cada vez.",
+      "longo": "No estudo, quanto mais pesada a ave, mais frutos ela comia por visita. Na outra ponta, o pássaro Schistochlamys ruficapillus comeu em média 1,5 fruto por visita.",
+      "fontes": [
+        {
+          "titulo": "Brazilian Journal of Biology (Allenspach e Dias, 2012)",
+          "url": "https://www.scielo.br/j/bjb/a/yLT5hKVqNKjj5Vwk9sW75hr/?lang=en",
+          "trecho": "The average fruit consumption per visit varied from 1.5 fruit/visit ( Schistochlamys ruficapillus ) to 33.14 ( Patagioenas picazuro ).",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Allenspach e Dias 2012, Resultados: consumo médio por visita de 1,5 a 33,14 frutos; correlação entre massa corporal e consumo médio por visita (rs = 0,549)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/586209605/large.jpg",
+          "alt": "Close de flores brancas pequenas, com pétalas enroladas e estames curvos, e um estilete fino que se projeta para fora. À direita, botões arredondados com pelos acastanhados.\n\nFoto: Thomaz Ricardo Favreto Sinani (CC BY), via iNaturalist: https://www.inaturalist.org/observations/323930340"
+        },
+        "bluesky": {
+          "principal": "🌿 Canela-de-velho\n🔬 Miconia albicans\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 A pomba Patagioenas picazuro foi a que mais comeu por visita: em média, cerca de 33 frutos de cada vez.",
+          "resposta": "📚 Fonte: Brazilian Journal of Biology (Allenspach e Dias, 2012)\nhttps://www.scielo.br/j/bjb/a/yLT5hKVqNKjj5Vwk9sW75hr/?lang=en\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/285566\n📷 Thomaz Ricardo Favreto Sinani (CC BY)"
+        },
+        "x": "🌿 Canela-de-velho (Miconia albicans)\n\n💡 A pomba Patagioenas picazuro foi a que mais comeu por visita: em média, cerca de 33 frutos de cada vez.",
+        "threads": "🌿 Canela-de-velho\n🔬 Miconia albicans\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 No estudo, quanto mais pesada a ave, mais frutos ela comia por visita. Na outra ponta, o pássaro Schistochlamys ruficapillus comeu em média 1,5 fruto por visita.",
+        "mastodon": "🌿 Canela-de-velho\n🔬 Miconia albicans\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 No estudo, quanto mais pesada a ave, mais frutos ela comia por visita. Na outra ponta, o pássaro Schistochlamys ruficapillus comeu em média 1,5 fruto por visita.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌿 Canela-de-velho\n🔬 Miconia albicans\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 No estudo, quanto mais pesada a ave, mais frutos ela comia por visita. Na outra ponta, o pássaro Schistochlamys ruficapillus comeu em média 1,5 fruto por visita.\n\n📚 Fontes:\nBrazilian Journal of Biology (Allenspach e Dias, 2012): https://www.scielo.br/j/bjb/a/yLT5hKVqNKjj5Vwk9sW75hr/?lang=en\n📷 Thomaz Ricardo Favreto Sinani (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "canela-de-velho-13",
+      "categoria": "ciencia",
+      "curto": "Acumula alumínio nas folhas e nos frutos, como a maioria das espécies de Miconia já avaliadas.",
+      "longo": "Num estudo com a família, 82% das espécies do gênero avaliadas acumulavam alumínio. Pesquisadores da UFMG alertam que as folhas, usadas no chá, concentram o metal e que faltam dados sobre quanto dele vai para a infusão.",
+      "fontes": [
+        {
+          "titulo": "Caderno de Ciências Agrárias (UFMG, 2022)",
+          "url": "https://periodicos.ufmg.br/index.php/ccaufmg/article/download/38438/31112/135828",
+          "trecho": "M. albicans has a high concentration of aluminum in fruits (Pasta et al., 2019) and leaves (Haridasan and Araújo, 1988)",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Iglesias e Fonseca 2022, Aspectos farmacológicos (acúmulo comum em Miconia, 82% das espécies avaliadas, Jansen et al. 2002; alta concentração em frutos e folhas) e Conclusão (falta de informação sobre a concentração nas infusões)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/592949770/large.jpg",
+          "alt": "Um ramo esbranquiçado ergue um cacho de botões florais pequenos e rosados, em ramificações curvas, acima de folhas verdes, grandes e lustrosas, algumas com furos. O fundo é de mata seca desfocada.\n\nFoto: Donald Davesne (CC BY), via iNaturalist: https://www.inaturalist.org/observations/327308395"
+        },
+        "bluesky": {
+          "principal": "🌿 Canela-de-velho\n🔬 Miconia albicans\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Acumula alumínio nas folhas e nos frutos, como a maioria das espécies de Miconia já avaliadas.",
+          "resposta": "📚 Fonte: Caderno de Ciências Agrárias (UFMG, 2022)\nhttps://periodicos.ufmg.br/index.php/ccaufmg/article/download/38438/31112/135828\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/285566\n📷 Donald Davesne (CC BY)"
+        },
+        "x": "🌿 Canela-de-velho (Miconia albicans)\n\n💡 Acumula alumínio nas folhas e nos frutos, como a maioria das espécies de Miconia já avaliadas.",
+        "threads": "🌿 Canela-de-velho\n🔬 Miconia albicans\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Num estudo com a família, 82% das espécies do gênero avaliadas acumulavam alumínio. Pesquisadores da UFMG alertam que as folhas, usadas no chá, concentram o metal e que faltam dados sobre quanto dele vai para a infusão.",
+        "mastodon": "🌿 Canela-de-velho\n🔬 Miconia albicans\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Num estudo com a família, 82% das espécies do gênero avaliadas acumulavam alumínio. Pesquisadores da UFMG alertam que as folhas, usadas no chá, concentram o metal e que faltam dados sobre quanto dele vai para a infusão.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌿 Canela-de-velho\n🔬 Miconia albicans\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Num estudo com a família, 82% das espécies do gênero avaliadas acumulavam alumínio. Pesquisadores da UFMG alertam que as folhas, usadas no chá, concentram o metal e que faltam dados sobre quanto dele vai para a infusão.\n\n📚 Fontes:\nCaderno de Ciências Agrárias (UFMG, 2022): https://periodicos.ufmg.br/index.php/ccaufmg/article/download/38438/31112/135828\n📷 Donald Davesne (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "canela-de-velho-14",
+      "categoria": "habitat",
+      "curto": "Prefere solos ácidos e pobres e é comum em bordas de mata e áreas alteradas do Cerrado.",
+      "longo": "Também ocorre em vegetação secundária, afloramentos rochosos e formações do litoral. Em áreas de cerrado em regeneração, já foi vista em alta densidade.",
+      "fontes": [
+        {
+          "titulo": "Caderno de Ciências Agrárias (UFMG, 2022)",
+          "url": "https://periodicos.ufmg.br/index.php/ccaufmg/article/download/38438/31112/135828",
+          "trecho": "this group has a preference for acid soils which explains its frequency in dystrophic and nutrient-poor soils of the Cerrado",
+          "acessado_em": "2026-12-10"
+        },
+        {
+          "titulo": "Brazilian Journal of Biology (Allenspach e Dias, 2012)",
+          "url": "https://www.scielo.br/j/bjb/a/yLT5hKVqNKjj5Vwk9sW75hr/?lang=en",
+          "trecho": "occurring in cerrado secondary vegetation, rocky outcrops and coastal formations",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Iglesias e Fonseca 2022 (M. albicans e espécies parecidas associadas a vegetação secundária, bordas e áreas perturbadas; preferência por solos ácidos e pobres, Haridasan e Araújo 1988); Allenspach e Dias 2012, Introdução (vegetação secundária, afloramentos rochosos e formações costeiras, Goldenberg 2004; alta densidade em cerrado em regeneração, Neri et al. 2005)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/333524435/large.jpg",
+          "alt": "Close de um cacho de bolinhas acinzentadas com a abertura rosa-avermelhada, algumas com restos secos de flores, presas a ramos claros e ramificados. Ao fundo, folhas grandes desfocadas.\n\nFoto: Cecilia Arguelo (CC0), via iNaturalist: https://www.inaturalist.org/observations/190281950"
+        },
+        "bluesky": {
+          "principal": "🌿 Canela-de-velho\n🔬 Miconia albicans\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Prefere solos ácidos e pobres e é comum em bordas de mata e áreas alteradas do Cerrado.",
+          "resposta": "📚 Fonte: Caderno de Ciências Agrárias (UFMG, 2022)\nhttps://periodicos.ufmg.br/index.php/ccaufmg/article/download/38438/31112/135828\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/285566\n📷 Cecilia Arguelo (CC0)"
+        },
+        "x": "🌿 Canela-de-velho (Miconia albicans)\n\n💡 Prefere solos ácidos e pobres e é comum em bordas de mata e áreas alteradas do Cerrado.",
+        "threads": "🌿 Canela-de-velho\n🔬 Miconia albicans\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Também ocorre em vegetação secundária, afloramentos rochosos e formações do litoral. Em áreas de cerrado em regeneração, já foi vista em alta densidade.",
+        "mastodon": "🌿 Canela-de-velho\n🔬 Miconia albicans\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Também ocorre em vegetação secundária, afloramentos rochosos e formações do litoral. Em áreas de cerrado em regeneração, já foi vista em alta densidade.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌿 Canela-de-velho\n🔬 Miconia albicans\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Também ocorre em vegetação secundária, afloramentos rochosos e formações do litoral. Em áreas de cerrado em regeneração, já foi vista em alta densidade.\n\n📚 Fontes:\nCaderno de Ciências Agrárias (UFMG, 2022): https://periodicos.ufmg.br/index.php/ccaufmg/article/download/38438/31112/135828\nBrazilian Journal of Biology (Allenspach e Dias, 2012): https://www.scielo.br/j/bjb/a/yLT5hKVqNKjj5Vwk9sW75hr/?lang=en\n📷 Cecilia Arguelo (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "canela-de-velho-15",
+      "categoria": "reproducao",
+      "curto": "Em São Carlos (SP), floresceu de agosto a outubro e teve frutos maduros de outubro a janeiro, na época das chuvas.",
+      "longo": "As flores ficam abertas só por poucos dias. As plantas frutificam de forma sincronizada, o que pode ser uma estratégia para atrair as aves que dispersam as sementes.",
+      "fontes": [
+        {
+          "titulo": "Brazilian Journal of Biology (Allenspach e Dias, 2012)",
+          "url": "https://www.scielo.br/j/bjb/a/yLT5hKVqNKjj5Vwk9sW75hr/?lang=en",
+          "trecho": "Flowering occured between August and October",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Allenspach e Dias 2012: Resultados (floração de agosto a outubro; frutificação de outubro a janeiro, na estação chuvosa; flores abertas por poucos dias) e Discussão (alta sincronia; frutificação sincronizada pode aumentar a atração de frugívoros, Augspurger 1981)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/278545669/large.jpeg",
+          "alt": "Um arbusto baixo, de folhas alongadas verde-escuras e brilhantes por cima, com a borda e o verso esbranquiçados. Um ramo claro com botões sai para o lado, e o chão é de terra vermelha com capim seco.\n\nFoto: Daniel Schelesky (CC BY), via iNaturalist: https://www.inaturalist.org/observations/161160201"
+        },
+        "bluesky": {
+          "principal": "🌿 Canela-de-velho\n🔬 Miconia albicans\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Em São Carlos (SP), floresceu de agosto a outubro e teve frutos maduros de outubro a janeiro, na época das chuvas.",
+          "resposta": "📚 Fonte: Brazilian Journal of Biology (Allenspach e Dias, 2012)\nhttps://www.scielo.br/j/bjb/a/yLT5hKVqNKjj5Vwk9sW75hr/?lang=en\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/285566\n📷 Daniel Schelesky (CC BY)"
+        },
+        "x": "🌿 Canela-de-velho (Miconia albicans)\n\n💡 Em São Carlos (SP), floresceu de agosto a outubro e teve frutos maduros de outubro a janeiro, na época das chuvas.",
+        "threads": "🌿 Canela-de-velho\n🔬 Miconia albicans\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 As flores ficam abertas só por poucos dias. As plantas frutificam de forma sincronizada, o que pode ser uma estratégia para atrair as aves que dispersam as sementes.",
+        "mastodon": "🌿 Canela-de-velho\n🔬 Miconia albicans\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 As flores ficam abertas só por poucos dias. As plantas frutificam de forma sincronizada, o que pode ser uma estratégia para atrair as aves que dispersam as sementes.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌿 Canela-de-velho\n🔬 Miconia albicans\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 As flores ficam abertas só por poucos dias. As plantas frutificam de forma sincronizada, o que pode ser uma estratégia para atrair as aves que dispersam as sementes.\n\n📚 Fontes:\nBrazilian Journal of Biology (Allenspach e Dias, 2012): https://www.scielo.br/j/bjb/a/yLT5hKVqNKjj5Vwk9sW75hr/?lang=en\n📷 Daniel Schelesky (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "canela-de-velho-16",
+      "categoria": "aparencia",
+      "curto": "Os ramos e a face de baixo das folhas são cobertos de pelos esbranquiçados, finos como teia de aranha.",
+      "longo": "Esses pelos e os ramos cilíndricos diferenciam a canela-de-velho das espécies parecidas. O tamanho das folhas e o formato da planta variam muito de um ambiente para outro.",
+      "fontes": [
+        {
+          "titulo": "Caderno de Ciências Agrárias (UFMG, 2022)",
+          "url": "https://periodicos.ufmg.br/index.php/ccaufmg/article/download/38438/31112/135828",
+          "trecho": "Branches and leaf abaxial surface with indument whitish and trichomes arachnoid. Branches cylindrical.",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Iglesias e Fonseca 2022: diagnose de M. albicans (indumento esbranquiçado, tricomas aracnoides, ramos cilíndricos), Conclusão (caracteres que a distinguem) e Resultados (grande variação de tamanho de folha e arquitetura entre habitats, Silveira e Oliveira 2013). 'Aracnoide' = em forma de teia de aranha"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/586209605/large.jpg",
+          "alt": "Close de flores brancas pequenas, com pétalas enroladas e estames curvos, e um estilete fino que se projeta para fora. À direita, botões arredondados com pelos acastanhados.\n\nFoto: Thomaz Ricardo Favreto Sinani (CC BY), via iNaturalist: https://www.inaturalist.org/observations/323930340"
+        },
+        "bluesky": {
+          "principal": "🌿 Canela-de-velho\n🔬 Miconia albicans\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Os ramos e a face de baixo das folhas são cobertos de pelos esbranquiçados, finos como teia de aranha.",
+          "resposta": "📚 Fonte: Caderno de Ciências Agrárias (UFMG, 2022)\nhttps://periodicos.ufmg.br/index.php/ccaufmg/article/download/38438/31112/135828\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/285566\n📷 Thomaz Ricardo Favreto Sinani (CC BY)"
+        },
+        "x": "🌿 Canela-de-velho (Miconia albicans)\n\n💡 Os ramos e a face de baixo das folhas são cobertos de pelos esbranquiçados, finos como teia de aranha.",
+        "threads": "🌿 Canela-de-velho\n🔬 Miconia albicans\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Esses pelos e os ramos cilíndricos diferenciam a canela-de-velho das espécies parecidas. O tamanho das folhas e o formato da planta variam muito de um ambiente para outro.",
+        "mastodon": "🌿 Canela-de-velho\n🔬 Miconia albicans\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Esses pelos e os ramos cilíndricos diferenciam a canela-de-velho das espécies parecidas. O tamanho das folhas e o formato da planta variam muito de um ambiente para outro.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌿 Canela-de-velho\n🔬 Miconia albicans\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Esses pelos e os ramos cilíndricos diferenciam a canela-de-velho das espécies parecidas. O tamanho das folhas e o formato da planta variam muito de um ambiente para outro.\n\n📚 Fontes:\nCaderno de Ciências Agrárias (UFMG, 2022): https://periodicos.ufmg.br/index.php/ccaufmg/article/download/38438/31112/135828\n📷 Thomaz Ricardo Favreto Sinani (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "canela-de-velho-17",
+      "categoria": "conservacao",
+      "curto": "Pesquisadores sugerem que a canela-de-velho pode ser útil para recuperar áreas degradadas.",
+      "longo": "A sugestão vem de um estudo das aves que comem seus frutos num fragmento de cerrado em São Carlos (SP), uma área prejudicada por incêndios irregulares e pela invasão de capins exóticos.",
+      "fontes": [
+        {
+          "titulo": "Brazilian Journal of Biology (Allenspach e Dias, 2012)",
+          "url": "https://www.scielo.br/j/bjb/a/yLT5hKVqNKjj5Vwk9sW75hr/?lang=en",
+          "trecho": "Results suggest that M. albicans may be useful in the recovery of degraded areas.",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Allenspach e Dias 2012: resumo (útil na recuperação de áreas degradadas) e Material e Métodos (cerrado do campus da UFSCar comprometido por fogo irregular e invasão de Brachiaria e Melinis)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/592949770/large.jpg",
+          "alt": "Um ramo esbranquiçado ergue um cacho de botões florais pequenos e rosados, em ramificações curvas, acima de folhas verdes, grandes e lustrosas, algumas com furos. O fundo é de mata seca desfocada.\n\nFoto: Donald Davesne (CC BY), via iNaturalist: https://www.inaturalist.org/observations/327308395"
+        },
+        "bluesky": {
+          "principal": "🌿 Canela-de-velho\n🔬 Miconia albicans\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Pesquisadores sugerem que a canela-de-velho pode ser útil para recuperar áreas degradadas.",
+          "resposta": "📚 Fonte: Brazilian Journal of Biology (Allenspach e Dias, 2012)\nhttps://www.scielo.br/j/bjb/a/yLT5hKVqNKjj5Vwk9sW75hr/?lang=en\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/285566\n📷 Donald Davesne (CC BY)"
+        },
+        "x": "🌿 Canela-de-velho (Miconia albicans)\n\n💡 Pesquisadores sugerem que a canela-de-velho pode ser útil para recuperar áreas degradadas.",
+        "threads": "🌿 Canela-de-velho\n🔬 Miconia albicans\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 A sugestão vem de um estudo das aves que comem seus frutos num fragmento de cerrado em São Carlos (SP), uma área prejudicada por incêndios irregulares e pela invasão de capins exóticos.",
+        "mastodon": "🌿 Canela-de-velho\n🔬 Miconia albicans\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 A sugestão vem de um estudo das aves que comem seus frutos num fragmento de cerrado em São Carlos (SP), uma área prejudicada por incêndios irregulares e pela invasão de capins exóticos.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌿 Canela-de-velho\n🔬 Miconia albicans\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 A sugestão vem de um estudo das aves que comem seus frutos num fragmento de cerrado em São Carlos (SP), uma área prejudicada por incêndios irregulares e pela invasão de capins exóticos.\n\n📚 Fontes:\nBrazilian Journal of Biology (Allenspach e Dias, 2012): https://www.scielo.br/j/bjb/a/yLT5hKVqNKjj5Vwk9sW75hr/?lang=en\n📷 Donald Davesne (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    }
+  ],
+  "atualizado_em": "2026-12-10",
+  "inaturalist_taxon_id": 285566
+}

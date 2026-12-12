@@ -1,0 +1,671 @@
+{
+  "id": "corruira",
+  "nome": "corruíra",
+  "artigo": "a",
+  "cientifico": "Troglodytes musculus",
+  "grupo": "ave",
+  "emoji": "🐦",
+  "tipo": "conhecida",
+  "outros_nomes": [
+    "cambaxirra",
+    "garrincha",
+    "carriça",
+    "cutipuruí",
+    "maria-judia",
+    "rouxinol (no Nordeste)"
+  ],
+  "biomas": [
+    "Amazônia",
+    "Caatinga",
+    "Cerrado",
+    "Mata Atlântica",
+    "Pampa",
+    "Pantanal"
+  ],
+  "endemica_brasil": false,
+  "status_brasil": {
+    "sigla": "LC",
+    "fonte": {
+      "titulo": "ICMBio – Livro Vermelho (via SiBBr)",
+      "url": "https://specieslist.sibbr.gov.br/speciesListItem/list/drt1572557301581"
+    },
+    "nota": "Pouco Preocupante (LC) na avaliação nacional do ICMBio de 2014, registrada no Livro Vermelho da Fauna Brasileira Ameaçada de Extinção (2018), conferida na cópia local da lista do SiBBr (fontes/sibbr-cache/drt1572557301581.json: 'Troglodytes musculus Naumann, 1823', status LC, ano 2014) em 10/12/2026. Não consta do Anexo I da Portaria MMA 1.704/2026 (busca no texto do PDF) nem das planilhas NT e DD 2026 do ICMBio. Biomas: a WikiAves dá a espécie em todo o Brasil, em quase todos os ambientes abertos e semiabertos (cerrados, caatinga, campos, banhados, bordas de mata, cidades), com a subespécie bonariae no Rio Grande do Sul; não achei fonte textual por bioma. A WikiAves cita também ilhas costeiras, mas não incluí Marinho-costeiro."
+  },
+  "fotos": [
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/92919659/large.jpg",
+      "autor": "Helio Lourencini",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/58214192",
+      "largura": 1151,
+      "altura": 895,
+      "descricao": "Uma corruíra pousada na beira de um muro de pedra, de perfil, segura um inseto no bico fino. A plumagem é marrom-avermelhada, com a cauda listrada levantada, e o fundo é um gramado verde desfocado."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/743201250/large.jpg",
+      "autor": "Donald Davesne",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/404679087",
+      "largura": 2048,
+      "altura": 1536,
+      "descricao": "Uma corruíra parda, de peito claro, em pé sobre o topo de um mourão de madeira, com a cabeça virada para o lado. O bico é fino e levemente curvo, e ao fundo há outros mourões e água desfocada."
+    }
+  ],
+  "fatos": [
+    {
+      "id": "corruira-01",
+      "categoria": "reproducao",
+      "curto": "Já foram achados ninhos de corruíra dentro de orelhões, tratores, caixas de música e instalações elétricas.",
+      "longo": "A corruíra faz ninho em quase qualquer buraco: troncos ocos, vãos de telhado, ninhos velhos de outras aves e caixas-ninho com entrada pequena. Por isso aparece em lugares inesperados, como telefones públicos e máquinas paradas.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/corruira"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves, seção de reprodução: ninhos em telefones públicos, tratores, caixas de música e instalações elétricas; usa cavidades e caixas artificiais"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/92919659/large.jpg",
+          "alt": "Uma corruíra pousada na beira de um muro de pedra, de perfil, segura um inseto no bico fino. A plumagem é marrom-avermelhada, com a cauda listrada levantada, e o fundo é um gramado verde desfocado.\n\nFoto: Helio Lourencini (CC BY), via iNaturalist: https://www.inaturalist.org/observations/58214192"
+        },
+        "bluesky": {
+          "principal": "🐦 Corruíra\n🔬 Troglodytes musculus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Já foram achados ninhos de corruíra dentro de orelhões, tratores, caixas de música e instalações elétricas.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/corruira\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/1578442\n📷 Helio Lourencini (CC BY)"
+        },
+        "x": "🐦 Corruíra (Troglodytes musculus)\n\n💡 Já foram achados ninhos de corruíra dentro de orelhões, tratores, caixas de música e instalações elétricas.",
+        "threads": "🐦 Corruíra\n🔬 Troglodytes musculus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A corruíra faz ninho em quase qualquer buraco: troncos ocos, vãos de telhado, ninhos velhos de outras aves e caixas-ninho com entrada pequena. Por isso aparece em lugares inesperados, como telefones públicos e máquinas paradas.",
+        "mastodon": "🐦 Corruíra\n🔬 Troglodytes musculus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A corruíra faz ninho em quase qualquer buraco: troncos ocos, vãos de telhado, ninhos velhos de outras aves e caixas-ninho com entrada pequena. Por isso aparece em lugares inesperados, como telefones públicos e máquinas paradas.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Corruíra\n🔬 Troglodytes musculus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A corruíra faz ninho em quase qualquer buraco: troncos ocos, vãos de telhado, ninhos velhos de outras aves e caixas-ninho com entrada pequena. Por isso aparece em lugares inesperados, como telefones públicos e máquinas paradas.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/corruira\n📷 Helio Lourencini (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "corruira-02",
+      "categoria": "curiosidade",
+      "curto": "O nome científico quer dizer algo como \"pequeno rato que mora em cavernas\".",
+      "longo": "Troglodytes vem do grego e lembra quem vive em cavernas, por causa do hábito de fazer ninho em cavidades. Musculus é o diminutivo latino de rato: a ave salta pelos cantos como um camundongo.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/corruira"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves, etimologia: Troglodytes = morador de cavernas; musculus = diminutivo de mus (rato); 'pequeno rato que habita as cavernas'"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/743201250/large.jpg",
+          "alt": "Uma corruíra parda, de peito claro, em pé sobre o topo de um mourão de madeira, com a cabeça virada para o lado. O bico é fino e levemente curvo, e ao fundo há outros mourões e água desfocada.\n\nFoto: Donald Davesne (CC BY), via iNaturalist: https://www.inaturalist.org/observations/404679087"
+        },
+        "bluesky": {
+          "principal": "🐦 Corruíra\n🔬 Troglodytes musculus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O nome científico quer dizer algo como \"pequeno rato que mora em cavernas\".",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/corruira\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/1578442\n📷 Donald Davesne (CC BY)"
+        },
+        "x": "🐦 Corruíra (Troglodytes musculus)\n\n💡 O nome científico quer dizer algo como \"pequeno rato que mora em cavernas\".",
+        "threads": "🐦 Corruíra\n🔬 Troglodytes musculus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Troglodytes vem do grego e lembra quem vive em cavernas, por causa do hábito de fazer ninho em cavidades. Musculus é o diminutivo latino de rato: a ave salta pelos cantos como um camundongo.",
+        "mastodon": "🐦 Corruíra\n🔬 Troglodytes musculus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Troglodytes vem do grego e lembra quem vive em cavernas, por causa do hábito de fazer ninho em cavidades. Musculus é o diminutivo latino de rato: a ave salta pelos cantos como um camundongo.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Corruíra\n🔬 Troglodytes musculus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Troglodytes vem do grego e lembra quem vive em cavernas, por causa do hábito de fazer ninho em cavidades. Musculus é o diminutivo latino de rato: a ave salta pelos cantos como um camundongo.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/corruira\n📷 Donald Davesne (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "corruira-03",
+      "categoria": "comportamento",
+      "curto": "Mesmo sendo um passarinho de quintal, consegue subir em muros e troncos na vertical, como fazem os pica-paus.",
+      "longo": "A corruíra anda aos saltinhos pelo chão, por galhos e entulho, e é muito curiosa: entra em buracos e cantos escuros. Também escala superfícies verticais, de um jeito parecido com o dos pica-paus.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/corruira"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves, hábitos: desloca-se saltitando, explora buracos e consegue subir superfícies verticais como muros e troncos, semelhante aos pica-paus"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/92919659/large.jpg",
+          "alt": "Uma corruíra pousada na beira de um muro de pedra, de perfil, segura um inseto no bico fino. A plumagem é marrom-avermelhada, com a cauda listrada levantada, e o fundo é um gramado verde desfocado.\n\nFoto: Helio Lourencini (CC BY), via iNaturalist: https://www.inaturalist.org/observations/58214192"
+        },
+        "bluesky": {
+          "principal": "🐦 Corruíra\n🔬 Troglodytes musculus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Mesmo sendo um passarinho de quintal, consegue subir em muros e troncos na vertical, como fazem os pica-paus.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/corruira\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/1578442\n📷 Helio Lourencini (CC BY)"
+        },
+        "x": "🐦 Corruíra (Troglodytes musculus)\n\n💡 Mesmo sendo um passarinho de quintal, consegue subir em muros e troncos na vertical, como fazem os pica-paus.",
+        "threads": "🐦 Corruíra\n🔬 Troglodytes musculus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A corruíra anda aos saltinhos pelo chão, por galhos e entulho, e é muito curiosa: entra em buracos e cantos escuros. Também escala superfícies verticais, de um jeito parecido com o dos pica-paus.",
+        "mastodon": "🐦 Corruíra\n🔬 Troglodytes musculus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A corruíra anda aos saltinhos pelo chão, por galhos e entulho, e é muito curiosa: entra em buracos e cantos escuros. Também escala superfícies verticais, de um jeito parecido com o dos pica-paus.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Corruíra\n🔬 Troglodytes musculus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A corruíra anda aos saltinhos pelo chão, por galhos e entulho, e é muito curiosa: entra em buracos e cantos escuros. Também escala superfícies verticais, de um jeito parecido com o dos pica-paus.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/corruira\n📷 Helio Lourencini (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "corruira-04",
+      "categoria": "reproducao",
+      "curto": "O ninho é forrado com penas, pelos e muito cabelo humano, e pode levar até pregos, plástico e papel.",
+      "longo": "A base do ninho é de gravetos, folhas e raízes, mas a corruíra também usa material de gente, como pregos, metal, papel, plástico e pano. A câmara dos ovos é forrada com penas de outras aves, pelos de animais e bastante cabelo humano.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/corruira"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves, reprodução: materiais industrializados (pregos, metais, papel, plástico, tecido) e revestimento com penas, pelos e grande quantidade de cabelos humanos"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/743201250/large.jpg",
+          "alt": "Uma corruíra parda, de peito claro, em pé sobre o topo de um mourão de madeira, com a cabeça virada para o lado. O bico é fino e levemente curvo, e ao fundo há outros mourões e água desfocada.\n\nFoto: Donald Davesne (CC BY), via iNaturalist: https://www.inaturalist.org/observations/404679087"
+        },
+        "bluesky": {
+          "principal": "🐦 Corruíra\n🔬 Troglodytes musculus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O ninho é forrado com penas, pelos e muito cabelo humano, e pode levar até pregos, plástico e papel.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/corruira\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/1578442\n📷 Donald Davesne (CC BY)"
+        },
+        "x": "🐦 Corruíra (Troglodytes musculus)\n\n💡 O ninho é forrado com penas, pelos e muito cabelo humano, e pode levar até pregos, plástico e papel.",
+        "threads": "🐦 Corruíra\n🔬 Troglodytes musculus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A base do ninho é de gravetos, folhas e raízes, mas a corruíra também usa material de gente, como pregos, metal, papel, plástico e pano. A câmara dos ovos é forrada com penas de outras aves, pelos de animais e bastante cabelo humano.",
+        "mastodon": "🐦 Corruíra\n🔬 Troglodytes musculus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A base do ninho é de gravetos, folhas e raízes, mas a corruíra também usa material de gente, como pregos, metal, papel, plástico e pano. A câmara dos ovos é forrada com penas de outras aves, pelos de animais e bastante cabelo humano.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Corruíra\n🔬 Troglodytes musculus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A base do ninho é de gravetos, folhas e raízes, mas a corruíra também usa material de gente, como pregos, metal, papel, plástico e pano. A câmara dos ovos é forrada com penas de outras aves, pelos de animais e bastante cabelo humano.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/corruira\n📷 Donald Davesne (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "corruira-05",
+      "categoria": "ciencia",
+      "curto": "Em 2024 a corruíra foi reconhecida como espécie própria, separada da sua parente da América do Norte.",
+      "longo": "Por décadas, as corruíras do Canadá à Terra do Fogo foram tratadas como uma só espécie. Estudos de DNA mostraram vários grupos bem distintos, e em 2024 a Sociedade Americana de Ornitologia separou a Troglodytes musculus, do sul do México até o fim da América do Sul.",
+      "fontes": [
+        {
+          "titulo": "Birds of the World",
+          "url": "https://birdsoftheworld.org/bow/species/houwre/cur/introduction"
+        },
+        {
+          "titulo": "Ornithology (Klicka et al., 2023)",
+          "url": "https://academic.oup.com/auk/article/doi/10.1093/ornithology/ukad018/7136030"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Introdução aberta do Birds of the World (Northern House Wren): em 2024 o comitê da AOS reconheceu T. musculus (Southern House Wren) do sul de Veracruz a toda a América do Sul; Klicka et al. 2023 acham pelo menos 5 grupos evolutivos no complexo"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/92919659/large.jpg",
+          "alt": "Uma corruíra pousada na beira de um muro de pedra, de perfil, segura um inseto no bico fino. A plumagem é marrom-avermelhada, com a cauda listrada levantada, e o fundo é um gramado verde desfocado.\n\nFoto: Helio Lourencini (CC BY), via iNaturalist: https://www.inaturalist.org/observations/58214192"
+        },
+        "bluesky": {
+          "principal": "🐦 Corruíra\n🔬 Troglodytes musculus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Em 2024 a corruíra foi reconhecida como espécie própria, separada da sua parente da América do Norte.",
+          "resposta": "📚 Fonte: Birds of the World\nhttps://birdsoftheworld.org/bow/species/houwre/cur/introduction\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/1578442\n📷 Helio Lourencini (CC BY)"
+        },
+        "x": "🐦 Corruíra (Troglodytes musculus)\n\n💡 Em 2024 a corruíra foi reconhecida como espécie própria, separada da sua parente da América do Norte.",
+        "threads": "🐦 Corruíra\n🔬 Troglodytes musculus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Por décadas, as corruíras do Canadá à Terra do Fogo foram tratadas como uma só espécie. Estudos de DNA mostraram vários grupos bem distintos, e em 2024 a Sociedade Americana de Ornitologia separou a Troglodytes musculus, do sul do México até o fim da América do Sul.",
+        "mastodon": "🐦 Corruíra\n🔬 Troglodytes musculus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Por décadas, as corruíras do Canadá à Terra do Fogo foram tratadas como uma só espécie. Estudos de DNA mostraram vários grupos bem distintos, e em 2024 a Sociedade Americana de Ornitologia separou a Troglodytes musculus, do sul do México até o fim da América do Sul.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Corruíra\n🔬 Troglodytes musculus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Por décadas, as corruíras do Canadá à Terra do Fogo foram tratadas como uma só espécie. Estudos de DNA mostraram vários grupos bem distintos, e em 2024 a Sociedade Americana de Ornitologia separou a Troglodytes musculus, do sul do México até o fim da América do Sul.\n\n📚 Fontes:\nBirds of the World: https://birdsoftheworld.org/bow/species/houwre/cur/introduction\nOrnithology (Klicka et al., 2023): https://academic.oup.com/auk/article/doi/10.1093/ornithology/ukad018/7136030\n📷 Helio Lourencini (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "corruira-06",
+      "categoria": "alimentacao",
+      "curto": "Come besouros, lagartas, formigas, vespas e aranhas, e de vez em quando até filhotes de lagartixa.",
+      "longo": "A dieta é feita sobretudo de pequenos insetos, como besouros, cigarrinhas, formigas, lagartas e vespas, além de aranhas. Às vezes a corruíra também captura filhotes de lagartixa.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/corruira"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves, alimentação: besouros, cigarrinhas, formigas, lagartas, vespas, pequenas aranhas e ocasionalmente filhotes de lagartixa"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/743201250/large.jpg",
+          "alt": "Uma corruíra parda, de peito claro, em pé sobre o topo de um mourão de madeira, com a cabeça virada para o lado. O bico é fino e levemente curvo, e ao fundo há outros mourões e água desfocada.\n\nFoto: Donald Davesne (CC BY), via iNaturalist: https://www.inaturalist.org/observations/404679087"
+        },
+        "bluesky": {
+          "principal": "🐦 Corruíra\n🔬 Troglodytes musculus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Come besouros, lagartas, formigas, vespas e aranhas, e de vez em quando até filhotes de lagartixa.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/corruira\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/1578442\n📷 Donald Davesne (CC BY)"
+        },
+        "x": "🐦 Corruíra (Troglodytes musculus)\n\n💡 Come besouros, lagartas, formigas, vespas e aranhas, e de vez em quando até filhotes de lagartixa.",
+        "threads": "🐦 Corruíra\n🔬 Troglodytes musculus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A dieta é feita sobretudo de pequenos insetos, como besouros, cigarrinhas, formigas, lagartas e vespas, além de aranhas. Às vezes a corruíra também captura filhotes de lagartixa.",
+        "mastodon": "🐦 Corruíra\n🔬 Troglodytes musculus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A dieta é feita sobretudo de pequenos insetos, como besouros, cigarrinhas, formigas, lagartas e vespas, além de aranhas. Às vezes a corruíra também captura filhotes de lagartixa.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Corruíra\n🔬 Troglodytes musculus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A dieta é feita sobretudo de pequenos insetos, como besouros, cigarrinhas, formigas, lagartas e vespas, além de aranhas. Às vezes a corruíra também captura filhotes de lagartixa.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/corruira\n📷 Donald Davesne (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "corruira-07",
+      "categoria": "comportamento",
+      "curto": "Pode furar ovos de outras aves sem comê-los, talvez para diminuir a concorrência por espaço.",
+      "longo": "Há relatos de corruíras destruindo ovos de outras espécies sem se alimentar deles, o que pode ser uma forma de reduzir competidores. No Brasil, foi descrito um caso com ovos de sabiá-barranco (Rodrigues, 2005).",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/corruira"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves, hábitos: destruição de ovos de outras espécies sem consumo, possivelmente para eliminar competidores; cita registro brasileiro com Turdus leucomelas (Rodrigues 2005, Rev. Bras. Ornitol., não aberto)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/92919659/large.jpg",
+          "alt": "Uma corruíra pousada na beira de um muro de pedra, de perfil, segura um inseto no bico fino. A plumagem é marrom-avermelhada, com a cauda listrada levantada, e o fundo é um gramado verde desfocado.\n\nFoto: Helio Lourencini (CC BY), via iNaturalist: https://www.inaturalist.org/observations/58214192"
+        },
+        "bluesky": {
+          "principal": "🐦 Corruíra\n🔬 Troglodytes musculus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Pode furar ovos de outras aves sem comê-los, talvez para diminuir a concorrência por espaço.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/corruira\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/1578442\n📷 Helio Lourencini (CC BY)"
+        },
+        "x": "🐦 Corruíra (Troglodytes musculus)\n\n💡 Pode furar ovos de outras aves sem comê-los, talvez para diminuir a concorrência por espaço.",
+        "threads": "🐦 Corruíra\n🔬 Troglodytes musculus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Há relatos de corruíras destruindo ovos de outras espécies sem se alimentar deles, o que pode ser uma forma de reduzir competidores. No Brasil, foi descrito um caso com ovos de sabiá-barranco (Rodrigues, 2005).",
+        "mastodon": "🐦 Corruíra\n🔬 Troglodytes musculus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Há relatos de corruíras destruindo ovos de outras espécies sem se alimentar deles, o que pode ser uma forma de reduzir competidores. No Brasil, foi descrito um caso com ovos de sabiá-barranco (Rodrigues, 2005).\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Corruíra\n🔬 Troglodytes musculus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Há relatos de corruíras destruindo ovos de outras espécies sem se alimentar deles, o que pode ser uma forma de reduzir competidores. No Brasil, foi descrito um caso com ovos de sabiá-barranco (Rodrigues, 2005).\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/corruira\n📷 Helio Lourencini (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "corruira-08",
+      "categoria": "aparencia",
+      "curto": "Mede de 10 a 13 cm e pesa cerca de 10 a 12 gramas: cabe escondida na palma da mão.",
+      "longo": "É um dos passarinhos mais comuns perto de casa, de plumagem parda e bico fino. Macho e fêmea são parecidos, sem diferença visível de cor entre os sexos.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/corruira"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves: 10 a 13 cm, cerca de 10 a 12 g, pode ser escondida na palma da mão; sem dimorfismo sexual"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/743201250/large.jpg",
+          "alt": "Uma corruíra parda, de peito claro, em pé sobre o topo de um mourão de madeira, com a cabeça virada para o lado. O bico é fino e levemente curvo, e ao fundo há outros mourões e água desfocada.\n\nFoto: Donald Davesne (CC BY), via iNaturalist: https://www.inaturalist.org/observations/404679087"
+        },
+        "bluesky": {
+          "principal": "🐦 Corruíra\n🔬 Troglodytes musculus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Mede de 10 a 13 cm e pesa cerca de 10 a 12 gramas: cabe escondida na palma da mão.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/corruira\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/1578442\n📷 Donald Davesne (CC BY)"
+        },
+        "x": "🐦 Corruíra (Troglodytes musculus)\n\n💡 Mede de 10 a 13 cm e pesa cerca de 10 a 12 gramas: cabe escondida na palma da mão.",
+        "threads": "🐦 Corruíra\n🔬 Troglodytes musculus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 É um dos passarinhos mais comuns perto de casa, de plumagem parda e bico fino. Macho e fêmea são parecidos, sem diferença visível de cor entre os sexos.",
+        "mastodon": "🐦 Corruíra\n🔬 Troglodytes musculus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 É um dos passarinhos mais comuns perto de casa, de plumagem parda e bico fino. Macho e fêmea são parecidos, sem diferença visível de cor entre os sexos.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Corruíra\n🔬 Troglodytes musculus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 É um dos passarinhos mais comuns perto de casa, de plumagem parda e bico fino. Macho e fêmea são parecidos, sem diferença visível de cor entre os sexos.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/corruira\n📷 Donald Davesne (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "corruira-09",
+      "categoria": "habitat",
+      "curto": "Vive até no centro das grandes cidades e chega rápido às clareiras abertas no meio da floresta.",
+      "longo": "Ocupa quase todos os ambientes abertos e semiabertos: cerrados, caatinga, campos, beiras de banhado, bordas de mata, jardins e praças. As outras aves da mesma família no Brasil preferem florestas, por isso a corruíra é quase a única delas em áreas mexidas pelo ser humano.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/corruira"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves, hábitat: ambientes abertos e semiabertos, clareiras, casas e jardins inclusive no centro das cidades; congêneres brasileiras são florestais"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/92919659/large.jpg",
+          "alt": "Uma corruíra pousada na beira de um muro de pedra, de perfil, segura um inseto no bico fino. A plumagem é marrom-avermelhada, com a cauda listrada levantada, e o fundo é um gramado verde desfocado.\n\nFoto: Helio Lourencini (CC BY), via iNaturalist: https://www.inaturalist.org/observations/58214192"
+        },
+        "bluesky": {
+          "principal": "🐦 Corruíra\n🔬 Troglodytes musculus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Vive até no centro das grandes cidades e chega rápido às clareiras abertas no meio da floresta.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/corruira\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/1578442\n📷 Helio Lourencini (CC BY)"
+        },
+        "x": "🐦 Corruíra (Troglodytes musculus)\n\n💡 Vive até no centro das grandes cidades e chega rápido às clareiras abertas no meio da floresta.",
+        "threads": "🐦 Corruíra\n🔬 Troglodytes musculus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Ocupa quase todos os ambientes abertos e semiabertos: cerrados, caatinga, campos, beiras de banhado, bordas de mata, jardins e praças. As outras aves da mesma família no Brasil preferem florestas, por isso a corruíra é quase a única delas em áreas mexidas pelo ser humano.",
+        "mastodon": "🐦 Corruíra\n🔬 Troglodytes musculus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Ocupa quase todos os ambientes abertos e semiabertos: cerrados, caatinga, campos, beiras de banhado, bordas de mata, jardins e praças. As outras aves da mesma família no Brasil preferem florestas, por isso a corruíra é quase a única delas em áreas mexidas pelo ser humano.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Corruíra\n🔬 Troglodytes musculus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Ocupa quase todos os ambientes abertos e semiabertos: cerrados, caatinga, campos, beiras de banhado, bordas de mata, jardins e praças. As outras aves da mesma família no Brasil preferem florestas, por isso a corruíra é quase a única delas em áreas mexidas pelo ser humano.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/corruira\n📷 Helio Lourencini (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "corruira-10",
+      "categoria": "comportamento",
+      "curto": "O canto trinado é mais ouvido logo cedo, e ao andar pelos telhados ela solta um \"crét crét\" rouco sem parar.",
+      "longo": "A corruíra é uma grande cantora, com um canto alegre e melodioso cheio de trinados. Quando se desloca por construções ou arbustos, emite uma série de notas curtas, roucas e graves. Os pais usam um trinado grave especial com os filhotes.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/corruira"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves, vocalização: canto trinado mais ouvido no começo da manhã, notas curtas roucas 'crét crét' ao se deslocar, trinado grave dos pais para os filhotes. A WikiAves diz que o casal faz dueto e a Wikipédia diz que só o macho canta: por isso o dueto ficou de fora"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/743201250/large.jpg",
+          "alt": "Uma corruíra parda, de peito claro, em pé sobre o topo de um mourão de madeira, com a cabeça virada para o lado. O bico é fino e levemente curvo, e ao fundo há outros mourões e água desfocada.\n\nFoto: Donald Davesne (CC BY), via iNaturalist: https://www.inaturalist.org/observations/404679087"
+        },
+        "bluesky": {
+          "principal": "🐦 Corruíra\n🔬 Troglodytes musculus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O canto trinado é mais ouvido logo cedo, e ao andar pelos telhados ela solta um \"crét crét\" rouco sem parar.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/corruira\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/1578442\n📷 Donald Davesne (CC BY)"
+        },
+        "x": "🐦 Corruíra (Troglodytes musculus)\n\n💡 O canto trinado é mais ouvido logo cedo, e ao andar pelos telhados ela solta um \"crét crét\" rouco sem parar.",
+        "threads": "🐦 Corruíra\n🔬 Troglodytes musculus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A corruíra é uma grande cantora, com um canto alegre e melodioso cheio de trinados. Quando se desloca por construções ou arbustos, emite uma série de notas curtas, roucas e graves. Os pais usam um trinado grave especial com os filhotes.",
+        "mastodon": "🐦 Corruíra\n🔬 Troglodytes musculus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A corruíra é uma grande cantora, com um canto alegre e melodioso cheio de trinados. Quando se desloca por construções ou arbustos, emite uma série de notas curtas, roucas e graves. Os pais usam um trinado grave especial com os filhotes.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Corruíra\n🔬 Troglodytes musculus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A corruíra é uma grande cantora, com um canto alegre e melodioso cheio de trinados. Quando se desloca por construções ou arbustos, emite uma série de notas curtas, roucas e graves. Os pais usam um trinado grave especial com os filhotes.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/corruira\n📷 Donald Davesne (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "corruira-11",
+      "categoria": "reproducao",
+      "curto": "Põe de 3 a 6 ovos avermelhados e pintados; os filhotes saem do ninho com cerca de um mês.",
+      "longo": "Os ovos são vermelho-claros, salpicados de vermelho-escuro e cinza. A incubação dura cerca de duas semanas e os filhotes levam quase o dobro disso para deixar o ninho. Pai e mãe se revezam nos cuidados.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/corruira"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves, reprodução: 3 a 6 ovos vermelho-claros salpicados, incubação de cerca de duas semanas, filhotes saem em cerca de um mês, pais se revezam"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/92919659/large.jpg",
+          "alt": "Uma corruíra pousada na beira de um muro de pedra, de perfil, segura um inseto no bico fino. A plumagem é marrom-avermelhada, com a cauda listrada levantada, e o fundo é um gramado verde desfocado.\n\nFoto: Helio Lourencini (CC BY), via iNaturalist: https://www.inaturalist.org/observations/58214192"
+        },
+        "bluesky": {
+          "principal": "🐦 Corruíra\n🔬 Troglodytes musculus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Põe de 3 a 6 ovos avermelhados e pintados; os filhotes saem do ninho com cerca de um mês.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/corruira\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/1578442\n📷 Helio Lourencini (CC BY)"
+        },
+        "x": "🐦 Corruíra (Troglodytes musculus)\n\n💡 Põe de 3 a 6 ovos avermelhados e pintados; os filhotes saem do ninho com cerca de um mês.",
+        "threads": "🐦 Corruíra\n🔬 Troglodytes musculus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Os ovos são vermelho-claros, salpicados de vermelho-escuro e cinza. A incubação dura cerca de duas semanas e os filhotes levam quase o dobro disso para deixar o ninho. Pai e mãe se revezam nos cuidados.",
+        "mastodon": "🐦 Corruíra\n🔬 Troglodytes musculus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Os ovos são vermelho-claros, salpicados de vermelho-escuro e cinza. A incubação dura cerca de duas semanas e os filhotes levam quase o dobro disso para deixar o ninho. Pai e mãe se revezam nos cuidados.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Corruíra\n🔬 Troglodytes musculus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Os ovos são vermelho-claros, salpicados de vermelho-escuro e cinza. A incubação dura cerca de duas semanas e os filhotes levam quase o dobro disso para deixar o ninho. Pai e mãe se revezam nos cuidados.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/corruira\n📷 Helio Lourencini (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "corruira-12",
+      "categoria": "cultura",
+      "curto": "Cambaxirra, garrincha, carriça, cutipuruí, maria-judia: cada canto do Brasil chama a corruíra de um jeito.",
+      "longo": "No Pará e no Amazonas ela é cutipuruí; em Alagoas, Bahia, Minas e Maranhão, garrincha; no Ceará, Pernambuco, Paraíba e Rio Grande do Norte, rouxinol. No Sul aparecem curreca, chirachola e carruíra.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/corruira"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves, nomes populares com os estados de uso de cada um"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/743201250/large.jpg",
+          "alt": "Uma corruíra parda, de peito claro, em pé sobre o topo de um mourão de madeira, com a cabeça virada para o lado. O bico é fino e levemente curvo, e ao fundo há outros mourões e água desfocada.\n\nFoto: Donald Davesne (CC BY), via iNaturalist: https://www.inaturalist.org/observations/404679087"
+        },
+        "bluesky": {
+          "principal": "🐦 Corruíra\n🔬 Troglodytes musculus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Cambaxirra, garrincha, carriça, cutipuruí, maria-judia: cada canto do Brasil chama a corruíra de um jeito.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/corruira\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/1578442\n📷 Donald Davesne (CC BY)"
+        },
+        "x": "🐦 Corruíra (Troglodytes musculus)\n\n💡 Cambaxirra, garrincha, carriça, cutipuruí, maria-judia: cada canto do Brasil chama a corruíra de um jeito.",
+        "threads": "🐦 Corruíra\n🔬 Troglodytes musculus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 No Pará e no Amazonas ela é cutipuruí; em Alagoas, Bahia, Minas e Maranhão, garrincha; no Ceará, Pernambuco, Paraíba e Rio Grande do Norte, rouxinol. No Sul aparecem curreca, chirachola e carruíra.",
+        "mastodon": "🐦 Corruíra\n🔬 Troglodytes musculus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 No Pará e no Amazonas ela é cutipuruí; em Alagoas, Bahia, Minas e Maranhão, garrincha; no Ceará, Pernambuco, Paraíba e Rio Grande do Norte, rouxinol. No Sul aparecem curreca, chirachola e carruíra.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Corruíra\n🔬 Troglodytes musculus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 No Pará e no Amazonas ela é cutipuruí; em Alagoas, Bahia, Minas e Maranhão, garrincha; no Ceará, Pernambuco, Paraíba e Rio Grande do Norte, rouxinol. No Sul aparecem curreca, chirachola e carruíra.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/corruira\n📷 Donald Davesne (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "corruira-13",
+      "categoria": "ciencia",
+      "curto": "O grupo da corruíra vai do Canadá à Terra do Fogo: é a maior faixa de latitude entre passarinhos aparentados nas Américas.",
+      "longo": "Por cobrir climas tão diferentes, o complexo das corruíras é usado para estudar como o ambiente molda o corpo, a fisiologia e o comportamento das aves. Os parentes do norte estão entre os passeriformes mais estudados do mundo.",
+      "fontes": [
+        {
+          "titulo": "Birds of the World",
+          "url": "https://birdsoftheworld.org/bow/species/houwre/cur/introduction"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Introdução aberta do Birds of the World: o complexo 'house wren' tem a maior amplitude latitudinal entre passeriformes próximos do Novo Mundo; a T. aedon do norte tem mais de 1.200 trabalhos publicados"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/92919659/large.jpg",
+          "alt": "Uma corruíra pousada na beira de um muro de pedra, de perfil, segura um inseto no bico fino. A plumagem é marrom-avermelhada, com a cauda listrada levantada, e o fundo é um gramado verde desfocado.\n\nFoto: Helio Lourencini (CC BY), via iNaturalist: https://www.inaturalist.org/observations/58214192"
+        },
+        "bluesky": {
+          "principal": "🐦 Corruíra\n🔬 Troglodytes musculus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O grupo da corruíra vai do Canadá à Terra do Fogo: é a maior faixa de latitude entre passarinhos aparentados nas Américas.",
+          "resposta": "📚 Fonte: Birds of the World\nhttps://birdsoftheworld.org/bow/species/houwre/cur/introduction\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/1578442\n📷 Helio Lourencini (CC BY)"
+        },
+        "x": "🐦 Corruíra (Troglodytes musculus)\n\n💡 O grupo da corruíra vai do Canadá à Terra do Fogo: é a maior faixa de latitude entre passarinhos aparentados nas Américas.",
+        "threads": "🐦 Corruíra\n🔬 Troglodytes musculus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Por cobrir climas tão diferentes, o complexo das corruíras é usado para estudar como o ambiente molda o corpo, a fisiologia e o comportamento das aves. Os parentes do norte estão entre os passeriformes mais estudados do mundo.",
+        "mastodon": "🐦 Corruíra\n🔬 Troglodytes musculus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Por cobrir climas tão diferentes, o complexo das corruíras é usado para estudar como o ambiente molda o corpo, a fisiologia e o comportamento das aves. Os parentes do norte estão entre os passeriformes mais estudados do mundo.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Corruíra\n🔬 Troglodytes musculus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Por cobrir climas tão diferentes, o complexo das corruíras é usado para estudar como o ambiente molda o corpo, a fisiologia e o comportamento das aves. Os parentes do norte estão entre os passeriformes mais estudados do mundo.\n\n📚 Fontes:\nBirds of the World: https://birdsoftheworld.org/bow/species/houwre/cur/introduction\n📷 Helio Lourencini (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "corruira-14",
+      "categoria": "papel-ecologico",
+      "curto": "Ao comer muitos insetos, a corruíra também vira comida: o quiriquiri e a cobra corredeira estão entre seus predadores.",
+      "longo": "Ela controla pequenos insetos e aranhas em jardins e bordas de mata e, ao mesmo tempo, alimenta predadores. Entre eles estão o quiriquiri, um pequeno falcão, e a serpente corredeira (Philodryas nattereri).",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/corruira"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves, predadores: quiriquiri (Falco sparverius) e corredeira (Philodryas nattereri); dieta de insetos e aranhas"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/743201250/large.jpg",
+          "alt": "Uma corruíra parda, de peito claro, em pé sobre o topo de um mourão de madeira, com a cabeça virada para o lado. O bico é fino e levemente curvo, e ao fundo há outros mourões e água desfocada.\n\nFoto: Donald Davesne (CC BY), via iNaturalist: https://www.inaturalist.org/observations/404679087"
+        },
+        "bluesky": {
+          "principal": "🐦 Corruíra\n🔬 Troglodytes musculus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Ao comer muitos insetos, a corruíra também vira comida: o quiriquiri e a cobra corredeira estão entre seus predadores.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/corruira\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/1578442\n📷 Donald Davesne (CC BY)"
+        },
+        "x": "🐦 Corruíra (Troglodytes musculus)\n\n💡 Ao comer muitos insetos, a corruíra também vira comida: o quiriquiri e a cobra corredeira estão entre seus predadores.",
+        "threads": "🐦 Corruíra\n🔬 Troglodytes musculus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Ela controla pequenos insetos e aranhas em jardins e bordas de mata e, ao mesmo tempo, alimenta predadores. Entre eles estão o quiriquiri, um pequeno falcão, e a serpente corredeira (Philodryas nattereri).",
+        "mastodon": "🐦 Corruíra\n🔬 Troglodytes musculus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Ela controla pequenos insetos e aranhas em jardins e bordas de mata e, ao mesmo tempo, alimenta predadores. Entre eles estão o quiriquiri, um pequeno falcão, e a serpente corredeira (Philodryas nattereri).\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Corruíra\n🔬 Troglodytes musculus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Ela controla pequenos insetos e aranhas em jardins e bordas de mata e, ao mesmo tempo, alimenta predadores. Entre eles estão o quiriquiri, um pequeno falcão, e a serpente corredeira (Philodryas nattereri).\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/corruira\n📷 Donald Davesne (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "corruira-15",
+      "categoria": "curiosidade",
+      "curto": "A corruíra de quintal é parente do uirapuru, famoso por ter um dos cantos mais bonitos do Brasil.",
+      "longo": "As duas aves são da mesma família, a dos troglodítideos. Enquanto o uirapuru vive dentro da floresta amazônica, a corruíra se adaptou a quase todo ambiente aberto, inclusive cidades.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/corruira"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves: família Troglodytidae, parente do uirapuru, considerado por muitos a ave brasileira de canto mais bonito; congêneres florestais"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/92919659/large.jpg",
+          "alt": "Uma corruíra pousada na beira de um muro de pedra, de perfil, segura um inseto no bico fino. A plumagem é marrom-avermelhada, com a cauda listrada levantada, e o fundo é um gramado verde desfocado.\n\nFoto: Helio Lourencini (CC BY), via iNaturalist: https://www.inaturalist.org/observations/58214192"
+        },
+        "bluesky": {
+          "principal": "🐦 Corruíra\n🔬 Troglodytes musculus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A corruíra de quintal é parente do uirapuru, famoso por ter um dos cantos mais bonitos do Brasil.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/corruira\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/1578442\n📷 Helio Lourencini (CC BY)"
+        },
+        "x": "🐦 Corruíra (Troglodytes musculus)\n\n💡 A corruíra de quintal é parente do uirapuru, famoso por ter um dos cantos mais bonitos do Brasil.",
+        "threads": "🐦 Corruíra\n🔬 Troglodytes musculus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 As duas aves são da mesma família, a dos troglodítideos. Enquanto o uirapuru vive dentro da floresta amazônica, a corruíra se adaptou a quase todo ambiente aberto, inclusive cidades.",
+        "mastodon": "🐦 Corruíra\n🔬 Troglodytes musculus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 As duas aves são da mesma família, a dos troglodítideos. Enquanto o uirapuru vive dentro da floresta amazônica, a corruíra se adaptou a quase todo ambiente aberto, inclusive cidades.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Corruíra\n🔬 Troglodytes musculus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 As duas aves são da mesma família, a dos troglodítideos. Enquanto o uirapuru vive dentro da floresta amazônica, a corruíra se adaptou a quase todo ambiente aberto, inclusive cidades.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/corruira\n📷 Helio Lourencini (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "corruira-16",
+      "categoria": "aparencia",
+      "curto": "Existem corruíras quase brancas, com leucismo, e outras cor de canela, por perda parcial de melanina.",
+      "longo": "O leucismo é uma herança genética recessiva que deixa as penas brancas. No flavismo, a ave perde parte da melanina e fica com a plumagem diluída, num tom canela. Os dois casos já foram fotografados na espécie.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/corruira"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves, variações de cor: leucismo (herança recessiva, plumagem branca) e flavismo (perda parcial de melanina, tom canela)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/743201250/large.jpg",
+          "alt": "Uma corruíra parda, de peito claro, em pé sobre o topo de um mourão de madeira, com a cabeça virada para o lado. O bico é fino e levemente curvo, e ao fundo há outros mourões e água desfocada.\n\nFoto: Donald Davesne (CC BY), via iNaturalist: https://www.inaturalist.org/observations/404679087"
+        },
+        "bluesky": {
+          "principal": "🐦 Corruíra\n🔬 Troglodytes musculus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Existem corruíras quase brancas, com leucismo, e outras cor de canela, por perda parcial de melanina.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/corruira\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/1578442\n📷 Donald Davesne (CC BY)"
+        },
+        "x": "🐦 Corruíra (Troglodytes musculus)\n\n💡 Existem corruíras quase brancas, com leucismo, e outras cor de canela, por perda parcial de melanina.",
+        "threads": "🐦 Corruíra\n🔬 Troglodytes musculus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O leucismo é uma herança genética recessiva que deixa as penas brancas. No flavismo, a ave perde parte da melanina e fica com a plumagem diluída, num tom canela. Os dois casos já foram fotografados na espécie.",
+        "mastodon": "🐦 Corruíra\n🔬 Troglodytes musculus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O leucismo é uma herança genética recessiva que deixa as penas brancas. No flavismo, a ave perde parte da melanina e fica com a plumagem diluída, num tom canela. Os dois casos já foram fotografados na espécie.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Corruíra\n🔬 Troglodytes musculus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O leucismo é uma herança genética recessiva que deixa as penas brancas. No flavismo, a ave perde parte da melanina e fica com a plumagem diluída, num tom canela. Os dois casos já foram fotografados na espécie.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/corruira\n📷 Donald Davesne (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "corruira-17",
+      "categoria": "habitat",
+      "curto": "São reconhecidas 19 subespécies, do México à Terra do Fogo; no Brasil vivem pelo menos três.",
+      "longo": "A forma musculus ocorre em quase todo o Brasil, a clarus no extremo norte (Roraima, Amazonas e Acre) e a bonariae no Rio Grande do Sul, no Uruguai e no nordeste da Argentina.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/corruira"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves, subespécies: 19 reconhecidas; T. m. musculus, T. m. clarus e T. m. bonariae no Brasil, com as áreas citadas"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/92919659/large.jpg",
+          "alt": "Uma corruíra pousada na beira de um muro de pedra, de perfil, segura um inseto no bico fino. A plumagem é marrom-avermelhada, com a cauda listrada levantada, e o fundo é um gramado verde desfocado.\n\nFoto: Helio Lourencini (CC BY), via iNaturalist: https://www.inaturalist.org/observations/58214192"
+        },
+        "bluesky": {
+          "principal": "🐦 Corruíra\n🔬 Troglodytes musculus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 São reconhecidas 19 subespécies, do México à Terra do Fogo; no Brasil vivem pelo menos três.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/corruira\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/1578442\n📷 Helio Lourencini (CC BY)"
+        },
+        "x": "🐦 Corruíra (Troglodytes musculus)\n\n💡 São reconhecidas 19 subespécies, do México à Terra do Fogo; no Brasil vivem pelo menos três.",
+        "threads": "🐦 Corruíra\n🔬 Troglodytes musculus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A forma musculus ocorre em quase todo o Brasil, a clarus no extremo norte (Roraima, Amazonas e Acre) e a bonariae no Rio Grande do Sul, no Uruguai e no nordeste da Argentina.",
+        "mastodon": "🐦 Corruíra\n🔬 Troglodytes musculus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A forma musculus ocorre em quase todo o Brasil, a clarus no extremo norte (Roraima, Amazonas e Acre) e a bonariae no Rio Grande do Sul, no Uruguai e no nordeste da Argentina.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Corruíra\n🔬 Troglodytes musculus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A forma musculus ocorre em quase todo o Brasil, a clarus no extremo norte (Roraima, Amazonas e Acre) e a bonariae no Rio Grande do Sul, no Uruguai e no nordeste da Argentina.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/corruira\n📷 Helio Lourencini (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "corruira-18",
+      "categoria": "alimentacao",
+      "curto": "Para caçar, enfia o bico fino em frestas de paredes e embaixo de cascas de árvores.",
+      "longo": "A corruíra procura comida na folhagem baixa e em cantos escondidos dos jardins. Insetos escondidos em fendas de construções e sob a casca das plantas são alcançados com o bico fino.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/corruira"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves, alimentação: forrageia em folhagem baixa e cantos escondidos, captura presas enfiando o bico em frestas de construções e sob a casca de plantas"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/743201250/large.jpg",
+          "alt": "Uma corruíra parda, de peito claro, em pé sobre o topo de um mourão de madeira, com a cabeça virada para o lado. O bico é fino e levemente curvo, e ao fundo há outros mourões e água desfocada.\n\nFoto: Donald Davesne (CC BY), via iNaturalist: https://www.inaturalist.org/observations/404679087"
+        },
+        "bluesky": {
+          "principal": "🐦 Corruíra\n🔬 Troglodytes musculus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Para caçar, enfia o bico fino em frestas de paredes e embaixo de cascas de árvores.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/corruira\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/1578442\n📷 Donald Davesne (CC BY)"
+        },
+        "x": "🐦 Corruíra (Troglodytes musculus)\n\n💡 Para caçar, enfia o bico fino em frestas de paredes e embaixo de cascas de árvores.",
+        "threads": "🐦 Corruíra\n🔬 Troglodytes musculus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A corruíra procura comida na folhagem baixa e em cantos escondidos dos jardins. Insetos escondidos em fendas de construções e sob a casca das plantas são alcançados com o bico fino.",
+        "mastodon": "🐦 Corruíra\n🔬 Troglodytes musculus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A corruíra procura comida na folhagem baixa e em cantos escondidos dos jardins. Insetos escondidos em fendas de construções e sob a casca das plantas são alcançados com o bico fino.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Corruíra\n🔬 Troglodytes musculus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A corruíra procura comida na folhagem baixa e em cantos escondidos dos jardins. Insetos escondidos em fendas de construções e sob a casca das plantas são alcançados com o bico fino.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/corruira\n📷 Donald Davesne (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "corruira-19",
+      "categoria": "conservacao",
+      "curto": "Muito comum, a corruíra não está ameaçada no Brasil: a avaliação nacional a classifica como Pouco Preocupante.",
+      "longo": "A avaliação do ICMBio registrada no Livro Vermelho da fauna põe a espécie como Pouco Preocupante. Ela se adapta bem a áreas alteradas, mas depende de cavidades e de insetos para criar os filhotes.",
+      "fontes": [
+        {
+          "titulo": "ICMBio – Livro Vermelho (via SiBBr)",
+          "url": "https://specieslist.sibbr.gov.br/speciesListItem/list/drt1572557301581"
+        },
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/corruira"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Lista do SiBBr (cópia local): status LC, ano 2014; WikiAves descreve a espécie como muito comum, que nidifica em cavidades e come insetos"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/92919659/large.jpg",
+          "alt": "Uma corruíra pousada na beira de um muro de pedra, de perfil, segura um inseto no bico fino. A plumagem é marrom-avermelhada, com a cauda listrada levantada, e o fundo é um gramado verde desfocado.\n\nFoto: Helio Lourencini (CC BY), via iNaturalist: https://www.inaturalist.org/observations/58214192"
+        },
+        "bluesky": {
+          "principal": "🐦 Corruíra\n🔬 Troglodytes musculus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Muito comum, a corruíra não está ameaçada no Brasil: a avaliação nacional a classifica como Pouco Preocupante.",
+          "resposta": "📚 Fonte: ICMBio – Livro Vermelho (via SiBBr)\nhttps://specieslist.sibbr.gov.br/speciesListItem/list/drt1572557301581\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/1578442\n📷 Helio Lourencini (CC BY)"
+        },
+        "x": "🐦 Corruíra (Troglodytes musculus)\n\n💡 Muito comum, a corruíra não está ameaçada no Brasil: a avaliação nacional a classifica como Pouco Preocupante.",
+        "threads": "🐦 Corruíra\n🔬 Troglodytes musculus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A avaliação do ICMBio registrada no Livro Vermelho da fauna põe a espécie como Pouco Preocupante. Ela se adapta bem a áreas alteradas, mas depende de cavidades e de insetos para criar os filhotes.",
+        "mastodon": "🐦 Corruíra\n🔬 Troglodytes musculus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A avaliação do ICMBio registrada no Livro Vermelho da fauna põe a espécie como Pouco Preocupante. Ela se adapta bem a áreas alteradas, mas depende de cavidades e de insetos para criar os filhotes.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Corruíra\n🔬 Troglodytes musculus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A avaliação do ICMBio registrada no Livro Vermelho da fauna põe a espécie como Pouco Preocupante. Ela se adapta bem a áreas alteradas, mas depende de cavidades e de insetos para criar os filhotes.\n\n📚 Fontes:\nICMBio – Livro Vermelho (via SiBBr): https://specieslist.sibbr.gov.br/speciesListItem/list/drt1572557301581\nWikiAves: https://www.wikiaves.com.br/wiki/corruira\n📷 Helio Lourencini (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "corruira-20",
+      "categoria": "como-ajudar",
+      "curto": "Uma caixa-ninho de madeira com entrada pequena, num canto protegido do quintal, costuma atrair corruíras.",
+      "longo": "A corruíra usa com frequência caixas-ninho artificiais com entrada estreita. Se aparecer um casal, observe de longe e registre no WikiAves ou no iNaturalist: os dados ajudam a mapear as aves do Brasil.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/corruira"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves: forte preferência por caixas-ninho artificiais com entrada pequena; a dica de registro segue o padrão dos outros arquivos"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/743201250/large.jpg",
+          "alt": "Uma corruíra parda, de peito claro, em pé sobre o topo de um mourão de madeira, com a cabeça virada para o lado. O bico é fino e levemente curvo, e ao fundo há outros mourões e água desfocada.\n\nFoto: Donald Davesne (CC BY), via iNaturalist: https://www.inaturalist.org/observations/404679087"
+        },
+        "bluesky": {
+          "principal": "🐦 Corruíra\n🔬 Troglodytes musculus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Uma caixa-ninho de madeira com entrada pequena, num canto protegido do quintal, costuma atrair corruíras.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/corruira\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/1578442\n📷 Donald Davesne (CC BY)"
+        },
+        "x": "🐦 Corruíra (Troglodytes musculus)\n\n💡 Uma caixa-ninho de madeira com entrada pequena, num canto protegido do quintal, costuma atrair corruíras.",
+        "threads": "🐦 Corruíra\n🔬 Troglodytes musculus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A corruíra usa com frequência caixas-ninho artificiais com entrada estreita. Se aparecer um casal, observe de longe e registre no WikiAves ou no iNaturalist: os dados ajudam a mapear as aves do Brasil.",
+        "mastodon": "🐦 Corruíra\n🔬 Troglodytes musculus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A corruíra usa com frequência caixas-ninho artificiais com entrada estreita. Se aparecer um casal, observe de longe e registre no WikiAves ou no iNaturalist: os dados ajudam a mapear as aves do Brasil.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Corruíra\n🔬 Troglodytes musculus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A corruíra usa com frequência caixas-ninho artificiais com entrada estreita. Se aparecer um casal, observe de longe e registre no WikiAves ou no iNaturalist: os dados ajudam a mapear as aves do Brasil.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/corruira\n📷 Donald Davesne (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    }
+  ],
+  "atualizado_em": "2026-12-10",
+  "inaturalist_taxon_id": 1578442,
+  "ids": {
+    "jbrj": "229055",
+    "inaturalist": 1578442,
+    "wikidata": "Q10385039"
+  }
+}

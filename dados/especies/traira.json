@@ -1,0 +1,709 @@
+{
+  "id": "traira",
+  "nome": "traíra",
+  "artigo": "a",
+  "cientifico": "Hoplias malabaricus",
+  "grupo": "peixe",
+  "emoji": "🐟",
+  "tipo": "conhecida",
+  "outros_nomes": [
+    "dorme-dorme",
+    "lobó",
+    "trairitinga"
+  ],
+  "biomas": [
+    "Amazônia",
+    "Caatinga",
+    "Cerrado",
+    "Mata Atlântica",
+    "Pampa",
+    "Pantanal"
+  ],
+  "endemica_brasil": false,
+  "status_brasil": {
+    "sigla": "LC",
+    "fonte": {
+      "titulo": "ICMBio – Livro Vermelho (via SiBBr)",
+      "url": "https://specieslist.sibbr.gov.br/speciesListItem/list/drt1572557301581"
+    },
+    "nota": "Pouco Preocupante (LC) na avaliação nacional do ICMBio de 2013, conferida em 10/12/2026 na cópia local da lista do SiBBr (fontes/sibbr-cache/drt1572557301581.json: 'Hoplias malabaricus (Bloch, 1794)', nomes 'Dorme-dorme, Lobó, Traíra, Trairitinga', status LC, ano 2013). Não consta da Portaria GM/MMA 1.667/2026 (peixes e invertebrados aquáticos ameaçados; busca no texto do PDF) nem das planilhas NT e DD 2026 do ICMBio. IUCN: LC (2019/2020, via FishBase e Lyons 2020). Ocorre da Costa Rica à Argentina (FishBase), por isso não é endêmica. Biomas: o FishBase dá 'a maioria das bacias' da América do Sul e o estudo de Prado et al. 2006 é no Pantanal; não achei fonte textual por bioma. A lista de UFs da base local (sem os estados do Sul e do Sudeste além de MG) parece incompleta; o Pampa entrou pela ocorrência no Uruguai e na Argentina e precisa de conferência. Atenção: H. malabaricus é um complexo de espécies (Bertollo et al. 2000), e parte das populações pode vir a receber outro nome."
+  },
+  "fotos": [
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/559552656/large.jpg",
+      "autor": "Bruno Luka de Souza Bambirra Silveira",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/310058673",
+      "largura": 765,
+      "altura": 765,
+      "descricao": "Uma traíra parada em água rasa e transparente, vista de cima, com o corpo cilíndrico marrom-escuro sobre folhas afundadas cobertas de lodo. A cabeça é larga e achatada, e há plantas aquáticas boiando em volta."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/348813309/large.jpg",
+      "autor": "Gabriel Jovêncio Ribeiro",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/197967297",
+      "largura": 1536,
+      "altura": 2048,
+      "descricao": "Uma traíra segurada na mão, com a cabeça para cima e a boca entreaberta mostrando dentes pontudos. O corpo é marrom-esverdeado com escamas douradas, e o fundo é de capim seco."
+    }
+  ],
+  "fatos": [
+    {
+      "id": "traira-01",
+      "categoria": "ciencia",
+      "curto": "A traíra pode ser várias espécies com o mesmo nome: os cromossomos revelam pelo menos sete tipos diferentes.",
+      "longo": "Um levantamento de populações do Brasil, Argentina, Uruguai e Suriname achou sete citótipos, com 39 a 42 cromossomos. Alguns vivem lado a lado sem formar híbridos, o que indica que a Hoplias malabaricus é um complexo de unidades evolutivas distintas.",
+      "fontes": [
+        {
+          "titulo": "Chromosome Research (Bertollo et al., 2000)",
+          "url": "https://doi.org/10.1023/A:1009233907558"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo do artigo (Springer): sete citótipos, 2n = 39 a 42, citótipos simpátricos sem híbridos, H. malabaricus corresponde a um complexo de espécies"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/559552656/large.jpg",
+          "alt": "Uma traíra parada em água rasa e transparente, vista de cima, com o corpo cilíndrico marrom-escuro sobre folhas afundadas cobertas de lodo. A cabeça é larga e achatada, e há plantas aquáticas boiando em volta.\n\nFoto: Bruno Luka de Souza Bambirra Silveira (CC BY), via iNaturalist: https://www.inaturalist.org/observations/310058673"
+        },
+        "bluesky": {
+          "principal": "🐟 Traíra\n🔬 Hoplias malabaricus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A traíra pode ser várias espécies com o mesmo nome: os cromossomos revelam pelo menos sete tipos diferentes.",
+          "resposta": "📚 Fonte: Chromosome Research (Bertollo et al., 2000)\nhttps://doi.org/10.1023/A:1009233907558\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/172357\n📷 Bruno Luka de Souza Bambirra Silveira (CC BY)"
+        },
+        "x": "🐟 Traíra (Hoplias malabaricus)\n\n💡 A traíra pode ser várias espécies com o mesmo nome: os cromossomos revelam pelo menos sete tipos diferentes.",
+        "threads": "🐟 Traíra\n🔬 Hoplias malabaricus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Um levantamento de populações do Brasil, Argentina, Uruguai e Suriname achou sete citótipos, com 39 a 42 cromossomos. Alguns vivem lado a lado sem formar híbridos, o que indica que a Hoplias malabaricus é um complexo de unidades evolutivas distintas.",
+        "mastodon": "🐟 Traíra\n🔬 Hoplias malabaricus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Um levantamento de populações do Brasil, Argentina, Uruguai e Suriname achou sete citótipos, com 39 a 42 cromossomos. Alguns vivem lado a lado sem formar híbridos, o que indica que a Hoplias malabaricus é um complexo de unidades evolutivas distintas.\n\n#BiodiversidadeBrasileira #Peixes #Amazônia",
+        "instagram": "🐟 Traíra\n🔬 Hoplias malabaricus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Um levantamento de populações do Brasil, Argentina, Uruguai e Suriname achou sete citótipos, com 39 a 42 cromossomos. Alguns vivem lado a lado sem formar híbridos, o que indica que a Hoplias malabaricus é um complexo de unidades evolutivas distintas.\n\n📚 Fontes:\nChromosome Research (Bertollo et al., 2000): https://doi.org/10.1023/A:1009233907558\n📷 Bruno Luka de Souza Bambirra Silveira (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Amazônia"
+      }
+    },
+    {
+      "id": "traira-02",
+      "categoria": "reproducao",
+      "curto": "Quem cuida dos ovos é o pai: o macho fica em cima do ninho e ataca peixes e até pesquisadores que chegam perto.",
+      "longo": "No Pantanal sul, 8 de 11 ninhos observados tinham só um macho de guarda, e nos outros 3 a fêmea ficava a cerca de 1 m. Um macho ficou seis dias sobre o ninho. Os autores concluem que o cuidado do macho é o padrão.",
+      "fontes": [
+        {
+          "titulo": "Braz. J. Biol. (Prado et al., 2006)",
+          "url": "https://doi.org/10.1590/S1519-69842006000400013"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "SciELO, Prado, Gomiero & Froehlich 2006 (rio Miranda, MS): 11 ninhos, 8 com macho sozinho, 3 com casal; macho guardião ataca peixes e observadores; um macho ficou 6 dias"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/348813309/large.jpg",
+          "alt": "Uma traíra segurada na mão, com a cabeça para cima e a boca entreaberta mostrando dentes pontudos. O corpo é marrom-esverdeado com escamas douradas, e o fundo é de capim seco.\n\nFoto: Gabriel Jovêncio Ribeiro (CC BY), via iNaturalist: https://www.inaturalist.org/observations/197967297"
+        },
+        "bluesky": {
+          "principal": "🐟 Traíra\n🔬 Hoplias malabaricus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Quem cuida dos ovos é o pai: o macho fica em cima do ninho e ataca peixes e até pesquisadores que chegam perto.",
+          "resposta": "📚 Fonte: Braz. J. Biol. (Prado et al., 2006)\nhttps://doi.org/10.1590/S1519-69842006000400013\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/172357\n📷 Gabriel Jovêncio Ribeiro (CC BY)"
+        },
+        "x": "🐟 Traíra (Hoplias malabaricus)\n\n💡 Quem cuida dos ovos é o pai: o macho fica em cima do ninho e ataca peixes e até pesquisadores que chegam perto.",
+        "threads": "🐟 Traíra\n🔬 Hoplias malabaricus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 No Pantanal sul, 8 de 11 ninhos observados tinham só um macho de guarda, e nos outros 3 a fêmea ficava a cerca de 1 m. Um macho ficou seis dias sobre o ninho. Os autores concluem que o cuidado do macho é o padrão.",
+        "mastodon": "🐟 Traíra\n🔬 Hoplias malabaricus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 No Pantanal sul, 8 de 11 ninhos observados tinham só um macho de guarda, e nos outros 3 a fêmea ficava a cerca de 1 m. Um macho ficou seis dias sobre o ninho. Os autores concluem que o cuidado do macho é o padrão.\n\n#BiodiversidadeBrasileira #Peixes #Amazônia",
+        "instagram": "🐟 Traíra\n🔬 Hoplias malabaricus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 No Pantanal sul, 8 de 11 ninhos observados tinham só um macho de guarda, e nos outros 3 a fêmea ficava a cerca de 1 m. Um macho ficou seis dias sobre o ninho. Os autores concluem que o cuidado do macho é o padrão.\n\n📚 Fontes:\nBraz. J. Biol. (Prado et al., 2006): https://doi.org/10.1590/S1519-69842006000400013\n📷 Gabriel Jovêncio Ribeiro (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Amazônia"
+      }
+    },
+    {
+      "id": "traira-03",
+      "categoria": "comportamento",
+      "curto": "Ao contrário de muitos predadores, a traíra prefere atacar cardumes inteiros a peixes isolados.",
+      "longo": "Em poças do rio Arima, em Trinidad, traíras atacaram com mais frequência grupos de guarus do que guarus sozinhos. Para um caçador noturno, um grupo de presas é mais fácil de perceber.",
+      "fontes": [
+        {
+          "titulo": "UWI – Online Guide to the Animals of Trinidad and Tobago",
+          "url": "https://sta.uwi.edu/fst/lifesciences/sites/default/files/lifesciences/documents/ogatt/Hoplias_malabaricus%20-%20Guabine.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Ficha da University of the West Indies (2012), comportamento de forrageio, resumindo Botham & Krause 2005 (Ethology): cardumes de guppies recebem mais ataques que peixes isolados"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/559552656/large.jpg",
+          "alt": "Uma traíra parada em água rasa e transparente, vista de cima, com o corpo cilíndrico marrom-escuro sobre folhas afundadas cobertas de lodo. A cabeça é larga e achatada, e há plantas aquáticas boiando em volta.\n\nFoto: Bruno Luka de Souza Bambirra Silveira (CC BY), via iNaturalist: https://www.inaturalist.org/observations/310058673"
+        },
+        "bluesky": {
+          "principal": "🐟 Traíra\n🔬 Hoplias malabaricus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Ao contrário de muitos predadores, a traíra prefere atacar cardumes inteiros a peixes isolados.",
+          "resposta": "📚 Fonte: UWI – Online Guide to the Animals of Trinidad and Tobago\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/172357\n📷 Bruno Luka de Souza Bambirra Silveira (CC BY)"
+        },
+        "x": "🐟 Traíra (Hoplias malabaricus)\n\n💡 Ao contrário de muitos predadores, a traíra prefere atacar cardumes inteiros a peixes isolados.",
+        "threads": "🐟 Traíra\n🔬 Hoplias malabaricus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Em poças do rio Arima, em Trinidad, traíras atacaram com mais frequência grupos de guarus do que guarus sozinhos. Para um caçador noturno, um grupo de presas é mais fácil de perceber.",
+        "mastodon": "🐟 Traíra\n🔬 Hoplias malabaricus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Em poças do rio Arima, em Trinidad, traíras atacaram com mais frequência grupos de guarus do que guarus sozinhos. Para um caçador noturno, um grupo de presas é mais fácil de perceber.\n\n#BiodiversidadeBrasileira #Peixes #Amazônia",
+        "instagram": "🐟 Traíra\n🔬 Hoplias malabaricus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Em poças do rio Arima, em Trinidad, traíras atacaram com mais frequência grupos de guarus do que guarus sozinhos. Para um caçador noturno, um grupo de presas é mais fácil de perceber.\n\n📚 Fontes:\nUWI – Online Guide to the Animals of Trinidad and Tobago: https://sta.uwi.edu/fst/lifesciences/sites/default/files/lifesciences/documents/ogatt/Hoplias_malabaricus%20-%20Guabine.pdf\n📷 Bruno Luka de Souza Bambirra Silveira (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Amazônia"
+      }
+    },
+    {
+      "id": "traira-04",
+      "categoria": "reproducao",
+      "curto": "O ninho é uma covinha de areia de uns 10 cm, com cerca de 8 mil ovos amarelados.",
+      "longo": "No Pantanal, os ninhos ficavam em áreas alagadas com menos de 30 cm de água: depressões limpas na areia, com cerca de 10 cm de largura e 3 cm de fundo. Cada postura tinha de 5.380 a 10.768 ovos de 1,4 mm, numa massa compacta.",
+      "fontes": [
+        {
+          "titulo": "Braz. J. Biol. (Prado et al., 2006)",
+          "url": "https://doi.org/10.1590/S1519-69842006000400013"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "SciELO, Prado et al. 2006: profundidade média 17,9 cm (10 a 29), ninho de ~10 cm de diâmetro e 3 cm de fundo, média de 8.197 ovos (5.380 a 10.768; N = 4), ovos de 1,44 mm, amarelados"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/348813309/large.jpg",
+          "alt": "Uma traíra segurada na mão, com a cabeça para cima e a boca entreaberta mostrando dentes pontudos. O corpo é marrom-esverdeado com escamas douradas, e o fundo é de capim seco.\n\nFoto: Gabriel Jovêncio Ribeiro (CC BY), via iNaturalist: https://www.inaturalist.org/observations/197967297"
+        },
+        "bluesky": {
+          "principal": "🐟 Traíra\n🔬 Hoplias malabaricus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O ninho é uma covinha de areia de uns 10 cm, com cerca de 8 mil ovos amarelados.",
+          "resposta": "📚 Fonte: Braz. J. Biol. (Prado et al., 2006)\nhttps://doi.org/10.1590/S1519-69842006000400013\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/172357\n📷 Gabriel Jovêncio Ribeiro (CC BY)"
+        },
+        "x": "🐟 Traíra (Hoplias malabaricus)\n\n💡 O ninho é uma covinha de areia de uns 10 cm, com cerca de 8 mil ovos amarelados.",
+        "threads": "🐟 Traíra\n🔬 Hoplias malabaricus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 No Pantanal, os ninhos ficavam em áreas alagadas com menos de 30 cm de água: depressões limpas na areia, com cerca de 10 cm de largura e 3 cm de fundo. Cada postura tinha de 5.380 a 10.768 ovos de 1,4 mm, numa massa compacta.",
+        "mastodon": "🐟 Traíra\n🔬 Hoplias malabaricus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 No Pantanal, os ninhos ficavam em áreas alagadas com menos de 30 cm de água: depressões limpas na areia, com cerca de 10 cm de largura e 3 cm de fundo. Cada postura tinha de 5.380 a 10.768 ovos de 1,4 mm, numa massa compacta.\n\n#BiodiversidadeBrasileira #Peixes #Amazônia",
+        "instagram": "🐟 Traíra\n🔬 Hoplias malabaricus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 No Pantanal, os ninhos ficavam em áreas alagadas com menos de 30 cm de água: depressões limpas na areia, com cerca de 10 cm de largura e 3 cm de fundo. Cada postura tinha de 5.380 a 10.768 ovos de 1,4 mm, numa massa compacta.\n\n📚 Fontes:\nBraz. J. Biol. (Prado et al., 2006): https://doi.org/10.1590/S1519-69842006000400013\n📷 Gabriel Jovêncio Ribeiro (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Amazônia"
+      }
+    },
+    {
+      "id": "traira-05",
+      "categoria": "aparencia",
+      "curto": "Pode chegar a cerca de 65 cm de comprimento e 3,8 kg, com boca grande cheia de dentes afiados.",
+      "longo": "O corpo é cilíndrico e a cor varia muito, em geral entre o marrom e o cinza, com faixas escuras. Os dentes afiados, a mandíbula forte e o corpo escorregadio fazem a traíra viva ser difícil de segurar.",
+      "fontes": [
+        {
+          "titulo": "FishBase",
+          "url": "https://www.fishbase.se/summary/Hoplias-malabaricus.html"
+        },
+        {
+          "titulo": "UWI – Online Guide to the Animals of Trinidad and Tobago",
+          "url": "https://sta.uwi.edu/fst/lifesciences/sites/default/files/lifesciences/documents/ogatt/Hoplias_malabaricus%20-%20Guabine.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "FishBase: máximo de 65 cm de comprimento total e 3,8 kg; dentes afiados, mandíbula forte, corpo escorregadio. UWI: corpo cilíndrico, marrom-escuro ou cinza com faixas"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/559552656/large.jpg",
+          "alt": "Uma traíra parada em água rasa e transparente, vista de cima, com o corpo cilíndrico marrom-escuro sobre folhas afundadas cobertas de lodo. A cabeça é larga e achatada, e há plantas aquáticas boiando em volta.\n\nFoto: Bruno Luka de Souza Bambirra Silveira (CC BY), via iNaturalist: https://www.inaturalist.org/observations/310058673"
+        },
+        "bluesky": {
+          "principal": "🐟 Traíra\n🔬 Hoplias malabaricus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Pode chegar a cerca de 65 cm de comprimento e 3,8 kg, com boca grande cheia de dentes afiados.",
+          "resposta": "📚 Fonte: FishBase\nhttps://www.fishbase.se/summary/Hoplias-malabaricus.html\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/172357\n📷 Bruno Luka de Souza Bambirra Silveira (CC BY)"
+        },
+        "x": "🐟 Traíra (Hoplias malabaricus)\n\n💡 Pode chegar a cerca de 65 cm de comprimento e 3,8 kg, com boca grande cheia de dentes afiados.",
+        "threads": "🐟 Traíra\n🔬 Hoplias malabaricus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O corpo é cilíndrico e a cor varia muito, em geral entre o marrom e o cinza, com faixas escuras. Os dentes afiados, a mandíbula forte e o corpo escorregadio fazem a traíra viva ser difícil de segurar.",
+        "mastodon": "🐟 Traíra\n🔬 Hoplias malabaricus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O corpo é cilíndrico e a cor varia muito, em geral entre o marrom e o cinza, com faixas escuras. Os dentes afiados, a mandíbula forte e o corpo escorregadio fazem a traíra viva ser difícil de segurar.\n\n#BiodiversidadeBrasileira #Peixes #Amazônia",
+        "instagram": "🐟 Traíra\n🔬 Hoplias malabaricus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O corpo é cilíndrico e a cor varia muito, em geral entre o marrom e o cinza, com faixas escuras. Os dentes afiados, a mandíbula forte e o corpo escorregadio fazem a traíra viva ser difícil de segurar.\n\n📚 Fontes:\nFishBase: https://www.fishbase.se/summary/Hoplias-malabaricus.html\nUWI – Online Guide to the Animals of Trinidad and Tobago: https://sta.uwi.edu/fst/lifesciences/sites/default/files/lifesciences/documents/ogatt/Hoplias_malabaricus%20-%20Guabine.pdf\n📷 Bruno Luka de Souza Bambirra Silveira (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Amazônia"
+      }
+    },
+    {
+      "id": "traira-06",
+      "categoria": "comportamento",
+      "curto": "De dia fica parada no meio das plantas aquáticas; à noite sai para caçar de tocaia.",
+      "longo": "A traíra descansa na vegetação durante o dia e é mais ativa à noite. Escondida, espera a presa chegar perto e dá o bote. Esse hábito também a protege de aves pescadoras, que caçam de dia.",
+      "fontes": [
+        {
+          "titulo": "FishBase",
+          "url": "https://www.fishbase.se/summary/Hoplias-malabaricus.html"
+        },
+        {
+          "titulo": "UWI – Online Guide to the Animals of Trinidad and Tobago",
+          "url": "https://sta.uwi.edu/fst/lifesciences/sites/default/files/lifesciences/documents/ogatt/Hoplias_malabaricus%20-%20Guabine.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "FishBase: repousa na vegetação de dia e é ativa à noite. UWI: emboscada noturna; aves predadoras não são problema porque ela se esconde de dia"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/348813309/large.jpg",
+          "alt": "Uma traíra segurada na mão, com a cabeça para cima e a boca entreaberta mostrando dentes pontudos. O corpo é marrom-esverdeado com escamas douradas, e o fundo é de capim seco.\n\nFoto: Gabriel Jovêncio Ribeiro (CC BY), via iNaturalist: https://www.inaturalist.org/observations/197967297"
+        },
+        "bluesky": {
+          "principal": "🐟 Traíra\n🔬 Hoplias malabaricus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 De dia fica parada no meio das plantas aquáticas; à noite sai para caçar de tocaia.",
+          "resposta": "📚 Fonte: FishBase\nhttps://www.fishbase.se/summary/Hoplias-malabaricus.html\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/172357\n📷 Gabriel Jovêncio Ribeiro (CC BY)"
+        },
+        "x": "🐟 Traíra (Hoplias malabaricus)\n\n💡 De dia fica parada no meio das plantas aquáticas; à noite sai para caçar de tocaia.",
+        "threads": "🐟 Traíra\n🔬 Hoplias malabaricus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A traíra descansa na vegetação durante o dia e é mais ativa à noite. Escondida, espera a presa chegar perto e dá o bote. Esse hábito também a protege de aves pescadoras, que caçam de dia.",
+        "mastodon": "🐟 Traíra\n🔬 Hoplias malabaricus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A traíra descansa na vegetação durante o dia e é mais ativa à noite. Escondida, espera a presa chegar perto e dá o bote. Esse hábito também a protege de aves pescadoras, que caçam de dia.\n\n#BiodiversidadeBrasileira #Peixes #Amazônia",
+        "instagram": "🐟 Traíra\n🔬 Hoplias malabaricus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A traíra descansa na vegetação durante o dia e é mais ativa à noite. Escondida, espera a presa chegar perto e dá o bote. Esse hábito também a protege de aves pescadoras, que caçam de dia.\n\n📚 Fontes:\nFishBase: https://www.fishbase.se/summary/Hoplias-malabaricus.html\nUWI – Online Guide to the Animals of Trinidad and Tobago: https://sta.uwi.edu/fst/lifesciences/sites/default/files/lifesciences/documents/ogatt/Hoplias_malabaricus%20-%20Guabine.pdf\n📷 Gabriel Jovêncio Ribeiro (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Amazônia"
+      }
+    },
+    {
+      "id": "traira-07",
+      "categoria": "habitat",
+      "curto": "Vive de riachos de água clara e corrente forte a lagoas paradas, valas de irrigação e brejos.",
+      "longo": "A traíra aguenta ambientes muito diferentes, de riachos limpos e rápidos a águas lentas e turvas, canais de drenagem e lagoas de planície. Por isso aparece em quase todo tipo de água doce da América do Sul.",
+      "fontes": [
+        {
+          "titulo": "FishBase",
+          "url": "https://www.fishbase.se/summary/Hoplias-malabaricus.html"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "FishBase, ambiente: de riachos claros e com correnteza a águas lentas e turvas, valas de irrigação e drenagem e lagoas de planície"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/559552656/large.jpg",
+          "alt": "Uma traíra parada em água rasa e transparente, vista de cima, com o corpo cilíndrico marrom-escuro sobre folhas afundadas cobertas de lodo. A cabeça é larga e achatada, e há plantas aquáticas boiando em volta.\n\nFoto: Bruno Luka de Souza Bambirra Silveira (CC BY), via iNaturalist: https://www.inaturalist.org/observations/310058673"
+        },
+        "bluesky": {
+          "principal": "🐟 Traíra\n🔬 Hoplias malabaricus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Vive de riachos de água clara e corrente forte a lagoas paradas, valas de irrigação e brejos.",
+          "resposta": "📚 Fonte: FishBase\nhttps://www.fishbase.se/summary/Hoplias-malabaricus.html\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/172357\n📷 Bruno Luka de Souza Bambirra Silveira (CC BY)"
+        },
+        "x": "🐟 Traíra (Hoplias malabaricus)\n\n💡 Vive de riachos de água clara e corrente forte a lagoas paradas, valas de irrigação e brejos.",
+        "threads": "🐟 Traíra\n🔬 Hoplias malabaricus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A traíra aguenta ambientes muito diferentes, de riachos limpos e rápidos a águas lentas e turvas, canais de drenagem e lagoas de planície. Por isso aparece em quase todo tipo de água doce da América do Sul.",
+        "mastodon": "🐟 Traíra\n🔬 Hoplias malabaricus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A traíra aguenta ambientes muito diferentes, de riachos limpos e rápidos a águas lentas e turvas, canais de drenagem e lagoas de planície. Por isso aparece em quase todo tipo de água doce da América do Sul.\n\n#BiodiversidadeBrasileira #Peixes #Amazônia",
+        "instagram": "🐟 Traíra\n🔬 Hoplias malabaricus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A traíra aguenta ambientes muito diferentes, de riachos limpos e rápidos a águas lentas e turvas, canais de drenagem e lagoas de planície. Por isso aparece em quase todo tipo de água doce da América do Sul.\n\n📚 Fontes:\nFishBase: https://www.fishbase.se/summary/Hoplias-malabaricus.html\n📷 Bruno Luka de Souza Bambirra Silveira (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Amazônia"
+      }
+    },
+    {
+      "id": "traira-08",
+      "categoria": "reproducao",
+      "curto": "No Pantanal, as traíras começaram a desovar cerca de um mês depois da chegada da cheia.",
+      "longo": "As observações no rio Miranda (MS) foram feitas em janeiro de 2002, no começo da época de cheia. Em outras regiões há registros de desova nos meses de chuva ou até na seca.",
+      "fontes": [
+        {
+          "titulo": "Braz. J. Biol. (Prado et al., 2006)",
+          "url": "https://doi.org/10.1590/S1519-69842006000400013"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "SciELO, Prado et al. 2006: reprodução começou cerca de 30 dias depois da chegada da cheia; observações de 11 a 18/01/2002; outras regiões com desova na chuva ou na seca"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/348813309/large.jpg",
+          "alt": "Uma traíra segurada na mão, com a cabeça para cima e a boca entreaberta mostrando dentes pontudos. O corpo é marrom-esverdeado com escamas douradas, e o fundo é de capim seco.\n\nFoto: Gabriel Jovêncio Ribeiro (CC BY), via iNaturalist: https://www.inaturalist.org/observations/197967297"
+        },
+        "bluesky": {
+          "principal": "🐟 Traíra\n🔬 Hoplias malabaricus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 No Pantanal, as traíras começaram a desovar cerca de um mês depois da chegada da cheia.",
+          "resposta": "📚 Fonte: Braz. J. Biol. (Prado et al., 2006)\nhttps://doi.org/10.1590/S1519-69842006000400013\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/172357\n📷 Gabriel Jovêncio Ribeiro (CC BY)"
+        },
+        "x": "🐟 Traíra (Hoplias malabaricus)\n\n💡 No Pantanal, as traíras começaram a desovar cerca de um mês depois da chegada da cheia.",
+        "threads": "🐟 Traíra\n🔬 Hoplias malabaricus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 As observações no rio Miranda (MS) foram feitas em janeiro de 2002, no começo da época de cheia. Em outras regiões há registros de desova nos meses de chuva ou até na seca.",
+        "mastodon": "🐟 Traíra\n🔬 Hoplias malabaricus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 As observações no rio Miranda (MS) foram feitas em janeiro de 2002, no começo da época de cheia. Em outras regiões há registros de desova nos meses de chuva ou até na seca.\n\n#BiodiversidadeBrasileira #Peixes #Amazônia",
+        "instagram": "🐟 Traíra\n🔬 Hoplias malabaricus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 As observações no rio Miranda (MS) foram feitas em janeiro de 2002, no começo da época de cheia. Em outras regiões há registros de desova nos meses de chuva ou até na seca.\n\n📚 Fontes:\nBraz. J. Biol. (Prado et al., 2006): https://doi.org/10.1590/S1519-69842006000400013\n📷 Gabriel Jovêncio Ribeiro (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Amazônia"
+      }
+    },
+    {
+      "id": "traira-09",
+      "categoria": "alimentacao",
+      "curto": "Adulta, come sobretudo outros peixes; filhote, se vira com larvas de insetos e camarõezinhos.",
+      "longo": "Os jovens comem larvas de insetos, crustáceos e outros pequenos invertebrados. Os adultos passam a caçar peixes e ocupam o alto da cadeia alimentar, com nível trófico estimado em 4,5.",
+      "fontes": [
+        {
+          "titulo": "FishBase",
+          "url": "https://www.fishbase.se/summary/Hoplias-malabaricus.html"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "FishBase, biologia: adultos piscívoros, juvenis comem larvas de insetos, crustáceos e camarões; nível trófico 4,5"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/559552656/large.jpg",
+          "alt": "Uma traíra parada em água rasa e transparente, vista de cima, com o corpo cilíndrico marrom-escuro sobre folhas afundadas cobertas de lodo. A cabeça é larga e achatada, e há plantas aquáticas boiando em volta.\n\nFoto: Bruno Luka de Souza Bambirra Silveira (CC BY), via iNaturalist: https://www.inaturalist.org/observations/310058673"
+        },
+        "bluesky": {
+          "principal": "🐟 Traíra\n🔬 Hoplias malabaricus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Adulta, come sobretudo outros peixes; filhote, se vira com larvas de insetos e camarõezinhos.",
+          "resposta": "📚 Fonte: FishBase\nhttps://www.fishbase.se/summary/Hoplias-malabaricus.html\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/172357\n📷 Bruno Luka de Souza Bambirra Silveira (CC BY)"
+        },
+        "x": "🐟 Traíra (Hoplias malabaricus)\n\n💡 Adulta, come sobretudo outros peixes; filhote, se vira com larvas de insetos e camarõezinhos.",
+        "threads": "🐟 Traíra\n🔬 Hoplias malabaricus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Os jovens comem larvas de insetos, crustáceos e outros pequenos invertebrados. Os adultos passam a caçar peixes e ocupam o alto da cadeia alimentar, com nível trófico estimado em 4,5.",
+        "mastodon": "🐟 Traíra\n🔬 Hoplias malabaricus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Os jovens comem larvas de insetos, crustáceos e outros pequenos invertebrados. Os adultos passam a caçar peixes e ocupam o alto da cadeia alimentar, com nível trófico estimado em 4,5.\n\n#BiodiversidadeBrasileira #Peixes #Amazônia",
+        "instagram": "🐟 Traíra\n🔬 Hoplias malabaricus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Os jovens comem larvas de insetos, crustáceos e outros pequenos invertebrados. Os adultos passam a caçar peixes e ocupam o alto da cadeia alimentar, com nível trófico estimado em 4,5.\n\n📚 Fontes:\nFishBase: https://www.fishbase.se/summary/Hoplias-malabaricus.html\n📷 Bruno Luka de Souza Bambirra Silveira (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Amazônia"
+      }
+    },
+    {
+      "id": "traira-10",
+      "categoria": "reproducao",
+      "curto": "Cresce devagar: numa represa de São Carlos (SP), as fêmeas só ficavam maduras com uns 17 cm.",
+      "longo": "Na represa do Monjolinho, a desova ocorria em setembro e outubro. As fêmeas atingiam a primeira maturação com 16,7 cm, a fecundidade era relativamente baixa e a curva de crescimento indicou crescimento lento.",
+      "fontes": [
+        {
+          "titulo": "Rev. Bras. Zool. (Barbieri, 1989)",
+          "url": "https://doi.org/10.1590/S0101-81751989000200006"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo no SciELO (Barbieri 1989): período reprodutivo em setembro e outubro, primeira maturação das fêmeas com 16,7 cm, fecundidade relativamente baixa, crescimento lento"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/348813309/large.jpg",
+          "alt": "Uma traíra segurada na mão, com a cabeça para cima e a boca entreaberta mostrando dentes pontudos. O corpo é marrom-esverdeado com escamas douradas, e o fundo é de capim seco.\n\nFoto: Gabriel Jovêncio Ribeiro (CC BY), via iNaturalist: https://www.inaturalist.org/observations/197967297"
+        },
+        "bluesky": {
+          "principal": "🐟 Traíra\n🔬 Hoplias malabaricus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Cresce devagar: numa represa de São Carlos (SP), as fêmeas só ficavam maduras com uns 17 cm.",
+          "resposta": "📚 Fonte: Rev. Bras. Zool. (Barbieri, 1989)\nhttps://doi.org/10.1590/S0101-81751989000200006\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/172357\n📷 Gabriel Jovêncio Ribeiro (CC BY)"
+        },
+        "x": "🐟 Traíra (Hoplias malabaricus)\n\n💡 Cresce devagar: numa represa de São Carlos (SP), as fêmeas só ficavam maduras com uns 17 cm.",
+        "threads": "🐟 Traíra\n🔬 Hoplias malabaricus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Na represa do Monjolinho, a desova ocorria em setembro e outubro. As fêmeas atingiam a primeira maturação com 16,7 cm, a fecundidade era relativamente baixa e a curva de crescimento indicou crescimento lento.",
+        "mastodon": "🐟 Traíra\n🔬 Hoplias malabaricus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Na represa do Monjolinho, a desova ocorria em setembro e outubro. As fêmeas atingiam a primeira maturação com 16,7 cm, a fecundidade era relativamente baixa e a curva de crescimento indicou crescimento lento.\n\n#BiodiversidadeBrasileira #Peixes #Amazônia",
+        "instagram": "🐟 Traíra\n🔬 Hoplias malabaricus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Na represa do Monjolinho, a desova ocorria em setembro e outubro. As fêmeas atingiam a primeira maturação com 16,7 cm, a fecundidade era relativamente baixa e a curva de crescimento indicou crescimento lento.\n\n📚 Fontes:\nRev. Bras. Zool. (Barbieri, 1989): https://doi.org/10.1590/S0101-81751989000200006\n📷 Gabriel Jovêncio Ribeiro (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Amazônia"
+      }
+    },
+    {
+      "id": "traira-11",
+      "categoria": "conservacao",
+      "curto": "Apesar de comum, a traíra se recupera devagar: uma população pode levar de 4,5 a 14 anos para dobrar.",
+      "longo": "O FishBase classifica a resiliência da espécie como baixa e a vulnerabilidade à pesca como alta a muito alta. Peixes que demoram a amadurecer e se reproduzir sentem mais a pesca intensa.",
+      "fontes": [
+        {
+          "titulo": "FishBase",
+          "url": "https://www.fishbase.se/summary/Hoplias-malabaricus.html"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "FishBase: resiliência baixa, tempo mínimo de duplicação de 4,5 a 14 anos, vulnerabilidade à pesca alta a muito alta (66 de 100)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/559552656/large.jpg",
+          "alt": "Uma traíra parada em água rasa e transparente, vista de cima, com o corpo cilíndrico marrom-escuro sobre folhas afundadas cobertas de lodo. A cabeça é larga e achatada, e há plantas aquáticas boiando em volta.\n\nFoto: Bruno Luka de Souza Bambirra Silveira (CC BY), via iNaturalist: https://www.inaturalist.org/observations/310058673"
+        },
+        "bluesky": {
+          "principal": "🐟 Traíra\n🔬 Hoplias malabaricus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Apesar de comum, a traíra se recupera devagar: uma população pode levar de 4,5 a 14 anos para dobrar.",
+          "resposta": "📚 Fonte: FishBase\nhttps://www.fishbase.se/summary/Hoplias-malabaricus.html\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/172357\n📷 Bruno Luka de Souza Bambirra Silveira (CC BY)"
+        },
+        "x": "🐟 Traíra (Hoplias malabaricus)\n\n💡 Apesar de comum, a traíra se recupera devagar: uma população pode levar de 4,5 a 14 anos para dobrar.",
+        "threads": "🐟 Traíra\n🔬 Hoplias malabaricus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O FishBase classifica a resiliência da espécie como baixa e a vulnerabilidade à pesca como alta a muito alta. Peixes que demoram a amadurecer e se reproduzir sentem mais a pesca intensa.",
+        "mastodon": "🐟 Traíra\n🔬 Hoplias malabaricus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O FishBase classifica a resiliência da espécie como baixa e a vulnerabilidade à pesca como alta a muito alta. Peixes que demoram a amadurecer e se reproduzir sentem mais a pesca intensa.\n\n#BiodiversidadeBrasileira #Peixes #Amazônia",
+        "instagram": "🐟 Traíra\n🔬 Hoplias malabaricus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O FishBase classifica a resiliência da espécie como baixa e a vulnerabilidade à pesca como alta a muito alta. Peixes que demoram a amadurecer e se reproduzir sentem mais a pesca intensa.\n\n📚 Fontes:\nFishBase: https://www.fishbase.se/summary/Hoplias-malabaricus.html\n📷 Bruno Luka de Souza Bambirra Silveira (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Amazônia"
+      }
+    },
+    {
+      "id": "traira-12",
+      "categoria": "curiosidade",
+      "curto": "Em inglês ela é chamada de \"peixe-lobo\", por causa dos dentes que lembram os de um cachorro.",
+      "longo": "Em Trinidad e Tobago a traíra é conhecida como guabine ou wolf-fish. Quando morde, a mandíbula trava na presa, e pescadores já se feriram ao manusear o peixe sem cuidado.",
+      "fontes": [
+        {
+          "titulo": "UWI – Online Guide to the Animals of Trinidad and Tobago",
+          "url": "https://sta.uwi.edu/fst/lifesciences/sites/default/files/lifesciences/documents/ogatt/Hoplias_malabaricus%20-%20Guabine.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Ficha da UWI: nomes wolf-fish e guabine, dentes 'dog-like', mandíbula que trava na presa, casos de mordidas em pescadores"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/348813309/large.jpg",
+          "alt": "Uma traíra segurada na mão, com a cabeça para cima e a boca entreaberta mostrando dentes pontudos. O corpo é marrom-esverdeado com escamas douradas, e o fundo é de capim seco.\n\nFoto: Gabriel Jovêncio Ribeiro (CC BY), via iNaturalist: https://www.inaturalist.org/observations/197967297"
+        },
+        "bluesky": {
+          "principal": "🐟 Traíra\n🔬 Hoplias malabaricus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Em inglês ela é chamada de \"peixe-lobo\", por causa dos dentes que lembram os de um cachorro.",
+          "resposta": "📚 Fonte: UWI – Online Guide to the Animals of Trinidad and Tobago\nhttps://sta.uwi.edu/fst/lifesciences/sites/default/files/lifesciences/documents/ogatt/Hoplias_malabaricus%20-%20Guabine.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/172357\n📷 Gabriel Jovêncio Ribeiro (CC BY)"
+        },
+        "x": "🐟 Traíra (Hoplias malabaricus)\n\n💡 Em inglês ela é chamada de \"peixe-lobo\", por causa dos dentes que lembram os de um cachorro.",
+        "threads": "🐟 Traíra\n🔬 Hoplias malabaricus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Em Trinidad e Tobago a traíra é conhecida como guabine ou wolf-fish. Quando morde, a mandíbula trava na presa, e pescadores já se feriram ao manusear o peixe sem cuidado.",
+        "mastodon": "🐟 Traíra\n🔬 Hoplias malabaricus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Em Trinidad e Tobago a traíra é conhecida como guabine ou wolf-fish. Quando morde, a mandíbula trava na presa, e pescadores já se feriram ao manusear o peixe sem cuidado.\n\n#BiodiversidadeBrasileira #Peixes #Amazônia",
+        "instagram": "🐟 Traíra\n🔬 Hoplias malabaricus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Em Trinidad e Tobago a traíra é conhecida como guabine ou wolf-fish. Quando morde, a mandíbula trava na presa, e pescadores já se feriram ao manusear o peixe sem cuidado.\n\n📚 Fontes:\nUWI – Online Guide to the Animals of Trinidad and Tobago: https://sta.uwi.edu/fst/lifesciences/sites/default/files/lifesciences/documents/ogatt/Hoplias_malabaricus%20-%20Guabine.pdf\n📷 Gabriel Jovêncio Ribeiro (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Amazônia"
+      }
+    },
+    {
+      "id": "traira-13",
+      "categoria": "comportamento",
+      "curto": "Brigas por território entre traíras podem deixar marcas sérias, como mandíbula torta e nadadeiras faltando.",
+      "longo": "Os machos são mais territoriais que as fêmeas. Na maior parte do tempo a traíra se move pouco e só fica muito ativa quando há presa por perto.",
+      "fontes": [
+        {
+          "titulo": "UWI – Online Guide to the Animals of Trinidad and Tobago",
+          "url": "https://sta.uwi.edu/fst/lifesciences/sites/default/files/lifesciences/documents/ogatt/Hoplias_malabaricus%20-%20Guabine.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Ficha da UWI, comportamento agressivo e organização social: lutas territoriais com mandíbulas deformadas e nadadeiras perdidas (citando Lucanus 2011); machos mais territoriais"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/559552656/large.jpg",
+          "alt": "Uma traíra parada em água rasa e transparente, vista de cima, com o corpo cilíndrico marrom-escuro sobre folhas afundadas cobertas de lodo. A cabeça é larga e achatada, e há plantas aquáticas boiando em volta.\n\nFoto: Bruno Luka de Souza Bambirra Silveira (CC BY), via iNaturalist: https://www.inaturalist.org/observations/310058673"
+        },
+        "bluesky": {
+          "principal": "🐟 Traíra\n🔬 Hoplias malabaricus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Brigas por território entre traíras podem deixar marcas sérias, como mandíbula torta e nadadeiras faltando.",
+          "resposta": "📚 Fonte: UWI – Online Guide to the Animals of Trinidad and Tobago\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/172357\n📷 Bruno Luka de Souza Bambirra Silveira (CC BY)"
+        },
+        "x": "🐟 Traíra (Hoplias malabaricus)\n\n💡 Brigas por território entre traíras podem deixar marcas sérias, como mandíbula torta e nadadeiras faltando.",
+        "threads": "🐟 Traíra\n🔬 Hoplias malabaricus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Os machos são mais territoriais que as fêmeas. Na maior parte do tempo a traíra se move pouco e só fica muito ativa quando há presa por perto.",
+        "mastodon": "🐟 Traíra\n🔬 Hoplias malabaricus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Os machos são mais territoriais que as fêmeas. Na maior parte do tempo a traíra se move pouco e só fica muito ativa quando há presa por perto.\n\n#BiodiversidadeBrasileira #Peixes #Amazônia",
+        "instagram": "🐟 Traíra\n🔬 Hoplias malabaricus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Os machos são mais territoriais que as fêmeas. Na maior parte do tempo a traíra se move pouco e só fica muito ativa quando há presa por perto.\n\n📚 Fontes:\nUWI – Online Guide to the Animals of Trinidad and Tobago: https://sta.uwi.edu/fst/lifesciences/sites/default/files/lifesciences/documents/ogatt/Hoplias_malabaricus%20-%20Guabine.pdf\n📷 Bruno Luka de Souza Bambirra Silveira (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Amazônia"
+      }
+    },
+    {
+      "id": "traira-14",
+      "categoria": "papel-ecologico",
+      "curto": "Mesmo sendo predadora, a traíra também é caçada: na Amazônia, piranhas arrancam pedaços das suas nadadeiras.",
+      "longo": "Por ser um peixe grande e carnívoro, ela tem poucos predadores além de outros peixes maiores. Para fugir das piranhas, se esconde na vegetação.",
+      "fontes": [
+        {
+          "titulo": "UWI – Online Guide to the Animals of Trinidad and Tobago",
+          "url": "https://sta.uwi.edu/fst/lifesciences/sites/default/files/lifesciences/documents/ogatt/Hoplias_malabaricus%20-%20Guabine.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Ficha da UWI, comportamento antipredador: piranhas cortam pedaços das nadadeiras na Amazônia; esconde-se na vegetação; poucos predadores além de peixes maiores"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/348813309/large.jpg",
+          "alt": "Uma traíra segurada na mão, com a cabeça para cima e a boca entreaberta mostrando dentes pontudos. O corpo é marrom-esverdeado com escamas douradas, e o fundo é de capim seco.\n\nFoto: Gabriel Jovêncio Ribeiro (CC BY), via iNaturalist: https://www.inaturalist.org/observations/197967297"
+        },
+        "bluesky": {
+          "principal": "🐟 Traíra\n🔬 Hoplias malabaricus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Mesmo sendo predadora, a traíra também é caçada: na Amazônia, piranhas arrancam pedaços das suas nadadeiras.",
+          "resposta": "📚 Fonte: UWI – Online Guide to the Animals of Trinidad and Tobago\nhttps://sta.uwi.edu/fst/lifesciences/sites/default/files/lifesciences/documents/ogatt/Hoplias_malabaricus%20-%20Guabine.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/172357\n📷 Gabriel Jovêncio Ribeiro (CC BY)"
+        },
+        "x": "🐟 Traíra (Hoplias malabaricus)\n\n💡 Mesmo sendo predadora, a traíra também é caçada: na Amazônia, piranhas arrancam pedaços das suas nadadeiras.",
+        "threads": "🐟 Traíra\n🔬 Hoplias malabaricus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Por ser um peixe grande e carnívoro, ela tem poucos predadores além de outros peixes maiores. Para fugir das piranhas, se esconde na vegetação.",
+        "mastodon": "🐟 Traíra\n🔬 Hoplias malabaricus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Por ser um peixe grande e carnívoro, ela tem poucos predadores além de outros peixes maiores. Para fugir das piranhas, se esconde na vegetação.\n\n#BiodiversidadeBrasileira #Peixes #Amazônia",
+        "instagram": "🐟 Traíra\n🔬 Hoplias malabaricus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Por ser um peixe grande e carnívoro, ela tem poucos predadores além de outros peixes maiores. Para fugir das piranhas, se esconde na vegetação.\n\n📚 Fontes:\nUWI – Online Guide to the Animals of Trinidad and Tobago: https://sta.uwi.edu/fst/lifesciences/sites/default/files/lifesciences/documents/ogatt/Hoplias_malabaricus%20-%20Guabine.pdf\n📷 Gabriel Jovêncio Ribeiro (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Amazônia"
+      }
+    },
+    {
+      "id": "traira-15",
+      "categoria": "habitat",
+      "curto": "Filhotes de traíra ficam em poças rasas e lamacentas, esperando a cheia levá-los para águas maiores.",
+      "longo": "Os jovens vivem em águas rasas, no meio da vegetação, enquanto os adultos ficam em poços mais fundos. Depois de crescer, descem para águas profundas e se juntam aos adultos.",
+      "fontes": [
+        {
+          "titulo": "UWI – Online Guide to the Animals of Trinidad and Tobago",
+          "url": "https://sta.uwi.edu/fst/lifesciences/sites/default/files/lifesciences/documents/ogatt/Hoplias_malabaricus%20-%20Guabine.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Ficha da UWI, ecologia e comportamento juvenil: juvenis em poças lamacentas aguardando enchentes, ambientes rasos com vegetação; adultos em poços"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/559552656/large.jpg",
+          "alt": "Uma traíra parada em água rasa e transparente, vista de cima, com o corpo cilíndrico marrom-escuro sobre folhas afundadas cobertas de lodo. A cabeça é larga e achatada, e há plantas aquáticas boiando em volta.\n\nFoto: Bruno Luka de Souza Bambirra Silveira (CC BY), via iNaturalist: https://www.inaturalist.org/observations/310058673"
+        },
+        "bluesky": {
+          "principal": "🐟 Traíra\n🔬 Hoplias malabaricus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Filhotes de traíra ficam em poças rasas e lamacentas, esperando a cheia levá-los para águas maiores.",
+          "resposta": "📚 Fonte: UWI – Online Guide to the Animals of Trinidad and Tobago\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/172357\n📷 Bruno Luka de Souza Bambirra Silveira (CC BY)"
+        },
+        "x": "🐟 Traíra (Hoplias malabaricus)\n\n💡 Filhotes de traíra ficam em poças rasas e lamacentas, esperando a cheia levá-los para águas maiores.",
+        "threads": "🐟 Traíra\n🔬 Hoplias malabaricus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Os jovens vivem em águas rasas, no meio da vegetação, enquanto os adultos ficam em poços mais fundos. Depois de crescer, descem para águas profundas e se juntam aos adultos.",
+        "mastodon": "🐟 Traíra\n🔬 Hoplias malabaricus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Os jovens vivem em águas rasas, no meio da vegetação, enquanto os adultos ficam em poços mais fundos. Depois de crescer, descem para águas profundas e se juntam aos adultos.\n\n#BiodiversidadeBrasileira #Peixes #Amazônia",
+        "instagram": "🐟 Traíra\n🔬 Hoplias malabaricus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Os jovens vivem em águas rasas, no meio da vegetação, enquanto os adultos ficam em poços mais fundos. Depois de crescer, descem para águas profundas e se juntam aos adultos.\n\n📚 Fontes:\nUWI – Online Guide to the Animals of Trinidad and Tobago: https://sta.uwi.edu/fst/lifesciences/sites/default/files/lifesciences/documents/ogatt/Hoplias_malabaricus%20-%20Guabine.pdf\n📷 Bruno Luka de Souza Bambirra Silveira (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Amazônia"
+      }
+    },
+    {
+      "id": "traira-16",
+      "categoria": "cultura",
+      "curto": "É peixe de pesca comercial, de pesca esportiva e de criação, além de aparecer em aquários públicos.",
+      "longo": "A traíra tem importância comercial na pesca e na aquicultura e é procurada na pesca esportiva. Também é exibida em aquários públicos.",
+      "fontes": [
+        {
+          "titulo": "FishBase",
+          "url": "https://www.fishbase.se/summary/Hoplias-malabaricus.html"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "FishBase, usos: pesca comercial, aquicultura comercial, peixe esportivo (gamefish) e aquários públicos"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/348813309/large.jpg",
+          "alt": "Uma traíra segurada na mão, com a cabeça para cima e a boca entreaberta mostrando dentes pontudos. O corpo é marrom-esverdeado com escamas douradas, e o fundo é de capim seco.\n\nFoto: Gabriel Jovêncio Ribeiro (CC BY), via iNaturalist: https://www.inaturalist.org/observations/197967297"
+        },
+        "bluesky": {
+          "principal": "🐟 Traíra\n🔬 Hoplias malabaricus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 É peixe de pesca comercial, de pesca esportiva e de criação, além de aparecer em aquários públicos.",
+          "resposta": "📚 Fonte: FishBase\nhttps://www.fishbase.se/summary/Hoplias-malabaricus.html\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/172357\n📷 Gabriel Jovêncio Ribeiro (CC BY)"
+        },
+        "x": "🐟 Traíra (Hoplias malabaricus)\n\n💡 É peixe de pesca comercial, de pesca esportiva e de criação, além de aparecer em aquários públicos.",
+        "threads": "🐟 Traíra\n🔬 Hoplias malabaricus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A traíra tem importância comercial na pesca e na aquicultura e é procurada na pesca esportiva. Também é exibida em aquários públicos.",
+        "mastodon": "🐟 Traíra\n🔬 Hoplias malabaricus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A traíra tem importância comercial na pesca e na aquicultura e é procurada na pesca esportiva. Também é exibida em aquários públicos.\n\n#BiodiversidadeBrasileira #Peixes #Amazônia",
+        "instagram": "🐟 Traíra\n🔬 Hoplias malabaricus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A traíra tem importância comercial na pesca e na aquicultura e é procurada na pesca esportiva. Também é exibida em aquários públicos.\n\n📚 Fontes:\nFishBase: https://www.fishbase.se/summary/Hoplias-malabaricus.html\n📷 Gabriel Jovêncio Ribeiro (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Amazônia"
+      }
+    },
+    {
+      "id": "traira-17",
+      "categoria": "habitat",
+      "curto": "A traíra vive da Costa Rica até a Argentina, na maioria das bacias de rios da América do Sul.",
+      "longo": "Ocorre em água doce de clima tropical, em geral entre 20 °C e 26 °C, e faz migrações dentro dos rios. No Brasil aparece de norte a sul, em rios, lagoas e represas.",
+      "fontes": [
+        {
+          "titulo": "FishBase",
+          "url": "https://www.fishbase.se/summary/Hoplias-malabaricus.html"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "FishBase: Costa Rica à Argentina, na maioria das bacias; água doce, potamódroma, 20 a 26 °C. 'De norte a sul no Brasil' é inferência da distribuição, conferir"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/559552656/large.jpg",
+          "alt": "Uma traíra parada em água rasa e transparente, vista de cima, com o corpo cilíndrico marrom-escuro sobre folhas afundadas cobertas de lodo. A cabeça é larga e achatada, e há plantas aquáticas boiando em volta.\n\nFoto: Bruno Luka de Souza Bambirra Silveira (CC BY), via iNaturalist: https://www.inaturalist.org/observations/310058673"
+        },
+        "bluesky": {
+          "principal": "🐟 Traíra\n🔬 Hoplias malabaricus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A traíra vive da Costa Rica até a Argentina, na maioria das bacias de rios da América do Sul.",
+          "resposta": "📚 Fonte: FishBase\nhttps://www.fishbase.se/summary/Hoplias-malabaricus.html\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/172357\n📷 Bruno Luka de Souza Bambirra Silveira (CC BY)"
+        },
+        "x": "🐟 Traíra (Hoplias malabaricus)\n\n💡 A traíra vive da Costa Rica até a Argentina, na maioria das bacias de rios da América do Sul.",
+        "threads": "🐟 Traíra\n🔬 Hoplias malabaricus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Ocorre em água doce de clima tropical, em geral entre 20 °C e 26 °C, e faz migrações dentro dos rios. No Brasil aparece de norte a sul, em rios, lagoas e represas.",
+        "mastodon": "🐟 Traíra\n🔬 Hoplias malabaricus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Ocorre em água doce de clima tropical, em geral entre 20 °C e 26 °C, e faz migrações dentro dos rios. No Brasil aparece de norte a sul, em rios, lagoas e represas.\n\n#BiodiversidadeBrasileira #Peixes #Amazônia",
+        "instagram": "🐟 Traíra\n🔬 Hoplias malabaricus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Ocorre em água doce de clima tropical, em geral entre 20 °C e 26 °C, e faz migrações dentro dos rios. No Brasil aparece de norte a sul, em rios, lagoas e represas.\n\n📚 Fontes:\nFishBase: https://www.fishbase.se/summary/Hoplias-malabaricus.html\n📷 Bruno Luka de Souza Bambirra Silveira (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Amazônia"
+      }
+    },
+    {
+      "id": "traira-18",
+      "categoria": "conservacao",
+      "curto": "No Brasil e no mundo, a traíra é classificada como Pouco Preocupante, sem risco de extinção no momento.",
+      "longo": "A avaliação nacional do ICMBio (2013) e a da IUCN (2019) a põem como Pouco Preocupante. O nome, porém, cobre um complexo de formas, e algumas delas parecem existir só em bacias específicas.",
+      "fontes": [
+        {
+          "titulo": "ICMBio – Livro Vermelho (via SiBBr)",
+          "url": "https://specieslist.sibbr.gov.br/speciesListItem/list/drt1572557301581"
+        },
+        {
+          "titulo": "FishBase",
+          "url": "https://www.fishbase.se/summary/Hoplias-malabaricus.html"
+        },
+        {
+          "titulo": "Chromosome Research (Bertollo et al., 2000)",
+          "url": "https://doi.org/10.1023/A:1009233907558"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "SiBBr (cópia local): LC, ano 2013; FishBase: IUCN LC avaliada em 15/04/2019; Bertollo et al. 2000: alguns citótipos parecem endêmicos de bacias específicas"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/348813309/large.jpg",
+          "alt": "Uma traíra segurada na mão, com a cabeça para cima e a boca entreaberta mostrando dentes pontudos. O corpo é marrom-esverdeado com escamas douradas, e o fundo é de capim seco.\n\nFoto: Gabriel Jovêncio Ribeiro (CC BY), via iNaturalist: https://www.inaturalist.org/observations/197967297"
+        },
+        "bluesky": {
+          "principal": "🐟 Traíra\n🔬 Hoplias malabaricus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 No Brasil e no mundo, a traíra é classificada como Pouco Preocupante, sem risco de extinção no momento.",
+          "resposta": "📚 Fonte: ICMBio – Livro Vermelho (via SiBBr)\nhttps://specieslist.sibbr.gov.br/speciesListItem/list/drt1572557301581\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/172357\n📷 Gabriel Jovêncio Ribeiro (CC BY)"
+        },
+        "x": "🐟 Traíra (Hoplias malabaricus)\n\n💡 No Brasil e no mundo, a traíra é classificada como Pouco Preocupante, sem risco de extinção no momento.",
+        "threads": "🐟 Traíra\n🔬 Hoplias malabaricus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A avaliação nacional do ICMBio (2013) e a da IUCN (2019) a põem como Pouco Preocupante. O nome, porém, cobre um complexo de formas, e algumas delas parecem existir só em bacias específicas.",
+        "mastodon": "🐟 Traíra\n🔬 Hoplias malabaricus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A avaliação nacional do ICMBio (2013) e a da IUCN (2019) a põem como Pouco Preocupante. O nome, porém, cobre um complexo de formas, e algumas delas parecem existir só em bacias específicas.\n\n#BiodiversidadeBrasileira #Peixes #Amazônia",
+        "instagram": "🐟 Traíra\n🔬 Hoplias malabaricus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A avaliação nacional do ICMBio (2013) e a da IUCN (2019) a põem como Pouco Preocupante. O nome, porém, cobre um complexo de formas, e algumas delas parecem existir só em bacias específicas.\n\n📚 Fontes:\nICMBio – Livro Vermelho (via SiBBr): https://specieslist.sibbr.gov.br/speciesListItem/list/drt1572557301581\nFishBase: https://www.fishbase.se/summary/Hoplias-malabaricus.html\nChromosome Research (Bertollo et al., 2000): https://doi.org/10.1023/A:1009233907558\n📷 Gabriel Jovêncio Ribeiro (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Amazônia"
+      }
+    },
+    {
+      "id": "traira-19",
+      "categoria": "curiosidade",
+      "curto": "O nome do gênero, Hoplias, vem do grego hoplon, que quer dizer \"arma\": combina com a boca cheia de dentes.",
+      "longo": "Hoplon é a palavra grega para arma. A traíra tem dentes afiados e mandíbula forte, e o FishBase avisa que o peixe vivo é difícil de segurar e pode ferir quem o manuseia sem cuidado.",
+      "fontes": [
+        {
+          "titulo": "FishBase",
+          "url": "https://www.fishbase.se/summary/Hoplias-malabaricus.html"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "FishBase (aberto em 10/12/2026), etimologia: Hoplias, do grego hoplon = arma; perigo: dentes afiados, mandíbula forte e corpo escorregadio. A ligação nome-dentes é nossa, não da fonte"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/559552656/large.jpg",
+          "alt": "Uma traíra parada em água rasa e transparente, vista de cima, com o corpo cilíndrico marrom-escuro sobre folhas afundadas cobertas de lodo. A cabeça é larga e achatada, e há plantas aquáticas boiando em volta.\n\nFoto: Bruno Luka de Souza Bambirra Silveira (CC BY), via iNaturalist: https://www.inaturalist.org/observations/310058673"
+        },
+        "bluesky": {
+          "principal": "🐟 Traíra\n🔬 Hoplias malabaricus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O nome do gênero, Hoplias, vem do grego hoplon, que quer dizer \"arma\": combina com a boca cheia de dentes.",
+          "resposta": "📚 Fonte: FishBase\nhttps://www.fishbase.se/summary/Hoplias-malabaricus.html\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/172357\n📷 Bruno Luka de Souza Bambirra Silveira (CC BY)"
+        },
+        "x": "🐟 Traíra (Hoplias malabaricus)\n\n💡 O nome do gênero, Hoplias, vem do grego hoplon, que quer dizer \"arma\": combina com a boca cheia de dentes.",
+        "threads": "🐟 Traíra\n🔬 Hoplias malabaricus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Hoplon é a palavra grega para arma. A traíra tem dentes afiados e mandíbula forte, e o FishBase avisa que o peixe vivo é difícil de segurar e pode ferir quem o manuseia sem cuidado.",
+        "mastodon": "🐟 Traíra\n🔬 Hoplias malabaricus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Hoplon é a palavra grega para arma. A traíra tem dentes afiados e mandíbula forte, e o FishBase avisa que o peixe vivo é difícil de segurar e pode ferir quem o manuseia sem cuidado.\n\n#BiodiversidadeBrasileira #Peixes #Amazônia",
+        "instagram": "🐟 Traíra\n🔬 Hoplias malabaricus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Hoplon é a palavra grega para arma. A traíra tem dentes afiados e mandíbula forte, e o FishBase avisa que o peixe vivo é difícil de segurar e pode ferir quem o manuseia sem cuidado.\n\n📚 Fontes:\nFishBase: https://www.fishbase.se/summary/Hoplias-malabaricus.html\n📷 Bruno Luka de Souza Bambirra Silveira (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Amazônia"
+      }
+    }
+  ],
+  "atualizado_em": "2026-12-10",
+  "inaturalist_taxon_id": 172357,
+  "ids": {
+    "jbrj": "58504",
+    "inaturalist": 172357,
+    "wikidata": "Q2719610"
+  },
+  "ficha": {
+    "medidas": [
+      {
+        "atributo": "peso_maximo",
+        "valor": 3.8,
+        "unidade": "kg",
+        "nota": "maior peso publicado",
+        "fontes": [
+          {
+            "titulo": "FishBase",
+            "url": "https://huggingface.co/datasets/cboettig/fishbase",
+            "licenca": "CC BY-NC 4.0 (uso não comercial; FishBase.org Team)",
+            "versao": "v24.07 (instantâneo de jul/2024, CSV do rfishbase no Hugging Face; a v25.04 só existe em parquet)"
+          }
+        ],
+        "origem": "base"
+      },
+      {
+        "atributo": "comprimento",
+        "valor": 65,
+        "unidade": "cm",
+        "nota": "tipo de medida: comprimento total",
+        "fontes": [
+          {
+            "titulo": "FishBase",
+            "url": "https://huggingface.co/datasets/cboettig/fishbase",
+            "licenca": "CC BY-NC 4.0 (uso não comercial; FishBase.org Team)",
+            "versao": "v24.07 (instantâneo de jul/2024, CSV do rfishbase no Hugging Face; a v25.04 só existe em parquet)"
+          }
+        ],
+        "origem": "base"
+      }
+    ],
+    "dieta": {
+      "valor": "principalmente animais",
+      "fontes": [
+        {
+          "titulo": "FishBase",
+          "url": "https://huggingface.co/datasets/cboettig/fishbase",
+          "licenca": "CC BY-NC 4.0 (uso não comercial; FishBase.org Team)",
+          "versao": "v24.07 (instantâneo de jul/2024, CSV do rfishbase no Hugging Face; a v25.04 só existe em parquet)"
+        }
+      ],
+      "origem": "base"
+    },
+    "habitat": {
+      "valor": "bentopelágico (fundo e meia-água)",
+      "fontes": [
+        {
+          "titulo": "FishBase",
+          "url": "https://huggingface.co/datasets/cboettig/fishbase",
+          "licenca": "CC BY-NC 4.0 (uso não comercial; FishBase.org Team)",
+          "versao": "v24.07 (instantâneo de jul/2024, CSV do rfishbase no Hugging Face; a v25.04 só existe em parquet)"
+        }
+      ],
+      "origem": "base"
+    },
+    "verificacao": {
+      "status": "pendente",
+      "nota": "Preenchida por script (lotes/enriquecer.mjs) a partir de fontes/base/atributos.jsonl; valores das bases citadas, ainda não conferidos.",
+      "origem": "base"
+    }
+  }
+}

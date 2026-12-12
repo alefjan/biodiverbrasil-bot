@@ -1,0 +1,806 @@
+{
+  "id": "onca-parda",
+  "nome": "onça-parda",
+  "artigo": "a",
+  "cientifico": "Puma concolor",
+  "grupo": "mamifero",
+  "emoji": "🐆",
+  "tipo": "conhecida",
+  "outros_nomes": [
+    "suçuarana",
+    "puma",
+    "leão-baio",
+    "onça-vermelha",
+    "leão-da-montanha",
+    "bodeira",
+    "leãozinho-da-cara-suja",
+    "onça-do-lombo-preto"
+  ],
+  "biomas": [
+    "Amazônia",
+    "Caatinga",
+    "Cerrado",
+    "Mata Atlântica",
+    "Pampa",
+    "Pantanal"
+  ],
+  "endemica_brasil": false,
+  "status_brasil": {
+    "sigla": "NT",
+    "fonte": {
+      "titulo": "ICMBio – listas NT e DD 2026",
+      "url": "https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/fauna-brasileira/lista-de-especies-quase-ameacadas-e-dados-insuficientes"
+    },
+    "nota": "Quase Ameaçada (NT) na planilha especies-nt-2026.xlsx do ICMBio (linha de Puma concolor: categoria vigente NT, biomas Amazônia, Caatinga, Cerrado, Mata Atlântica, Pampa e Pantanal, todos os estados menos AL). Não consta do Anexo I da Portaria MMA 1.704/2026 (lista nacional da fauna ameaçada vigente; conferido no PDF, só Herpailurus, Leopardus e Panthera onca entre os felinos). Atenção: no Livro Vermelho 2018 (via SiBBr) e no PAN Onça-parda ela aparecia como Vulnerável (VU, avaliação de 2012); a planilha NT 2026 traz 2018 como ano da avaliação vigente. Ameaçada em vários estados (ex.: CR no RN, EN no CE, ES, MA e RS)."
+  },
+  "fotos": [
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/210740392/large.jpg",
+      "autor": "Whaldener Endo",
+      "licenca": "cc0",
+      "link": "https://www.inaturalist.org/observations/124338215",
+      "largura": 1797,
+      "altura": 1080,
+      "descricao": "Uma onça-parda deitada no chão da mata à noite, com a cabeça erguida e os olhos brilhando com a luz da lanterna. A pelagem é lisa, de cor parda clara, e há caules finos e folhas na frente dela."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/530015315/large.jpg",
+      "autor": "Diogo Luiz",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/294471654",
+      "largura": 2048,
+      "altura": 1536,
+      "descricao": "Pegada de onça-parda marcada no barro molhado, com a almofada central grande e quatro dedos arredondados, sem marcas de unhas. Uma caneta azul ao lado serve de escala."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/147128167/large.jpeg",
+      "autor": "Carlos Otávio Gussoni",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/89117883",
+      "largura": 2048,
+      "altura": 1363,
+      "descricao": "Duas pegadas de onça-parda afundadas na terra avermelhada e úmida, entre folhas secas e gravetos. Dá para ver a almofada central e as marcas dos dedos."
+    }
+  ],
+  "fatos": [
+    {
+      "id": "onca-parda-01",
+      "categoria": "curiosidade",
+      "curto": "É o mamífero com mais nomes do mundo, segundo o Guinness: só em inglês são mais de 40.",
+      "longo": "Cougar, panther e mountain lion são alguns dos nomes em inglês. No Brasil ela também coleciona apelidos: suçuarana, puma, leão-baio, onça-vermelha, leão-da-montanha, mossoroca e bodeira, entre outros.",
+      "fontes": [
+        {
+          "titulo": "Guinness World Records",
+          "url": "https://www.guinnessworldrecords.com/world-records/78143-mammal-with-the-most-names"
+        },
+        {
+          "titulo": "ICMBio – PAN Onça-parda",
+          "url": "https://ava.icmbio.gov.br/pluginfile.php/4592/mod_data/content/14885/sumario-on%C3%A7aparda-icmbio-web.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Guinness: 'mammal with the most names', mais de 40 nomes só em inglês; nomes brasileiros na seção Taxonomia do sumário executivo do PAN Onça-parda (ICMBio) | validador 09/12: conferido na fonte"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/210740392/large.jpg",
+          "alt": "Uma onça-parda deitada no chão da mata à noite, com a cabeça erguida e os olhos brilhando com a luz da lanterna. A pelagem é lisa, de cor parda clara, e há caules finos e folhas na frente dela.\n\nFoto: Whaldener Endo (CC0), via iNaturalist: https://www.inaturalist.org/observations/124338215"
+        },
+        "bluesky": {
+          "principal": "🐆 Onça-parda\n🔬 Puma concolor\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Quase ameaçada no Brasil\n\n💡 É o mamífero com mais nomes do mundo, segundo o Guinness: só em inglês são mais de 40.",
+          "resposta": "📚 Fonte: Guinness World Records\nhttps://www.guinnessworldrecords.com/world-records/78143-mammal-with-the-most-names\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/42007\n📷 Whaldener Endo (CC0)"
+        },
+        "x": "🐆 Onça-parda (Puma concolor)\n\n💡 É o mamífero com mais nomes do mundo, segundo o Guinness: só em inglês são mais de 40.",
+        "threads": "🐆 Onça-parda\n🔬 Puma concolor\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Quase ameaçada no Brasil\n\n💡 Cougar, panther e mountain lion são alguns dos nomes em inglês. No Brasil ela também coleciona apelidos: suçuarana, puma, leão-baio, onça-vermelha, leão-da-montanha, mossoroca e bodeira, entre outros.",
+        "mastodon": "🐆 Onça-parda\n🔬 Puma concolor\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Quase ameaçada no Brasil\n\n💡 Cougar, panther e mountain lion são alguns dos nomes em inglês. No Brasil ela também coleciona apelidos: suçuarana, puma, leão-baio, onça-vermelha, leão-da-montanha, mossoroca e bodeira, entre outros.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🐆 Onça-parda\n🔬 Puma concolor\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Quase ameaçada no Brasil\n\n💡 Cougar, panther e mountain lion são alguns dos nomes em inglês. No Brasil ela também coleciona apelidos: suçuarana, puma, leão-baio, onça-vermelha, leão-da-montanha, mossoroca e bodeira, entre outros.\n\n📚 Fontes:\nGuinness World Records: https://www.guinnessworldrecords.com/world-records/78143-mammal-with-the-most-names\nICMBio – PAN Onça-parda: https://ava.icmbio.gov.br/pluginfile.php/4592/mod_data/content/14885/sumario-on%C3%A7aparda-icmbio-web.pdf\n📷 Whaldener Endo (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "onca-parda-02",
+      "categoria": "ciencia",
+      "curto": "Apesar do tamanho, é parente mais próxima do jaguarundi, um felino pequeno, do que dos grandes felinos.",
+      "longo": "Pela evolução, a onça-parda está mais ligada ao jaguarundi (Puma yagouaroundi) do que à onça-pintada. O Guinness a registra como o maior felino que não é classificado como um 'grande felino' verdadeiro.",
+      "fontes": [
+        {
+          "titulo": "ICMBio – PAN Onça-parda",
+          "url": "https://ava.icmbio.gov.br/pluginfile.php/4592/mod_data/content/14885/sumario-on%C3%A7aparda-icmbio-web.pdf"
+        },
+        {
+          "titulo": "Guinness World Records",
+          "url": "https://www.guinnessworldrecords.com/world-records/100717-largest-species-of-non-big-cat"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "sumário do PAN, Aspectos biológicos: filogeneticamente mais relacionada ao jaguarundi; Guinness: 'largest species of non-big cat' | validador 09/12: conferido na fonte"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/530015315/large.jpg",
+          "alt": "Pegada de onça-parda marcada no barro molhado, com a almofada central grande e quatro dedos arredondados, sem marcas de unhas. Uma caneta azul ao lado serve de escala.\n\nFoto: Diogo Luiz (CC BY), via iNaturalist: https://www.inaturalist.org/observations/294471654"
+        },
+        "bluesky": {
+          "principal": "🐆 Onça-parda\n🔬 Puma concolor\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Quase ameaçada no Brasil\n\n💡 Apesar do tamanho, é parente mais próxima do jaguarundi, um felino pequeno, do que dos grandes felinos.",
+          "resposta": "📚 Fonte: ICMBio – PAN Onça-parda\nhttps://ava.icmbio.gov.br/pluginfile.php/4592/mod_data/content/14885/sumario-on%C3%A7aparda-icmbio-web.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/42007\n📷 Diogo Luiz (CC BY)"
+        },
+        "x": "🐆 Onça-parda (Puma concolor)\n\n💡 Apesar do tamanho, é parente mais próxima do jaguarundi, um felino pequeno, do que dos grandes felinos.",
+        "threads": "🐆 Onça-parda\n🔬 Puma concolor\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Quase ameaçada no Brasil\n\n💡 Pela evolução, a onça-parda está mais ligada ao jaguarundi (Puma yagouaroundi) do que à onça-pintada. O Guinness a registra como o maior felino que não é classificado como um 'grande felino' verdadeiro.",
+        "mastodon": "🐆 Onça-parda\n🔬 Puma concolor\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Quase ameaçada no Brasil\n\n💡 Pela evolução, a onça-parda está mais ligada ao jaguarundi (Puma yagouaroundi) do que à onça-pintada. O Guinness a registra como o maior felino que não é classificado como um 'grande felino' verdadeiro.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🐆 Onça-parda\n🔬 Puma concolor\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Quase ameaçada no Brasil\n\n💡 Pela evolução, a onça-parda está mais ligada ao jaguarundi (Puma yagouaroundi) do que à onça-pintada. O Guinness a registra como o maior felino que não é classificado como um 'grande felino' verdadeiro.\n\n📚 Fontes:\nICMBio – PAN Onça-parda: https://ava.icmbio.gov.br/pluginfile.php/4592/mod_data/content/14885/sumario-on%C3%A7aparda-icmbio-web.pdf\nGuinness World Records: https://www.guinnessworldrecords.com/world-records/100717-largest-species-of-non-big-cat\n📷 Diogo Luiz (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "onca-parda-03",
+      "categoria": "comportamento",
+      "curto": "Ela não esturra nem ruge como a onça-pintada: a voz da onça-parda lembra um miado.",
+      "longo": "Diferente dos grandes felinos, a onça-parda não solta o esturro típico da onça-pintada. Os sons que ela faz são parecidos com miados de gato.",
+      "fontes": [
+        {
+          "titulo": "ICMBio – PAN Onça-parda",
+          "url": "https://ava.icmbio.gov.br/pluginfile.php/4592/mod_data/content/14885/sumario-on%C3%A7aparda-icmbio-web.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "sumário do PAN: 'não esturra, nem urra. Sua vocalização é similar a um miado' | validador 09/12: conferido na fonte"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/147128167/large.jpeg",
+          "alt": "Duas pegadas de onça-parda afundadas na terra avermelhada e úmida, entre folhas secas e gravetos. Dá para ver a almofada central e as marcas dos dedos.\n\nFoto: Carlos Otávio Gussoni (CC BY), via iNaturalist: https://www.inaturalist.org/observations/89117883"
+        },
+        "bluesky": {
+          "principal": "🐆 Onça-parda\n🔬 Puma concolor\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Quase ameaçada no Brasil\n\n💡 Ela não esturra nem ruge como a onça-pintada: a voz da onça-parda lembra um miado.",
+          "resposta": "📚 Fonte: ICMBio – PAN Onça-parda\nhttps://ava.icmbio.gov.br/pluginfile.php/4592/mod_data/content/14885/sumario-on%C3%A7aparda-icmbio-web.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/42007\n📷 Carlos Otávio Gussoni (CC BY)"
+        },
+        "x": "🐆 Onça-parda (Puma concolor)\n\n💡 Ela não esturra nem ruge como a onça-pintada: a voz da onça-parda lembra um miado.",
+        "threads": "🐆 Onça-parda\n🔬 Puma concolor\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Quase ameaçada no Brasil\n\n💡 Diferente dos grandes felinos, a onça-parda não solta o esturro típico da onça-pintada. Os sons que ela faz são parecidos com miados de gato.",
+        "mastodon": "🐆 Onça-parda\n🔬 Puma concolor\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Quase ameaçada no Brasil\n\n💡 Diferente dos grandes felinos, a onça-parda não solta o esturro típico da onça-pintada. Os sons que ela faz são parecidos com miados de gato.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🐆 Onça-parda\n🔬 Puma concolor\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Quase ameaçada no Brasil\n\n💡 Diferente dos grandes felinos, a onça-parda não solta o esturro típico da onça-pintada. Os sons que ela faz são parecidos com miados de gato.\n\n📚 Fontes:\nICMBio – PAN Onça-parda: https://ava.icmbio.gov.br/pluginfile.php/4592/mod_data/content/14885/sumario-on%C3%A7aparda-icmbio-web.pdf\n📷 Carlos Otávio Gussoni (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "onca-parda-04",
+      "categoria": "recorde",
+      "curto": "Tem as patas traseiras proporcionalmente maiores entre todos os felinos, o que permite saltos enormes.",
+      "longo": "As pernas de trás dão à onça-parda grandes saltos em distância e em altura, arrancadas muito rápidas em trechos curtos e facilidade para escalar. Ela pode até se deslocar pela copa das árvores.",
+      "fontes": [
+        {
+          "titulo": "ICMBio – PAN Onça-parda",
+          "url": "https://ava.icmbio.gov.br/pluginfile.php/4592/mod_data/content/14885/sumario-on%C3%A7aparda-icmbio-web.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "sumário do PAN: patas posteriores 'proporcionalmente as maiores entre os felinos', saltos, velocidade, escalada e copa das árvores"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/210740392/large.jpg",
+          "alt": "Uma onça-parda deitada no chão da mata à noite, com a cabeça erguida e os olhos brilhando com a luz da lanterna. A pelagem é lisa, de cor parda clara, e há caules finos e folhas na frente dela.\n\nFoto: Whaldener Endo (CC0), via iNaturalist: https://www.inaturalist.org/observations/124338215"
+        },
+        "bluesky": {
+          "principal": "🐆 Onça-parda\n🔬 Puma concolor\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Quase ameaçada no Brasil\n\n💡 Tem as patas traseiras proporcionalmente maiores entre todos os felinos, o que permite saltos enormes.",
+          "resposta": "📚 Fonte: ICMBio – PAN Onça-parda\nhttps://ava.icmbio.gov.br/pluginfile.php/4592/mod_data/content/14885/sumario-on%C3%A7aparda-icmbio-web.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/42007\n📷 Whaldener Endo (CC0)"
+        },
+        "x": "🐆 Onça-parda (Puma concolor)\n\n💡 Tem as patas traseiras proporcionalmente maiores entre todos os felinos, o que permite saltos enormes.",
+        "threads": "🐆 Onça-parda\n🔬 Puma concolor\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Quase ameaçada no Brasil\n\n💡 As pernas de trás dão à onça-parda grandes saltos em distância e em altura, arrancadas muito rápidas em trechos curtos e facilidade para escalar. Ela pode até se deslocar pela copa das árvores.",
+        "mastodon": "🐆 Onça-parda\n🔬 Puma concolor\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Quase ameaçada no Brasil\n\n💡 As pernas de trás dão à onça-parda grandes saltos em distância e em altura, arrancadas muito rápidas em trechos curtos e facilidade para escalar. Ela pode até se deslocar pela copa das árvores.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🐆 Onça-parda\n🔬 Puma concolor\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Quase ameaçada no Brasil\n\n💡 As pernas de trás dão à onça-parda grandes saltos em distância e em altura, arrancadas muito rápidas em trechos curtos e facilidade para escalar. Ela pode até se deslocar pela copa das árvores.\n\n📚 Fontes:\nICMBio – PAN Onça-parda: https://ava.icmbio.gov.br/pluginfile.php/4592/mod_data/content/14885/sumario-on%C3%A7aparda-icmbio-web.pdf\n📷 Whaldener Endo (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "onca-parda-05",
+      "categoria": "conservacao",
+      "curto": "No interior de São Paulo, de 23 onças-pardas atropeladas que foram analisadas, 16 eram machos.",
+      "longo": "Os machos jovens são os que andam mais longe para achar um território, e por isso cruzam mais estradas. Um deles, atropelado em 2009, ganhou o nome de Anhanguera, a rodovia onde foi atingido.",
+      "fontes": [
+        {
+          "titulo": "Revista Pesquisa FAPESP",
+          "url": "https://revistapesquisa.fapesp.br/as-rotas-das-sucuaranas/"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "reportagem 'As rotas das suçuaranas' (ed. 199, 2012), estudo de Renata Miotto: 16 machos em 23 atropelados; macho Anhanguera em 2009 | validador 09/12: conferido na fonte"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/530015315/large.jpg",
+          "alt": "Pegada de onça-parda marcada no barro molhado, com a almofada central grande e quatro dedos arredondados, sem marcas de unhas. Uma caneta azul ao lado serve de escala.\n\nFoto: Diogo Luiz (CC BY), via iNaturalist: https://www.inaturalist.org/observations/294471654"
+        },
+        "bluesky": {
+          "principal": "🐆 Onça-parda\n🔬 Puma concolor\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Quase ameaçada no Brasil\n\n💡 No interior de São Paulo, de 23 onças-pardas atropeladas que foram analisadas, 16 eram machos.",
+          "resposta": "📚 Fonte: Revista Pesquisa FAPESP\nhttps://revistapesquisa.fapesp.br/as-rotas-das-sucuaranas/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/42007\n📷 Diogo Luiz (CC BY)"
+        },
+        "x": "🐆 Onça-parda (Puma concolor)\n\n💡 No interior de São Paulo, de 23 onças-pardas atropeladas que foram analisadas, 16 eram machos.",
+        "threads": "🐆 Onça-parda\n🔬 Puma concolor\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Quase ameaçada no Brasil\n\n💡 Os machos jovens são os que andam mais longe para achar um território, e por isso cruzam mais estradas. Um deles, atropelado em 2009, ganhou o nome de Anhanguera, a rodovia onde foi atingido.",
+        "mastodon": "🐆 Onça-parda\n🔬 Puma concolor\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Quase ameaçada no Brasil\n\n💡 Os machos jovens são os que andam mais longe para achar um território, e por isso cruzam mais estradas. Um deles, atropelado em 2009, ganhou o nome de Anhanguera, a rodovia onde foi atingido.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🐆 Onça-parda\n🔬 Puma concolor\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Quase ameaçada no Brasil\n\n💡 Os machos jovens são os que andam mais longe para achar um território, e por isso cruzam mais estradas. Um deles, atropelado em 2009, ganhou o nome de Anhanguera, a rodovia onde foi atingido.\n\n📚 Fontes:\nRevista Pesquisa FAPESP: https://revistapesquisa.fapesp.br/as-rotas-das-sucuaranas/\n📷 Diogo Luiz (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "onca-parda-06",
+      "categoria": "aparencia",
+      "curto": "Os filhotes nascem com o pelo claro e cheio de manchas escuras, que vão sumindo até o primeiro ano.",
+      "longo": "A pelagem muda com a idade. Filhotes têm manchas escuras bem marcadas; os jovens ficam pálidos, com manchas nos flancos que clareiam aos poucos. Os adultos têm cor lisa, do marrom-acinzentado ao marrom-avermelhado.",
+      "fontes": [
+        {
+          "titulo": "ICMBio – PAN Onça-parda",
+          "url": "https://ava.icmbio.gov.br/pluginfile.php/4592/mod_data/content/14885/sumario-on%C3%A7aparda-icmbio-web.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "sumário do PAN, Aspectos biológicos: coloração dos filhotes, jovens e adultos"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/147128167/large.jpeg",
+          "alt": "Duas pegadas de onça-parda afundadas na terra avermelhada e úmida, entre folhas secas e gravetos. Dá para ver a almofada central e as marcas dos dedos.\n\nFoto: Carlos Otávio Gussoni (CC BY), via iNaturalist: https://www.inaturalist.org/observations/89117883"
+        },
+        "bluesky": {
+          "principal": "🐆 Onça-parda\n🔬 Puma concolor\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Quase ameaçada no Brasil\n\n💡 Os filhotes nascem com o pelo claro e cheio de manchas escuras, que vão sumindo até o primeiro ano.",
+          "resposta": "📚 Fonte: ICMBio – PAN Onça-parda\nhttps://ava.icmbio.gov.br/pluginfile.php/4592/mod_data/content/14885/sumario-on%C3%A7aparda-icmbio-web.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/42007\n📷 Carlos Otávio Gussoni (CC BY)"
+        },
+        "x": "🐆 Onça-parda (Puma concolor)\n\n💡 Os filhotes nascem com o pelo claro e cheio de manchas escuras, que vão sumindo até o primeiro ano.",
+        "threads": "🐆 Onça-parda\n🔬 Puma concolor\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Quase ameaçada no Brasil\n\n💡 A pelagem muda com a idade. Filhotes têm manchas escuras bem marcadas; os jovens ficam pálidos, com manchas nos flancos que clareiam aos poucos. Os adultos têm cor lisa, do marrom-acinzentado ao marrom-avermelhado.",
+        "mastodon": "🐆 Onça-parda\n🔬 Puma concolor\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Quase ameaçada no Brasil\n\n💡 A pelagem muda com a idade. Filhotes têm manchas escuras bem marcadas; os jovens ficam pálidos, com manchas nos flancos que clareiam aos poucos. Os adultos têm cor lisa, do marrom-acinzentado ao marrom-avermelhado.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🐆 Onça-parda\n🔬 Puma concolor\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Quase ameaçada no Brasil\n\n💡 A pelagem muda com a idade. Filhotes têm manchas escuras bem marcadas; os jovens ficam pálidos, com manchas nos flancos que clareiam aos poucos. Os adultos têm cor lisa, do marrom-acinzentado ao marrom-avermelhado.\n\n📚 Fontes:\nICMBio – PAN Onça-parda: https://ava.icmbio.gov.br/pluginfile.php/4592/mod_data/content/14885/sumario-on%C3%A7aparda-icmbio-web.pdf\n📷 Carlos Otávio Gussoni (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "onca-parda-07",
+      "categoria": "alimentacao",
+      "curto": "Perto de Campinas (SP), quase metade das presas da onça-parda tinha se alimentado de plantações como a cana.",
+      "longo": "Um estudo de 2014 analisou isótopos de carbono em fezes das onças e mostrou que muitas caçadas acontecem nos canaviais, não na mata. Com pouca mata nativa, os herbívoros passaram a comer lavouras, e a onça come sobretudo roedores, aves e cobras.",
+      "fontes": [
+        {
+          "titulo": "Revista Pesquisa FAPESP",
+          "url": "https://revistapesquisa.fapesp.br/mudanca-de-cardapio/"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "reportagem 'Mudança de cardápio' (ed. 222, 2014) sobre Magioli et al., Biotropica 2014: quase metade das presas em Campinas vs 17% em Ribeirão Preto/São Carlos"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/210740392/large.jpg",
+          "alt": "Uma onça-parda deitada no chão da mata à noite, com a cabeça erguida e os olhos brilhando com a luz da lanterna. A pelagem é lisa, de cor parda clara, e há caules finos e folhas na frente dela.\n\nFoto: Whaldener Endo (CC0), via iNaturalist: https://www.inaturalist.org/observations/124338215"
+        },
+        "bluesky": {
+          "principal": "🐆 Onça-parda\n🔬 Puma concolor\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Quase ameaçada no Brasil\n\n💡 Perto de Campinas (SP), quase metade das presas da onça-parda tinha se alimentado de plantações como a cana.",
+          "resposta": "📚 Fonte: Revista Pesquisa FAPESP\nhttps://revistapesquisa.fapesp.br/mudanca-de-cardapio/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/42007\n📷 Whaldener Endo (CC0)"
+        },
+        "x": "🐆 Onça-parda (Puma concolor)\n\n💡 Perto de Campinas (SP), quase metade das presas da onça-parda tinha se alimentado de plantações como a cana.",
+        "threads": "🐆 Onça-parda\n🔬 Puma concolor\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Quase ameaçada no Brasil\n\n💡 Um estudo de 2014 analisou isótopos de carbono em fezes das onças e mostrou que muitas caçadas acontecem nos canaviais, não na mata. Com pouca mata nativa, os herbívoros passaram a comer lavouras, e a onça come sobretudo roedores, aves e cobras.",
+        "mastodon": "🐆 Onça-parda\n🔬 Puma concolor\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Quase ameaçada no Brasil\n\n💡 Um estudo de 2014 analisou isótopos de carbono em fezes das onças e mostrou que muitas caçadas acontecem nos canaviais, não na mata. Com pouca mata nativa, os herbívoros passaram a comer lavouras, e a onça come sobretudo roedores, aves e cobras.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🐆 Onça-parda\n🔬 Puma concolor\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Quase ameaçada no Brasil\n\n💡 Um estudo de 2014 analisou isótopos de carbono em fezes das onças e mostrou que muitas caçadas acontecem nos canaviais, não na mata. Com pouca mata nativa, os herbívoros passaram a comer lavouras, e a onça come sobretudo roedores, aves e cobras.\n\n📚 Fontes:\nRevista Pesquisa FAPESP: https://revistapesquisa.fapesp.br/mudanca-de-cardapio/\n📷 Whaldener Endo (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "onca-parda-08",
+      "categoria": "recorde",
+      "curto": "Vive do Canadá até o sul dos Andes: é um dos mamíferos das Américas com maior área de distribuição.",
+      "longo": "No Brasil, a onça-parda aparece em todos os biomas e numa grande variedade de ambientes, de florestas a savanas e caatinga. Às vezes surge até em plantações e pastagens.",
+      "fontes": [
+        {
+          "titulo": "ICMBio – PAN Onça-parda",
+          "url": "https://ava.icmbio.gov.br/pluginfile.php/4592/mod_data/content/14885/sumario-on%C3%A7aparda-icmbio-web.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "sumário do PAN: do Canadá à região meridional dos Andes, 'um dos mamíferos ocidentais vivos com a área de distribuição mais extensa'; presente em todos os biomas"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/530015315/large.jpg",
+          "alt": "Pegada de onça-parda marcada no barro molhado, com a almofada central grande e quatro dedos arredondados, sem marcas de unhas. Uma caneta azul ao lado serve de escala.\n\nFoto: Diogo Luiz (CC BY), via iNaturalist: https://www.inaturalist.org/observations/294471654"
+        },
+        "bluesky": {
+          "principal": "🐆 Onça-parda\n🔬 Puma concolor\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Quase ameaçada no Brasil\n\n💡 Vive do Canadá até o sul dos Andes: é um dos mamíferos das Américas com maior área de distribuição.",
+          "resposta": "📚 Fonte: ICMBio – PAN Onça-parda\nhttps://ava.icmbio.gov.br/pluginfile.php/4592/mod_data/content/14885/sumario-on%C3%A7aparda-icmbio-web.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/42007\n📷 Diogo Luiz (CC BY)"
+        },
+        "x": "🐆 Onça-parda (Puma concolor)\n\n💡 Vive do Canadá até o sul dos Andes: é um dos mamíferos das Américas com maior área de distribuição.",
+        "threads": "🐆 Onça-parda\n🔬 Puma concolor\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Quase ameaçada no Brasil\n\n💡 No Brasil, a onça-parda aparece em todos os biomas e numa grande variedade de ambientes, de florestas a savanas e caatinga. Às vezes surge até em plantações e pastagens.",
+        "mastodon": "🐆 Onça-parda\n🔬 Puma concolor\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Quase ameaçada no Brasil\n\n💡 No Brasil, a onça-parda aparece em todos os biomas e numa grande variedade de ambientes, de florestas a savanas e caatinga. Às vezes surge até em plantações e pastagens.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🐆 Onça-parda\n🔬 Puma concolor\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Quase ameaçada no Brasil\n\n💡 No Brasil, a onça-parda aparece em todos os biomas e numa grande variedade de ambientes, de florestas a savanas e caatinga. Às vezes surge até em plantações e pastagens.\n\n📚 Fontes:\nICMBio – PAN Onça-parda: https://ava.icmbio.gov.br/pluginfile.php/4592/mod_data/content/14885/sumario-on%C3%A7aparda-icmbio-web.pdf\n📷 Diogo Luiz (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "onca-parda-09",
+      "categoria": "curiosidade",
+      "curto": "Existem relatos de onças-pardas pretas, mas não há nenhum registro confirmado de melanismo na espécie.",
+      "longo": "Na onça-pintada, a forma preta é comum e bem conhecida. Na onça-parda, apesar das histórias, os pesquisadores não têm registro de um animal com pelagem preta.",
+      "fontes": [
+        {
+          "titulo": "ICMBio – PAN Onça-parda",
+          "url": "https://ava.icmbio.gov.br/pluginfile.php/4592/mod_data/content/14885/sumario-on%C3%A7aparda-icmbio-web.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "sumário do PAN: 'Apesar de haverem relatos, não há registro de melanismo (coloração preta) na espécie'"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/147128167/large.jpeg",
+          "alt": "Duas pegadas de onça-parda afundadas na terra avermelhada e úmida, entre folhas secas e gravetos. Dá para ver a almofada central e as marcas dos dedos.\n\nFoto: Carlos Otávio Gussoni (CC BY), via iNaturalist: https://www.inaturalist.org/observations/89117883"
+        },
+        "bluesky": {
+          "principal": "🐆 Onça-parda\n🔬 Puma concolor\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Quase ameaçada no Brasil\n\n💡 Existem relatos de onças-pardas pretas, mas não há nenhum registro confirmado de melanismo na espécie.",
+          "resposta": "📚 Fonte: ICMBio – PAN Onça-parda\nhttps://ava.icmbio.gov.br/pluginfile.php/4592/mod_data/content/14885/sumario-on%C3%A7aparda-icmbio-web.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/42007\n📷 Carlos Otávio Gussoni (CC BY)"
+        },
+        "x": "🐆 Onça-parda (Puma concolor)\n\n💡 Existem relatos de onças-pardas pretas, mas não há nenhum registro confirmado de melanismo na espécie.",
+        "threads": "🐆 Onça-parda\n🔬 Puma concolor\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Quase ameaçada no Brasil\n\n💡 Na onça-pintada, a forma preta é comum e bem conhecida. Na onça-parda, apesar das histórias, os pesquisadores não têm registro de um animal com pelagem preta.",
+        "mastodon": "🐆 Onça-parda\n🔬 Puma concolor\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Quase ameaçada no Brasil\n\n💡 Na onça-pintada, a forma preta é comum e bem conhecida. Na onça-parda, apesar das histórias, os pesquisadores não têm registro de um animal com pelagem preta.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🐆 Onça-parda\n🔬 Puma concolor\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Quase ameaçada no Brasil\n\n💡 Na onça-pintada, a forma preta é comum e bem conhecida. Na onça-parda, apesar das histórias, os pesquisadores não têm registro de um animal com pelagem preta.\n\n📚 Fontes:\nICMBio – PAN Onça-parda: https://ava.icmbio.gov.br/pluginfile.php/4592/mod_data/content/14885/sumario-on%C3%A7aparda-icmbio-web.pdf\n📷 Carlos Otávio Gussoni (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "onca-parda-10",
+      "categoria": "papel-ecologico",
+      "curto": "Em muitos fragmentos de mata de São Paulo, a onça-parda é o último grande predador que restou.",
+      "longo": "A onça-pintada, sua principal concorrente, está quase extinta no estado. Assim, a suçuarana ficou no topo da cadeia alimentar de muitas matas paulistas.",
+      "fontes": [
+        {
+          "titulo": "Revista Pesquisa FAPESP",
+          "url": "https://revistapesquisa.fapesp.br/mudanca-de-cardapio/"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "reportagem 'Mudança de cardápio': último grande predador em muitos fragmentos; onça-pintada quase extinta no estado"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/210740392/large.jpg",
+          "alt": "Uma onça-parda deitada no chão da mata à noite, com a cabeça erguida e os olhos brilhando com a luz da lanterna. A pelagem é lisa, de cor parda clara, e há caules finos e folhas na frente dela.\n\nFoto: Whaldener Endo (CC0), via iNaturalist: https://www.inaturalist.org/observations/124338215"
+        },
+        "bluesky": {
+          "principal": "🐆 Onça-parda\n🔬 Puma concolor\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Quase ameaçada no Brasil\n\n💡 Em muitos fragmentos de mata de São Paulo, a onça-parda é o último grande predador que restou.",
+          "resposta": "📚 Fonte: Revista Pesquisa FAPESP\nhttps://revistapesquisa.fapesp.br/mudanca-de-cardapio/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/42007\n📷 Whaldener Endo (CC0)"
+        },
+        "x": "🐆 Onça-parda (Puma concolor)\n\n💡 Em muitos fragmentos de mata de São Paulo, a onça-parda é o último grande predador que restou.",
+        "threads": "🐆 Onça-parda\n🔬 Puma concolor\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Quase ameaçada no Brasil\n\n💡 A onça-pintada, sua principal concorrente, está quase extinta no estado. Assim, a suçuarana ficou no topo da cadeia alimentar de muitas matas paulistas.",
+        "mastodon": "🐆 Onça-parda\n🔬 Puma concolor\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Quase ameaçada no Brasil\n\n💡 A onça-pintada, sua principal concorrente, está quase extinta no estado. Assim, a suçuarana ficou no topo da cadeia alimentar de muitas matas paulistas.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🐆 Onça-parda\n🔬 Puma concolor\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Quase ameaçada no Brasil\n\n💡 A onça-pintada, sua principal concorrente, está quase extinta no estado. Assim, a suçuarana ficou no topo da cadeia alimentar de muitas matas paulistas.\n\n📚 Fontes:\nRevista Pesquisa FAPESP: https://revistapesquisa.fapesp.br/mudanca-de-cardapio/\n📷 Whaldener Endo (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "onca-parda-11",
+      "categoria": "reproducao",
+      "curto": "A gestação dura de 82 a 98 dias, e cada ninhada pode ter de um a seis filhotes.",
+      "longo": "Os filhotes aprendem a caçar com a mãe. Por isso, os que vão parar no cativeiro ainda pequenos dificilmente conseguem voltar à natureza.",
+      "fontes": [
+        {
+          "titulo": "ICMBio – PAN Onça-parda",
+          "url": "https://ava.icmbio.gov.br/pluginfile.php/4592/mod_data/content/14885/sumario-on%C3%A7aparda-icmbio-web.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "sumário do PAN: gestação de 82 a 98 dias, 1 a 6 filhotes; filhotes no cativeiro não aprendem a caçar com a mãe"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/530015315/large.jpg",
+          "alt": "Pegada de onça-parda marcada no barro molhado, com a almofada central grande e quatro dedos arredondados, sem marcas de unhas. Uma caneta azul ao lado serve de escala.\n\nFoto: Diogo Luiz (CC BY), via iNaturalist: https://www.inaturalist.org/observations/294471654"
+        },
+        "bluesky": {
+          "principal": "🐆 Onça-parda\n🔬 Puma concolor\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Quase ameaçada no Brasil\n\n💡 A gestação dura de 82 a 98 dias, e cada ninhada pode ter de um a seis filhotes.",
+          "resposta": "📚 Fonte: ICMBio – PAN Onça-parda\nhttps://ava.icmbio.gov.br/pluginfile.php/4592/mod_data/content/14885/sumario-on%C3%A7aparda-icmbio-web.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/42007\n📷 Diogo Luiz (CC BY)"
+        },
+        "x": "🐆 Onça-parda (Puma concolor)\n\n💡 A gestação dura de 82 a 98 dias, e cada ninhada pode ter de um a seis filhotes.",
+        "threads": "🐆 Onça-parda\n🔬 Puma concolor\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Quase ameaçada no Brasil\n\n💡 Os filhotes aprendem a caçar com a mãe. Por isso, os que vão parar no cativeiro ainda pequenos dificilmente conseguem voltar à natureza.",
+        "mastodon": "🐆 Onça-parda\n🔬 Puma concolor\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Quase ameaçada no Brasil\n\n💡 Os filhotes aprendem a caçar com a mãe. Por isso, os que vão parar no cativeiro ainda pequenos dificilmente conseguem voltar à natureza.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🐆 Onça-parda\n🔬 Puma concolor\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Quase ameaçada no Brasil\n\n💡 Os filhotes aprendem a caçar com a mãe. Por isso, os que vão parar no cativeiro ainda pequenos dificilmente conseguem voltar à natureza.\n\n📚 Fontes:\nICMBio – PAN Onça-parda: https://ava.icmbio.gov.br/pluginfile.php/4592/mod_data/content/14885/sumario-on%C3%A7aparda-icmbio-web.pdf\n📷 Diogo Luiz (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "onca-parda-12",
+      "categoria": "ciencia",
+      "curto": "O DNA mostra que as onças-pardas do Sul e de São Paulo passaram por uma queda forte no século passado.",
+      "longo": "Em Santa Catarina, o declínio coincidiu com a derrubada da mata de araucárias. No interior paulista, pode ter coincidido com a expansão da cana nos anos 1960 e 1970; depois, as presas se adaptaram aos canaviais.",
+      "fontes": [
+        {
+          "titulo": "Revista Pesquisa FAPESP",
+          "url": "https://revistapesquisa.fapesp.br/as-rotas-das-sucuaranas/"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "reportagem 'As rotas das suçuaranas': gargalo populacional nos estudos de Camila Castilho (SC/PR/RS) e Renata Miotto (SP)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/147128167/large.jpeg",
+          "alt": "Duas pegadas de onça-parda afundadas na terra avermelhada e úmida, entre folhas secas e gravetos. Dá para ver a almofada central e as marcas dos dedos.\n\nFoto: Carlos Otávio Gussoni (CC BY), via iNaturalist: https://www.inaturalist.org/observations/89117883"
+        },
+        "bluesky": {
+          "principal": "🐆 Onça-parda\n🔬 Puma concolor\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Quase ameaçada no Brasil\n\n💡 O DNA mostra que as onças-pardas do Sul e de São Paulo passaram por uma queda forte no século passado.",
+          "resposta": "📚 Fonte: Revista Pesquisa FAPESP\nhttps://revistapesquisa.fapesp.br/as-rotas-das-sucuaranas/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/42007\n📷 Carlos Otávio Gussoni (CC BY)"
+        },
+        "x": "🐆 Onça-parda (Puma concolor)\n\n💡 O DNA mostra que as onças-pardas do Sul e de São Paulo passaram por uma queda forte no século passado.",
+        "threads": "🐆 Onça-parda\n🔬 Puma concolor\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Quase ameaçada no Brasil\n\n💡 Em Santa Catarina, o declínio coincidiu com a derrubada da mata de araucárias. No interior paulista, pode ter coincidido com a expansão da cana nos anos 1960 e 1970; depois, as presas se adaptaram aos canaviais.",
+        "mastodon": "🐆 Onça-parda\n🔬 Puma concolor\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Quase ameaçada no Brasil\n\n💡 Em Santa Catarina, o declínio coincidiu com a derrubada da mata de araucárias. No interior paulista, pode ter coincidido com a expansão da cana nos anos 1960 e 1970; depois, as presas se adaptaram aos canaviais.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🐆 Onça-parda\n🔬 Puma concolor\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Quase ameaçada no Brasil\n\n💡 Em Santa Catarina, o declínio coincidiu com a derrubada da mata de araucárias. No interior paulista, pode ter coincidido com a expansão da cana nos anos 1960 e 1970; depois, as presas se adaptaram aos canaviais.\n\n📚 Fontes:\nRevista Pesquisa FAPESP: https://revistapesquisa.fapesp.br/as-rotas-das-sucuaranas/\n📷 Carlos Otávio Gussoni (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "onca-parda-13",
+      "categoria": "aparencia",
+      "curto": "Um adulto mede de 1,5 a 2,75 m, da cabeça à ponta da cauda, e pesa de 22 a 70 kg.",
+      "longo": "O tamanho muda com a latitude: as onças-pardas tendem a ser menores perto do equador e maiores à medida que se aproximam dos polos.",
+      "fontes": [
+        {
+          "titulo": "ICMBio – PAN Onça-parda",
+          "url": "https://ava.icmbio.gov.br/pluginfile.php/4592/mod_data/content/14885/sumario-on%C3%A7aparda-icmbio-web.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "sumário do PAN: comprimento total 1,5 a 2,75 m, peso 22 a 70 kg, variação com a latitude"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/210740392/large.jpg",
+          "alt": "Uma onça-parda deitada no chão da mata à noite, com a cabeça erguida e os olhos brilhando com a luz da lanterna. A pelagem é lisa, de cor parda clara, e há caules finos e folhas na frente dela.\n\nFoto: Whaldener Endo (CC0), via iNaturalist: https://www.inaturalist.org/observations/124338215"
+        },
+        "bluesky": {
+          "principal": "🐆 Onça-parda\n🔬 Puma concolor\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Quase ameaçada no Brasil\n\n💡 Um adulto mede de 1,5 a 2,75 m, da cabeça à ponta da cauda, e pesa de 22 a 70 kg.",
+          "resposta": "📚 Fonte: ICMBio – PAN Onça-parda\nhttps://ava.icmbio.gov.br/pluginfile.php/4592/mod_data/content/14885/sumario-on%C3%A7aparda-icmbio-web.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/42007\n📷 Whaldener Endo (CC0)"
+        },
+        "x": "🐆 Onça-parda (Puma concolor)\n\n💡 Um adulto mede de 1,5 a 2,75 m, da cabeça à ponta da cauda, e pesa de 22 a 70 kg.",
+        "threads": "🐆 Onça-parda\n🔬 Puma concolor\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Quase ameaçada no Brasil\n\n💡 O tamanho muda com a latitude: as onças-pardas tendem a ser menores perto do equador e maiores à medida que se aproximam dos polos.",
+        "mastodon": "🐆 Onça-parda\n🔬 Puma concolor\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Quase ameaçada no Brasil\n\n💡 O tamanho muda com a latitude: as onças-pardas tendem a ser menores perto do equador e maiores à medida que se aproximam dos polos.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🐆 Onça-parda\n🔬 Puma concolor\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Quase ameaçada no Brasil\n\n💡 O tamanho muda com a latitude: as onças-pardas tendem a ser menores perto do equador e maiores à medida que se aproximam dos polos.\n\n📚 Fontes:\nICMBio – PAN Onça-parda: https://ava.icmbio.gov.br/pluginfile.php/4592/mod_data/content/14885/sumario-on%C3%A7aparda-icmbio-web.pdf\n📷 Whaldener Endo (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "onca-parda-14",
+      "categoria": "comportamento",
+      "curto": "É solitária, mas irmãos jovens já do tamanho de adultos podem andar juntos antes de se separar.",
+      "longo": "Por volta do oitavo mês os filhotes já têm porte de adulto e ainda acompanham a mãe ou os irmãos. Nessa fase, dá para ver três ou quatro onças-pardas juntas. Casais também andam juntos na época reprodutiva.",
+      "fontes": [
+        {
+          "titulo": "ICMBio – PAN Onça-parda",
+          "url": "https://ava.icmbio.gov.br/pluginfile.php/4592/mod_data/content/14885/sumario-on%C3%A7aparda-icmbio-web.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "sumário do PAN: animal solitário; irmãos com porte adulto a partir do 8º mês; três ou quatro juntas"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/530015315/large.jpg",
+          "alt": "Pegada de onça-parda marcada no barro molhado, com a almofada central grande e quatro dedos arredondados, sem marcas de unhas. Uma caneta azul ao lado serve de escala.\n\nFoto: Diogo Luiz (CC BY), via iNaturalist: https://www.inaturalist.org/observations/294471654"
+        },
+        "bluesky": {
+          "principal": "🐆 Onça-parda\n🔬 Puma concolor\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Quase ameaçada no Brasil\n\n💡 É solitária, mas irmãos jovens já do tamanho de adultos podem andar juntos antes de se separar.",
+          "resposta": "📚 Fonte: ICMBio – PAN Onça-parda\nhttps://ava.icmbio.gov.br/pluginfile.php/4592/mod_data/content/14885/sumario-on%C3%A7aparda-icmbio-web.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/42007\n📷 Diogo Luiz (CC BY)"
+        },
+        "x": "🐆 Onça-parda (Puma concolor)\n\n💡 É solitária, mas irmãos jovens já do tamanho de adultos podem andar juntos antes de se separar.",
+        "threads": "🐆 Onça-parda\n🔬 Puma concolor\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Quase ameaçada no Brasil\n\n💡 Por volta do oitavo mês os filhotes já têm porte de adulto e ainda acompanham a mãe ou os irmãos. Nessa fase, dá para ver três ou quatro onças-pardas juntas. Casais também andam juntos na época reprodutiva.",
+        "mastodon": "🐆 Onça-parda\n🔬 Puma concolor\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Quase ameaçada no Brasil\n\n💡 Por volta do oitavo mês os filhotes já têm porte de adulto e ainda acompanham a mãe ou os irmãos. Nessa fase, dá para ver três ou quatro onças-pardas juntas. Casais também andam juntos na época reprodutiva.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🐆 Onça-parda\n🔬 Puma concolor\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Quase ameaçada no Brasil\n\n💡 Por volta do oitavo mês os filhotes já têm porte de adulto e ainda acompanham a mãe ou os irmãos. Nessa fase, dá para ver três ou quatro onças-pardas juntas. Casais também andam juntos na época reprodutiva.\n\n📚 Fontes:\nICMBio – PAN Onça-parda: https://ava.icmbio.gov.br/pluginfile.php/4592/mod_data/content/14885/sumario-on%C3%A7aparda-icmbio-web.pdf\n📷 Diogo Luiz (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "onca-parda-15",
+      "categoria": "alimentacao",
+      "curto": "No Brasil ela come quase só animais pequenos e médios, e a competição com a onça-pintada explica parte disso.",
+      "longo": "O cardápio vai de veados a roedores e até invertebrados. Onde divide espaço com a onça-pintada, que pega as presas maiores, a onça-parda fica com as de porte pequeno a médio.",
+      "fontes": [
+        {
+          "titulo": "ICMBio – PAN Onça-parda",
+          "url": "https://ava.icmbio.gov.br/pluginfile.php/4592/mod_data/content/14885/sumario-on%C3%A7aparda-icmbio-web.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "sumário do PAN: dieta 'quase que exclusivamente de animais de pequeno a médio porte', atribuída à competição com a onça-pintada"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/147128167/large.jpeg",
+          "alt": "Duas pegadas de onça-parda afundadas na terra avermelhada e úmida, entre folhas secas e gravetos. Dá para ver a almofada central e as marcas dos dedos.\n\nFoto: Carlos Otávio Gussoni (CC BY), via iNaturalist: https://www.inaturalist.org/observations/89117883"
+        },
+        "bluesky": {
+          "principal": "🐆 Onça-parda\n🔬 Puma concolor\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Quase ameaçada no Brasil\n\n💡 No Brasil ela come quase só animais pequenos e médios, e a competição com a onça-pintada explica parte disso.",
+          "resposta": "📚 Fonte: ICMBio – PAN Onça-parda\nhttps://ava.icmbio.gov.br/pluginfile.php/4592/mod_data/content/14885/sumario-on%C3%A7aparda-icmbio-web.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/42007\n📷 Carlos Otávio Gussoni (CC BY)"
+        },
+        "x": "🐆 Onça-parda (Puma concolor)\n\n💡 No Brasil ela come quase só animais pequenos e médios, e a competição com a onça-pintada explica parte disso.",
+        "threads": "🐆 Onça-parda\n🔬 Puma concolor\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Quase ameaçada no Brasil\n\n💡 O cardápio vai de veados a roedores e até invertebrados. Onde divide espaço com a onça-pintada, que pega as presas maiores, a onça-parda fica com as de porte pequeno a médio.",
+        "mastodon": "🐆 Onça-parda\n🔬 Puma concolor\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Quase ameaçada no Brasil\n\n💡 O cardápio vai de veados a roedores e até invertebrados. Onde divide espaço com a onça-pintada, que pega as presas maiores, a onça-parda fica com as de porte pequeno a médio.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🐆 Onça-parda\n🔬 Puma concolor\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Quase ameaçada no Brasil\n\n💡 O cardápio vai de veados a roedores e até invertebrados. Onde divide espaço com a onça-pintada, que pega as presas maiores, a onça-parda fica com as de porte pequeno a médio.\n\n📚 Fontes:\nICMBio – PAN Onça-parda: https://ava.icmbio.gov.br/pluginfile.php/4592/mod_data/content/14885/sumario-on%C3%A7aparda-icmbio-web.pdf\n📷 Carlos Otávio Gussoni (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "onca-parda-16",
+      "categoria": "comportamento",
+      "curto": "As fêmeas costumam ficar perto de onde nasceram: numa estação ecológica paulista, todas as residentes eram fêmeas.",
+      "longo": "Em cinco anos de monitoramento por DNA das fezes na Estação Ecológica de Jataí (SP), as onças-pardas residentes eram fêmeas. Os machos jovens se afastam muito mais.",
+      "fontes": [
+        {
+          "titulo": "Revista Pesquisa FAPESP",
+          "url": "https://revistapesquisa.fapesp.br/as-rotas-das-sucuaranas/"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "reportagem 'As rotas das suçuaranas': Miotto, Biotropica 2012, cinco anos na EE de Jataí (Luís Antônio, SP), residentes todas fêmeas"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/210740392/large.jpg",
+          "alt": "Uma onça-parda deitada no chão da mata à noite, com a cabeça erguida e os olhos brilhando com a luz da lanterna. A pelagem é lisa, de cor parda clara, e há caules finos e folhas na frente dela.\n\nFoto: Whaldener Endo (CC0), via iNaturalist: https://www.inaturalist.org/observations/124338215"
+        },
+        "bluesky": {
+          "principal": "🐆 Onça-parda\n🔬 Puma concolor\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Quase ameaçada no Brasil\n\n💡 As fêmeas costumam ficar perto de onde nasceram: numa estação ecológica paulista, todas as residentes eram fêmeas.",
+          "resposta": "📚 Fonte: Revista Pesquisa FAPESP\nhttps://revistapesquisa.fapesp.br/as-rotas-das-sucuaranas/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/42007\n📷 Whaldener Endo (CC0)"
+        },
+        "x": "🐆 Onça-parda (Puma concolor)\n\n💡 As fêmeas costumam ficar perto de onde nasceram: numa estação ecológica paulista, todas as residentes eram fêmeas.",
+        "threads": "🐆 Onça-parda\n🔬 Puma concolor\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Quase ameaçada no Brasil\n\n💡 Em cinco anos de monitoramento por DNA das fezes na Estação Ecológica de Jataí (SP), as onças-pardas residentes eram fêmeas. Os machos jovens se afastam muito mais.",
+        "mastodon": "🐆 Onça-parda\n🔬 Puma concolor\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Quase ameaçada no Brasil\n\n💡 Em cinco anos de monitoramento por DNA das fezes na Estação Ecológica de Jataí (SP), as onças-pardas residentes eram fêmeas. Os machos jovens se afastam muito mais.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🐆 Onça-parda\n🔬 Puma concolor\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Quase ameaçada no Brasil\n\n💡 Em cinco anos de monitoramento por DNA das fezes na Estação Ecológica de Jataí (SP), as onças-pardas residentes eram fêmeas. Os machos jovens se afastam muito mais.\n\n📚 Fontes:\nRevista Pesquisa FAPESP: https://revistapesquisa.fapesp.br/as-rotas-das-sucuaranas/\n📷 Whaldener Endo (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "onca-parda-17",
+      "categoria": "habitat",
+      "curto": "A área usada por uma onça-parda pode passar de 160 km², e é maior onde a mata está fragmentada.",
+      "longo": "O tamanho da área de vida depende de quanto o ambiente está preservado e de quantas presas existem. Ela costuma ser mais ativa à noite, mas também aparece de dia, sobretudo ao entardecer.",
+      "fontes": [
+        {
+          "titulo": "ICMBio – PAN Onça-parda",
+          "url": "https://ava.icmbio.gov.br/pluginfile.php/4592/mod_data/content/14885/sumario-on%C3%A7aparda-icmbio-web.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "sumário do PAN: área de vida pode exceder 160 km², maior em áreas fragmentadas; padrão de atividade noturno, também ao entardecer"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/530015315/large.jpg",
+          "alt": "Pegada de onça-parda marcada no barro molhado, com a almofada central grande e quatro dedos arredondados, sem marcas de unhas. Uma caneta azul ao lado serve de escala.\n\nFoto: Diogo Luiz (CC BY), via iNaturalist: https://www.inaturalist.org/observations/294471654"
+        },
+        "bluesky": {
+          "principal": "🐆 Onça-parda\n🔬 Puma concolor\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Quase ameaçada no Brasil\n\n💡 A área usada por uma onça-parda pode passar de 160 km², e é maior onde a mata está fragmentada.",
+          "resposta": "📚 Fonte: ICMBio – PAN Onça-parda\nhttps://ava.icmbio.gov.br/pluginfile.php/4592/mod_data/content/14885/sumario-on%C3%A7aparda-icmbio-web.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/42007\n📷 Diogo Luiz (CC BY)"
+        },
+        "x": "🐆 Onça-parda (Puma concolor)\n\n💡 A área usada por uma onça-parda pode passar de 160 km², e é maior onde a mata está fragmentada.",
+        "threads": "🐆 Onça-parda\n🔬 Puma concolor\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Quase ameaçada no Brasil\n\n💡 O tamanho da área de vida depende de quanto o ambiente está preservado e de quantas presas existem. Ela costuma ser mais ativa à noite, mas também aparece de dia, sobretudo ao entardecer.",
+        "mastodon": "🐆 Onça-parda\n🔬 Puma concolor\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Quase ameaçada no Brasil\n\n💡 O tamanho da área de vida depende de quanto o ambiente está preservado e de quantas presas existem. Ela costuma ser mais ativa à noite, mas também aparece de dia, sobretudo ao entardecer.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🐆 Onça-parda\n🔬 Puma concolor\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Quase ameaçada no Brasil\n\n💡 O tamanho da área de vida depende de quanto o ambiente está preservado e de quantas presas existem. Ela costuma ser mais ativa à noite, mas também aparece de dia, sobretudo ao entardecer.\n\n📚 Fontes:\nICMBio – PAN Onça-parda: https://ava.icmbio.gov.br/pluginfile.php/4592/mod_data/content/14885/sumario-on%C3%A7aparda-icmbio-web.pdf\n📷 Diogo Luiz (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "onca-parda-18",
+      "categoria": "conservacao",
+      "curto": "No Brasil, a onça-parda é classificada como quase ameaçada: fora da lista oficial, mas perto de entrar nela.",
+      "longo": "Caça, atropelamentos, perda de habitat e abate em retaliação por ataques a criações reduzem as populações. Como ela vive em densidades naturalmente baixas e se reproduz devagar, cada perda pesa muito.",
+      "fontes": [
+        {
+          "titulo": "ICMBio – listas NT e DD 2026",
+          "url": "https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/fauna-brasileira/lista-de-especies-quase-ameacadas-e-dados-insuficientes"
+        },
+        {
+          "titulo": "ICMBio – PAN Onça-parda",
+          "url": "https://ava.icmbio.gov.br/pluginfile.php/4592/mod_data/content/14885/sumario-on%C3%A7aparda-icmbio-web.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "planilha NT 2026 do ICMBio: Puma concolor NT; sumário do PAN, seção Ameaças: caça, retaliação, estradas, populações naturalmente pequenas e reposição lenta"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/147128167/large.jpeg",
+          "alt": "Duas pegadas de onça-parda afundadas na terra avermelhada e úmida, entre folhas secas e gravetos. Dá para ver a almofada central e as marcas dos dedos.\n\nFoto: Carlos Otávio Gussoni (CC BY), via iNaturalist: https://www.inaturalist.org/observations/89117883"
+        },
+        "bluesky": {
+          "principal": "🐆 Onça-parda\n🔬 Puma concolor\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Quase ameaçada no Brasil\n\n💡 No Brasil, a onça-parda é classificada como quase ameaçada: fora da lista oficial, mas perto de entrar nela.",
+          "resposta": "📚 Fonte: ICMBio – listas NT e DD 2026\nhttps://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/fauna-brasileira/lista-de-especies-quase-ameacadas-e-dados-insuficientes\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/42007\n📷 Carlos Otávio Gussoni (CC BY)"
+        },
+        "x": "🐆 Onça-parda (Puma concolor)\n\n💡 No Brasil, a onça-parda é classificada como quase ameaçada: fora da lista oficial, mas perto de entrar nela.",
+        "threads": "🐆 Onça-parda\n🔬 Puma concolor\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Quase ameaçada no Brasil\n\n💡 Caça, atropelamentos, perda de habitat e abate em retaliação por ataques a criações reduzem as populações. Como ela vive em densidades naturalmente baixas e se reproduz devagar, cada perda pesa muito.",
+        "mastodon": "🐆 Onça-parda\n🔬 Puma concolor\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Quase ameaçada no Brasil\n\n💡 Caça, atropelamentos, perda de habitat e abate em retaliação por ataques a criações reduzem as populações. Como ela vive em densidades naturalmente baixas e se reproduz devagar, cada perda pesa muito.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🐆 Onça-parda\n🔬 Puma concolor\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Quase ameaçada no Brasil\n\n💡 Caça, atropelamentos, perda de habitat e abate em retaliação por ataques a criações reduzem as populações. Como ela vive em densidades naturalmente baixas e se reproduz devagar, cada perda pesa muito.\n\n📚 Fontes:\nICMBio – listas NT e DD 2026: https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/fauna-brasileira/lista-de-especies-quase-ameacadas-e-dados-insuficientes\nICMBio – PAN Onça-parda: https://ava.icmbio.gov.br/pluginfile.php/4592/mod_data/content/14885/sumario-on%C3%A7aparda-icmbio-web.pdf\n📷 Carlos Otávio Gussoni (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "onca-parda-19",
+      "categoria": "aparencia",
+      "curto": "No Nordeste, as onças-pardas tendem a ser mais avermelhadas, e nas áreas abertas, mais claras.",
+      "longo": "A cor do pelo vai do marrom-acinzentado claro ao marrom-avermelhado escuro, com a barriga mais clara. A tonalidade varia conforme a região onde o animal vive.",
+      "fontes": [
+        {
+          "titulo": "ICMBio – PAN Onça-parda",
+          "url": "https://ava.icmbio.gov.br/pluginfile.php/4592/mod_data/content/14885/sumario-on%C3%A7aparda-icmbio-web.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "sumário do PAN, Aspectos biológicos: coloração marrom-avermelhada no Nordeste e mais clara em áreas abertas"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/210740392/large.jpg",
+          "alt": "Uma onça-parda deitada no chão da mata à noite, com a cabeça erguida e os olhos brilhando com a luz da lanterna. A pelagem é lisa, de cor parda clara, e há caules finos e folhas na frente dela.\n\nFoto: Whaldener Endo (CC0), via iNaturalist: https://www.inaturalist.org/observations/124338215"
+        },
+        "bluesky": {
+          "principal": "🐆 Onça-parda\n🔬 Puma concolor\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Quase ameaçada no Brasil\n\n💡 No Nordeste, as onças-pardas tendem a ser mais avermelhadas, e nas áreas abertas, mais claras.",
+          "resposta": "📚 Fonte: ICMBio – PAN Onça-parda\nhttps://ava.icmbio.gov.br/pluginfile.php/4592/mod_data/content/14885/sumario-on%C3%A7aparda-icmbio-web.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/42007\n📷 Whaldener Endo (CC0)"
+        },
+        "x": "🐆 Onça-parda (Puma concolor)\n\n💡 No Nordeste, as onças-pardas tendem a ser mais avermelhadas, e nas áreas abertas, mais claras.",
+        "threads": "🐆 Onça-parda\n🔬 Puma concolor\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Quase ameaçada no Brasil\n\n💡 A cor do pelo vai do marrom-acinzentado claro ao marrom-avermelhado escuro, com a barriga mais clara. A tonalidade varia conforme a região onde o animal vive.",
+        "mastodon": "🐆 Onça-parda\n🔬 Puma concolor\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Quase ameaçada no Brasil\n\n💡 A cor do pelo vai do marrom-acinzentado claro ao marrom-avermelhado escuro, com a barriga mais clara. A tonalidade varia conforme a região onde o animal vive.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🐆 Onça-parda\n🔬 Puma concolor\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Quase ameaçada no Brasil\n\n💡 A cor do pelo vai do marrom-acinzentado claro ao marrom-avermelhado escuro, com a barriga mais clara. A tonalidade varia conforme a região onde o animal vive.\n\n📚 Fontes:\nICMBio – PAN Onça-parda: https://ava.icmbio.gov.br/pluginfile.php/4592/mod_data/content/14885/sumario-on%C3%A7aparda-icmbio-web.pdf\n📷 Whaldener Endo (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "onca-parda-20",
+      "categoria": "habitat",
+      "curto": "Um modelo do ICMBio apontou a Serra do Mar, entre SP, RJ e ES, como uma das áreas mais favoráveis à espécie.",
+      "longo": "O mesmo estudo indicou boas áreas no Pantanal, na transição entre Amazônia e Cerrado e nas savanas de Roraima. O semiárido nordestino apareceu como a região menos favorável do país.",
+      "fontes": [
+        {
+          "titulo": "ICMBio – PAN Onça-parda",
+          "url": "https://ava.icmbio.gov.br/pluginfile.php/4592/mod_data/content/14885/sumario-on%C3%A7aparda-icmbio-web.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "sumário do PAN, Distribuição geográfica: modelagem Maxent (ESALQ/USP, 2012)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/530015315/large.jpg",
+          "alt": "Pegada de onça-parda marcada no barro molhado, com a almofada central grande e quatro dedos arredondados, sem marcas de unhas. Uma caneta azul ao lado serve de escala.\n\nFoto: Diogo Luiz (CC BY), via iNaturalist: https://www.inaturalist.org/observations/294471654"
+        },
+        "bluesky": {
+          "principal": "🐆 Onça-parda\n🔬 Puma concolor\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Quase ameaçada no Brasil\n\n💡 Um modelo do ICMBio apontou a Serra do Mar, entre SP, RJ e ES, como uma das áreas mais favoráveis à espécie.",
+          "resposta": "📚 Fonte: ICMBio – PAN Onça-parda\nhttps://ava.icmbio.gov.br/pluginfile.php/4592/mod_data/content/14885/sumario-on%C3%A7aparda-icmbio-web.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/42007\n📷 Diogo Luiz (CC BY)"
+        },
+        "x": "🐆 Onça-parda (Puma concolor)\n\n💡 Um modelo do ICMBio apontou a Serra do Mar, entre SP, RJ e ES, como uma das áreas mais favoráveis à espécie.",
+        "threads": "🐆 Onça-parda\n🔬 Puma concolor\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Quase ameaçada no Brasil\n\n💡 O mesmo estudo indicou boas áreas no Pantanal, na transição entre Amazônia e Cerrado e nas savanas de Roraima. O semiárido nordestino apareceu como a região menos favorável do país.",
+        "mastodon": "🐆 Onça-parda\n🔬 Puma concolor\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Quase ameaçada no Brasil\n\n💡 O mesmo estudo indicou boas áreas no Pantanal, na transição entre Amazônia e Cerrado e nas savanas de Roraima. O semiárido nordestino apareceu como a região menos favorável do país.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🐆 Onça-parda\n🔬 Puma concolor\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Quase ameaçada no Brasil\n\n💡 O mesmo estudo indicou boas áreas no Pantanal, na transição entre Amazônia e Cerrado e nas savanas de Roraima. O semiárido nordestino apareceu como a região menos favorável do país.\n\n📚 Fontes:\nICMBio – PAN Onça-parda: https://ava.icmbio.gov.br/pluginfile.php/4592/mod_data/content/14885/sumario-on%C3%A7aparda-icmbio-web.pdf\n📷 Diogo Luiz (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "onca-parda-21",
+      "categoria": "como-ajudar",
+      "curto": "Quem cria animais pode protegê-los recolhendo o rebanho em currais à noite, o que evita conflitos com a onça.",
+      "longo": "Gado, cabras e ovelhas soltos atraem a onça-parda, e o prejuízo costuma terminar em abate por retaliação. Currais noturnos e passagens de fauna sob as estradas são soluções apontadas pelos pesquisadores.",
+      "fontes": [
+        {
+          "titulo": "Revista Pesquisa FAPESP",
+          "url": "https://revistapesquisa.fapesp.br/as-rotas-das-sucuaranas/"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "reportagem 'As rotas das suçuaranas': conflito com criações soltas, retaliação; soluções propostas: passagens de fauna e currais para o rebanho à noite"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/147128167/large.jpeg",
+          "alt": "Duas pegadas de onça-parda afundadas na terra avermelhada e úmida, entre folhas secas e gravetos. Dá para ver a almofada central e as marcas dos dedos.\n\nFoto: Carlos Otávio Gussoni (CC BY), via iNaturalist: https://www.inaturalist.org/observations/89117883"
+        },
+        "bluesky": {
+          "principal": "🐆 Onça-parda\n🔬 Puma concolor\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Quase ameaçada no Brasil\n\n💡 Quem cria animais pode protegê-los recolhendo o rebanho em currais à noite, o que evita conflitos com a onça.",
+          "resposta": "📚 Fonte: Revista Pesquisa FAPESP\nhttps://revistapesquisa.fapesp.br/as-rotas-das-sucuaranas/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/42007\n📷 Carlos Otávio Gussoni (CC BY)"
+        },
+        "x": "🐆 Onça-parda (Puma concolor)\n\n💡 Quem cria animais pode protegê-los recolhendo o rebanho em currais à noite, o que evita conflitos com a onça.",
+        "threads": "🐆 Onça-parda\n🔬 Puma concolor\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Quase ameaçada no Brasil\n\n💡 Gado, cabras e ovelhas soltos atraem a onça-parda, e o prejuízo costuma terminar em abate por retaliação. Currais noturnos e passagens de fauna sob as estradas são soluções apontadas pelos pesquisadores.",
+        "mastodon": "🐆 Onça-parda\n🔬 Puma concolor\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Quase ameaçada no Brasil\n\n💡 Gado, cabras e ovelhas soltos atraem a onça-parda, e o prejuízo costuma terminar em abate por retaliação. Currais noturnos e passagens de fauna sob as estradas são soluções apontadas pelos pesquisadores.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🐆 Onça-parda\n🔬 Puma concolor\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Quase ameaçada no Brasil\n\n💡 Gado, cabras e ovelhas soltos atraem a onça-parda, e o prejuízo costuma terminar em abate por retaliação. Currais noturnos e passagens de fauna sob as estradas são soluções apontadas pelos pesquisadores.\n\n📚 Fontes:\nRevista Pesquisa FAPESP: https://revistapesquisa.fapesp.br/as-rotas-das-sucuaranas/\n📷 Carlos Otávio Gussoni (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    }
+  ],
+  "atualizado_em": "2026-12-09",
+  "inaturalist_taxon_id": 42007,
+  "ids": {
+    "jbrj": "24497",
+    "inaturalist": 42007,
+    "wikidata": "Q35255"
+  },
+  "ficha": {
+    "medidas": [
+      {
+        "atributo": "peso",
+        "valor": 63,
+        "unidade": "kg",
+        "fontes": [
+          {
+            "titulo": "AnAge",
+            "url": "https://genomics.senescence.info/species/dataset.zip",
+            "licenca": "CC BY 3.0 (termos do HAGR: livre para qualquer fim, citando o HAGR)",
+            "versao": "Build 15 (03/07/2023)"
+          }
+        ],
+        "origem": "base"
+      },
+      {
+        "atributo": "longevidade",
+        "valor": 27,
+        "unidade": "anos",
+        "nota": "origem do registro: cativeiro; qualidade dos dados aceitável; amostra grande",
+        "fontes": [
+          {
+            "titulo": "AnAge",
+            "url": "https://genomics.senescence.info/species/dataset.zip",
+            "licenca": "CC BY 3.0 (termos do HAGR: livre para qualquer fim, citando o HAGR)",
+            "versao": "Build 15 (03/07/2023)"
+          }
+        ],
+        "origem": "base"
+      },
+      {
+        "atributo": "gestacao",
+        "valor": 92,
+        "unidade": "dias",
+        "fontes": [
+          {
+            "titulo": "AnAge",
+            "url": "https://genomics.senescence.info/species/dataset.zip",
+            "licenca": "CC BY 3.0 (termos do HAGR: livre para qualquer fim, citando o HAGR)",
+            "versao": "Build 15 (03/07/2023)"
+          }
+        ],
+        "origem": "base"
+      },
+      {
+        "atributo": "filhotes_por_ninhada",
+        "valor": 2.5,
+        "unidade": "filhotes ou ovos por ninhada",
+        "fontes": [
+          {
+            "titulo": "AnAge",
+            "url": "https://genomics.senescence.info/species/dataset.zip",
+            "licenca": "CC BY 3.0 (termos do HAGR: livre para qualquer fim, citando o HAGR)",
+            "versao": "Build 15 (03/07/2023)"
+          }
+        ],
+        "origem": "base"
+      }
+    ],
+    "dieta": {
+      "valor": "carnívoro",
+      "fontes": [
+        {
+          "titulo": "Lista de Mamíferos do Brasil (SBMz)",
+          "url": "https://doi.org/10.5281/zenodo.18378485",
+          "licenca": "CC BY 4.0",
+          "versao": "v2025-1 (31/12/2025, publicada em jan/2026)"
+        }
+      ],
+      "origem": "base"
+    },
+    "atividade": {
+      "valor": "catemeral",
+      "fontes": [
+        {
+          "titulo": "EltonTraits 1.0",
+          "url": "https://doi.org/10.6084/m9.figshare.c.3306933.v1",
+          "licenca": "CC0 1.0 (registro do figshare)",
+          "versao": "1.0 (2014; figshare 2016)"
+        }
+      ],
+      "origem": "base"
+    },
+    "verificacao": {
+      "status": "pendente",
+      "nota": "Preenchida por script (lotes/enriquecer.mjs) a partir de fontes/base/atributos.jsonl; valores das bases citadas, ainda não conferidos.",
+      "origem": "base"
+    }
+  }
+}

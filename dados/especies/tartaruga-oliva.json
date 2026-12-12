@@ -1,0 +1,649 @@
+{
+  "id": "tartaruga-oliva",
+  "nome": "tartaruga-oliva",
+  "artigo": "a",
+  "cientifico": "Lepidochelys olivacea",
+  "grupo": "reptil",
+  "emoji": "🐢",
+  "tipo": "surpresa",
+  "outros_nomes": [
+    "tartaruga-comum",
+    "tartaruga-pequena",
+    "xibirro",
+    "falsa-careta"
+  ],
+  "biomas": [
+    "Marinho-costeiro"
+  ],
+  "endemica_brasil": false,
+  "status_brasil": {
+    "sigla": "VU",
+    "fonte": {
+      "titulo": "Portaria MMA 1.704/2026",
+      "url": "https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/saiba-mais/documentos-e-downloads/10-portaria-mma-no-1-704-de-16-de-junho-de-2026.pdf"
+    },
+    "nota": "Vulnerável (VU) no Anexo I da Portaria MMA 1.704/2026 (Répteis, Testudines, Cheloniidae, item 786), conferido em 10/12/2026 no texto extraído do PDF por outro agente (lotes/fotos-tmp/_scripts_agente_onda01_c/p1704.txt). Avaliações anteriores: EN no Livro Vermelho de 2012 (cópia local do SiBBr) e 'Em Perigo' no sumário do PAN Tartarugas Marinhas (2º ciclo). Espécie quase circunglobal nos mares tropicais (Projeto Tamar 2003), por isso não é endêmica. Outros nomes: 'tartaruga-comum', 'tartaruga-pequena' e 'xibirro' no sumário do PAN (ICMBio); 'falsa-careta' vem da lista do SiBBr."
+  },
+  "inaturalist_taxon_id": 39670,
+  "fotos": [
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/158984367/large.jpeg",
+      "autor": "Rosângela Souza",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/95743316",
+      "largura": 1986,
+      "altura": 2048,
+      "descricao": "Um filhote de tartaruga-oliva visto de cima sobre um pano claro, com as nadadeiras abertas. O casco e a pele são cinza-escuros, quase pretos, com placas bem marcadas."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/123528995/large.jpeg",
+      "autor": "Thomaz de Carvalho Callado",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/75499835",
+      "largura": 2048,
+      "altura": 1536,
+      "descricao": "Um grupo de cerca de dez filhotes de tartaruga marinha atravessa a areia molhada da praia em direção ao mar, que aparece ao fundo com espuma das ondas."
+    }
+  ],
+  "fatos": [
+    {
+      "id": "tartaruga-oliva-01",
+      "categoria": "recorde",
+      "curto": "Em menos de 30 anos, as desovas no litoral de Sergipe e norte da Bahia cresceram cerca de 50 vezes.",
+      "longo": "O Projeto Tamar contou 252 ninhos na temporada 1991/1992 e estimou 12.709 em 2018/2019. Com cerca de 12 mil ninhos por ano, o Brasil abriga hoje a segunda maior população de tartaruga-oliva do Atlântico.",
+      "fontes": [
+        {
+          "titulo": "Projeto Tamar (Castilhos et al., 2023)",
+          "url": "https://www.tamar.org.br/publicacoes_html/pdf/2023/2023_Castilhos_et_al_Lo_Evento_Internacional.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "pôster de Castilhos et al. 2023 (PDF no site do Tamar), Resultados: aumento de 50 vezes, de 252 ninhos (1991/1992) a 12.709 estimados (2018/2019); 12.669 ninhos/ano em 2016/2017-2018/2019; segunda maior população do Atlântico; ~11.923 fêmeas por ano | validador: conferido na fonte"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/158984367/large.jpeg",
+          "alt": "Um filhote de tartaruga-oliva visto de cima sobre um pano claro, com as nadadeiras abertas. O casco e a pele são cinza-escuros, quase pretos, com placas bem marcadas.\n\nFoto: Rosângela Souza (CC BY), via iNaturalist: https://www.inaturalist.org/observations/95743316"
+        },
+        "bluesky": {
+          "principal": "🐢 Tartaruga-oliva\n🔬 Lepidochelys olivacea\n🌊 Marinho-costeiro\n🛡️ Vulnerável no Brasil\n\n💡 Em menos de 30 anos, as desovas no litoral de Sergipe e norte da Bahia cresceram cerca de 50 vezes.",
+          "resposta": "📚 Fonte: Projeto Tamar (Castilhos et al., 2023)\nhttps://www.tamar.org.br/publicacoes_html/pdf/2023/2023_Castilhos_et_al_Lo_Evento_Internacional.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/39670\n📷 Rosângela Souza (CC BY)"
+        },
+        "x": "🐢 Tartaruga-oliva (Lepidochelys olivacea)\n\n💡 Em menos de 30 anos, as desovas no litoral de Sergipe e norte da Bahia cresceram cerca de 50 vezes.",
+        "threads": "🐢 Tartaruga-oliva\n🔬 Lepidochelys olivacea\n🌊 Marinho-costeiro\n🛡️ Vulnerável no Brasil\n\n💡 O Projeto Tamar contou 252 ninhos na temporada 1991/1992 e estimou 12.709 em 2018/2019. Com cerca de 12 mil ninhos por ano, o Brasil abriga hoje a segunda maior população de tartaruga-oliva do Atlântico.",
+        "mastodon": "🐢 Tartaruga-oliva\n🔬 Lepidochelys olivacea\n🌊 Marinho-costeiro\n🛡️ Vulnerável no Brasil\n\n💡 O Projeto Tamar contou 252 ninhos na temporada 1991/1992 e estimou 12.709 em 2018/2019. Com cerca de 12 mil ninhos por ano, o Brasil abriga hoje a segunda maior população de tartaruga-oliva do Atlântico.\n\n#BiodiversidadeBrasileira #Répteis #Marinhocosteiro",
+        "instagram": "🐢 Tartaruga-oliva\n🔬 Lepidochelys olivacea\n🌊 Marinho-costeiro\n🛡️ Vulnerável no Brasil\n\n💡 O Projeto Tamar contou 252 ninhos na temporada 1991/1992 e estimou 12.709 em 2018/2019. Com cerca de 12 mil ninhos por ano, o Brasil abriga hoje a segunda maior população de tartaruga-oliva do Atlântico.\n\n📚 Fontes:\nProjeto Tamar (Castilhos et al., 2023): https://www.tamar.org.br/publicacoes_html/pdf/2023/2023_Castilhos_et_al_Lo_Evento_Internacional.pdf\n📷 Rosângela Souza (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Répteis #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "tartaruga-oliva-02",
+      "categoria": "comportamento",
+      "curto": "Em outros países, milhares de fêmeas desovam juntas na mesma praia; no Brasil, cada uma sobe à areia sozinha.",
+      "longo": "Essas chegadas em massa se chamam arribadas: numa praia do México, estima-se que 450 mil fêmeas desovem. No Atlântico oeste, a espécie desova de forma solitária, e o Brasil tem a maior concentração dessa região.",
+      "fontes": [
+        {
+          "titulo": "Projeto Tamar (Matos et al., 2008)",
+          "url": "https://www.tamar.org.br/publicacoes_html/pdf/2008/2008_Padroes_na_reproducao_de_Lepidochelys_olivacea.pdf"
+        },
+        {
+          "titulo": "NOAA Fisheries",
+          "url": "https://www.fisheries.noaa.gov/species/olive-ridley-turtle"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Matos et al. 2008 (resumo no site do Tamar): reprodução solitária no Atlântico oeste, Brasil é a área de maior abundância da região; NOAA: arribada, ~450.000 fêmeas em La Escobilla (México)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/123528995/large.jpeg",
+          "alt": "Um grupo de cerca de dez filhotes de tartaruga marinha atravessa a areia molhada da praia em direção ao mar, que aparece ao fundo com espuma das ondas.\n\nFoto: Thomaz de Carvalho Callado (CC BY), via iNaturalist: https://www.inaturalist.org/observations/75499835"
+        },
+        "bluesky": {
+          "principal": "🐢 Tartaruga-oliva\n🔬 Lepidochelys olivacea\n🌊 Marinho-costeiro\n🛡️ Vulnerável no Brasil\n\n💡 Em outros países, milhares de fêmeas desovam juntas na mesma praia; no Brasil, cada uma sobe à areia sozinha.",
+          "resposta": "📚 Fonte: Projeto Tamar (Matos et al., 2008)\nhttps://www.tamar.org.br/publicacoes_html/pdf/2008/2008_Padroes_na_reproducao_de_Lepidochelys_olivacea.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/39670\n📷 Thomaz de Carvalho Callado (CC BY)"
+        },
+        "x": "🐢 Tartaruga-oliva (Lepidochelys olivacea)\n\n💡 Em outros países, milhares de fêmeas desovam juntas na mesma praia; no Brasil, cada uma sobe à areia sozinha.",
+        "threads": "🐢 Tartaruga-oliva\n🔬 Lepidochelys olivacea\n🌊 Marinho-costeiro\n🛡️ Vulnerável no Brasil\n\n💡 Essas chegadas em massa se chamam arribadas: numa praia do México, estima-se que 450 mil fêmeas desovem. No Atlântico oeste, a espécie desova de forma solitária, e o Brasil tem a maior concentração dessa região.",
+        "mastodon": "🐢 Tartaruga-oliva\n🔬 Lepidochelys olivacea\n🌊 Marinho-costeiro\n🛡️ Vulnerável no Brasil\n\n💡 Essas chegadas em massa se chamam arribadas: numa praia do México, estima-se que 450 mil fêmeas desovem. No Atlântico oeste, a espécie desova de forma solitária, e o Brasil tem a maior concentração dessa região.\n\n#BiodiversidadeBrasileira #Répteis #Marinhocosteiro",
+        "instagram": "🐢 Tartaruga-oliva\n🔬 Lepidochelys olivacea\n🌊 Marinho-costeiro\n🛡️ Vulnerável no Brasil\n\n💡 Essas chegadas em massa se chamam arribadas: numa praia do México, estima-se que 450 mil fêmeas desovem. No Atlântico oeste, a espécie desova de forma solitária, e o Brasil tem a maior concentração dessa região.\n\n📚 Fontes:\nProjeto Tamar (Matos et al., 2008): https://www.tamar.org.br/publicacoes_html/pdf/2008/2008_Padroes_na_reproducao_de_Lepidochelys_olivacea.pdf\nNOAA Fisheries: https://www.fisheries.noaa.gov/species/olive-ridley-turtle\n📷 Thomaz de Carvalho Callado (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Répteis #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "tartaruga-oliva-03",
+      "categoria": "conservacao",
+      "curto": "Por volta de 1981, os ovos de Pirambu (SE) eram tão coletados que havia 15 anos ninguém via filhotes por lá.",
+      "longo": "Com o trabalho do Projeto Tamar junto às comunidades, a coleta caiu muito: entre 1990 e 2001, só cerca de 3% dos ninhos de Sergipe foram retirados por pessoas. Hoje, moradores participam da proteção das desovas.",
+      "fontes": [
+        {
+          "titulo": "Projeto Tamar (da Silva et al., 2003)",
+          "url": "https://www.tamar.org.br/publicacoes_html/pdf/2003/2003_Nesting_Biology_and_Conservation.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "da Silva et al. 2003 (pôster, PDF no site do Tamar), Conservation status: ovos muito coletados (heavily poached) em Pirambu por volta de 1981, filhotes não vistos havia mais de 15 anos; ~3% dos ninhos predados por pessoas entre 1990/1991 e 2000/2001"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/158984367/large.jpeg",
+          "alt": "Um filhote de tartaruga-oliva visto de cima sobre um pano claro, com as nadadeiras abertas. O casco e a pele são cinza-escuros, quase pretos, com placas bem marcadas.\n\nFoto: Rosângela Souza (CC BY), via iNaturalist: https://www.inaturalist.org/observations/95743316"
+        },
+        "bluesky": {
+          "principal": "🐢 Tartaruga-oliva\n🔬 Lepidochelys olivacea\n🌊 Marinho-costeiro\n🛡️ Vulnerável no Brasil\n\n💡 Por volta de 1981, os ovos de Pirambu (SE) eram tão coletados que havia 15 anos ninguém via filhotes por lá.",
+          "resposta": "📚 Fonte: Projeto Tamar (da Silva et al., 2003)\nhttps://www.tamar.org.br/publicacoes_html/pdf/2003/2003_Nesting_Biology_and_Conservation.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/39670\n📷 Rosângela Souza (CC BY)"
+        },
+        "x": "🐢 Tartaruga-oliva (Lepidochelys olivacea)\n\n💡 Por volta de 1981, os ovos de Pirambu (SE) eram tão coletados que havia 15 anos ninguém via filhotes por lá.",
+        "threads": "🐢 Tartaruga-oliva\n🔬 Lepidochelys olivacea\n🌊 Marinho-costeiro\n🛡️ Vulnerável no Brasil\n\n💡 Com o trabalho do Projeto Tamar junto às comunidades, a coleta caiu muito: entre 1990 e 2001, só cerca de 3% dos ninhos de Sergipe foram retirados por pessoas. Hoje, moradores participam da proteção das desovas.",
+        "mastodon": "🐢 Tartaruga-oliva\n🔬 Lepidochelys olivacea\n🌊 Marinho-costeiro\n🛡️ Vulnerável no Brasil\n\n💡 Com o trabalho do Projeto Tamar junto às comunidades, a coleta caiu muito: entre 1990 e 2001, só cerca de 3% dos ninhos de Sergipe foram retirados por pessoas. Hoje, moradores participam da proteção das desovas.\n\n#BiodiversidadeBrasileira #Répteis #Marinhocosteiro",
+        "instagram": "🐢 Tartaruga-oliva\n🔬 Lepidochelys olivacea\n🌊 Marinho-costeiro\n🛡️ Vulnerável no Brasil\n\n💡 Com o trabalho do Projeto Tamar junto às comunidades, a coleta caiu muito: entre 1990 e 2001, só cerca de 3% dos ninhos de Sergipe foram retirados por pessoas. Hoje, moradores participam da proteção das desovas.\n\n📚 Fontes:\nProjeto Tamar (da Silva et al., 2003): https://www.tamar.org.br/publicacoes_html/pdf/2003/2003_Nesting_Biology_and_Conservation.pdf\n📷 Rosângela Souza (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Répteis #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "tartaruga-oliva-04",
+      "categoria": "habitat",
+      "curto": "Cerca de 85% das desovas da tartaruga-oliva no Brasil acontecem num só estado: Sergipe.",
+      "longo": "As principais praias ficam na Reserva Biológica de Santa Isabel, no norte do estado. A outra grande área de desova da espécie no país é o litoral norte da Bahia.",
+      "fontes": [
+        {
+          "titulo": "Projeto Tamar (da Silva et al., 2003)",
+          "url": "https://www.tamar.org.br/publicacoes_html/pdf/2003/2003_Nesting_Biology_and_Conservation.pdf"
+        },
+        {
+          "titulo": "ICMBio – PAN Tartarugas Marinhas",
+          "url": "https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/pan-tartarugas-marinhas/2-ciclo/pan-tartarugas-sumario.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "da Silva et al. 2003: ~85% das desovas do Brasil em Sergipe, sobretudo na Rebio Santa Isabel; PAN: principais desovas de L. olivacea em Sergipe e norte da Bahia"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/123528995/large.jpeg",
+          "alt": "Um grupo de cerca de dez filhotes de tartaruga marinha atravessa a areia molhada da praia em direção ao mar, que aparece ao fundo com espuma das ondas.\n\nFoto: Thomaz de Carvalho Callado (CC BY), via iNaturalist: https://www.inaturalist.org/observations/75499835"
+        },
+        "bluesky": {
+          "principal": "🐢 Tartaruga-oliva\n🔬 Lepidochelys olivacea\n🌊 Marinho-costeiro\n🛡️ Vulnerável no Brasil\n\n💡 Cerca de 85% das desovas da tartaruga-oliva no Brasil acontecem num só estado: Sergipe.",
+          "resposta": "📚 Fonte: Projeto Tamar (da Silva et al., 2003)\nhttps://www.tamar.org.br/publicacoes_html/pdf/2003/2003_Nesting_Biology_and_Conservation.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/39670\n📷 Thomaz de Carvalho Callado (CC BY)"
+        },
+        "x": "🐢 Tartaruga-oliva (Lepidochelys olivacea)\n\n💡 Cerca de 85% das desovas da tartaruga-oliva no Brasil acontecem num só estado: Sergipe.",
+        "threads": "🐢 Tartaruga-oliva\n🔬 Lepidochelys olivacea\n🌊 Marinho-costeiro\n🛡️ Vulnerável no Brasil\n\n💡 As principais praias ficam na Reserva Biológica de Santa Isabel, no norte do estado. A outra grande área de desova da espécie no país é o litoral norte da Bahia.",
+        "mastodon": "🐢 Tartaruga-oliva\n🔬 Lepidochelys olivacea\n🌊 Marinho-costeiro\n🛡️ Vulnerável no Brasil\n\n💡 As principais praias ficam na Reserva Biológica de Santa Isabel, no norte do estado. A outra grande área de desova da espécie no país é o litoral norte da Bahia.\n\n#BiodiversidadeBrasileira #Répteis #Marinhocosteiro",
+        "instagram": "🐢 Tartaruga-oliva\n🔬 Lepidochelys olivacea\n🌊 Marinho-costeiro\n🛡️ Vulnerável no Brasil\n\n💡 As principais praias ficam na Reserva Biológica de Santa Isabel, no norte do estado. A outra grande área de desova da espécie no país é o litoral norte da Bahia.\n\n📚 Fontes:\nProjeto Tamar (da Silva et al., 2003): https://www.tamar.org.br/publicacoes_html/pdf/2003/2003_Nesting_Biology_and_Conservation.pdf\nICMBio – PAN Tartarugas Marinhas: https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/pan-tartarugas-marinhas/2-ciclo/pan-tartarugas-sumario.pdf\n📷 Thomaz de Carvalho Callado (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Répteis #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "tartaruga-oliva-05",
+      "categoria": "ciencia",
+      "curto": "É a temperatura da areia que define se o filhote será macho ou fêmea: ninho mais quente, mais fêmeas.",
+      "longo": "Nas tartarugas marinhas, o sexo é definido pelo calor durante a incubação. Por isso, um aumento de cerca de 2 °C pode fazer uma população inteira nascer fêmea, um dos riscos das mudanças climáticas.",
+      "fontes": [
+        {
+          "titulo": "ICMBio – PAN Tartarugas Marinhas",
+          "url": "https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/pan-tartarugas-marinhas/2-ciclo/pan-tartarugas-sumario.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "sumário do PAN (ICMBio), Reprodução e Alterações Climáticas: maior temperatura, mais fêmeas; aumento de 2 °C pode feminizar uma população inteira (texto para as tartarugas marinhas em geral)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/158984367/large.jpeg",
+          "alt": "Um filhote de tartaruga-oliva visto de cima sobre um pano claro, com as nadadeiras abertas. O casco e a pele são cinza-escuros, quase pretos, com placas bem marcadas.\n\nFoto: Rosângela Souza (CC BY), via iNaturalist: https://www.inaturalist.org/observations/95743316"
+        },
+        "bluesky": {
+          "principal": "🐢 Tartaruga-oliva\n🔬 Lepidochelys olivacea\n🌊 Marinho-costeiro\n🛡️ Vulnerável no Brasil\n\n💡 É a temperatura da areia que define se o filhote será macho ou fêmea: ninho mais quente, mais fêmeas.",
+          "resposta": "📚 Fonte: ICMBio – PAN Tartarugas Marinhas\nhttps://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/pan-tartarugas-marinhas/2-ciclo/pan-tartarugas-sumario.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/39670\n📷 Rosângela Souza (CC BY)"
+        },
+        "x": "🐢 Tartaruga-oliva (Lepidochelys olivacea)\n\n💡 É a temperatura da areia que define se o filhote será macho ou fêmea: ninho mais quente, mais fêmeas.",
+        "threads": "🐢 Tartaruga-oliva\n🔬 Lepidochelys olivacea\n🌊 Marinho-costeiro\n🛡️ Vulnerável no Brasil\n\n💡 Nas tartarugas marinhas, o sexo é definido pelo calor durante a incubação. Por isso, um aumento de cerca de 2 °C pode fazer uma população inteira nascer fêmea, um dos riscos das mudanças climáticas.",
+        "mastodon": "🐢 Tartaruga-oliva\n🔬 Lepidochelys olivacea\n🌊 Marinho-costeiro\n🛡️ Vulnerável no Brasil\n\n💡 Nas tartarugas marinhas, o sexo é definido pelo calor durante a incubação. Por isso, um aumento de cerca de 2 °C pode fazer uma população inteira nascer fêmea, um dos riscos das mudanças climáticas.\n\n#BiodiversidadeBrasileira #Répteis #Marinhocosteiro",
+        "instagram": "🐢 Tartaruga-oliva\n🔬 Lepidochelys olivacea\n🌊 Marinho-costeiro\n🛡️ Vulnerável no Brasil\n\n💡 Nas tartarugas marinhas, o sexo é definido pelo calor durante a incubação. Por isso, um aumento de cerca de 2 °C pode fazer uma população inteira nascer fêmea, um dos riscos das mudanças climáticas.\n\n📚 Fontes:\nICMBio – PAN Tartarugas Marinhas: https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/pan-tartarugas-marinhas/2-ciclo/pan-tartarugas-sumario.pdf\n📷 Rosângela Souza (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Répteis #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "tartaruga-oliva-06",
+      "categoria": "reproducao",
+      "curto": "Depois de desovar, a fêmea volta à praia cerca de 22 dias depois para pôr outra ninhada, quase sempre perto do primeiro ninho.",
+      "longo": "Entre 2004 e 2007, o Tamar marcou 1.141 fêmeas em Sergipe. O intervalo entre uma desova e a seguinte ficou em média em 22 dias, e a posição do segundo ninho dependia da do primeiro, sinal de fidelidade ao local.",
+      "fontes": [
+        {
+          "titulo": "Projeto Tamar (Matos et al., 2008)",
+          "url": "https://www.tamar.org.br/publicacoes_html/pdf/2008/2008_Padroes_na_reproducao_de_Lepidochelys_olivacea.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Matos et al. 2008: 1.141 fêmeas marcadas (2004/05-2006/07), 173 retornos; intervalo internidal médio 22,35 dias; localização do 2º ninho depende do anterior (G = 34,09)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/123528995/large.jpeg",
+          "alt": "Um grupo de cerca de dez filhotes de tartaruga marinha atravessa a areia molhada da praia em direção ao mar, que aparece ao fundo com espuma das ondas.\n\nFoto: Thomaz de Carvalho Callado (CC BY), via iNaturalist: https://www.inaturalist.org/observations/75499835"
+        },
+        "bluesky": {
+          "principal": "🐢 Tartaruga-oliva\n🔬 Lepidochelys olivacea\n🌊 Marinho-costeiro\n🛡️ Vulnerável no Brasil\n\n💡 Depois de desovar, a fêmea volta à praia cerca de 22 dias depois para pôr outra ninhada, quase sempre perto do primeiro ninho.",
+          "resposta": "📚 Fonte: Projeto Tamar (Matos et al., 2008)\nhttps://www.tamar.org.br/publicacoes_html/pdf/2008/2008_Padroes_na_reproducao_de_Lepidochelys_olivacea.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/39670\n📷 Thomaz de Carvalho Callado (CC BY)"
+        },
+        "x": "🐢 Tartaruga-oliva (Lepidochelys olivacea)\n\n💡 Depois de desovar, a fêmea volta à praia cerca de 22 dias depois para pôr outra ninhada, quase sempre perto do primeiro ninho.",
+        "threads": "🐢 Tartaruga-oliva\n🔬 Lepidochelys olivacea\n🌊 Marinho-costeiro\n🛡️ Vulnerável no Brasil\n\n💡 Entre 2004 e 2007, o Tamar marcou 1.141 fêmeas em Sergipe. O intervalo entre uma desova e a seguinte ficou em média em 22 dias, e a posição do segundo ninho dependia da do primeiro, sinal de fidelidade ao local.",
+        "mastodon": "🐢 Tartaruga-oliva\n🔬 Lepidochelys olivacea\n🌊 Marinho-costeiro\n🛡️ Vulnerável no Brasil\n\n💡 Entre 2004 e 2007, o Tamar marcou 1.141 fêmeas em Sergipe. O intervalo entre uma desova e a seguinte ficou em média em 22 dias, e a posição do segundo ninho dependia da do primeiro, sinal de fidelidade ao local.\n\n#BiodiversidadeBrasileira #Répteis #Marinhocosteiro",
+        "instagram": "🐢 Tartaruga-oliva\n🔬 Lepidochelys olivacea\n🌊 Marinho-costeiro\n🛡️ Vulnerável no Brasil\n\n💡 Entre 2004 e 2007, o Tamar marcou 1.141 fêmeas em Sergipe. O intervalo entre uma desova e a seguinte ficou em média em 22 dias, e a posição do segundo ninho dependia da do primeiro, sinal de fidelidade ao local.\n\n📚 Fontes:\nProjeto Tamar (Matos et al., 2008): https://www.tamar.org.br/publicacoes_html/pdf/2008/2008_Padroes_na_reproducao_de_Lepidochelys_olivacea.pdf\n📷 Thomaz de Carvalho Callado (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Répteis #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "tartaruga-oliva-07",
+      "categoria": "curiosidade",
+      "curto": "De cada mil tartarugas marinhas que nascem, só uma ou duas chegam à idade adulta, segundo o Projeto Tamar.",
+      "longo": "Ovos e filhotes enfrentam predadores, marés e, no mar, a pesca e o lixo. Por isso cada ninho protegido conta: as praias monitoradas pelo Tamar soltam mais de 2 milhões de filhotes por temporada.",
+      "fontes": [
+        {
+          "titulo": "Projeto Tamar",
+          "url": "https://tamar.org.br/releases/40%20milhoes%20nao%20nascem%20em%2040%20dias.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "release do Tamar '40 milhões não nascem em 40 dias': fala de Guy Marcovaldi, 'a cada mil tartarugas que nascem, apenas uma ou duas sobrevivem'; mais de 2 milhões de filhotes por temporada (dado para as tartarugas marinhas em geral)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/158984367/large.jpeg",
+          "alt": "Um filhote de tartaruga-oliva visto de cima sobre um pano claro, com as nadadeiras abertas. O casco e a pele são cinza-escuros, quase pretos, com placas bem marcadas.\n\nFoto: Rosângela Souza (CC BY), via iNaturalist: https://www.inaturalist.org/observations/95743316"
+        },
+        "bluesky": {
+          "principal": "🐢 Tartaruga-oliva\n🔬 Lepidochelys olivacea\n🌊 Marinho-costeiro\n🛡️ Vulnerável no Brasil\n\n💡 De cada mil tartarugas marinhas que nascem, só uma ou duas chegam à idade adulta, segundo o Projeto Tamar.",
+          "resposta": "📚 Fonte: Projeto Tamar\nhttps://tamar.org.br/releases/40%20milhoes%20nao%20nascem%20em%2040%20dias.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/39670\n📷 Rosângela Souza (CC BY)"
+        },
+        "x": "🐢 Tartaruga-oliva (Lepidochelys olivacea)\n\n💡 De cada mil tartarugas marinhas que nascem, só uma ou duas chegam à idade adulta, segundo o Projeto Tamar.",
+        "threads": "🐢 Tartaruga-oliva\n🔬 Lepidochelys olivacea\n🌊 Marinho-costeiro\n🛡️ Vulnerável no Brasil\n\n💡 Ovos e filhotes enfrentam predadores, marés e, no mar, a pesca e o lixo. Por isso cada ninho protegido conta: as praias monitoradas pelo Tamar soltam mais de 2 milhões de filhotes por temporada.",
+        "mastodon": "🐢 Tartaruga-oliva\n🔬 Lepidochelys olivacea\n🌊 Marinho-costeiro\n🛡️ Vulnerável no Brasil\n\n💡 Ovos e filhotes enfrentam predadores, marés e, no mar, a pesca e o lixo. Por isso cada ninho protegido conta: as praias monitoradas pelo Tamar soltam mais de 2 milhões de filhotes por temporada.\n\n#BiodiversidadeBrasileira #Répteis #Marinhocosteiro",
+        "instagram": "🐢 Tartaruga-oliva\n🔬 Lepidochelys olivacea\n🌊 Marinho-costeiro\n🛡️ Vulnerável no Brasil\n\n💡 Ovos e filhotes enfrentam predadores, marés e, no mar, a pesca e o lixo. Por isso cada ninho protegido conta: as praias monitoradas pelo Tamar soltam mais de 2 milhões de filhotes por temporada.\n\n📚 Fontes:\nProjeto Tamar: https://tamar.org.br/releases/40%20milhoes%20nao%20nascem%20em%2040%20dias.pdf\n📷 Rosângela Souza (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Répteis #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "tartaruga-oliva-08",
+      "categoria": "conservacao",
+      "curto": "A maior ameaça em Sergipe é a pesca de camarão com rede de arrasto, muitas vezes bem em frente às praias de desova.",
+      "longo": "Em 2000, cerca de 185 barcos de arrasto atuavam na região, e muitas fêmeas adultas morriam na época de desova. A lei exige nesses barcos o TED, dispositivo que deixa a tartaruga escapar da rede, mas por falta de fiscalização ele não era usado.",
+      "fontes": [
+        {
+          "titulo": "Projeto Tamar (da Silva et al., 2003)",
+          "url": "https://www.tamar.org.br/publicacoes_html/pdf/2003/2003_Nesting_Biology_and_Conservation.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "da Silva et al. 2003: captura incidental em arrasto é a ameaça mais séria; ~185 barcos em 2000; mortalidade de fêmeas adultas na temporada; zona de exclusão de 3 milhas; TEDs exigidos por lei, mas não usados por falta de fiscalização"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/123528995/large.jpeg",
+          "alt": "Um grupo de cerca de dez filhotes de tartaruga marinha atravessa a areia molhada da praia em direção ao mar, que aparece ao fundo com espuma das ondas.\n\nFoto: Thomaz de Carvalho Callado (CC BY), via iNaturalist: https://www.inaturalist.org/observations/75499835"
+        },
+        "bluesky": {
+          "principal": "🐢 Tartaruga-oliva\n🔬 Lepidochelys olivacea\n🌊 Marinho-costeiro\n🛡️ Vulnerável no Brasil\n\n💡 A maior ameaça em Sergipe é a pesca de camarão com rede de arrasto, muitas vezes bem em frente às praias de desova.",
+          "resposta": "📚 Fonte: Projeto Tamar (da Silva et al., 2003)\nhttps://www.tamar.org.br/publicacoes_html/pdf/2003/2003_Nesting_Biology_and_Conservation.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/39670\n📷 Thomaz de Carvalho Callado (CC BY)"
+        },
+        "x": "🐢 Tartaruga-oliva (Lepidochelys olivacea)\n\n💡 A maior ameaça em Sergipe é a pesca de camarão com rede de arrasto, muitas vezes bem em frente às praias de desova.",
+        "threads": "🐢 Tartaruga-oliva\n🔬 Lepidochelys olivacea\n🌊 Marinho-costeiro\n🛡️ Vulnerável no Brasil\n\n💡 Em 2000, cerca de 185 barcos de arrasto atuavam na região, e muitas fêmeas adultas morriam na época de desova. A lei exige nesses barcos o TED, dispositivo que deixa a tartaruga escapar da rede, mas por falta de fiscalização ele não era usado.",
+        "mastodon": "🐢 Tartaruga-oliva\n🔬 Lepidochelys olivacea\n🌊 Marinho-costeiro\n🛡️ Vulnerável no Brasil\n\n💡 Em 2000, cerca de 185 barcos de arrasto atuavam na região, e muitas fêmeas adultas morriam na época de desova. A lei exige nesses barcos o TED, dispositivo que deixa a tartaruga escapar da rede, mas por falta de fiscalização ele não era usado.\n\n#BiodiversidadeBrasileira #Répteis #Marinhocosteiro",
+        "instagram": "🐢 Tartaruga-oliva\n🔬 Lepidochelys olivacea\n🌊 Marinho-costeiro\n🛡️ Vulnerável no Brasil\n\n💡 Em 2000, cerca de 185 barcos de arrasto atuavam na região, e muitas fêmeas adultas morriam na época de desova. A lei exige nesses barcos o TED, dispositivo que deixa a tartaruga escapar da rede, mas por falta de fiscalização ele não era usado.\n\n📚 Fontes:\nProjeto Tamar (da Silva et al., 2003): https://www.tamar.org.br/publicacoes_html/pdf/2003/2003_Nesting_Biology_and_Conservation.pdf\n📷 Thomaz de Carvalho Callado (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Répteis #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "tartaruga-oliva-09",
+      "categoria": "aparencia",
+      "curto": "O nome vem da cor verde-oliva do casco, que tem formato de coração. Está entre as menores tartarugas marinhas do mundo.",
+      "longo": "Adultas pesam até cerca de 45 kg. Em Sergipe, as fêmeas que desovam têm casco de 64 a 81 cm de comprimento, medido sobre a curva, com média de 73,7 cm.",
+      "fontes": [
+        {
+          "titulo": "NOAA Fisheries",
+          "url": "https://www.fisheries.noaa.gov/species/olive-ridley-turtle"
+        },
+        {
+          "titulo": "Projeto Tamar (da Silva et al., 2003)",
+          "url": "https://www.tamar.org.br/publicacoes_html/pdf/2003/2003_Nesting_Biology_and_Conservation.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "NOAA: cor verde-oliva do casco em forma de coração, 'among the smallest', até 100 libras (~45 kg); da Silva et al. 2003, Fig. 6: comprimento curvilíneo médio 73,7 cm (64-81 cm, n = 101)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/158984367/large.jpeg",
+          "alt": "Um filhote de tartaruga-oliva visto de cima sobre um pano claro, com as nadadeiras abertas. O casco e a pele são cinza-escuros, quase pretos, com placas bem marcadas.\n\nFoto: Rosângela Souza (CC BY), via iNaturalist: https://www.inaturalist.org/observations/95743316"
+        },
+        "bluesky": {
+          "principal": "🐢 Tartaruga-oliva\n🔬 Lepidochelys olivacea\n🌊 Marinho-costeiro\n🛡️ Vulnerável no Brasil\n\n💡 O nome vem da cor verde-oliva do casco, que tem formato de coração. Está entre as menores tartarugas marinhas do mundo.",
+          "resposta": "📚 Fonte: NOAA Fisheries\nhttps://www.fisheries.noaa.gov/species/olive-ridley-turtle\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/39670\n📷 Rosângela Souza (CC BY)"
+        },
+        "x": "🐢 Tartaruga-oliva (Lepidochelys olivacea)\n\n💡 O nome vem da cor verde-oliva do casco, que tem formato de coração. Está entre as menores tartarugas marinhas do mundo.",
+        "threads": "🐢 Tartaruga-oliva\n🔬 Lepidochelys olivacea\n🌊 Marinho-costeiro\n🛡️ Vulnerável no Brasil\n\n💡 Adultas pesam até cerca de 45 kg. Em Sergipe, as fêmeas que desovam têm casco de 64 a 81 cm de comprimento, medido sobre a curva, com média de 73,7 cm.",
+        "mastodon": "🐢 Tartaruga-oliva\n🔬 Lepidochelys olivacea\n🌊 Marinho-costeiro\n🛡️ Vulnerável no Brasil\n\n💡 Adultas pesam até cerca de 45 kg. Em Sergipe, as fêmeas que desovam têm casco de 64 a 81 cm de comprimento, medido sobre a curva, com média de 73,7 cm.\n\n#BiodiversidadeBrasileira #Répteis #Marinhocosteiro",
+        "instagram": "🐢 Tartaruga-oliva\n🔬 Lepidochelys olivacea\n🌊 Marinho-costeiro\n🛡️ Vulnerável no Brasil\n\n💡 Adultas pesam até cerca de 45 kg. Em Sergipe, as fêmeas que desovam têm casco de 64 a 81 cm de comprimento, medido sobre a curva, com média de 73,7 cm.\n\n📚 Fontes:\nNOAA Fisheries: https://www.fisheries.noaa.gov/species/olive-ridley-turtle\nProjeto Tamar (da Silva et al., 2003): https://www.tamar.org.br/publicacoes_html/pdf/2003/2003_Nesting_Biology_and_Conservation.pdf\n📷 Rosângela Souza (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Répteis #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "tartaruga-oliva-10",
+      "categoria": "reproducao",
+      "curto": "Os ovos levam cerca de 50 dias para eclodir, e quase todas as desovas em Sergipe acontecem de outubro a fevereiro.",
+      "longo": "Entre 1990 e 2001, 94% das ninhadas foram postas de outubro a fevereiro, e a incubação durou em média 51 dias. Cerca de 80% dos ovos deram filhotes vivos, tanto nos ninhos deixados na praia quanto nos levados para cercados.",
+      "fontes": [
+        {
+          "titulo": "Projeto Tamar (da Silva et al., 2003)",
+          "url": "https://www.tamar.org.br/publicacoes_html/pdf/2003/2003_Nesting_Biology_and_Conservation.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "da Silva et al. 2003: 94,1% das ninhadas de outubro a fevereiro; incubação média 50,6 dias (in situ) e 51,1 (cercado); sucesso de eclosão 81,7% e 79,7%"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/123528995/large.jpeg",
+          "alt": "Um grupo de cerca de dez filhotes de tartaruga marinha atravessa a areia molhada da praia em direção ao mar, que aparece ao fundo com espuma das ondas.\n\nFoto: Thomaz de Carvalho Callado (CC BY), via iNaturalist: https://www.inaturalist.org/observations/75499835"
+        },
+        "bluesky": {
+          "principal": "🐢 Tartaruga-oliva\n🔬 Lepidochelys olivacea\n🌊 Marinho-costeiro\n🛡️ Vulnerável no Brasil\n\n💡 Os ovos levam cerca de 50 dias para eclodir, e quase todas as desovas em Sergipe acontecem de outubro a fevereiro.",
+          "resposta": "📚 Fonte: Projeto Tamar (da Silva et al., 2003)\nhttps://www.tamar.org.br/publicacoes_html/pdf/2003/2003_Nesting_Biology_and_Conservation.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/39670\n📷 Thomaz de Carvalho Callado (CC BY)"
+        },
+        "x": "🐢 Tartaruga-oliva (Lepidochelys olivacea)\n\n💡 Os ovos levam cerca de 50 dias para eclodir, e quase todas as desovas em Sergipe acontecem de outubro a fevereiro.",
+        "threads": "🐢 Tartaruga-oliva\n🔬 Lepidochelys olivacea\n🌊 Marinho-costeiro\n🛡️ Vulnerável no Brasil\n\n💡 Entre 1990 e 2001, 94% das ninhadas foram postas de outubro a fevereiro, e a incubação durou em média 51 dias. Cerca de 80% dos ovos deram filhotes vivos, tanto nos ninhos deixados na praia quanto nos levados para cercados.",
+        "mastodon": "🐢 Tartaruga-oliva\n🔬 Lepidochelys olivacea\n🌊 Marinho-costeiro\n🛡️ Vulnerável no Brasil\n\n💡 Entre 1990 e 2001, 94% das ninhadas foram postas de outubro a fevereiro, e a incubação durou em média 51 dias. Cerca de 80% dos ovos deram filhotes vivos, tanto nos ninhos deixados na praia quanto nos levados para cercados.\n\n#BiodiversidadeBrasileira #Répteis #Marinhocosteiro",
+        "instagram": "🐢 Tartaruga-oliva\n🔬 Lepidochelys olivacea\n🌊 Marinho-costeiro\n🛡️ Vulnerável no Brasil\n\n💡 Entre 1990 e 2001, 94% das ninhadas foram postas de outubro a fevereiro, e a incubação durou em média 51 dias. Cerca de 80% dos ovos deram filhotes vivos, tanto nos ninhos deixados na praia quanto nos levados para cercados.\n\n📚 Fontes:\nProjeto Tamar (da Silva et al., 2003): https://www.tamar.org.br/publicacoes_html/pdf/2003/2003_Nesting_Biology_and_Conservation.pdf\n📷 Thomaz de Carvalho Callado (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Répteis #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "tartaruga-oliva-11",
+      "categoria": "comportamento",
+      "curto": "Fêmeas que desovam em Sergipe viajam pela costa do Espírito Santo ao Pará, e algumas seguem para o mar aberto equatorial.",
+      "longo": "Estudos com transmissores por satélite mostraram que, depois da temporada, as tartarugas-oliva vão para áreas de alimentação no Pará, Rio Grande do Norte, Pernambuco, Alagoas e Espírito Santo, ou para águas oceânicas do Atlântico equatorial.",
+      "fontes": [
+        {
+          "titulo": "ICMBio – PAN Tartarugas Marinhas",
+          "url": "https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/pan-tartarugas-marinhas/2-ciclo/pan-tartarugas-sumario.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "sumário do PAN, Distribuição: fêmeas que desovaram em SE com deslocamentos costeiros do ES ao PA e migração para regiões equatoriais do Atlântico; áreas de alimentação sugeridas em PA, RN, PE, AL e ES"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/158984367/large.jpeg",
+          "alt": "Um filhote de tartaruga-oliva visto de cima sobre um pano claro, com as nadadeiras abertas. O casco e a pele são cinza-escuros, quase pretos, com placas bem marcadas.\n\nFoto: Rosângela Souza (CC BY), via iNaturalist: https://www.inaturalist.org/observations/95743316"
+        },
+        "bluesky": {
+          "principal": "🐢 Tartaruga-oliva\n🔬 Lepidochelys olivacea\n🌊 Marinho-costeiro\n🛡️ Vulnerável no Brasil\n\n💡 Fêmeas que desovam em Sergipe viajam pela costa do Espírito Santo ao Pará, e algumas seguem para o mar aberto equatorial.",
+          "resposta": "📚 Fonte: ICMBio – PAN Tartarugas Marinhas\nhttps://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/pan-tartarugas-marinhas/2-ciclo/pan-tartarugas-sumario.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/39670\n📷 Rosângela Souza (CC BY)"
+        },
+        "x": "🐢 Tartaruga-oliva (Lepidochelys olivacea)\n\n💡 Fêmeas que desovam em Sergipe viajam pela costa do Espírito Santo ao Pará, e algumas seguem para o mar aberto equatorial.",
+        "threads": "🐢 Tartaruga-oliva\n🔬 Lepidochelys olivacea\n🌊 Marinho-costeiro\n🛡️ Vulnerável no Brasil\n\n💡 Estudos com transmissores por satélite mostraram que, depois da temporada, as tartarugas-oliva vão para áreas de alimentação no Pará, Rio Grande do Norte, Pernambuco, Alagoas e Espírito Santo, ou para águas oceânicas do Atlântico equatorial.",
+        "mastodon": "🐢 Tartaruga-oliva\n🔬 Lepidochelys olivacea\n🌊 Marinho-costeiro\n🛡️ Vulnerável no Brasil\n\n💡 Estudos com transmissores por satélite mostraram que, depois da temporada, as tartarugas-oliva vão para áreas de alimentação no Pará, Rio Grande do Norte, Pernambuco, Alagoas e Espírito Santo, ou para águas oceânicas do Atlântico equatorial.\n\n#BiodiversidadeBrasileira #Répteis #Marinhocosteiro",
+        "instagram": "🐢 Tartaruga-oliva\n🔬 Lepidochelys olivacea\n🌊 Marinho-costeiro\n🛡️ Vulnerável no Brasil\n\n💡 Estudos com transmissores por satélite mostraram que, depois da temporada, as tartarugas-oliva vão para áreas de alimentação no Pará, Rio Grande do Norte, Pernambuco, Alagoas e Espírito Santo, ou para águas oceânicas do Atlântico equatorial.\n\n📚 Fontes:\nICMBio – PAN Tartarugas Marinhas: https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/pan-tartarugas-marinhas/2-ciclo/pan-tartarugas-sumario.pdf\n📷 Rosângela Souza (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Répteis #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "tartaruga-oliva-12",
+      "categoria": "curiosidade",
+      "curto": "Antes, as desovas em Sergipe se concentravam em 4 a 6 meses; hoje já aparecem ninhos em todos os meses do ano.",
+      "longo": "Segundo o Projeto Tamar, além do aumento no número de ninhos, a tartaruga-oliva voltou a ocupar praias da Bahia onde antes era rara e ampliou o período em que desova.",
+      "fontes": [
+        {
+          "titulo": "Projeto Tamar",
+          "url": "https://tamar.org.br/releases/40%20milhoes%20nao%20nascem%20em%2040%20dias.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "release do Tamar: desovas 'antigamente registradas apenas entre quatro e seis meses já são observadas ao longo de todos os meses do ano'; reocupação de praias da Bahia"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/123528995/large.jpeg",
+          "alt": "Um grupo de cerca de dez filhotes de tartaruga marinha atravessa a areia molhada da praia em direção ao mar, que aparece ao fundo com espuma das ondas.\n\nFoto: Thomaz de Carvalho Callado (CC BY), via iNaturalist: https://www.inaturalist.org/observations/75499835"
+        },
+        "bluesky": {
+          "principal": "🐢 Tartaruga-oliva\n🔬 Lepidochelys olivacea\n🌊 Marinho-costeiro\n🛡️ Vulnerável no Brasil\n\n💡 Antes, as desovas em Sergipe se concentravam em 4 a 6 meses; hoje já aparecem ninhos em todos os meses do ano.",
+          "resposta": "📚 Fonte: Projeto Tamar\nhttps://tamar.org.br/releases/40%20milhoes%20nao%20nascem%20em%2040%20dias.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/39670\n📷 Thomaz de Carvalho Callado (CC BY)"
+        },
+        "x": "🐢 Tartaruga-oliva (Lepidochelys olivacea)\n\n💡 Antes, as desovas em Sergipe se concentravam em 4 a 6 meses; hoje já aparecem ninhos em todos os meses do ano.",
+        "threads": "🐢 Tartaruga-oliva\n🔬 Lepidochelys olivacea\n🌊 Marinho-costeiro\n🛡️ Vulnerável no Brasil\n\n💡 Segundo o Projeto Tamar, além do aumento no número de ninhos, a tartaruga-oliva voltou a ocupar praias da Bahia onde antes era rara e ampliou o período em que desova.",
+        "mastodon": "🐢 Tartaruga-oliva\n🔬 Lepidochelys olivacea\n🌊 Marinho-costeiro\n🛡️ Vulnerável no Brasil\n\n💡 Segundo o Projeto Tamar, além do aumento no número de ninhos, a tartaruga-oliva voltou a ocupar praias da Bahia onde antes era rara e ampliou o período em que desova.\n\n#BiodiversidadeBrasileira #Répteis #Marinhocosteiro",
+        "instagram": "🐢 Tartaruga-oliva\n🔬 Lepidochelys olivacea\n🌊 Marinho-costeiro\n🛡️ Vulnerável no Brasil\n\n💡 Segundo o Projeto Tamar, além do aumento no número de ninhos, a tartaruga-oliva voltou a ocupar praias da Bahia onde antes era rara e ampliou o período em que desova.\n\n📚 Fontes:\nProjeto Tamar: https://tamar.org.br/releases/40%20milhoes%20nao%20nascem%20em%2040%20dias.pdf\n📷 Thomaz de Carvalho Callado (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Répteis #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "tartaruga-oliva-13",
+      "categoria": "alimentacao",
+      "curto": "Come salpas, animais gelatinosos parecidos com águas-vivas, além de peixes, moluscos, crustáceos e algas.",
+      "longo": "A tartaruga-oliva se alimenta numa grande variedade de ambientes, do mar aberto a águas costeiras rasas. A NOAA a descreve como onívora e capaz de mergulhar a cerca de 150 m para buscar invertebrados no fundo.",
+      "fontes": [
+        {
+          "titulo": "ICMBio – PAN Tartarugas Marinhas",
+          "url": "https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/pan-tartarugas-marinhas/2-ciclo/pan-tartarugas-sumario.pdf"
+        },
+        {
+          "titulo": "NOAA Fisheries",
+          "url": "https://www.fisheries.noaa.gov/species/olive-ridley-turtle"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "PAN: L. olivacea se alimenta de ambientes pelágicos a costeiros rasos, principalmente de salpas, peixes, moluscos, crustáceos e algas; NOAA: onívora, mergulha a cerca de 500 pés (~150 m)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/158984367/large.jpeg",
+          "alt": "Um filhote de tartaruga-oliva visto de cima sobre um pano claro, com as nadadeiras abertas. O casco e a pele são cinza-escuros, quase pretos, com placas bem marcadas.\n\nFoto: Rosângela Souza (CC BY), via iNaturalist: https://www.inaturalist.org/observations/95743316"
+        },
+        "bluesky": {
+          "principal": "🐢 Tartaruga-oliva\n🔬 Lepidochelys olivacea\n🌊 Marinho-costeiro\n🛡️ Vulnerável no Brasil\n\n💡 Come salpas, animais gelatinosos parecidos com águas-vivas, além de peixes, moluscos, crustáceos e algas.",
+          "resposta": "📚 Fonte: ICMBio – PAN Tartarugas Marinhas\nhttps://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/pan-tartarugas-marinhas/2-ciclo/pan-tartarugas-sumario.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/39670\n📷 Rosângela Souza (CC BY)"
+        },
+        "x": "🐢 Tartaruga-oliva (Lepidochelys olivacea)\n\n💡 Come salpas, animais gelatinosos parecidos com águas-vivas, além de peixes, moluscos, crustáceos e algas.",
+        "threads": "🐢 Tartaruga-oliva\n🔬 Lepidochelys olivacea\n🌊 Marinho-costeiro\n🛡️ Vulnerável no Brasil\n\n💡 A tartaruga-oliva se alimenta numa grande variedade de ambientes, do mar aberto a águas costeiras rasas. A NOAA a descreve como onívora e capaz de mergulhar a cerca de 150 m para buscar invertebrados no fundo.",
+        "mastodon": "🐢 Tartaruga-oliva\n🔬 Lepidochelys olivacea\n🌊 Marinho-costeiro\n🛡️ Vulnerável no Brasil\n\n💡 A tartaruga-oliva se alimenta numa grande variedade de ambientes, do mar aberto a águas costeiras rasas. A NOAA a descreve como onívora e capaz de mergulhar a cerca de 150 m para buscar invertebrados no fundo.\n\n#BiodiversidadeBrasileira #Répteis #Marinhocosteiro",
+        "instagram": "🐢 Tartaruga-oliva\n🔬 Lepidochelys olivacea\n🌊 Marinho-costeiro\n🛡️ Vulnerável no Brasil\n\n💡 A tartaruga-oliva se alimenta numa grande variedade de ambientes, do mar aberto a águas costeiras rasas. A NOAA a descreve como onívora e capaz de mergulhar a cerca de 150 m para buscar invertebrados no fundo.\n\n📚 Fontes:\nICMBio – PAN Tartarugas Marinhas: https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/pan-tartarugas-marinhas/2-ciclo/pan-tartarugas-sumario.pdf\nNOAA Fisheries: https://www.fisheries.noaa.gov/species/olive-ridley-turtle\n📷 Rosângela Souza (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Répteis #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "tartaruga-oliva-14",
+      "categoria": "curiosidade",
+      "curto": "As 'lágrimas' das tartarugas marinhas que desovam não são choro: é o excesso de sal saindo por glândulas perto dos olhos.",
+      "longo": "As glândulas de sal estão entre as adaptações que permitiram às tartarugas viver no mar, junto com o casco mais achatado e as patas transformadas em nadadeiras.",
+      "fontes": [
+        {
+          "titulo": "ICMBio – PAN Tartarugas Marinhas",
+          "url": "https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/pan-tartarugas-marinhas/2-ciclo/pan-tartarugas-sumario.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "sumário do PAN, Características: glândulas de sal perto dos olhos; lágrimas das fêmeas em reprodução são secreção de sal; casco achatado e patas em nadadeiras (texto para as tartarugas marinhas em geral)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/123528995/large.jpeg",
+          "alt": "Um grupo de cerca de dez filhotes de tartaruga marinha atravessa a areia molhada da praia em direção ao mar, que aparece ao fundo com espuma das ondas.\n\nFoto: Thomaz de Carvalho Callado (CC BY), via iNaturalist: https://www.inaturalist.org/observations/75499835"
+        },
+        "bluesky": {
+          "principal": "🐢 Tartaruga-oliva\n🔬 Lepidochelys olivacea\n🌊 Marinho-costeiro\n🛡️ Vulnerável no Brasil\n\n💡 As 'lágrimas' das tartarugas marinhas que desovam não são choro: é o excesso de sal saindo por glândulas perto dos olhos.",
+          "resposta": "📚 Fonte: ICMBio – PAN Tartarugas Marinhas\nhttps://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/pan-tartarugas-marinhas/2-ciclo/pan-tartarugas-sumario.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/39670\n📷 Thomaz de Carvalho Callado (CC BY)"
+        },
+        "x": "🐢 Tartaruga-oliva (Lepidochelys olivacea)\n\n💡 As 'lágrimas' das tartarugas marinhas que desovam não são choro: é o excesso de sal saindo por glândulas perto dos olhos.",
+        "threads": "🐢 Tartaruga-oliva\n🔬 Lepidochelys olivacea\n🌊 Marinho-costeiro\n🛡️ Vulnerável no Brasil\n\n💡 As glândulas de sal estão entre as adaptações que permitiram às tartarugas viver no mar, junto com o casco mais achatado e as patas transformadas em nadadeiras.",
+        "mastodon": "🐢 Tartaruga-oliva\n🔬 Lepidochelys olivacea\n🌊 Marinho-costeiro\n🛡️ Vulnerável no Brasil\n\n💡 As glândulas de sal estão entre as adaptações que permitiram às tartarugas viver no mar, junto com o casco mais achatado e as patas transformadas em nadadeiras.\n\n#BiodiversidadeBrasileira #Répteis #Marinhocosteiro",
+        "instagram": "🐢 Tartaruga-oliva\n🔬 Lepidochelys olivacea\n🌊 Marinho-costeiro\n🛡️ Vulnerável no Brasil\n\n💡 As glândulas de sal estão entre as adaptações que permitiram às tartarugas viver no mar, junto com o casco mais achatado e as patas transformadas em nadadeiras.\n\n📚 Fontes:\nICMBio – PAN Tartarugas Marinhas: https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/pan-tartarugas-marinhas/2-ciclo/pan-tartarugas-sumario.pdf\n📷 Thomaz de Carvalho Callado (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Répteis #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "tartaruga-oliva-15",
+      "categoria": "reproducao",
+      "curto": "Cada ninhada tem cerca de 100 ovos, e a fêmea pode desovar de uma a três vezes na mesma temporada.",
+      "longo": "Como outras tartarugas marinhas, a tartaruga-oliva demora para amadurecer: segundo a NOAA, cerca de 14 anos. Depois disso, pode viver décadas, mas a longevidade exata ainda não é conhecida.",
+      "fontes": [
+        {
+          "titulo": "NOAA Fisheries",
+          "url": "https://www.fisheries.noaa.gov/species/olive-ridley-turtle"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "NOAA: 1 a 3 desovas por temporada, ninhadas de ~100 ovos, maturidade por volta dos 14 anos, longevidade desconhecida (estimada em 30-50 anos)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/158984367/large.jpeg",
+          "alt": "Um filhote de tartaruga-oliva visto de cima sobre um pano claro, com as nadadeiras abertas. O casco e a pele são cinza-escuros, quase pretos, com placas bem marcadas.\n\nFoto: Rosângela Souza (CC BY), via iNaturalist: https://www.inaturalist.org/observations/95743316"
+        },
+        "bluesky": {
+          "principal": "🐢 Tartaruga-oliva\n🔬 Lepidochelys olivacea\n🌊 Marinho-costeiro\n🛡️ Vulnerável no Brasil\n\n💡 Cada ninhada tem cerca de 100 ovos, e a fêmea pode desovar de uma a três vezes na mesma temporada.",
+          "resposta": "📚 Fonte: NOAA Fisheries\nhttps://www.fisheries.noaa.gov/species/olive-ridley-turtle\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/39670\n📷 Rosângela Souza (CC BY)"
+        },
+        "x": "🐢 Tartaruga-oliva (Lepidochelys olivacea)\n\n💡 Cada ninhada tem cerca de 100 ovos, e a fêmea pode desovar de uma a três vezes na mesma temporada.",
+        "threads": "🐢 Tartaruga-oliva\n🔬 Lepidochelys olivacea\n🌊 Marinho-costeiro\n🛡️ Vulnerável no Brasil\n\n💡 Como outras tartarugas marinhas, a tartaruga-oliva demora para amadurecer: segundo a NOAA, cerca de 14 anos. Depois disso, pode viver décadas, mas a longevidade exata ainda não é conhecida.",
+        "mastodon": "🐢 Tartaruga-oliva\n🔬 Lepidochelys olivacea\n🌊 Marinho-costeiro\n🛡️ Vulnerável no Brasil\n\n💡 Como outras tartarugas marinhas, a tartaruga-oliva demora para amadurecer: segundo a NOAA, cerca de 14 anos. Depois disso, pode viver décadas, mas a longevidade exata ainda não é conhecida.\n\n#BiodiversidadeBrasileira #Répteis #Marinhocosteiro",
+        "instagram": "🐢 Tartaruga-oliva\n🔬 Lepidochelys olivacea\n🌊 Marinho-costeiro\n🛡️ Vulnerável no Brasil\n\n💡 Como outras tartarugas marinhas, a tartaruga-oliva demora para amadurecer: segundo a NOAA, cerca de 14 anos. Depois disso, pode viver décadas, mas a longevidade exata ainda não é conhecida.\n\n📚 Fontes:\nNOAA Fisheries: https://www.fisheries.noaa.gov/species/olive-ridley-turtle\n📷 Rosângela Souza (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Répteis #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "tartaruga-oliva-16",
+      "categoria": "cultura",
+      "curto": "Em Sergipe, as praias são percorridas toda manhã por pescadores contratados pelo Tamar, que localizam e protegem os ninhos.",
+      "longo": "Os pescadores marcam os ninhos que ficam na praia e levam para cercados os que correm risco de maré, iluminação ou predação, quase sempre em menos de 12 horas. O Tamar também apoiou fontes de renda como a criação de ostras e o bordado.",
+      "fontes": [
+        {
+          "titulo": "Projeto Tamar (da Silva et al., 2003)",
+          "url": "https://www.tamar.org.br/publicacoes_html/pdf/2003/2003_Nesting_Biology_and_Conservation.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "da Silva et al. 2003, Field methods: patrulha diária pela manhã por pescadores contratados; ~94% das ninhadas transferidas em menos de 12 h; apoio a ostreicultura e bordado"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/123528995/large.jpeg",
+          "alt": "Um grupo de cerca de dez filhotes de tartaruga marinha atravessa a areia molhada da praia em direção ao mar, que aparece ao fundo com espuma das ondas.\n\nFoto: Thomaz de Carvalho Callado (CC BY), via iNaturalist: https://www.inaturalist.org/observations/75499835"
+        },
+        "bluesky": {
+          "principal": "🐢 Tartaruga-oliva\n🔬 Lepidochelys olivacea\n🌊 Marinho-costeiro\n🛡️ Vulnerável no Brasil\n\n💡 Em Sergipe, as praias são percorridas toda manhã por pescadores contratados pelo Tamar, que localizam e protegem os ninhos.",
+          "resposta": "📚 Fonte: Projeto Tamar (da Silva et al., 2003)\nhttps://www.tamar.org.br/publicacoes_html/pdf/2003/2003_Nesting_Biology_and_Conservation.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/39670\n📷 Thomaz de Carvalho Callado (CC BY)"
+        },
+        "x": "🐢 Tartaruga-oliva (Lepidochelys olivacea)\n\n💡 Em Sergipe, as praias são percorridas toda manhã por pescadores contratados pelo Tamar, que localizam e protegem os ninhos.",
+        "threads": "🐢 Tartaruga-oliva\n🔬 Lepidochelys olivacea\n🌊 Marinho-costeiro\n🛡️ Vulnerável no Brasil\n\n💡 Os pescadores marcam os ninhos que ficam na praia e levam para cercados os que correm risco de maré, iluminação ou predação, quase sempre em menos de 12 horas. O Tamar também apoiou fontes de renda como a criação de ostras e o bordado.",
+        "mastodon": "🐢 Tartaruga-oliva\n🔬 Lepidochelys olivacea\n🌊 Marinho-costeiro\n🛡️ Vulnerável no Brasil\n\n💡 Os pescadores marcam os ninhos que ficam na praia e levam para cercados os que correm risco de maré, iluminação ou predação, quase sempre em menos de 12 horas. O Tamar também apoiou fontes de renda como a criação de ostras e o bordado.\n\n#BiodiversidadeBrasileira #Répteis #Marinhocosteiro",
+        "instagram": "🐢 Tartaruga-oliva\n🔬 Lepidochelys olivacea\n🌊 Marinho-costeiro\n🛡️ Vulnerável no Brasil\n\n💡 Os pescadores marcam os ninhos que ficam na praia e levam para cercados os que correm risco de maré, iluminação ou predação, quase sempre em menos de 12 horas. O Tamar também apoiou fontes de renda como a criação de ostras e o bordado.\n\n📚 Fontes:\nProjeto Tamar (da Silva et al., 2003): https://www.tamar.org.br/publicacoes_html/pdf/2003/2003_Nesting_Biology_and_Conservation.pdf\n📷 Thomaz de Carvalho Callado (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Répteis #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "tartaruga-oliva-17",
+      "categoria": "como-ajudar",
+      "curto": "Luz artificial, construções e carros na areia estão entre as ameaças às praias onde as tartarugas desovam.",
+      "longo": "Em Sergipe, há leis locais sobre iluminação perto das praias de desova e sobre veículos na areia, mas a fiscalização é fraca. Respeitar essas regras e não dirigir na praia ajuda a proteger ninhos e filhotes.",
+      "fontes": [
+        {
+          "titulo": "Projeto Tamar (da Silva et al., 2003)",
+          "url": "https://www.tamar.org.br/publicacoes_html/pdf/2003/2003_Nesting_Biology_and_Conservation.pdf"
+        },
+        {
+          "titulo": "ICMBio – PAN Tartarugas Marinhas",
+          "url": "https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/pan-tartarugas-marinhas/2-ciclo/pan-tartarugas-sumario.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "da Silva et al. 2003: iluminação artificial, casas em áreas de proteção e tráfego de veículos na praia como ameaças; leis locais existem, mas sem fiscalização adequada; PAN: fotopoluição e tráfego de veículos nas praias"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/158984367/large.jpeg",
+          "alt": "Um filhote de tartaruga-oliva visto de cima sobre um pano claro, com as nadadeiras abertas. O casco e a pele são cinza-escuros, quase pretos, com placas bem marcadas.\n\nFoto: Rosângela Souza (CC BY), via iNaturalist: https://www.inaturalist.org/observations/95743316"
+        },
+        "bluesky": {
+          "principal": "🐢 Tartaruga-oliva\n🔬 Lepidochelys olivacea\n🌊 Marinho-costeiro\n🛡️ Vulnerável no Brasil\n\n💡 Luz artificial, construções e carros na areia estão entre as ameaças às praias onde as tartarugas desovam.",
+          "resposta": "📚 Fonte: Projeto Tamar (da Silva et al., 2003)\nhttps://www.tamar.org.br/publicacoes_html/pdf/2003/2003_Nesting_Biology_and_Conservation.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/39670\n📷 Rosângela Souza (CC BY)"
+        },
+        "x": "🐢 Tartaruga-oliva (Lepidochelys olivacea)\n\n💡 Luz artificial, construções e carros na areia estão entre as ameaças às praias onde as tartarugas desovam.",
+        "threads": "🐢 Tartaruga-oliva\n🔬 Lepidochelys olivacea\n🌊 Marinho-costeiro\n🛡️ Vulnerável no Brasil\n\n💡 Em Sergipe, há leis locais sobre iluminação perto das praias de desova e sobre veículos na areia, mas a fiscalização é fraca. Respeitar essas regras e não dirigir na praia ajuda a proteger ninhos e filhotes.",
+        "mastodon": "🐢 Tartaruga-oliva\n🔬 Lepidochelys olivacea\n🌊 Marinho-costeiro\n🛡️ Vulnerável no Brasil\n\n💡 Em Sergipe, há leis locais sobre iluminação perto das praias de desova e sobre veículos na areia, mas a fiscalização é fraca. Respeitar essas regras e não dirigir na praia ajuda a proteger ninhos e filhotes.\n\n#BiodiversidadeBrasileira #Répteis #Marinhocosteiro",
+        "instagram": "🐢 Tartaruga-oliva\n🔬 Lepidochelys olivacea\n🌊 Marinho-costeiro\n🛡️ Vulnerável no Brasil\n\n💡 Em Sergipe, há leis locais sobre iluminação perto das praias de desova e sobre veículos na areia, mas a fiscalização é fraca. Respeitar essas regras e não dirigir na praia ajuda a proteger ninhos e filhotes.\n\n📚 Fontes:\nProjeto Tamar (da Silva et al., 2003): https://www.tamar.org.br/publicacoes_html/pdf/2003/2003_Nesting_Biology_and_Conservation.pdf\nICMBio – PAN Tartarugas Marinhas: https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/pan-tartarugas-marinhas/2-ciclo/pan-tartarugas-sumario.pdf\n📷 Rosângela Souza (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Répteis #Marinhocosteiro"
+      }
+    }
+  ],
+  "atualizado_em": "2026-12-10",
+  "ids": {
+    "jbrj": "56562",
+    "inaturalist": 39670,
+    "wikidata": "Q282385"
+  },
+  "ficha": {
+    "medidas": [
+      {
+        "atributo": "peso_maximo",
+        "valor": 43.4,
+        "unidade": "kg",
+        "nota": "maior peso publicado",
+        "fontes": [
+          {
+            "titulo": "SeaLifeBase",
+            "url": "https://huggingface.co/datasets/cboettig/fishbase",
+            "licenca": "CC BY-NC 4.0 (uso não comercial; FishBase.org Team / SeaLifeBase)",
+            "versao": "v24.07 (instantâneo de jul/2024, CSV do rfishbase no Hugging Face; a v25.04 só existe em parquet)"
+          }
+        ],
+        "origem": "base"
+      },
+      {
+        "atributo": "comprimento",
+        "valor": 76,
+        "unidade": "cm",
+        "nota": "tipo de medida: comprimento da carapaça",
+        "fontes": [
+          {
+            "titulo": "SeaLifeBase",
+            "url": "https://huggingface.co/datasets/cboettig/fishbase",
+            "licenca": "CC BY-NC 4.0 (uso não comercial; FishBase.org Team / SeaLifeBase)",
+            "versao": "v24.07 (instantâneo de jul/2024, CSV do rfishbase no Hugging Face; a v25.04 só existe em parquet)"
+          }
+        ],
+        "origem": "base"
+      }
+    ],
+    "dieta": {
+      "valor": "plantas/detritos e animais",
+      "fontes": [
+        {
+          "titulo": "SeaLifeBase",
+          "url": "https://huggingface.co/datasets/cboettig/fishbase",
+          "licenca": "CC BY-NC 4.0 (uso não comercial; FishBase.org Team / SeaLifeBase)",
+          "versao": "v24.07 (instantâneo de jul/2024, CSV do rfishbase no Hugging Face; a v25.04 só existe em parquet)"
+        }
+      ],
+      "origem": "base"
+    },
+    "habitat": {
+      "valor": "bentopelágico (fundo e meia-água)",
+      "fontes": [
+        {
+          "titulo": "SeaLifeBase",
+          "url": "https://huggingface.co/datasets/cboettig/fishbase",
+          "licenca": "CC BY-NC 4.0 (uso não comercial; FishBase.org Team / SeaLifeBase)",
+          "versao": "v24.07 (instantâneo de jul/2024, CSV do rfishbase no Hugging Face; a v25.04 só existe em parquet)"
+        }
+      ],
+      "origem": "base"
+    },
+    "verificacao": {
+      "status": "pendente",
+      "nota": "Preenchida por script (lotes/enriquecer.mjs) a partir de fontes/base/atributos.jsonl; valores das bases citadas, ainda não conferidos.",
+      "origem": "base"
+    }
+  }
+}

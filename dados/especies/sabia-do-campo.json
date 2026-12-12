@@ -1,0 +1,655 @@
+{
+  "id": "sabia-do-campo",
+  "nome": "sabiá-do-campo",
+  "artigo": "o",
+  "cientifico": "Mimus saturninus",
+  "grupo": "ave",
+  "emoji": "🐦",
+  "tipo": "conhecida",
+  "outros_nomes": [
+    "arrebita-rabo",
+    "papa-sebo",
+    "galo-do-campo",
+    "calhandra",
+    "tejo-do-campo",
+    "sabiá-da-praia",
+    "sabiá-boiadeiro"
+  ],
+  "biomas": [
+    "Cerrado",
+    "Caatinga",
+    "Mata Atlântica",
+    "Pampa",
+    "Amazônia"
+  ],
+  "endemica_brasil": false,
+  "status_brasil": {
+    "sigla": "LC",
+    "fonte": {
+      "titulo": "ICMBio – Livro Vermelho (via SiBBr)",
+      "url": "https://specieslist.sibbr.gov.br/speciesListItem/list/drt1572557301581"
+    },
+    "nota": "Pouco Preocupante (LC) na avaliação nacional do ICMBio de 2014, registrada no Livro Vermelho (2018), conferida na cópia local da lista do SiBBr (fontes/sibbr-cache/drt1572557301581.json, registro 444322) em 10/12/2026; a página do SiBBr não foi aberta hoje. A pista da base dizia DD, mas não achei fonte para DD: conferir. Não consta do Anexo I da Portaria MMA 1.704/2026 (conferido no texto do PDF). Na lista do Paraná de 2025 (SiBBr) também aparece LC. Biomas inferidos da distribuição descrita no WikiAves e na dissertação de Rodrigues (2009): campos do baixo Amazonas, Brasil central, Nordeste, leste e sul; ocorre também na Bolívia, Paraguai, Uruguai e Argentina, por isso não é endêmica. Pantanal não incluído por falta de fonte textual (o Catálogo Taxonômico da Fauna lista a subespécie frater em MT): conferir. | validador: a pista DD da base vem da subespécie Mimus saturninus saturninus, DD na avaliação do ICMBio de 2013 (mesmo cache do SiBBr, drt1572557301581); a espécie é LC"
+  },
+  "fotos": [
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/666019431/large.jpg",
+      "autor": "Wallace Carneiro Almeida",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/364820282",
+      "largura": 2048,
+      "altura": 1365,
+      "descricao": "Um sabiá-do-campo pousado num galho seco e inclinado, de perfil, com o corpo pardo-acinzentado, a sobrancelha clara e a cauda longa com a ponta branca. O fundo é verde desfocado."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/547225606/large.jpg",
+      "autor": "Luciano Silveira",
+      "licenca": "cc-by-sa",
+      "link": "https://www.inaturalist.org/observations/303605022",
+      "largura": 2048,
+      "altura": 1365,
+      "descricao": "Um sabiá-do-campo no alto de um arbusto de folhas verdes, com o peito claro, o dorso cinza, a sobrancelha branca e a faixa escura no olho, contra o céu azul."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/101495546/large.jpeg",
+      "autor": "Helio Lourencini",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/63259789",
+      "largura": 2048,
+      "altura": 1574,
+      "descricao": "Um sabiá-do-campo no chão de um gramado com capim seco, de cabeça baixa à procura de comida. Dá para ver o olho amarelado, a sobrancelha branca e a faixa escura atrás do olho."
+    }
+  ],
+  "fatos": [
+    {
+      "id": "sabia-do-campo-01",
+      "categoria": "comportamento",
+      "curto": "É um dos melhores imitadores entre as aves: alguns indivíduos repetem o canto de até seis outras espécies.",
+      "longo": "As imitações aparecem mais na época de reprodução, de julho a dezembro, mas a ave também tem canto próprio, com notas graves e agudas. O ornitólogo Helmut Sick notou que as populações do sul têm repertório mais rico que as do norte.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/sabia-do-campo"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves, canto: um dos melhores imitadores; alguns indivíduos imitam até seis espécies; mais frequente de julho a dezembro; canto próprio; observação de Sick sobre repertório maior no sul. | validador: conferido na fonte"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/666019431/large.jpg",
+          "alt": "Um sabiá-do-campo pousado num galho seco e inclinado, de perfil, com o corpo pardo-acinzentado, a sobrancelha clara e a cauda longa com a ponta branca. O fundo é verde desfocado.\n\nFoto: Wallace Carneiro Almeida (CC BY), via iNaturalist: https://www.inaturalist.org/observations/364820282"
+        },
+        "bluesky": {
+          "principal": "🐦 Sabiá-do-campo\n🔬 Mimus saturninus\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 É um dos melhores imitadores entre as aves: alguns indivíduos repetem o canto de até seis outras espécies.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/sabia-do-campo\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/14878\n📷 Wallace Carneiro Almeida (CC BY)"
+        },
+        "x": "🐦 Sabiá-do-campo (Mimus saturninus)\n\n💡 É um dos melhores imitadores entre as aves: alguns indivíduos repetem o canto de até seis outras espécies.",
+        "threads": "🐦 Sabiá-do-campo\n🔬 Mimus saturninus\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 As imitações aparecem mais na época de reprodução, de julho a dezembro, mas a ave também tem canto próprio, com notas graves e agudas. O ornitólogo Helmut Sick notou que as populações do sul têm repertório mais rico que as do norte.",
+        "mastodon": "🐦 Sabiá-do-campo\n🔬 Mimus saturninus\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 As imitações aparecem mais na época de reprodução, de julho a dezembro, mas a ave também tem canto próprio, com notas graves e agudas. O ornitólogo Helmut Sick notou que as populações do sul têm repertório mais rico que as do norte.\n\n#BiodiversidadeBrasileira #Aves #Cerrado",
+        "instagram": "🐦 Sabiá-do-campo\n🔬 Mimus saturninus\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 As imitações aparecem mais na época de reprodução, de julho a dezembro, mas a ave também tem canto próprio, com notas graves e agudas. O ornitólogo Helmut Sick notou que as populações do sul têm repertório mais rico que as do norte.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/sabia-do-campo\n📷 Wallace Carneiro Almeida (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Cerrado"
+      }
+    },
+    {
+      "id": "sabia-do-campo-02",
+      "categoria": "comportamento",
+      "curto": "Quando um sabiá ficou preso num arame farpado, o bando o cercou e atacou o quiriquiri que tentou pegá-lo.",
+      "longo": "O caso foi registrado em Bariri (SP): o grupo deu alarmes, avançou contra um quiriquiri que tentou capturar o preso, e um dos sabiás bicou a asa do ferido até que ele conseguisse voar para uma árvore.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/sabia-do-campo"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves, curiosidades: em Bariri-SP, grupo cercou indivíduo preso em arame farpado, emitiu alertas, atacou um quiriquiri e um deles bicou a asa do ferido até que voasse."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/547225606/large.jpg",
+          "alt": "Um sabiá-do-campo no alto de um arbusto de folhas verdes, com o peito claro, o dorso cinza, a sobrancelha branca e a faixa escura no olho, contra o céu azul.\n\nFoto: Luciano Silveira (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/303605022"
+        },
+        "bluesky": {
+          "principal": "🐦 Sabiá-do-campo\n🔬 Mimus saturninus\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Quando um sabiá ficou preso num arame farpado, o bando o cercou e atacou o quiriquiri que tentou pegá-lo.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/sabia-do-campo\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/14878\n📷 Luciano Silveira (CC BY-SA)"
+        },
+        "x": "🐦 Sabiá-do-campo (Mimus saturninus)\n\n💡 Quando um sabiá ficou preso num arame farpado, o bando o cercou e atacou o quiriquiri que tentou pegá-lo.",
+        "threads": "🐦 Sabiá-do-campo\n🔬 Mimus saturninus\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 O caso foi registrado em Bariri (SP): o grupo deu alarmes, avançou contra um quiriquiri que tentou capturar o preso, e um dos sabiás bicou a asa do ferido até que ele conseguisse voar para uma árvore.",
+        "mastodon": "🐦 Sabiá-do-campo\n🔬 Mimus saturninus\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 O caso foi registrado em Bariri (SP): o grupo deu alarmes, avançou contra um quiriquiri que tentou capturar o preso, e um dos sabiás bicou a asa do ferido até que ele conseguisse voar para uma árvore.\n\n#BiodiversidadeBrasileira #Aves #Cerrado",
+        "instagram": "🐦 Sabiá-do-campo\n🔬 Mimus saturninus\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 O caso foi registrado em Bariri (SP): o grupo deu alarmes, avançou contra um quiriquiri que tentou capturar o preso, e um dos sabiás bicou a asa do ferido até que ele conseguisse voar para uma árvore.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/sabia-do-campo\n📷 Luciano Silveira (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Cerrado"
+      }
+    },
+    {
+      "id": "sabia-do-campo-03",
+      "categoria": "reproducao",
+      "curto": "Cria os filhotes em grupo: além do casal, outros adultos ajudam a alimentar e defender o ninho.",
+      "longo": "Os ajudantes costumam ser filhotes de ninhadas anteriores. A reprodução cooperativa é rara: ocorre em cerca de 220 das 9.000 espécies de aves avaliadas num estudo clássico, e em outros sabiás da mesma família não há registro de ajudantes.",
+      "fontes": [
+        {
+          "titulo": "Dissertação UnB (Rodrigues, 2009)",
+          "url": "https://repositorio.unb.br/bitstream/10482/4585/1/2009_SheilaSilvaRodrigues.pdf"
+        },
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/sabia-do-campo"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Rodrigues 2009: grupos com casal e adultos de ninhadas anteriores (Argel de Oliveira 1989); defesa do ninho e alimentação por todos os membros do grupo; reprodução cooperativa em 220 de 9.000 espécies (Stacey & Koenig 1990); outras espécies da família sem ajudantes relatados. WikiAves: terceiro ou quarto indivíduo ajuda na alimentação e defesa."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/101495546/large.jpeg",
+          "alt": "Um sabiá-do-campo no chão de um gramado com capim seco, de cabeça baixa à procura de comida. Dá para ver o olho amarelado, a sobrancelha branca e a faixa escura atrás do olho.\n\nFoto: Helio Lourencini (CC BY), via iNaturalist: https://www.inaturalist.org/observations/63259789"
+        },
+        "bluesky": {
+          "principal": "🐦 Sabiá-do-campo\n🔬 Mimus saturninus\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Cria os filhotes em grupo: além do casal, outros adultos ajudam a alimentar e defender o ninho.",
+          "resposta": "📚 Fonte: Dissertação UnB (Rodrigues, 2009)\nhttps://repositorio.unb.br/bitstream/10482/4585/1/2009_SheilaSilvaRodrigues.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/14878\n📷 Helio Lourencini (CC BY)"
+        },
+        "x": "🐦 Sabiá-do-campo (Mimus saturninus)\n\n💡 Cria os filhotes em grupo: além do casal, outros adultos ajudam a alimentar e defender o ninho.",
+        "threads": "🐦 Sabiá-do-campo\n🔬 Mimus saturninus\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Os ajudantes costumam ser filhotes de ninhadas anteriores. A reprodução cooperativa é rara: ocorre em cerca de 220 das 9.000 espécies de aves avaliadas num estudo clássico, e em outros sabiás da mesma família não há registro de ajudantes.",
+        "mastodon": "🐦 Sabiá-do-campo\n🔬 Mimus saturninus\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Os ajudantes costumam ser filhotes de ninhadas anteriores. A reprodução cooperativa é rara: ocorre em cerca de 220 das 9.000 espécies de aves avaliadas num estudo clássico, e em outros sabiás da mesma família não há registro de ajudantes.\n\n#BiodiversidadeBrasileira #Aves #Cerrado",
+        "instagram": "🐦 Sabiá-do-campo\n🔬 Mimus saturninus\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Os ajudantes costumam ser filhotes de ninhadas anteriores. A reprodução cooperativa é rara: ocorre em cerca de 220 das 9.000 espécies de aves avaliadas num estudo clássico, e em outros sabiás da mesma família não há registro de ajudantes.\n\n📚 Fontes:\nDissertação UnB (Rodrigues, 2009): https://repositorio.unb.br/bitstream/10482/4585/1/2009_SheilaSilvaRodrigues.pdf\nWikiAves: https://www.wikiaves.com.br/wiki/sabia-do-campo\n📷 Helio Lourencini (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Cerrado"
+      }
+    },
+    {
+      "id": "sabia-do-campo-04",
+      "categoria": "comportamento",
+      "curto": "Enquanto anda pelo chão, abre e levanta as asas de repente, num gesto chamado lampejo de asas.",
+      "longo": "Esse comportamento é comum em outros membros da família dos sabiás-do-campo e aparece também quando há ameaça, como pessoas ou serpentes por perto. A função ainda não é totalmente compreendida.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/sabia-do-campo"
+        },
+        {
+          "titulo": "Dissertação UnB (Rodrigues, 2009)",
+          "url": "https://repositorio.unb.br/bitstream/10482/4585/1/2009_SheilaSilvaRodrigues.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves: 'lampejo de asas', asas semiabertas erguidas ao andar; função não totalmente compreendida; também diante de humanos ou serpentes. Rodrigues 2009: 'exibição de asas' ou wingflashing executado no deslocamento pelo solo, como em outras espécies da família."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/666019431/large.jpg",
+          "alt": "Um sabiá-do-campo pousado num galho seco e inclinado, de perfil, com o corpo pardo-acinzentado, a sobrancelha clara e a cauda longa com a ponta branca. O fundo é verde desfocado.\n\nFoto: Wallace Carneiro Almeida (CC BY), via iNaturalist: https://www.inaturalist.org/observations/364820282"
+        },
+        "bluesky": {
+          "principal": "🐦 Sabiá-do-campo\n🔬 Mimus saturninus\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Enquanto anda pelo chão, abre e levanta as asas de repente, num gesto chamado lampejo de asas.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/sabia-do-campo\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/14878\n📷 Wallace Carneiro Almeida (CC BY)"
+        },
+        "x": "🐦 Sabiá-do-campo (Mimus saturninus)\n\n💡 Enquanto anda pelo chão, abre e levanta as asas de repente, num gesto chamado lampejo de asas.",
+        "threads": "🐦 Sabiá-do-campo\n🔬 Mimus saturninus\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Esse comportamento é comum em outros membros da família dos sabiás-do-campo e aparece também quando há ameaça, como pessoas ou serpentes por perto. A função ainda não é totalmente compreendida.",
+        "mastodon": "🐦 Sabiá-do-campo\n🔬 Mimus saturninus\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Esse comportamento é comum em outros membros da família dos sabiás-do-campo e aparece também quando há ameaça, como pessoas ou serpentes por perto. A função ainda não é totalmente compreendida.\n\n#BiodiversidadeBrasileira #Aves #Cerrado",
+        "instagram": "🐦 Sabiá-do-campo\n🔬 Mimus saturninus\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Esse comportamento é comum em outros membros da família dos sabiás-do-campo e aparece também quando há ameaça, como pessoas ou serpentes por perto. A função ainda não é totalmente compreendida.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/sabia-do-campo\nDissertação UnB (Rodrigues, 2009): https://repositorio.unb.br/bitstream/10482/4585/1/2009_SheilaSilvaRodrigues.pdf\n📷 Wallace Carneiro Almeida (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Cerrado"
+      }
+    },
+    {
+      "id": "sabia-do-campo-05",
+      "categoria": "conservacao",
+      "curto": "Numa reserva do Cerrado, só 1 de 55 ninhos recebeu ovo de chupim; em áreas alteradas, foram 4 de 14.",
+      "longo": "O chupim põe ovos em ninhos alheios, e esse parasitismo costuma estar ligado a áreas modificadas. Na Argentina, de 50% a 88% dos ninhos do sabiá-do-campo já foram parasitados. A espécie também costuma jogar fora o ovo intruso.",
+      "fontes": [
+        {
+          "titulo": "Dissertação UnB (Rodrigues, 2009)",
+          "url": "https://repositorio.unb.br/bitstream/10482/4585/1/2009_SheilaSilvaRodrigues.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Rodrigues 2009, discussão: 1 em 55 ninhos parasitados por Molothrus bonariensis na ESECAE; 4 em 14 em áreas alteradas de cerrado (Cavalcanti & Pimentel 1988); Argentina 50% (Sackmann & Reboreda 2003) a 88% (Salvador 1984); ejeção do ovo do parasita comum na espécie (Fraga 1985)."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/547225606/large.jpg",
+          "alt": "Um sabiá-do-campo no alto de um arbusto de folhas verdes, com o peito claro, o dorso cinza, a sobrancelha branca e a faixa escura no olho, contra o céu azul.\n\nFoto: Luciano Silveira (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/303605022"
+        },
+        "bluesky": {
+          "principal": "🐦 Sabiá-do-campo\n🔬 Mimus saturninus\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Numa reserva do Cerrado, só 1 de 55 ninhos recebeu ovo de chupim; em áreas alteradas, foram 4 de 14.",
+          "resposta": "📚 Fonte: Dissertação UnB (Rodrigues, 2009)\nhttps://repositorio.unb.br/bitstream/10482/4585/1/2009_SheilaSilvaRodrigues.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/14878\n📷 Luciano Silveira (CC BY-SA)"
+        },
+        "x": "🐦 Sabiá-do-campo (Mimus saturninus)\n\n💡 Numa reserva do Cerrado, só 1 de 55 ninhos recebeu ovo de chupim; em áreas alteradas, foram 4 de 14.",
+        "threads": "🐦 Sabiá-do-campo\n🔬 Mimus saturninus\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 O chupim põe ovos em ninhos alheios, e esse parasitismo costuma estar ligado a áreas modificadas. Na Argentina, de 50% a 88% dos ninhos do sabiá-do-campo já foram parasitados. A espécie também costuma jogar fora o ovo intruso.",
+        "mastodon": "🐦 Sabiá-do-campo\n🔬 Mimus saturninus\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 O chupim põe ovos em ninhos alheios, e esse parasitismo costuma estar ligado a áreas modificadas. Na Argentina, de 50% a 88% dos ninhos do sabiá-do-campo já foram parasitados. A espécie também costuma jogar fora o ovo intruso.\n\n#BiodiversidadeBrasileira #Aves #Cerrado",
+        "instagram": "🐦 Sabiá-do-campo\n🔬 Mimus saturninus\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 O chupim põe ovos em ninhos alheios, e esse parasitismo costuma estar ligado a áreas modificadas. Na Argentina, de 50% a 88% dos ninhos do sabiá-do-campo já foram parasitados. A espécie também costuma jogar fora o ovo intruso.\n\n📚 Fontes:\nDissertação UnB (Rodrigues, 2009): https://repositorio.unb.br/bitstream/10482/4585/1/2009_SheilaSilvaRodrigues.pdf\n📷 Luciano Silveira (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Cerrado"
+      }
+    },
+    {
+      "id": "sabia-do-campo-06",
+      "categoria": "cultura",
+      "curto": "O apelido papa-sebo vem do hábito de comer gordura e carne de charque postas para secar ao sol.",
+      "longo": "Tem vários nomes pelo Brasil, como arrebita-rabo, calhandra, tejo-do-campo e sabiá-boiadeiro. Galo-do-campo lembra as brigas entre eles, com bicadas e garras.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/sabia-do-campo"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves: lista de nomes populares; consome gordura e charque ao sol, origem do nome papa-sebo; agressivo entre si com bico e garras, origem de galo-do-campo."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/101495546/large.jpeg",
+          "alt": "Um sabiá-do-campo no chão de um gramado com capim seco, de cabeça baixa à procura de comida. Dá para ver o olho amarelado, a sobrancelha branca e a faixa escura atrás do olho.\n\nFoto: Helio Lourencini (CC BY), via iNaturalist: https://www.inaturalist.org/observations/63259789"
+        },
+        "bluesky": {
+          "principal": "🐦 Sabiá-do-campo\n🔬 Mimus saturninus\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 O apelido papa-sebo vem do hábito de comer gordura e carne de charque postas para secar ao sol.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/sabia-do-campo\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/14878\n📷 Helio Lourencini (CC BY)"
+        },
+        "x": "🐦 Sabiá-do-campo (Mimus saturninus)\n\n💡 O apelido papa-sebo vem do hábito de comer gordura e carne de charque postas para secar ao sol.",
+        "threads": "🐦 Sabiá-do-campo\n🔬 Mimus saturninus\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Tem vários nomes pelo Brasil, como arrebita-rabo, calhandra, tejo-do-campo e sabiá-boiadeiro. Galo-do-campo lembra as brigas entre eles, com bicadas e garras.",
+        "mastodon": "🐦 Sabiá-do-campo\n🔬 Mimus saturninus\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Tem vários nomes pelo Brasil, como arrebita-rabo, calhandra, tejo-do-campo e sabiá-boiadeiro. Galo-do-campo lembra as brigas entre eles, com bicadas e garras.\n\n#BiodiversidadeBrasileira #Aves #Cerrado",
+        "instagram": "🐦 Sabiá-do-campo\n🔬 Mimus saturninus\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Tem vários nomes pelo Brasil, como arrebita-rabo, calhandra, tejo-do-campo e sabiá-boiadeiro. Galo-do-campo lembra as brigas entre eles, com bicadas e garras.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/sabia-do-campo\n📷 Helio Lourencini (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Cerrado"
+      }
+    },
+    {
+      "id": "sabia-do-campo-07",
+      "categoria": "curiosidade",
+      "curto": "O nome científico pode ser traduzido como \"imitador cinzento\".",
+      "longo": "Mimus vem de uma palavra latina ligada a imitar, e saturninus remete à cor cinzenta. É um bom resumo da ave: plumagem cinza e grande talento para copiar outros cantos.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/sabia-do-campo"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves, etimologia: termos latinos de imitar e de cor cinzenta, 'imitador cinzento'."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/666019431/large.jpg",
+          "alt": "Um sabiá-do-campo pousado num galho seco e inclinado, de perfil, com o corpo pardo-acinzentado, a sobrancelha clara e a cauda longa com a ponta branca. O fundo é verde desfocado.\n\nFoto: Wallace Carneiro Almeida (CC BY), via iNaturalist: https://www.inaturalist.org/observations/364820282"
+        },
+        "bluesky": {
+          "principal": "🐦 Sabiá-do-campo\n🔬 Mimus saturninus\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 O nome científico pode ser traduzido como \"imitador cinzento\".",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/sabia-do-campo\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/14878\n📷 Wallace Carneiro Almeida (CC BY)"
+        },
+        "x": "🐦 Sabiá-do-campo (Mimus saturninus)\n\n💡 O nome científico pode ser traduzido como \"imitador cinzento\".",
+        "threads": "🐦 Sabiá-do-campo\n🔬 Mimus saturninus\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Mimus vem de uma palavra latina ligada a imitar, e saturninus remete à cor cinzenta. É um bom resumo da ave: plumagem cinza e grande talento para copiar outros cantos.",
+        "mastodon": "🐦 Sabiá-do-campo\n🔬 Mimus saturninus\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Mimus vem de uma palavra latina ligada a imitar, e saturninus remete à cor cinzenta. É um bom resumo da ave: plumagem cinza e grande talento para copiar outros cantos.\n\n#BiodiversidadeBrasileira #Aves #Cerrado",
+        "instagram": "🐦 Sabiá-do-campo\n🔬 Mimus saturninus\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Mimus vem de uma palavra latina ligada a imitar, e saturninus remete à cor cinzenta. É um bom resumo da ave: plumagem cinza e grande talento para copiar outros cantos.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/sabia-do-campo\n📷 Wallace Carneiro Almeida (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Cerrado"
+      }
+    },
+    {
+      "id": "sabia-do-campo-08",
+      "categoria": "reproducao",
+      "curto": "Os ovos não eclodem todos juntos, então no mesmo ninho há filhotes de tamanhos diferentes.",
+      "longo": "A incubação começa antes de a postura terminar. Os primeiros a nascer saem na frente na disputa por comida e, ao deixar o ninho, irmãos da mesma ninhada podem ter peso e medidas bem diferentes.",
+      "fontes": [
+        {
+          "titulo": "Dissertação UnB (Rodrigues, 2009)",
+          "url": "https://repositorio.unb.br/bitstream/10482/4585/1/2009_SheilaSilvaRodrigues.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Rodrigues 2009: incubação assincrônica, ninhegos de tamanhos diferentes no mesmo ninho, vantagem competitiva dos primeiros; ao sair do ninho os filhotes da mesma ninhada tinham massas e medidas diferentes."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/547225606/large.jpg",
+          "alt": "Um sabiá-do-campo no alto de um arbusto de folhas verdes, com o peito claro, o dorso cinza, a sobrancelha branca e a faixa escura no olho, contra o céu azul.\n\nFoto: Luciano Silveira (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/303605022"
+        },
+        "bluesky": {
+          "principal": "🐦 Sabiá-do-campo\n🔬 Mimus saturninus\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Os ovos não eclodem todos juntos, então no mesmo ninho há filhotes de tamanhos diferentes.",
+          "resposta": "📚 Fonte: Dissertação UnB (Rodrigues, 2009)\nhttps://repositorio.unb.br/bitstream/10482/4585/1/2009_SheilaSilvaRodrigues.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/14878\n📷 Luciano Silveira (CC BY-SA)"
+        },
+        "x": "🐦 Sabiá-do-campo (Mimus saturninus)\n\n💡 Os ovos não eclodem todos juntos, então no mesmo ninho há filhotes de tamanhos diferentes.",
+        "threads": "🐦 Sabiá-do-campo\n🔬 Mimus saturninus\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 A incubação começa antes de a postura terminar. Os primeiros a nascer saem na frente na disputa por comida e, ao deixar o ninho, irmãos da mesma ninhada podem ter peso e medidas bem diferentes.",
+        "mastodon": "🐦 Sabiá-do-campo\n🔬 Mimus saturninus\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 A incubação começa antes de a postura terminar. Os primeiros a nascer saem na frente na disputa por comida e, ao deixar o ninho, irmãos da mesma ninhada podem ter peso e medidas bem diferentes.\n\n#BiodiversidadeBrasileira #Aves #Cerrado",
+        "instagram": "🐦 Sabiá-do-campo\n🔬 Mimus saturninus\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 A incubação começa antes de a postura terminar. Os primeiros a nascer saem na frente na disputa por comida e, ao deixar o ninho, irmãos da mesma ninhada podem ter peso e medidas bem diferentes.\n\n📚 Fontes:\nDissertação UnB (Rodrigues, 2009): https://repositorio.unb.br/bitstream/10482/4585/1/2009_SheilaSilvaRodrigues.pdf\n📷 Luciano Silveira (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Cerrado"
+      }
+    },
+    {
+      "id": "sabia-do-campo-09",
+      "categoria": "reproducao",
+      "curto": "Os ovos levam cerca de 14 dias para eclodir, e os filhotes passam outros 14 dias no ninho.",
+      "longo": "Num estudo no Distrito Federal, a postura mais comum foi de três ovos, mas houve ninhadas de um a seis. Os ovos são verde-azulados com manchas cor de ferrugem, e a reprodução vai de agosto a dezembro.",
+      "fontes": [
+        {
+          "titulo": "Dissertação UnB (Rodrigues, 2009)",
+          "url": "https://repositorio.unb.br/bitstream/10482/4585/1/2009_SheilaSilvaRodrigues.pdf"
+        },
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/sabia-do-campo"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Rodrigues 2009 (ESECAE, DF): incubação e período de ninhego de 14 ± 0,3 dias; ninhadas de 1 a 6 ovos, predominando 3; reprodução de agosto a dezembro. WikiAves: ovos verde-azulados com manchas cor de ferrugem."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/101495546/large.jpeg",
+          "alt": "Um sabiá-do-campo no chão de um gramado com capim seco, de cabeça baixa à procura de comida. Dá para ver o olho amarelado, a sobrancelha branca e a faixa escura atrás do olho.\n\nFoto: Helio Lourencini (CC BY), via iNaturalist: https://www.inaturalist.org/observations/63259789"
+        },
+        "bluesky": {
+          "principal": "🐦 Sabiá-do-campo\n🔬 Mimus saturninus\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Os ovos levam cerca de 14 dias para eclodir, e os filhotes passam outros 14 dias no ninho.",
+          "resposta": "📚 Fonte: Dissertação UnB (Rodrigues, 2009)\nhttps://repositorio.unb.br/bitstream/10482/4585/1/2009_SheilaSilvaRodrigues.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/14878\n📷 Helio Lourencini (CC BY)"
+        },
+        "x": "🐦 Sabiá-do-campo (Mimus saturninus)\n\n💡 Os ovos levam cerca de 14 dias para eclodir, e os filhotes passam outros 14 dias no ninho.",
+        "threads": "🐦 Sabiá-do-campo\n🔬 Mimus saturninus\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Num estudo no Distrito Federal, a postura mais comum foi de três ovos, mas houve ninhadas de um a seis. Os ovos são verde-azulados com manchas cor de ferrugem, e a reprodução vai de agosto a dezembro.",
+        "mastodon": "🐦 Sabiá-do-campo\n🔬 Mimus saturninus\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Num estudo no Distrito Federal, a postura mais comum foi de três ovos, mas houve ninhadas de um a seis. Os ovos são verde-azulados com manchas cor de ferrugem, e a reprodução vai de agosto a dezembro.\n\n#BiodiversidadeBrasileira #Aves #Cerrado",
+        "instagram": "🐦 Sabiá-do-campo\n🔬 Mimus saturninus\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Num estudo no Distrito Federal, a postura mais comum foi de três ovos, mas houve ninhadas de um a seis. Os ovos são verde-azulados com manchas cor de ferrugem, e a reprodução vai de agosto a dezembro.\n\n📚 Fontes:\nDissertação UnB (Rodrigues, 2009): https://repositorio.unb.br/bitstream/10482/4585/1/2009_SheilaSilvaRodrigues.pdf\nWikiAves: https://www.wikiaves.com.br/wiki/sabia-do-campo\n📷 Helio Lourencini (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Cerrado"
+      }
+    },
+    {
+      "id": "sabia-do-campo-10",
+      "categoria": "papel-ecologico",
+      "curto": "Come frutos e espalha as sementes, que passam inteiras pelo seu corpo.",
+      "longo": "A dieta é onívora, com muitos insetos, como formigas, cupins e besouros, além de frutos nativos e cultivados. Como as sementes saem intactas nas fezes, a ave ajuda a dispersar plantas.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/sabia-do-campo"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves, alimentação: onívoro com predominância de invertebrados (formigas, cupins, besouros); frutos como tapiá, laranja e abacate; sementes passam intactas, o que faz da ave uma dispersora."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/666019431/large.jpg",
+          "alt": "Um sabiá-do-campo pousado num galho seco e inclinado, de perfil, com o corpo pardo-acinzentado, a sobrancelha clara e a cauda longa com a ponta branca. O fundo é verde desfocado.\n\nFoto: Wallace Carneiro Almeida (CC BY), via iNaturalist: https://www.inaturalist.org/observations/364820282"
+        },
+        "bluesky": {
+          "principal": "🐦 Sabiá-do-campo\n🔬 Mimus saturninus\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Come frutos e espalha as sementes, que passam inteiras pelo seu corpo.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/sabia-do-campo\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/14878\n📷 Wallace Carneiro Almeida (CC BY)"
+        },
+        "x": "🐦 Sabiá-do-campo (Mimus saturninus)\n\n💡 Come frutos e espalha as sementes, que passam inteiras pelo seu corpo.",
+        "threads": "🐦 Sabiá-do-campo\n🔬 Mimus saturninus\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 A dieta é onívora, com muitos insetos, como formigas, cupins e besouros, além de frutos nativos e cultivados. Como as sementes saem intactas nas fezes, a ave ajuda a dispersar plantas.",
+        "mastodon": "🐦 Sabiá-do-campo\n🔬 Mimus saturninus\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 A dieta é onívora, com muitos insetos, como formigas, cupins e besouros, além de frutos nativos e cultivados. Como as sementes saem intactas nas fezes, a ave ajuda a dispersar plantas.\n\n#BiodiversidadeBrasileira #Aves #Cerrado",
+        "instagram": "🐦 Sabiá-do-campo\n🔬 Mimus saturninus\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 A dieta é onívora, com muitos insetos, como formigas, cupins e besouros, além de frutos nativos e cultivados. Como as sementes saem intactas nas fezes, a ave ajuda a dispersar plantas.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/sabia-do-campo\n📷 Wallace Carneiro Almeida (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Cerrado"
+      }
+    },
+    {
+      "id": "sabia-do-campo-11",
+      "categoria": "habitat",
+      "curto": "No Cerrado, o ninho em forma de tigela de gravetos costuma ficar num arbusto baixo, a pouco mais de 1 m do chão.",
+      "longo": "Num estudo na Estação Ecológica de Águas Emendadas (DF), metade dos ninhos estava no cerrado ralo, e o arbusto mais usado foi Davilla elliptica. A altura média foi de 1,3 m.",
+      "fontes": [
+        {
+          "titulo": "Dissertação UnB (Rodrigues, 2009)",
+          "url": "https://repositorio.unb.br/bitstream/10482/4585/1/2009_SheilaSilvaRodrigues.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Rodrigues 2009, resumo: ninho em tigela de gravetos, principalmente em arbustos de Davilla elliptica; 50% em cerrado ralo; altura média 1,3 ± 0,6 m."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/547225606/large.jpg",
+          "alt": "Um sabiá-do-campo no alto de um arbusto de folhas verdes, com o peito claro, o dorso cinza, a sobrancelha branca e a faixa escura no olho, contra o céu azul.\n\nFoto: Luciano Silveira (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/303605022"
+        },
+        "bluesky": {
+          "principal": "🐦 Sabiá-do-campo\n🔬 Mimus saturninus\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 No Cerrado, o ninho em forma de tigela de gravetos costuma ficar num arbusto baixo, a pouco mais de 1 m do chão.",
+          "resposta": "📚 Fonte: Dissertação UnB (Rodrigues, 2009)\nhttps://repositorio.unb.br/bitstream/10482/4585/1/2009_SheilaSilvaRodrigues.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/14878\n📷 Luciano Silveira (CC BY-SA)"
+        },
+        "x": "🐦 Sabiá-do-campo (Mimus saturninus)\n\n💡 No Cerrado, o ninho em forma de tigela de gravetos costuma ficar num arbusto baixo, a pouco mais de 1 m do chão.",
+        "threads": "🐦 Sabiá-do-campo\n🔬 Mimus saturninus\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Num estudo na Estação Ecológica de Águas Emendadas (DF), metade dos ninhos estava no cerrado ralo, e o arbusto mais usado foi Davilla elliptica. A altura média foi de 1,3 m.",
+        "mastodon": "🐦 Sabiá-do-campo\n🔬 Mimus saturninus\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Num estudo na Estação Ecológica de Águas Emendadas (DF), metade dos ninhos estava no cerrado ralo, e o arbusto mais usado foi Davilla elliptica. A altura média foi de 1,3 m.\n\n#BiodiversidadeBrasileira #Aves #Cerrado",
+        "instagram": "🐦 Sabiá-do-campo\n🔬 Mimus saturninus\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Num estudo na Estação Ecológica de Águas Emendadas (DF), metade dos ninhos estava no cerrado ralo, e o arbusto mais usado foi Davilla elliptica. A altura média foi de 1,3 m.\n\n📚 Fontes:\nDissertação UnB (Rodrigues, 2009): https://repositorio.unb.br/bitstream/10482/4585/1/2009_SheilaSilvaRodrigues.pdf\n📷 Luciano Silveira (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Cerrado"
+      }
+    },
+    {
+      "id": "sabia-do-campo-12",
+      "categoria": "papel-ecologico",
+      "curto": "Predadores respondem por quase 9 em cada 10 ninhos perdidos, e a maioria cai quando já há filhotes.",
+      "longo": "Na reserva estudada no DF, a predação causou 88% dos fracassos. Dos ninhos predados, 86,4% se perderam na fase de filhotes e só 13,6% durante a incubação.",
+      "fontes": [
+        {
+          "titulo": "Dissertação UnB (Rodrigues, 2009)",
+          "url": "https://repositorio.unb.br/bitstream/10482/4585/1/2009_SheilaSilvaRodrigues.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Rodrigues 2009, resumo: predação 88% do fracasso; 86,4% dos predados na fase de ninhego e 13,6% na incubação."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/101495546/large.jpeg",
+          "alt": "Um sabiá-do-campo no chão de um gramado com capim seco, de cabeça baixa à procura de comida. Dá para ver o olho amarelado, a sobrancelha branca e a faixa escura atrás do olho.\n\nFoto: Helio Lourencini (CC BY), via iNaturalist: https://www.inaturalist.org/observations/63259789"
+        },
+        "bluesky": {
+          "principal": "🐦 Sabiá-do-campo\n🔬 Mimus saturninus\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Predadores respondem por quase 9 em cada 10 ninhos perdidos, e a maioria cai quando já há filhotes.",
+          "resposta": "📚 Fonte: Dissertação UnB (Rodrigues, 2009)\nhttps://repositorio.unb.br/bitstream/10482/4585/1/2009_SheilaSilvaRodrigues.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/14878\n📷 Helio Lourencini (CC BY)"
+        },
+        "x": "🐦 Sabiá-do-campo (Mimus saturninus)\n\n💡 Predadores respondem por quase 9 em cada 10 ninhos perdidos, e a maioria cai quando já há filhotes.",
+        "threads": "🐦 Sabiá-do-campo\n🔬 Mimus saturninus\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Na reserva estudada no DF, a predação causou 88% dos fracassos. Dos ninhos predados, 86,4% se perderam na fase de filhotes e só 13,6% durante a incubação.",
+        "mastodon": "🐦 Sabiá-do-campo\n🔬 Mimus saturninus\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Na reserva estudada no DF, a predação causou 88% dos fracassos. Dos ninhos predados, 86,4% se perderam na fase de filhotes e só 13,6% durante a incubação.\n\n#BiodiversidadeBrasileira #Aves #Cerrado",
+        "instagram": "🐦 Sabiá-do-campo\n🔬 Mimus saturninus\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Na reserva estudada no DF, a predação causou 88% dos fracassos. Dos ninhos predados, 86,4% se perderam na fase de filhotes e só 13,6% durante a incubação.\n\n📚 Fontes:\nDissertação UnB (Rodrigues, 2009): https://repositorio.unb.br/bitstream/10482/4585/1/2009_SheilaSilvaRodrigues.pdf\n📷 Helio Lourencini (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Cerrado"
+      }
+    },
+    {
+      "id": "sabia-do-campo-13",
+      "categoria": "ciencia",
+      "curto": "Larvas de mosca infestam muitos filhotes, mas num estudo no DF nenhum morreu por causa delas.",
+      "longo": "Muitos filhotes tinham larvas de moscas do gênero Philornis. Na Argentina, infestações precoces já foram ligadas à perda de ninhadas, mas no Cerrado estudado não houve morte atribuída a elas.",
+      "fontes": [
+        {
+          "titulo": "Dissertação UnB (Rodrigues, 2009)",
+          "url": "https://repositorio.unb.br/bitstream/10482/4585/1/2009_SheilaSilvaRodrigues.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Rodrigues 2009: infestação frequente de ninhegos por Philornis sp. (larvas de dípteras), sem perdas atribuídas; infestação precoce como fator de perda (Rabuffetti & Reboreda 2007, Argentina)."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/666019431/large.jpg",
+          "alt": "Um sabiá-do-campo pousado num galho seco e inclinado, de perfil, com o corpo pardo-acinzentado, a sobrancelha clara e a cauda longa com a ponta branca. O fundo é verde desfocado.\n\nFoto: Wallace Carneiro Almeida (CC BY), via iNaturalist: https://www.inaturalist.org/observations/364820282"
+        },
+        "bluesky": {
+          "principal": "🐦 Sabiá-do-campo\n🔬 Mimus saturninus\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Larvas de mosca infestam muitos filhotes, mas num estudo no DF nenhum morreu por causa delas.",
+          "resposta": "📚 Fonte: Dissertação UnB (Rodrigues, 2009)\nhttps://repositorio.unb.br/bitstream/10482/4585/1/2009_SheilaSilvaRodrigues.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/14878\n📷 Wallace Carneiro Almeida (CC BY)"
+        },
+        "x": "🐦 Sabiá-do-campo (Mimus saturninus)\n\n💡 Larvas de mosca infestam muitos filhotes, mas num estudo no DF nenhum morreu por causa delas.",
+        "threads": "🐦 Sabiá-do-campo\n🔬 Mimus saturninus\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Muitos filhotes tinham larvas de moscas do gênero Philornis. Na Argentina, infestações precoces já foram ligadas à perda de ninhadas, mas no Cerrado estudado não houve morte atribuída a elas.",
+        "mastodon": "🐦 Sabiá-do-campo\n🔬 Mimus saturninus\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Muitos filhotes tinham larvas de moscas do gênero Philornis. Na Argentina, infestações precoces já foram ligadas à perda de ninhadas, mas no Cerrado estudado não houve morte atribuída a elas.\n\n#BiodiversidadeBrasileira #Aves #Cerrado",
+        "instagram": "🐦 Sabiá-do-campo\n🔬 Mimus saturninus\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Muitos filhotes tinham larvas de moscas do gênero Philornis. Na Argentina, infestações precoces já foram ligadas à perda de ninhadas, mas no Cerrado estudado não houve morte atribuída a elas.\n\n📚 Fontes:\nDissertação UnB (Rodrigues, 2009): https://repositorio.unb.br/bitstream/10482/4585/1/2009_SheilaSilvaRodrigues.pdf\n📷 Wallace Carneiro Almeida (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Cerrado"
+      }
+    },
+    {
+      "id": "sabia-do-campo-14",
+      "categoria": "aparencia",
+      "curto": "Adultos têm olhos amarelados; os jovens têm olhos castanho-escuros e o peito rajado.",
+      "longo": "A plumagem é cinza no dorso, com sobrancelha branca marcada por uma faixa preta junto ao olho e cauda longa com pontas brancas. Macho e fêmea são iguais. Mede de 23,5 a 26 cm e pesa de 55 a 73 g.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/sabia-do-campo"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves, descrição: olhos amarelados nos adultos, castanho-escuros e peito rajado nos juvenis; sobrancelha branca com faixa negra; cauda longa de pontas brancas; sem dimorfismo; 23,5 a 26 cm e 55 a 73 g."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/547225606/large.jpg",
+          "alt": "Um sabiá-do-campo no alto de um arbusto de folhas verdes, com o peito claro, o dorso cinza, a sobrancelha branca e a faixa escura no olho, contra o céu azul.\n\nFoto: Luciano Silveira (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/303605022"
+        },
+        "bluesky": {
+          "principal": "🐦 Sabiá-do-campo\n🔬 Mimus saturninus\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Adultos têm olhos amarelados; os jovens têm olhos castanho-escuros e o peito rajado.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/sabia-do-campo\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/14878\n📷 Luciano Silveira (CC BY-SA)"
+        },
+        "x": "🐦 Sabiá-do-campo (Mimus saturninus)\n\n💡 Adultos têm olhos amarelados; os jovens têm olhos castanho-escuros e o peito rajado.",
+        "threads": "🐦 Sabiá-do-campo\n🔬 Mimus saturninus\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 A plumagem é cinza no dorso, com sobrancelha branca marcada por uma faixa preta junto ao olho e cauda longa com pontas brancas. Macho e fêmea são iguais. Mede de 23,5 a 26 cm e pesa de 55 a 73 g.",
+        "mastodon": "🐦 Sabiá-do-campo\n🔬 Mimus saturninus\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 A plumagem é cinza no dorso, com sobrancelha branca marcada por uma faixa preta junto ao olho e cauda longa com pontas brancas. Macho e fêmea são iguais. Mede de 23,5 a 26 cm e pesa de 55 a 73 g.\n\n#BiodiversidadeBrasileira #Aves #Cerrado",
+        "instagram": "🐦 Sabiá-do-campo\n🔬 Mimus saturninus\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 A plumagem é cinza no dorso, com sobrancelha branca marcada por uma faixa preta junto ao olho e cauda longa com pontas brancas. Macho e fêmea são iguais. Mede de 23,5 a 26 cm e pesa de 55 a 73 g.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/sabia-do-campo\n📷 Luciano Silveira (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Cerrado"
+      }
+    },
+    {
+      "id": "sabia-do-campo-15",
+      "categoria": "habitat",
+      "curto": "Vive em campos, cerrados e pastos, e se adapta bem às cidades com água e áreas verdes.",
+      "longo": "É uma ave comum, que tolera a aproximação de pessoas e aparece em praças e jardins. Vai dos campos do baixo Amazonas ao sul do Brasil e chega à Bolívia, ao Paraguai, ao Uruguai e à Argentina.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/sabia-do-campo"
+        },
+        {
+          "titulo": "Dissertação UnB (Rodrigues, 2009)",
+          "url": "https://repositorio.unb.br/bitstream/10482/4585/1/2009_SheilaSilvaRodrigues.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves: sinantrópico, adapta-se a cidades com água e áreas verdes, tolera aproximação humana; distribuição do baixo Amazonas ao sul, até Uruguai, Paraguai, Argentina e Bolívia. Rodrigues 2009: comum em cerrados, campos, pastos e ambientes urbanos."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/101495546/large.jpeg",
+          "alt": "Um sabiá-do-campo no chão de um gramado com capim seco, de cabeça baixa à procura de comida. Dá para ver o olho amarelado, a sobrancelha branca e a faixa escura atrás do olho.\n\nFoto: Helio Lourencini (CC BY), via iNaturalist: https://www.inaturalist.org/observations/63259789"
+        },
+        "bluesky": {
+          "principal": "🐦 Sabiá-do-campo\n🔬 Mimus saturninus\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Vive em campos, cerrados e pastos, e se adapta bem às cidades com água e áreas verdes.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/sabia-do-campo\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/14878\n📷 Helio Lourencini (CC BY)"
+        },
+        "x": "🐦 Sabiá-do-campo (Mimus saturninus)\n\n💡 Vive em campos, cerrados e pastos, e se adapta bem às cidades com água e áreas verdes.",
+        "threads": "🐦 Sabiá-do-campo\n🔬 Mimus saturninus\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 É uma ave comum, que tolera a aproximação de pessoas e aparece em praças e jardins. Vai dos campos do baixo Amazonas ao sul do Brasil e chega à Bolívia, ao Paraguai, ao Uruguai e à Argentina.",
+        "mastodon": "🐦 Sabiá-do-campo\n🔬 Mimus saturninus\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 É uma ave comum, que tolera a aproximação de pessoas e aparece em praças e jardins. Vai dos campos do baixo Amazonas ao sul do Brasil e chega à Bolívia, ao Paraguai, ao Uruguai e à Argentina.\n\n#BiodiversidadeBrasileira #Aves #Cerrado",
+        "instagram": "🐦 Sabiá-do-campo\n🔬 Mimus saturninus\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 É uma ave comum, que tolera a aproximação de pessoas e aparece em praças e jardins. Vai dos campos do baixo Amazonas ao sul do Brasil e chega à Bolívia, ao Paraguai, ao Uruguai e à Argentina.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/sabia-do-campo\nDissertação UnB (Rodrigues, 2009): https://repositorio.unb.br/bitstream/10482/4585/1/2009_SheilaSilvaRodrigues.pdf\n📷 Helio Lourencini (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Cerrado"
+      }
+    },
+    {
+      "id": "sabia-do-campo-16",
+      "categoria": "comportamento",
+      "curto": "Vive em grupos que podem chegar a 13 aves; no sul da distribuição, é mais comum ver só o casal.",
+      "longo": "Os grupos são residentes e territoriais, formados por um casal e seus filhotes ou por um casal com outros adultos. Entre si, os sabiás-do-campo podem ser bem agressivos.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/sabia-do-campo"
+        },
+        {
+          "titulo": "Dissertação UnB (Rodrigues, 2009)",
+          "url": "https://repositorio.unb.br/bitstream/10482/4585/1/2009_SheilaSilvaRodrigues.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves: bandos de até 13 indivíduos; no sul costuma formar casais. Rodrigues 2009: residentes, territorialistas, agressivos com outros indivíduos; grupos de casal e filhotes ou casal com outros adultos (Argel de Oliveira 1989)."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/666019431/large.jpg",
+          "alt": "Um sabiá-do-campo pousado num galho seco e inclinado, de perfil, com o corpo pardo-acinzentado, a sobrancelha clara e a cauda longa com a ponta branca. O fundo é verde desfocado.\n\nFoto: Wallace Carneiro Almeida (CC BY), via iNaturalist: https://www.inaturalist.org/observations/364820282"
+        },
+        "bluesky": {
+          "principal": "🐦 Sabiá-do-campo\n🔬 Mimus saturninus\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Vive em grupos que podem chegar a 13 aves; no sul da distribuição, é mais comum ver só o casal.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/sabia-do-campo\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/14878\n📷 Wallace Carneiro Almeida (CC BY)"
+        },
+        "x": "🐦 Sabiá-do-campo (Mimus saturninus)\n\n💡 Vive em grupos que podem chegar a 13 aves; no sul da distribuição, é mais comum ver só o casal.",
+        "threads": "🐦 Sabiá-do-campo\n🔬 Mimus saturninus\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Os grupos são residentes e territoriais, formados por um casal e seus filhotes ou por um casal com outros adultos. Entre si, os sabiás-do-campo podem ser bem agressivos.",
+        "mastodon": "🐦 Sabiá-do-campo\n🔬 Mimus saturninus\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Os grupos são residentes e territoriais, formados por um casal e seus filhotes ou por um casal com outros adultos. Entre si, os sabiás-do-campo podem ser bem agressivos.\n\n#BiodiversidadeBrasileira #Aves #Cerrado",
+        "instagram": "🐦 Sabiá-do-campo\n🔬 Mimus saturninus\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Os grupos são residentes e territoriais, formados por um casal e seus filhotes ou por um casal com outros adultos. Entre si, os sabiás-do-campo podem ser bem agressivos.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/sabia-do-campo\nDissertação UnB (Rodrigues, 2009): https://repositorio.unb.br/bitstream/10482/4585/1/2009_SheilaSilvaRodrigues.pdf\n📷 Wallace Carneiro Almeida (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Cerrado"
+      }
+    },
+    {
+      "id": "sabia-do-campo-17",
+      "categoria": "alimentacao",
+      "curto": "Caça principalmente no chão, às vezes andando junto com o joão-de-barro.",
+      "longo": "A técnica mais usada é capturar presas direto no solo. Ocasionalmente come ovos ou filhotes de outras aves, e já foi visto batendo uma lagartixa contra o chão antes de engoli-la.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/sabia-do-campo"
+        },
+        {
+          "titulo": "Dissertação UnB (Rodrigues, 2009)",
+          "url": "https://repositorio.unb.br/bitstream/10482/4585/1/2009_SheilaSilvaRodrigues.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves: forrageia no chão, às vezes acompanhando o joão-de-barro; ocasionalmente preda ninhos de outras aves; em São Paulo, adulto bateu filhote de lagartixa no chão antes de comer. Rodrigues 2009: captura de presas no solo é a técnica mais usada (Argel de Oliveira 1989; Volpato & Anjos 2001)."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/547225606/large.jpg",
+          "alt": "Um sabiá-do-campo no alto de um arbusto de folhas verdes, com o peito claro, o dorso cinza, a sobrancelha branca e a faixa escura no olho, contra o céu azul.\n\nFoto: Luciano Silveira (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/303605022"
+        },
+        "bluesky": {
+          "principal": "🐦 Sabiá-do-campo\n🔬 Mimus saturninus\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Caça principalmente no chão, às vezes andando junto com o joão-de-barro.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/sabia-do-campo\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/14878\n📷 Luciano Silveira (CC BY-SA)"
+        },
+        "x": "🐦 Sabiá-do-campo (Mimus saturninus)\n\n💡 Caça principalmente no chão, às vezes andando junto com o joão-de-barro.",
+        "threads": "🐦 Sabiá-do-campo\n🔬 Mimus saturninus\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 A técnica mais usada é capturar presas direto no solo. Ocasionalmente come ovos ou filhotes de outras aves, e já foi visto batendo uma lagartixa contra o chão antes de engoli-la.",
+        "mastodon": "🐦 Sabiá-do-campo\n🔬 Mimus saturninus\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 A técnica mais usada é capturar presas direto no solo. Ocasionalmente come ovos ou filhotes de outras aves, e já foi visto batendo uma lagartixa contra o chão antes de engoli-la.\n\n#BiodiversidadeBrasileira #Aves #Cerrado",
+        "instagram": "🐦 Sabiá-do-campo\n🔬 Mimus saturninus\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 A técnica mais usada é capturar presas direto no solo. Ocasionalmente come ovos ou filhotes de outras aves, e já foi visto batendo uma lagartixa contra o chão antes de engoli-la.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/sabia-do-campo\nDissertação UnB (Rodrigues, 2009): https://repositorio.unb.br/bitstream/10482/4585/1/2009_SheilaSilvaRodrigues.pdf\n📷 Luciano Silveira (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Cerrado"
+      }
+    }
+  ],
+  "atualizado_em": "2026-12-10",
+  "inaturalist_taxon_id": 14878,
+  "ids": {
+    "jbrj": "227523",
+    "inaturalist": 14878,
+    "wikidata": "Q1591533"
+  },
+  "ficha": {
+    "medidas": [
+      {
+        "atributo": "peso",
+        "valor": 63.7,
+        "unidade": "g",
+        "nota": "casado pelo cientifico (BirdLife v5 2020) (nome na fonte: Mimus saturninus)",
+        "fontes": [
+          {
+            "titulo": "AVONET",
+            "url": "https://doi.org/10.6084/m9.figshare.16586228.v7",
+            "licenca": "CC BY 4.0 (declarada pelos autores; o registro do figshare não preenche o campo de licença)",
+            "versao": "figshare v7 (05/12/2022)"
+          }
+        ],
+        "origem": "base"
+      }
+    ],
+    "dieta": {
+      "valor": "invertebrados",
+      "fontes": [
+        {
+          "titulo": "EltonTraits 1.0",
+          "url": "https://doi.org/10.6084/m9.figshare.c.3306933.v1",
+          "licenca": "CC0 1.0 (registro do figshare)",
+          "versao": "1.0 (2014; figshare 2016)"
+        }
+      ],
+      "origem": "base"
+    },
+    "habitat": {
+      "valor": "arbustal",
+      "fontes": [
+        {
+          "titulo": "AVONET",
+          "url": "https://doi.org/10.6084/m9.figshare.16586228.v7",
+          "licenca": "CC BY 4.0 (declarada pelos autores; o registro do figshare não preenche o campo de licença)",
+          "versao": "figshare v7 (05/12/2022)"
+        }
+      ],
+      "nota": "casado pelo cientifico (BirdLife v5 2020) (nome na fonte: Mimus saturninus)",
+      "origem": "base"
+    },
+    "verificacao": {
+      "status": "pendente",
+      "nota": "Preenchida por script (lotes/enriquecer.mjs) a partir de fontes/base/atributos.jsonl; valores das bases citadas, ainda não conferidos.",
+      "origem": "base"
+    }
+  }
+}

@@ -1,0 +1,579 @@
+{
+  "id": "coco-de-pedra",
+  "nome": "coco-de-pedra",
+  "artigo": "o",
+  "cientifico": "Syagrus glaucescens",
+  "grupo": "planta",
+  "emoji": "🌴",
+  "tipo": "surpresa",
+  "outros_nomes": [
+    "palmeirinha-azul"
+  ],
+  "biomas": [
+    "Cerrado"
+  ],
+  "endemica_brasil": true,
+  "status_brasil": {
+    "sigla": "NE",
+    "fonte": {
+      "titulo": "Portaria GM/MMA 1.783/2026",
+      "url": "https://dados.mma.gov.br/dataset/41a79b71-445f-4a6a-8c70-d46af991292a/resource/c724ad59-cf6d-4cf8-a513-997e927260e2/download/portaria_gm_mma_1783_2026_dou.pdf"
+    },
+    "nota": "ATENÇÃO, decidir: era Vulnerável (VU, critério B1ab(iii,v)) na Lista Vermelha da Flora 2014 do CNCFlora (lista SiBBr drt1565629935045, cópia local) e no Anexo 1 da Portaria MMA 148/2022 (listas SiBBr drt1656510072242 e drt1657222442730), mas NÃO consta da Portaria GM/MMA 1.783/2026, que revogou a 148/2022: conferido no texto extraído do PDF baixado do MMA em 10/12/2026, onde do gênero aparecem só S. botryophora, deflexa, itapebiensis, kellyana, lorenzoniorum, macrocarpa, mendanhensis, picrophylla, ruschiana, santosii, vermicularis e weddelliana. Não achei a nova avaliação do CNCFlora que explique a saída (pode ter virado NT ou LC), por isso NE. Na IUCN (global) consta VU de 1998 (Noblick), segundo a Wikipédia. Endêmica de Minas Gerais, domínio Cerrado, campo rupestre e afloramentos rochosos (recorte local da Flora e Funga do Brasil, FB26582; Miola et al. 2011). Nomes coco-de-pedra e palmeirinha-azul da Flora e Funga do Brasil (base local, MG)."
+  },
+  "fotos": [
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/298724710/large.jpeg",
+      "autor": "Joey Santore",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/172105259",
+      "largura": 1080,
+      "altura": 1620,
+      "descricao": "Uma palmeira de tronco único e estreito, coberto de bases de folhas velhas, cresce diante de uma grande rocha escura. As folhas compridas, divididas em muitos segmentos, abrem-se contra o céu azul, e ao redor há vegetação baixa e seca de campo rupestre."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/102623176/large.jpg",
+      "autor": "Bruno de Medeiros",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/63893479",
+      "largura": 1535,
+      "altura": 2048,
+      "descricao": "Algumas palmeiras de troncos escuros e finos crescem entre rochas e arbustos, sob céu nublado. Uma delas tem um cacho de frutos pendurado logo abaixo das folhas, que são verde-escuras e divididas em segmentos."
+    }
+  ],
+  "fatos": [
+    {
+      "id": "coco-de-pedra-01",
+      "categoria": "ciencia",
+      "curto": "A mesma palmeira cresce em pé em Diamantina e deitada, rente ao chão, na Serra do Cipó, e o solo explica parte da diferença.",
+      "longo": "Um estudo da UFMG comparou as duas regiões: em Diamantina as plantas tinham em média 1,77 m de altura, contra 1,14 m na Serra do Cipó. Lá o solo é mais ácido e tem mais alumínio, e essas características se relacionaram com o caule tombado.",
+      "fontes": [
+        {
+          "titulo": "Acta Botanica Brasilica (2015)",
+          "url": "https://scielo.br/j/abb/a/5JVyNqrdnMJc9przXCCv7Nv/?lang=en"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Miola & Fernandes 2015, 'Growing straight versus growing decumbent' (Acta Bot. Bras. 29(3)): caules decumbentes na Serra do Cipó e eretos no Planalto de Diamantina; altura média 176,61 cm vs 114,26 cm; solos do Cipó mais ácidos (pH 4,14 vs 4,46) e com maior saturação de alumínio (92,75% vs 86,72%), correlacionados com a forma do caule. | validador: conferido na fonte"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/298724710/large.jpeg",
+          "alt": "Uma palmeira de tronco único e estreito, coberto de bases de folhas velhas, cresce diante de uma grande rocha escura. As folhas compridas, divididas em muitos segmentos, abrem-se contra o céu azul, e ao redor há vegetação baixa e seca de campo rupestre.\n\nFoto: Joey Santore (CC BY), via iNaturalist: https://www.inaturalist.org/observations/172105259"
+        },
+        "bluesky": {
+          "principal": "🌴 Coco-de-pedra\n🔬 Syagrus glaucescens\n🌳 Cerrado\n\n💡 A mesma palmeira cresce em pé em Diamantina e deitada, rente ao chão, na Serra do Cipó, e o solo explica parte da diferença.",
+          "resposta": "📚 Fonte: Acta Botanica Brasilica (2015)\nhttps://scielo.br/j/abb/a/5JVyNqrdnMJc9przXCCv7Nv/?lang=en\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/366068\n📷 Joey Santore (CC BY)"
+        },
+        "x": "🌴 Coco-de-pedra (Syagrus glaucescens)\n\n💡 A mesma palmeira cresce em pé em Diamantina e deitada, rente ao chão, na Serra do Cipó, e o solo explica parte da diferença.",
+        "threads": "🌴 Coco-de-pedra\n🔬 Syagrus glaucescens\n🌳 Cerrado\n\n💡 Um estudo da UFMG comparou as duas regiões: em Diamantina as plantas tinham em média 1,77 m de altura, contra 1,14 m na Serra do Cipó. Lá o solo é mais ácido e tem mais alumínio, e essas características se relacionaram com o caule tombado.",
+        "mastodon": "🌴 Coco-de-pedra\n🔬 Syagrus glaucescens\n🌳 Cerrado\n\n💡 Um estudo da UFMG comparou as duas regiões: em Diamantina as plantas tinham em média 1,77 m de altura, contra 1,14 m na Serra do Cipó. Lá o solo é mais ácido e tem mais alumínio, e essas características se relacionaram com o caule tombado.\n\n#BiodiversidadeBrasileira #Plantas #Cerrado",
+        "instagram": "🌴 Coco-de-pedra\n🔬 Syagrus glaucescens\n🌳 Cerrado\n\n💡 Um estudo da UFMG comparou as duas regiões: em Diamantina as plantas tinham em média 1,77 m de altura, contra 1,14 m na Serra do Cipó. Lá o solo é mais ácido e tem mais alumínio, e essas características se relacionaram com o caule tombado.\n\n📚 Fontes:\nActa Botanica Brasilica (2015): https://scielo.br/j/abb/a/5JVyNqrdnMJc9przXCCv7Nv/?lang=en\n📷 Joey Santore (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Cerrado"
+      }
+    },
+    {
+      "id": "coco-de-pedra-02",
+      "categoria": "curiosidade",
+      "curto": "Mudas levadas para um jardim botânico foram com passageiros: besouros que comem os frutos viajaram escondidos nas folhas.",
+      "longo": "Uma pesquisa achou as mesmas duas espécies de besouros (família Zopheridae) na Serra do Cipó e na coleção do Jardim Botânico Inhotim, em Brumadinho (MG). Como são pequenos e se escondem entre folhas e flores, provavelmente foram junto com as plantas no transplante.",
+      "fontes": [
+        {
+          "titulo": "UFMG – dissertação (Trevisani, 2017)",
+          "url": "https://repositorio.ufmg.br/bitstream/1843/55957/1/Dissertacao_NayaraVieiraTrevisani_2017_pos-defesa.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Dissertação de N. V. Trevisani (UFMG, 2017), Discussão: 'duas espécies de coleópteros da família Zopheridae, encontradas na área de ocorrência natural, foram encontradas também na área ex situ'; 'muito provavelmente foram levados junto com a planta no momento de coleta'. Texto extraído do PDF do repositório."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/102623176/large.jpg",
+          "alt": "Algumas palmeiras de troncos escuros e finos crescem entre rochas e arbustos, sob céu nublado. Uma delas tem um cacho de frutos pendurado logo abaixo das folhas, que são verde-escuras e divididas em segmentos.\n\nFoto: Bruno de Medeiros (CC BY), via iNaturalist: https://www.inaturalist.org/observations/63893479"
+        },
+        "bluesky": {
+          "principal": "🌴 Coco-de-pedra\n🔬 Syagrus glaucescens\n🌳 Cerrado\n\n💡 Mudas levadas para um jardim botânico foram com passageiros: besouros que comem os frutos viajaram escondidos nas folhas.",
+          "resposta": "📚 Fonte: UFMG – dissertação (Trevisani, 2017)\nhttps://repositorio.ufmg.br/bitstream/1843/55957/1/Dissertacao_NayaraVieiraTrevisani_2017_pos-defesa.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/366068\n📷 Bruno de Medeiros (CC BY)"
+        },
+        "x": "🌴 Coco-de-pedra (Syagrus glaucescens)\n\n💡 Mudas levadas para um jardim botânico foram com passageiros: besouros que comem os frutos viajaram escondidos nas folhas.",
+        "threads": "🌴 Coco-de-pedra\n🔬 Syagrus glaucescens\n🌳 Cerrado\n\n💡 Uma pesquisa achou as mesmas duas espécies de besouros (família Zopheridae) na Serra do Cipó e na coleção do Jardim Botânico Inhotim, em Brumadinho (MG). Como são pequenos e se escondem entre folhas e flores, provavelmente foram junto com as plantas no transplante.",
+        "mastodon": "🌴 Coco-de-pedra\n🔬 Syagrus glaucescens\n🌳 Cerrado\n\n💡 Uma pesquisa achou as mesmas duas espécies de besouros (família Zopheridae) na Serra do Cipó e na coleção do Jardim Botânico Inhotim, em Brumadinho (MG). Como são pequenos e se escondem entre folhas e flores, provavelmente foram junto com as plantas no transplante.\n\n#BiodiversidadeBrasileira #Plantas #Cerrado",
+        "instagram": "🌴 Coco-de-pedra\n🔬 Syagrus glaucescens\n🌳 Cerrado\n\n💡 Uma pesquisa achou as mesmas duas espécies de besouros (família Zopheridae) na Serra do Cipó e na coleção do Jardim Botânico Inhotim, em Brumadinho (MG). Como são pequenos e se escondem entre folhas e flores, provavelmente foram junto com as plantas no transplante.\n\n📚 Fontes:\nUFMG – dissertação (Trevisani, 2017): https://repositorio.ufmg.br/bitstream/1843/55957/1/Dissertacao_NayaraVieiraTrevisani_2017_pos-defesa.pdf\n📷 Bruno de Medeiros (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Cerrado"
+      }
+    },
+    {
+      "id": "coco-de-pedra-03",
+      "categoria": "papel-ecologico",
+      "curto": "Roedores parecem ser os jardineiros desta palmeira: levam os cocos para fendas nas rochas, onde alguns acabam germinando.",
+      "longo": "Restos de frutos aparecem com frequência em rachaduras de afloramentos onde se vê um roedor, provavelmente do gênero Trichomys. Outra observação aponta o mocó como consumidor e possível dispersor. Ainda não há experimentos que confirmem quem espalha as sementes.",
+      "fontes": [
+        {
+          "titulo": "Neotropical Biology and Conservation (2011)",
+          "url": "https://www.revistas.unisinos.br/index.php/neotropical/article/download/nbc.2011.62.02/519/4862"
+        },
+        {
+          "titulo": "UFMG – dissertação (Trevisani, 2017)",
+          "url": "https://repositorio.ufmg.br/bitstream/1843/55957/1/Dissertacao_NayaraVieiraTrevisani_2017_pos-defesa.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Miola et al. 2011: dispersor mais provável é um roedor, provavelmente Trichomys, visto em fendas de afloramentos onde frutos ou restos são frequentes; ao levar frutos para comer ou estocar, alguns germinariam; 'no experiments have been carried-out'. Trevisani 2017 cita Miola (2006): Galea spixii (mocó) consome os frutos e pode ser dispersor. | validador: conferido na fonte"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/298724710/large.jpeg",
+          "alt": "Uma palmeira de tronco único e estreito, coberto de bases de folhas velhas, cresce diante de uma grande rocha escura. As folhas compridas, divididas em muitos segmentos, abrem-se contra o céu azul, e ao redor há vegetação baixa e seca de campo rupestre.\n\nFoto: Joey Santore (CC BY), via iNaturalist: https://www.inaturalist.org/observations/172105259"
+        },
+        "bluesky": {
+          "principal": "🌴 Coco-de-pedra\n🔬 Syagrus glaucescens\n🌳 Cerrado\n\n💡 Roedores parecem ser os jardineiros desta palmeira: levam os cocos para fendas nas rochas, onde alguns acabam germinando.",
+          "resposta": "📚 Fonte: Neotropical Biology and Conservation (2011)\nhttps://www.revistas.unisinos.br/index.php/neotropical/article/download/nbc.2011.62.02/519/4862\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/366068\n📷 Joey Santore (CC BY)"
+        },
+        "x": "🌴 Coco-de-pedra (Syagrus glaucescens)\n\n💡 Roedores parecem ser os jardineiros desta palmeira: levam os cocos para fendas nas rochas, onde alguns acabam germinando.",
+        "threads": "🌴 Coco-de-pedra\n🔬 Syagrus glaucescens\n🌳 Cerrado\n\n💡 Restos de frutos aparecem com frequência em rachaduras de afloramentos onde se vê um roedor, provavelmente do gênero Trichomys. Outra observação aponta o mocó como consumidor e possível dispersor. Ainda não há experimentos que confirmem quem espalha as sementes.",
+        "mastodon": "🌴 Coco-de-pedra\n🔬 Syagrus glaucescens\n🌳 Cerrado\n\n💡 Restos de frutos aparecem com frequência em rachaduras de afloramentos onde se vê um roedor, provavelmente do gênero Trichomys. Outra observação aponta o mocó como consumidor e possível dispersor. Ainda não há experimentos que confirmem quem espalha as sementes.\n\n#BiodiversidadeBrasileira #Plantas #Cerrado",
+        "instagram": "🌴 Coco-de-pedra\n🔬 Syagrus glaucescens\n🌳 Cerrado\n\n💡 Restos de frutos aparecem com frequência em rachaduras de afloramentos onde se vê um roedor, provavelmente do gênero Trichomys. Outra observação aponta o mocó como consumidor e possível dispersor. Ainda não há experimentos que confirmem quem espalha as sementes.\n\n📚 Fontes:\nNeotropical Biology and Conservation (2011): https://www.revistas.unisinos.br/index.php/neotropical/article/download/nbc.2011.62.02/519/4862\nUFMG – dissertação (Trevisani, 2017): https://repositorio.ufmg.br/bitstream/1843/55957/1/Dissertacao_NayaraVieiraTrevisani_2017_pos-defesa.pdf\n📷 Joey Santore (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Cerrado"
+      }
+    },
+    {
+      "id": "coco-de-pedra-04",
+      "categoria": "habitat",
+      "curto": "Só existe nas serras do Espinhaço, em Minas Gerais, quase sempre agarrada a afloramentos de quartzito acima de mil metros.",
+      "longo": "Ela ocorre da Serra do Cipó até a região de Diamantina, nos campos rupestres. Um levantamento com centenas de pontos de GPS mostrou que prefere rochas de quartzito, filito e conglomerados, em encostas com inclinação de 5% a 30%.",
+      "fontes": [
+        {
+          "titulo": "Neotropical Biology and Conservation (2011)",
+          "url": "https://www.revistas.unisinos.br/index.php/neotropical/article/download/nbc.2011.62.02/519/4862"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Miola et al. 2011 (Neotrop. Biol. Conserv. 6(2):78-84): 195 pontos de ocorrência; maior frequência em afloramentos de 'Quartzite Filite and Conglomerates', acima de 1.000 m, declividade 5-30%; endêmica dos campos rupestres do sul do Espinhaço (MG). Texto extraído do PDF da Unisinos. | validador: conferido na fonte"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/102623176/large.jpg",
+          "alt": "Algumas palmeiras de troncos escuros e finos crescem entre rochas e arbustos, sob céu nublado. Uma delas tem um cacho de frutos pendurado logo abaixo das folhas, que são verde-escuras e divididas em segmentos.\n\nFoto: Bruno de Medeiros (CC BY), via iNaturalist: https://www.inaturalist.org/observations/63893479"
+        },
+        "bluesky": {
+          "principal": "🌴 Coco-de-pedra\n🔬 Syagrus glaucescens\n🌳 Cerrado\n\n💡 Só existe nas serras do Espinhaço, em Minas Gerais, quase sempre agarrada a afloramentos de quartzito acima de mil metros.",
+          "resposta": "📚 Fonte: Neotropical Biology and Conservation (2011)\nhttps://www.revistas.unisinos.br/index.php/neotropical/article/download/nbc.2011.62.02/519/4862\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/366068\n📷 Bruno de Medeiros (CC BY)"
+        },
+        "x": "🌴 Coco-de-pedra (Syagrus glaucescens)\n\n💡 Só existe nas serras do Espinhaço, em Minas Gerais, quase sempre agarrada a afloramentos de quartzito acima de mil metros.",
+        "threads": "🌴 Coco-de-pedra\n🔬 Syagrus glaucescens\n🌳 Cerrado\n\n💡 Ela ocorre da Serra do Cipó até a região de Diamantina, nos campos rupestres. Um levantamento com centenas de pontos de GPS mostrou que prefere rochas de quartzito, filito e conglomerados, em encostas com inclinação de 5% a 30%.",
+        "mastodon": "🌴 Coco-de-pedra\n🔬 Syagrus glaucescens\n🌳 Cerrado\n\n💡 Ela ocorre da Serra do Cipó até a região de Diamantina, nos campos rupestres. Um levantamento com centenas de pontos de GPS mostrou que prefere rochas de quartzito, filito e conglomerados, em encostas com inclinação de 5% a 30%.\n\n#BiodiversidadeBrasileira #Plantas #Cerrado",
+        "instagram": "🌴 Coco-de-pedra\n🔬 Syagrus glaucescens\n🌳 Cerrado\n\n💡 Ela ocorre da Serra do Cipó até a região de Diamantina, nos campos rupestres. Um levantamento com centenas de pontos de GPS mostrou que prefere rochas de quartzito, filito e conglomerados, em encostas com inclinação de 5% a 30%.\n\n📚 Fontes:\nNeotropical Biology and Conservation (2011): https://www.revistas.unisinos.br/index.php/neotropical/article/download/nbc.2011.62.02/519/4862\n📷 Bruno de Medeiros (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Cerrado"
+      }
+    },
+    {
+      "id": "coco-de-pedra-05",
+      "categoria": "reproducao",
+      "curto": "As flores vêm em trios: uma flor feminina no meio, cor de creme, entre duas masculinas amarelas.",
+      "longo": "As flores masculinas têm seis estames e se espalham em espiral pelos ramos do cacho. No cacho, as masculinas amadurecem antes das femininas, que são maiores e têm três sépalas e três pétalas.",
+      "fontes": [
+        {
+          "titulo": "UFMG – dissertação (Trevisani, 2017)",
+          "url": "https://repositorio.ufmg.br/bitstream/1843/55957/1/Dissertacao_NayaraVieiraTrevisani_2017_pos-defesa.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trevisani 2017, descrição da espécie: flores em tríades, uma pistilada central ladeada por duas estaminadas com seis estames (Lorenzi et al. 2004); estaminadas amarelas, em espiral na ráquila; pistiladas amarelo-creme e maiores; inflorescência protândrica; pistiladas com três sépalas e três pétalas."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/298724710/large.jpeg",
+          "alt": "Uma palmeira de tronco único e estreito, coberto de bases de folhas velhas, cresce diante de uma grande rocha escura. As folhas compridas, divididas em muitos segmentos, abrem-se contra o céu azul, e ao redor há vegetação baixa e seca de campo rupestre.\n\nFoto: Joey Santore (CC BY), via iNaturalist: https://www.inaturalist.org/observations/172105259"
+        },
+        "bluesky": {
+          "principal": "🌴 Coco-de-pedra\n🔬 Syagrus glaucescens\n🌳 Cerrado\n\n💡 As flores vêm em trios: uma flor feminina no meio, cor de creme, entre duas masculinas amarelas.",
+          "resposta": "📚 Fonte: UFMG – dissertação (Trevisani, 2017)\nhttps://repositorio.ufmg.br/bitstream/1843/55957/1/Dissertacao_NayaraVieiraTrevisani_2017_pos-defesa.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/366068\n📷 Joey Santore (CC BY)"
+        },
+        "x": "🌴 Coco-de-pedra (Syagrus glaucescens)\n\n💡 As flores vêm em trios: uma flor feminina no meio, cor de creme, entre duas masculinas amarelas.",
+        "threads": "🌴 Coco-de-pedra\n🔬 Syagrus glaucescens\n🌳 Cerrado\n\n💡 As flores masculinas têm seis estames e se espalham em espiral pelos ramos do cacho. No cacho, as masculinas amadurecem antes das femininas, que são maiores e têm três sépalas e três pétalas.",
+        "mastodon": "🌴 Coco-de-pedra\n🔬 Syagrus glaucescens\n🌳 Cerrado\n\n💡 As flores masculinas têm seis estames e se espalham em espiral pelos ramos do cacho. No cacho, as masculinas amadurecem antes das femininas, que são maiores e têm três sépalas e três pétalas.\n\n#BiodiversidadeBrasileira #Plantas #Cerrado",
+        "instagram": "🌴 Coco-de-pedra\n🔬 Syagrus glaucescens\n🌳 Cerrado\n\n💡 As flores masculinas têm seis estames e se espalham em espiral pelos ramos do cacho. No cacho, as masculinas amadurecem antes das femininas, que são maiores e têm três sépalas e três pétalas.\n\n📚 Fontes:\nUFMG – dissertação (Trevisani, 2017): https://repositorio.ufmg.br/bitstream/1843/55957/1/Dissertacao_NayaraVieiraTrevisani_2017_pos-defesa.pdf\n📷 Joey Santore (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Cerrado"
+      }
+    },
+    {
+      "id": "coco-de-pedra-06",
+      "categoria": "conservacao",
+      "curto": "Considerada Vulnerável em 2014 e 2022, ela ficou fora da nova lista nacional de plantas ameaçadas, de 2026.",
+      "longo": "A espécie entrou na lista por ter distribuição muito restrita e pela degradação do seu ambiente. A portaria de 2026, que substituiu a de 2022, não a inclui mais. Mesmo assim, segue existindo só num trecho das serras de Minas Gerais.",
+      "fontes": [
+        {
+          "titulo": "Portaria GM/MMA 1.783/2026",
+          "url": "https://dados.mma.gov.br/dataset/41a79b71-445f-4a6a-8c70-d46af991292a/resource/c724ad59-cf6d-4cf8-a513-997e927260e2/download/portaria_gm_mma_1783_2026_dou.pdf"
+        },
+        {
+          "titulo": "CNCFlora – Lista Vermelha 2014 (via SiBBr)",
+          "url": "https://specieslist.sibbr.gov.br/speciesListItem/list/drt1565629935045"
+        },
+        {
+          "titulo": "UFMG – dissertação (Trevisani, 2017)",
+          "url": "https://repositorio.ufmg.br/bitstream/1843/55957/1/Dissertacao_NayaraVieiraTrevisani_2017_pos-defesa.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "CNCFlora 2014 VU B1ab(iii,v) e Portaria 148/2022 VU (listas do SiBBr em cache); ausente do anexo da Portaria 1.783/2026 (texto extraído do PDF do MMA). Trevisani 2017: listada 'em razão do endemismo, da área de distribuição restrita ... e da constante degradação do bioma'. O motivo da saída da lista não foi encontrado. | validador: conferido na fonte"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/102623176/large.jpg",
+          "alt": "Algumas palmeiras de troncos escuros e finos crescem entre rochas e arbustos, sob céu nublado. Uma delas tem um cacho de frutos pendurado logo abaixo das folhas, que são verde-escuras e divididas em segmentos.\n\nFoto: Bruno de Medeiros (CC BY), via iNaturalist: https://www.inaturalist.org/observations/63893479"
+        },
+        "bluesky": {
+          "principal": "🌴 Coco-de-pedra\n🔬 Syagrus glaucescens\n🌳 Cerrado\n\n💡 Considerada Vulnerável em 2014 e 2022, ela ficou fora da nova lista nacional de plantas ameaçadas, de 2026.",
+          "resposta": "📚 Fonte: Portaria GM/MMA 1.783/2026\nhttps://dados.mma.gov.br/dataset/41a79b71-445f-4a6a-8c70-d46af991292a/resource/c724ad59-cf6d-4cf8-a513-997e927260e2/download/portaria_gm_mma_1783_2026_dou.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/366068\n📷 Bruno de Medeiros (CC BY)"
+        },
+        "x": "🌴 Coco-de-pedra (Syagrus glaucescens)\n\n💡 Considerada Vulnerável em 2014 e 2022, ela ficou fora da nova lista nacional de plantas ameaçadas, de 2026.",
+        "threads": "🌴 Coco-de-pedra\n🔬 Syagrus glaucescens\n🌳 Cerrado\n\n💡 A espécie entrou na lista por ter distribuição muito restrita e pela degradação do seu ambiente. A portaria de 2026, que substituiu a de 2022, não a inclui mais. Mesmo assim, segue existindo só num trecho das serras de Minas Gerais.",
+        "mastodon": "🌴 Coco-de-pedra\n🔬 Syagrus glaucescens\n🌳 Cerrado\n\n💡 A espécie entrou na lista por ter distribuição muito restrita e pela degradação do seu ambiente. A portaria de 2026, que substituiu a de 2022, não a inclui mais. Mesmo assim, segue existindo só num trecho das serras de Minas Gerais.\n\n#BiodiversidadeBrasileira #Plantas #Cerrado",
+        "instagram": "🌴 Coco-de-pedra\n🔬 Syagrus glaucescens\n🌳 Cerrado\n\n💡 A espécie entrou na lista por ter distribuição muito restrita e pela degradação do seu ambiente. A portaria de 2026, que substituiu a de 2022, não a inclui mais. Mesmo assim, segue existindo só num trecho das serras de Minas Gerais.\n\n📚 Fontes:\nPortaria GM/MMA 1.783/2026: https://dados.mma.gov.br/dataset/41a79b71-445f-4a6a-8c70-d46af991292a/resource/c724ad59-cf6d-4cf8-a513-997e927260e2/download/portaria_gm_mma_1783_2026_dou.pdf\nCNCFlora – Lista Vermelha 2014 (via SiBBr): https://specieslist.sibbr.gov.br/speciesListItem/list/drt1565629935045\nUFMG – dissertação (Trevisani, 2017): https://repositorio.ufmg.br/bitstream/1843/55957/1/Dissertacao_NayaraVieiraTrevisani_2017_pos-defesa.pdf\n📷 Bruno de Medeiros (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Cerrado"
+      }
+    },
+    {
+      "id": "coco-de-pedra-07",
+      "categoria": "ciencia",
+      "curto": "Com imagens de satélite e dados de relevo, cientistas criaram um mapa que acertou onde a palmeira vive em quase 88% dos casos.",
+      "longo": "O modelo cruzou altitude, inclinação, geologia e cobertura do solo. Dos pontos de ocorrência usados no teste, 87,6% caíram em áreas de probabilidade muito alta, e todos os 24 pontos sem a palmeira caíram em áreas de probabilidade zero.",
+      "fontes": [
+        {
+          "titulo": "Neotropical Biology and Conservation (2011)",
+          "url": "https://www.revistas.unisinos.br/index.php/neotropical/article/download/nbc.2011.62.02/519/4862"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Miola et al. 2011, resumo: '87.63% of the 97 occurrence points used fitted areas of very high occurrence probability', '100% of the 24 non-occurrence points matched areas of null probability'; variáveis: altitude, aspecto, declividade, geologia, cobertura (Landsat e SRTM). | validador: conferido na fonte"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/298724710/large.jpeg",
+          "alt": "Uma palmeira de tronco único e estreito, coberto de bases de folhas velhas, cresce diante de uma grande rocha escura. As folhas compridas, divididas em muitos segmentos, abrem-se contra o céu azul, e ao redor há vegetação baixa e seca de campo rupestre.\n\nFoto: Joey Santore (CC BY), via iNaturalist: https://www.inaturalist.org/observations/172105259"
+        },
+        "bluesky": {
+          "principal": "🌴 Coco-de-pedra\n🔬 Syagrus glaucescens\n🌳 Cerrado\n\n💡 Com imagens de satélite e dados de relevo, cientistas criaram um mapa que acertou onde a palmeira vive em quase 88% dos casos.",
+          "resposta": "📚 Fonte: Neotropical Biology and Conservation (2011)\nhttps://www.revistas.unisinos.br/index.php/neotropical/article/download/nbc.2011.62.02/519/4862\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/366068\n📷 Joey Santore (CC BY)"
+        },
+        "x": "🌴 Coco-de-pedra (Syagrus glaucescens)\n\n💡 Com imagens de satélite e dados de relevo, cientistas criaram um mapa que acertou onde a palmeira vive em quase 88% dos casos.",
+        "threads": "🌴 Coco-de-pedra\n🔬 Syagrus glaucescens\n🌳 Cerrado\n\n💡 O modelo cruzou altitude, inclinação, geologia e cobertura do solo. Dos pontos de ocorrência usados no teste, 87,6% caíram em áreas de probabilidade muito alta, e todos os 24 pontos sem a palmeira caíram em áreas de probabilidade zero.",
+        "mastodon": "🌴 Coco-de-pedra\n🔬 Syagrus glaucescens\n🌳 Cerrado\n\n💡 O modelo cruzou altitude, inclinação, geologia e cobertura do solo. Dos pontos de ocorrência usados no teste, 87,6% caíram em áreas de probabilidade muito alta, e todos os 24 pontos sem a palmeira caíram em áreas de probabilidade zero.\n\n#BiodiversidadeBrasileira #Plantas #Cerrado",
+        "instagram": "🌴 Coco-de-pedra\n🔬 Syagrus glaucescens\n🌳 Cerrado\n\n💡 O modelo cruzou altitude, inclinação, geologia e cobertura do solo. Dos pontos de ocorrência usados no teste, 87,6% caíram em áreas de probabilidade muito alta, e todos os 24 pontos sem a palmeira caíram em áreas de probabilidade zero.\n\n📚 Fontes:\nNeotropical Biology and Conservation (2011): https://www.revistas.unisinos.br/index.php/neotropical/article/download/nbc.2011.62.02/519/4862\n📷 Joey Santore (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Cerrado"
+      }
+    },
+    {
+      "id": "coco-de-pedra-08",
+      "categoria": "reproducao",
+      "curto": "Cultivadas num jardim botânico, as palmeiras deram em média três vezes mais flores femininas do que na natureza.",
+      "longo": "No Jardim Botânico Inhotim, cada cacho teve em média cerca de 290 flores femininas, contra 92 na Serra do Cipó. Mesmo assim, a perda de frutos por aborto natural não foi diferente entre os dois lugares.",
+      "fontes": [
+        {
+          "titulo": "UFMG – dissertação (Trevisani, 2017)",
+          "url": "https://repositorio.ufmg.br/bitstream/1843/55957/1/Dissertacao_NayaraVieiraTrevisani_2017_pos-defesa.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trevisani 2017, Resultados: flores pistiladas por inflorescência ex situ 289,9 (±147,0) e in situ 92,2 (±25,9); estaminadas 1159,0 e 760,5; diferença significativa; resumo: sem diferença significativa no aborto de frutos entre as áreas."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/102623176/large.jpg",
+          "alt": "Algumas palmeiras de troncos escuros e finos crescem entre rochas e arbustos, sob céu nublado. Uma delas tem um cacho de frutos pendurado logo abaixo das folhas, que são verde-escuras e divididas em segmentos.\n\nFoto: Bruno de Medeiros (CC BY), via iNaturalist: https://www.inaturalist.org/observations/63893479"
+        },
+        "bluesky": {
+          "principal": "🌴 Coco-de-pedra\n🔬 Syagrus glaucescens\n🌳 Cerrado\n\n💡 Cultivadas num jardim botânico, as palmeiras deram em média três vezes mais flores femininas do que na natureza.",
+          "resposta": "📚 Fonte: UFMG – dissertação (Trevisani, 2017)\nhttps://repositorio.ufmg.br/bitstream/1843/55957/1/Dissertacao_NayaraVieiraTrevisani_2017_pos-defesa.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/366068\n📷 Bruno de Medeiros (CC BY)"
+        },
+        "x": "🌴 Coco-de-pedra (Syagrus glaucescens)\n\n💡 Cultivadas num jardim botânico, as palmeiras deram em média três vezes mais flores femininas do que na natureza.",
+        "threads": "🌴 Coco-de-pedra\n🔬 Syagrus glaucescens\n🌳 Cerrado\n\n💡 No Jardim Botânico Inhotim, cada cacho teve em média cerca de 290 flores femininas, contra 92 na Serra do Cipó. Mesmo assim, a perda de frutos por aborto natural não foi diferente entre os dois lugares.",
+        "mastodon": "🌴 Coco-de-pedra\n🔬 Syagrus glaucescens\n🌳 Cerrado\n\n💡 No Jardim Botânico Inhotim, cada cacho teve em média cerca de 290 flores femininas, contra 92 na Serra do Cipó. Mesmo assim, a perda de frutos por aborto natural não foi diferente entre os dois lugares.\n\n#BiodiversidadeBrasileira #Plantas #Cerrado",
+        "instagram": "🌴 Coco-de-pedra\n🔬 Syagrus glaucescens\n🌳 Cerrado\n\n💡 No Jardim Botânico Inhotim, cada cacho teve em média cerca de 290 flores femininas, contra 92 na Serra do Cipó. Mesmo assim, a perda de frutos por aborto natural não foi diferente entre os dois lugares.\n\n📚 Fontes:\nUFMG – dissertação (Trevisani, 2017): https://repositorio.ufmg.br/bitstream/1843/55957/1/Dissertacao_NayaraVieiraTrevisani_2017_pos-defesa.pdf\n📷 Bruno de Medeiros (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Cerrado"
+      }
+    },
+    {
+      "id": "coco-de-pedra-09",
+      "categoria": "curiosidade",
+      "curto": "Em 2023, cientistas descreveram uma parente nova desta palmeira, escondida no Parque Estadual da Serra do Cabral (MG).",
+      "longo": "Ela entrou no chamado complexo Syagrus glaucescens, um grupo de palmeiras parecidas do Espinhaço que já incluía S. duartei e S. evansiana. A nova espécie foi avaliada como Em Perigo pelos critérios da IUCN.",
+      "fontes": [
+        {
+          "titulo": "Edinburgh Journal of Botany (2023)",
+          "url": "https://journals.rbge.org.uk/ejb/article/view/1974"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Sant'Anna-Santos, Carvalho & Soffiatti 2023, 'A new rupicolous palm from the campos rupestres' (Edinb. J. Bot. 80): quarta espécie do complexo S. glaucescens (com S. duartei, S. glaucescens e S. evansiana); palavras-chave citam Syagrus aristeae e o Parque Estadual da Serra do Cabral; avaliação IUCN Endangered. O resumo não diz o nome explicitamente: o nome S. aristeae ficou fora do texto. | validador: conferido na fonte"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/298724710/large.jpeg",
+          "alt": "Uma palmeira de tronco único e estreito, coberto de bases de folhas velhas, cresce diante de uma grande rocha escura. As folhas compridas, divididas em muitos segmentos, abrem-se contra o céu azul, e ao redor há vegetação baixa e seca de campo rupestre.\n\nFoto: Joey Santore (CC BY), via iNaturalist: https://www.inaturalist.org/observations/172105259"
+        },
+        "bluesky": {
+          "principal": "🌴 Coco-de-pedra\n🔬 Syagrus glaucescens\n🌳 Cerrado\n\n💡 Em 2023, cientistas descreveram uma parente nova desta palmeira, escondida no Parque Estadual da Serra do Cabral (MG).",
+          "resposta": "📚 Fonte: Edinburgh Journal of Botany (2023)\nhttps://journals.rbge.org.uk/ejb/article/view/1974\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/366068\n📷 Joey Santore (CC BY)"
+        },
+        "x": "🌴 Coco-de-pedra (Syagrus glaucescens)\n\n💡 Em 2023, cientistas descreveram uma parente nova desta palmeira, escondida no Parque Estadual da Serra do Cabral (MG).",
+        "threads": "🌴 Coco-de-pedra\n🔬 Syagrus glaucescens\n🌳 Cerrado\n\n💡 Ela entrou no chamado complexo Syagrus glaucescens, um grupo de palmeiras parecidas do Espinhaço que já incluía S. duartei e S. evansiana. A nova espécie foi avaliada como Em Perigo pelos critérios da IUCN.",
+        "mastodon": "🌴 Coco-de-pedra\n🔬 Syagrus glaucescens\n🌳 Cerrado\n\n💡 Ela entrou no chamado complexo Syagrus glaucescens, um grupo de palmeiras parecidas do Espinhaço que já incluía S. duartei e S. evansiana. A nova espécie foi avaliada como Em Perigo pelos critérios da IUCN.\n\n#BiodiversidadeBrasileira #Plantas #Cerrado",
+        "instagram": "🌴 Coco-de-pedra\n🔬 Syagrus glaucescens\n🌳 Cerrado\n\n💡 Ela entrou no chamado complexo Syagrus glaucescens, um grupo de palmeiras parecidas do Espinhaço que já incluía S. duartei e S. evansiana. A nova espécie foi avaliada como Em Perigo pelos critérios da IUCN.\n\n📚 Fontes:\nEdinburgh Journal of Botany (2023): https://journals.rbge.org.uk/ejb/article/view/1974\n📷 Joey Santore (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Cerrado"
+      }
+    },
+    {
+      "id": "coco-de-pedra-10",
+      "categoria": "habitat",
+      "curto": "Vive num solo arenoso, raso e pobre, que segura pouca água e é cheio de alumínio, um ambiente duro para plantas.",
+      "longo": "Nos campos rupestres da Serra do Espinhaço, os invernos são secos e os verões chuvosos. Ilhas de rocha de quartzito ficam cercadas de campo, e arbustos e pequenas árvores se fixam nas fendas, onde se acumula matéria orgânica.",
+      "fontes": [
+        {
+          "titulo": "Neotropical Biology and Conservation (2011)",
+          "url": "https://www.revistas.unisinos.br/index.php/neotropical/article/download/nbc.2011.62.02/519/4862"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Miola et al. 2011, Study area: solo 'sandy, shallow and nutrient poor, presenting low water holding capacity, low pH and high aluminum concentration'; clima Cwb com inverno seco e verão chuvoso; ilhas de afloramentos de quartzito com arbustos enraizados nas fendas ricas em matéria orgânica. | validador: conferido na fonte"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/102623176/large.jpg",
+          "alt": "Algumas palmeiras de troncos escuros e finos crescem entre rochas e arbustos, sob céu nublado. Uma delas tem um cacho de frutos pendurado logo abaixo das folhas, que são verde-escuras e divididas em segmentos.\n\nFoto: Bruno de Medeiros (CC BY), via iNaturalist: https://www.inaturalist.org/observations/63893479"
+        },
+        "bluesky": {
+          "principal": "🌴 Coco-de-pedra\n🔬 Syagrus glaucescens\n🌳 Cerrado\n\n💡 Vive num solo arenoso, raso e pobre, que segura pouca água e é cheio de alumínio, um ambiente duro para plantas.",
+          "resposta": "📚 Fonte: Neotropical Biology and Conservation (2011)\nhttps://www.revistas.unisinos.br/index.php/neotropical/article/download/nbc.2011.62.02/519/4862\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/366068\n📷 Bruno de Medeiros (CC BY)"
+        },
+        "x": "🌴 Coco-de-pedra (Syagrus glaucescens)\n\n💡 Vive num solo arenoso, raso e pobre, que segura pouca água e é cheio de alumínio, um ambiente duro para plantas.",
+        "threads": "🌴 Coco-de-pedra\n🔬 Syagrus glaucescens\n🌳 Cerrado\n\n💡 Nos campos rupestres da Serra do Espinhaço, os invernos são secos e os verões chuvosos. Ilhas de rocha de quartzito ficam cercadas de campo, e arbustos e pequenas árvores se fixam nas fendas, onde se acumula matéria orgânica.",
+        "mastodon": "🌴 Coco-de-pedra\n🔬 Syagrus glaucescens\n🌳 Cerrado\n\n💡 Nos campos rupestres da Serra do Espinhaço, os invernos são secos e os verões chuvosos. Ilhas de rocha de quartzito ficam cercadas de campo, e arbustos e pequenas árvores se fixam nas fendas, onde se acumula matéria orgânica.\n\n#BiodiversidadeBrasileira #Plantas #Cerrado",
+        "instagram": "🌴 Coco-de-pedra\n🔬 Syagrus glaucescens\n🌳 Cerrado\n\n💡 Nos campos rupestres da Serra do Espinhaço, os invernos são secos e os verões chuvosos. Ilhas de rocha de quartzito ficam cercadas de campo, e arbustos e pequenas árvores se fixam nas fendas, onde se acumula matéria orgânica.\n\n📚 Fontes:\nNeotropical Biology and Conservation (2011): https://www.revistas.unisinos.br/index.php/neotropical/article/download/nbc.2011.62.02/519/4862\n📷 Bruno de Medeiros (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Cerrado"
+      }
+    },
+    {
+      "id": "coco-de-pedra-11",
+      "categoria": "reproducao",
+      "curto": "O fruto se forma com três sementes, mas no fruto que pesquisadoras acompanharam só uma cresceu; as outras duas abortaram.",
+      "longo": "Cortes do fruto ao microscópio mostraram uma semente se desenvolvendo e duas degenerando, com acúmulo de compostos fenólicos ao redor. Na natureza, a maior parte das flores e frutos desta palmeira se perde por aborto ou é comida por larvas de insetos.",
+      "fontes": [
+        {
+          "titulo": "UFMG – dissertação (Trevisani, 2017)",
+          "url": "https://repositorio.ufmg.br/bitstream/1843/55957/1/Dissertacao_NayaraVieiraTrevisani_2017_pos-defesa.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trevisani 2017, Fig. 4 (fruto em maturação, desenvolvimento normal): 'uma semente em formação e duas outras abortando', lóculos colapsados com fenólicos; Resumo: 'a maior parte das flores e frutos produzidos são perdidos por aborto natural ou predação'; frutos predados com larva de inseto na cavidade da semente; ovário com três óvulos (frutos abortados com 'três sementes em degeneração')."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/298724710/large.jpeg",
+          "alt": "Uma palmeira de tronco único e estreito, coberto de bases de folhas velhas, cresce diante de uma grande rocha escura. As folhas compridas, divididas em muitos segmentos, abrem-se contra o céu azul, e ao redor há vegetação baixa e seca de campo rupestre.\n\nFoto: Joey Santore (CC BY), via iNaturalist: https://www.inaturalist.org/observations/172105259"
+        },
+        "bluesky": {
+          "principal": "🌴 Coco-de-pedra\n🔬 Syagrus glaucescens\n🌳 Cerrado\n\n💡 O fruto se forma com três sementes, mas no fruto que pesquisadoras acompanharam só uma cresceu; as outras duas abortaram.",
+          "resposta": "📚 Fonte: UFMG – dissertação (Trevisani, 2017)\nhttps://repositorio.ufmg.br/bitstream/1843/55957/1/Dissertacao_NayaraVieiraTrevisani_2017_pos-defesa.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/366068\n📷 Joey Santore (CC BY)"
+        },
+        "x": "🌴 Coco-de-pedra (Syagrus glaucescens)\n\n💡 O fruto se forma com três sementes, mas no fruto que pesquisadoras acompanharam só uma cresceu; as outras duas abortaram.",
+        "threads": "🌴 Coco-de-pedra\n🔬 Syagrus glaucescens\n🌳 Cerrado\n\n💡 Cortes do fruto ao microscópio mostraram uma semente se desenvolvendo e duas degenerando, com acúmulo de compostos fenólicos ao redor. Na natureza, a maior parte das flores e frutos desta palmeira se perde por aborto ou é comida por larvas de insetos.",
+        "mastodon": "🌴 Coco-de-pedra\n🔬 Syagrus glaucescens\n🌳 Cerrado\n\n💡 Cortes do fruto ao microscópio mostraram uma semente se desenvolvendo e duas degenerando, com acúmulo de compostos fenólicos ao redor. Na natureza, a maior parte das flores e frutos desta palmeira se perde por aborto ou é comida por larvas de insetos.\n\n#BiodiversidadeBrasileira #Plantas #Cerrado",
+        "instagram": "🌴 Coco-de-pedra\n🔬 Syagrus glaucescens\n🌳 Cerrado\n\n💡 Cortes do fruto ao microscópio mostraram uma semente se desenvolvendo e duas degenerando, com acúmulo de compostos fenólicos ao redor. Na natureza, a maior parte das flores e frutos desta palmeira se perde por aborto ou é comida por larvas de insetos.\n\n📚 Fontes:\nUFMG – dissertação (Trevisani, 2017): https://repositorio.ufmg.br/bitstream/1843/55957/1/Dissertacao_NayaraVieiraTrevisani_2017_pos-defesa.pdf\n📷 Joey Santore (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Cerrado"
+      }
+    },
+    {
+      "id": "coco-de-pedra-12",
+      "categoria": "ciencia",
+      "curto": "Há décadas os botânicos discutem se as palmeiras do Cipó e as de Diamantina são uma espécie só ou duas.",
+      "longo": "Em 1987, um botânico separou as plantas em S. glaucescens, de Diamantina, e S. duartei, da Serra do Cipó. Em 2001 elas foram reunidas numa só espécie, mas as diferenças de solo, clima e forma entre as regiões mantêm a dúvida viva, e faltam estudos genéticos.",
+      "fontes": [
+        {
+          "titulo": "Neotropical Biology and Conservation (2011)",
+          "url": "https://www.revistas.unisinos.br/index.php/neotropical/article/download/nbc.2011.62.02/519/4862"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Miola et al. 2011: Glassman (1987) dividiu em S. glaucescens (Diamantina) e S. duartei (Serra do Cipó); Marcato & Pirani (2001) uniram; a união 'was not based on any genetic analyses'; diferenças de solo, temperatura e chuva entre as regiões reforçam a dicotomia. | validador: conferido na fonte"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/102623176/large.jpg",
+          "alt": "Algumas palmeiras de troncos escuros e finos crescem entre rochas e arbustos, sob céu nublado. Uma delas tem um cacho de frutos pendurado logo abaixo das folhas, que são verde-escuras e divididas em segmentos.\n\nFoto: Bruno de Medeiros (CC BY), via iNaturalist: https://www.inaturalist.org/observations/63893479"
+        },
+        "bluesky": {
+          "principal": "🌴 Coco-de-pedra\n🔬 Syagrus glaucescens\n🌳 Cerrado\n\n💡 Há décadas os botânicos discutem se as palmeiras do Cipó e as de Diamantina são uma espécie só ou duas.",
+          "resposta": "📚 Fonte: Neotropical Biology and Conservation (2011)\nhttps://www.revistas.unisinos.br/index.php/neotropical/article/download/nbc.2011.62.02/519/4862\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/366068\n📷 Bruno de Medeiros (CC BY)"
+        },
+        "x": "🌴 Coco-de-pedra (Syagrus glaucescens)\n\n💡 Há décadas os botânicos discutem se as palmeiras do Cipó e as de Diamantina são uma espécie só ou duas.",
+        "threads": "🌴 Coco-de-pedra\n🔬 Syagrus glaucescens\n🌳 Cerrado\n\n💡 Em 1987, um botânico separou as plantas em S. glaucescens, de Diamantina, e S. duartei, da Serra do Cipó. Em 2001 elas foram reunidas numa só espécie, mas as diferenças de solo, clima e forma entre as regiões mantêm a dúvida viva, e faltam estudos genéticos.",
+        "mastodon": "🌴 Coco-de-pedra\n🔬 Syagrus glaucescens\n🌳 Cerrado\n\n💡 Em 1987, um botânico separou as plantas em S. glaucescens, de Diamantina, e S. duartei, da Serra do Cipó. Em 2001 elas foram reunidas numa só espécie, mas as diferenças de solo, clima e forma entre as regiões mantêm a dúvida viva, e faltam estudos genéticos.\n\n#BiodiversidadeBrasileira #Plantas #Cerrado",
+        "instagram": "🌴 Coco-de-pedra\n🔬 Syagrus glaucescens\n🌳 Cerrado\n\n💡 Em 1987, um botânico separou as plantas em S. glaucescens, de Diamantina, e S. duartei, da Serra do Cipó. Em 2001 elas foram reunidas numa só espécie, mas as diferenças de solo, clima e forma entre as regiões mantêm a dúvida viva, e faltam estudos genéticos.\n\n📚 Fontes:\nNeotropical Biology and Conservation (2011): https://www.revistas.unisinos.br/index.php/neotropical/article/download/nbc.2011.62.02/519/4862\n📷 Bruno de Medeiros (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Cerrado"
+      }
+    },
+    {
+      "id": "coco-de-pedra-13",
+      "categoria": "curiosidade",
+      "curto": "Outra parente, descrita em 2025, tem uma flor com só duas sépalas, algo nunca registrado antes no gênero.",
+      "longo": "A Syagrus harenae vive na Serra do Ambrósio, no Planalto de Diamantina, em solos arenosos. É pequena, tem cachos e frutos amarelo-alaranjados e foi avaliada como Criticamente em Perigo.",
+      "fontes": [
+        {
+          "titulo": "Plant Ecology and Evolution (2025)",
+          "url": "https://agris.fao.org/search/es/records/682f1c59d0cf3796e62117d5"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Registro AGRIS do artigo 'Hidden in the mountain: a new rare Syagrus (Arecaceae) with morphological novelties' (Plant Ecol. Evol. 158(1): 63-81, 2025): S. harenae, complexo S. glaucescens, Serra do Ambrósio (carrasco em solo arenoso); 'two sepals, the first reported in Syagrus'; inflorescências e frutos amarelo-alaranjados; Criticamente em Perigo. | validador: conferido na fonte"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/298724710/large.jpeg",
+          "alt": "Uma palmeira de tronco único e estreito, coberto de bases de folhas velhas, cresce diante de uma grande rocha escura. As folhas compridas, divididas em muitos segmentos, abrem-se contra o céu azul, e ao redor há vegetação baixa e seca de campo rupestre.\n\nFoto: Joey Santore (CC BY), via iNaturalist: https://www.inaturalist.org/observations/172105259"
+        },
+        "bluesky": {
+          "principal": "🌴 Coco-de-pedra\n🔬 Syagrus glaucescens\n🌳 Cerrado\n\n💡 Outra parente, descrita em 2025, tem uma flor com só duas sépalas, algo nunca registrado antes no gênero.",
+          "resposta": "📚 Fonte: Plant Ecology and Evolution (2025)\nhttps://agris.fao.org/search/es/records/682f1c59d0cf3796e62117d5\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/366068\n📷 Joey Santore (CC BY)"
+        },
+        "x": "🌴 Coco-de-pedra (Syagrus glaucescens)\n\n💡 Outra parente, descrita em 2025, tem uma flor com só duas sépalas, algo nunca registrado antes no gênero.",
+        "threads": "🌴 Coco-de-pedra\n🔬 Syagrus glaucescens\n🌳 Cerrado\n\n💡 A Syagrus harenae vive na Serra do Ambrósio, no Planalto de Diamantina, em solos arenosos. É pequena, tem cachos e frutos amarelo-alaranjados e foi avaliada como Criticamente em Perigo.",
+        "mastodon": "🌴 Coco-de-pedra\n🔬 Syagrus glaucescens\n🌳 Cerrado\n\n💡 A Syagrus harenae vive na Serra do Ambrósio, no Planalto de Diamantina, em solos arenosos. É pequena, tem cachos e frutos amarelo-alaranjados e foi avaliada como Criticamente em Perigo.\n\n#BiodiversidadeBrasileira #Plantas #Cerrado",
+        "instagram": "🌴 Coco-de-pedra\n🔬 Syagrus glaucescens\n🌳 Cerrado\n\n💡 A Syagrus harenae vive na Serra do Ambrósio, no Planalto de Diamantina, em solos arenosos. É pequena, tem cachos e frutos amarelo-alaranjados e foi avaliada como Criticamente em Perigo.\n\n📚 Fontes:\nPlant Ecology and Evolution (2025): https://agris.fao.org/search/es/records/682f1c59d0cf3796e62117d5\n📷 Joey Santore (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Cerrado"
+      }
+    },
+    {
+      "id": "coco-de-pedra-14",
+      "categoria": "aparencia",
+      "curto": "É uma palmeira pequena, de tronco único, que chega a no máximo cerca de 4 metros de altura.",
+      "longo": "Por isso é chamada de arbusto-palmeira em estudos em inglês. Pertence ao mesmo gênero do jerivá, o Syagrus, e cada planta tem um caule só.",
+      "fontes": [
+        {
+          "titulo": "Neotropical Biology and Conservation (2011)",
+          "url": "https://www.revistas.unisinos.br/index.php/neotropical/article/download/nbc.2011.62.02/519/4862"
+        },
+        {
+          "titulo": "UFMG – dissertação (Trevisani, 2017)",
+          "url": "https://repositorio.ufmg.br/bitstream/1843/55957/1/Dissertacao_NayaraVieiraTrevisani_2017_pos-defesa.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Miola et al. 2011: 'palm shrub', 'small palm of up to 4 m height, presenting single individuals'; Trevisani 2017: 'plantas com até 4m de altura, solitárias'. O jerivá (Syagrus romanzoffiana) é do mesmo gênero pelo nome científico (arquivo jeriva.json). | validador: conferido na fonte"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/102623176/large.jpg",
+          "alt": "Algumas palmeiras de troncos escuros e finos crescem entre rochas e arbustos, sob céu nublado. Uma delas tem um cacho de frutos pendurado logo abaixo das folhas, que são verde-escuras e divididas em segmentos.\n\nFoto: Bruno de Medeiros (CC BY), via iNaturalist: https://www.inaturalist.org/observations/63893479"
+        },
+        "bluesky": {
+          "principal": "🌴 Coco-de-pedra\n🔬 Syagrus glaucescens\n🌳 Cerrado\n\n💡 É uma palmeira pequena, de tronco único, que chega a no máximo cerca de 4 metros de altura.",
+          "resposta": "📚 Fonte: Neotropical Biology and Conservation (2011)\nhttps://www.revistas.unisinos.br/index.php/neotropical/article/download/nbc.2011.62.02/519/4862\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/366068\n📷 Bruno de Medeiros (CC BY)"
+        },
+        "x": "🌴 Coco-de-pedra (Syagrus glaucescens)\n\n💡 É uma palmeira pequena, de tronco único, que chega a no máximo cerca de 4 metros de altura.",
+        "threads": "🌴 Coco-de-pedra\n🔬 Syagrus glaucescens\n🌳 Cerrado\n\n💡 Por isso é chamada de arbusto-palmeira em estudos em inglês. Pertence ao mesmo gênero do jerivá, o Syagrus, e cada planta tem um caule só.",
+        "mastodon": "🌴 Coco-de-pedra\n🔬 Syagrus glaucescens\n🌳 Cerrado\n\n💡 Por isso é chamada de arbusto-palmeira em estudos em inglês. Pertence ao mesmo gênero do jerivá, o Syagrus, e cada planta tem um caule só.\n\n#BiodiversidadeBrasileira #Plantas #Cerrado",
+        "instagram": "🌴 Coco-de-pedra\n🔬 Syagrus glaucescens\n🌳 Cerrado\n\n💡 Por isso é chamada de arbusto-palmeira em estudos em inglês. Pertence ao mesmo gênero do jerivá, o Syagrus, e cada planta tem um caule só.\n\n📚 Fontes:\nNeotropical Biology and Conservation (2011): https://www.revistas.unisinos.br/index.php/neotropical/article/download/nbc.2011.62.02/519/4862\nUFMG – dissertação (Trevisani, 2017): https://repositorio.ufmg.br/bitstream/1843/55957/1/Dissertacao_NayaraVieiraTrevisani_2017_pos-defesa.pdf\n📷 Bruno de Medeiros (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Cerrado"
+      }
+    },
+    {
+      "id": "coco-de-pedra-15",
+      "categoria": "conservacao",
+      "curto": "Proteger a palmeira no lugar onde nasce também protege quem a poliniza, quem espalha suas sementes e até quem come seus frutos.",
+      "longo": "Coleções em jardins botânicos ajudam, mas a conservação no ambiente natural mantém as relações com os outros seres vivos. E a perda de habitat reduz os animais que dispersam sementes, o que prejudica principalmente palmeiras de sementes grandes.",
+      "fontes": [
+        {
+          "titulo": "UFMG – dissertação (Trevisani, 2017)",
+          "url": "https://repositorio.ufmg.br/bitstream/1843/55957/1/Dissertacao_NayaraVieiraTrevisani_2017_pos-defesa.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trevisani 2017, Introdução: conservação in situ favorece 'polinizadores, dispersores e predadores destas espécies' (Leite 1993) e parece o método ideal a longo prazo; perda de habitat diminui dispersores e prejudica palmeiras de sementes grandes (Galetti et al. 2006)."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/298724710/large.jpeg",
+          "alt": "Uma palmeira de tronco único e estreito, coberto de bases de folhas velhas, cresce diante de uma grande rocha escura. As folhas compridas, divididas em muitos segmentos, abrem-se contra o céu azul, e ao redor há vegetação baixa e seca de campo rupestre.\n\nFoto: Joey Santore (CC BY), via iNaturalist: https://www.inaturalist.org/observations/172105259"
+        },
+        "bluesky": {
+          "principal": "🌴 Coco-de-pedra\n🔬 Syagrus glaucescens\n🌳 Cerrado\n\n💡 Proteger a palmeira no lugar onde nasce também protege quem a poliniza, quem espalha suas sementes e até quem come seus frutos.",
+          "resposta": "📚 Fonte: UFMG – dissertação (Trevisani, 2017)\nhttps://repositorio.ufmg.br/bitstream/1843/55957/1/Dissertacao_NayaraVieiraTrevisani_2017_pos-defesa.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/366068\n📷 Joey Santore (CC BY)"
+        },
+        "x": "🌴 Coco-de-pedra (Syagrus glaucescens)\n\n💡 Proteger a palmeira no lugar onde nasce também protege quem a poliniza, quem espalha suas sementes e até quem come seus frutos.",
+        "threads": "🌴 Coco-de-pedra\n🔬 Syagrus glaucescens\n🌳 Cerrado\n\n💡 Coleções em jardins botânicos ajudam, mas a conservação no ambiente natural mantém as relações com os outros seres vivos. E a perda de habitat reduz os animais que dispersam sementes, o que prejudica principalmente palmeiras de sementes grandes.",
+        "mastodon": "🌴 Coco-de-pedra\n🔬 Syagrus glaucescens\n🌳 Cerrado\n\n💡 Coleções em jardins botânicos ajudam, mas a conservação no ambiente natural mantém as relações com os outros seres vivos. E a perda de habitat reduz os animais que dispersam sementes, o que prejudica principalmente palmeiras de sementes grandes.\n\n#BiodiversidadeBrasileira #Plantas #Cerrado",
+        "instagram": "🌴 Coco-de-pedra\n🔬 Syagrus glaucescens\n🌳 Cerrado\n\n💡 Coleções em jardins botânicos ajudam, mas a conservação no ambiente natural mantém as relações com os outros seres vivos. E a perda de habitat reduz os animais que dispersam sementes, o que prejudica principalmente palmeiras de sementes grandes.\n\n📚 Fontes:\nUFMG – dissertação (Trevisani, 2017): https://repositorio.ufmg.br/bitstream/1843/55957/1/Dissertacao_NayaraVieiraTrevisani_2017_pos-defesa.pdf\n📷 Joey Santore (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Cerrado"
+      }
+    },
+    {
+      "id": "coco-de-pedra-16",
+      "categoria": "reproducao",
+      "curto": "Na natureza, há uma época de pico em que quase metade das palmeiras está com frutos ao mesmo tempo.",
+      "longo": "Já na coleção cultivada no Jardim Botânico Inhotim, observações indicaram que poucos frutos chegavam a amadurecer, algo também visto em outras palmeiras do mesmo gênero.",
+      "fontes": [
+        {
+          "titulo": "UFMG – dissertação (Trevisani, 2017)",
+          "url": "https://repositorio.ufmg.br/bitstream/1843/55957/1/Dissertacao_NayaraVieiraTrevisani_2017_pos-defesa.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trevisani 2017, Introdução: estudo fenológico in situ 'aponta um pico de frutificação, no qual quase metade dos indivíduos estudados ... foram encontrados frutificando' (Miola et al. 2010); ex situ no JBI, 'baixo percentual de formação de frutos maduros', como em S. deflexa, S. microphylla e S. werdermannii."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/102623176/large.jpg",
+          "alt": "Algumas palmeiras de troncos escuros e finos crescem entre rochas e arbustos, sob céu nublado. Uma delas tem um cacho de frutos pendurado logo abaixo das folhas, que são verde-escuras e divididas em segmentos.\n\nFoto: Bruno de Medeiros (CC BY), via iNaturalist: https://www.inaturalist.org/observations/63893479"
+        },
+        "bluesky": {
+          "principal": "🌴 Coco-de-pedra\n🔬 Syagrus glaucescens\n🌳 Cerrado\n\n💡 Na natureza, há uma época de pico em que quase metade das palmeiras está com frutos ao mesmo tempo.",
+          "resposta": "📚 Fonte: UFMG – dissertação (Trevisani, 2017)\nhttps://repositorio.ufmg.br/bitstream/1843/55957/1/Dissertacao_NayaraVieiraTrevisani_2017_pos-defesa.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/366068\n📷 Bruno de Medeiros (CC BY)"
+        },
+        "x": "🌴 Coco-de-pedra (Syagrus glaucescens)\n\n💡 Na natureza, há uma época de pico em que quase metade das palmeiras está com frutos ao mesmo tempo.",
+        "threads": "🌴 Coco-de-pedra\n🔬 Syagrus glaucescens\n🌳 Cerrado\n\n💡 Já na coleção cultivada no Jardim Botânico Inhotim, observações indicaram que poucos frutos chegavam a amadurecer, algo também visto em outras palmeiras do mesmo gênero.",
+        "mastodon": "🌴 Coco-de-pedra\n🔬 Syagrus glaucescens\n🌳 Cerrado\n\n💡 Já na coleção cultivada no Jardim Botânico Inhotim, observações indicaram que poucos frutos chegavam a amadurecer, algo também visto em outras palmeiras do mesmo gênero.\n\n#BiodiversidadeBrasileira #Plantas #Cerrado",
+        "instagram": "🌴 Coco-de-pedra\n🔬 Syagrus glaucescens\n🌳 Cerrado\n\n💡 Já na coleção cultivada no Jardim Botânico Inhotim, observações indicaram que poucos frutos chegavam a amadurecer, algo também visto em outras palmeiras do mesmo gênero.\n\n📚 Fontes:\nUFMG – dissertação (Trevisani, 2017): https://repositorio.ufmg.br/bitstream/1843/55957/1/Dissertacao_NayaraVieiraTrevisani_2017_pos-defesa.pdf\n📷 Bruno de Medeiros (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Cerrado"
+      }
+    },
+    {
+      "id": "coco-de-pedra-17",
+      "categoria": "curiosidade",
+      "curto": "O gênero desta palmeira tem cerca de 65 espécies, e 57 delas ocorrem no Brasil.",
+      "longo": "As Syagrus são nativas da América do Sul e têm só uma espécie no Caribe. A maioria vive em regiões secas ou semiáridas, como o coco-de-pedra, que enfrenta o inverno seco das serras mineiras.",
+      "fontes": [
+        {
+          "titulo": "UFMG – dissertação (Trevisani, 2017)",
+          "url": "https://repositorio.ufmg.br/bitstream/1843/55957/1/Dissertacao_NayaraVieiraTrevisani_2017_pos-defesa.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trevisani 2017, 'Espécie avaliada': gênero nativo do Caribe (uma espécie) e da América do Sul; 65 espécies mais duas subespécies, 57 no Brasil (Noblick 2017), maioria em regiões áridas ou semiáridas (Dransfield et al. 2008). Contagem de 2017: pode ter mudado com espécies novas."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/298724710/large.jpeg",
+          "alt": "Uma palmeira de tronco único e estreito, coberto de bases de folhas velhas, cresce diante de uma grande rocha escura. As folhas compridas, divididas em muitos segmentos, abrem-se contra o céu azul, e ao redor há vegetação baixa e seca de campo rupestre.\n\nFoto: Joey Santore (CC BY), via iNaturalist: https://www.inaturalist.org/observations/172105259"
+        },
+        "bluesky": {
+          "principal": "🌴 Coco-de-pedra\n🔬 Syagrus glaucescens\n🌳 Cerrado\n\n💡 O gênero desta palmeira tem cerca de 65 espécies, e 57 delas ocorrem no Brasil.",
+          "resposta": "📚 Fonte: UFMG – dissertação (Trevisani, 2017)\nhttps://repositorio.ufmg.br/bitstream/1843/55957/1/Dissertacao_NayaraVieiraTrevisani_2017_pos-defesa.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/366068\n📷 Joey Santore (CC BY)"
+        },
+        "x": "🌴 Coco-de-pedra (Syagrus glaucescens)\n\n💡 O gênero desta palmeira tem cerca de 65 espécies, e 57 delas ocorrem no Brasil.",
+        "threads": "🌴 Coco-de-pedra\n🔬 Syagrus glaucescens\n🌳 Cerrado\n\n💡 As Syagrus são nativas da América do Sul e têm só uma espécie no Caribe. A maioria vive em regiões secas ou semiáridas, como o coco-de-pedra, que enfrenta o inverno seco das serras mineiras.",
+        "mastodon": "🌴 Coco-de-pedra\n🔬 Syagrus glaucescens\n🌳 Cerrado\n\n💡 As Syagrus são nativas da América do Sul e têm só uma espécie no Caribe. A maioria vive em regiões secas ou semiáridas, como o coco-de-pedra, que enfrenta o inverno seco das serras mineiras.\n\n#BiodiversidadeBrasileira #Plantas #Cerrado",
+        "instagram": "🌴 Coco-de-pedra\n🔬 Syagrus glaucescens\n🌳 Cerrado\n\n💡 As Syagrus são nativas da América do Sul e têm só uma espécie no Caribe. A maioria vive em regiões secas ou semiáridas, como o coco-de-pedra, que enfrenta o inverno seco das serras mineiras.\n\n📚 Fontes:\nUFMG – dissertação (Trevisani, 2017): https://repositorio.ufmg.br/bitstream/1843/55957/1/Dissertacao_NayaraVieiraTrevisani_2017_pos-defesa.pdf\n📷 Joey Santore (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Cerrado"
+      }
+    }
+  ],
+  "atualizado_em": "2026-12-10",
+  "inaturalist_taxon_id": 366068,
+  "ids": {
+    "jbrj": "26582",
+    "inaturalist": 366068,
+    "wikidata": "Q5465562"
+  }
+}

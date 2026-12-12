@@ -22,7 +22,7 @@ Marca: **Biodiversidade do Brasil**, `@biodiverbrasil`. Promessa da bio: "o lado
 | `artigo` | `a` ou `o` |
 | `cientifico` | nome científico **aceito hoje** (conferir na Flora e Funga do Brasil para plantas e fungos, e no Catálogo Taxonômico da Fauna do Brasil ou na IUCN para animais) |
 | `grupo` | `mamifero`, `ave`, `reptil`, `anfibio`, `peixe`, `inseto`, `invertebrado`, `fungo`, `arvore` ou `planta` |
-| `emoji` | 1 emoji que represente a espécie ou o grupo (🐆 🐺 🐒 🦜 🐦 🦅 🐊 🐢 🐍 🐸 🐟 🐋 🦋 🐝 🐜 🦀 🍄 🌳 🌲 🌸 🌵 🌴 🍇) |
+| `emoji` | 1 emoji que represente a espécie ou o grupo. Lista aceita (ampliada em 10/12/2026; fora dela o `montar.mjs` avisa): 🐆 🐺 🐒 🦜 🐦 🦅 🐊 🐢 🐍 🐸 🐟 🐋 🦋 🐝 🐜 🦀 🍄 🌳 🌲 🌸 🌵 🌴 🍇 🦎 🦈 🦉 🦐 🦌 🦝 🦦 🦫 🦔 🦥 🦨 🦇 🐀 🐁 🐿️ 🐬 🦭 🐙 🦑 🐌 🐞 🦗 🦟 🕷️ 🪸 🪼 🐠 🐡 🦆 🦢 🦩 🐓 🦚 🕊️ 🐾 🌿 🌱 🌾 🌺 🌼 🌻 🪷 🌹 🍃 🍂 🌰 🥥 🍍 🥭 🍌 🫐 🍒 🎋 🪴. Prefira o mais específico (🦎 para lagarto, 🦉 para coruja); 🐾 e 🌿 só quando nenhum outro servir |
 | `tipo` | `conhecida` (o público reconhece) ou `surpresa` (pouco conhecida e extraordinária). Vem da lista da seção 6 |
 | `outros_nomes` | outros nomes populares, inclusive os de origem indígena, se houver fonte |
 | `biomas` | só desta lista: `Amazônia`, `Caatinga`, `Cerrado`, `Mata Atlântica`, `Pampa`, `Pantanal`, `Marinho-costeiro`. Só onde ela ocorre naturalmente **hoje** |
@@ -32,6 +32,7 @@ Marca: **Biodiversidade do Brasil**, `@biodiverbrasil`. Promessa da bio: "o lado
 | `fotos` | 2 a 4 fotos (ver seção 4) |
 | `fatos` | 15 a 30 fatos, com meta de **20** (ver seção 3) |
 | `atualizado_em` | data no formato `AAAA-MM-DD` |
+| `ids` | `{ "jbrj", "gbif", "inaturalist", "wikidata" }`. **Preenchido por script** (`../../lotes/enriquecer.mjs`, a partir da base integrada); não escreva à mão |
 
 ### Campos de cada fato
 
@@ -41,9 +42,41 @@ Marca: **Biodiversidade do Brasil**, `@biodiverbrasil`. Promessa da bio: "o lado
 | `categoria` | `aparencia`, `comportamento`, `alimentacao`, `reproducao`, `habitat`, `papel-ecologico`, `recorde`, `curiosidade`, `cultura`, `ciencia`, `conservacao` ou `como-ajudar` |
 | `curto` | **1 frase**, de 60 a ~130 caracteres, que funciona sozinha. Vai depois do 💡 no Bluesky e no X. O post inteiro do Bluesky precisa caber em 300 caracteres, e o script avisa se passar |
 | `longo` | 2 a 4 frases (até ~300 caracteres) que contam o mesmo fato com contexto. Vai para Threads, Mastodon, Instagram e carrosséis |
-| `fontes` | lista de `{ "titulo", "url" }`. O 1º título vai no post, então use um **título curto** ("ICMBio – SALVE", "Embrapa", "Flora e Funga do Brasil", "Revista Pesquisa FAPESP") |
-| `verificacao` | `{ "status": "agente", "nota": "o que foi conferido e onde" }`. Status: `pendente` (não conferido), `agente` (um agente abriu a fonte e confirmou), `verificado` (uma segunda conferência independente confirmou), `humano` (uma pessoa conferiu) |
+| `fontes` | lista de `{ "titulo", "url", "trecho", "acessado_em" }`. O 1º título vai no post, então use um **título curto** ("ICMBio – SALVE", "Embrapa", "Flora e Funga do Brasil", "Revista Pesquisa FAPESP"). **`trecho`** (desde 10/12/2026): até ~25 palavras copiadas da fonte, no idioma original, que provam o núcleo do fato; é prova para a revisão, não vai para os posts. **`acessado_em`**: data em que a fonte foi aberta (`AAAA-MM-DD`). Fato novo sem trecho gera aviso no `montar.mjs` |
+| `verificacao` | `{ "status": "agente", "nota": "o que foi conferido e onde" }`. Status: `pendente` (não conferido), `agente` (um agente abriu a fonte e confirmou), `verificado` (uma segunda conferência independente confirmou), `humano` (uma pessoa conferiu). **Só `humano` publica** (`config.json`, decisão de 08/12/2026): o usuário confere tudo; agentes só sugerem, com fontes, para facilitar a decisão. A revisão é feita por sessões no Telegram (`../../revisao/LEIA-ME.md`); ao conferir, a nota do agente passa para `nota_agente` |
 | `posts` | gerado pelo `src/montar.mjs`. Não edite |
+
+### 1.1 Campos opcionais para jogos e fichas (07/12/2026)
+
+Três campos opcionais, pensados para jogos, RPG, carrosséis e o site. **O bot não publica nada deles.** Vieram da planilha "Enciclopédia Biodiversidade Brasileira" do Alef (`../../fontes/enciclopedia.json`). O `montar.mjs` confere o formato e exige fonte.
+
+- **`nomes_indigenas`**: lista de `{ "nome", "lingua", "povo", "significado", "fontes", "verificacao" }`. Precisa de `lingua` (ex.: "tupi antigo", "nheengatu", "guarani mbya") ou `povo`, e de fonte que diga aquele nome para aquela espécie. Não inventar grafia: copiar como a fonte escreve. `significado` só com fonte.
+- **`ficha`**: dados reais, cada um com a sua fonte. **Desde 10/12/2026 é preenchida por script** (`../../lotes/enriquecer.mjs`, a partir de `fontes/base/atributos.jsonl`: AnAge, AVONET, EltonTraits, SBMz, AmphiBIO, SquamBase, FishBase/SeaLifeBase), com `origem: "base"` e verificação `pendente`. Agentes não preenchem a ficha; o que uma pessoa ou agente escreveu antes (sem `origem: "base"`) nunca é apagado pelo script.
+  - `medidas`: lista de `{ "atributo", "min", "max", "valor", "unidade", "nota", "fontes" }`. Atributos usuais: `comprimento`, `altura`, `envergadura`, `peso`, `longevidade`, `filhotes_por_ninhada`, `gestacao`.
+  - `dieta`, `vida_social`, `habitat`, `reproducao`: `{ "valor", "fontes" }` (texto curto).
+  - `atividade`: `{ "valor", "fontes" }`, com `valor` = `diurna`, `noturna`, `crepuscular` ou `catemeral`.
+  - `verificacao`: igual à dos fatos.
+- **`rpg`** (criativo): `{ "nome_rpg", "classe", "habilidades", "fraquezas", "arte" }`. Cada habilidade é `{ "nome", "descricao", "baseada_em" }`, e `baseada_em` lista os ids dos fatos (`capivara-03`) ou campos da ficha (`ficha.vida_social`) que a inspiram: a habilidade é inventada, mas a biologia por trás tem fonte. `arte` aponta para os desenhos (ex.: `fontes/enciclopedia-imagens/capivara-rpg.png`).
+
+Exemplo:
+
+```json
+"nomes_indigenas": [
+  { "nome": "kapi'wara", "lingua": "tupi antigo", "significado": "comedor de capim",
+    "fontes": [{ "titulo": "Dicionário de tupi antigo (Navarro)", "url": "https://..." }],
+    "verificacao": { "status": "agente", "nota": "verbete conferido na fonte" } }
+],
+"ficha": {
+  "medidas": [{ "atributo": "peso", "min": 35, "max": 65, "unidade": "kg", "fontes": [{ "titulo": "...", "url": "https://..." }] }],
+  "atividade": { "valor": "crepuscular", "fontes": [{ "titulo": "...", "url": "https://..." }] },
+  "verificacao": { "status": "agente", "nota": "..." }
+},
+"rpg": {
+  "nome_rpg": "Capivara",
+  "habilidades": [{ "nome": "Conselho do Bando", "descricao": "Avisa o grupo de perigo com um latido", "baseada_em": ["capivara-05"] }]
+}
+```
+(Valores do exemplo são ilustrativos: não copiar sem fonte.)
 
 ---
 
@@ -57,13 +90,14 @@ Marca: **Biodiversidade do Brasil**, `@biodiverbrasil`. Promessa da bio: "o lado
    4. imprensa de ciência (Revista Pesquisa FAPESP, Ciência Hoje, ((o))eco, National Geographic Brasil);
    5. a Wikipédia **só como ponto de partida**: confirme em outra fonte e cite a outra.
 3. **Números com cuidado.** Use o que a fonte diz, com "cerca de", "até", "pode chegar a". Não arredonde para impressionar. Se as fontes divergem, use o valor mais conservador ou não use.
+3a. **Nada além do que a fonte diz (10/12/2026).** Cada afirmação do `curto` **e do `longo`** precisa estar na fonte: nada de adjetivo ("maiores e mais coloridos", "raros", "brilhante"), causa, lugar, parte do corpo ("sem contar a cauda"), duração ou generalização ("passa de geração em geração", "quase só") acrescentados por conta própria, nem troca de palavra que muda o sentido ("saguis do tráfico" quando a fonte diz "confiscados"). Se o `longo` ficar curto sem enfeite, deixe curto. Se o estudo é de outro país ou de outra espécie do gênero, diga isso no texto. Motivo: no estudo de 10/12/2026 (`../../lotes/ESTUDO-METODOLOGIA.md`, seção 8), 27% dos fatos tinham um detalhe assim.
 4. **Nada de mito como fato.** Lendas e crenças (boto que vira homem, coruja que dá azar) só entram na categoria `cultura`, ditas como lenda ("Segundo uma lenda amazônica…").
 5. **Sem humanizar.** Nada de "a planta sabe", "o animal decide", "ele ama". Quando usar uma metáfora, deixe claro que é metáfora.
 6. **Sem vilões e sem culpar o indivíduo.** Ameaças são questões de sistema (perda de habitat, tráfico, atropelamento, queimadas, poluição). Não chame bicho de "praga" nem de "perigoso" sem contexto. No caso de serpentes, fale do papel ecológico e da importância do soro.
 7. **Valores da marca:** encantar primeiro ("o lado extraordinário"), informar com precisão e convidar a cuidar ("Explore, admire e cuide"). Pelo menos 1 fato de `conservacao` e, quando houver uma ação real e simples, 1 de `como-ajudar` (por exemplo: não comprar animal silvestre, plantar nativas, reduzir a velocidade em estradas de área de fauna, usar o app iNaturalist).
 8. **Variedade.** Distribua pelas categorias, com no máximo 5 fatos da mesma. Nada de dois fatos que digam a mesma coisa com outras palavras. A ordem dos fatos no arquivo é a ordem de publicação: **comece pelos mais surpreendentes** e intercale as categorias.
 9. **Escrita.** Português do Brasil, frases diretas, sem jargão (ou explique o termo). O `curto` precisa funcionar sem o `longo`. Não comece todos os fatos com o nome da espécie, porque o cabeçalho do post já mostra o nome. Use no máximo 1 emoji dentro do texto do fato, e só se ajudar.
-10. **Direitos.** Não copie frases das fontes: escreva com suas palavras. Fotos só pela seção 4.
+10. **Direitos.** Não copie frases das fontes: escreva com suas palavras. A única cópia permitida é o `trecho` de prova (até ~25 palavras, entre os dados da fonte, nunca nos textos publicados). Fotos só pela seção 4.
 
 ---
 

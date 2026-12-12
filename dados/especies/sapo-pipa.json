@@ -1,0 +1,806 @@
+{
+  "id": "sapo-pipa",
+  "nome": "sapo-pipa",
+  "artigo": "o",
+  "cientifico": "Pipa pipa",
+  "grupo": "anfibio",
+  "emoji": "🐸",
+  "tipo": "surpresa",
+  "outros_nomes": [
+    "cururu-pé-de-pato"
+  ],
+  "biomas": [
+    "Amazônia"
+  ],
+  "endemica_brasil": false,
+  "status_brasil": {
+    "sigla": "LC",
+    "fonte": {
+      "titulo": "ICMBio – Livro Vermelho (via SiBBr)",
+      "url": "https://specieslist.sibbr.gov.br/speciesListItem/list/drt1572557301581"
+    },
+    "nota": "Pouco Preocupante (LC) na avaliação nacional do ICMBio de 2012, registrada no Livro Vermelho da Fauna Brasileira Ameaçada de Extinção (2018); conferido em 09/12/2026 na cópia local da lista do SiBBr (fontes/sibbr-cache), porque a página do SiBBr respondeu 403. Não consta da lista nacional de ameaçadas vigente (Portaria MMA 1.704/2026, conferida no PDF) nem das listas NT/DD 2026 do ICMBio. Biomas: só Amazônia, que é o que as fontes abertas sustentam (bacia amazônica); a base da Flora/Fauna do Brasil lista também GO, MT e TO, o que pode incluir áreas de Cerrado: conferir."
+  },
+  "fotos": [
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/58346290/large.jpeg",
+      "autor": "Rafael Bernhard",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/36865996",
+      "largura": 2048,
+      "altura": 1371,
+      "descricao": "Um sapo-pipa achatado, marrom-escuro com manchas e a pele coberta de pequenos grânulos, deitado sobre folhas molhadas no chão. Os dedos das patas dianteiras são longos e finos, e a cabeça é triangular."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/205327961/large.jpg",
+      "autor": "Whaldener Endo",
+      "licenca": "cc0",
+      "link": "https://www.inaturalist.org/observations/121345433",
+      "largura": 2048,
+      "altura": 1371,
+      "descricao": "Um sapo-pipa repousa em água rasa sobre o fundo de areia, com o corpo muito achatado, marrom com manchas escuras, e as patas abertas. Há algumas bolhas na superfície da água."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/611889986/large.jpg",
+      "autor": "Reuber Brandão",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/336687879",
+      "largura": 1632,
+      "altura": 1224,
+      "descricao": "Um sapo-pipa achatado e acinzentado, com a pele das costas cheia de pequenos grânulos, estende as patas sobre folhas caídas encharcadas. Os pés traseiros são largos, com membranas entre os dedos."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/561871677/large.jpg",
+      "autor": "Henrique Nogueira",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/311263620",
+      "largura": 2048,
+      "altura": 1365,
+      "descricao": "Um sapo-pipa marrom-claro, quase da cor da areia, descansa no fundo de uma poça rasa entre folhas e capim, com o corpo achatado e os dedos longos e finos abertos."
+    }
+  ],
+  "fatos": [
+    {
+      "categoria": "reproducao",
+      "curto": "Os filhotes do sapo-pipa nascem das costas da mãe: saem da pele dela já como sapinhos, sem passar pela fase de girino.",
+      "longo": "Os ovos afundam na pele das costas da fêmea em poucas horas, e cada um fica numa cavidade fechada por uma tampinha. De 12 a 20 semanas depois, saem sapinhos completos de cerca de 2 cm.",
+      "fontes": [
+        {
+          "titulo": "Animal Diversity Web",
+          "url": "https://animaldiversity.org/accounts/Pipa_pipa/"
+        },
+        {
+          "titulo": "National Geographic Brasil",
+          "url": "https://www.nationalgeographicbrasil.com/animais/sapo-pipa"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "ADW: ovos afundam na pele em horas, pele forma cisto com tampa córnea, filhotes saem após 12 a 20 semanas com cerca de 2 cm, desenvolvimento direto sem larva; NatGeo Brasil: bolsos de pele como favos de mel, saída após cerca de 3 a 4 meses (a NatGeo dá 1,2 cm para o filhote; usado o valor do ADW) | validador 09/12: conferido na fonte"
+      },
+      "id": "sapo-pipa-01",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/58346290/large.jpeg",
+          "alt": "Um sapo-pipa achatado, marrom-escuro com manchas e a pele coberta de pequenos grânulos, deitado sobre folhas molhadas no chão. Os dedos das patas dianteiras são longos e finos, e a cabeça é triangular.\n\nFoto: Rafael Bernhard (CC BY), via iNaturalist: https://www.inaturalist.org/observations/36865996"
+        },
+        "bluesky": {
+          "principal": "🐸 Sapo-pipa\n🔬 Pipa pipa\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Os filhotes do sapo-pipa nascem das costas da mãe: saem da pele dela já como sapinhos, sem passar pela fase de girino.",
+          "resposta": "📚 Fonte: Animal Diversity Web\nhttps://animaldiversity.org/accounts/Pipa_pipa/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/25462\n📷 Rafael Bernhard (CC BY)"
+        },
+        "x": "🐸 Sapo-pipa (Pipa pipa)\n\n💡 Os filhotes do sapo-pipa nascem das costas da mãe: saem da pele dela já como sapinhos, sem passar pela fase de girino.",
+        "threads": "🐸 Sapo-pipa\n🔬 Pipa pipa\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Os ovos afundam na pele das costas da fêmea em poucas horas, e cada um fica numa cavidade fechada por uma tampinha. De 12 a 20 semanas depois, saem sapinhos completos de cerca de 2 cm.",
+        "mastodon": "🐸 Sapo-pipa\n🔬 Pipa pipa\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Os ovos afundam na pele das costas da fêmea em poucas horas, e cada um fica numa cavidade fechada por uma tampinha. De 12 a 20 semanas depois, saem sapinhos completos de cerca de 2 cm.\n\n#BiodiversidadeBrasileira #Anfíbios #Amazônia",
+        "instagram": "🐸 Sapo-pipa\n🔬 Pipa pipa\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Os ovos afundam na pele das costas da fêmea em poucas horas, e cada um fica numa cavidade fechada por uma tampinha. De 12 a 20 semanas depois, saem sapinhos completos de cerca de 2 cm.\n\n📚 Fontes:\nAnimal Diversity Web: https://animaldiversity.org/accounts/Pipa_pipa/\nNational Geographic Brasil: https://www.nationalgeographicbrasil.com/animais/sapo-pipa\n📷 Rafael Bernhard (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Anfíbios #Amazônia"
+      }
+    },
+    {
+      "categoria": "recorde",
+      "curto": "Para sugar um peixe, o sapo-pipa estica o tronco inteiro e a boca pode ficar com o volume do próprio corpo.",
+      "longo": "A maioria dos animais que caçam por sucção alarga só a boca e a garganta. No sapo-pipa, o tronco todo se expande e se alonga, e os pesquisadores sugerem que o gênero Pipa seja o único entre os vertebrados de quatro patas a fazer isso.",
+      "fontes": [
+        {
+          "titulo": "Journal of Morphology (Cundall et al., 2017)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28547886/"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo no PubMed: retração do hioide, protração axial e depressão peitoral expandem a cavidade bucofaríngea a um volume potencialmente igual ao do corpo em repouso; Pipa pode ser o único clado de tetrápodes que aumenta o tronco inteiro na sucção | validador 09/12: conferido na fonte"
+      },
+      "id": "sapo-pipa-02",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/205327961/large.jpg",
+          "alt": "Um sapo-pipa repousa em água rasa sobre o fundo de areia, com o corpo muito achatado, marrom com manchas escuras, e as patas abertas. Há algumas bolhas na superfície da água.\n\nFoto: Whaldener Endo (CC0), via iNaturalist: https://www.inaturalist.org/observations/121345433"
+        },
+        "bluesky": {
+          "principal": "🐸 Sapo-pipa\n🔬 Pipa pipa\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Para sugar um peixe, o sapo-pipa estica o tronco inteiro e a boca pode ficar com o volume do próprio corpo.",
+          "resposta": "📚 Fonte: Journal of Morphology (Cundall et al., 2017)\nhttps://pubmed.ncbi.nlm.nih.gov/28547886/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/25462\n📷 Whaldener Endo (CC0)"
+        },
+        "x": "🐸 Sapo-pipa (Pipa pipa)\n\n💡 Para sugar um peixe, o sapo-pipa estica o tronco inteiro e a boca pode ficar com o volume do próprio corpo.",
+        "threads": "🐸 Sapo-pipa\n🔬 Pipa pipa\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 A maioria dos animais que caçam por sucção alarga só a boca e a garganta. No sapo-pipa, o tronco todo se expande e se alonga, e os pesquisadores sugerem que o gênero Pipa seja o único entre os vertebrados de quatro patas a fazer isso.",
+        "mastodon": "🐸 Sapo-pipa\n🔬 Pipa pipa\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 A maioria dos animais que caçam por sucção alarga só a boca e a garganta. No sapo-pipa, o tronco todo se expande e se alonga, e os pesquisadores sugerem que o gênero Pipa seja o único entre os vertebrados de quatro patas a fazer isso.\n\n#BiodiversidadeBrasileira #Anfíbios #Amazônia",
+        "instagram": "🐸 Sapo-pipa\n🔬 Pipa pipa\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 A maioria dos animais que caçam por sucção alarga só a boca e a garganta. No sapo-pipa, o tronco todo se expande e se alonga, e os pesquisadores sugerem que o gênero Pipa seja o único entre os vertebrados de quatro patas a fazer isso.\n\n📚 Fontes:\nJournal of Morphology (Cundall et al., 2017): https://pubmed.ncbi.nlm.nih.gov/28547886/\n📷 Whaldener Endo (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Anfíbios #Amazônia"
+      }
+    },
+    {
+      "categoria": "ciencia",
+      "curto": "As pontas dos dedos funcionam como um órgão de tato superespecial, parecido com o focinho da toupeira-nariz-de-estrela.",
+      "longo": "Um estudo de 2026 contou 128 lóbulos nas pontas dos dedos de cada sapo, cheios de sensores de toque. No cérebro, essas pontas ocupam 34% da área dedicada ao braço, embora sejam só 8% da superfície dele.",
+      "fontes": [
+        {
+          "titulo": "J. Comp. Physiology A (Meredith et al., 2026)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42576047/"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo no PubMed (UCLA): 128 lóbulos terminais por sapo, papilas com densidade quase 4 vezes maior, representação no tecto óptico de 34% do membro anterior para 8% da área; descritos como fóveas somatossensoriais análogas às da toupeira-nariz-de-estrela | validador 09/12: conferido na fonte"
+      },
+      "id": "sapo-pipa-03",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/611889986/large.jpg",
+          "alt": "Um sapo-pipa achatado e acinzentado, com a pele das costas cheia de pequenos grânulos, estende as patas sobre folhas caídas encharcadas. Os pés traseiros são largos, com membranas entre os dedos.\n\nFoto: Reuber Brandão (CC BY), via iNaturalist: https://www.inaturalist.org/observations/336687879"
+        },
+        "bluesky": {
+          "principal": "🐸 Sapo-pipa\n🔬 Pipa pipa\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 As pontas dos dedos funcionam como um órgão de tato superespecial, parecido com o focinho da toupeira-nariz-de-estrela.",
+          "resposta": "📚 Fonte: J. Comp. Physiology A (Meredith et al., 2026)\nhttps://pubmed.ncbi.nlm.nih.gov/42576047/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/25462\n📷 Reuber Brandão (CC BY)"
+        },
+        "x": "🐸 Sapo-pipa (Pipa pipa)\n\n💡 As pontas dos dedos funcionam como um órgão de tato superespecial, parecido com o focinho da toupeira-nariz-de-estrela.",
+        "threads": "🐸 Sapo-pipa\n🔬 Pipa pipa\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Um estudo de 2026 contou 128 lóbulos nas pontas dos dedos de cada sapo, cheios de sensores de toque. No cérebro, essas pontas ocupam 34% da área dedicada ao braço, embora sejam só 8% da superfície dele.",
+        "mastodon": "🐸 Sapo-pipa\n🔬 Pipa pipa\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Um estudo de 2026 contou 128 lóbulos nas pontas dos dedos de cada sapo, cheios de sensores de toque. No cérebro, essas pontas ocupam 34% da área dedicada ao braço, embora sejam só 8% da superfície dele.\n\n#BiodiversidadeBrasileira #Anfíbios #Amazônia",
+        "instagram": "🐸 Sapo-pipa\n🔬 Pipa pipa\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Um estudo de 2026 contou 128 lóbulos nas pontas dos dedos de cada sapo, cheios de sensores de toque. No cérebro, essas pontas ocupam 34% da área dedicada ao braço, embora sejam só 8% da superfície dele.\n\n📚 Fontes:\nJ. Comp. Physiology A (Meredith et al., 2026): https://pubmed.ncbi.nlm.nih.gov/42576047/\n📷 Reuber Brandão (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Anfíbios #Amazônia"
+      }
+    },
+    {
+      "categoria": "comportamento",
+      "curto": "Mesmo no escuro, o sapo-pipa ataca o peixe antes que ele encoste nos dedos: sente o movimento da água a uns 5 mm.",
+      "longo": "Pesquisadores filmaram os ataques a mil quadros por segundo, com luz, com infravermelho e com a linha lateral bloqueada. O sapo começava a sugar antes do toque, sinal de que os dedos captam a perturbação da água bem de perto.",
+      "fontes": [
+        {
+          "titulo": "J. Comp. Physiology A (Meredith et al., 2026)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42576047/"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo no PubMed: vídeo a 1000 fps sob luz visível, infravermelho e com linha lateral bloqueada por cobalto; sucção iniciada antes do contato do peixe com os dedos, detecção a curta distância (~5 mm); alguns aferentes também respondem a corrente de água | validador 09/12: conferido na fonte"
+      },
+      "id": "sapo-pipa-04",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/561871677/large.jpg",
+          "alt": "Um sapo-pipa marrom-claro, quase da cor da areia, descansa no fundo de uma poça rasa entre folhas e capim, com o corpo achatado e os dedos longos e finos abertos.\n\nFoto: Henrique Nogueira (CC BY), via iNaturalist: https://www.inaturalist.org/observations/311263620"
+        },
+        "bluesky": {
+          "principal": "🐸 Sapo-pipa\n🔬 Pipa pipa\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Mesmo no escuro, o sapo-pipa ataca o peixe antes que ele encoste nos dedos: sente o movimento da água a uns 5 mm.",
+          "resposta": "📚 Fonte: J. Comp. Physiology A (Meredith et al., 2026)\nhttps://pubmed.ncbi.nlm.nih.gov/42576047/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/25462\n📷 Henrique Nogueira (CC BY)"
+        },
+        "x": "🐸 Sapo-pipa (Pipa pipa)\n\n💡 Mesmo no escuro, o sapo-pipa ataca o peixe antes que ele encoste nos dedos: sente o movimento da água a uns 5 mm.",
+        "threads": "🐸 Sapo-pipa\n🔬 Pipa pipa\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Pesquisadores filmaram os ataques a mil quadros por segundo, com luz, com infravermelho e com a linha lateral bloqueada. O sapo começava a sugar antes do toque, sinal de que os dedos captam a perturbação da água bem de perto.",
+        "mastodon": "🐸 Sapo-pipa\n🔬 Pipa pipa\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Pesquisadores filmaram os ataques a mil quadros por segundo, com luz, com infravermelho e com a linha lateral bloqueada. O sapo começava a sugar antes do toque, sinal de que os dedos captam a perturbação da água bem de perto.\n\n#BiodiversidadeBrasileira #Anfíbios #Amazônia",
+        "instagram": "🐸 Sapo-pipa\n🔬 Pipa pipa\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Pesquisadores filmaram os ataques a mil quadros por segundo, com luz, com infravermelho e com a linha lateral bloqueada. O sapo começava a sugar antes do toque, sinal de que os dedos captam a perturbação da água bem de perto.\n\n📚 Fontes:\nJ. Comp. Physiology A (Meredith et al., 2026): https://pubmed.ncbi.nlm.nih.gov/42576047/\n📷 Henrique Nogueira (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Anfíbios #Amazônia"
+      }
+    },
+    {
+      "categoria": "reproducao",
+      "curto": "No acasalamento, o casal dá cambalhotas na água: a cada volta, ela solta alguns ovos e ele os ajeita nas costas dela.",
+      "longo": "Abraçados, os dois sobem girando até a superfície e viram de costas. A fêmea libera de 3 a 10 ovos, que o macho fecunda e acomoda no dorso dela. A dança se repete de 15 a 18 vezes, até somar cerca de 100 ovos.",
+      "fontes": [
+        {
+          "titulo": "Animal Diversity Web",
+          "url": "https://animaldiversity.org/accounts/Pipa_pipa/"
+        },
+        {
+          "titulo": "National Geographic Brasil",
+          "url": "https://www.nationalgeographicbrasil.com/animais/sapo-pipa"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "ADW: amplexo, giros verticais até a superfície, 3 a 10 ovos por volta, repetido 15 a 18 vezes, cerca de 100 ovos; NatGeo Brasil: cambalhotas por horas e cerca de 100 ovos"
+      },
+      "id": "sapo-pipa-05",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/58346290/large.jpeg",
+          "alt": "Um sapo-pipa achatado, marrom-escuro com manchas e a pele coberta de pequenos grânulos, deitado sobre folhas molhadas no chão. Os dedos das patas dianteiras são longos e finos, e a cabeça é triangular.\n\nFoto: Rafael Bernhard (CC BY), via iNaturalist: https://www.inaturalist.org/observations/36865996"
+        },
+        "bluesky": {
+          "principal": "🐸 Sapo-pipa\n🔬 Pipa pipa\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 No acasalamento, o casal dá cambalhotas na água: a cada volta, ela solta alguns ovos e ele os ajeita nas costas dela.",
+          "resposta": "📚 Fonte: Animal Diversity Web\nhttps://animaldiversity.org/accounts/Pipa_pipa/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/25462\n📷 Rafael Bernhard (CC BY)"
+        },
+        "x": "🐸 Sapo-pipa (Pipa pipa)\n\n💡 No acasalamento, o casal dá cambalhotas na água: a cada volta, ela solta alguns ovos e ele os ajeita nas costas dela.",
+        "threads": "🐸 Sapo-pipa\n🔬 Pipa pipa\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Abraçados, os dois sobem girando até a superfície e viram de costas. A fêmea libera de 3 a 10 ovos, que o macho fecunda e acomoda no dorso dela. A dança se repete de 15 a 18 vezes, até somar cerca de 100 ovos.",
+        "mastodon": "🐸 Sapo-pipa\n🔬 Pipa pipa\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Abraçados, os dois sobem girando até a superfície e viram de costas. A fêmea libera de 3 a 10 ovos, que o macho fecunda e acomoda no dorso dela. A dança se repete de 15 a 18 vezes, até somar cerca de 100 ovos.\n\n#BiodiversidadeBrasileira #Anfíbios #Amazônia",
+        "instagram": "🐸 Sapo-pipa\n🔬 Pipa pipa\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Abraçados, os dois sobem girando até a superfície e viram de costas. A fêmea libera de 3 a 10 ovos, que o macho fecunda e acomoda no dorso dela. A dança se repete de 15 a 18 vezes, até somar cerca de 100 ovos.\n\n📚 Fontes:\nAnimal Diversity Web: https://animaldiversity.org/accounts/Pipa_pipa/\nNational Geographic Brasil: https://www.nationalgeographicbrasil.com/animais/sapo-pipa\n📷 Rafael Bernhard (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Anfíbios #Amazônia"
+      }
+    },
+    {
+      "categoria": "aparencia",
+      "curto": "Achatado como um linguado, o sapo-pipa tem cabeça triangular e pele marrom que ajuda na camuflagem.",
+      "longo": "O corpo é largo e muito achatado. A pele é marrom ou verde-oliva, com manchas mais escuras nas costas.",
+      "fontes": [
+        {
+          "titulo": "National Geographic Brasil",
+          "url": "https://www.nationalgeographicbrasil.com/animais/sapo-pipa"
+        },
+        {
+          "titulo": "Animal Diversity Web",
+          "url": "https://animaldiversity.org/accounts/Pipa_pipa/"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "NatGeo Brasil: corpo achatado como um linguado, cabeça triangular, pele acastanhada ou verde-oliva que ajuda na camuflagem; ADW: largo, muito achatado, marrom-claro com manchas escuras no dorso"
+      },
+      "id": "sapo-pipa-06",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/205327961/large.jpg",
+          "alt": "Um sapo-pipa repousa em água rasa sobre o fundo de areia, com o corpo muito achatado, marrom com manchas escuras, e as patas abertas. Há algumas bolhas na superfície da água.\n\nFoto: Whaldener Endo (CC0), via iNaturalist: https://www.inaturalist.org/observations/121345433"
+        },
+        "bluesky": {
+          "principal": "🐸 Sapo-pipa\n🔬 Pipa pipa\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Achatado como um linguado, o sapo-pipa tem cabeça triangular e pele marrom que ajuda na camuflagem.",
+          "resposta": "📚 Fonte: National Geographic Brasil\nhttps://www.nationalgeographicbrasil.com/animais/sapo-pipa\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/25462\n📷 Whaldener Endo (CC0)"
+        },
+        "x": "🐸 Sapo-pipa (Pipa pipa)\n\n💡 Achatado como um linguado, o sapo-pipa tem cabeça triangular e pele marrom que ajuda na camuflagem.",
+        "threads": "🐸 Sapo-pipa\n🔬 Pipa pipa\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 O corpo é largo e muito achatado. A pele é marrom ou verde-oliva, com manchas mais escuras nas costas.",
+        "mastodon": "🐸 Sapo-pipa\n🔬 Pipa pipa\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 O corpo é largo e muito achatado. A pele é marrom ou verde-oliva, com manchas mais escuras nas costas.\n\n#BiodiversidadeBrasileira #Anfíbios #Amazônia",
+        "instagram": "🐸 Sapo-pipa\n🔬 Pipa pipa\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 O corpo é largo e muito achatado. A pele é marrom ou verde-oliva, com manchas mais escuras nas costas.\n\n📚 Fontes:\nNational Geographic Brasil: https://www.nationalgeographicbrasil.com/animais/sapo-pipa\nAnimal Diversity Web: https://animaldiversity.org/accounts/Pipa_pipa/\n📷 Whaldener Endo (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Anfíbios #Amazônia"
+      }
+    },
+    {
+      "categoria": "aparencia",
+      "curto": "O sapo-pipa não tem língua nem dentes: em vez de pegar a presa com a língua, ele a suga.",
+      "longo": "Os olhos são minúsculos, pretos, sem pálpebras e ficam no alto da cabeça. Para achar comida, ele confia mais nos dedos longos e sensíveis do que na visão.",
+      "fontes": [
+        {
+          "titulo": "National Geographic Brasil",
+          "url": "https://www.nationalgeographicbrasil.com/animais/sapo-pipa"
+        },
+        {
+          "titulo": "Animal Diversity Web",
+          "url": "https://animaldiversity.org/accounts/Pipa_pipa/"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "NatGeo Brasil: sem dentes nem língua, olhos minúsculos sem pálpebras no alto da cabeça; ADW: sem língua, olhos muito pequenos e pretos, usa os dedos longos e sensíveis para procurar comida"
+      },
+      "id": "sapo-pipa-07",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/611889986/large.jpg",
+          "alt": "Um sapo-pipa achatado e acinzentado, com a pele das costas cheia de pequenos grânulos, estende as patas sobre folhas caídas encharcadas. Os pés traseiros são largos, com membranas entre os dedos.\n\nFoto: Reuber Brandão (CC BY), via iNaturalist: https://www.inaturalist.org/observations/336687879"
+        },
+        "bluesky": {
+          "principal": "🐸 Sapo-pipa\n🔬 Pipa pipa\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 O sapo-pipa não tem língua nem dentes: em vez de pegar a presa com a língua, ele a suga.",
+          "resposta": "📚 Fonte: National Geographic Brasil\nhttps://www.nationalgeographicbrasil.com/animais/sapo-pipa\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/25462\n📷 Reuber Brandão (CC BY)"
+        },
+        "x": "🐸 Sapo-pipa (Pipa pipa)\n\n💡 O sapo-pipa não tem língua nem dentes: em vez de pegar a presa com a língua, ele a suga.",
+        "threads": "🐸 Sapo-pipa\n🔬 Pipa pipa\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Os olhos são minúsculos, pretos, sem pálpebras e ficam no alto da cabeça. Para achar comida, ele confia mais nos dedos longos e sensíveis do que na visão.",
+        "mastodon": "🐸 Sapo-pipa\n🔬 Pipa pipa\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Os olhos são minúsculos, pretos, sem pálpebras e ficam no alto da cabeça. Para achar comida, ele confia mais nos dedos longos e sensíveis do que na visão.\n\n#BiodiversidadeBrasileira #Anfíbios #Amazônia",
+        "instagram": "🐸 Sapo-pipa\n🔬 Pipa pipa\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Os olhos são minúsculos, pretos, sem pálpebras e ficam no alto da cabeça. Para achar comida, ele confia mais nos dedos longos e sensíveis do que na visão.\n\n📚 Fontes:\nNational Geographic Brasil: https://www.nationalgeographicbrasil.com/animais/sapo-pipa\nAnimal Diversity Web: https://animaldiversity.org/accounts/Pipa_pipa/\n📷 Reuber Brandão (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Anfíbios #Amazônia"
+      }
+    },
+    {
+      "categoria": "comportamento",
+      "curto": "Debaixo d'água, o macho chama as fêmeas com uma série rápida de estalos.",
+      "longo": "Estalos isolados aparecem em brigas e na defesa de território, e os chamados ajudam os machos a manter distância uns dos outros. A fêmea que não está pronta para acasalar treme para recusar o macho.",
+      "fontes": [
+        {
+          "titulo": "Animal Diversity Web",
+          "url": "https://animaldiversity.org/accounts/Pipa_pipa/"
+        },
+        {
+          "titulo": "National Geographic Brasil",
+          "url": "https://www.nationalgeographicbrasil.com/animais/sapo-pipa"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "ADW: macho produz séries rápidas de cliques como canto de acasalamento, cliques isolados em brigas ou defesa de território, espaçamento por chamados, fêmea não receptiva treme; NatGeo Brasil: som debaixo d'água produzido com o osso hioide"
+      },
+      "id": "sapo-pipa-08",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/561871677/large.jpg",
+          "alt": "Um sapo-pipa marrom-claro, quase da cor da areia, descansa no fundo de uma poça rasa entre folhas e capim, com o corpo achatado e os dedos longos e finos abertos.\n\nFoto: Henrique Nogueira (CC BY), via iNaturalist: https://www.inaturalist.org/observations/311263620"
+        },
+        "bluesky": {
+          "principal": "🐸 Sapo-pipa\n🔬 Pipa pipa\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Debaixo d'água, o macho chama as fêmeas com uma série rápida de estalos.",
+          "resposta": "📚 Fonte: Animal Diversity Web\nhttps://animaldiversity.org/accounts/Pipa_pipa/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/25462\n📷 Henrique Nogueira (CC BY)"
+        },
+        "x": "🐸 Sapo-pipa (Pipa pipa)\n\n💡 Debaixo d'água, o macho chama as fêmeas com uma série rápida de estalos.",
+        "threads": "🐸 Sapo-pipa\n🔬 Pipa pipa\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Estalos isolados aparecem em brigas e na defesa de território, e os chamados ajudam os machos a manter distância uns dos outros. A fêmea que não está pronta para acasalar treme para recusar o macho.",
+        "mastodon": "🐸 Sapo-pipa\n🔬 Pipa pipa\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Estalos isolados aparecem em brigas e na defesa de território, e os chamados ajudam os machos a manter distância uns dos outros. A fêmea que não está pronta para acasalar treme para recusar o macho.\n\n#BiodiversidadeBrasileira #Anfíbios #Amazônia",
+        "instagram": "🐸 Sapo-pipa\n🔬 Pipa pipa\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Estalos isolados aparecem em brigas e na defesa de território, e os chamados ajudam os machos a manter distância uns dos outros. A fêmea que não está pronta para acasalar treme para recusar o macho.\n\n📚 Fontes:\nAnimal Diversity Web: https://animaldiversity.org/accounts/Pipa_pipa/\nNational Geographic Brasil: https://www.nationalgeographicbrasil.com/animais/sapo-pipa\n📷 Henrique Nogueira (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Anfíbios #Amazônia"
+      }
+    },
+    {
+      "categoria": "alimentacao",
+      "curto": "Caçador de emboscada, fica imóvel no fundo à noite esperando minhocas, insetos, crustáceos e peixinhos.",
+      "longo": "Quando os dedos sentem uma presa, o sapo-pipa a puxa para a boca. Os filhotes começam com presas bem pequenas, como pulgas-d'água e minhocas aquáticas.",
+      "fontes": [
+        {
+          "titulo": "National Geographic Brasil",
+          "url": "https://www.nationalgeographicbrasil.com/animais/sapo-pipa"
+        },
+        {
+          "titulo": "Animal Diversity Web",
+          "url": "https://animaldiversity.org/accounts/Pipa_pipa/"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "NatGeo Brasil: caça principalmente à noite, fica imóvel aguardando, sente as presas com os dedos; ADW: come vermes, insetos, crustáceos e peixes pequenos; jovens comem Daphnia e Tubifex"
+      },
+      "id": "sapo-pipa-09",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/58346290/large.jpeg",
+          "alt": "Um sapo-pipa achatado, marrom-escuro com manchas e a pele coberta de pequenos grânulos, deitado sobre folhas molhadas no chão. Os dedos das patas dianteiras são longos e finos, e a cabeça é triangular.\n\nFoto: Rafael Bernhard (CC BY), via iNaturalist: https://www.inaturalist.org/observations/36865996"
+        },
+        "bluesky": {
+          "principal": "🐸 Sapo-pipa\n🔬 Pipa pipa\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Caçador de emboscada, fica imóvel no fundo à noite esperando minhocas, insetos, crustáceos e peixinhos.",
+          "resposta": "📚 Fonte: National Geographic Brasil\nhttps://www.nationalgeographicbrasil.com/animais/sapo-pipa\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/25462\n📷 Rafael Bernhard (CC BY)"
+        },
+        "x": "🐸 Sapo-pipa (Pipa pipa)\n\n💡 Caçador de emboscada, fica imóvel no fundo à noite esperando minhocas, insetos, crustáceos e peixinhos.",
+        "threads": "🐸 Sapo-pipa\n🔬 Pipa pipa\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Quando os dedos sentem uma presa, o sapo-pipa a puxa para a boca. Os filhotes começam com presas bem pequenas, como pulgas-d'água e minhocas aquáticas.",
+        "mastodon": "🐸 Sapo-pipa\n🔬 Pipa pipa\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Quando os dedos sentem uma presa, o sapo-pipa a puxa para a boca. Os filhotes começam com presas bem pequenas, como pulgas-d'água e minhocas aquáticas.\n\n#BiodiversidadeBrasileira #Anfíbios #Amazônia",
+        "instagram": "🐸 Sapo-pipa\n🔬 Pipa pipa\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Quando os dedos sentem uma presa, o sapo-pipa a puxa para a boca. Os filhotes começam com presas bem pequenas, como pulgas-d'água e minhocas aquáticas.\n\n📚 Fontes:\nNational Geographic Brasil: https://www.nationalgeographicbrasil.com/animais/sapo-pipa\nAnimal Diversity Web: https://animaldiversity.org/accounts/Pipa_pipa/\n📷 Rafael Bernhard (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Anfíbios #Amazônia"
+      }
+    },
+    {
+      "categoria": "alimentacao",
+      "curto": "Além de sugar, o sapo-pipa usa os braços como uma pá para empurrar a presa para dentro da boca.",
+      "longo": "Um estudo mediu a pressão dentro da boca de quatro sapos aquáticos da mesma família durante a caça. Todos criam sucção; o sapo-pipa consegue capturar presas só com ela, mas também combina a sucção com a braçada.",
+      "fontes": [
+        {
+          "titulo": "Journal of Experimental Biology (Carreño & Nishikawa, 2010)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/20511513/"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo no PubMed: pressão bucofaríngea abaixo da ambiente em P. pipa, X. laevis, H. boettgeri e P. merlini; P. pipa e X. laevis usam também a varredura com o membro anterior, mas conseguem capturar só com sucção inercial"
+      },
+      "id": "sapo-pipa-10",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/205327961/large.jpg",
+          "alt": "Um sapo-pipa repousa em água rasa sobre o fundo de areia, com o corpo muito achatado, marrom com manchas escuras, e as patas abertas. Há algumas bolhas na superfície da água.\n\nFoto: Whaldener Endo (CC0), via iNaturalist: https://www.inaturalist.org/observations/121345433"
+        },
+        "bluesky": {
+          "principal": "🐸 Sapo-pipa\n🔬 Pipa pipa\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Além de sugar, o sapo-pipa usa os braços como uma pá para empurrar a presa para dentro da boca.",
+          "resposta": "📚 Fonte: Journal of Experimental Biology (Carreño & Nishikawa, 2010)\nhttps://pubmed.ncbi.nlm.nih.gov/20511513/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/25462\n📷 Whaldener Endo (CC0)"
+        },
+        "x": "🐸 Sapo-pipa (Pipa pipa)\n\n💡 Além de sugar, o sapo-pipa usa os braços como uma pá para empurrar a presa para dentro da boca.",
+        "threads": "🐸 Sapo-pipa\n🔬 Pipa pipa\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Um estudo mediu a pressão dentro da boca de quatro sapos aquáticos da mesma família durante a caça. Todos criam sucção; o sapo-pipa consegue capturar presas só com ela, mas também combina a sucção com a braçada.",
+        "mastodon": "🐸 Sapo-pipa\n🔬 Pipa pipa\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Um estudo mediu a pressão dentro da boca de quatro sapos aquáticos da mesma família durante a caça. Todos criam sucção; o sapo-pipa consegue capturar presas só com ela, mas também combina a sucção com a braçada.\n\n#BiodiversidadeBrasileira #Anfíbios #Amazônia",
+        "instagram": "🐸 Sapo-pipa\n🔬 Pipa pipa\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Um estudo mediu a pressão dentro da boca de quatro sapos aquáticos da mesma família durante a caça. Todos criam sucção; o sapo-pipa consegue capturar presas só com ela, mas também combina a sucção com a braçada.\n\n📚 Fontes:\nJournal of Experimental Biology (Carreño & Nishikawa, 2010): https://pubmed.ncbi.nlm.nih.gov/20511513/\n📷 Whaldener Endo (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Anfíbios #Amazônia"
+      }
+    },
+    {
+      "categoria": "curiosidade",
+      "curto": "O principal músculo que puxa a garganta do sapo-pipa para trás não sai do ombro: sai da coxa.",
+      "longo": "No sapo-pipa, o osso da garganta (o hioide) nem é preso ao crânio. O músculo que o puxa nasce no fêmur, osso da coxa, que fica quase todo escondido dentro do tronco.",
+      "fontes": [
+        {
+          "titulo": "Journal of Morphology (Cundall et al., 2017)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28547886/"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo no PubMed: aparelho hioide não conectado ao crânio e envolto pela cintura peitoral; o principal retrator do hioide sai do fêmur, que fica em grande parte dentro dos limites do tronco"
+      },
+      "id": "sapo-pipa-11",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/611889986/large.jpg",
+          "alt": "Um sapo-pipa achatado e acinzentado, com a pele das costas cheia de pequenos grânulos, estende as patas sobre folhas caídas encharcadas. Os pés traseiros são largos, com membranas entre os dedos.\n\nFoto: Reuber Brandão (CC BY), via iNaturalist: https://www.inaturalist.org/observations/336687879"
+        },
+        "bluesky": {
+          "principal": "🐸 Sapo-pipa\n🔬 Pipa pipa\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 O principal músculo que puxa a garganta do sapo-pipa para trás não sai do ombro: sai da coxa.",
+          "resposta": "📚 Fonte: Journal of Morphology (Cundall et al., 2017)\nhttps://pubmed.ncbi.nlm.nih.gov/28547886/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/25462\n📷 Reuber Brandão (CC BY)"
+        },
+        "x": "🐸 Sapo-pipa (Pipa pipa)\n\n💡 O principal músculo que puxa a garganta do sapo-pipa para trás não sai do ombro: sai da coxa.",
+        "threads": "🐸 Sapo-pipa\n🔬 Pipa pipa\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 No sapo-pipa, o osso da garganta (o hioide) nem é preso ao crânio. O músculo que o puxa nasce no fêmur, osso da coxa, que fica quase todo escondido dentro do tronco.",
+        "mastodon": "🐸 Sapo-pipa\n🔬 Pipa pipa\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 No sapo-pipa, o osso da garganta (o hioide) nem é preso ao crânio. O músculo que o puxa nasce no fêmur, osso da coxa, que fica quase todo escondido dentro do tronco.\n\n#BiodiversidadeBrasileira #Anfíbios #Amazônia",
+        "instagram": "🐸 Sapo-pipa\n🔬 Pipa pipa\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 No sapo-pipa, o osso da garganta (o hioide) nem é preso ao crânio. O músculo que o puxa nasce no fêmur, osso da coxa, que fica quase todo escondido dentro do tronco.\n\n📚 Fontes:\nJournal of Morphology (Cundall et al., 2017): https://pubmed.ncbi.nlm.nih.gov/28547886/\n📷 Reuber Brandão (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Anfíbios #Amazônia"
+      }
+    },
+    {
+      "categoria": "reproducao",
+      "curto": "Dentro das costas da mãe, os embriões ganham uma cauda temporária que ajuda a respirar e depois some.",
+      "longo": "A cauda serve para captar oxigênio enquanto o filhote se desenvolve na cavidade de pele. Quando ela é reabsorvida, termina a metamorfose, e o crânio começa a ganhar a forma estranha do adulto.",
+      "fontes": [
+        {
+          "titulo": "Animal Diversity Web",
+          "url": "https://animaldiversity.org/accounts/Pipa_pipa/"
+        },
+        {
+          "titulo": "Journal of Morphology (Trueb et al., 2000)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/10629097/"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "ADW: jovens em desenvolvimento têm caudas temporárias que ajudam a captar oxigênio; Trueb et al. 2000 (resumo no PubMed): a reabsorção da cauda marca o fim do clímax metamórfico, e as grandes transformações do crânio começam depois disso"
+      },
+      "id": "sapo-pipa-12",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/561871677/large.jpg",
+          "alt": "Um sapo-pipa marrom-claro, quase da cor da areia, descansa no fundo de uma poça rasa entre folhas e capim, com o corpo achatado e os dedos longos e finos abertos.\n\nFoto: Henrique Nogueira (CC BY), via iNaturalist: https://www.inaturalist.org/observations/311263620"
+        },
+        "bluesky": {
+          "principal": "🐸 Sapo-pipa\n🔬 Pipa pipa\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Dentro das costas da mãe, os embriões ganham uma cauda temporária que ajuda a respirar e depois some.",
+          "resposta": "📚 Fonte: Animal Diversity Web\nhttps://animaldiversity.org/accounts/Pipa_pipa/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/25462\n📷 Henrique Nogueira (CC BY)"
+        },
+        "x": "🐸 Sapo-pipa (Pipa pipa)\n\n💡 Dentro das costas da mãe, os embriões ganham uma cauda temporária que ajuda a respirar e depois some.",
+        "threads": "🐸 Sapo-pipa\n🔬 Pipa pipa\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 A cauda serve para captar oxigênio enquanto o filhote se desenvolve na cavidade de pele. Quando ela é reabsorvida, termina a metamorfose, e o crânio começa a ganhar a forma estranha do adulto.",
+        "mastodon": "🐸 Sapo-pipa\n🔬 Pipa pipa\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 A cauda serve para captar oxigênio enquanto o filhote se desenvolve na cavidade de pele. Quando ela é reabsorvida, termina a metamorfose, e o crânio começa a ganhar a forma estranha do adulto.\n\n#BiodiversidadeBrasileira #Anfíbios #Amazônia",
+        "instagram": "🐸 Sapo-pipa\n🔬 Pipa pipa\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 A cauda serve para captar oxigênio enquanto o filhote se desenvolve na cavidade de pele. Quando ela é reabsorvida, termina a metamorfose, e o crânio começa a ganhar a forma estranha do adulto.\n\n📚 Fontes:\nAnimal Diversity Web: https://animaldiversity.org/accounts/Pipa_pipa/\nJournal of Morphology (Trueb et al., 2000): https://pubmed.ncbi.nlm.nih.gov/10629097/\n📷 Henrique Nogueira (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Anfíbios #Amazônia"
+      }
+    },
+    {
+      "categoria": "curiosidade",
+      "curto": "Os filhotes costumam sair das costas da mãe na época em que ela troca de pele.",
+      "longo": "Depois de saírem, os sapinhos ainda precisam de cerca de um mês para nadar e mergulhar como os adultos.",
+      "fontes": [
+        {
+          "titulo": "Animal Diversity Web",
+          "url": "https://animaldiversity.org/accounts/Pipa_pipa/"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "ADW: os jovens geralmente emergem quando a mãe faz a muda; precisam de cerca de um mês para nadar e mergulhar como adultos (a NatGeo diz que já nadam sozinhos ao nascer, o que não contradiz)"
+      },
+      "id": "sapo-pipa-13",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/58346290/large.jpeg",
+          "alt": "Um sapo-pipa achatado, marrom-escuro com manchas e a pele coberta de pequenos grânulos, deitado sobre folhas molhadas no chão. Os dedos das patas dianteiras são longos e finos, e a cabeça é triangular.\n\nFoto: Rafael Bernhard (CC BY), via iNaturalist: https://www.inaturalist.org/observations/36865996"
+        },
+        "bluesky": {
+          "principal": "🐸 Sapo-pipa\n🔬 Pipa pipa\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Os filhotes costumam sair das costas da mãe na época em que ela troca de pele.",
+          "resposta": "📚 Fonte: Animal Diversity Web\nhttps://animaldiversity.org/accounts/Pipa_pipa/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/25462\n📷 Rafael Bernhard (CC BY)"
+        },
+        "x": "🐸 Sapo-pipa (Pipa pipa)\n\n💡 Os filhotes costumam sair das costas da mãe na época em que ela troca de pele.",
+        "threads": "🐸 Sapo-pipa\n🔬 Pipa pipa\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Depois de saírem, os sapinhos ainda precisam de cerca de um mês para nadar e mergulhar como os adultos.",
+        "mastodon": "🐸 Sapo-pipa\n🔬 Pipa pipa\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Depois de saírem, os sapinhos ainda precisam de cerca de um mês para nadar e mergulhar como os adultos.\n\n#BiodiversidadeBrasileira #Anfíbios #Amazônia",
+        "instagram": "🐸 Sapo-pipa\n🔬 Pipa pipa\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Depois de saírem, os sapinhos ainda precisam de cerca de um mês para nadar e mergulhar como os adultos.\n\n📚 Fontes:\nAnimal Diversity Web: https://animaldiversity.org/accounts/Pipa_pipa/\n📷 Rafael Bernhard (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Anfíbios #Amazônia"
+      }
+    },
+    {
+      "categoria": "ciencia",
+      "curto": "Em 2026, cientistas descreveram no Pará um verme parasita novo, de um gênero novo, achado no intestino do sapo-pipa.",
+      "longo": "O verme, chamado Pipatrema mirabilis, perdeu o órgão de fixação típico do seu grupo, e a análise de DNA o coloca entre parasitas de jacarés sul-americanos. Foi o primeiro registro de adultos dessa família em anfíbios.",
+      "fontes": [
+        {
+          "titulo": "Curr. Res. Parasitology (Tkach et al., 2026)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42007371/"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo no PubMed (com a UFPA): Pipatrema mirabilis n. sp., n. g. (Diplostomidae) em Pipa pipa no Pará, sem o órgão de fixação (holdfast); filogenia o põe no clado de digenéticos parasitas de crocodilianos sul-americanos; primeiro registro de diplostomídeos adultos em anfíbios e peixes"
+      },
+      "id": "sapo-pipa-14",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/205327961/large.jpg",
+          "alt": "Um sapo-pipa repousa em água rasa sobre o fundo de areia, com o corpo muito achatado, marrom com manchas escuras, e as patas abertas. Há algumas bolhas na superfície da água.\n\nFoto: Whaldener Endo (CC0), via iNaturalist: https://www.inaturalist.org/observations/121345433"
+        },
+        "bluesky": {
+          "principal": "🐸 Sapo-pipa\n🔬 Pipa pipa\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Em 2026, cientistas descreveram no Pará um verme parasita novo, de um gênero novo, achado no intestino do sapo-pipa.",
+          "resposta": "📚 Fonte: Curr. Res. Parasitology (Tkach et al., 2026)\nhttps://pubmed.ncbi.nlm.nih.gov/42007371/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/25462\n📷 Whaldener Endo (CC0)"
+        },
+        "x": "🐸 Sapo-pipa (Pipa pipa)\n\n💡 Em 2026, cientistas descreveram no Pará um verme parasita novo, de um gênero novo, achado no intestino do sapo-pipa.",
+        "threads": "🐸 Sapo-pipa\n🔬 Pipa pipa\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 O verme, chamado Pipatrema mirabilis, perdeu o órgão de fixação típico do seu grupo, e a análise de DNA o coloca entre parasitas de jacarés sul-americanos. Foi o primeiro registro de adultos dessa família em anfíbios.",
+        "mastodon": "🐸 Sapo-pipa\n🔬 Pipa pipa\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 O verme, chamado Pipatrema mirabilis, perdeu o órgão de fixação típico do seu grupo, e a análise de DNA o coloca entre parasitas de jacarés sul-americanos. Foi o primeiro registro de adultos dessa família em anfíbios.\n\n#BiodiversidadeBrasileira #Anfíbios #Amazônia",
+        "instagram": "🐸 Sapo-pipa\n🔬 Pipa pipa\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 O verme, chamado Pipatrema mirabilis, perdeu o órgão de fixação típico do seu grupo, e a análise de DNA o coloca entre parasitas de jacarés sul-americanos. Foi o primeiro registro de adultos dessa família em anfíbios.\n\n📚 Fontes:\nCurr. Res. Parasitology (Tkach et al., 2026): https://pubmed.ncbi.nlm.nih.gov/42007371/\n📷 Whaldener Endo (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Anfíbios #Amazônia"
+      }
+    },
+    {
+      "categoria": "ciencia",
+      "curto": "Carregar os ovos nas costas é um dos 74 modos de reprodução hoje conhecidos nos anfíbios.",
+      "longo": "Uma classificação de 2021, de pesquisadores da Unicamp e da Unesp, ampliou de 39 para 74 os modos conhecidos. Em várias espécies do gênero Pipa, as fêmeas carregam os ovos nas costas e os filhotes saem prontos para a vida na água.",
+      "fontes": [
+        {
+          "titulo": "Agência FAPESP",
+          "url": "https://agencia.fapesp.br/estudo-amplia-de-39-para-74-os-modos-de-reproducao-conhecidos-dos-anfibios-e-cria-nova-classificacao/37024/"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Agência FAPESP (08/10/2021) sobre Nunes-de-Almeida, Haddad e Toledo (Salamandra): de 39 para 74 modos; fêmeas de várias espécies de Pipa carregam os ovos nas costas e os filhotes saem sem fase de girino"
+      },
+      "id": "sapo-pipa-15",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/611889986/large.jpg",
+          "alt": "Um sapo-pipa achatado e acinzentado, com a pele das costas cheia de pequenos grânulos, estende as patas sobre folhas caídas encharcadas. Os pés traseiros são largos, com membranas entre os dedos.\n\nFoto: Reuber Brandão (CC BY), via iNaturalist: https://www.inaturalist.org/observations/336687879"
+        },
+        "bluesky": {
+          "principal": "🐸 Sapo-pipa\n🔬 Pipa pipa\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Carregar os ovos nas costas é um dos 74 modos de reprodução hoje conhecidos nos anfíbios.",
+          "resposta": "📚 Fonte: Agência FAPESP\nhttps://agencia.fapesp.br/estudo-amplia-de-39-para-74-os-modos-de-reproducao-conhecidos-dos-anfibios-e-cria-nova-classificacao/37024/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/25462\n📷 Reuber Brandão (CC BY)"
+        },
+        "x": "🐸 Sapo-pipa (Pipa pipa)\n\n💡 Carregar os ovos nas costas é um dos 74 modos de reprodução hoje conhecidos nos anfíbios.",
+        "threads": "🐸 Sapo-pipa\n🔬 Pipa pipa\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Uma classificação de 2021, de pesquisadores da Unicamp e da Unesp, ampliou de 39 para 74 os modos conhecidos. Em várias espécies do gênero Pipa, as fêmeas carregam os ovos nas costas e os filhotes saem prontos para a vida na água.",
+        "mastodon": "🐸 Sapo-pipa\n🔬 Pipa pipa\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Uma classificação de 2021, de pesquisadores da Unicamp e da Unesp, ampliou de 39 para 74 os modos conhecidos. Em várias espécies do gênero Pipa, as fêmeas carregam os ovos nas costas e os filhotes saem prontos para a vida na água.\n\n#BiodiversidadeBrasileira #Anfíbios #Amazônia",
+        "instagram": "🐸 Sapo-pipa\n🔬 Pipa pipa\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Uma classificação de 2021, de pesquisadores da Unicamp e da Unesp, ampliou de 39 para 74 os modos conhecidos. Em várias espécies do gênero Pipa, as fêmeas carregam os ovos nas costas e os filhotes saem prontos para a vida na água.\n\n📚 Fontes:\nAgência FAPESP: https://agencia.fapesp.br/estudo-amplia-de-39-para-74-os-modos-de-reproducao-conhecidos-dos-anfibios-e-cria-nova-classificacao/37024/\n📷 Reuber Brandão (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Anfíbios #Amazônia"
+      }
+    },
+    {
+      "categoria": "habitat",
+      "curto": "Vive só na água, em lagoas e brejos de água turva da Amazônia, e sobe à tona para respirar a cada meia hora.",
+      "longo": "Também aparece em lagos, rios e riachos de águas calmas. Passa a maior parte do tempo parado no fundo. Fora do Brasil, ocorre em outros países da bacia amazônica e em Trinidad.",
+      "fontes": [
+        {
+          "titulo": "Animal Diversity Web",
+          "url": "https://animaldiversity.org/accounts/Pipa_pipa/"
+        },
+        {
+          "titulo": "National Geographic Brasil",
+          "url": "https://www.nationalgeographicbrasil.com/animais/sapo-pipa"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "ADW: altamente aquático, lagoas e pântanos turvos, também lagos, rios e riachos, descansa no fundo e sobe para respirar cerca de a cada meia hora, Trinidad; NatGeo Brasil: águas calmas, bacia amazônica, Trinidad e Tobago e Suriname"
+      },
+      "id": "sapo-pipa-16",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/561871677/large.jpg",
+          "alt": "Um sapo-pipa marrom-claro, quase da cor da areia, descansa no fundo de uma poça rasa entre folhas e capim, com o corpo achatado e os dedos longos e finos abertos.\n\nFoto: Henrique Nogueira (CC BY), via iNaturalist: https://www.inaturalist.org/observations/311263620"
+        },
+        "bluesky": {
+          "principal": "🐸 Sapo-pipa\n🔬 Pipa pipa\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Vive só na água, em lagoas e brejos de água turva da Amazônia, e sobe à tona para respirar a cada meia hora.",
+          "resposta": "📚 Fonte: Animal Diversity Web\nhttps://animaldiversity.org/accounts/Pipa_pipa/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/25462\n📷 Henrique Nogueira (CC BY)"
+        },
+        "x": "🐸 Sapo-pipa (Pipa pipa)\n\n💡 Vive só na água, em lagoas e brejos de água turva da Amazônia, e sobe à tona para respirar a cada meia hora.",
+        "threads": "🐸 Sapo-pipa\n🔬 Pipa pipa\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Também aparece em lagos, rios e riachos de águas calmas. Passa a maior parte do tempo parado no fundo. Fora do Brasil, ocorre em outros países da bacia amazônica e em Trinidad.",
+        "mastodon": "🐸 Sapo-pipa\n🔬 Pipa pipa\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Também aparece em lagos, rios e riachos de águas calmas. Passa a maior parte do tempo parado no fundo. Fora do Brasil, ocorre em outros países da bacia amazônica e em Trinidad.\n\n#BiodiversidadeBrasileira #Anfíbios #Amazônia",
+        "instagram": "🐸 Sapo-pipa\n🔬 Pipa pipa\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Também aparece em lagos, rios e riachos de águas calmas. Passa a maior parte do tempo parado no fundo. Fora do Brasil, ocorre em outros países da bacia amazônica e em Trinidad.\n\n📚 Fontes:\nAnimal Diversity Web: https://animaldiversity.org/accounts/Pipa_pipa/\nNational Geographic Brasil: https://www.nationalgeographicbrasil.com/animais/sapo-pipa\n📷 Henrique Nogueira (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Anfíbios #Amazônia"
+      }
+    },
+    {
+      "categoria": "aparencia",
+      "curto": "O crânio do sapo-pipa é tão achatado e reforçado de osso que um estudo o chamou de \"bizarro\".",
+      "longo": "Pesquisadores da Universidade do Kansas descreveram o esqueleto a partir de embriões tirados das costas de fêmeas. O crânio dos filhotes é parecido com o de outros sapos; a forma estranha só aparece depois da metamorfose.",
+      "fontes": [
+        {
+          "titulo": "Journal of Morphology (Trueb et al., 2000)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/10629097/"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo no PubMed, título \"Ontogeny of the bizarre\": crânio extremamente achatado e hiperossificado; embriões e jovens retirados do dorso de fêmeas preservadas; crânios dos menores semelhantes aos de outros anuros basais; transformações após a reabsorção da cauda"
+      },
+      "id": "sapo-pipa-17",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/58346290/large.jpeg",
+          "alt": "Um sapo-pipa achatado, marrom-escuro com manchas e a pele coberta de pequenos grânulos, deitado sobre folhas molhadas no chão. Os dedos das patas dianteiras são longos e finos, e a cabeça é triangular.\n\nFoto: Rafael Bernhard (CC BY), via iNaturalist: https://www.inaturalist.org/observations/36865996"
+        },
+        "bluesky": {
+          "principal": "🐸 Sapo-pipa\n🔬 Pipa pipa\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 O crânio do sapo-pipa é tão achatado e reforçado de osso que um estudo o chamou de \"bizarro\".",
+          "resposta": "📚 Fonte: Journal of Morphology (Trueb et al., 2000)\nhttps://pubmed.ncbi.nlm.nih.gov/10629097/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/25462\n📷 Rafael Bernhard (CC BY)"
+        },
+        "x": "🐸 Sapo-pipa (Pipa pipa)\n\n💡 O crânio do sapo-pipa é tão achatado e reforçado de osso que um estudo o chamou de \"bizarro\".",
+        "threads": "🐸 Sapo-pipa\n🔬 Pipa pipa\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Pesquisadores da Universidade do Kansas descreveram o esqueleto a partir de embriões tirados das costas de fêmeas. O crânio dos filhotes é parecido com o de outros sapos; a forma estranha só aparece depois da metamorfose.",
+        "mastodon": "🐸 Sapo-pipa\n🔬 Pipa pipa\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Pesquisadores da Universidade do Kansas descreveram o esqueleto a partir de embriões tirados das costas de fêmeas. O crânio dos filhotes é parecido com o de outros sapos; a forma estranha só aparece depois da metamorfose.\n\n#BiodiversidadeBrasileira #Anfíbios #Amazônia",
+        "instagram": "🐸 Sapo-pipa\n🔬 Pipa pipa\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Pesquisadores da Universidade do Kansas descreveram o esqueleto a partir de embriões tirados das costas de fêmeas. O crânio dos filhotes é parecido com o de outros sapos; a forma estranha só aparece depois da metamorfose.\n\n📚 Fontes:\nJournal of Morphology (Trueb et al., 2000): https://pubmed.ncbi.nlm.nih.gov/10629097/\n📷 Rafael Bernhard (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Anfíbios #Amazônia"
+      }
+    },
+    {
+      "categoria": "cultura",
+      "curto": "Também é chamado de cururu-pé-de-pato, e os pés de trás, grandes, parecem nadadeiras.",
+      "longo": "Já os dedos das mãos não têm membrana e terminam em lóbulos sensíveis. Um adulto mede de 10 a 17 cm, e as fêmeas costumam ser um pouco maiores que os machos.",
+      "fontes": [
+        {
+          "titulo": "National Geographic Brasil",
+          "url": "https://www.nationalgeographicbrasil.com/animais/sapo-pipa"
+        },
+        {
+          "titulo": "Animal Diversity Web",
+          "url": "https://animaldiversity.org/accounts/Pipa_pipa/"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "NatGeo Brasil: nome cururu-pé-de-pato (a NatGeo liga o nome aos dedos com lóbulos); ADW: patas traseiras grandes, parecidas com nadadeiras; dedos dianteiros sem membrana com órgãos em estrela; fêmeas 105-171 mm e machos 106-154 mm. A ligação do nome com os pés de trás é do agente: conferir"
+      },
+      "id": "sapo-pipa-18",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/205327961/large.jpg",
+          "alt": "Um sapo-pipa repousa em água rasa sobre o fundo de areia, com o corpo muito achatado, marrom com manchas escuras, e as patas abertas. Há algumas bolhas na superfície da água.\n\nFoto: Whaldener Endo (CC0), via iNaturalist: https://www.inaturalist.org/observations/121345433"
+        },
+        "bluesky": {
+          "principal": "🐸 Sapo-pipa\n🔬 Pipa pipa\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Também é chamado de cururu-pé-de-pato, e os pés de trás, grandes, parecem nadadeiras.",
+          "resposta": "📚 Fonte: National Geographic Brasil\nhttps://www.nationalgeographicbrasil.com/animais/sapo-pipa\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/25462\n📷 Whaldener Endo (CC0)"
+        },
+        "x": "🐸 Sapo-pipa (Pipa pipa)\n\n💡 Também é chamado de cururu-pé-de-pato, e os pés de trás, grandes, parecem nadadeiras.",
+        "threads": "🐸 Sapo-pipa\n🔬 Pipa pipa\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Já os dedos das mãos não têm membrana e terminam em lóbulos sensíveis. Um adulto mede de 10 a 17 cm, e as fêmeas costumam ser um pouco maiores que os machos.",
+        "mastodon": "🐸 Sapo-pipa\n🔬 Pipa pipa\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Já os dedos das mãos não têm membrana e terminam em lóbulos sensíveis. Um adulto mede de 10 a 17 cm, e as fêmeas costumam ser um pouco maiores que os machos.\n\n#BiodiversidadeBrasileira #Anfíbios #Amazônia",
+        "instagram": "🐸 Sapo-pipa\n🔬 Pipa pipa\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Já os dedos das mãos não têm membrana e terminam em lóbulos sensíveis. Um adulto mede de 10 a 17 cm, e as fêmeas costumam ser um pouco maiores que os machos.\n\n📚 Fontes:\nNational Geographic Brasil: https://www.nationalgeographicbrasil.com/animais/sapo-pipa\nAnimal Diversity Web: https://animaldiversity.org/accounts/Pipa_pipa/\n📷 Whaldener Endo (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Anfíbios #Amazônia"
+      }
+    },
+    {
+      "categoria": "conservacao",
+      "curto": "Ainda não está ameaçado, mas depende de águas calmas que somem com o desmatamento.",
+      "longo": "No Brasil, a espécie é avaliada como pouco preocupante. Mesmo assim, o hábitat sofre com a extração de madeira, a agricultura e a pecuária, que alteram as lagoas e brejos da floresta.",
+      "fontes": [
+        {
+          "titulo": "National Geographic Brasil",
+          "url": "https://www.nationalgeographicbrasil.com/animais/sapo-pipa"
+        },
+        {
+          "titulo": "ICMBio – Livro Vermelho (via SiBBr)",
+          "url": "https://specieslist.sibbr.gov.br/speciesListItem/list/drt1572557301581"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "NatGeo Brasil: população não está em perigo, habitat ameaçado por extração de madeira, agricultura e pecuária; Livro Vermelho 2018 via SiBBr (cópia local): LC 2012"
+      },
+      "id": "sapo-pipa-19",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/611889986/large.jpg",
+          "alt": "Um sapo-pipa achatado e acinzentado, com a pele das costas cheia de pequenos grânulos, estende as patas sobre folhas caídas encharcadas. Os pés traseiros são largos, com membranas entre os dedos.\n\nFoto: Reuber Brandão (CC BY), via iNaturalist: https://www.inaturalist.org/observations/336687879"
+        },
+        "bluesky": {
+          "principal": "🐸 Sapo-pipa\n🔬 Pipa pipa\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Ainda não está ameaçado, mas depende de águas calmas que somem com o desmatamento.",
+          "resposta": "📚 Fonte: National Geographic Brasil\nhttps://www.nationalgeographicbrasil.com/animais/sapo-pipa\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/25462\n📷 Reuber Brandão (CC BY)"
+        },
+        "x": "🐸 Sapo-pipa (Pipa pipa)\n\n💡 Ainda não está ameaçado, mas depende de águas calmas que somem com o desmatamento.",
+        "threads": "🐸 Sapo-pipa\n🔬 Pipa pipa\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 No Brasil, a espécie é avaliada como pouco preocupante. Mesmo assim, o hábitat sofre com a extração de madeira, a agricultura e a pecuária, que alteram as lagoas e brejos da floresta.",
+        "mastodon": "🐸 Sapo-pipa\n🔬 Pipa pipa\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 No Brasil, a espécie é avaliada como pouco preocupante. Mesmo assim, o hábitat sofre com a extração de madeira, a agricultura e a pecuária, que alteram as lagoas e brejos da floresta.\n\n#BiodiversidadeBrasileira #Anfíbios #Amazônia",
+        "instagram": "🐸 Sapo-pipa\n🔬 Pipa pipa\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 No Brasil, a espécie é avaliada como pouco preocupante. Mesmo assim, o hábitat sofre com a extração de madeira, a agricultura e a pecuária, que alteram as lagoas e brejos da floresta.\n\n📚 Fontes:\nNational Geographic Brasil: https://www.nationalgeographicbrasil.com/animais/sapo-pipa\nICMBio – Livro Vermelho (via SiBBr): https://specieslist.sibbr.gov.br/speciesListItem/list/drt1572557301581\n📷 Reuber Brandão (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Anfíbios #Amazônia"
+      }
+    },
+    {
+      "categoria": "como-ajudar",
+      "curto": "Há só cerca de 50 registros do sapo-pipa no Brasil no iNaturalist: se encontrar um, fotografe sem tocar e registre.",
+      "longo": "Registros com foto, data e local ajudam pesquisadores a mapear onde a espécie vive. Como ele passa quase o tempo todo no fundo de águas turvas, cada observação conta.",
+      "fontes": [
+        {
+          "titulo": "iNaturalist",
+          "url": "https://www.inaturalist.org/taxa/25462"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "API do iNaturalist em 09/12/2026: 51 observações de Pipa pipa (táxon 25462) no Brasil (place_id 6878)"
+      },
+      "id": "sapo-pipa-20",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/561871677/large.jpg",
+          "alt": "Um sapo-pipa marrom-claro, quase da cor da areia, descansa no fundo de uma poça rasa entre folhas e capim, com o corpo achatado e os dedos longos e finos abertos.\n\nFoto: Henrique Nogueira (CC BY), via iNaturalist: https://www.inaturalist.org/observations/311263620"
+        },
+        "bluesky": {
+          "principal": "🐸 Sapo-pipa\n🔬 Pipa pipa\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Há só cerca de 50 registros do sapo-pipa no Brasil no iNaturalist: se encontrar um, fotografe sem tocar e registre.",
+          "resposta": "📚 Fonte: iNaturalist\nhttps://www.inaturalist.org/taxa/25462\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/25462\n📷 Henrique Nogueira (CC BY)"
+        },
+        "x": "🐸 Sapo-pipa (Pipa pipa)\n\n💡 Há só cerca de 50 registros do sapo-pipa no Brasil no iNaturalist: se encontrar um, fotografe sem tocar e registre.",
+        "threads": "🐸 Sapo-pipa\n🔬 Pipa pipa\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Registros com foto, data e local ajudam pesquisadores a mapear onde a espécie vive. Como ele passa quase o tempo todo no fundo de águas turvas, cada observação conta.",
+        "mastodon": "🐸 Sapo-pipa\n🔬 Pipa pipa\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Registros com foto, data e local ajudam pesquisadores a mapear onde a espécie vive. Como ele passa quase o tempo todo no fundo de águas turvas, cada observação conta.\n\n#BiodiversidadeBrasileira #Anfíbios #Amazônia",
+        "instagram": "🐸 Sapo-pipa\n🔬 Pipa pipa\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Registros com foto, data e local ajudam pesquisadores a mapear onde a espécie vive. Como ele passa quase o tempo todo no fundo de águas turvas, cada observação conta.\n\n📚 Fontes:\niNaturalist: https://www.inaturalist.org/taxa/25462\n📷 Henrique Nogueira (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Anfíbios #Amazônia"
+      }
+    }
+  ],
+  "atualizado_em": "2026-12-09",
+  "inaturalist_taxon_id": 25462,
+  "ids": {
+    "jbrj": "86960",
+    "inaturalist": 25462,
+    "wikidata": "Q220414"
+  },
+  "ficha": {
+    "medidas": [
+      {
+        "atributo": "peso_maximo",
+        "valor": 200,
+        "unidade": "g",
+        "nota": "massa adulta máxima",
+        "fontes": [
+          {
+            "titulo": "AmphiBIO",
+            "url": "https://doi.org/10.6084/m9.figshare.4644424",
+            "licenca": "CC BY 4.0 (declarada no artigo, seção Data Records; o registro do figshare não preenche o campo de licença)",
+            "versao": "v1 (figshare, 06/07/2017)"
+          }
+        ],
+        "origem": "base"
+      },
+      {
+        "atributo": "comprimento_rostro_cloaca",
+        "valor": 17.1,
+        "unidade": "cm",
+        "nota": "tamanho adulto máximo (comprimento rostro-cloacal (CRC)); convertido de mm",
+        "fontes": [
+          {
+            "titulo": "AmphiBIO",
+            "url": "https://doi.org/10.6084/m9.figshare.4644424",
+            "licenca": "CC BY 4.0 (declarada no artigo, seção Data Records; o registro do figshare não preenche o campo de licença)",
+            "versao": "v1 (figshare, 06/07/2017)"
+          }
+        ],
+        "origem": "base"
+      },
+      {
+        "atributo": "longevidade",
+        "valor": 7.7,
+        "unidade": "anos",
+        "nota": "origem do registro: cativeiro; qualidade dos dados aceitável; amostra média",
+        "fontes": [
+          {
+            "titulo": "AnAge",
+            "url": "https://genomics.senescence.info/species/dataset.zip",
+            "licenca": "CC BY 3.0 (termos do HAGR: livre para qualquer fim, citando o HAGR)",
+            "versao": "Build 15 (03/07/2023)"
+          }
+        ],
+        "origem": "base"
+      },
+      {
+        "atributo": "filhotes_por_ninhada",
+        "min": 65,
+        "max": 140,
+        "unidade": "ovos ou filhotes por desova",
+        "fontes": [
+          {
+            "titulo": "AmphiBIO",
+            "url": "https://doi.org/10.6084/m9.figshare.4644424",
+            "licenca": "CC BY 4.0 (declarada no artigo, seção Data Records; o registro do figshare não preenche o campo de licença)",
+            "versao": "v1 (figshare, 06/07/2017)"
+          }
+        ],
+        "origem": "base"
+      }
+    ],
+    "dieta": {
+      "valor": "artrópodes, vertebrados (inclui canibalismo)",
+      "fontes": [
+        {
+          "titulo": "AmphiBIO",
+          "url": "https://doi.org/10.6084/m9.figshare.4644424",
+          "licenca": "CC BY 4.0 (declarada no artigo, seção Data Records; o registro do figshare não preenche o campo de licença)",
+          "versao": "v1 (figshare, 06/07/2017)"
+        }
+      ],
+      "nota": "lista do que a fonte registra; ausência = sem registro",
+      "origem": "base"
+    },
+    "atividade": {
+      "valor": "noturna",
+      "fontes": [
+        {
+          "titulo": "AmphiBIO",
+          "url": "https://doi.org/10.6084/m9.figshare.4644424",
+          "licenca": "CC BY 4.0 (declarada no artigo, seção Data Records; o registro do figshare não preenche o campo de licença)",
+          "versao": "v1 (figshare, 06/07/2017)"
+        }
+      ],
+      "nota": "falso = não registrado na fonte (NA), não necessariamente ausente",
+      "origem": "base"
+    },
+    "verificacao": {
+      "status": "pendente",
+      "nota": "Preenchida por script (lotes/enriquecer.mjs) a partir de fontes/base/atributos.jsonl; valores das bases citadas, ainda não conferidos.",
+      "origem": "base"
+    }
+  }
+}

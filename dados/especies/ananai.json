@@ -1,0 +1,721 @@
+{
+  "id": "ananai",
+  "nome": "ananaí",
+  "artigo": "a",
+  "cientifico": "Amazonetta brasiliensis",
+  "grupo": "ave",
+  "emoji": "🦆",
+  "tipo": "conhecida",
+  "outros_nomes": [
+    "marreca-ananaí",
+    "marreca-pé-vermelho",
+    "pé-vermelho",
+    "picassinha",
+    "marreca-picaça",
+    "asa-de-seda",
+    "paturi",
+    "pato-de-asa-branca"
+  ],
+  "biomas": [
+    "Amazônia",
+    "Caatinga",
+    "Cerrado",
+    "Mata Atlântica",
+    "Pampa",
+    "Pantanal"
+  ],
+  "endemica_brasil": false,
+  "status_brasil": {
+    "sigla": "LC",
+    "fonte": {
+      "titulo": "ICMBio – Livro Vermelho (via SiBBr)",
+      "url": "https://specieslist.sibbr.gov.br/speciesListItem/list/drt1572557301581"
+    },
+    "nota": "Pouco Preocupante (LC) na avaliação nacional do ICMBio registrada no Livro Vermelho da Fauna Brasileira Ameaçada de Extinção, conferida na cópia local da lista do SiBBr (fontes/sibbr-cache/drt1572557301581.json) em 10/12/2026. Não consta da lista nacional de ameaçadas vigente (Portaria MMA 1.704/2026). Na IUCN também é LC (WikiAves; Birds of the World). Biomas: o WikiAves diz que ocorre em todo o Brasil; o Catálogo Taxonômico da Fauna do Brasil a dá como nativa, sem detalhar domínios."
+  },
+  "fotos": [
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/12153601/large.jpeg",
+      "autor": "Kahio Tiberio Mazon",
+      "licenca": "cc0",
+      "link": "https://www.inaturalist.org/observations/9013829",
+      "largura": 2048,
+      "altura": 1537,
+      "descricao": "Uma marreca de perfil caminha na grama verde, com o corpo pardo-claro pintado de manchas escuras e a cabeça marrom com a face mais clara. A asa entreaberta mostra penas azul-esverdeadas brilhantes e uma faixa branca, e as patas são vermelhas."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/549583802/large.jpg",
+      "autor": "Luciano Silveira",
+      "licenca": "cc-by-sa",
+      "link": "https://www.inaturalist.org/observations/304849597",
+      "largura": 2048,
+      "altura": 1365,
+      "descricao": "Duas marrecas pardas de pés vermelhos estão lado a lado, de perfil, na margem gramada de uma lagoa. Ao fundo, a água calma tem plantas flutuantes e reflete o céu."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/111281187/large.jpeg",
+      "autor": "Helio Lourencini",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/68684728",
+      "largura": 2048,
+      "altura": 1536,
+      "descricao": "Close de um macho com o bico vermelho inclinado para o chão de cascalho, entre tufos de capim. O peito é alaranjado com pintas pretas, a face é cinza-clara e as patas, vermelho-vivo."
+    }
+  ],
+  "fatos": [
+    {
+      "id": "ananai-01",
+      "categoria": "papel-ecologico",
+      "curto": "Suas fezes espalham sementes: num banhado gaúcho, ela foi uma das aves centrais de uma rede de patos que semeiam plantas.",
+      "longo": "Em Santa Vitória do Palmar (RS), 165 amostras de fezes de cinco aves aquáticas tinham 2.066 sementes e esporos intactos de 40 plantas. A ananaí ficou entre as espécies que funcionam como centro do seu grupo, ligadas a muitas plantas.",
+      "fontes": [
+        {
+          "titulo": "Biotropica (Silva et al., 2023)",
+          "url": "https://laatm.furg.br/images/pdf/articles/126-Silva-Biotropica-55-480-488-Waterbirds-seed-network.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "PDF do artigo lido: 165 fezes (40 de Brazilian teal), 2.066 diásporos de 40 táxons; Brazilian teal classificada como 'hub modular species' (z>2,5, c≤0,62)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/12153601/large.jpeg",
+          "alt": "Uma marreca de perfil caminha na grama verde, com o corpo pardo-claro pintado de manchas escuras e a cabeça marrom com a face mais clara. A asa entreaberta mostra penas azul-esverdeadas brilhantes e uma faixa branca, e as patas são vermelhas.\n\nFoto: Kahio Tiberio Mazon (CC0), via iNaturalist: https://www.inaturalist.org/observations/9013829"
+        },
+        "bluesky": {
+          "principal": "🦆 Ananaí\n🔬 Amazonetta brasiliensis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Suas fezes espalham sementes: num banhado gaúcho, ela foi uma das aves centrais de uma rede de patos que semeiam plantas.",
+          "resposta": "📚 Fonte: Biotropica (Silva et al., 2023)\nhttps://laatm.furg.br/images/pdf/articles/126-Silva-Biotropica-55-480-488-Waterbirds-seed-network.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/7182\n📷 Kahio Tiberio Mazon (CC0)"
+        },
+        "x": "🦆 Ananaí (Amazonetta brasiliensis)\n\n💡 Suas fezes espalham sementes: num banhado gaúcho, ela foi uma das aves centrais de uma rede de patos que semeiam plantas.",
+        "threads": "🦆 Ananaí\n🔬 Amazonetta brasiliensis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Em Santa Vitória do Palmar (RS), 165 amostras de fezes de cinco aves aquáticas tinham 2.066 sementes e esporos intactos de 40 plantas. A ananaí ficou entre as espécies que funcionam como centro do seu grupo, ligadas a muitas plantas.",
+        "mastodon": "🦆 Ananaí\n🔬 Amazonetta brasiliensis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Em Santa Vitória do Palmar (RS), 165 amostras de fezes de cinco aves aquáticas tinham 2.066 sementes e esporos intactos de 40 plantas. A ananaí ficou entre as espécies que funcionam como centro do seu grupo, ligadas a muitas plantas.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🦆 Ananaí\n🔬 Amazonetta brasiliensis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Em Santa Vitória do Palmar (RS), 165 amostras de fezes de cinco aves aquáticas tinham 2.066 sementes e esporos intactos de 40 plantas. A ananaí ficou entre as espécies que funcionam como centro do seu grupo, ligadas a muitas plantas.\n\n📚 Fontes:\nBiotropica (Silva et al., 2023): https://laatm.furg.br/images/pdf/articles/126-Silva-Biotropica-55-480-488-Waterbirds-seed-network.pdf\n📷 Kahio Tiberio Mazon (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "ananai-02",
+      "categoria": "ciencia",
+      "curto": "Um parente extinto dela viveu em Cuba há milhares de anos, sinal de que o grupo já ocupou uma área bem maior.",
+      "longo": "Em 2025, um úmero achado na caverna El Abrón, no oeste de Cuba, foi descrito como uma nova espécie extinta do gênero Amazonetta, do fim do Pleistoceno. O parente vivo mais próximo é a ananaí, da América do Sul.",
+      "fontes": [
+        {
+          "titulo": "Zootaxa (Zelenkov, 2025)",
+          "url": "https://mapress.com/zt/article/view/54791"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo na página da Zootaxa: úmero completo do Pleistoceno Superior da caverna El Abrón; nova espécie de Amazonetta cujo parente vivo mais próximo é A. brasiliensis; gênero mais espalhado no Quaternário Tardio"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/549583802/large.jpg",
+          "alt": "Duas marrecas pardas de pés vermelhos estão lado a lado, de perfil, na margem gramada de uma lagoa. Ao fundo, a água calma tem plantas flutuantes e reflete o céu.\n\nFoto: Luciano Silveira (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/304849597"
+        },
+        "bluesky": {
+          "principal": "🦆 Ananaí\n🔬 Amazonetta brasiliensis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Um parente extinto dela viveu em Cuba há milhares de anos, sinal de que o grupo já ocupou uma área bem maior.",
+          "resposta": "📚 Fonte: Zootaxa (Zelenkov, 2025)\nhttps://mapress.com/zt/article/view/54791\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/7182\n📷 Luciano Silveira (CC BY-SA)"
+        },
+        "x": "🦆 Ananaí (Amazonetta brasiliensis)\n\n💡 Um parente extinto dela viveu em Cuba há milhares de anos, sinal de que o grupo já ocupou uma área bem maior.",
+        "threads": "🦆 Ananaí\n🔬 Amazonetta brasiliensis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Em 2025, um úmero achado na caverna El Abrón, no oeste de Cuba, foi descrito como uma nova espécie extinta do gênero Amazonetta, do fim do Pleistoceno. O parente vivo mais próximo é a ananaí, da América do Sul.",
+        "mastodon": "🦆 Ananaí\n🔬 Amazonetta brasiliensis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Em 2025, um úmero achado na caverna El Abrón, no oeste de Cuba, foi descrito como uma nova espécie extinta do gênero Amazonetta, do fim do Pleistoceno. O parente vivo mais próximo é a ananaí, da América do Sul.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🦆 Ananaí\n🔬 Amazonetta brasiliensis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Em 2025, um úmero achado na caverna El Abrón, no oeste de Cuba, foi descrito como uma nova espécie extinta do gênero Amazonetta, do fim do Pleistoceno. O parente vivo mais próximo é a ananaí, da América do Sul.\n\n📚 Fontes:\nZootaxa (Zelenkov, 2025): https://mapress.com/zt/article/view/54791\n📷 Luciano Silveira (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "ananai-03",
+      "categoria": "aparencia",
+      "curto": "Dá para saber o sexo pelo bico: o do macho é vermelho; o da fêmea é preto, com manchas brancas no rosto.",
+      "longo": "A fêmea tem manchas brancas na base do bico e acima dos olhos. O macho, além do bico vermelho, tem a cabeça marrom perto do bico, clareando para um cinza na parte de trás. Os dois têm pés vermelhos, que dão um dos apelidos: pé-vermelho.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/marreca-ananai"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves, seção de descrição: macho de bico vermelho; fêmea de bico preto com manchas brancas na base do bico e acima dos olhos; nome pé-vermelho"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/111281187/large.jpeg",
+          "alt": "Close de um macho com o bico vermelho inclinado para o chão de cascalho, entre tufos de capim. O peito é alaranjado com pintas pretas, a face é cinza-clara e as patas, vermelho-vivo.\n\nFoto: Helio Lourencini (CC BY), via iNaturalist: https://www.inaturalist.org/observations/68684728"
+        },
+        "bluesky": {
+          "principal": "🦆 Ananaí\n🔬 Amazonetta brasiliensis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Dá para saber o sexo pelo bico: o do macho é vermelho; o da fêmea é preto, com manchas brancas no rosto.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/marreca-ananai\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/7182\n📷 Helio Lourencini (CC BY)"
+        },
+        "x": "🦆 Ananaí (Amazonetta brasiliensis)\n\n💡 Dá para saber o sexo pelo bico: o do macho é vermelho; o da fêmea é preto, com manchas brancas no rosto.",
+        "threads": "🦆 Ananaí\n🔬 Amazonetta brasiliensis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A fêmea tem manchas brancas na base do bico e acima dos olhos. O macho, além do bico vermelho, tem a cabeça marrom perto do bico, clareando para um cinza na parte de trás. Os dois têm pés vermelhos, que dão um dos apelidos: pé-vermelho.",
+        "mastodon": "🦆 Ananaí\n🔬 Amazonetta brasiliensis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A fêmea tem manchas brancas na base do bico e acima dos olhos. O macho, além do bico vermelho, tem a cabeça marrom perto do bico, clareando para um cinza na parte de trás. Os dois têm pés vermelhos, que dão um dos apelidos: pé-vermelho.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🦆 Ananaí\n🔬 Amazonetta brasiliensis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A fêmea tem manchas brancas na base do bico e acima dos olhos. O macho, além do bico vermelho, tem a cabeça marrom perto do bico, clareando para um cinza na parte de trás. Os dois têm pés vermelhos, que dão um dos apelidos: pé-vermelho.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/marreca-ananai\n📷 Helio Lourencini (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "ananai-04",
+      "categoria": "reproducao",
+      "curto": "O casal pode durar a vida toda: depois que os ovos eclodem, o macho volta para perto e ajuda a proteger os filhotes.",
+      "longo": "Só a fêmea choca os ovos, por cerca de 25 dias. O vínculo do casal parece forte, e como o macho não troca para uma plumagem apagada fora da época de reprodução, a união provavelmente é permanente.",
+      "fontes": [
+        {
+          "titulo": "Universidade de Nebraska (Johnsgard)",
+          "url": "https://snr.unl.edu/data/appliedecology/madsonbird/individualbird.aspx?bid=26"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "ficha Brazilian Teal da coleção Madson (UNL), baseada em Johnsgard e Kear: incubação de 25 dias só pela fêmea; macho se junta à ninhada e protege; vínculo 'probably permanent'"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/12153601/large.jpeg",
+          "alt": "Uma marreca de perfil caminha na grama verde, com o corpo pardo-claro pintado de manchas escuras e a cabeça marrom com a face mais clara. A asa entreaberta mostra penas azul-esverdeadas brilhantes e uma faixa branca, e as patas são vermelhas.\n\nFoto: Kahio Tiberio Mazon (CC0), via iNaturalist: https://www.inaturalist.org/observations/9013829"
+        },
+        "bluesky": {
+          "principal": "🦆 Ananaí\n🔬 Amazonetta brasiliensis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O casal pode durar a vida toda: depois que os ovos eclodem, o macho volta para perto e ajuda a proteger os filhotes.",
+          "resposta": "📚 Fonte: Universidade de Nebraska (Johnsgard)\nhttps://snr.unl.edu/data/appliedecology/madsonbird/individualbird.aspx?bid=26\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/7182\n📷 Kahio Tiberio Mazon (CC0)"
+        },
+        "x": "🦆 Ananaí (Amazonetta brasiliensis)\n\n💡 O casal pode durar a vida toda: depois que os ovos eclodem, o macho volta para perto e ajuda a proteger os filhotes.",
+        "threads": "🦆 Ananaí\n🔬 Amazonetta brasiliensis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Só a fêmea choca os ovos, por cerca de 25 dias. O vínculo do casal parece forte, e como o macho não troca para uma plumagem apagada fora da época de reprodução, a união provavelmente é permanente.",
+        "mastodon": "🦆 Ananaí\n🔬 Amazonetta brasiliensis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Só a fêmea choca os ovos, por cerca de 25 dias. O vínculo do casal parece forte, e como o macho não troca para uma plumagem apagada fora da época de reprodução, a união provavelmente é permanente.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🦆 Ananaí\n🔬 Amazonetta brasiliensis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Só a fêmea choca os ovos, por cerca de 25 dias. O vínculo do casal parece forte, e como o macho não troca para uma plumagem apagada fora da época de reprodução, a união provavelmente é permanente.\n\n📚 Fontes:\nUniversidade de Nebraska (Johnsgard): https://snr.unl.edu/data/appliedecology/madsonbird/individualbird.aspx?bid=26\n📷 Kahio Tiberio Mazon (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "ananai-05",
+      "categoria": "curiosidade",
+      "curto": "Achar o ninho dela é raro: costuma ficar em touceiras cercadas de água, mas já foi visto até dentro de árvore.",
+      "longo": "Poucos ninhos foram encontrados na natureza. Em geral ficam em montes de plantas no meio da água, mas houve um registro de ninho numa árvore, a cerca de 2,4 metros do chão, e há relatos de ocos de árvore.",
+      "fontes": [
+        {
+          "titulo": "Universidade de Nebraska (Johnsgard)",
+          "url": "https://snr.unl.edu/data/appliedecology/madsonbird/individualbird.aspx?bid=26"
+        },
+        {
+          "titulo": "Birds of the World",
+          "url": "https://birdsoftheworld.org/bow/species/bratea1/cur/introduction"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "UNL: 'very few nests', touceiras de ciperáceas cercadas de água, um ninho numa árvore a cerca de 8 pés (≈2,4 m); BOW (introdução aberta): montes de plantas na água ou, às vezes, ocos de árvore"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/549583802/large.jpg",
+          "alt": "Duas marrecas pardas de pés vermelhos estão lado a lado, de perfil, na margem gramada de uma lagoa. Ao fundo, a água calma tem plantas flutuantes e reflete o céu.\n\nFoto: Luciano Silveira (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/304849597"
+        },
+        "bluesky": {
+          "principal": "🦆 Ananaí\n🔬 Amazonetta brasiliensis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Achar o ninho dela é raro: costuma ficar em touceiras cercadas de água, mas já foi visto até dentro de árvore.",
+          "resposta": "📚 Fonte: Universidade de Nebraska (Johnsgard)\nhttps://snr.unl.edu/data/appliedecology/madsonbird/individualbird.aspx?bid=26\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/7182\n📷 Luciano Silveira (CC BY-SA)"
+        },
+        "x": "🦆 Ananaí (Amazonetta brasiliensis)\n\n💡 Achar o ninho dela é raro: costuma ficar em touceiras cercadas de água, mas já foi visto até dentro de árvore.",
+        "threads": "🦆 Ananaí\n🔬 Amazonetta brasiliensis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Poucos ninhos foram encontrados na natureza. Em geral ficam em montes de plantas no meio da água, mas houve um registro de ninho numa árvore, a cerca de 2,4 metros do chão, e há relatos de ocos de árvore.",
+        "mastodon": "🦆 Ananaí\n🔬 Amazonetta brasiliensis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Poucos ninhos foram encontrados na natureza. Em geral ficam em montes de plantas no meio da água, mas houve um registro de ninho numa árvore, a cerca de 2,4 metros do chão, e há relatos de ocos de árvore.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🦆 Ananaí\n🔬 Amazonetta brasiliensis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Poucos ninhos foram encontrados na natureza. Em geral ficam em montes de plantas no meio da água, mas houve um registro de ninho numa árvore, a cerca de 2,4 metros do chão, e há relatos de ocos de árvore.\n\n📚 Fontes:\nUniversidade de Nebraska (Johnsgard): https://snr.unl.edu/data/appliedecology/madsonbird/individualbird.aspx?bid=26\nBirds of the World: https://birdsoftheworld.org/bow/species/bratea1/cur/introduction\n📷 Luciano Silveira (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "ananai-06",
+      "categoria": "habitat",
+      "curto": "Nos lagos artificiais do campus da UFV, em Viçosa (MG), foi o único pato encontrado em mais de um ano de contagens.",
+      "longo": "Em 28 censos em 14 lagoas, a média foi de cerca de 31 ananaís, com mais machos (66%) que fêmeas. A lagoa que recebia mais matéria orgânica, vinda de um estábulo, reunia 46% das aves vistas.",
+      "fontes": [
+        {
+          "titulo": "UFV – Simpósio de Integração Acadêmica 2022",
+          "url": "https://www3.dti.ufv.br/sia/vicosa/2022/trabalhos/17221/arquivo"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "pôster de Fornitano, Ribon e Moraes (UFV): 28 censos, 14 lagoas, média 30,9 indivíduos, 66% machos, 46% na lagoa com despejo do estábulo; única Anatidae nas lagoas"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/111281187/large.jpeg",
+          "alt": "Close de um macho com o bico vermelho inclinado para o chão de cascalho, entre tufos de capim. O peito é alaranjado com pintas pretas, a face é cinza-clara e as patas, vermelho-vivo.\n\nFoto: Helio Lourencini (CC BY), via iNaturalist: https://www.inaturalist.org/observations/68684728"
+        },
+        "bluesky": {
+          "principal": "🦆 Ananaí\n🔬 Amazonetta brasiliensis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Nos lagos artificiais do campus da UFV, em Viçosa (MG), foi o único pato encontrado em mais de um ano de contagens.",
+          "resposta": "📚 Fonte: UFV – Simpósio de Integração Acadêmica 2022\nhttps://www3.dti.ufv.br/sia/vicosa/2022/trabalhos/17221/arquivo\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/7182\n📷 Helio Lourencini (CC BY)"
+        },
+        "x": "🦆 Ananaí (Amazonetta brasiliensis)\n\n💡 Nos lagos artificiais do campus da UFV, em Viçosa (MG), foi o único pato encontrado em mais de um ano de contagens.",
+        "threads": "🦆 Ananaí\n🔬 Amazonetta brasiliensis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Em 28 censos em 14 lagoas, a média foi de cerca de 31 ananaís, com mais machos (66%) que fêmeas. A lagoa que recebia mais matéria orgânica, vinda de um estábulo, reunia 46% das aves vistas.",
+        "mastodon": "🦆 Ananaí\n🔬 Amazonetta brasiliensis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Em 28 censos em 14 lagoas, a média foi de cerca de 31 ananaís, com mais machos (66%) que fêmeas. A lagoa que recebia mais matéria orgânica, vinda de um estábulo, reunia 46% das aves vistas.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🦆 Ananaí\n🔬 Amazonetta brasiliensis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Em 28 censos em 14 lagoas, a média foi de cerca de 31 ananaís, com mais machos (66%) que fêmeas. A lagoa que recebia mais matéria orgânica, vinda de um estábulo, reunia 46% das aves vistas.\n\n📚 Fontes:\nUFV – Simpósio de Integração Acadêmica 2022: https://www3.dti.ufv.br/sia/vicosa/2022/trabalhos/17221/arquivo\n📷 Helio Lourencini (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "ananai-07",
+      "categoria": "comportamento",
+      "curto": "Macho e fêmea têm vozes diferentes: ele solta um assobio agudo, e ela, um grasnado mais grave.",
+      "longo": "A diferença de voz ajuda a distinguir os sexos mesmo sem ver o bico. O macho assobia fino, parecido com um apito, enquanto a fêmea faz um grasnado pouco grave, mais típico de pato.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/marreca-ananai"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves, seção de vocalização: macho com som agudo semelhante a assobio; fêmea com grasnado pouco grave"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/12153601/large.jpeg",
+          "alt": "Uma marreca de perfil caminha na grama verde, com o corpo pardo-claro pintado de manchas escuras e a cabeça marrom com a face mais clara. A asa entreaberta mostra penas azul-esverdeadas brilhantes e uma faixa branca, e as patas são vermelhas.\n\nFoto: Kahio Tiberio Mazon (CC0), via iNaturalist: https://www.inaturalist.org/observations/9013829"
+        },
+        "bluesky": {
+          "principal": "🦆 Ananaí\n🔬 Amazonetta brasiliensis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Macho e fêmea têm vozes diferentes: ele solta um assobio agudo, e ela, um grasnado mais grave.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/marreca-ananai\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/7182\n📷 Kahio Tiberio Mazon (CC0)"
+        },
+        "x": "🦆 Ananaí (Amazonetta brasiliensis)\n\n💡 Macho e fêmea têm vozes diferentes: ele solta um assobio agudo, e ela, um grasnado mais grave.",
+        "threads": "🦆 Ananaí\n🔬 Amazonetta brasiliensis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A diferença de voz ajuda a distinguir os sexos mesmo sem ver o bico. O macho assobia fino, parecido com um apito, enquanto a fêmea faz um grasnado pouco grave, mais típico de pato.",
+        "mastodon": "🦆 Ananaí\n🔬 Amazonetta brasiliensis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A diferença de voz ajuda a distinguir os sexos mesmo sem ver o bico. O macho assobia fino, parecido com um apito, enquanto a fêmea faz um grasnado pouco grave, mais típico de pato.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🦆 Ananaí\n🔬 Amazonetta brasiliensis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A diferença de voz ajuda a distinguir os sexos mesmo sem ver o bico. O macho assobia fino, parecido com um apito, enquanto a fêmea faz um grasnado pouco grave, mais típico de pato.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/marreca-ananai\n📷 Kahio Tiberio Mazon (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "ananai-08",
+      "categoria": "alimentacao",
+      "curto": "Filtra a comida na água rasa: come plantas aquáticas, pequenos crustáceos, moluscos, insetos, minhocas e grãos.",
+      "longo": "Procura alimento em banhados e pequenas lagoas, peneirando a água com o bico. No Rio Grande do Sul, é comum vê-la comendo nos restos da colheita de arroz irrigado.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/marreca-ananai"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves, seção de alimentação: ave filtradora; plantas aquáticas, crustáceos, moluscos, insetos, minhocas e grãos; restolho de arroz irrigado no RS"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/549583802/large.jpg",
+          "alt": "Duas marrecas pardas de pés vermelhos estão lado a lado, de perfil, na margem gramada de uma lagoa. Ao fundo, a água calma tem plantas flutuantes e reflete o céu.\n\nFoto: Luciano Silveira (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/304849597"
+        },
+        "bluesky": {
+          "principal": "🦆 Ananaí\n🔬 Amazonetta brasiliensis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Filtra a comida na água rasa: come plantas aquáticas, pequenos crustáceos, moluscos, insetos, minhocas e grãos.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/marreca-ananai\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/7182\n📷 Luciano Silveira (CC BY-SA)"
+        },
+        "x": "🦆 Ananaí (Amazonetta brasiliensis)\n\n💡 Filtra a comida na água rasa: come plantas aquáticas, pequenos crustáceos, moluscos, insetos, minhocas e grãos.",
+        "threads": "🦆 Ananaí\n🔬 Amazonetta brasiliensis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Procura alimento em banhados e pequenas lagoas, peneirando a água com o bico. No Rio Grande do Sul, é comum vê-la comendo nos restos da colheita de arroz irrigado.",
+        "mastodon": "🦆 Ananaí\n🔬 Amazonetta brasiliensis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Procura alimento em banhados e pequenas lagoas, peneirando a água com o bico. No Rio Grande do Sul, é comum vê-la comendo nos restos da colheita de arroz irrigado.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🦆 Ananaí\n🔬 Amazonetta brasiliensis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Procura alimento em banhados e pequenas lagoas, peneirando a água com o bico. No Rio Grande do Sul, é comum vê-la comendo nos restos da colheita de arroz irrigado.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/marreca-ananai\n📷 Luciano Silveira (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "ananai-09",
+      "categoria": "conservacao",
+      "curto": "A caça pesa sobre ela: está entre os patos mais abatidos por caçadores no Brasil.",
+      "longo": "A Secretaria do Verde e do Meio Ambiente de São Paulo, com base na Ornitologia Brasileira de Helmut Sick, cita a ananaí entre os anatídeos (a família dos patos e marrecas) mais caçados.",
+      "fontes": [
+        {
+          "titulo": "Prefeitura de São Paulo – SVMA",
+          "url": "https://prefeitura.sp.gov.br/web/meio_ambiente/w/servicos/fauna/especies_da_cidade/11325"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "página da SVMA (2009), que cita Sick 1997: 'um dos anatídeos mais abatidos pelos caçadores'; habitat em banhados e açudes"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/111281187/large.jpeg",
+          "alt": "Close de um macho com o bico vermelho inclinado para o chão de cascalho, entre tufos de capim. O peito é alaranjado com pintas pretas, a face é cinza-clara e as patas, vermelho-vivo.\n\nFoto: Helio Lourencini (CC BY), via iNaturalist: https://www.inaturalist.org/observations/68684728"
+        },
+        "bluesky": {
+          "principal": "🦆 Ananaí\n🔬 Amazonetta brasiliensis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A caça pesa sobre ela: está entre os patos mais abatidos por caçadores no Brasil.",
+          "resposta": "📚 Fonte: Prefeitura de São Paulo – SVMA\nhttps://prefeitura.sp.gov.br/web/meio_ambiente/w/servicos/fauna/especies_da_cidade/11325\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/7182\n📷 Helio Lourencini (CC BY)"
+        },
+        "x": "🦆 Ananaí (Amazonetta brasiliensis)\n\n💡 A caça pesa sobre ela: está entre os patos mais abatidos por caçadores no Brasil.",
+        "threads": "🦆 Ananaí\n🔬 Amazonetta brasiliensis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A Secretaria do Verde e do Meio Ambiente de São Paulo, com base na Ornitologia Brasileira de Helmut Sick, cita a ananaí entre os anatídeos (a família dos patos e marrecas) mais caçados.",
+        "mastodon": "🦆 Ananaí\n🔬 Amazonetta brasiliensis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A Secretaria do Verde e do Meio Ambiente de São Paulo, com base na Ornitologia Brasileira de Helmut Sick, cita a ananaí entre os anatídeos (a família dos patos e marrecas) mais caçados.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🦆 Ananaí\n🔬 Amazonetta brasiliensis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A Secretaria do Verde e do Meio Ambiente de São Paulo, com base na Ornitologia Brasileira de Helmut Sick, cita a ananaí entre os anatídeos (a família dos patos e marrecas) mais caçados.\n\n📚 Fontes:\nPrefeitura de São Paulo – SVMA: https://prefeitura.sp.gov.br/web/meio_ambiente/w/servicos/fauna/especies_da_cidade/11325\n📷 Helio Lourencini (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "ananai-10",
+      "categoria": "reproducao",
+      "curto": "Uma postura pode chegar a 14 ovos esverdeados ou azulados, e a fêmea os cobre com penas ao sair do ninho.",
+      "longo": "A incubação dura de 25 a 26 dias. Os dados vêm da Ornitologia Brasileira, de Helmut Sick, obra de referência sobre as aves do país.",
+      "fontes": [
+        {
+          "titulo": "Prefeitura de São Paulo – SVMA",
+          "url": "https://prefeitura.sp.gov.br/web/meio_ambiente/w/servicos/fauna/especies_da_cidade/11325"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "página da SVMA (cita Sick 1997): ovos esverdeados ou azulados, até 14 por postura, incubação de 25 a 26 dias, fêmea cobre os ovos com penas ao sair. Outras fontes (UNL/Johnsgard) dão postura de 6 a 8 ovos"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/12153601/large.jpeg",
+          "alt": "Uma marreca de perfil caminha na grama verde, com o corpo pardo-claro pintado de manchas escuras e a cabeça marrom com a face mais clara. A asa entreaberta mostra penas azul-esverdeadas brilhantes e uma faixa branca, e as patas são vermelhas.\n\nFoto: Kahio Tiberio Mazon (CC0), via iNaturalist: https://www.inaturalist.org/observations/9013829"
+        },
+        "bluesky": {
+          "principal": "🦆 Ananaí\n🔬 Amazonetta brasiliensis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Uma postura pode chegar a 14 ovos esverdeados ou azulados, e a fêmea os cobre com penas ao sair do ninho.",
+          "resposta": "📚 Fonte: Prefeitura de São Paulo – SVMA\nhttps://prefeitura.sp.gov.br/web/meio_ambiente/w/servicos/fauna/especies_da_cidade/11325\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/7182\n📷 Kahio Tiberio Mazon (CC0)"
+        },
+        "x": "🦆 Ananaí (Amazonetta brasiliensis)\n\n💡 Uma postura pode chegar a 14 ovos esverdeados ou azulados, e a fêmea os cobre com penas ao sair do ninho.",
+        "threads": "🦆 Ananaí\n🔬 Amazonetta brasiliensis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A incubação dura de 25 a 26 dias. Os dados vêm da Ornitologia Brasileira, de Helmut Sick, obra de referência sobre as aves do país.",
+        "mastodon": "🦆 Ananaí\n🔬 Amazonetta brasiliensis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A incubação dura de 25 a 26 dias. Os dados vêm da Ornitologia Brasileira, de Helmut Sick, obra de referência sobre as aves do país.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🦆 Ananaí\n🔬 Amazonetta brasiliensis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A incubação dura de 25 a 26 dias. Os dados vêm da Ornitologia Brasileira, de Helmut Sick, obra de referência sobre as aves do país.\n\n📚 Fontes:\nPrefeitura de São Paulo – SVMA: https://prefeitura.sp.gov.br/web/meio_ambiente/w/servicos/fauna/especies_da_cidade/11325\n📷 Kahio Tiberio Mazon (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "ananai-11",
+      "categoria": "curiosidade",
+      "curto": "Pé-vermelho, picassinha, asa-de-seda, paturi, pato-de-asa-branca: poucas aves têm tantos apelidos pelo Brasil.",
+      "longo": "No Rio Grande do Sul ela é picassinha ou marreca-picaça; no sertão de Pernambuco e da Bahia, pato-de-asa-branca. O catálogo Birds of the World registra 40 nomes comuns para a espécie, somando os de vários idiomas.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/marreca-ananai"
+        },
+        {
+          "titulo": "Birds of the World",
+          "url": "https://birdsoftheworld.org/bow/species/bratea1/cur/introduction"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves lista picassinha/marreca-picaça (RS), pé-vermelho, ananaí, asa-de-seda, paturi, pato-de-asa-branca (sertão de PE e BA); BOW: '40 common names'"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/549583802/large.jpg",
+          "alt": "Duas marrecas pardas de pés vermelhos estão lado a lado, de perfil, na margem gramada de uma lagoa. Ao fundo, a água calma tem plantas flutuantes e reflete o céu.\n\nFoto: Luciano Silveira (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/304849597"
+        },
+        "bluesky": {
+          "principal": "🦆 Ananaí\n🔬 Amazonetta brasiliensis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Pé-vermelho, picassinha, asa-de-seda, paturi, pato-de-asa-branca: poucas aves têm tantos apelidos pelo Brasil.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/marreca-ananai\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/7182\n📷 Luciano Silveira (CC BY-SA)"
+        },
+        "x": "🦆 Ananaí (Amazonetta brasiliensis)\n\n💡 Pé-vermelho, picassinha, asa-de-seda, paturi, pato-de-asa-branca: poucas aves têm tantos apelidos pelo Brasil.",
+        "threads": "🦆 Ananaí\n🔬 Amazonetta brasiliensis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 No Rio Grande do Sul ela é picassinha ou marreca-picaça; no sertão de Pernambuco e da Bahia, pato-de-asa-branca. O catálogo Birds of the World registra 40 nomes comuns para a espécie, somando os de vários idiomas.",
+        "mastodon": "🦆 Ananaí\n🔬 Amazonetta brasiliensis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 No Rio Grande do Sul ela é picassinha ou marreca-picaça; no sertão de Pernambuco e da Bahia, pato-de-asa-branca. O catálogo Birds of the World registra 40 nomes comuns para a espécie, somando os de vários idiomas.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🦆 Ananaí\n🔬 Amazonetta brasiliensis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 No Rio Grande do Sul ela é picassinha ou marreca-picaça; no sertão de Pernambuco e da Bahia, pato-de-asa-branca. O catálogo Birds of the World registra 40 nomes comuns para a espécie, somando os de vários idiomas.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/marreca-ananai\nBirds of the World: https://birdsoftheworld.org/bow/species/bratea1/cur/introduction\n📷 Luciano Silveira (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "ananai-12",
+      "categoria": "aparencia",
+      "curto": "Na época da postura, a barriga da fêmea ganha um volume bem visível perto da cauda, por ela ser muito esguia.",
+      "longo": "Perto da cloaca aparece uma protuberância. Como o abdome dessa marreca é fino, a mudança chama mais atenção do que em outros patos.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/marreca-ananai"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves, seção de reprodução: protuberância na região posterior do abdome, perto da cloaca, mais visível por o abdome ser esguio"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/111281187/large.jpeg",
+          "alt": "Close de um macho com o bico vermelho inclinado para o chão de cascalho, entre tufos de capim. O peito é alaranjado com pintas pretas, a face é cinza-clara e as patas, vermelho-vivo.\n\nFoto: Helio Lourencini (CC BY), via iNaturalist: https://www.inaturalist.org/observations/68684728"
+        },
+        "bluesky": {
+          "principal": "🦆 Ananaí\n🔬 Amazonetta brasiliensis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Na época da postura, a barriga da fêmea ganha um volume bem visível perto da cauda, por ela ser muito esguia.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/marreca-ananai\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/7182\n📷 Helio Lourencini (CC BY)"
+        },
+        "x": "🦆 Ananaí (Amazonetta brasiliensis)\n\n💡 Na época da postura, a barriga da fêmea ganha um volume bem visível perto da cauda, por ela ser muito esguia.",
+        "threads": "🦆 Ananaí\n🔬 Amazonetta brasiliensis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Perto da cloaca aparece uma protuberância. Como o abdome dessa marreca é fino, a mudança chama mais atenção do que em outros patos.",
+        "mastodon": "🦆 Ananaí\n🔬 Amazonetta brasiliensis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Perto da cloaca aparece uma protuberância. Como o abdome dessa marreca é fino, a mudança chama mais atenção do que em outros patos.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🦆 Ananaí\n🔬 Amazonetta brasiliensis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Perto da cloaca aparece uma protuberância. Como o abdome dessa marreca é fino, a mudança chama mais atenção do que em outros patos.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/marreca-ananai\n📷 Helio Lourencini (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "ananai-13",
+      "categoria": "comportamento",
+      "curto": "Passa quase o dia todo na água e nas margens e só costuma levantar voo quando se sente em perigo.",
+      "longo": "É ativa principalmente de dia, mas também circula à noite. Convive sem brigas com outros patos, como a irerê, nos mesmos banhados.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/marreca-ananai"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves, hábitos: passa muito tempo na água e margens, só voa em perigo; predominantemente diurna, mas também à noite; convive pacificamente com a irerê"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/12153601/large.jpeg",
+          "alt": "Uma marreca de perfil caminha na grama verde, com o corpo pardo-claro pintado de manchas escuras e a cabeça marrom com a face mais clara. A asa entreaberta mostra penas azul-esverdeadas brilhantes e uma faixa branca, e as patas são vermelhas.\n\nFoto: Kahio Tiberio Mazon (CC0), via iNaturalist: https://www.inaturalist.org/observations/9013829"
+        },
+        "bluesky": {
+          "principal": "🦆 Ananaí\n🔬 Amazonetta brasiliensis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Passa quase o dia todo na água e nas margens e só costuma levantar voo quando se sente em perigo.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/marreca-ananai\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/7182\n📷 Kahio Tiberio Mazon (CC0)"
+        },
+        "x": "🦆 Ananaí (Amazonetta brasiliensis)\n\n💡 Passa quase o dia todo na água e nas margens e só costuma levantar voo quando se sente em perigo.",
+        "threads": "🦆 Ananaí\n🔬 Amazonetta brasiliensis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 É ativa principalmente de dia, mas também circula à noite. Convive sem brigas com outros patos, como a irerê, nos mesmos banhados.",
+        "mastodon": "🦆 Ananaí\n🔬 Amazonetta brasiliensis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 É ativa principalmente de dia, mas também circula à noite. Convive sem brigas com outros patos, como a irerê, nos mesmos banhados.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🦆 Ananaí\n🔬 Amazonetta brasiliensis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 É ativa principalmente de dia, mas também circula à noite. Convive sem brigas com outros patos, como a irerê, nos mesmos banhados.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/marreca-ananai\n📷 Kahio Tiberio Mazon (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "ananai-14",
+      "categoria": "habitat",
+      "curto": "Vive solta até na cidade de São Paulo, em lagos de parques como o Anhanguera e o do Carmo.",
+      "longo": "Ocupa banhados, açudes e lagoas com vegetação baixa e densa por perto. Em deslocamentos, aparece em lagos de parques urbanos em busca de comida e abrigo.",
+      "fontes": [
+        {
+          "titulo": "Prefeitura de São Paulo – SVMA",
+          "url": "https://prefeitura.sp.gov.br/web/meio_ambiente/w/servicos/fauna/especies_da_cidade/11325"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "página da SVMA: vida livre nos Parques Anhanguera e Carmo; banhados, açudes, vegetação baixa e densa; aparece em lagos de parques na rota de deslocamento"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/549583802/large.jpg",
+          "alt": "Duas marrecas pardas de pés vermelhos estão lado a lado, de perfil, na margem gramada de uma lagoa. Ao fundo, a água calma tem plantas flutuantes e reflete o céu.\n\nFoto: Luciano Silveira (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/304849597"
+        },
+        "bluesky": {
+          "principal": "🦆 Ananaí\n🔬 Amazonetta brasiliensis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Vive solta até na cidade de São Paulo, em lagos de parques como o Anhanguera e o do Carmo.",
+          "resposta": "📚 Fonte: Prefeitura de São Paulo – SVMA\nhttps://prefeitura.sp.gov.br/web/meio_ambiente/w/servicos/fauna/especies_da_cidade/11325\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/7182\n📷 Luciano Silveira (CC BY-SA)"
+        },
+        "x": "🦆 Ananaí (Amazonetta brasiliensis)\n\n💡 Vive solta até na cidade de São Paulo, em lagos de parques como o Anhanguera e o do Carmo.",
+        "threads": "🦆 Ananaí\n🔬 Amazonetta brasiliensis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Ocupa banhados, açudes e lagoas com vegetação baixa e densa por perto. Em deslocamentos, aparece em lagos de parques urbanos em busca de comida e abrigo.",
+        "mastodon": "🦆 Ananaí\n🔬 Amazonetta brasiliensis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Ocupa banhados, açudes e lagoas com vegetação baixa e densa por perto. Em deslocamentos, aparece em lagos de parques urbanos em busca de comida e abrigo.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🦆 Ananaí\n🔬 Amazonetta brasiliensis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Ocupa banhados, açudes e lagoas com vegetação baixa e densa por perto. Em deslocamentos, aparece em lagos de parques urbanos em busca de comida e abrigo.\n\n📚 Fontes:\nPrefeitura de São Paulo – SVMA: https://prefeitura.sp.gov.br/web/meio_ambiente/w/servicos/fauna/especies_da_cidade/11325\n📷 Luciano Silveira (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "ananai-15",
+      "categoria": "curiosidade",
+      "curto": "O nome científico quer dizer algo como 'pato brasileiro do Amazonas', mas ela vive em quase todo o leste da América do Sul.",
+      "longo": "Amazonetta junta Amazonas com nëtta, 'pato' em grego, e brasiliensis quer dizer 'do Brasil'. A espécie vai da Colômbia e da Venezuela até o norte da Argentina e o Uruguai, e ocorre em todo o Brasil.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/marreca-ananai"
+        },
+        {
+          "titulo": "Birds of the World",
+          "url": "https://birdsoftheworld.org/bow/species/bratea1/cur/introduction"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves, etimologia ('pato brasileiro do rio Amazonas') e 'ocorre em todo o Brasil'; BOW: residente da Colômbia e Venezuela ao norte da Argentina e Uruguai"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/111281187/large.jpeg",
+          "alt": "Close de um macho com o bico vermelho inclinado para o chão de cascalho, entre tufos de capim. O peito é alaranjado com pintas pretas, a face é cinza-clara e as patas, vermelho-vivo.\n\nFoto: Helio Lourencini (CC BY), via iNaturalist: https://www.inaturalist.org/observations/68684728"
+        },
+        "bluesky": {
+          "principal": "🦆 Ananaí\n🔬 Amazonetta brasiliensis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O nome científico quer dizer algo como 'pato brasileiro do Amazonas', mas ela vive em quase todo o leste da América do Sul.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/marreca-ananai\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/7182\n📷 Helio Lourencini (CC BY)"
+        },
+        "x": "🦆 Ananaí (Amazonetta brasiliensis)\n\n💡 O nome científico quer dizer algo como 'pato brasileiro do Amazonas', mas ela vive em quase todo o leste da América do Sul.",
+        "threads": "🦆 Ananaí\n🔬 Amazonetta brasiliensis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Amazonetta junta Amazonas com nëtta, 'pato' em grego, e brasiliensis quer dizer 'do Brasil'. A espécie vai da Colômbia e da Venezuela até o norte da Argentina e o Uruguai, e ocorre em todo o Brasil.",
+        "mastodon": "🦆 Ananaí\n🔬 Amazonetta brasiliensis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Amazonetta junta Amazonas com nëtta, 'pato' em grego, e brasiliensis quer dizer 'do Brasil'. A espécie vai da Colômbia e da Venezuela até o norte da Argentina e o Uruguai, e ocorre em todo o Brasil.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🦆 Ananaí\n🔬 Amazonetta brasiliensis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Amazonetta junta Amazonas com nëtta, 'pato' em grego, e brasiliensis quer dizer 'do Brasil'. A espécie vai da Colômbia e da Venezuela até o norte da Argentina e o Uruguai, e ocorre em todo o Brasil.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/marreca-ananai\nBirds of the World: https://birdsoftheworld.org/bow/species/bratea1/cur/introduction\n📷 Helio Lourencini (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "ananai-16",
+      "categoria": "reproducao",
+      "curto": "Os filhotes seguem os pais até aprenderem a voar, em ninhadas que costumam ter de 6 a 9 marrequinhas.",
+      "longo": "Já foram vistas ninhadas de 10 e até 11 filhotes. Em Viçosa (MG), casais nadando com 6 e 7 filhotes de 3 a 4 semanas foram vistos em abril e julho, no fim das chuvas e no meio da seca.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/marreca-ananai"
+        },
+        {
+          "titulo": "UFV – Simpósio de Integração Acadêmica 2022",
+          "url": "https://www3.dti.ufv.br/sia/vicosa/2022/trabalhos/17221/arquivo"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves: ninhada de 6 a 9 filhotes, registros de 10 ou 11, filhotes com o casal até voar; pôster UFV: 6 filhotes em abril/2021 e 7 em julho/2021, de 3 a 4 semanas"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/12153601/large.jpeg",
+          "alt": "Uma marreca de perfil caminha na grama verde, com o corpo pardo-claro pintado de manchas escuras e a cabeça marrom com a face mais clara. A asa entreaberta mostra penas azul-esverdeadas brilhantes e uma faixa branca, e as patas são vermelhas.\n\nFoto: Kahio Tiberio Mazon (CC0), via iNaturalist: https://www.inaturalist.org/observations/9013829"
+        },
+        "bluesky": {
+          "principal": "🦆 Ananaí\n🔬 Amazonetta brasiliensis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Os filhotes seguem os pais até aprenderem a voar, em ninhadas que costumam ter de 6 a 9 marrequinhas.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/marreca-ananai\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/7182\n📷 Kahio Tiberio Mazon (CC0)"
+        },
+        "x": "🦆 Ananaí (Amazonetta brasiliensis)\n\n💡 Os filhotes seguem os pais até aprenderem a voar, em ninhadas que costumam ter de 6 a 9 marrequinhas.",
+        "threads": "🦆 Ananaí\n🔬 Amazonetta brasiliensis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Já foram vistas ninhadas de 10 e até 11 filhotes. Em Viçosa (MG), casais nadando com 6 e 7 filhotes de 3 a 4 semanas foram vistos em abril e julho, no fim das chuvas e no meio da seca.",
+        "mastodon": "🦆 Ananaí\n🔬 Amazonetta brasiliensis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Já foram vistas ninhadas de 10 e até 11 filhotes. Em Viçosa (MG), casais nadando com 6 e 7 filhotes de 3 a 4 semanas foram vistos em abril e julho, no fim das chuvas e no meio da seca.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🦆 Ananaí\n🔬 Amazonetta brasiliensis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Já foram vistas ninhadas de 10 e até 11 filhotes. Em Viçosa (MG), casais nadando com 6 e 7 filhotes de 3 a 4 semanas foram vistos em abril e julho, no fim das chuvas e no meio da seca.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/marreca-ananai\nUFV – Simpósio de Integração Acadêmica 2022: https://www3.dti.ufv.br/sia/vicosa/2022/trabalhos/17221/arquivo\n📷 Kahio Tiberio Mazon (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "ananai-17",
+      "categoria": "comportamento",
+      "curto": "Costuma andar em casal; em lugares com muita comida, casais e jovens se juntam em bandos.",
+      "longo": "Os bandos que se formam em áreas de alimentação ricas muitas vezes são compostos por vários casais. Na América do Sul, esses grupos parecem pequenos e provavelmente reúnem famílias.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/marreca-ananai"
+        },
+        {
+          "titulo": "Universidade de Nebraska (Johnsgard)",
+          "url": "https://snr.unl.edu/data/appliedecology/madsonbird/individualbird.aspx?bid=26"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves: vista em casais; jovens e aves em locais de alimentação ricos formam bandos, às vezes de casais; UNL: bandos pequenos, provavelmente unidades familiares"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/549583802/large.jpg",
+          "alt": "Duas marrecas pardas de pés vermelhos estão lado a lado, de perfil, na margem gramada de uma lagoa. Ao fundo, a água calma tem plantas flutuantes e reflete o céu.\n\nFoto: Luciano Silveira (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/304849597"
+        },
+        "bluesky": {
+          "principal": "🦆 Ananaí\n🔬 Amazonetta brasiliensis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Costuma andar em casal; em lugares com muita comida, casais e jovens se juntam em bandos.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/marreca-ananai\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/7182\n📷 Luciano Silveira (CC BY-SA)"
+        },
+        "x": "🦆 Ananaí (Amazonetta brasiliensis)\n\n💡 Costuma andar em casal; em lugares com muita comida, casais e jovens se juntam em bandos.",
+        "threads": "🦆 Ananaí\n🔬 Amazonetta brasiliensis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Os bandos que se formam em áreas de alimentação ricas muitas vezes são compostos por vários casais. Na América do Sul, esses grupos parecem pequenos e provavelmente reúnem famílias.",
+        "mastodon": "🦆 Ananaí\n🔬 Amazonetta brasiliensis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Os bandos que se formam em áreas de alimentação ricas muitas vezes são compostos por vários casais. Na América do Sul, esses grupos parecem pequenos e provavelmente reúnem famílias.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🦆 Ananaí\n🔬 Amazonetta brasiliensis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Os bandos que se formam em áreas de alimentação ricas muitas vezes são compostos por vários casais. Na América do Sul, esses grupos parecem pequenos e provavelmente reúnem famílias.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/marreca-ananai\nUniversidade de Nebraska (Johnsgard): https://snr.unl.edu/data/appliedecology/madsonbird/individualbird.aspx?bid=26\n📷 Luciano Silveira (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "ananai-18",
+      "categoria": "curiosidade",
+      "curto": "Tem duas subespécies, e aves da forma do sul já foram registradas bem ao norte, na Venezuela.",
+      "longo": "A forma brasiliensis vive na Colômbia, na Venezuela e no Brasil; a ipecutiri, no leste e sul do Brasil, Bolívia, Uruguai e Argentina. A maioria das aves não migra, mas indivíduos da forma do sul apareceram longe de casa.",
+      "fontes": [
+        {
+          "titulo": "Birds of the World",
+          "url": "https://birdsoftheworld.org/bow/species/bratea1/cur/introduction"
+        },
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/marreca-ananai"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "BOW (introdução aberta): maioria sedentária, mas indivíduos de ipecutiri registrados ao norte até a Venezuela; WikiAves: distribuição das duas subespécies"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/111281187/large.jpeg",
+          "alt": "Close de um macho com o bico vermelho inclinado para o chão de cascalho, entre tufos de capim. O peito é alaranjado com pintas pretas, a face é cinza-clara e as patas, vermelho-vivo.\n\nFoto: Helio Lourencini (CC BY), via iNaturalist: https://www.inaturalist.org/observations/68684728"
+        },
+        "bluesky": {
+          "principal": "🦆 Ananaí\n🔬 Amazonetta brasiliensis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Tem duas subespécies, e aves da forma do sul já foram registradas bem ao norte, na Venezuela.",
+          "resposta": "📚 Fonte: Birds of the World\nhttps://birdsoftheworld.org/bow/species/bratea1/cur/introduction\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/7182\n📷 Helio Lourencini (CC BY)"
+        },
+        "x": "🦆 Ananaí (Amazonetta brasiliensis)\n\n💡 Tem duas subespécies, e aves da forma do sul já foram registradas bem ao norte, na Venezuela.",
+        "threads": "🦆 Ananaí\n🔬 Amazonetta brasiliensis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A forma brasiliensis vive na Colômbia, na Venezuela e no Brasil; a ipecutiri, no leste e sul do Brasil, Bolívia, Uruguai e Argentina. A maioria das aves não migra, mas indivíduos da forma do sul apareceram longe de casa.",
+        "mastodon": "🦆 Ananaí\n🔬 Amazonetta brasiliensis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A forma brasiliensis vive na Colômbia, na Venezuela e no Brasil; a ipecutiri, no leste e sul do Brasil, Bolívia, Uruguai e Argentina. A maioria das aves não migra, mas indivíduos da forma do sul apareceram longe de casa.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🦆 Ananaí\n🔬 Amazonetta brasiliensis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A forma brasiliensis vive na Colômbia, na Venezuela e no Brasil; a ipecutiri, no leste e sul do Brasil, Bolívia, Uruguai e Argentina. A maioria das aves não migra, mas indivíduos da forma do sul apareceram longe de casa.\n\n📚 Fontes:\nBirds of the World: https://birdsoftheworld.org/bow/species/bratea1/cur/introduction\nWikiAves: https://www.wikiaves.com.br/wiki/marreca-ananai\n📷 Helio Lourencini (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "ananai-19",
+      "categoria": "conservacao",
+      "curto": "Com cerca de 1 milhão de indivíduos estimados, não é considerada ameaçada no Brasil nem no mundo.",
+      "longo": "A avaliação nacional do ICMBio a classifica como Pouco Preocupante, e a IUCN também. A estimativa, da Wetlands International, soma toda a área de ocorrência, do norte da América do Sul até a Argentina.",
+      "fontes": [
+        {
+          "titulo": "Biotropica (Silva et al., 2023)",
+          "url": "https://laatm.furg.br/images/pdf/articles/126-Silva-Biotropica-55-480-488-Waterbirds-seed-network.pdf"
+        },
+        {
+          "titulo": "ICMBio – Livro Vermelho (via SiBBr)",
+          "url": "https://specieslist.sibbr.gov.br/speciesListItem/list/drt1572557301581"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Biotropica 2023: cerca de 1.000.000 de indivíduos por espécie (Wetlands International 2021), ~500 g; LC na lista do SiBBr (cópia local) e na IUCN (WikiAves)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/12153601/large.jpeg",
+          "alt": "Uma marreca de perfil caminha na grama verde, com o corpo pardo-claro pintado de manchas escuras e a cabeça marrom com a face mais clara. A asa entreaberta mostra penas azul-esverdeadas brilhantes e uma faixa branca, e as patas são vermelhas.\n\nFoto: Kahio Tiberio Mazon (CC0), via iNaturalist: https://www.inaturalist.org/observations/9013829"
+        },
+        "bluesky": {
+          "principal": "🦆 Ananaí\n🔬 Amazonetta brasiliensis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Com cerca de 1 milhão de indivíduos estimados, não é considerada ameaçada no Brasil nem no mundo.",
+          "resposta": "📚 Fonte: Biotropica (Silva et al., 2023)\nhttps://laatm.furg.br/images/pdf/articles/126-Silva-Biotropica-55-480-488-Waterbirds-seed-network.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/7182\n📷 Kahio Tiberio Mazon (CC0)"
+        },
+        "x": "🦆 Ananaí (Amazonetta brasiliensis)\n\n💡 Com cerca de 1 milhão de indivíduos estimados, não é considerada ameaçada no Brasil nem no mundo.",
+        "threads": "🦆 Ananaí\n🔬 Amazonetta brasiliensis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A avaliação nacional do ICMBio a classifica como Pouco Preocupante, e a IUCN também. A estimativa, da Wetlands International, soma toda a área de ocorrência, do norte da América do Sul até a Argentina.",
+        "mastodon": "🦆 Ananaí\n🔬 Amazonetta brasiliensis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A avaliação nacional do ICMBio a classifica como Pouco Preocupante, e a IUCN também. A estimativa, da Wetlands International, soma toda a área de ocorrência, do norte da América do Sul até a Argentina.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🦆 Ananaí\n🔬 Amazonetta brasiliensis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A avaliação nacional do ICMBio a classifica como Pouco Preocupante, e a IUCN também. A estimativa, da Wetlands International, soma toda a área de ocorrência, do norte da América do Sul até a Argentina.\n\n📚 Fontes:\nBiotropica (Silva et al., 2023): https://laatm.furg.br/images/pdf/articles/126-Silva-Biotropica-55-480-488-Waterbirds-seed-network.pdf\nICMBio – Livro Vermelho (via SiBBr): https://specieslist.sibbr.gov.br/speciesListItem/list/drt1572557301581\n📷 Kahio Tiberio Mazon (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    }
+  ],
+  "atualizado_em": "2026-12-10",
+  "inaturalist_taxon_id": 7182,
+  "ids": {
+    "jbrj": "225571",
+    "inaturalist": 7182,
+    "wikidata": "Q456423"
+  },
+  "ficha": {
+    "medidas": [
+      {
+        "atributo": "peso",
+        "valor": 499.99,
+        "unidade": "g",
+        "nota": "casado pelo cientifico (BirdLife v5 2020) (nome na fonte: Amazonetta brasiliensis)",
+        "fontes": [
+          {
+            "titulo": "AVONET",
+            "url": "https://doi.org/10.6084/m9.figshare.16586228.v7",
+            "licenca": "CC BY 4.0 (declarada pelos autores; o registro do figshare não preenche o campo de licença)",
+            "versao": "figshare v7 (05/12/2022)"
+          }
+        ],
+        "origem": "base"
+      }
+    ],
+    "dieta": {
+      "valor": "onívoro",
+      "fontes": [
+        {
+          "titulo": "EltonTraits 1.0",
+          "url": "https://doi.org/10.6084/m9.figshare.c.3306933.v1",
+          "licenca": "CC0 1.0 (registro do figshare)",
+          "versao": "1.0 (2014; figshare 2016)"
+        }
+      ],
+      "origem": "base"
+    },
+    "habitat": {
+      "valor": "área úmida",
+      "fontes": [
+        {
+          "titulo": "AVONET",
+          "url": "https://doi.org/10.6084/m9.figshare.16586228.v7",
+          "licenca": "CC BY 4.0 (declarada pelos autores; o registro do figshare não preenche o campo de licença)",
+          "versao": "figshare v7 (05/12/2022)"
+        }
+      ],
+      "nota": "casado pelo cientifico (BirdLife v5 2020) (nome na fonte: Amazonetta brasiliensis)",
+      "origem": "base"
+    },
+    "verificacao": {
+      "status": "pendente",
+      "nota": "Preenchida por script (lotes/enriquecer.mjs) a partir de fontes/base/atributos.jsonl; valores das bases citadas, ainda não conferidos.",
+      "origem": "base"
+    }
+  }
+}

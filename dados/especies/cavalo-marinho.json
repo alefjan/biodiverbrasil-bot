@@ -1,0 +1,722 @@
+{
+  "id": "cavalo-marinho",
+  "nome": "cavalo-marinho",
+  "artigo": "o",
+  "cientifico": "Hippocampus reidi",
+  "grupo": "peixe",
+  "emoji": "🐟",
+  "tipo": "conhecida",
+  "outros_nomes": [
+    "cavalo-marinho-do-focinho-longo",
+    "cavalinho"
+  ],
+  "biomas": [
+    "Marinho-costeiro"
+  ],
+  "endemica_brasil": false,
+  "status_brasil": {
+    "sigla": "VU",
+    "fonte": {
+      "titulo": "Portaria GM/MMA 1.667/2026",
+      "url": "https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/saiba-mais/documentos-e-downloads/9-portaria-gm_mma-no-1-667-de-27-de-abril-de-2026.pdf"
+    },
+    "nota": "Vulnerável (VU) no Anexo I da Portaria GM/MMA 1.667/2026 (lista nacional de peixes e invertebrados aquáticos ameaçados, que revogou a 445/2014), item 312, Peixes Marinhos (ósseos), conferido no PDF em 09/12/2026. A mesma portaria lista H. erectus e H. patagonicus como VU. Ocorre do Amapá/Pará ao Rio Grande do Sul (Ibama, 2011) e no Caribe e Atlântico Norte ocidental (Florida Museum), por isso não é endêmica."
+  },
+  "fotos": [
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/701601673/large.jpg",
+      "autor": "Donald Davesne",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/383345916",
+      "largura": 2048,
+      "altura": 1536,
+      "descricao": "Um cavalo-marinho bege-amarelado, coberto de pequenas incrustações, deitado na horizontal sobre uma esponja rosada, com a cabeça e o focinho voltados para baixo. Em volta há pólipos amarelos e a água escura ao fundo."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/109951442/large.jpg",
+      "autor": "João D'Andretta",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/67969099",
+      "largura": 2048,
+      "altura": 1151,
+      "descricao": "Um cavalo-marinho amarelado e rugoso, na vertical, quase escondido entre algas marrons e verde-amareladas no fundo do mar. O corpo em anéis e a cauda longa se confundem com a vegetação."
+    }
+  ],
+  "fatos": [
+    {
+      "id": "cavalo-marinho-01",
+      "categoria": "reproducao",
+      "curto": "Quem engravida é o macho: a fêmea deposita os ovos numa bolsa na barriga dele, e é ele quem dá à luz.",
+      "longo": "Na bolsa incubadora os ovos são protegidos e nutridos. No cavalo-marinho brasileiro, a incubação leva cerca de 14 dias, e os filhotes saem como adultos em miniatura, já independentes, empurrados por contrações do pai.",
+      "fontes": [
+        {
+          "titulo": "Ibama – plano de gestão dos cavalos-marinhos",
+          "url": "https://www.gov.br/ibama/pt-br/phocadownload/biodiversidade/biodiversidade-aquatica/gestao-pesqueira/publicacoes/2011-proposta-plano-de-gestao-uso-sustentavel-cavalos-marinhos.pdf"
+        },
+        {
+          "titulo": "Florida Museum of Natural History",
+          "url": "https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/longsnout-seahorse/"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Ibama 2011 (Proposta de Plano de Gestão para o Uso Sustentável dos Cavalos-Marinhos), itens 1.2 e 1.6: bolsa incubadora nos machos, ovos protegidos e nutridos, filhotes liberados com contrações musculares, saem como adultos em miniatura independentes; incubação de 14 dias a 25 °C em H. reidi; Florida Museum: bolsa abre cerca de 14 dias depois | validador 09/12: conferido na fonte"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/701601673/large.jpg",
+          "alt": "Um cavalo-marinho bege-amarelado, coberto de pequenas incrustações, deitado na horizontal sobre uma esponja rosada, com a cabeça e o focinho voltados para baixo. Em volta há pólipos amarelos e a água escura ao fundo.\n\nFoto: Donald Davesne (CC BY), via iNaturalist: https://www.inaturalist.org/observations/383345916"
+        },
+        "bluesky": {
+          "principal": "🐟 Cavalo-marinho\n🔬 Hippocampus reidi\n🌊 Marinho-costeiro\n🛡️ Vulnerável no Brasil\n\n💡 Quem engravida é o macho: a fêmea deposita os ovos numa bolsa na barriga dele, e é ele quem dá à luz.",
+          "resposta": "📚 Fonte: Ibama – plano de gestão dos cavalos-marinhos\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/102831\n📷 Donald Davesne (CC BY)"
+        },
+        "x": "🐟 Cavalo-marinho (Hippocampus reidi)\n\n💡 Quem engravida é o macho: a fêmea deposita os ovos numa bolsa na barriga dele, e é ele quem dá à luz.",
+        "threads": "🐟 Cavalo-marinho\n🔬 Hippocampus reidi\n🌊 Marinho-costeiro\n🛡️ Vulnerável no Brasil\n\n💡 Na bolsa incubadora os ovos são protegidos e nutridos. No cavalo-marinho brasileiro, a incubação leva cerca de 14 dias, e os filhotes saem como adultos em miniatura, já independentes, empurrados por contrações do pai.",
+        "mastodon": "🐟 Cavalo-marinho\n🔬 Hippocampus reidi\n🌊 Marinho-costeiro\n🛡️ Vulnerável no Brasil\n\n💡 Na bolsa incubadora os ovos são protegidos e nutridos. No cavalo-marinho brasileiro, a incubação leva cerca de 14 dias, e os filhotes saem como adultos em miniatura, já independentes, empurrados por contrações do pai.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Cavalo-marinho\n🔬 Hippocampus reidi\n🌊 Marinho-costeiro\n🛡️ Vulnerável no Brasil\n\n💡 Na bolsa incubadora os ovos são protegidos e nutridos. No cavalo-marinho brasileiro, a incubação leva cerca de 14 dias, e os filhotes saem como adultos em miniatura, já independentes, empurrados por contrações do pai.\n\n📚 Fontes:\nIbama – plano de gestão dos cavalos-marinhos: https://www.gov.br/ibama/pt-br/phocadownload/biodiversidade/biodiversidade-aquatica/gestao-pesqueira/publicacoes/2011-proposta-plano-de-gestao-uso-sustentavel-cavalos-marinhos.pdf\nFlorida Museum of Natural History: https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/longsnout-seahorse/\n📷 Donald Davesne (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "cavalo-marinho-02",
+      "categoria": "curiosidade",
+      "curto": "O cavalo-marinho não tem estômago: o alimento passa rápido pelo corpo, e por isso ele precisa comer muito.",
+      "longo": "H. reidi é considerado agástrico, ou seja, sem estômago, e nem tudo o que engole é digerido. Isso ajuda a explicar por que tantos morrem em aquários, onde quase sempre recebem uma dieta que não supre suas necessidades.",
+      "fontes": [
+        {
+          "titulo": "Ibama – plano de gestão dos cavalos-marinhos",
+          "url": "https://www.gov.br/ibama/pt-br/phocadownload/biodiversidade/biodiversidade-aquatica/gestao-pesqueira/publicacoes/2011-proposta-plano-de-gestao-uso-sustentavel-cavalos-marinhos.pdf"
+        },
+        {
+          "titulo": "Florida Museum of Natural History",
+          "url": "https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/longsnout-seahorse/"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Ibama 2011, 'Dificuldades de manutenção em cativeiro': H. reidi é agástrica (não possui estômago), o que restringe a alimentação; Artemia usada em 99% dos estabelecimentos não supre as necessidades; Florida Museum: alimento engolido inteiro passa rapidamente pelo sistema digestivo | validador 09/12: conferido na fonte"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/109951442/large.jpg",
+          "alt": "Um cavalo-marinho amarelado e rugoso, na vertical, quase escondido entre algas marrons e verde-amareladas no fundo do mar. O corpo em anéis e a cauda longa se confundem com a vegetação.\n\nFoto: João D'Andretta (CC BY), via iNaturalist: https://www.inaturalist.org/observations/67969099"
+        },
+        "bluesky": {
+          "principal": "🐟 Cavalo-marinho\n🔬 Hippocampus reidi\n🌊 Marinho-costeiro\n🛡️ Vulnerável no Brasil\n\n💡 O cavalo-marinho não tem estômago: o alimento passa rápido pelo corpo, e por isso ele precisa comer muito.",
+          "resposta": "📚 Fonte: Ibama – plano de gestão dos cavalos-marinhos\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/102831\n📷 João D'Andretta (CC BY)"
+        },
+        "x": "🐟 Cavalo-marinho (Hippocampus reidi)\n\n💡 O cavalo-marinho não tem estômago: o alimento passa rápido pelo corpo, e por isso ele precisa comer muito.",
+        "threads": "🐟 Cavalo-marinho\n🔬 Hippocampus reidi\n🌊 Marinho-costeiro\n🛡️ Vulnerável no Brasil\n\n💡 H. reidi é considerado agástrico, ou seja, sem estômago, e nem tudo o que engole é digerido. Isso ajuda a explicar por que tantos morrem em aquários, onde quase sempre recebem uma dieta que não supre suas necessidades.",
+        "mastodon": "🐟 Cavalo-marinho\n🔬 Hippocampus reidi\n🌊 Marinho-costeiro\n🛡️ Vulnerável no Brasil\n\n💡 H. reidi é considerado agástrico, ou seja, sem estômago, e nem tudo o que engole é digerido. Isso ajuda a explicar por que tantos morrem em aquários, onde quase sempre recebem uma dieta que não supre suas necessidades.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Cavalo-marinho\n🔬 Hippocampus reidi\n🌊 Marinho-costeiro\n🛡️ Vulnerável no Brasil\n\n💡 H. reidi é considerado agástrico, ou seja, sem estômago, e nem tudo o que engole é digerido. Isso ajuda a explicar por que tantos morrem em aquários, onde quase sempre recebem uma dieta que não supre suas necessidades.\n\n📚 Fontes:\nIbama – plano de gestão dos cavalos-marinhos: https://www.gov.br/ibama/pt-br/phocadownload/biodiversidade/biodiversidade-aquatica/gestao-pesqueira/publicacoes/2011-proposta-plano-de-gestao-uso-sustentavel-cavalos-marinhos.pdf\nFlorida Museum of Natural History: https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/longsnout-seahorse/\n📷 João D'Andretta (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "cavalo-marinho-03",
+      "categoria": "aparencia",
+      "curto": "Pode ser preto, amarelo, vermelho, laranja ou marrom, e muda de cor rapidamente para se misturar ao ambiente.",
+      "longo": "O corpo costuma ter muitos pontinhos brancos, principalmente na cauda. Alguns indivíduos desenvolvem filamentos na pele, que ajudam na camuflagem entre algas e raízes de mangue.",
+      "fontes": [
+        {
+          "titulo": "Florida Museum of Natural History",
+          "url": "https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/longsnout-seahorse/"
+        },
+        {
+          "titulo": "Ibama – plano de gestão dos cavalos-marinhos",
+          "url": "https://www.gov.br/ibama/pt-br/phocadownload/biodiversidade/biodiversidade-aquatica/gestao-pesqueira/publicacoes/2011-proposta-plano-de-gestao-uso-sustentavel-cavalos-marinhos.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Florida Museum: cores do preto ao amarelo, vermelho, laranja e marrom, pontos brancos sobretudo na cauda, muda de cor rapidamente para se camuflar; Ibama 2011 (1.2 e Figura 1): filamentos dérmicos que auxiliam na camuflagem em exemplares de H. reidi | validador 09/12: conferido na fonte"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/701601673/large.jpg",
+          "alt": "Um cavalo-marinho bege-amarelado, coberto de pequenas incrustações, deitado na horizontal sobre uma esponja rosada, com a cabeça e o focinho voltados para baixo. Em volta há pólipos amarelos e a água escura ao fundo.\n\nFoto: Donald Davesne (CC BY), via iNaturalist: https://www.inaturalist.org/observations/383345916"
+        },
+        "bluesky": {
+          "principal": "🐟 Cavalo-marinho\n🔬 Hippocampus reidi\n🌊 Marinho-costeiro\n🛡️ Vulnerável no Brasil\n\n💡 Pode ser preto, amarelo, vermelho, laranja ou marrom, e muda de cor rapidamente para se misturar ao ambiente.",
+          "resposta": "📚 Fonte: Florida Museum of Natural History\nhttps://www.floridamuseum.ufl.edu/discover-fish/species-profiles/longsnout-seahorse/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/102831\n📷 Donald Davesne (CC BY)"
+        },
+        "x": "🐟 Cavalo-marinho (Hippocampus reidi)\n\n💡 Pode ser preto, amarelo, vermelho, laranja ou marrom, e muda de cor rapidamente para se misturar ao ambiente.",
+        "threads": "🐟 Cavalo-marinho\n🔬 Hippocampus reidi\n🌊 Marinho-costeiro\n🛡️ Vulnerável no Brasil\n\n💡 O corpo costuma ter muitos pontinhos brancos, principalmente na cauda. Alguns indivíduos desenvolvem filamentos na pele, que ajudam na camuflagem entre algas e raízes de mangue.",
+        "mastodon": "🐟 Cavalo-marinho\n🔬 Hippocampus reidi\n🌊 Marinho-costeiro\n🛡️ Vulnerável no Brasil\n\n💡 O corpo costuma ter muitos pontinhos brancos, principalmente na cauda. Alguns indivíduos desenvolvem filamentos na pele, que ajudam na camuflagem entre algas e raízes de mangue.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Cavalo-marinho\n🔬 Hippocampus reidi\n🌊 Marinho-costeiro\n🛡️ Vulnerável no Brasil\n\n💡 O corpo costuma ter muitos pontinhos brancos, principalmente na cauda. Alguns indivíduos desenvolvem filamentos na pele, que ajudam na camuflagem entre algas e raízes de mangue.\n\n📚 Fontes:\nFlorida Museum of Natural History: https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/longsnout-seahorse/\nIbama – plano de gestão dos cavalos-marinhos: https://www.gov.br/ibama/pt-br/phocadownload/biodiversidade/biodiversidade-aquatica/gestao-pesqueira/publicacoes/2011-proposta-plano-de-gestao-uso-sustentavel-cavalos-marinhos.pdf\n📷 Donald Davesne (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "cavalo-marinho-04",
+      "categoria": "reproducao",
+      "curto": "Numa única gestação, o macho pode soltar de cerca de 200 a 1.500 filhotes, cada um com uns 6 milímetros.",
+      "longo": "Os números variam entre estudos: de 213 a 1.500 filhotes por parto no cavalo-marinho brasileiro. Em cativeiro, o casal pode voltar a se cortejar de 24 a 48 horas depois do nascimento da ninhada.",
+      "fontes": [
+        {
+          "titulo": "Ibama – plano de gestão dos cavalos-marinhos",
+          "url": "https://www.gov.br/ibama/pt-br/phocadownload/biodiversidade/biodiversidade-aquatica/gestao-pesqueira/publicacoes/2011-proposta-plano-de-gestao-uso-sustentavel-cavalos-marinhos.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Ibama 2011, item 1.6.1: H. reidi produz entre 213 (Silveira 2005) e 1.500 filhotes (Fezer, com. pess.) por evento reprodutivo, altura média de 0,6 cm; em cativeiro retoma acasalamento 24–48 h após a liberação da prole | validador 09/12: conferido na fonte"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/109951442/large.jpg",
+          "alt": "Um cavalo-marinho amarelado e rugoso, na vertical, quase escondido entre algas marrons e verde-amareladas no fundo do mar. O corpo em anéis e a cauda longa se confundem com a vegetação.\n\nFoto: João D'Andretta (CC BY), via iNaturalist: https://www.inaturalist.org/observations/67969099"
+        },
+        "bluesky": {
+          "principal": "🐟 Cavalo-marinho\n🔬 Hippocampus reidi\n🌊 Marinho-costeiro\n🛡️ Vulnerável no Brasil\n\n💡 Numa única gestação, o macho pode soltar de cerca de 200 a 1.500 filhotes, cada um com uns 6 milímetros.",
+          "resposta": "📚 Fonte: Ibama – plano de gestão dos cavalos-marinhos\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/102831\n📷 João D'Andretta (CC BY)"
+        },
+        "x": "🐟 Cavalo-marinho (Hippocampus reidi)\n\n💡 Numa única gestação, o macho pode soltar de cerca de 200 a 1.500 filhotes, cada um com uns 6 milímetros.",
+        "threads": "🐟 Cavalo-marinho\n🔬 Hippocampus reidi\n🌊 Marinho-costeiro\n🛡️ Vulnerável no Brasil\n\n💡 Os números variam entre estudos: de 213 a 1.500 filhotes por parto no cavalo-marinho brasileiro. Em cativeiro, o casal pode voltar a se cortejar de 24 a 48 horas depois do nascimento da ninhada.",
+        "mastodon": "🐟 Cavalo-marinho\n🔬 Hippocampus reidi\n🌊 Marinho-costeiro\n🛡️ Vulnerável no Brasil\n\n💡 Os números variam entre estudos: de 213 a 1.500 filhotes por parto no cavalo-marinho brasileiro. Em cativeiro, o casal pode voltar a se cortejar de 24 a 48 horas depois do nascimento da ninhada.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Cavalo-marinho\n🔬 Hippocampus reidi\n🌊 Marinho-costeiro\n🛡️ Vulnerável no Brasil\n\n💡 Os números variam entre estudos: de 213 a 1.500 filhotes por parto no cavalo-marinho brasileiro. Em cativeiro, o casal pode voltar a se cortejar de 24 a 48 horas depois do nascimento da ninhada.\n\n📚 Fontes:\nIbama – plano de gestão dos cavalos-marinhos: https://www.gov.br/ibama/pt-br/phocadownload/biodiversidade/biodiversidade-aquatica/gestao-pesqueira/publicacoes/2011-proposta-plano-de-gestao-uso-sustentavel-cavalos-marinhos.pdf\n📷 João D'Andretta (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "cavalo-marinho-05",
+      "categoria": "comportamento",
+      "curto": "À noite ele para de nadar e comer, enrola a cauda num apoio e fica preso ali até o amanhecer.",
+      "longo": "A cauda dos cavalos-marinhos é preênsil, capaz de agarrar algas, corais e raízes de mangue. De dia, o cavalo-marinho caça na espreita, sugando pequenos crustáceos com o focinho comprido.",
+      "fontes": [
+        {
+          "titulo": "Florida Museum of Natural History",
+          "url": "https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/longsnout-seahorse/"
+        },
+        {
+          "titulo": "Ibama – plano de gestão dos cavalos-marinhos",
+          "url": "https://www.gov.br/ibama/pt-br/phocadownload/biodiversidade/biodiversidade-aquatica/gestao-pesqueira/publicacoes/2011-proposta-plano-de-gestao-uso-sustentavel-cavalos-marinhos.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Florida Museum: à noite para de se alimentar e nadar, enrola a cauda num apoio até o amanhecer; caça de emboscada só de dia, por sucção; Ibama 2011 (1.2): cauda preênsil usada em algas, corais e plantas de mangue"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/701601673/large.jpg",
+          "alt": "Um cavalo-marinho bege-amarelado, coberto de pequenas incrustações, deitado na horizontal sobre uma esponja rosada, com a cabeça e o focinho voltados para baixo. Em volta há pólipos amarelos e a água escura ao fundo.\n\nFoto: Donald Davesne (CC BY), via iNaturalist: https://www.inaturalist.org/observations/383345916"
+        },
+        "bluesky": {
+          "principal": "🐟 Cavalo-marinho\n🔬 Hippocampus reidi\n🌊 Marinho-costeiro\n🛡️ Vulnerável no Brasil\n\n💡 À noite ele para de nadar e comer, enrola a cauda num apoio e fica preso ali até o amanhecer.",
+          "resposta": "📚 Fonte: Florida Museum of Natural History\nhttps://www.floridamuseum.ufl.edu/discover-fish/species-profiles/longsnout-seahorse/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/102831\n📷 Donald Davesne (CC BY)"
+        },
+        "x": "🐟 Cavalo-marinho (Hippocampus reidi)\n\n💡 À noite ele para de nadar e comer, enrola a cauda num apoio e fica preso ali até o amanhecer.",
+        "threads": "🐟 Cavalo-marinho\n🔬 Hippocampus reidi\n🌊 Marinho-costeiro\n🛡️ Vulnerável no Brasil\n\n💡 A cauda dos cavalos-marinhos é preênsil, capaz de agarrar algas, corais e raízes de mangue. De dia, o cavalo-marinho caça na espreita, sugando pequenos crustáceos com o focinho comprido.",
+        "mastodon": "🐟 Cavalo-marinho\n🔬 Hippocampus reidi\n🌊 Marinho-costeiro\n🛡️ Vulnerável no Brasil\n\n💡 A cauda dos cavalos-marinhos é preênsil, capaz de agarrar algas, corais e raízes de mangue. De dia, o cavalo-marinho caça na espreita, sugando pequenos crustáceos com o focinho comprido.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Cavalo-marinho\n🔬 Hippocampus reidi\n🌊 Marinho-costeiro\n🛡️ Vulnerável no Brasil\n\n💡 A cauda dos cavalos-marinhos é preênsil, capaz de agarrar algas, corais e raízes de mangue. De dia, o cavalo-marinho caça na espreita, sugando pequenos crustáceos com o focinho comprido.\n\n📚 Fontes:\nFlorida Museum of Natural History: https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/longsnout-seahorse/\nIbama – plano de gestão dos cavalos-marinhos: https://www.gov.br/ibama/pt-br/phocadownload/biodiversidade/biodiversidade-aquatica/gestao-pesqueira/publicacoes/2011-proposta-plano-de-gestao-uso-sustentavel-cavalos-marinhos.pdf\n📷 Donald Davesne (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "cavalo-marinho-06",
+      "categoria": "conservacao",
+      "curto": "O Brasil está entre os maiores exportadores de cavalos-marinhos vivos para aquários e é o maior da América Latina.",
+      "longo": "O comércio de cavalos-marinhos vivos no país envolve só esta espécie. Em 2008, 8.093 exemplares foram exportados para 11 países, a cerca de US$ 19 cada, segundo dados do Ibama.",
+      "fontes": [
+        {
+          "titulo": "Ibama – plano de gestão dos cavalos-marinhos",
+          "url": "https://www.gov.br/ibama/pt-br/phocadownload/biodiversidade/biodiversidade-aquatica/gestao-pesqueira/publicacoes/2011-proposta-plano-de-gestao-uso-sustentavel-cavalos-marinhos.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Ibama 2011, itens 1.10 e 2.1.1: Brasil um dos maiores exportadores de vivos para aquarismo e o maior da América Latina (Baum & Vincent 2005); comércio de vivos foca exclusivamente H. reidi; em 2008, 8.093 exportados para 11 países, preço médio US$ 19,06 (Siscomex/Ibama)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/109951442/large.jpg",
+          "alt": "Um cavalo-marinho amarelado e rugoso, na vertical, quase escondido entre algas marrons e verde-amareladas no fundo do mar. O corpo em anéis e a cauda longa se confundem com a vegetação.\n\nFoto: João D'Andretta (CC BY), via iNaturalist: https://www.inaturalist.org/observations/67969099"
+        },
+        "bluesky": {
+          "principal": "🐟 Cavalo-marinho\n🔬 Hippocampus reidi\n🌊 Marinho-costeiro\n🛡️ Vulnerável no Brasil\n\n💡 O Brasil está entre os maiores exportadores de cavalos-marinhos vivos para aquários e é o maior da América Latina.",
+          "resposta": "📚 Fonte: Ibama – plano de gestão dos cavalos-marinhos\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/102831\n📷 João D'Andretta (CC BY)"
+        },
+        "x": "🐟 Cavalo-marinho (Hippocampus reidi)\n\n💡 O Brasil está entre os maiores exportadores de cavalos-marinhos vivos para aquários e é o maior da América Latina.",
+        "threads": "🐟 Cavalo-marinho\n🔬 Hippocampus reidi\n🌊 Marinho-costeiro\n🛡️ Vulnerável no Brasil\n\n💡 O comércio de cavalos-marinhos vivos no país envolve só esta espécie. Em 2008, 8.093 exemplares foram exportados para 11 países, a cerca de US$ 19 cada, segundo dados do Ibama.",
+        "mastodon": "🐟 Cavalo-marinho\n🔬 Hippocampus reidi\n🌊 Marinho-costeiro\n🛡️ Vulnerável no Brasil\n\n💡 O comércio de cavalos-marinhos vivos no país envolve só esta espécie. Em 2008, 8.093 exemplares foram exportados para 11 países, a cerca de US$ 19 cada, segundo dados do Ibama.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Cavalo-marinho\n🔬 Hippocampus reidi\n🌊 Marinho-costeiro\n🛡️ Vulnerável no Brasil\n\n💡 O comércio de cavalos-marinhos vivos no país envolve só esta espécie. Em 2008, 8.093 exemplares foram exportados para 11 países, a cerca de US$ 19 cada, segundo dados do Ibama.\n\n📚 Fontes:\nIbama – plano de gestão dos cavalos-marinhos: https://www.gov.br/ibama/pt-br/phocadownload/biodiversidade/biodiversidade-aquatica/gestao-pesqueira/publicacoes/2011-proposta-plano-de-gestao-uso-sustentavel-cavalos-marinhos.pdf\n📷 João D'Andretta (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "cavalo-marinho-07",
+      "categoria": "aparencia",
+      "curto": "É um peixe de verdade, mas com cabeça em ângulo reto, corpo feito de anéis ósseos e boca na ponta de um tubo.",
+      "longo": "Os cavalos-marinhos são da mesma família dos peixes-cachimbo e dragões-marinhos. Todas as espécies estão num único gênero, Hippocampus, reconhecido pela cabeça dobrada, pela cauda que agarra e pela bolsa de incubação dos machos.",
+      "fontes": [
+        {
+          "titulo": "Ibama – plano de gestão dos cavalos-marinhos",
+          "url": "https://www.gov.br/ibama/pt-br/phocadownload/biodiversidade/biodiversidade-aquatica/gestao-pesqueira/publicacoes/2011-proposta-plano-de-gestao-uso-sustentavel-cavalos-marinhos.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Ibama 2011, item 1.2 Sistemática: família Syngnathidae (com peixes-cachimbo, cavalos-cachimbo e dragões-marinhos), corpo de anéis ósseos, boca na extremidade de focinho tubular, cabeça em ângulo reto, cauda preênsil, bolsa incubadora nos machos, gênero único Hippocampus"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/701601673/large.jpg",
+          "alt": "Um cavalo-marinho bege-amarelado, coberto de pequenas incrustações, deitado na horizontal sobre uma esponja rosada, com a cabeça e o focinho voltados para baixo. Em volta há pólipos amarelos e a água escura ao fundo.\n\nFoto: Donald Davesne (CC BY), via iNaturalist: https://www.inaturalist.org/observations/383345916"
+        },
+        "bluesky": {
+          "principal": "🐟 Cavalo-marinho\n🔬 Hippocampus reidi\n🌊 Marinho-costeiro\n🛡️ Vulnerável no Brasil\n\n💡 É um peixe de verdade, mas com cabeça em ângulo reto, corpo feito de anéis ósseos e boca na ponta de um tubo.",
+          "resposta": "📚 Fonte: Ibama – plano de gestão dos cavalos-marinhos\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/102831\n📷 Donald Davesne (CC BY)"
+        },
+        "x": "🐟 Cavalo-marinho (Hippocampus reidi)\n\n💡 É um peixe de verdade, mas com cabeça em ângulo reto, corpo feito de anéis ósseos e boca na ponta de um tubo.",
+        "threads": "🐟 Cavalo-marinho\n🔬 Hippocampus reidi\n🌊 Marinho-costeiro\n🛡️ Vulnerável no Brasil\n\n💡 Os cavalos-marinhos são da mesma família dos peixes-cachimbo e dragões-marinhos. Todas as espécies estão num único gênero, Hippocampus, reconhecido pela cabeça dobrada, pela cauda que agarra e pela bolsa de incubação dos machos.",
+        "mastodon": "🐟 Cavalo-marinho\n🔬 Hippocampus reidi\n🌊 Marinho-costeiro\n🛡️ Vulnerável no Brasil\n\n💡 Os cavalos-marinhos são da mesma família dos peixes-cachimbo e dragões-marinhos. Todas as espécies estão num único gênero, Hippocampus, reconhecido pela cabeça dobrada, pela cauda que agarra e pela bolsa de incubação dos machos.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Cavalo-marinho\n🔬 Hippocampus reidi\n🌊 Marinho-costeiro\n🛡️ Vulnerável no Brasil\n\n💡 Os cavalos-marinhos são da mesma família dos peixes-cachimbo e dragões-marinhos. Todas as espécies estão num único gênero, Hippocampus, reconhecido pela cabeça dobrada, pela cauda que agarra e pela bolsa de incubação dos machos.\n\n📚 Fontes:\nIbama – plano de gestão dos cavalos-marinhos: https://www.gov.br/ibama/pt-br/phocadownload/biodiversidade/biodiversidade-aquatica/gestao-pesqueira/publicacoes/2011-proposta-plano-de-gestao-uso-sustentavel-cavalos-marinhos.pdf\n📷 Donald Davesne (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "cavalo-marinho-08",
+      "categoria": "conservacao",
+      "curto": "Cavalos-marinhos vermelhos, laranja e amarelos valem mais no mercado de aquários do que os marrons ou pretos.",
+      "longo": "A cor é o principal critério de preço na venda de animais vivos. A coleta é quase toda manual, por mergulho, em águas rasas de até 12 metros, e pescadores relatam de 2 a 110 cavalos-marinhos capturados por dia.",
+      "fontes": [
+        {
+          "titulo": "Ibama – plano de gestão dos cavalos-marinhos",
+          "url": "https://www.gov.br/ibama/pt-br/phocadownload/biodiversidade/biodiversidade-aquatica/gestao-pesqueira/publicacoes/2011-proposta-plano-de-gestao-uso-sustentavel-cavalos-marinhos.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Ibama 2011, item 2.1.1: coloração é o principal critério de preço, vermelhos, laranja e amarelos mais caros que marrons ou pretos (Rosa et al. 2006); coleta manual por mergulho livre, até 12 m; 2 a 110 exemplares/dia/pescador (dados LAPEC)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/109951442/large.jpg",
+          "alt": "Um cavalo-marinho amarelado e rugoso, na vertical, quase escondido entre algas marrons e verde-amareladas no fundo do mar. O corpo em anéis e a cauda longa se confundem com a vegetação.\n\nFoto: João D'Andretta (CC BY), via iNaturalist: https://www.inaturalist.org/observations/67969099"
+        },
+        "bluesky": {
+          "principal": "🐟 Cavalo-marinho\n🔬 Hippocampus reidi\n🌊 Marinho-costeiro\n🛡️ Vulnerável no Brasil\n\n💡 Cavalos-marinhos vermelhos, laranja e amarelos valem mais no mercado de aquários do que os marrons ou pretos.",
+          "resposta": "📚 Fonte: Ibama – plano de gestão dos cavalos-marinhos\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/102831\n📷 João D'Andretta (CC BY)"
+        },
+        "x": "🐟 Cavalo-marinho (Hippocampus reidi)\n\n💡 Cavalos-marinhos vermelhos, laranja e amarelos valem mais no mercado de aquários do que os marrons ou pretos.",
+        "threads": "🐟 Cavalo-marinho\n🔬 Hippocampus reidi\n🌊 Marinho-costeiro\n🛡️ Vulnerável no Brasil\n\n💡 A cor é o principal critério de preço na venda de animais vivos. A coleta é quase toda manual, por mergulho, em águas rasas de até 12 metros, e pescadores relatam de 2 a 110 cavalos-marinhos capturados por dia.",
+        "mastodon": "🐟 Cavalo-marinho\n🔬 Hippocampus reidi\n🌊 Marinho-costeiro\n🛡️ Vulnerável no Brasil\n\n💡 A cor é o principal critério de preço na venda de animais vivos. A coleta é quase toda manual, por mergulho, em águas rasas de até 12 metros, e pescadores relatam de 2 a 110 cavalos-marinhos capturados por dia.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Cavalo-marinho\n🔬 Hippocampus reidi\n🌊 Marinho-costeiro\n🛡️ Vulnerável no Brasil\n\n💡 A cor é o principal critério de preço na venda de animais vivos. A coleta é quase toda manual, por mergulho, em águas rasas de até 12 metros, e pescadores relatam de 2 a 110 cavalos-marinhos capturados por dia.\n\n📚 Fontes:\nIbama – plano de gestão dos cavalos-marinhos: https://www.gov.br/ibama/pt-br/phocadownload/biodiversidade/biodiversidade-aquatica/gestao-pesqueira/publicacoes/2011-proposta-plano-de-gestao-uso-sustentavel-cavalos-marinhos.pdf\n📷 João D'Andretta (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "cavalo-marinho-09",
+      "categoria": "habitat",
+      "curto": "Vive em estuários, recifes, costões rochosos, bancos de capim marinho e praias, às vezes bem perto da superfície.",
+      "longo": "Costuma estar sozinho ou em grupos de até sete, agarrado a raízes de mangue, algas, invertebrados e até a píeres de madeira. Viver em águas tão rasas facilita a captura para o comércio.",
+      "fontes": [
+        {
+          "titulo": "Ibama – plano de gestão dos cavalos-marinhos",
+          "url": "https://www.gov.br/ibama/pt-br/phocadownload/biodiversidade/biodiversidade-aquatica/gestao-pesqueira/publicacoes/2011-proposta-plano-de-gestao-uso-sustentavel-cavalos-marinhos.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Ibama 2011, item 1.3.1: estuários, recifes, costões rochosos, bancos de capim marinho e praias arenosas; solitário ou em grupos de até sete; usa plantas de mangue, macroalgas, invertebrados e píer de madeira; jovens e adultos perto da superfície, o que facilita capturas"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/701601673/large.jpg",
+          "alt": "Um cavalo-marinho bege-amarelado, coberto de pequenas incrustações, deitado na horizontal sobre uma esponja rosada, com a cabeça e o focinho voltados para baixo. Em volta há pólipos amarelos e a água escura ao fundo.\n\nFoto: Donald Davesne (CC BY), via iNaturalist: https://www.inaturalist.org/observations/383345916"
+        },
+        "bluesky": {
+          "principal": "🐟 Cavalo-marinho\n🔬 Hippocampus reidi\n🌊 Marinho-costeiro\n🛡️ Vulnerável no Brasil\n\n💡 Vive em estuários, recifes, costões rochosos, bancos de capim marinho e praias, às vezes bem perto da superfície.",
+          "resposta": "📚 Fonte: Ibama – plano de gestão dos cavalos-marinhos\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/102831\n📷 Donald Davesne (CC BY)"
+        },
+        "x": "🐟 Cavalo-marinho (Hippocampus reidi)\n\n💡 Vive em estuários, recifes, costões rochosos, bancos de capim marinho e praias, às vezes bem perto da superfície.",
+        "threads": "🐟 Cavalo-marinho\n🔬 Hippocampus reidi\n🌊 Marinho-costeiro\n🛡️ Vulnerável no Brasil\n\n💡 Costuma estar sozinho ou em grupos de até sete, agarrado a raízes de mangue, algas, invertebrados e até a píeres de madeira. Viver em águas tão rasas facilita a captura para o comércio.",
+        "mastodon": "🐟 Cavalo-marinho\n🔬 Hippocampus reidi\n🌊 Marinho-costeiro\n🛡️ Vulnerável no Brasil\n\n💡 Costuma estar sozinho ou em grupos de até sete, agarrado a raízes de mangue, algas, invertebrados e até a píeres de madeira. Viver em águas tão rasas facilita a captura para o comércio.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Cavalo-marinho\n🔬 Hippocampus reidi\n🌊 Marinho-costeiro\n🛡️ Vulnerável no Brasil\n\n💡 Costuma estar sozinho ou em grupos de até sete, agarrado a raízes de mangue, algas, invertebrados e até a píeres de madeira. Viver em águas tão rasas facilita a captura para o comércio.\n\n📚 Fontes:\nIbama – plano de gestão dos cavalos-marinhos: https://www.gov.br/ibama/pt-br/phocadownload/biodiversidade/biodiversidade-aquatica/gestao-pesqueira/publicacoes/2011-proposta-plano-de-gestao-uso-sustentavel-cavalos-marinhos.pdf\n📷 Donald Davesne (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "cavalo-marinho-10",
+      "categoria": "ciencia",
+      "curto": "Cavalos-marinhos já foram achados no estômago de dourados e atuns, prova de que a espécie também vive a até 55 m.",
+      "longo": "A espécie é mais comum no raso, mas um registro de captura e sete exemplares achados no estômago de peixes de mar aberto confirmaram que ela desce bem mais fundo. Graças às placas ósseas e à camuflagem, os adultos têm poucos predadores.",
+      "fontes": [
+        {
+          "titulo": "Ibama – plano de gestão dos cavalos-marinhos",
+          "url": "https://www.gov.br/ibama/pt-br/phocadownload/biodiversidade/biodiversidade-aquatica/gestao-pesqueira/publicacoes/2011-proposta-plano-de-gestao-uso-sustentavel-cavalos-marinhos.pdf"
+        },
+        {
+          "titulo": "Florida Museum of Natural History",
+          "url": "https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/longsnout-seahorse/"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Ibama 2011, item 1.3.1: ocorrência até 55 m confirmada por captura e por sete exemplares no estômago de Coryphaena hippurus (dourado-do-mar) e Thunnus albacares (albacora); Florida Museum: profundidade 0–55 m, poucos predadores por camuflagem, placas ósseas e espinhos, registrado em estômagos de dourados e atuns"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/109951442/large.jpg",
+          "alt": "Um cavalo-marinho amarelado e rugoso, na vertical, quase escondido entre algas marrons e verde-amareladas no fundo do mar. O corpo em anéis e a cauda longa se confundem com a vegetação.\n\nFoto: João D'Andretta (CC BY), via iNaturalist: https://www.inaturalist.org/observations/67969099"
+        },
+        "bluesky": {
+          "principal": "🐟 Cavalo-marinho\n🔬 Hippocampus reidi\n🌊 Marinho-costeiro\n🛡️ Vulnerável no Brasil\n\n💡 Cavalos-marinhos já foram achados no estômago de dourados e atuns, prova de que a espécie também vive a até 55 m.",
+          "resposta": "📚 Fonte: Ibama – plano de gestão dos cavalos-marinhos\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/102831\n📷 João D'Andretta (CC BY)"
+        },
+        "x": "🐟 Cavalo-marinho (Hippocampus reidi)\n\n💡 Cavalos-marinhos já foram achados no estômago de dourados e atuns, prova de que a espécie também vive a até 55 m.",
+        "threads": "🐟 Cavalo-marinho\n🔬 Hippocampus reidi\n🌊 Marinho-costeiro\n🛡️ Vulnerável no Brasil\n\n💡 A espécie é mais comum no raso, mas um registro de captura e sete exemplares achados no estômago de peixes de mar aberto confirmaram que ela desce bem mais fundo. Graças às placas ósseas e à camuflagem, os adultos têm poucos predadores.",
+        "mastodon": "🐟 Cavalo-marinho\n🔬 Hippocampus reidi\n🌊 Marinho-costeiro\n🛡️ Vulnerável no Brasil\n\n💡 A espécie é mais comum no raso, mas um registro de captura e sete exemplares achados no estômago de peixes de mar aberto confirmaram que ela desce bem mais fundo. Graças às placas ósseas e à camuflagem, os adultos têm poucos predadores.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Cavalo-marinho\n🔬 Hippocampus reidi\n🌊 Marinho-costeiro\n🛡️ Vulnerável no Brasil\n\n💡 A espécie é mais comum no raso, mas um registro de captura e sete exemplares achados no estômago de peixes de mar aberto confirmaram que ela desce bem mais fundo. Graças às placas ósseas e à camuflagem, os adultos têm poucos predadores.\n\n📚 Fontes:\nIbama – plano de gestão dos cavalos-marinhos: https://www.gov.br/ibama/pt-br/phocadownload/biodiversidade/biodiversidade-aquatica/gestao-pesqueira/publicacoes/2011-proposta-plano-de-gestao-uso-sustentavel-cavalos-marinhos.pdf\nFlorida Museum of Natural History: https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/longsnout-seahorse/\n📷 João D'Andretta (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "cavalo-marinho-11",
+      "categoria": "conservacao",
+      "curto": "No Piauí, a captura de cavalos-marinhos começou por volta de 1999, teve pico em 2001 e parou em 2003: faltou bicho.",
+      "longo": "A interrupção provavelmente se deveu à redução forte dos estoques. No Rio de Janeiro, duas décadas de exploração também causaram impactos severos em áreas como Arraial do Cabo.",
+      "fontes": [
+        {
+          "titulo": "Ibama – plano de gestão dos cavalos-marinhos",
+          "url": "https://www.gov.br/ibama/pt-br/phocadownload/biodiversidade/biodiversidade-aquatica/gestao-pesqueira/publicacoes/2011-proposta-plano-de-gestao-uso-sustentavel-cavalos-marinhos.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Ibama 2011, item 2.1.1.1: no Piauí capturas iniciadas por volta de 1999, pico em 2001, paralisadas em 2003, possivelmente pela redução significativa dos estoques (Rosa & Alves 2007); no RJ, sobre-exploração por duas décadas com impactos severos em Arraial do Cabo"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/701601673/large.jpg",
+          "alt": "Um cavalo-marinho bege-amarelado, coberto de pequenas incrustações, deitado na horizontal sobre uma esponja rosada, com a cabeça e o focinho voltados para baixo. Em volta há pólipos amarelos e a água escura ao fundo.\n\nFoto: Donald Davesne (CC BY), via iNaturalist: https://www.inaturalist.org/observations/383345916"
+        },
+        "bluesky": {
+          "principal": "🐟 Cavalo-marinho\n🔬 Hippocampus reidi\n🌊 Marinho-costeiro\n🛡️ Vulnerável no Brasil\n\n💡 No Piauí, a captura de cavalos-marinhos começou por volta de 1999, teve pico em 2001 e parou em 2003: faltou bicho.",
+          "resposta": "📚 Fonte: Ibama – plano de gestão dos cavalos-marinhos\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/102831\n📷 Donald Davesne (CC BY)"
+        },
+        "x": "🐟 Cavalo-marinho (Hippocampus reidi)\n\n💡 No Piauí, a captura de cavalos-marinhos começou por volta de 1999, teve pico em 2001 e parou em 2003: faltou bicho.",
+        "threads": "🐟 Cavalo-marinho\n🔬 Hippocampus reidi\n🌊 Marinho-costeiro\n🛡️ Vulnerável no Brasil\n\n💡 A interrupção provavelmente se deveu à redução forte dos estoques. No Rio de Janeiro, duas décadas de exploração também causaram impactos severos em áreas como Arraial do Cabo.",
+        "mastodon": "🐟 Cavalo-marinho\n🔬 Hippocampus reidi\n🌊 Marinho-costeiro\n🛡️ Vulnerável no Brasil\n\n💡 A interrupção provavelmente se deveu à redução forte dos estoques. No Rio de Janeiro, duas décadas de exploração também causaram impactos severos em áreas como Arraial do Cabo.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Cavalo-marinho\n🔬 Hippocampus reidi\n🌊 Marinho-costeiro\n🛡️ Vulnerável no Brasil\n\n💡 A interrupção provavelmente se deveu à redução forte dos estoques. No Rio de Janeiro, duas décadas de exploração também causaram impactos severos em áreas como Arraial do Cabo.\n\n📚 Fontes:\nIbama – plano de gestão dos cavalos-marinhos: https://www.gov.br/ibama/pt-br/phocadownload/biodiversidade/biodiversidade-aquatica/gestao-pesqueira/publicacoes/2011-proposta-plano-de-gestao-uso-sustentavel-cavalos-marinhos.pdf\n📷 Donald Davesne (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "cavalo-marinho-12",
+      "categoria": "alimentacao",
+      "curto": "Sem dentes, ele suga as presas com o focinho comprido, como um canudo, e come sobretudo pequenos crustáceos.",
+      "longo": "Copépodes, anfípodes, camarõezinhos e misidáceos estão entre os itens principais. Filhotes de cavalo-marinho podem comer de 200 a 360 larvas de artêmia por hora em laboratório.",
+      "fontes": [
+        {
+          "titulo": "Florida Museum of Natural History",
+          "url": "https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/longsnout-seahorse/"
+        },
+        {
+          "titulo": "Ibama – plano de gestão dos cavalos-marinhos",
+          "url": "https://www.gov.br/ibama/pt-br/phocadownload/biodiversidade/biodiversidade-aquatica/gestao-pesqueira/publicacoes/2011-proposta-plano-de-gestao-uso-sustentavel-cavalos-marinhos.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Florida Museum: sem dentes, usa focinho e boca pequena para sugar presas; camarões e outros pequenos crustáceos; Ibama 2011, itens 1.7 e 1.7.1: copépodos, anfípodos, carídeos e misidáceos na dieta de H. reidi; filhotes de cavalos-marinhos (gênero) consomem 200 a 360 náuplios de artêmia por hora"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/109951442/large.jpg",
+          "alt": "Um cavalo-marinho amarelado e rugoso, na vertical, quase escondido entre algas marrons e verde-amareladas no fundo do mar. O corpo em anéis e a cauda longa se confundem com a vegetação.\n\nFoto: João D'Andretta (CC BY), via iNaturalist: https://www.inaturalist.org/observations/67969099"
+        },
+        "bluesky": {
+          "principal": "🐟 Cavalo-marinho\n🔬 Hippocampus reidi\n🌊 Marinho-costeiro\n🛡️ Vulnerável no Brasil\n\n💡 Sem dentes, ele suga as presas com o focinho comprido, como um canudo, e come sobretudo pequenos crustáceos.",
+          "resposta": "📚 Fonte: Florida Museum of Natural History\nhttps://www.floridamuseum.ufl.edu/discover-fish/species-profiles/longsnout-seahorse/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/102831\n📷 João D'Andretta (CC BY)"
+        },
+        "x": "🐟 Cavalo-marinho (Hippocampus reidi)\n\n💡 Sem dentes, ele suga as presas com o focinho comprido, como um canudo, e come sobretudo pequenos crustáceos.",
+        "threads": "🐟 Cavalo-marinho\n🔬 Hippocampus reidi\n🌊 Marinho-costeiro\n🛡️ Vulnerável no Brasil\n\n💡 Copépodes, anfípodes, camarõezinhos e misidáceos estão entre os itens principais. Filhotes de cavalo-marinho podem comer de 200 a 360 larvas de artêmia por hora em laboratório.",
+        "mastodon": "🐟 Cavalo-marinho\n🔬 Hippocampus reidi\n🌊 Marinho-costeiro\n🛡️ Vulnerável no Brasil\n\n💡 Copépodes, anfípodes, camarõezinhos e misidáceos estão entre os itens principais. Filhotes de cavalo-marinho podem comer de 200 a 360 larvas de artêmia por hora em laboratório.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Cavalo-marinho\n🔬 Hippocampus reidi\n🌊 Marinho-costeiro\n🛡️ Vulnerável no Brasil\n\n💡 Copépodes, anfípodes, camarõezinhos e misidáceos estão entre os itens principais. Filhotes de cavalo-marinho podem comer de 200 a 360 larvas de artêmia por hora em laboratório.\n\n📚 Fontes:\nFlorida Museum of Natural History: https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/longsnout-seahorse/\nIbama – plano de gestão dos cavalos-marinhos: https://www.gov.br/ibama/pt-br/phocadownload/biodiversidade/biodiversidade-aquatica/gestao-pesqueira/publicacoes/2011-proposta-plano-de-gestao-uso-sustentavel-cavalos-marinhos.pdf\n📷 João D'Andretta (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "cavalo-marinho-13",
+      "categoria": "reproducao",
+      "curto": "Na natureza, os machos desta espécie formam par com a mesma fêmea, e o namoro inclui trocas de cor e nado em dupla.",
+      "longo": "A corte dos cavalos-marinhos tem caudas entrelaçadas, nados lado a lado e em círculos e exibição da bolsa pelo macho. No Brasil, a espécie se reproduz o ano todo, com pico de outubro a fevereiro.",
+      "fontes": [
+        {
+          "titulo": "Florida Museum of Natural History",
+          "url": "https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/longsnout-seahorse/"
+        },
+        {
+          "titulo": "Ibama – plano de gestão dos cavalos-marinhos",
+          "url": "https://www.gov.br/ibama/pt-br/phocadownload/biodiversidade/biodiversidade-aquatica/gestao-pesqueira/publicacoes/2011-proposta-plano-de-gestao-uso-sustentavel-cavalos-marinhos.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Florida Museum: machos acasalam por toda a vida com a mesma fêmea na natureza; corte com mudanças dramáticas de cor, exibição da bolsa e nado; Ibama 2011, itens 1.6 e 1.6.1: entrelaçamento de caudas, movimentos paralelos e em círculos, pares estáveis; reprodução ao longo do ano com pico de outubro a fevereiro"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/701601673/large.jpg",
+          "alt": "Um cavalo-marinho bege-amarelado, coberto de pequenas incrustações, deitado na horizontal sobre uma esponja rosada, com a cabeça e o focinho voltados para baixo. Em volta há pólipos amarelos e a água escura ao fundo.\n\nFoto: Donald Davesne (CC BY), via iNaturalist: https://www.inaturalist.org/observations/383345916"
+        },
+        "bluesky": {
+          "principal": "🐟 Cavalo-marinho\n🔬 Hippocampus reidi\n🌊 Marinho-costeiro\n🛡️ Vulnerável no Brasil\n\n💡 Na natureza, os machos desta espécie formam par com a mesma fêmea, e o namoro inclui trocas de cor e nado em dupla.",
+          "resposta": "📚 Fonte: Florida Museum of Natural History\nhttps://www.floridamuseum.ufl.edu/discover-fish/species-profiles/longsnout-seahorse/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/102831\n📷 Donald Davesne (CC BY)"
+        },
+        "x": "🐟 Cavalo-marinho (Hippocampus reidi)\n\n💡 Na natureza, os machos desta espécie formam par com a mesma fêmea, e o namoro inclui trocas de cor e nado em dupla.",
+        "threads": "🐟 Cavalo-marinho\n🔬 Hippocampus reidi\n🌊 Marinho-costeiro\n🛡️ Vulnerável no Brasil\n\n💡 A corte dos cavalos-marinhos tem caudas entrelaçadas, nados lado a lado e em círculos e exibição da bolsa pelo macho. No Brasil, a espécie se reproduz o ano todo, com pico de outubro a fevereiro.",
+        "mastodon": "🐟 Cavalo-marinho\n🔬 Hippocampus reidi\n🌊 Marinho-costeiro\n🛡️ Vulnerável no Brasil\n\n💡 A corte dos cavalos-marinhos tem caudas entrelaçadas, nados lado a lado e em círculos e exibição da bolsa pelo macho. No Brasil, a espécie se reproduz o ano todo, com pico de outubro a fevereiro.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Cavalo-marinho\n🔬 Hippocampus reidi\n🌊 Marinho-costeiro\n🛡️ Vulnerável no Brasil\n\n💡 A corte dos cavalos-marinhos tem caudas entrelaçadas, nados lado a lado e em círculos e exibição da bolsa pelo macho. No Brasil, a espécie se reproduz o ano todo, com pico de outubro a fevereiro.\n\n📚 Fontes:\nFlorida Museum of Natural History: https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/longsnout-seahorse/\nIbama – plano de gestão dos cavalos-marinhos: https://www.gov.br/ibama/pt-br/phocadownload/biodiversidade/biodiversidade-aquatica/gestao-pesqueira/publicacoes/2011-proposta-plano-de-gestao-uso-sustentavel-cavalos-marinhos.pdf\n📷 Donald Davesne (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "cavalo-marinho-14",
+      "categoria": "cultura",
+      "curto": "Cavalos-marinhos secos são vendidos em feiras como amuletos, brincos e chaveiros, um uso registrado desde os anos 1930.",
+      "longo": "O comércio de animais secos atende sobretudo a rituais religiosos afro-brasileiros e à medicina popular. Pesquisadores da UFPB encontraram 299 vendedores de cavalos-marinhos secos em 45 municípios brasileiros.",
+      "fontes": [
+        {
+          "titulo": "Ibama – plano de gestão dos cavalos-marinhos",
+          "url": "https://www.gov.br/ibama/pt-br/phocadownload/biodiversidade/biodiversidade-aquatica/gestao-pesqueira/publicacoes/2011-proposta-plano-de-gestao-uso-sustentavel-cavalos-marinhos.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Ibama 2011, itens 1.10 e 2.1.2: animais secos vendidos em feiras, mercados de artesanato e lojas de artigos religiosos afro-brasileiros, como brincos, pingentes e chaveiros; registro de uso mágico-religioso no fim dos anos 1930; 299 comerciantes em 45 de 63 municípios amostrados (LAPEC/UFPB); no seco o volume maior é de H. erectus, mas H. reidi também é vendido"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/109951442/large.jpg",
+          "alt": "Um cavalo-marinho amarelado e rugoso, na vertical, quase escondido entre algas marrons e verde-amareladas no fundo do mar. O corpo em anéis e a cauda longa se confundem com a vegetação.\n\nFoto: João D'Andretta (CC BY), via iNaturalist: https://www.inaturalist.org/observations/67969099"
+        },
+        "bluesky": {
+          "principal": "🐟 Cavalo-marinho\n🔬 Hippocampus reidi\n🌊 Marinho-costeiro\n🛡️ Vulnerável no Brasil\n\n💡 Cavalos-marinhos secos são vendidos em feiras como amuletos, brincos e chaveiros, um uso registrado desde os anos 1930.",
+          "resposta": "📚 Fonte: Ibama – plano de gestão dos cavalos-marinhos\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/102831\n📷 João D'Andretta (CC BY)"
+        },
+        "x": "🐟 Cavalo-marinho (Hippocampus reidi)\n\n💡 Cavalos-marinhos secos são vendidos em feiras como amuletos, brincos e chaveiros, um uso registrado desde os anos 1930.",
+        "threads": "🐟 Cavalo-marinho\n🔬 Hippocampus reidi\n🌊 Marinho-costeiro\n🛡️ Vulnerável no Brasil\n\n💡 O comércio de animais secos atende sobretudo a rituais religiosos afro-brasileiros e à medicina popular. Pesquisadores da UFPB encontraram 299 vendedores de cavalos-marinhos secos em 45 municípios brasileiros.",
+        "mastodon": "🐟 Cavalo-marinho\n🔬 Hippocampus reidi\n🌊 Marinho-costeiro\n🛡️ Vulnerável no Brasil\n\n💡 O comércio de animais secos atende sobretudo a rituais religiosos afro-brasileiros e à medicina popular. Pesquisadores da UFPB encontraram 299 vendedores de cavalos-marinhos secos em 45 municípios brasileiros.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Cavalo-marinho\n🔬 Hippocampus reidi\n🌊 Marinho-costeiro\n🛡️ Vulnerável no Brasil\n\n💡 O comércio de animais secos atende sobretudo a rituais religiosos afro-brasileiros e à medicina popular. Pesquisadores da UFPB encontraram 299 vendedores de cavalos-marinhos secos em 45 municípios brasileiros.\n\n📚 Fontes:\nIbama – plano de gestão dos cavalos-marinhos: https://www.gov.br/ibama/pt-br/phocadownload/biodiversidade/biodiversidade-aquatica/gestao-pesqueira/publicacoes/2011-proposta-plano-de-gestao-uso-sustentavel-cavalos-marinhos.pdf\n📷 João D'Andretta (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "cavalo-marinho-15",
+      "categoria": "ciencia",
+      "curto": "Cresce rápido: na natureza, começa a se reproduzir com uns 10 meses, e no laboratório amadureceu em menos de 4.",
+      "longo": "A vida é curta: a longevidade estimada em ambiente natural é de cerca de 30 meses. Os filhotes passam as primeiras semanas à deriva no plâncton e, a partir de uns 15 dias de vida, descem para o fundo.",
+      "fontes": [
+        {
+          "titulo": "Ibama – plano de gestão dos cavalos-marinhos",
+          "url": "https://www.gov.br/ibama/pt-br/phocadownload/biodiversidade/biodiversidade-aquatica/gestao-pesqueira/publicacoes/2011-proposta-plano-de-gestao-uso-sustentavel-cavalos-marinhos.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Ibama 2011: idade média de primeira reprodução ~10 meses e maturação ~7 meses na natureza (Silveira 2005; Mai 2008); em laboratório maturidade entre 60–74 dias (Hora & Joyeux 2009); longevidade estimada de 30 meses (Mai 2008); fase bentônica a partir de ~15 dias de vida"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/701601673/large.jpg",
+          "alt": "Um cavalo-marinho bege-amarelado, coberto de pequenas incrustações, deitado na horizontal sobre uma esponja rosada, com a cabeça e o focinho voltados para baixo. Em volta há pólipos amarelos e a água escura ao fundo.\n\nFoto: Donald Davesne (CC BY), via iNaturalist: https://www.inaturalist.org/observations/383345916"
+        },
+        "bluesky": {
+          "principal": "🐟 Cavalo-marinho\n🔬 Hippocampus reidi\n🌊 Marinho-costeiro\n🛡️ Vulnerável no Brasil\n\n💡 Cresce rápido: na natureza, começa a se reproduzir com uns 10 meses, e no laboratório amadureceu em menos de 4.",
+          "resposta": "📚 Fonte: Ibama – plano de gestão dos cavalos-marinhos\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/102831\n📷 Donald Davesne (CC BY)"
+        },
+        "x": "🐟 Cavalo-marinho (Hippocampus reidi)\n\n💡 Cresce rápido: na natureza, começa a se reproduzir com uns 10 meses, e no laboratório amadureceu em menos de 4.",
+        "threads": "🐟 Cavalo-marinho\n🔬 Hippocampus reidi\n🌊 Marinho-costeiro\n🛡️ Vulnerável no Brasil\n\n💡 A vida é curta: a longevidade estimada em ambiente natural é de cerca de 30 meses. Os filhotes passam as primeiras semanas à deriva no plâncton e, a partir de uns 15 dias de vida, descem para o fundo.",
+        "mastodon": "🐟 Cavalo-marinho\n🔬 Hippocampus reidi\n🌊 Marinho-costeiro\n🛡️ Vulnerável no Brasil\n\n💡 A vida é curta: a longevidade estimada em ambiente natural é de cerca de 30 meses. Os filhotes passam as primeiras semanas à deriva no plâncton e, a partir de uns 15 dias de vida, descem para o fundo.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Cavalo-marinho\n🔬 Hippocampus reidi\n🌊 Marinho-costeiro\n🛡️ Vulnerável no Brasil\n\n💡 A vida é curta: a longevidade estimada em ambiente natural é de cerca de 30 meses. Os filhotes passam as primeiras semanas à deriva no plâncton e, a partir de uns 15 dias de vida, descem para o fundo.\n\n📚 Fontes:\nIbama – plano de gestão dos cavalos-marinhos: https://www.gov.br/ibama/pt-br/phocadownload/biodiversidade/biodiversidade-aquatica/gestao-pesqueira/publicacoes/2011-proposta-plano-de-gestao-uso-sustentavel-cavalos-marinhos.pdf\n📷 Donald Davesne (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "cavalo-marinho-16",
+      "categoria": "conservacao",
+      "curto": "A coleta para aquários não escolhe: machos \"grávidos\" e fêmeas em reprodução são achados à venda em todo o país.",
+      "longo": "Mesmo com o mergulhador podendo escolher o animal, a captura não respeita tamanho, sexo ou fase reprodutiva. Desde 2004, todas as espécies de cavalo-marinho estão no Apêndice II da CITES, que controla o comércio internacional.",
+      "fontes": [
+        {
+          "titulo": "Ibama – plano de gestão dos cavalos-marinhos",
+          "url": "https://www.gov.br/ibama/pt-br/phocadownload/biodiversidade/biodiversidade-aquatica/gestao-pesqueira/publicacoes/2011-proposta-plano-de-gestao-uso-sustentavel-cavalos-marinhos.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Ibama 2011, item 2.1.1.2: machos e fêmeas em reprodução amplamente registrados em galpões de exportação no Nordeste e no Sudeste; captura não seletiva em tamanho, sexo, estágio de vida ou reprodutivo (Rosa et al., no prelo); item 1.1: gênero Hippocampus no Apêndice II da CITES desde 2004"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/109951442/large.jpg",
+          "alt": "Um cavalo-marinho amarelado e rugoso, na vertical, quase escondido entre algas marrons e verde-amareladas no fundo do mar. O corpo em anéis e a cauda longa se confundem com a vegetação.\n\nFoto: João D'Andretta (CC BY), via iNaturalist: https://www.inaturalist.org/observations/67969099"
+        },
+        "bluesky": {
+          "principal": "🐟 Cavalo-marinho\n🔬 Hippocampus reidi\n🌊 Marinho-costeiro\n🛡️ Vulnerável no Brasil\n\n💡 A coleta para aquários não escolhe: machos \"grávidos\" e fêmeas em reprodução são achados à venda em todo o país.",
+          "resposta": "📚 Fonte: Ibama – plano de gestão dos cavalos-marinhos\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/102831\n📷 João D'Andretta (CC BY)"
+        },
+        "x": "🐟 Cavalo-marinho (Hippocampus reidi)\n\n💡 A coleta para aquários não escolhe: machos \"grávidos\" e fêmeas em reprodução são achados à venda em todo o país.",
+        "threads": "🐟 Cavalo-marinho\n🔬 Hippocampus reidi\n🌊 Marinho-costeiro\n🛡️ Vulnerável no Brasil\n\n💡 Mesmo com o mergulhador podendo escolher o animal, a captura não respeita tamanho, sexo ou fase reprodutiva. Desde 2004, todas as espécies de cavalo-marinho estão no Apêndice II da CITES, que controla o comércio internacional.",
+        "mastodon": "🐟 Cavalo-marinho\n🔬 Hippocampus reidi\n🌊 Marinho-costeiro\n🛡️ Vulnerável no Brasil\n\n💡 Mesmo com o mergulhador podendo escolher o animal, a captura não respeita tamanho, sexo ou fase reprodutiva. Desde 2004, todas as espécies de cavalo-marinho estão no Apêndice II da CITES, que controla o comércio internacional.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Cavalo-marinho\n🔬 Hippocampus reidi\n🌊 Marinho-costeiro\n🛡️ Vulnerável no Brasil\n\n💡 Mesmo com o mergulhador podendo escolher o animal, a captura não respeita tamanho, sexo ou fase reprodutiva. Desde 2004, todas as espécies de cavalo-marinho estão no Apêndice II da CITES, que controla o comércio internacional.\n\n📚 Fontes:\nIbama – plano de gestão dos cavalos-marinhos: https://www.gov.br/ibama/pt-br/phocadownload/biodiversidade/biodiversidade-aquatica/gestao-pesqueira/publicacoes/2011-proposta-plano-de-gestao-uso-sustentavel-cavalos-marinhos.pdf\n📷 João D'Andretta (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "cavalo-marinho-17",
+      "categoria": "habitat",
+      "curto": "No Brasil, vai do Amapá à Lagoa dos Patos (RS) e é o cavalo-marinho dominante no Norte e no Nordeste.",
+      "longo": "Fora do país, ocorre no Caribe e no Atlântico Norte ocidental, até a Carolina do Norte e as Bermudas. As maiores densidades da espécie no Brasil foram registradas no Norte e no Nordeste.",
+      "fontes": [
+        {
+          "titulo": "Ibama – plano de gestão dos cavalos-marinhos",
+          "url": "https://www.gov.br/ibama/pt-br/phocadownload/biodiversidade/biodiversidade-aquatica/gestao-pesqueira/publicacoes/2011-proposta-plano-de-gestao-uso-sustentavel-cavalos-marinhos.pdf"
+        },
+        {
+          "titulo": "Florida Museum of Natural History",
+          "url": "https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/longsnout-seahorse/"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Ibama 2011, item 1.4.1: limite norte confirmado no Pará, com relato desde o Amapá (com. pess.); limite sul na Lagoa dos Patos (Chao et al. 1982); espécie dominante no Norte e Nordeste, com as densidades mais altas (Rosa et al. 2007); Florida Museum: Caribe e Atlântico Norte ocidental, Carolina do Norte e Bermudas"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/701601673/large.jpg",
+          "alt": "Um cavalo-marinho bege-amarelado, coberto de pequenas incrustações, deitado na horizontal sobre uma esponja rosada, com a cabeça e o focinho voltados para baixo. Em volta há pólipos amarelos e a água escura ao fundo.\n\nFoto: Donald Davesne (CC BY), via iNaturalist: https://www.inaturalist.org/observations/383345916"
+        },
+        "bluesky": {
+          "principal": "🐟 Cavalo-marinho\n🔬 Hippocampus reidi\n🌊 Marinho-costeiro\n🛡️ Vulnerável no Brasil\n\n💡 No Brasil, vai do Amapá à Lagoa dos Patos (RS) e é o cavalo-marinho dominante no Norte e no Nordeste.",
+          "resposta": "📚 Fonte: Ibama – plano de gestão dos cavalos-marinhos\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/102831\n📷 Donald Davesne (CC BY)"
+        },
+        "x": "🐟 Cavalo-marinho (Hippocampus reidi)\n\n💡 No Brasil, vai do Amapá à Lagoa dos Patos (RS) e é o cavalo-marinho dominante no Norte e no Nordeste.",
+        "threads": "🐟 Cavalo-marinho\n🔬 Hippocampus reidi\n🌊 Marinho-costeiro\n🛡️ Vulnerável no Brasil\n\n💡 Fora do país, ocorre no Caribe e no Atlântico Norte ocidental, até a Carolina do Norte e as Bermudas. As maiores densidades da espécie no Brasil foram registradas no Norte e no Nordeste.",
+        "mastodon": "🐟 Cavalo-marinho\n🔬 Hippocampus reidi\n🌊 Marinho-costeiro\n🛡️ Vulnerável no Brasil\n\n💡 Fora do país, ocorre no Caribe e no Atlântico Norte ocidental, até a Carolina do Norte e as Bermudas. As maiores densidades da espécie no Brasil foram registradas no Norte e no Nordeste.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Cavalo-marinho\n🔬 Hippocampus reidi\n🌊 Marinho-costeiro\n🛡️ Vulnerável no Brasil\n\n💡 Fora do país, ocorre no Caribe e no Atlântico Norte ocidental, até a Carolina do Norte e as Bermudas. As maiores densidades da espécie no Brasil foram registradas no Norte e no Nordeste.\n\n📚 Fontes:\nIbama – plano de gestão dos cavalos-marinhos: https://www.gov.br/ibama/pt-br/phocadownload/biodiversidade/biodiversidade-aquatica/gestao-pesqueira/publicacoes/2011-proposta-plano-de-gestao-uso-sustentavel-cavalos-marinhos.pdf\nFlorida Museum of Natural History: https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/longsnout-seahorse/\n📷 Donald Davesne (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "cavalo-marinho-18",
+      "categoria": "aparencia",
+      "curto": "Um adulto pode passar de 17 cm de altura, mas ao nascer o cavalo-marinho mede só uns 5 milímetros.",
+      "longo": "A altura máxima registrada é de cerca de 17,5 cm, e a maturidade vem por volta dos 8 cm. Os indivíduos menores costumam ficar em águas mais rasas.",
+      "fontes": [
+        {
+          "titulo": "Florida Museum of Natural History",
+          "url": "https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/longsnout-seahorse/"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Florida Museum: altura máxima 17,5 cm (6,9 pol.), maturidade a cerca de 8 cm, recém-nascidos com 5,14 mm; indivíduos menores em águas mais rasas"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/109951442/large.jpg",
+          "alt": "Um cavalo-marinho amarelado e rugoso, na vertical, quase escondido entre algas marrons e verde-amareladas no fundo do mar. O corpo em anéis e a cauda longa se confundem com a vegetação.\n\nFoto: João D'Andretta (CC BY), via iNaturalist: https://www.inaturalist.org/observations/67969099"
+        },
+        "bluesky": {
+          "principal": "🐟 Cavalo-marinho\n🔬 Hippocampus reidi\n🌊 Marinho-costeiro\n🛡️ Vulnerável no Brasil\n\n💡 Um adulto pode passar de 17 cm de altura, mas ao nascer o cavalo-marinho mede só uns 5 milímetros.",
+          "resposta": "📚 Fonte: Florida Museum of Natural History\nhttps://www.floridamuseum.ufl.edu/discover-fish/species-profiles/longsnout-seahorse/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/102831\n📷 João D'Andretta (CC BY)"
+        },
+        "x": "🐟 Cavalo-marinho (Hippocampus reidi)\n\n💡 Um adulto pode passar de 17 cm de altura, mas ao nascer o cavalo-marinho mede só uns 5 milímetros.",
+        "threads": "🐟 Cavalo-marinho\n🔬 Hippocampus reidi\n🌊 Marinho-costeiro\n🛡️ Vulnerável no Brasil\n\n💡 A altura máxima registrada é de cerca de 17,5 cm, e a maturidade vem por volta dos 8 cm. Os indivíduos menores costumam ficar em águas mais rasas.",
+        "mastodon": "🐟 Cavalo-marinho\n🔬 Hippocampus reidi\n🌊 Marinho-costeiro\n🛡️ Vulnerável no Brasil\n\n💡 A altura máxima registrada é de cerca de 17,5 cm, e a maturidade vem por volta dos 8 cm. Os indivíduos menores costumam ficar em águas mais rasas.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Cavalo-marinho\n🔬 Hippocampus reidi\n🌊 Marinho-costeiro\n🛡️ Vulnerável no Brasil\n\n💡 A altura máxima registrada é de cerca de 17,5 cm, e a maturidade vem por volta dos 8 cm. Os indivíduos menores costumam ficar em águas mais rasas.\n\n📚 Fontes:\nFlorida Museum of Natural History: https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/longsnout-seahorse/\n📷 João D'Andretta (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "cavalo-marinho-19",
+      "categoria": "papel-ecologico",
+      "curto": "Comilões, os cavalos-marinhos podem influenciar as populações dos pequenos invertebrados do fundo onde vivem.",
+      "longo": "Por caçarem muitas presas por dia, pesquisadores sugerem que esses peixes ajudam a moldar as comunidades de crustáceos ao redor. Eles também são espécies-bandeira, que chamam atenção para a proteção de mangues, recifes e capim marinho.",
+      "fontes": [
+        {
+          "titulo": "Ibama – plano de gestão dos cavalos-marinhos",
+          "url": "https://www.gov.br/ibama/pt-br/phocadownload/biodiversidade/biodiversidade-aquatica/gestao-pesqueira/publicacoes/2011-proposta-plano-de-gestao-uso-sustentavel-cavalos-marinhos.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Ibama 2011, item 1.7: animais vorazes que consomem grandes quantidades de presas, sugerindo influência na estruturação de populações de invertebrados bentônicos (Tipton & Bell 1988); item 1.1: capazes de atrair atenção para a proteção de ambientes marinhos (Rosa & Alves 2007)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/701601673/large.jpg",
+          "alt": "Um cavalo-marinho bege-amarelado, coberto de pequenas incrustações, deitado na horizontal sobre uma esponja rosada, com a cabeça e o focinho voltados para baixo. Em volta há pólipos amarelos e a água escura ao fundo.\n\nFoto: Donald Davesne (CC BY), via iNaturalist: https://www.inaturalist.org/observations/383345916"
+        },
+        "bluesky": {
+          "principal": "🐟 Cavalo-marinho\n🔬 Hippocampus reidi\n🌊 Marinho-costeiro\n🛡️ Vulnerável no Brasil\n\n💡 Comilões, os cavalos-marinhos podem influenciar as populações dos pequenos invertebrados do fundo onde vivem.",
+          "resposta": "📚 Fonte: Ibama – plano de gestão dos cavalos-marinhos\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/102831\n📷 Donald Davesne (CC BY)"
+        },
+        "x": "🐟 Cavalo-marinho (Hippocampus reidi)\n\n💡 Comilões, os cavalos-marinhos podem influenciar as populações dos pequenos invertebrados do fundo onde vivem.",
+        "threads": "🐟 Cavalo-marinho\n🔬 Hippocampus reidi\n🌊 Marinho-costeiro\n🛡️ Vulnerável no Brasil\n\n💡 Por caçarem muitas presas por dia, pesquisadores sugerem que esses peixes ajudam a moldar as comunidades de crustáceos ao redor. Eles também são espécies-bandeira, que chamam atenção para a proteção de mangues, recifes e capim marinho.",
+        "mastodon": "🐟 Cavalo-marinho\n🔬 Hippocampus reidi\n🌊 Marinho-costeiro\n🛡️ Vulnerável no Brasil\n\n💡 Por caçarem muitas presas por dia, pesquisadores sugerem que esses peixes ajudam a moldar as comunidades de crustáceos ao redor. Eles também são espécies-bandeira, que chamam atenção para a proteção de mangues, recifes e capim marinho.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Cavalo-marinho\n🔬 Hippocampus reidi\n🌊 Marinho-costeiro\n🛡️ Vulnerável no Brasil\n\n💡 Por caçarem muitas presas por dia, pesquisadores sugerem que esses peixes ajudam a moldar as comunidades de crustáceos ao redor. Eles também são espécies-bandeira, que chamam atenção para a proteção de mangues, recifes e capim marinho.\n\n📚 Fontes:\nIbama – plano de gestão dos cavalos-marinhos: https://www.gov.br/ibama/pt-br/phocadownload/biodiversidade/biodiversidade-aquatica/gestao-pesqueira/publicacoes/2011-proposta-plano-de-gestao-uso-sustentavel-cavalos-marinhos.pdf\n📷 Donald Davesne (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "cavalo-marinho-20",
+      "categoria": "como-ajudar",
+      "curto": "No \"passeio do cavalo-marinho\", prefira guias que mostram o bicho na água, sem tirá-lo nem pôr em garrafa ou pote.",
+      "longo": "Em alguns lugares, os animais são capturados e exibidos em garrafas pet, inclusive em plena fase de reprodução. O plano do Ibama propõe acabar com toda captura e manuseio nesses passeios. E não compre cavalos-marinhos secos como lembrança.",
+      "fontes": [
+        {
+          "titulo": "Ibama – plano de gestão dos cavalos-marinhos",
+          "url": "https://www.gov.br/ibama/pt-br/phocadownload/biodiversidade/biodiversidade-aquatica/gestao-pesqueira/publicacoes/2011-proposta-plano-de-gestao-uso-sustentavel-cavalos-marinhos.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Ibama 2011, item 2.1.4.1 'Passeio do cavalo-marinho': animais capturados por guias e exibidos em garrafas pet (CE, PI), captura de animais em reprodução, retirada da água; Maracaípe (PE) com 27 jangadeiros; proposta de eliminar 100% da captura e do manuseio nos passeios. A recomendação de não comprar secos é inferência a partir do comércio descrito"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/109951442/large.jpg",
+          "alt": "Um cavalo-marinho amarelado e rugoso, na vertical, quase escondido entre algas marrons e verde-amareladas no fundo do mar. O corpo em anéis e a cauda longa se confundem com a vegetação.\n\nFoto: João D'Andretta (CC BY), via iNaturalist: https://www.inaturalist.org/observations/67969099"
+        },
+        "bluesky": {
+          "principal": "🐟 Cavalo-marinho\n🔬 Hippocampus reidi\n🌊 Marinho-costeiro\n🛡️ Vulnerável no Brasil\n\n💡 No \"passeio do cavalo-marinho\", prefira guias que mostram o bicho na água, sem tirá-lo nem pôr em garrafa ou pote.",
+          "resposta": "📚 Fonte: Ibama – plano de gestão dos cavalos-marinhos\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/102831\n📷 João D'Andretta (CC BY)"
+        },
+        "x": "🐟 Cavalo-marinho (Hippocampus reidi)\n\n💡 No \"passeio do cavalo-marinho\", prefira guias que mostram o bicho na água, sem tirá-lo nem pôr em garrafa ou pote.",
+        "threads": "🐟 Cavalo-marinho\n🔬 Hippocampus reidi\n🌊 Marinho-costeiro\n🛡️ Vulnerável no Brasil\n\n💡 Em alguns lugares, os animais são capturados e exibidos em garrafas pet, inclusive em plena fase de reprodução. O plano do Ibama propõe acabar com toda captura e manuseio nesses passeios. E não compre cavalos-marinhos secos como lembrança.",
+        "mastodon": "🐟 Cavalo-marinho\n🔬 Hippocampus reidi\n🌊 Marinho-costeiro\n🛡️ Vulnerável no Brasil\n\n💡 Em alguns lugares, os animais são capturados e exibidos em garrafas pet, inclusive em plena fase de reprodução. O plano do Ibama propõe acabar com toda captura e manuseio nesses passeios. E não compre cavalos-marinhos secos como lembrança.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Cavalo-marinho\n🔬 Hippocampus reidi\n🌊 Marinho-costeiro\n🛡️ Vulnerável no Brasil\n\n💡 Em alguns lugares, os animais são capturados e exibidos em garrafas pet, inclusive em plena fase de reprodução. O plano do Ibama propõe acabar com toda captura e manuseio nesses passeios. E não compre cavalos-marinhos secos como lembrança.\n\n📚 Fontes:\nIbama – plano de gestão dos cavalos-marinhos: https://www.gov.br/ibama/pt-br/phocadownload/biodiversidade/biodiversidade-aquatica/gestao-pesqueira/publicacoes/2011-proposta-plano-de-gestao-uso-sustentavel-cavalos-marinhos.pdf\n📷 João D'Andretta (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    }
+  ],
+  "atualizado_em": "2026-12-09",
+  "inaturalist_taxon_id": 102831,
+  "ids": {
+    "jbrj": "48323",
+    "inaturalist": 102831,
+    "wikidata": "Q132985"
+  },
+  "ficha": {
+    "medidas": [
+      {
+        "atributo": "comprimento",
+        "valor": 17.5,
+        "unidade": "cm",
+        "nota": "tipo de medida: outro tipo de medida",
+        "fontes": [
+          {
+            "titulo": "FishBase",
+            "url": "https://huggingface.co/datasets/cboettig/fishbase",
+            "licenca": "CC BY-NC 4.0 (uso não comercial; FishBase.org Team)",
+            "versao": "v24.07 (instantâneo de jul/2024, CSV do rfishbase no Hugging Face; a v25.04 só existe em parquet)"
+          }
+        ],
+        "origem": "base"
+      }
+    ],
+    "habitat": {
+      "valor": "associado a recifes",
+      "fontes": [
+        {
+          "titulo": "FishBase",
+          "url": "https://huggingface.co/datasets/cboettig/fishbase",
+          "licenca": "CC BY-NC 4.0 (uso não comercial; FishBase.org Team)",
+          "versao": "v24.07 (instantâneo de jul/2024, CSV do rfishbase no Hugging Face; a v25.04 só existe em parquet)"
+        }
+      ],
+      "origem": "base"
+    },
+    "verificacao": {
+      "status": "pendente",
+      "nota": "Preenchida por script (lotes/enriquecer.mjs) a partir de fontes/base/atributos.jsonl; valores das bases citadas, ainda não conferidos.",
+      "origem": "base"
+    }
+  }
+}

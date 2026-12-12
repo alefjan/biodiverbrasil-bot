@@ -1,0 +1,706 @@
+{
+  "id": "juazeiro",
+  "nome": "juazeiro",
+  "artigo": "o",
+  "cientifico": "Sarcomphalus joazeiro",
+  "grupo": "arvore",
+  "emoji": "🌳",
+  "tipo": "conhecida",
+  "outros_nomes": [
+    "juá",
+    "joazeiro",
+    "juá-de-espinho",
+    "juá-mirim",
+    "juá-de-boi",
+    "laranjeira-de-vaqueiro",
+    "Ziziphus joazeiro (nome científico antigo)"
+  ],
+  "nomes_indigenas": [
+    {
+      "nome": "loquiá",
+      "povo": "carijó",
+      "fontes": [
+        {
+          "titulo": "Embrapa Florestas (Circular 139)",
+          "url": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/313897/1/Circular139.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Circular Técnica 139 (Carvalho, 2007), nomes vulgares: 'loquiá (assim conhecido pelos índios carijós)'. Grafia copiada da fonte; sem significado na fonte"
+      }
+    }
+  ],
+  "biomas": [
+    "Caatinga",
+    "Mata Atlântica"
+  ],
+  "endemica_brasil": false,
+  "status_brasil": {
+    "sigla": "NE",
+    "fonte": {
+      "titulo": "Portaria GM/MMA 1.783/2026",
+      "url": "https://dados.mma.gov.br/dataset/41a79b71-445f-4a6a-8c70-d46af991292a/resource/c724ad59-cf6d-4cf8-a513-997e927260e2/download/portaria_gm_mma_1783_2026_dou.pdf"
+    },
+    "nota": "Não consta da lista nacional de ameaçadas (Portaria GM/MMA 1.783/2026, lista nacional da flora ameaçada vigente, conferida no PDF: das Rhamnaceae só entram outras espécies, entre elas Sarcomphalus glaziovii, não S. joazeiro). Sem avaliação nacional LC aberta (a ficha do CNCFlora exige JavaScript), por isso NE. Nome aceito, sinônimos (basiônimo Ziziphus joazeiro Mart.; Z. guaranitica e outros), estados (AL, BA, CE, MA, MG, MS, PB, PE, PI, RN, SE) e 'não endêmica' pela API da Flora e Funga do Brasil (FB622196); combinação nova publicada em Taxon 65(1): 56, 2016 (IPNI). A API não traz domínios: biomas pela Embrapa (Circular 139), que cita Caatinga e Mata Atlântica (florestas estacionais e restinga da Paraíba) e diz que os registros de MT e MS seriam de Ziziphus oblongifolia; conferir se há Cerrado."
+  },
+  "fotos": [
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/345882570/large.jpeg",
+      "autor": "Gustavo Sandres",
+      "licenca": "cc-by-sa",
+      "link": "https://www.inaturalist.org/observations/196458316",
+      "largura": 2048,
+      "altura": 1536,
+      "descricao": "Um juazeiro grande e frondoso, de copa verde e densa, com vários troncos escuros saindo da base. Na frente há uma cerca de varas e uma porteira verde, num campo aberto sob céu com nuvens."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/361359234/large.jpeg",
+      "autor": "Renato Bandeira",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/204439180",
+      "largura": 1536,
+      "altura": 2048,
+      "descricao": "Ramo de juazeiro com folhas arredondadas verde-claras e pequenos cachos de flores amarelo-esverdeadas. Os galhos escuros têm espinhos pontudos, e ao fundo aparece uma paisagem seca com pedras."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/611061128/large.jpg",
+      "autor": "stephen",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/336281160",
+      "largura": 1542,
+      "altura": 2048,
+      "descricao": "Uma folha verde de juazeiro, com a borda serrilhada, presa a um galho fino com espinhos longos. Ao lado aparece o tronco grosso e escuro da árvore, e ao fundo a mata seca."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/707163401/large.jpg",
+      "autor": "Marcello Mastroianni Albuquerque Araújo",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/386235537",
+      "largura": 1536,
+      "altura": 2048,
+      "descricao": "Frutos redondos do juazeiro, alguns amarelo-alaranjados e outros ainda esverdeados, pendurados entre folhas verdes com pequenas manchas amarelas."
+    }
+  ],
+  "fatos": [
+    {
+      "id": "juazeiro-01",
+      "categoria": "habitat",
+      "curto": "Fica verde o ano inteiro em plena seca da Caatinga, graças a raízes amplas e profundas que buscam água no subsolo.",
+      "longo": "Só raramente, quando a água do solo some quase por completo, ele perde toda a folhagem. É uma das árvores mais típicas dos sertões nordestinos, no Sertão e no Agreste.",
+      "fontes": [
+        {
+          "titulo": "Embrapa Florestas (Circular 139)",
+          "url": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/313897/1/Circular139.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Circular 139: 'árvore perenifólia o ano todo, graças ao amplo e profundo sistema radicial'; raramente perde a folhagem; 'um dos elementos típicos da vegetação dos sertões nordestinos', de maior ocorrência nas caatingas, no Sertão e no Agreste | validador 09/12: conferido na fonte"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/345882570/large.jpeg",
+          "alt": "Um juazeiro grande e frondoso, de copa verde e densa, com vários troncos escuros saindo da base. Na frente há uma cerca de varas e uma porteira verde, num campo aberto sob céu com nuvens.\n\nFoto: Gustavo Sandres (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/196458316"
+        },
+        "bluesky": {
+          "principal": "🌳 Juazeiro\n🔬 Sarcomphalus joazeiro\n🌳 Caatinga · Mata Atlântica\n\n💡 Fica verde o ano inteiro em plena seca da Caatinga, graças a raízes amplas e profundas que buscam água no subsolo.",
+          "resposta": "📚 Fonte: Embrapa Florestas (Circular 139)\nhttps://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/313897/1/Circular139.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/1256771\n📷 Gustavo Sandres (CC BY-SA)"
+        },
+        "x": "🌳 Juazeiro (Sarcomphalus joazeiro)\n\n💡 Fica verde o ano inteiro em plena seca da Caatinga, graças a raízes amplas e profundas que buscam água no subsolo.",
+        "threads": "🌳 Juazeiro\n🔬 Sarcomphalus joazeiro\n🌳 Caatinga · Mata Atlântica\n\n💡 Só raramente, quando a água do solo some quase por completo, ele perde toda a folhagem. É uma das árvores mais típicas dos sertões nordestinos, no Sertão e no Agreste.",
+        "mastodon": "🌳 Juazeiro\n🔬 Sarcomphalus joazeiro\n🌳 Caatinga · Mata Atlântica\n\n💡 Só raramente, quando a água do solo some quase por completo, ele perde toda a folhagem. É uma das árvores mais típicas dos sertões nordestinos, no Sertão e no Agreste.\n\n#BiodiversidadeBrasileira #Árvores #Caatinga",
+        "instagram": "🌳 Juazeiro\n🔬 Sarcomphalus joazeiro\n🌳 Caatinga · Mata Atlântica\n\n💡 Só raramente, quando a água do solo some quase por completo, ele perde toda a folhagem. É uma das árvores mais típicas dos sertões nordestinos, no Sertão e no Agreste.\n\n📚 Fontes:\nEmbrapa Florestas (Circular 139): https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/313897/1/Circular139.pdf\n📷 Gustavo Sandres (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Caatinga"
+      }
+    },
+    {
+      "id": "juazeiro-02",
+      "categoria": "ciencia",
+      "curto": "Em ensaios, escovar os dentes com pó da casca do juazeiro reduziu a placa bacteriana mais que cremes dentais comuns.",
+      "longo": "Uma suspensão a 1% da entrecasca em pó desestabilizou a placa dental e agiu contra Streptococcus mutans, a principal bactéria da cárie. A pesquisa buscava validar o uso popular da planta na odontologia.",
+      "fontes": [
+        {
+          "titulo": "Embrapa Florestas (Circular 139)",
+          "url": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/313897/1/Circular139.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Circular 139, Produtos e Utilizações (cita Sousa et al. 1991): efeito mais eficaz na diminuição da placa que dentifrícios convencionais, ação sobre Streptococcus mutans, suspensão aquosa a 1% | validador 09/12: conferido na fonte"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/361359234/large.jpeg",
+          "alt": "Ramo de juazeiro com folhas arredondadas verde-claras e pequenos cachos de flores amarelo-esverdeadas. Os galhos escuros têm espinhos pontudos, e ao fundo aparece uma paisagem seca com pedras.\n\nFoto: Renato Bandeira (CC BY), via iNaturalist: https://www.inaturalist.org/observations/204439180"
+        },
+        "bluesky": {
+          "principal": "🌳 Juazeiro\n🔬 Sarcomphalus joazeiro\n🌳 Caatinga · Mata Atlântica\n\n💡 Em ensaios, escovar os dentes com pó da casca do juazeiro reduziu a placa bacteriana mais que cremes dentais comuns.",
+          "resposta": "📚 Fonte: Embrapa Florestas (Circular 139)\nhttps://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/313897/1/Circular139.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/1256771\n📷 Renato Bandeira (CC BY)"
+        },
+        "x": "🌳 Juazeiro (Sarcomphalus joazeiro)\n\n💡 Em ensaios, escovar os dentes com pó da casca do juazeiro reduziu a placa bacteriana mais que cremes dentais comuns.",
+        "threads": "🌳 Juazeiro\n🔬 Sarcomphalus joazeiro\n🌳 Caatinga · Mata Atlântica\n\n💡 Uma suspensão a 1% da entrecasca em pó desestabilizou a placa dental e agiu contra Streptococcus mutans, a principal bactéria da cárie. A pesquisa buscava validar o uso popular da planta na odontologia.",
+        "mastodon": "🌳 Juazeiro\n🔬 Sarcomphalus joazeiro\n🌳 Caatinga · Mata Atlântica\n\n💡 Uma suspensão a 1% da entrecasca em pó desestabilizou a placa dental e agiu contra Streptococcus mutans, a principal bactéria da cárie. A pesquisa buscava validar o uso popular da planta na odontologia.\n\n#BiodiversidadeBrasileira #Árvores #Caatinga",
+        "instagram": "🌳 Juazeiro\n🔬 Sarcomphalus joazeiro\n🌳 Caatinga · Mata Atlântica\n\n💡 Uma suspensão a 1% da entrecasca em pó desestabilizou a placa dental e agiu contra Streptococcus mutans, a principal bactéria da cárie. A pesquisa buscava validar o uso popular da planta na odontologia.\n\n📚 Fontes:\nEmbrapa Florestas (Circular 139): https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/313897/1/Circular139.pdf\n📷 Renato Bandeira (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Caatinga"
+      }
+    },
+    {
+      "id": "juazeiro-03",
+      "categoria": "reproducao",
+      "curto": "Cada flor dura só cerca de 12 horas e produz uma gotinha de néctar com 75% de açúcar.",
+      "longo": "No Cariri paraibano, a floração teve pico em dezembro e a frutificação em fevereiro, entre o fim da seca e o início das chuvas. O néctar é pouco, cerca de 1 microlitro por flor, mas muito concentrado.",
+      "fontes": [
+        {
+          "titulo": "Acta Botanica Brasilica (2007)",
+          "url": "https://www.scielo.br/j/abb/a/ncrCm45h5HTTWsRMgHYWHjB/abstract/?lang=pt"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo na SciELO: flores duram cerca de 12 horas; néctar 1 µl com 75% de açúcares; picos de floração em dezembro e de frutificação em fevereiro | validador 09/12: conferido na fonte"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/611061128/large.jpg",
+          "alt": "Uma folha verde de juazeiro, com a borda serrilhada, presa a um galho fino com espinhos longos. Ao lado aparece o tronco grosso e escuro da árvore, e ao fundo a mata seca.\n\nFoto: stephen (CC BY), via iNaturalist: https://www.inaturalist.org/observations/336281160"
+        },
+        "bluesky": {
+          "principal": "🌳 Juazeiro\n🔬 Sarcomphalus joazeiro\n🌳 Caatinga · Mata Atlântica\n\n💡 Cada flor dura só cerca de 12 horas e produz uma gotinha de néctar com 75% de açúcar.",
+          "resposta": "📚 Fonte: Acta Botanica Brasilica (2007)\nhttps://www.scielo.br/j/abb/a/ncrCm45h5HTTWsRMgHYWHjB/abstract/?lang=pt\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/1256771\n📷 stephen (CC BY)"
+        },
+        "x": "🌳 Juazeiro (Sarcomphalus joazeiro)\n\n💡 Cada flor dura só cerca de 12 horas e produz uma gotinha de néctar com 75% de açúcar.",
+        "threads": "🌳 Juazeiro\n🔬 Sarcomphalus joazeiro\n🌳 Caatinga · Mata Atlântica\n\n💡 No Cariri paraibano, a floração teve pico em dezembro e a frutificação em fevereiro, entre o fim da seca e o início das chuvas. O néctar é pouco, cerca de 1 microlitro por flor, mas muito concentrado.",
+        "mastodon": "🌳 Juazeiro\n🔬 Sarcomphalus joazeiro\n🌳 Caatinga · Mata Atlântica\n\n💡 No Cariri paraibano, a floração teve pico em dezembro e a frutificação em fevereiro, entre o fim da seca e o início das chuvas. O néctar é pouco, cerca de 1 microlitro por flor, mas muito concentrado.\n\n#BiodiversidadeBrasileira #Árvores #Caatinga",
+        "instagram": "🌳 Juazeiro\n🔬 Sarcomphalus joazeiro\n🌳 Caatinga · Mata Atlântica\n\n💡 No Cariri paraibano, a floração teve pico em dezembro e a frutificação em fevereiro, entre o fim da seca e o início das chuvas. O néctar é pouco, cerca de 1 microlitro por flor, mas muito concentrado.\n\n📚 Fontes:\nActa Botanica Brasilica (2007): https://www.scielo.br/j/abb/a/ncrCm45h5HTTWsRMgHYWHjB/abstract/?lang=pt\n📷 stephen (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Caatinga"
+      }
+    },
+    {
+      "id": "juazeiro-04",
+      "categoria": "cultura",
+      "curto": "Segundo a tradição, um juazeiro sem nenhum espinho, plantado pelo Padre Cícero, cresce em frente à matriz de Juazeiro do Norte.",
+      "longo": "Diz a crença popular que o padre anunciou que, por milagre, aquela árvore não teria espinhos. O juazeiro sem espinhos é cantado em prosa, verso e no cancioneiro popular.",
+      "fontes": [
+        {
+          "titulo": "Embrapa Florestas (Circular 139)",
+          "url": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/313897/1/Circular139.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Circular 139, Tronco: juazeiro em frente à Igreja Matriz de Juazeiro do Norte, 'o único da espécie que não tem um só espinho'; tradição popular atribui o plantio ao Padre Cícero. Tratado como tradição, não como fato"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/707163401/large.jpg",
+          "alt": "Frutos redondos do juazeiro, alguns amarelo-alaranjados e outros ainda esverdeados, pendurados entre folhas verdes com pequenas manchas amarelas.\n\nFoto: Marcello Mastroianni Albuquerque Araújo (CC BY), via iNaturalist: https://www.inaturalist.org/observations/386235537"
+        },
+        "bluesky": {
+          "principal": "🌳 Juazeiro\n🔬 Sarcomphalus joazeiro\n🌳 Caatinga · Mata Atlântica\n\n💡 Segundo a tradição, um juazeiro sem nenhum espinho, plantado pelo Padre Cícero, cresce em frente à matriz de Juazeiro do Norte.",
+          "resposta": "📚 Fonte: Embrapa Florestas (Circular 139)\nhttps://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/313897/1/Circular139.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/1256771\n📷 Marcello Mastroianni Albuquerque Araújo (CC BY)"
+        },
+        "x": "🌳 Juazeiro (Sarcomphalus joazeiro)\n\n💡 Segundo a tradição, um juazeiro sem nenhum espinho, plantado pelo Padre Cícero, cresce em frente à matriz de Juazeiro do Norte.",
+        "threads": "🌳 Juazeiro\n🔬 Sarcomphalus joazeiro\n🌳 Caatinga · Mata Atlântica\n\n💡 Diz a crença popular que o padre anunciou que, por milagre, aquela árvore não teria espinhos. O juazeiro sem espinhos é cantado em prosa, verso e no cancioneiro popular.",
+        "mastodon": "🌳 Juazeiro\n🔬 Sarcomphalus joazeiro\n🌳 Caatinga · Mata Atlântica\n\n💡 Diz a crença popular que o padre anunciou que, por milagre, aquela árvore não teria espinhos. O juazeiro sem espinhos é cantado em prosa, verso e no cancioneiro popular.\n\n#BiodiversidadeBrasileira #Árvores #Caatinga",
+        "instagram": "🌳 Juazeiro\n🔬 Sarcomphalus joazeiro\n🌳 Caatinga · Mata Atlântica\n\n💡 Diz a crença popular que o padre anunciou que, por milagre, aquela árvore não teria espinhos. O juazeiro sem espinhos é cantado em prosa, verso e no cancioneiro popular.\n\n📚 Fontes:\nEmbrapa Florestas (Circular 139): https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/313897/1/Circular139.pdf\n📷 Marcello Mastroianni Albuquerque Araújo (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Caatinga"
+      }
+    },
+    {
+      "id": "juazeiro-05",
+      "categoria": "ciencia",
+      "curto": "Passar pelo intestino de bois, cabras, ovelhas, jumentos e porcos ajuda a semente do juazeiro a germinar.",
+      "longo": "A semente tem um caroço duro que a deixa dormente. Num experimento da UFPB, sementes recuperadas das fezes desses animais superaram a dormência, e todos se mostraram bons dispersores.",
+      "fontes": [
+        {
+          "titulo": "UFPB (Britto, tese de 2020)",
+          "url": "https://repositorio.ufpb.br/jspui/bitstream/123456789/29612/1/LouisHelvioRolimdeBrito_Tese.pdf"
+        },
+        {
+          "titulo": "Embrapa Florestas (Circular 139)",
+          "url": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/313897/1/Circular139.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo da tese (UFPB, 2020): dormência de Z. joazeiro superada pela passagem no trato digestório de bovinos, ovinos, caprinos, asininos e suínos; todos dispersores eficientes. Circular 139: endocarpo muito resistente, sementes dormentes"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/345882570/large.jpeg",
+          "alt": "Um juazeiro grande e frondoso, de copa verde e densa, com vários troncos escuros saindo da base. Na frente há uma cerca de varas e uma porteira verde, num campo aberto sob céu com nuvens.\n\nFoto: Gustavo Sandres (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/196458316"
+        },
+        "bluesky": {
+          "principal": "🌳 Juazeiro\n🔬 Sarcomphalus joazeiro\n🌳 Caatinga · Mata Atlântica\n\n💡 Passar pelo intestino de bois, cabras, ovelhas, jumentos e porcos ajuda a semente do juazeiro a germinar.",
+          "resposta": "📚 Fonte: UFPB (Britto, tese de 2020)\nhttps://repositorio.ufpb.br/jspui/bitstream/123456789/29612/1/LouisHelvioRolimdeBrito_Tese.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/1256771\n📷 Gustavo Sandres (CC BY-SA)"
+        },
+        "x": "🌳 Juazeiro (Sarcomphalus joazeiro)\n\n💡 Passar pelo intestino de bois, cabras, ovelhas, jumentos e porcos ajuda a semente do juazeiro a germinar.",
+        "threads": "🌳 Juazeiro\n🔬 Sarcomphalus joazeiro\n🌳 Caatinga · Mata Atlântica\n\n💡 A semente tem um caroço duro que a deixa dormente. Num experimento da UFPB, sementes recuperadas das fezes desses animais superaram a dormência, e todos se mostraram bons dispersores.",
+        "mastodon": "🌳 Juazeiro\n🔬 Sarcomphalus joazeiro\n🌳 Caatinga · Mata Atlântica\n\n💡 A semente tem um caroço duro que a deixa dormente. Num experimento da UFPB, sementes recuperadas das fezes desses animais superaram a dormência, e todos se mostraram bons dispersores.\n\n#BiodiversidadeBrasileira #Árvores #Caatinga",
+        "instagram": "🌳 Juazeiro\n🔬 Sarcomphalus joazeiro\n🌳 Caatinga · Mata Atlântica\n\n💡 A semente tem um caroço duro que a deixa dormente. Num experimento da UFPB, sementes recuperadas das fezes desses animais superaram a dormência, e todos se mostraram bons dispersores.\n\n📚 Fontes:\nUFPB (Britto, tese de 2020): https://repositorio.ufpb.br/jspui/bitstream/123456789/29612/1/LouisHelvioRolimdeBrito_Tese.pdf\nEmbrapa Florestas (Circular 139): https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/313897/1/Circular139.pdf\n📷 Gustavo Sandres (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Caatinga"
+      }
+    },
+    {
+      "id": "juazeiro-06",
+      "categoria": "aparencia",
+      "curto": "O fruto, o juá, é uma bolinha amarela de até 2 cm, com polpa farinhenta e sementes envoltas numa baba transparente.",
+      "longo": "A polpa é adocicada e ácida e tem cerca de 25 mg de vitamina C por 100 g. Na seca, o juá maduro é comido por crianças e adultos e ajuda a enganar a fome e a sede.",
+      "fontes": [
+        {
+          "titulo": "Embrapa Florestas (Circular 139)",
+          "url": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/313897/1/Circular139.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Circular 139: drupa globosa amarelada de 1,5 a 2 cm, polpa farinácea, sementes em mucilagem transparente; ~25 mg de vitamina C por 100 g; 'mitiga a fome e a sede em tempo de seca' | validador 09/12: conferido na fonte"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/361359234/large.jpeg",
+          "alt": "Ramo de juazeiro com folhas arredondadas verde-claras e pequenos cachos de flores amarelo-esverdeadas. Os galhos escuros têm espinhos pontudos, e ao fundo aparece uma paisagem seca com pedras.\n\nFoto: Renato Bandeira (CC BY), via iNaturalist: https://www.inaturalist.org/observations/204439180"
+        },
+        "bluesky": {
+          "principal": "🌳 Juazeiro\n🔬 Sarcomphalus joazeiro\n🌳 Caatinga · Mata Atlântica\n\n💡 O fruto, o juá, é uma bolinha amarela de até 2 cm, com polpa farinhenta e sementes envoltas numa baba transparente.",
+          "resposta": "📚 Fonte: Embrapa Florestas (Circular 139)\nhttps://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/313897/1/Circular139.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/1256771\n📷 Renato Bandeira (CC BY)"
+        },
+        "x": "🌳 Juazeiro (Sarcomphalus joazeiro)\n\n💡 O fruto, o juá, é uma bolinha amarela de até 2 cm, com polpa farinhenta e sementes envoltas numa baba transparente.",
+        "threads": "🌳 Juazeiro\n🔬 Sarcomphalus joazeiro\n🌳 Caatinga · Mata Atlântica\n\n💡 A polpa é adocicada e ácida e tem cerca de 25 mg de vitamina C por 100 g. Na seca, o juá maduro é comido por crianças e adultos e ajuda a enganar a fome e a sede.",
+        "mastodon": "🌳 Juazeiro\n🔬 Sarcomphalus joazeiro\n🌳 Caatinga · Mata Atlântica\n\n💡 A polpa é adocicada e ácida e tem cerca de 25 mg de vitamina C por 100 g. Na seca, o juá maduro é comido por crianças e adultos e ajuda a enganar a fome e a sede.\n\n#BiodiversidadeBrasileira #Árvores #Caatinga",
+        "instagram": "🌳 Juazeiro\n🔬 Sarcomphalus joazeiro\n🌳 Caatinga · Mata Atlântica\n\n💡 A polpa é adocicada e ácida e tem cerca de 25 mg de vitamina C por 100 g. Na seca, o juá maduro é comido por crianças e adultos e ajuda a enganar a fome e a sede.\n\n📚 Fontes:\nEmbrapa Florestas (Circular 139): https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/313897/1/Circular139.pdf\n📷 Renato Bandeira (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Caatinga"
+      }
+    },
+    {
+      "id": "juazeiro-07",
+      "categoria": "papel-ecologico",
+      "curto": "A abelha-europeia fez 77,5% das visitas às flores do juazeiro no Cariri; as vespas fizeram 20% e também polinizam.",
+      "longo": "Moscas e outras abelhas visitaram pouco e foram vistas como 'ladras' de néctar. Como a flor quase não consegue se polinizar sozinha, ela depende desses visitantes para formar frutos.",
+      "fontes": [
+        {
+          "titulo": "Acta Botanica Brasilica (2007)",
+          "url": "https://www.scielo.br/j/abb/a/ncrCm45h5HTTWsRMgHYWHjB/abstract/?lang=pt"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo: Apis mellifera 77,5% das visitas, vespas 20,4%, ambas polinizadoras efetivas; moscas e outras abelhas 2,1%, pilhadoras de néctar; dicogamia praticamente impede autopolinização espontânea"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/611061128/large.jpg",
+          "alt": "Uma folha verde de juazeiro, com a borda serrilhada, presa a um galho fino com espinhos longos. Ao lado aparece o tronco grosso e escuro da árvore, e ao fundo a mata seca.\n\nFoto: stephen (CC BY), via iNaturalist: https://www.inaturalist.org/observations/336281160"
+        },
+        "bluesky": {
+          "principal": "🌳 Juazeiro\n🔬 Sarcomphalus joazeiro\n🌳 Caatinga · Mata Atlântica\n\n💡 A abelha-europeia fez 77,5% das visitas às flores do juazeiro no Cariri; as vespas fizeram 20% e também polinizam.",
+          "resposta": "📚 Fonte: Acta Botanica Brasilica (2007)\nhttps://www.scielo.br/j/abb/a/ncrCm45h5HTTWsRMgHYWHjB/abstract/?lang=pt\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/1256771\n📷 stephen (CC BY)"
+        },
+        "x": "🌳 Juazeiro (Sarcomphalus joazeiro)\n\n💡 A abelha-europeia fez 77,5% das visitas às flores do juazeiro no Cariri; as vespas fizeram 20% e também polinizam.",
+        "threads": "🌳 Juazeiro\n🔬 Sarcomphalus joazeiro\n🌳 Caatinga · Mata Atlântica\n\n💡 Moscas e outras abelhas visitaram pouco e foram vistas como 'ladras' de néctar. Como a flor quase não consegue se polinizar sozinha, ela depende desses visitantes para formar frutos.",
+        "mastodon": "🌳 Juazeiro\n🔬 Sarcomphalus joazeiro\n🌳 Caatinga · Mata Atlântica\n\n💡 Moscas e outras abelhas visitaram pouco e foram vistas como 'ladras' de néctar. Como a flor quase não consegue se polinizar sozinha, ela depende desses visitantes para formar frutos.\n\n#BiodiversidadeBrasileira #Árvores #Caatinga",
+        "instagram": "🌳 Juazeiro\n🔬 Sarcomphalus joazeiro\n🌳 Caatinga · Mata Atlântica\n\n💡 Moscas e outras abelhas visitaram pouco e foram vistas como 'ladras' de néctar. Como a flor quase não consegue se polinizar sozinha, ela depende desses visitantes para formar frutos.\n\n📚 Fontes:\nActa Botanica Brasilica (2007): https://www.scielo.br/j/abb/a/ncrCm45h5HTTWsRMgHYWHjB/abstract/?lang=pt\n📷 stephen (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Caatinga"
+      }
+    },
+    {
+      "id": "juazeiro-08",
+      "categoria": "cultura",
+      "curto": "A casca faz espuma na água: no sertão, a raspa do juazeiro é usada como sabão, xampu e pasta de dente.",
+      "longo": "A espuma vem das saponinas, substâncias abundantes na casca e nas folhas. A tradição usa a casca como tônico para o cabelo e contra a caspa, e o pó da entrecasca para limpar os dentes.",
+      "fontes": [
+        {
+          "titulo": "Embrapa Florestas (Circular 139)",
+          "url": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/313897/1/Circular139.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Circular 139, Cosmético e Medicinal: córtex e folhas ricos em saponina, xampu, anticaspa, tônico capilar; raspas da entrecasca servem de sabão e dentifrício; folhas e cascas agitadas com água fazem espuma abundante"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/707163401/large.jpg",
+          "alt": "Frutos redondos do juazeiro, alguns amarelo-alaranjados e outros ainda esverdeados, pendurados entre folhas verdes com pequenas manchas amarelas.\n\nFoto: Marcello Mastroianni Albuquerque Araújo (CC BY), via iNaturalist: https://www.inaturalist.org/observations/386235537"
+        },
+        "bluesky": {
+          "principal": "🌳 Juazeiro\n🔬 Sarcomphalus joazeiro\n🌳 Caatinga · Mata Atlântica\n\n💡 A casca faz espuma na água: no sertão, a raspa do juazeiro é usada como sabão, xampu e pasta de dente.",
+          "resposta": "📚 Fonte: Embrapa Florestas (Circular 139)\nhttps://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/313897/1/Circular139.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/1256771\n📷 Marcello Mastroianni Albuquerque Araújo (CC BY)"
+        },
+        "x": "🌳 Juazeiro (Sarcomphalus joazeiro)\n\n💡 A casca faz espuma na água: no sertão, a raspa do juazeiro é usada como sabão, xampu e pasta de dente.",
+        "threads": "🌳 Juazeiro\n🔬 Sarcomphalus joazeiro\n🌳 Caatinga · Mata Atlântica\n\n💡 A espuma vem das saponinas, substâncias abundantes na casca e nas folhas. A tradição usa a casca como tônico para o cabelo e contra a caspa, e o pó da entrecasca para limpar os dentes.",
+        "mastodon": "🌳 Juazeiro\n🔬 Sarcomphalus joazeiro\n🌳 Caatinga · Mata Atlântica\n\n💡 A espuma vem das saponinas, substâncias abundantes na casca e nas folhas. A tradição usa a casca como tônico para o cabelo e contra a caspa, e o pó da entrecasca para limpar os dentes.\n\n#BiodiversidadeBrasileira #Árvores #Caatinga",
+        "instagram": "🌳 Juazeiro\n🔬 Sarcomphalus joazeiro\n🌳 Caatinga · Mata Atlântica\n\n💡 A espuma vem das saponinas, substâncias abundantes na casca e nas folhas. A tradição usa a casca como tônico para o cabelo e contra a caspa, e o pó da entrecasca para limpar os dentes.\n\n📚 Fontes:\nEmbrapa Florestas (Circular 139): https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/313897/1/Circular139.pdf\n📷 Marcello Mastroianni Albuquerque Araújo (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Caatinga"
+      }
+    },
+    {
+      "id": "juazeiro-09",
+      "categoria": "curiosidade",
+      "curto": "Na seca, as folhas do juazeiro viram comida para o gado, com 15% a 18% de proteína bruta.",
+      "longo": "Por ficar verde quando o pasto seca, a árvore vira reserva de alimento para bois, cabras e porcos no sertão. As folhas têm pouco tanino, cerca de 2,6%.",
+      "fontes": [
+        {
+          "titulo": "Embrapa Florestas (Circular 139)",
+          "url": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/313897/1/Circular139.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Circular 139, Alimentação animal: forrageira sempre verde; folhas com 15,31% a 18,10% de proteína bruta e 2,56% de tanino (Tigre 1970; Lima 1996), recurso para bovinos, caprinos e suínos na seca"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/345882570/large.jpeg",
+          "alt": "Um juazeiro grande e frondoso, de copa verde e densa, com vários troncos escuros saindo da base. Na frente há uma cerca de varas e uma porteira verde, num campo aberto sob céu com nuvens.\n\nFoto: Gustavo Sandres (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/196458316"
+        },
+        "bluesky": {
+          "principal": "🌳 Juazeiro\n🔬 Sarcomphalus joazeiro\n🌳 Caatinga · Mata Atlântica\n\n💡 Na seca, as folhas do juazeiro viram comida para o gado, com 15% a 18% de proteína bruta.",
+          "resposta": "📚 Fonte: Embrapa Florestas (Circular 139)\nhttps://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/313897/1/Circular139.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/1256771\n📷 Gustavo Sandres (CC BY-SA)"
+        },
+        "x": "🌳 Juazeiro (Sarcomphalus joazeiro)\n\n💡 Na seca, as folhas do juazeiro viram comida para o gado, com 15% a 18% de proteína bruta.",
+        "threads": "🌳 Juazeiro\n🔬 Sarcomphalus joazeiro\n🌳 Caatinga · Mata Atlântica\n\n💡 Por ficar verde quando o pasto seca, a árvore vira reserva de alimento para bois, cabras e porcos no sertão. As folhas têm pouco tanino, cerca de 2,6%.",
+        "mastodon": "🌳 Juazeiro\n🔬 Sarcomphalus joazeiro\n🌳 Caatinga · Mata Atlântica\n\n💡 Por ficar verde quando o pasto seca, a árvore vira reserva de alimento para bois, cabras e porcos no sertão. As folhas têm pouco tanino, cerca de 2,6%.\n\n#BiodiversidadeBrasileira #Árvores #Caatinga",
+        "instagram": "🌳 Juazeiro\n🔬 Sarcomphalus joazeiro\n🌳 Caatinga · Mata Atlântica\n\n💡 Por ficar verde quando o pasto seca, a árvore vira reserva de alimento para bois, cabras e porcos no sertão. As folhas têm pouco tanino, cerca de 2,6%.\n\n📚 Fontes:\nEmbrapa Florestas (Circular 139): https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/313897/1/Circular139.pdf\n📷 Gustavo Sandres (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Caatinga"
+      }
+    },
+    {
+      "id": "juazeiro-10",
+      "categoria": "conservacao",
+      "curto": "As mudas de juazeiro costumam ser comidas pelos rebanhos assim que brotam, o que atrapalha a regeneração natural.",
+      "longo": "Segundo a Embrapa, os grandes rebanhos não poupam a planta jovem, nem como arbusto nem como árvore em crescimento. Por isso a espécie se espalha menos do que poderia.",
+      "fontes": [
+        {
+          "titulo": "Embrapa Florestas (Circular 139)",
+          "url": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/313897/1/Circular139.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Circular 139, Aspectos Ecológicos e Conservação de Recursos Genéticos: regeneração natural não mais difundida porque a mudinha 'é perseguida pelas criações'; grandes rebanhos não a poupam"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/361359234/large.jpeg",
+          "alt": "Ramo de juazeiro com folhas arredondadas verde-claras e pequenos cachos de flores amarelo-esverdeadas. Os galhos escuros têm espinhos pontudos, e ao fundo aparece uma paisagem seca com pedras.\n\nFoto: Renato Bandeira (CC BY), via iNaturalist: https://www.inaturalist.org/observations/204439180"
+        },
+        "bluesky": {
+          "principal": "🌳 Juazeiro\n🔬 Sarcomphalus joazeiro\n🌳 Caatinga · Mata Atlântica\n\n💡 As mudas de juazeiro costumam ser comidas pelos rebanhos assim que brotam, o que atrapalha a regeneração natural.",
+          "resposta": "📚 Fonte: Embrapa Florestas (Circular 139)\nhttps://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/313897/1/Circular139.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/1256771\n📷 Renato Bandeira (CC BY)"
+        },
+        "x": "🌳 Juazeiro (Sarcomphalus joazeiro)\n\n💡 As mudas de juazeiro costumam ser comidas pelos rebanhos assim que brotam, o que atrapalha a regeneração natural.",
+        "threads": "🌳 Juazeiro\n🔬 Sarcomphalus joazeiro\n🌳 Caatinga · Mata Atlântica\n\n💡 Segundo a Embrapa, os grandes rebanhos não poupam a planta jovem, nem como arbusto nem como árvore em crescimento. Por isso a espécie se espalha menos do que poderia.",
+        "mastodon": "🌳 Juazeiro\n🔬 Sarcomphalus joazeiro\n🌳 Caatinga · Mata Atlântica\n\n💡 Segundo a Embrapa, os grandes rebanhos não poupam a planta jovem, nem como arbusto nem como árvore em crescimento. Por isso a espécie se espalha menos do que poderia.\n\n#BiodiversidadeBrasileira #Árvores #Caatinga",
+        "instagram": "🌳 Juazeiro\n🔬 Sarcomphalus joazeiro\n🌳 Caatinga · Mata Atlântica\n\n💡 Segundo a Embrapa, os grandes rebanhos não poupam a planta jovem, nem como arbusto nem como árvore em crescimento. Por isso a espécie se espalha menos do que poderia.\n\n📚 Fontes:\nEmbrapa Florestas (Circular 139): https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/313897/1/Circular139.pdf\n📷 Renato Bandeira (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Caatinga"
+      }
+    },
+    {
+      "id": "juazeiro-11",
+      "categoria": "aparencia",
+      "curto": "Os galhos são armados de espinhos fortes, e a copa redonda e densa quase encosta no chão.",
+      "longo": "As maiores árvores chegam perto de 16 m de altura e 53 cm de diâmetro no tronco. Costumam se ramificar desde a base, com galhos tortuosos.",
+      "fontes": [
+        {
+          "titulo": "Embrapa Florestas (Circular 139)",
+          "url": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/313897/1/Circular139.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Circular 139, Descrição: até cerca de 16 m de altura e 53 cm de DAP; ramos armados de fortes espinhos; copa globosa e densa quase encostando no solo; esgalhada a partir da base"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/611061128/large.jpg",
+          "alt": "Uma folha verde de juazeiro, com a borda serrilhada, presa a um galho fino com espinhos longos. Ao lado aparece o tronco grosso e escuro da árvore, e ao fundo a mata seca.\n\nFoto: stephen (CC BY), via iNaturalist: https://www.inaturalist.org/observations/336281160"
+        },
+        "bluesky": {
+          "principal": "🌳 Juazeiro\n🔬 Sarcomphalus joazeiro\n🌳 Caatinga · Mata Atlântica\n\n💡 Os galhos são armados de espinhos fortes, e a copa redonda e densa quase encosta no chão.",
+          "resposta": "📚 Fonte: Embrapa Florestas (Circular 139)\nhttps://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/313897/1/Circular139.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/1256771\n📷 stephen (CC BY)"
+        },
+        "x": "🌳 Juazeiro (Sarcomphalus joazeiro)\n\n💡 Os galhos são armados de espinhos fortes, e a copa redonda e densa quase encosta no chão.",
+        "threads": "🌳 Juazeiro\n🔬 Sarcomphalus joazeiro\n🌳 Caatinga · Mata Atlântica\n\n💡 As maiores árvores chegam perto de 16 m de altura e 53 cm de diâmetro no tronco. Costumam se ramificar desde a base, com galhos tortuosos.",
+        "mastodon": "🌳 Juazeiro\n🔬 Sarcomphalus joazeiro\n🌳 Caatinga · Mata Atlântica\n\n💡 As maiores árvores chegam perto de 16 m de altura e 53 cm de diâmetro no tronco. Costumam se ramificar desde a base, com galhos tortuosos.\n\n#BiodiversidadeBrasileira #Árvores #Caatinga",
+        "instagram": "🌳 Juazeiro\n🔬 Sarcomphalus joazeiro\n🌳 Caatinga · Mata Atlântica\n\n💡 As maiores árvores chegam perto de 16 m de altura e 53 cm de diâmetro no tronco. Costumam se ramificar desde a base, com galhos tortuosos.\n\n📚 Fontes:\nEmbrapa Florestas (Circular 139): https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/313897/1/Circular139.pdf\n📷 stephen (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Caatinga"
+      }
+    },
+    {
+      "id": "juazeiro-12",
+      "categoria": "cultura",
+      "curto": "Juazeiro do Norte (CE) tem esse nome por causa de uma capela erguida em 1827 em frente a um juazeiro frondoso.",
+      "longo": "Segundo o IBGE, a palavra juá viria do tupi e se referiria a um 'fruto de espinho', pela quantidade de espinhos nos ramos. Com o sufixo -eiro, deu nome à árvore e à cidade.",
+      "fontes": [
+        {
+          "titulo": "IBGE Cidades",
+          "url": "https://cidades.ibge.gov.br/brasil/ce/juazeiro-do-norte/historico"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "histórico do município no IBGE (lido pela API servicodados.ibge.gov.br/api/v1/biblioteca, codmun 2307304; a página do Cidades deu 403 ao WebFetch): capela de 1827 'erguida em frente a um frondoso juazeiro. Esta a origem do nome'; juá 'fruto de espinho'. A Embrapa dá outro sentido para juá (frutos carnosos), por isso o texto diz 'segundo o IBGE'"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/707163401/large.jpg",
+          "alt": "Frutos redondos do juazeiro, alguns amarelo-alaranjados e outros ainda esverdeados, pendurados entre folhas verdes com pequenas manchas amarelas.\n\nFoto: Marcello Mastroianni Albuquerque Araújo (CC BY), via iNaturalist: https://www.inaturalist.org/observations/386235537"
+        },
+        "bluesky": {
+          "principal": "🌳 Juazeiro\n🔬 Sarcomphalus joazeiro\n🌳 Caatinga · Mata Atlântica\n\n💡 Juazeiro do Norte (CE) tem esse nome por causa de uma capela erguida em 1827 em frente a um juazeiro frondoso.",
+          "resposta": "📚 Fonte: IBGE Cidades\nhttps://cidades.ibge.gov.br/brasil/ce/juazeiro-do-norte/historico\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/1256771\n📷 Marcello Mastroianni Albuquerque Araújo (CC BY)"
+        },
+        "x": "🌳 Juazeiro (Sarcomphalus joazeiro)\n\n💡 Juazeiro do Norte (CE) tem esse nome por causa de uma capela erguida em 1827 em frente a um juazeiro frondoso.",
+        "threads": "🌳 Juazeiro\n🔬 Sarcomphalus joazeiro\n🌳 Caatinga · Mata Atlântica\n\n💡 Segundo o IBGE, a palavra juá viria do tupi e se referiria a um 'fruto de espinho', pela quantidade de espinhos nos ramos. Com o sufixo -eiro, deu nome à árvore e à cidade.",
+        "mastodon": "🌳 Juazeiro\n🔬 Sarcomphalus joazeiro\n🌳 Caatinga · Mata Atlântica\n\n💡 Segundo o IBGE, a palavra juá viria do tupi e se referiria a um 'fruto de espinho', pela quantidade de espinhos nos ramos. Com o sufixo -eiro, deu nome à árvore e à cidade.\n\n#BiodiversidadeBrasileira #Árvores #Caatinga",
+        "instagram": "🌳 Juazeiro\n🔬 Sarcomphalus joazeiro\n🌳 Caatinga · Mata Atlântica\n\n💡 Segundo o IBGE, a palavra juá viria do tupi e se referiria a um 'fruto de espinho', pela quantidade de espinhos nos ramos. Com o sufixo -eiro, deu nome à árvore e à cidade.\n\n📚 Fontes:\nIBGE Cidades: https://cidades.ibge.gov.br/brasil/ce/juazeiro-do-norte/historico\n📷 Marcello Mastroianni Albuquerque Araújo (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Caatinga"
+      }
+    },
+    {
+      "id": "juazeiro-13",
+      "categoria": "papel-ecologico",
+      "curto": "Morcegos, cabras e ovelhas comem os frutos do juazeiro e espalham as sementes pela Caatinga.",
+      "longo": "A dispersão é feita por animais. Aves e outros bichos procuram avidamente a árvore, o que a torna útil em plantios para recuperar áreas degradadas.",
+      "fontes": [
+        {
+          "titulo": "Embrapa (Espécies Arbóreas Brasileiras)",
+          "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1140836/1/Especies-Arboreas-Brasileiras-vol-2-Juazeiro.pdf"
+        },
+        {
+          "titulo": "Embrapa Florestas (Circular 139)",
+          "url": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/313897/1/Circular139.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Espécies Arbóreas Brasileiras vol. 2: zoocoria, sementes disseminadas principalmente por caprinos, ovinos e morcegos (Machado et al. 1997); Circular 139: 'procurada avidamente por aves e outros animais', indicada para restauração"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/345882570/large.jpeg",
+          "alt": "Um juazeiro grande e frondoso, de copa verde e densa, com vários troncos escuros saindo da base. Na frente há uma cerca de varas e uma porteira verde, num campo aberto sob céu com nuvens.\n\nFoto: Gustavo Sandres (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/196458316"
+        },
+        "bluesky": {
+          "principal": "🌳 Juazeiro\n🔬 Sarcomphalus joazeiro\n🌳 Caatinga · Mata Atlântica\n\n💡 Morcegos, cabras e ovelhas comem os frutos do juazeiro e espalham as sementes pela Caatinga.",
+          "resposta": "📚 Fonte: Embrapa (Espécies Arbóreas Brasileiras)\nhttps://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1140836/1/Especies-Arboreas-Brasileiras-vol-2-Juazeiro.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/1256771\n📷 Gustavo Sandres (CC BY-SA)"
+        },
+        "x": "🌳 Juazeiro (Sarcomphalus joazeiro)\n\n💡 Morcegos, cabras e ovelhas comem os frutos do juazeiro e espalham as sementes pela Caatinga.",
+        "threads": "🌳 Juazeiro\n🔬 Sarcomphalus joazeiro\n🌳 Caatinga · Mata Atlântica\n\n💡 A dispersão é feita por animais. Aves e outros bichos procuram avidamente a árvore, o que a torna útil em plantios para recuperar áreas degradadas.",
+        "mastodon": "🌳 Juazeiro\n🔬 Sarcomphalus joazeiro\n🌳 Caatinga · Mata Atlântica\n\n💡 A dispersão é feita por animais. Aves e outros bichos procuram avidamente a árvore, o que a torna útil em plantios para recuperar áreas degradadas.\n\n#BiodiversidadeBrasileira #Árvores #Caatinga",
+        "instagram": "🌳 Juazeiro\n🔬 Sarcomphalus joazeiro\n🌳 Caatinga · Mata Atlântica\n\n💡 A dispersão é feita por animais. Aves e outros bichos procuram avidamente a árvore, o que a torna útil em plantios para recuperar áreas degradadas.\n\n📚 Fontes:\nEmbrapa (Espécies Arbóreas Brasileiras): https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1140836/1/Especies-Arboreas-Brasileiras-vol-2-Juazeiro.pdf\nEmbrapa Florestas (Circular 139): https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/313897/1/Circular139.pdf\n📷 Gustavo Sandres (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Caatinga"
+      }
+    },
+    {
+      "id": "juazeiro-14",
+      "categoria": "habitat",
+      "curto": "Aguenta de 315 mm de chuva por ano, no sertão dos Inhamuns (CE), a 1.700 mm em outras partes do Ceará.",
+      "longo": "Prefere solos aluviais argilosos, onde fica frondoso, mas cresce até em tabuleiros áridos e pedregosos, onde vira quase um arbusto. Só não vai bem em solos encharcados.",
+      "fontes": [
+        {
+          "titulo": "Embrapa Florestas (Circular 139)",
+          "url": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/313897/1/Circular139.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Circular 139, Clima e Solos: precipitação média anual de 315 mm (Aiuaba, CE, Sertão dos Inhamuns) a 1.700 mm no Ceará; prefere solos aluviais argilosos, quase arbustivo nos tabuleiros áridos; evitar solos úmidos e encharcados"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/361359234/large.jpeg",
+          "alt": "Ramo de juazeiro com folhas arredondadas verde-claras e pequenos cachos de flores amarelo-esverdeadas. Os galhos escuros têm espinhos pontudos, e ao fundo aparece uma paisagem seca com pedras.\n\nFoto: Renato Bandeira (CC BY), via iNaturalist: https://www.inaturalist.org/observations/204439180"
+        },
+        "bluesky": {
+          "principal": "🌳 Juazeiro\n🔬 Sarcomphalus joazeiro\n🌳 Caatinga · Mata Atlântica\n\n💡 Aguenta de 315 mm de chuva por ano, no sertão dos Inhamuns (CE), a 1.700 mm em outras partes do Ceará.",
+          "resposta": "📚 Fonte: Embrapa Florestas (Circular 139)\nhttps://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/313897/1/Circular139.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/1256771\n📷 Renato Bandeira (CC BY)"
+        },
+        "x": "🌳 Juazeiro (Sarcomphalus joazeiro)\n\n💡 Aguenta de 315 mm de chuva por ano, no sertão dos Inhamuns (CE), a 1.700 mm em outras partes do Ceará.",
+        "threads": "🌳 Juazeiro\n🔬 Sarcomphalus joazeiro\n🌳 Caatinga · Mata Atlântica\n\n💡 Prefere solos aluviais argilosos, onde fica frondoso, mas cresce até em tabuleiros áridos e pedregosos, onde vira quase um arbusto. Só não vai bem em solos encharcados.",
+        "mastodon": "🌳 Juazeiro\n🔬 Sarcomphalus joazeiro\n🌳 Caatinga · Mata Atlântica\n\n💡 Prefere solos aluviais argilosos, onde fica frondoso, mas cresce até em tabuleiros áridos e pedregosos, onde vira quase um arbusto. Só não vai bem em solos encharcados.\n\n#BiodiversidadeBrasileira #Árvores #Caatinga",
+        "instagram": "🌳 Juazeiro\n🔬 Sarcomphalus joazeiro\n🌳 Caatinga · Mata Atlântica\n\n💡 Prefere solos aluviais argilosos, onde fica frondoso, mas cresce até em tabuleiros áridos e pedregosos, onde vira quase um arbusto. Só não vai bem em solos encharcados.\n\n📚 Fontes:\nEmbrapa Florestas (Circular 139): https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/313897/1/Circular139.pdf\n📷 Renato Bandeira (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Caatinga"
+      }
+    },
+    {
+      "id": "juazeiro-15",
+      "categoria": "ciencia",
+      "curto": "Até 2016 a árvore se chamava Ziziphus joazeiro; uma revisão a passou para o gênero Sarcomphalus.",
+      "longo": "A nova combinação, Sarcomphalus joazeiro, saiu em 2016 na revista Taxon e é o nome aceito hoje pela Flora e Funga do Brasil. O nome antigo ainda aparece em muitos livros e estudos.",
+      "fontes": [
+        {
+          "titulo": "Flora e Funga do Brasil",
+          "url": "https://floradobrasil.jbrj.gov.br/FB622196"
+        },
+        {
+          "titulo": "IPNI",
+          "url": "https://ipni.org/n/77154241-1"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "API da Flora e Funga (servicos.jbrj.gov.br/v2/flora/taxon): Sarcomphalus joazeiro (Mart.) Hauenschild, NOME_ACEITO, basiônimo Ziziphus joazeiro Mart.; IPNI: comb. nov., Taxon 65(1): 56, 2016"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/611061128/large.jpg",
+          "alt": "Uma folha verde de juazeiro, com a borda serrilhada, presa a um galho fino com espinhos longos. Ao lado aparece o tronco grosso e escuro da árvore, e ao fundo a mata seca.\n\nFoto: stephen (CC BY), via iNaturalist: https://www.inaturalist.org/observations/336281160"
+        },
+        "bluesky": {
+          "principal": "🌳 Juazeiro\n🔬 Sarcomphalus joazeiro\n🌳 Caatinga · Mata Atlântica\n\n💡 Até 2016 a árvore se chamava Ziziphus joazeiro; uma revisão a passou para o gênero Sarcomphalus.",
+          "resposta": "📚 Fonte: Flora e Funga do Brasil\nhttps://floradobrasil.jbrj.gov.br/FB622196\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/1256771\n📷 stephen (CC BY)"
+        },
+        "x": "🌳 Juazeiro (Sarcomphalus joazeiro)\n\n💡 Até 2016 a árvore se chamava Ziziphus joazeiro; uma revisão a passou para o gênero Sarcomphalus.",
+        "threads": "🌳 Juazeiro\n🔬 Sarcomphalus joazeiro\n🌳 Caatinga · Mata Atlântica\n\n💡 A nova combinação, Sarcomphalus joazeiro, saiu em 2016 na revista Taxon e é o nome aceito hoje pela Flora e Funga do Brasil. O nome antigo ainda aparece em muitos livros e estudos.",
+        "mastodon": "🌳 Juazeiro\n🔬 Sarcomphalus joazeiro\n🌳 Caatinga · Mata Atlântica\n\n💡 A nova combinação, Sarcomphalus joazeiro, saiu em 2016 na revista Taxon e é o nome aceito hoje pela Flora e Funga do Brasil. O nome antigo ainda aparece em muitos livros e estudos.\n\n#BiodiversidadeBrasileira #Árvores #Caatinga",
+        "instagram": "🌳 Juazeiro\n🔬 Sarcomphalus joazeiro\n🌳 Caatinga · Mata Atlântica\n\n💡 A nova combinação, Sarcomphalus joazeiro, saiu em 2016 na revista Taxon e é o nome aceito hoje pela Flora e Funga do Brasil. O nome antigo ainda aparece em muitos livros e estudos.\n\n📚 Fontes:\nFlora e Funga do Brasil: https://floradobrasil.jbrj.gov.br/FB622196\nIPNI: https://ipni.org/n/77154241-1\n📷 stephen (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Caatinga"
+      }
+    },
+    {
+      "id": "juazeiro-16",
+      "categoria": "curiosidade",
+      "curto": "Os juás que caem e secam à sombra viram uma espécie de passa, apreciada por cabras e ovelhas.",
+      "longo": "Segundo a Embrapa, com o fruto seco dá até para preparar um vinho do tipo moscatel.",
+      "fontes": [
+        {
+          "titulo": "Embrapa Florestas (Circular 139)",
+          "url": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/313897/1/Circular139.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Circular 139, Alimentação animal: frutos secos à sombra após a queda 'tornam-se verdadeiras passas', saboreadas por ovinos e caprinos; 'excelente vinho, tipo moscatel'"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/707163401/large.jpg",
+          "alt": "Frutos redondos do juazeiro, alguns amarelo-alaranjados e outros ainda esverdeados, pendurados entre folhas verdes com pequenas manchas amarelas.\n\nFoto: Marcello Mastroianni Albuquerque Araújo (CC BY), via iNaturalist: https://www.inaturalist.org/observations/386235537"
+        },
+        "bluesky": {
+          "principal": "🌳 Juazeiro\n🔬 Sarcomphalus joazeiro\n🌳 Caatinga · Mata Atlântica\n\n💡 Os juás que caem e secam à sombra viram uma espécie de passa, apreciada por cabras e ovelhas.",
+          "resposta": "📚 Fonte: Embrapa Florestas (Circular 139)\nhttps://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/313897/1/Circular139.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/1256771\n📷 Marcello Mastroianni Albuquerque Araújo (CC BY)"
+        },
+        "x": "🌳 Juazeiro (Sarcomphalus joazeiro)\n\n💡 Os juás que caem e secam à sombra viram uma espécie de passa, apreciada por cabras e ovelhas.",
+        "threads": "🌳 Juazeiro\n🔬 Sarcomphalus joazeiro\n🌳 Caatinga · Mata Atlântica\n\n💡 Segundo a Embrapa, com o fruto seco dá até para preparar um vinho do tipo moscatel.",
+        "mastodon": "🌳 Juazeiro\n🔬 Sarcomphalus joazeiro\n🌳 Caatinga · Mata Atlântica\n\n💡 Segundo a Embrapa, com o fruto seco dá até para preparar um vinho do tipo moscatel.\n\n#BiodiversidadeBrasileira #Árvores #Caatinga",
+        "instagram": "🌳 Juazeiro\n🔬 Sarcomphalus joazeiro\n🌳 Caatinga · Mata Atlântica\n\n💡 Segundo a Embrapa, com o fruto seco dá até para preparar um vinho do tipo moscatel.\n\n📚 Fontes:\nEmbrapa Florestas (Circular 139): https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/313897/1/Circular139.pdf\n📷 Marcello Mastroianni Albuquerque Araújo (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Caatinga"
+      }
+    },
+    {
+      "id": "juazeiro-17",
+      "categoria": "habitat",
+      "curto": "Não existem matas de juazeiro: ele cresce isolado, no meio da caatinga, nos pés de serra e em capoeiras.",
+      "longo": "Na caatinga do sertão costuma haver de 5 a 10 juazeiros por hectare. A espécie também aparece em florestas secas da Mata Atlântica e é comum nas restingas da Paraíba.",
+      "fontes": [
+        {
+          "titulo": "Embrapa Florestas (Circular 139)",
+          "url": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/313897/1/Circular139.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Circular 139: 'Não existem matas de juazeiro', isolada dentro e fora das matas, pés de serra, capoeiras; 5 a 10 indivíduos por hectare na caatinga (Ferraz 1994; Pereira et al. 2002); Floresta Estacional Decidual e Semidecidual; restinga na Paraíba, onde é comum"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/345882570/large.jpeg",
+          "alt": "Um juazeiro grande e frondoso, de copa verde e densa, com vários troncos escuros saindo da base. Na frente há uma cerca de varas e uma porteira verde, num campo aberto sob céu com nuvens.\n\nFoto: Gustavo Sandres (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/196458316"
+        },
+        "bluesky": {
+          "principal": "🌳 Juazeiro\n🔬 Sarcomphalus joazeiro\n🌳 Caatinga · Mata Atlântica\n\n💡 Não existem matas de juazeiro: ele cresce isolado, no meio da caatinga, nos pés de serra e em capoeiras.",
+          "resposta": "📚 Fonte: Embrapa Florestas (Circular 139)\nhttps://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/313897/1/Circular139.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/1256771\n📷 Gustavo Sandres (CC BY-SA)"
+        },
+        "x": "🌳 Juazeiro (Sarcomphalus joazeiro)\n\n💡 Não existem matas de juazeiro: ele cresce isolado, no meio da caatinga, nos pés de serra e em capoeiras.",
+        "threads": "🌳 Juazeiro\n🔬 Sarcomphalus joazeiro\n🌳 Caatinga · Mata Atlântica\n\n💡 Na caatinga do sertão costuma haver de 5 a 10 juazeiros por hectare. A espécie também aparece em florestas secas da Mata Atlântica e é comum nas restingas da Paraíba.",
+        "mastodon": "🌳 Juazeiro\n🔬 Sarcomphalus joazeiro\n🌳 Caatinga · Mata Atlântica\n\n💡 Na caatinga do sertão costuma haver de 5 a 10 juazeiros por hectare. A espécie também aparece em florestas secas da Mata Atlântica e é comum nas restingas da Paraíba.\n\n#BiodiversidadeBrasileira #Árvores #Caatinga",
+        "instagram": "🌳 Juazeiro\n🔬 Sarcomphalus joazeiro\n🌳 Caatinga · Mata Atlântica\n\n💡 Na caatinga do sertão costuma haver de 5 a 10 juazeiros por hectare. A espécie também aparece em florestas secas da Mata Atlântica e é comum nas restingas da Paraíba.\n\n📚 Fontes:\nEmbrapa Florestas (Circular 139): https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/313897/1/Circular139.pdf\n📷 Gustavo Sandres (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Caatinga"
+      }
+    },
+    {
+      "id": "juazeiro-18",
+      "categoria": "curiosidade",
+      "curto": "Cresce devagar: no campo, a planta dificilmente passa de 2 metros aos 2 anos de idade.",
+      "longo": "No viveiro, as mudas levam de 8 a 9 meses até poderem ir para o local definitivo, e a germinação costuma ser baixa.",
+      "fontes": [
+        {
+          "titulo": "Embrapa Florestas (Circular 139)",
+          "url": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/313897/1/Circular139.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Circular 139, Crescimento e Produção de Mudas: dificilmente ultrapassa 2 m aos 2 anos; mudas prontas em 8 a 9 meses; taxa de germinação geralmente baixa"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/361359234/large.jpeg",
+          "alt": "Ramo de juazeiro com folhas arredondadas verde-claras e pequenos cachos de flores amarelo-esverdeadas. Os galhos escuros têm espinhos pontudos, e ao fundo aparece uma paisagem seca com pedras.\n\nFoto: Renato Bandeira (CC BY), via iNaturalist: https://www.inaturalist.org/observations/204439180"
+        },
+        "bluesky": {
+          "principal": "🌳 Juazeiro\n🔬 Sarcomphalus joazeiro\n🌳 Caatinga · Mata Atlântica\n\n💡 Cresce devagar: no campo, a planta dificilmente passa de 2 metros aos 2 anos de idade.",
+          "resposta": "📚 Fonte: Embrapa Florestas (Circular 139)\nhttps://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/313897/1/Circular139.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/1256771\n📷 Renato Bandeira (CC BY)"
+        },
+        "x": "🌳 Juazeiro (Sarcomphalus joazeiro)\n\n💡 Cresce devagar: no campo, a planta dificilmente passa de 2 metros aos 2 anos de idade.",
+        "threads": "🌳 Juazeiro\n🔬 Sarcomphalus joazeiro\n🌳 Caatinga · Mata Atlântica\n\n💡 No viveiro, as mudas levam de 8 a 9 meses até poderem ir para o local definitivo, e a germinação costuma ser baixa.",
+        "mastodon": "🌳 Juazeiro\n🔬 Sarcomphalus joazeiro\n🌳 Caatinga · Mata Atlântica\n\n💡 No viveiro, as mudas levam de 8 a 9 meses até poderem ir para o local definitivo, e a germinação costuma ser baixa.\n\n#BiodiversidadeBrasileira #Árvores #Caatinga",
+        "instagram": "🌳 Juazeiro\n🔬 Sarcomphalus joazeiro\n🌳 Caatinga · Mata Atlântica\n\n💡 No viveiro, as mudas levam de 8 a 9 meses até poderem ir para o local definitivo, e a germinação costuma ser baixa.\n\n📚 Fontes:\nEmbrapa Florestas (Circular 139): https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/313897/1/Circular139.pdf\n📷 Renato Bandeira (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Caatinga"
+      }
+    },
+    {
+      "id": "juazeiro-19",
+      "categoria": "cultura",
+      "curto": "Em 1596, mascates e tropeiros descansavam sob os juazeiros onde depois nasceu a cidade de Juazeiro (BA).",
+      "longo": "Segundo o IBGE, ali eles ouviam histórias dos povos indígenas da região, os primeiros habitantes. A pequena aglomeração começou como 'Passagem do Juazeiro'.",
+      "fontes": [
+        {
+          "titulo": "IBGE Cidades",
+          "url": "https://cidades.ibge.gov.br/brasil/ba/juazeiro/historico"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "histórico do município no IBGE (lido pela API servicodados.ibge.gov.br/api/v1/biblioteca, codmun 2918407): em 1596, mascates e tropeiros descansavam sob 'as frondosas árvores do Juazeiro' e ouviam histórias dos índios das tribos da nação Cariri; povoado 'Passagem do Juazeiro'"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/611061128/large.jpg",
+          "alt": "Uma folha verde de juazeiro, com a borda serrilhada, presa a um galho fino com espinhos longos. Ao lado aparece o tronco grosso e escuro da árvore, e ao fundo a mata seca.\n\nFoto: stephen (CC BY), via iNaturalist: https://www.inaturalist.org/observations/336281160"
+        },
+        "bluesky": {
+          "principal": "🌳 Juazeiro\n🔬 Sarcomphalus joazeiro\n🌳 Caatinga · Mata Atlântica\n\n💡 Em 1596, mascates e tropeiros descansavam sob os juazeiros onde depois nasceu a cidade de Juazeiro (BA).",
+          "resposta": "📚 Fonte: IBGE Cidades\nhttps://cidades.ibge.gov.br/brasil/ba/juazeiro/historico\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/1256771\n📷 stephen (CC BY)"
+        },
+        "x": "🌳 Juazeiro (Sarcomphalus joazeiro)\n\n💡 Em 1596, mascates e tropeiros descansavam sob os juazeiros onde depois nasceu a cidade de Juazeiro (BA).",
+        "threads": "🌳 Juazeiro\n🔬 Sarcomphalus joazeiro\n🌳 Caatinga · Mata Atlântica\n\n💡 Segundo o IBGE, ali eles ouviam histórias dos povos indígenas da região, os primeiros habitantes. A pequena aglomeração começou como 'Passagem do Juazeiro'.",
+        "mastodon": "🌳 Juazeiro\n🔬 Sarcomphalus joazeiro\n🌳 Caatinga · Mata Atlântica\n\n💡 Segundo o IBGE, ali eles ouviam histórias dos povos indígenas da região, os primeiros habitantes. A pequena aglomeração começou como 'Passagem do Juazeiro'.\n\n#BiodiversidadeBrasileira #Árvores #Caatinga",
+        "instagram": "🌳 Juazeiro\n🔬 Sarcomphalus joazeiro\n🌳 Caatinga · Mata Atlântica\n\n💡 Segundo o IBGE, ali eles ouviam histórias dos povos indígenas da região, os primeiros habitantes. A pequena aglomeração começou como 'Passagem do Juazeiro'.\n\n📚 Fontes:\nIBGE Cidades: https://cidades.ibge.gov.br/brasil/ba/juazeiro/historico\n📷 stephen (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Caatinga"
+      }
+    },
+    {
+      "id": "juazeiro-20",
+      "categoria": "como-ajudar",
+      "curto": "Quer plantar uma nativa do sertão? O juazeiro dá ótima sombra, serve de quebra-vento e pode ir para ruas e jardins.",
+      "longo": "A Embrapa recomenda plantar em faixas ou grupos e proteger as mudas de cabras e ovelhas. Para quebrar a dormência, a semente pode ficar 30 minutos em água a 70 °C ou 24 a 48 horas em água comum.",
+      "fontes": [
+        {
+          "titulo": "Embrapa Florestas (Circular 139)",
+          "url": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/313897/1/Circular139.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Circular 139: plantio em faixas ou agrupamentos como quebra-vento e abrigo/sombra; arborização de ruas e jardins (Lorenzi 1992); proteção contra caprinos e ovinos; tratamentos de Bruno et al. 2005 (70 °C por 30 min; imersão 24 e 48 h; lixa 80)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/707163401/large.jpg",
+          "alt": "Frutos redondos do juazeiro, alguns amarelo-alaranjados e outros ainda esverdeados, pendurados entre folhas verdes com pequenas manchas amarelas.\n\nFoto: Marcello Mastroianni Albuquerque Araújo (CC BY), via iNaturalist: https://www.inaturalist.org/observations/386235537"
+        },
+        "bluesky": {
+          "principal": "🌳 Juazeiro\n🔬 Sarcomphalus joazeiro\n🌳 Caatinga · Mata Atlântica\n\n💡 Quer plantar uma nativa do sertão? O juazeiro dá ótima sombra, serve de quebra-vento e pode ir para ruas e jardins.",
+          "resposta": "📚 Fonte: Embrapa Florestas (Circular 139)\nhttps://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/313897/1/Circular139.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/1256771\n📷 Marcello Mastroianni Albuquerque Araújo (CC BY)"
+        },
+        "x": "🌳 Juazeiro (Sarcomphalus joazeiro)\n\n💡 Quer plantar uma nativa do sertão? O juazeiro dá ótima sombra, serve de quebra-vento e pode ir para ruas e jardins.",
+        "threads": "🌳 Juazeiro\n🔬 Sarcomphalus joazeiro\n🌳 Caatinga · Mata Atlântica\n\n💡 A Embrapa recomenda plantar em faixas ou grupos e proteger as mudas de cabras e ovelhas. Para quebrar a dormência, a semente pode ficar 30 minutos em água a 70 °C ou 24 a 48 horas em água comum.",
+        "mastodon": "🌳 Juazeiro\n🔬 Sarcomphalus joazeiro\n🌳 Caatinga · Mata Atlântica\n\n💡 A Embrapa recomenda plantar em faixas ou grupos e proteger as mudas de cabras e ovelhas. Para quebrar a dormência, a semente pode ficar 30 minutos em água a 70 °C ou 24 a 48 horas em água comum.\n\n#BiodiversidadeBrasileira #Árvores #Caatinga",
+        "instagram": "🌳 Juazeiro\n🔬 Sarcomphalus joazeiro\n🌳 Caatinga · Mata Atlântica\n\n💡 A Embrapa recomenda plantar em faixas ou grupos e proteger as mudas de cabras e ovelhas. Para quebrar a dormência, a semente pode ficar 30 minutos em água a 70 °C ou 24 a 48 horas em água comum.\n\n📚 Fontes:\nEmbrapa Florestas (Circular 139): https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/313897/1/Circular139.pdf\n📷 Marcello Mastroianni Albuquerque Araújo (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Caatinga"
+      }
+    }
+  ],
+  "atualizado_em": "2026-12-09",
+  "inaturalist_taxon_id": 1256771,
+  "ids": {
+    "jbrj": "622196",
+    "inaturalist": 1256771,
+    "wikidata": "Q92150395"
+  }
+}

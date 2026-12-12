@@ -1,0 +1,668 @@
+{
+  "id": "andorinha-pequena-de-casa",
+  "nome": "andorinha-pequena-de-casa",
+  "artigo": "a",
+  "cientifico": "Pygochelidon cyanoleuca",
+  "grupo": "ave",
+  "emoji": "🐦",
+  "tipo": "conhecida",
+  "outros_nomes": [
+    "andorinha-azul-e-branca"
+  ],
+  "biomas": [
+    "Cerrado",
+    "Mata Atlântica",
+    "Pantanal"
+  ],
+  "endemica_brasil": false,
+  "status_brasil": {
+    "sigla": "LC",
+    "fonte": {
+      "titulo": "ICMBio – Livro Vermelho (via SiBBr)",
+      "url": "https://specieslist.sibbr.gov.br/speciesListItem/list/drt1572557301581"
+    },
+    "nota": "Pouco Preocupante (LC) na avaliação nacional do ICMBio de 2014, conferida na cópia local da lista do SiBBr drt1572557301581 (fontes/sibbr-cache, item 447055: status LC, statusSource 'Pouco Preocupante', year 2014). Não consta do Anexo I da Portaria MMA 1.704/2026 (busca por 'Pygochelidon' no texto extraído, lotes/fotos-tmp/_ag_onda02_erva4/p1704.txt, em 10/12/2026). IUCN: Pouco Preocupante (WikiAves). Biomas com fonte lida: Cerrado (estudo em Uberlândia, 'A região de estudo localiza-se no Bioma Cerrado', Biotemas 2010), Pantanal (apêndice de aves migratórias do Pantanal, Embrapa Pantanal, Livro033) e Mata Atlântica (cidade de São Paulo, ficha da Prefeitura: 'Encontrada em todos os parques, bairros e áreas verdes da cidade'). A Biotemas diz que tem 'ampla distribuição no Brasil' e a WikiAves dá a distribuição da Costa Rica à Terra do Fogo, mas não achei fonte textual por bioma para Amazônia, Caatinga e Pampa; ficaram de fora. Não é endêmica (ocorre da Costa Rica à Terra do Fogo)."
+  },
+  "fotos": [
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/569573512/large.jpg",
+      "autor": "Pablo Cauã da Silva Toledo",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/315303050",
+      "largura": 2048,
+      "altura": 1536,
+      "descricao": "Uma andorinha pousada num arame farpado, de frente para a câmera. O dorso e a cabeça são azul-escuros e brilhantes, a garganta é branca e as asas negras se cruzam sobre a cauda; o fundo é um campo verde desfocado."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/579839976/large.jpg",
+      "autor": "Adam Jackson",
+      "licenca": "cc0",
+      "link": "https://www.inaturalist.org/observations/320684626",
+      "largura": 2048,
+      "altura": 1365,
+      "descricao": "Uma andorinha voa rente à superfície de um rio de água barrenta, com as asas meio abertas. A cabeça e o dorso brilham em azul-metálico, e a barriga é branca."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/724685765/large.jpg",
+      "autor": "filipeprates",
+      "licenca": "cc0",
+      "link": "https://www.inaturalist.org/observations/395243189",
+      "largura": 1639,
+      "altura": 2048,
+      "descricao": "Três andorinhas pousadas em três fios paralelos, cada uma num fio. Têm o dorso azul-escuro e o peito branco, e o fundo é um barranco com vegetação desfocada."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/412654606/large.jpeg",
+      "autor": "Lucas Lopes",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/232282083",
+      "largura": 2048,
+      "altura": 2048,
+      "descricao": "Vista de baixo, uma andorinha está pousada num cabo trançado contra o céu azul. O peito e a garganta são brancos, e a cabeça e as asas são escuras."
+    }
+  ],
+  "fatos": [
+    {
+      "id": "andorinha-pequena-de-casa-01",
+      "categoria": "comportamento",
+      "curto": "Num ninho filmado no Equador, os pais o visitaram pelo menos 2.081 vezes em 11 dias, quase sempre num toque de 1 segundo.",
+      "longo": "Em 68% das visitas, o adulto só tocava a borda do ninho e decolava logo em seguida. Os três filhotes receberam em média 6,1 alimentações por hora cada. O estudo foi feito numa estação biológica no nordeste do Equador.",
+      "fontes": [
+        {
+          "titulo": "Ornitología Neotropical (Linck et al., 2019)",
+          "url": "https://ornneo.journals.publicknowledgeproject.org/index.php/ornneo/article/download/402/ON%2030%20%282019%29%205-10.pdf/2629",
+          "trecho": "the two color-banded adults visited the nest at least 2081 times over 11 days ... 68% lasted only 1 s, and consisted of the adult touching down and lifting off",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Linck et al. 2019, Results (Nest visitation: 2081 visitas em 11 dias, 68% de 1 s; Nestling provisioning: 6,1 alimentações por filhote-hora, três filhotes); Methods: Yanayacu Biological Station, Napo, nordeste do Equador"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/569573512/large.jpg",
+          "alt": "Uma andorinha pousada num arame farpado, de frente para a câmera. O dorso e a cabeça são azul-escuros e brilhantes, a garganta é branca e as asas negras se cruzam sobre a cauda; o fundo é um campo verde desfocado.\n\nFoto: Pablo Cauã da Silva Toledo (CC BY), via iNaturalist: https://www.inaturalist.org/observations/315303050"
+        },
+        "bluesky": {
+          "principal": "🐦 Andorinha-pequena-de-casa\n🔬 Pygochelidon cyanoleuca\n🌳 Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Num ninho filmado no Equador, os pais o visitaram pelo menos 2.081 vezes em 11 dias, quase sempre num toque de 1 segundo.",
+          "resposta": "📚 Fonte: Ornitología Neotropical (Linck et al., 2019)\nhttps://ornneo.journals.publicknowledgeproject.org/index.php/ornneo/article/download/402/ON%2030%20%282019%29%205-10.pdf/2629\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/68826\n📷 Pablo Cauã da Silva Toledo (CC BY)"
+        },
+        "x": "🐦 Andorinha-pequena-de-casa (Pygochelidon cyanoleuca)\n\n💡 Num ninho filmado no Equador, os pais o visitaram pelo menos 2.081 vezes em 11 dias, quase sempre num toque de 1 segundo.",
+        "threads": "🐦 Andorinha-pequena-de-casa\n🔬 Pygochelidon cyanoleuca\n🌳 Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Em 68% das visitas, o adulto só tocava a borda do ninho e decolava logo em seguida. Os três filhotes receberam em média 6,1 alimentações por hora cada. O estudo foi feito numa estação biológica no nordeste do Equador.",
+        "mastodon": "🐦 Andorinha-pequena-de-casa\n🔬 Pygochelidon cyanoleuca\n🌳 Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Em 68% das visitas, o adulto só tocava a borda do ninho e decolava logo em seguida. Os três filhotes receberam em média 6,1 alimentações por hora cada. O estudo foi feito numa estação biológica no nordeste do Equador.\n\n#BiodiversidadeBrasileira #Aves #Cerrado",
+        "instagram": "🐦 Andorinha-pequena-de-casa\n🔬 Pygochelidon cyanoleuca\n🌳 Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Em 68% das visitas, o adulto só tocava a borda do ninho e decolava logo em seguida. Os três filhotes receberam em média 6,1 alimentações por hora cada. O estudo foi feito numa estação biológica no nordeste do Equador.\n\n📚 Fontes:\nOrnitología Neotropical (Linck et al., 2019): https://ornneo.journals.publicknowledgeproject.org/index.php/ornneo/article/download/402/ON%2030%20%282019%29%205-10.pdf/2629\n📷 Pablo Cauã da Silva Toledo (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Cerrado"
+      }
+    },
+    {
+      "id": "andorinha-pequena-de-casa-02",
+      "categoria": "habitat",
+      "curto": "Andorinhas dessa espécie vindas da Patagônia argentina aparecem no Brasil Central em julho e agosto, a caminho do Panamá.",
+      "longo": "Essas viajantes são da subespécie patagonica. Já a subespécie que vive no Brasil, a cyanoleuca, migra em direção ao norte do país durante o inverno.",
+      "fontes": [
+        {
+          "titulo": "Embrapa Pantanal",
+          "url": "https://www.alice.cnptia.embrapa.br/bitstream/doc/784607/1/Livro033.pdf",
+          "trecho": "No Brasil Central populações da andorinha-pequena-de-casa (Pygochelidon cyanoleuca patagonica), provenientes da Argentina Patagônica aparecem em julho e agosto, durante sua migração em direção ao Panamá.",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "livro Aves Migratórias e Nômades Ocorrentes no Pantanal (Embrapa Pantanal), texto sobre migrantes intracontinentais, citando Sick 1997: patagonica no Brasil Central em julho e agosto rumo ao Panamá; cyanoleuca migra para o norte no inverno"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/579839976/large.jpg",
+          "alt": "Uma andorinha voa rente à superfície de um rio de água barrenta, com as asas meio abertas. A cabeça e o dorso brilham em azul-metálico, e a barriga é branca.\n\nFoto: Adam Jackson (CC0), via iNaturalist: https://www.inaturalist.org/observations/320684626"
+        },
+        "bluesky": {
+          "principal": "🐦 Andorinha-pequena-de-casa\n🔬 Pygochelidon cyanoleuca\n🌳 Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Andorinhas dessa espécie vindas da Patagônia argentina aparecem no Brasil Central em julho e agosto, a caminho do Panamá.",
+          "resposta": "📚 Fonte: Embrapa Pantanal\nhttps://www.alice.cnptia.embrapa.br/bitstream/doc/784607/1/Livro033.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/68826\n📷 Adam Jackson (CC0)"
+        },
+        "x": "🐦 Andorinha-pequena-de-casa (Pygochelidon cyanoleuca)\n\n💡 Andorinhas dessa espécie vindas da Patagônia argentina aparecem no Brasil Central em julho e agosto, a caminho do Panamá.",
+        "threads": "🐦 Andorinha-pequena-de-casa\n🔬 Pygochelidon cyanoleuca\n🌳 Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Essas viajantes são da subespécie patagonica. Já a subespécie que vive no Brasil, a cyanoleuca, migra em direção ao norte do país durante o inverno.",
+        "mastodon": "🐦 Andorinha-pequena-de-casa\n🔬 Pygochelidon cyanoleuca\n🌳 Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Essas viajantes são da subespécie patagonica. Já a subespécie que vive no Brasil, a cyanoleuca, migra em direção ao norte do país durante o inverno.\n\n#BiodiversidadeBrasileira #Aves #Cerrado",
+        "instagram": "🐦 Andorinha-pequena-de-casa\n🔬 Pygochelidon cyanoleuca\n🌳 Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Essas viajantes são da subespécie patagonica. Já a subespécie que vive no Brasil, a cyanoleuca, migra em direção ao norte do país durante o inverno.\n\n📚 Fontes:\nEmbrapa Pantanal: https://www.alice.cnptia.embrapa.br/bitstream/doc/784607/1/Livro033.pdf\n📷 Adam Jackson (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Cerrado"
+      }
+    },
+    {
+      "id": "andorinha-pequena-de-casa-03",
+      "categoria": "reproducao",
+      "curto": "Numa biblioteca da Universidade Federal de Uberlândia, elas fizeram ninhos dentro de canaletas de fiação elétrica e luminárias.",
+      "longo": "Entre julho e dezembro de 2007 foram achados 33 ninhos, 31 deles ativos. A maioria tinha forma de plataforma, feita com folhas secas de palmeira, capim e barro. Até então não havia registro de ninho em plataforma para a espécie.",
+      "fontes": [
+        {
+          "titulo": "Revista Biotemas (Pereira & Melo, 2010)",
+          "url": "https://periodicos.ufsc.br/index.php/biotemas/article/download/2175-7925.2010v23n3p117/14440/49001",
+          "trecho": "utilizou especificamente de canaletas de fiação elétrica ou luminárias como substrato de nidificação. Foram encontrados 33 ninhos, dos quais 31 estavam ativos.",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Pereira & Melo 2010, Resultados e Discussão: teto do saguão da biblioteca do Campus Umuarama (UFU); 33 ninhos, 31 ativos; maioria em plataforma; folhas secas de palmeira, capim e barro; 'não havia registros de ninhos em plataforma para P. cyanoleuca'"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/724685765/large.jpg",
+          "alt": "Três andorinhas pousadas em três fios paralelos, cada uma num fio. Têm o dorso azul-escuro e o peito branco, e o fundo é um barranco com vegetação desfocada.\n\nFoto: filipeprates (CC0), via iNaturalist: https://www.inaturalist.org/observations/395243189"
+        },
+        "bluesky": {
+          "principal": "🐦 Andorinha-pequena-de-casa\n🔬 Pygochelidon cyanoleuca\n🌳 Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Numa biblioteca da Universidade Federal de Uberlândia, elas fizeram ninhos dentro de canaletas de fiação elétrica e luminárias.",
+          "resposta": "📚 Fonte: Revista Biotemas (Pereira & Melo, 2010)\nhttps://periodicos.ufsc.br/index.php/biotemas/article/download/2175-7925.2010v23n3p117/14440/49001\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/68826\n📷 filipeprates (CC0)"
+        },
+        "x": "🐦 Andorinha-pequena-de-casa (Pygochelidon cyanoleuca)\n\n💡 Numa biblioteca da Universidade Federal de Uberlândia, elas fizeram ninhos dentro de canaletas de fiação elétrica e luminárias.",
+        "threads": "🐦 Andorinha-pequena-de-casa\n🔬 Pygochelidon cyanoleuca\n🌳 Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Entre julho e dezembro de 2007 foram achados 33 ninhos, 31 deles ativos. A maioria tinha forma de plataforma, feita com folhas secas de palmeira, capim e barro. Até então não havia registro de ninho em plataforma para a espécie.",
+        "mastodon": "🐦 Andorinha-pequena-de-casa\n🔬 Pygochelidon cyanoleuca\n🌳 Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Entre julho e dezembro de 2007 foram achados 33 ninhos, 31 deles ativos. A maioria tinha forma de plataforma, feita com folhas secas de palmeira, capim e barro. Até então não havia registro de ninho em plataforma para a espécie.\n\n#BiodiversidadeBrasileira #Aves #Cerrado",
+        "instagram": "🐦 Andorinha-pequena-de-casa\n🔬 Pygochelidon cyanoleuca\n🌳 Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Entre julho e dezembro de 2007 foram achados 33 ninhos, 31 deles ativos. A maioria tinha forma de plataforma, feita com folhas secas de palmeira, capim e barro. Até então não havia registro de ninho em plataforma para a espécie.\n\n📚 Fontes:\nRevista Biotemas (Pereira & Melo, 2010): https://periodicos.ufsc.br/index.php/biotemas/article/download/2175-7925.2010v23n3p117/14440/49001\n📷 filipeprates (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Cerrado"
+      }
+    },
+    {
+      "id": "andorinha-pequena-de-casa-04",
+      "categoria": "ciencia",
+      "curto": "Em ninhos urbanos de Uberlândia, 19 ovos não vingaram: tinham a casca fina, aparentemente sem calcificação.",
+      "longo": "Os autores levantaram hipóteses, como o gasto de energia da migração ou insetos contaminados por produtos agrícolas das fazendas próximas. E pediram estudos sobre os efeitos da urbanização nas aves do Cerrado.",
+      "fontes": [
+        {
+          "titulo": "Revista Biotemas (Pereira & Melo, 2010)",
+          "url": "https://periodicos.ufsc.br/index.php/biotemas/article/download/2175-7925.2010v23n3p117/14440/49001",
+          "trecho": "Os ovos inviáveis registrados (N=19) possuíam a casca delgada, aparentemente sem calcificação comparada aos ovos dos indivíduos que foram capazes de gerar filhotes.",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Pereira & Melo 2010: 19 ovos inviáveis de casca delgada; hipóteses da migração (investimento energético) e de insetos contaminados com produtos agrícolas (entorno com fazendas); conclusão pede estudos sobre efeitos da urbanização no Cerrado"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/412654606/large.jpeg",
+          "alt": "Vista de baixo, uma andorinha está pousada num cabo trançado contra o céu azul. O peito e a garganta são brancos, e a cabeça e as asas são escuras.\n\nFoto: Lucas Lopes (CC BY), via iNaturalist: https://www.inaturalist.org/observations/232282083"
+        },
+        "bluesky": {
+          "principal": "🐦 Andorinha-pequena-de-casa\n🔬 Pygochelidon cyanoleuca\n🌳 Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Em ninhos urbanos de Uberlândia, 19 ovos não vingaram: tinham a casca fina, aparentemente sem calcificação.",
+          "resposta": "📚 Fonte: Revista Biotemas (Pereira & Melo, 2010)\nhttps://periodicos.ufsc.br/index.php/biotemas/article/download/2175-7925.2010v23n3p117/14440/49001\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/68826\n📷 Lucas Lopes (CC BY)"
+        },
+        "x": "🐦 Andorinha-pequena-de-casa (Pygochelidon cyanoleuca)\n\n💡 Em ninhos urbanos de Uberlândia, 19 ovos não vingaram: tinham a casca fina, aparentemente sem calcificação.",
+        "threads": "🐦 Andorinha-pequena-de-casa\n🔬 Pygochelidon cyanoleuca\n🌳 Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Os autores levantaram hipóteses, como o gasto de energia da migração ou insetos contaminados por produtos agrícolas das fazendas próximas. E pediram estudos sobre os efeitos da urbanização nas aves do Cerrado.",
+        "mastodon": "🐦 Andorinha-pequena-de-casa\n🔬 Pygochelidon cyanoleuca\n🌳 Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Os autores levantaram hipóteses, como o gasto de energia da migração ou insetos contaminados por produtos agrícolas das fazendas próximas. E pediram estudos sobre os efeitos da urbanização nas aves do Cerrado.\n\n#BiodiversidadeBrasileira #Aves #Cerrado",
+        "instagram": "🐦 Andorinha-pequena-de-casa\n🔬 Pygochelidon cyanoleuca\n🌳 Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Os autores levantaram hipóteses, como o gasto de energia da migração ou insetos contaminados por produtos agrícolas das fazendas próximas. E pediram estudos sobre os efeitos da urbanização nas aves do Cerrado.\n\n📚 Fontes:\nRevista Biotemas (Pereira & Melo, 2010): https://periodicos.ufsc.br/index.php/biotemas/article/download/2175-7925.2010v23n3p117/14440/49001\n📷 Lucas Lopes (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Cerrado"
+      }
+    },
+    {
+      "id": "andorinha-pequena-de-casa-05",
+      "categoria": "cultura",
+      "curto": "Muitas vezes é vista voando dentro de grandes igrejas, e por isso é muito respeitada, conta a WikiAves.",
+      "longo": "Tem grande afinidade pelas habitações humanas. Gosta de pousar em grande número em fios elétricos e faz ninhos em cavidades próximas umas das outras, formando colônias.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/andorinha-pequena-de-casa",
+          "trecho": "Tem grande afinidade pelas habitações humanas. Muitas vezes é vista voando dentro de grandes igrejas, e por isso é muito respeitada.",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves, seção Hábitos: igrejas, respeito, afinidade com habitações, colônias em cavidades, pouso em fios elétricos em grande número"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/569573512/large.jpg",
+          "alt": "Uma andorinha pousada num arame farpado, de frente para a câmera. O dorso e a cabeça são azul-escuros e brilhantes, a garganta é branca e as asas negras se cruzam sobre a cauda; o fundo é um campo verde desfocado.\n\nFoto: Pablo Cauã da Silva Toledo (CC BY), via iNaturalist: https://www.inaturalist.org/observations/315303050"
+        },
+        "bluesky": {
+          "principal": "🐦 Andorinha-pequena-de-casa\n🔬 Pygochelidon cyanoleuca\n🌳 Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Muitas vezes é vista voando dentro de grandes igrejas, e por isso é muito respeitada, conta a WikiAves.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/andorinha-pequena-de-casa\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/68826\n📷 Pablo Cauã da Silva Toledo (CC BY)"
+        },
+        "x": "🐦 Andorinha-pequena-de-casa (Pygochelidon cyanoleuca)\n\n💡 Muitas vezes é vista voando dentro de grandes igrejas, e por isso é muito respeitada, conta a WikiAves.",
+        "threads": "🐦 Andorinha-pequena-de-casa\n🔬 Pygochelidon cyanoleuca\n🌳 Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Tem grande afinidade pelas habitações humanas. Gosta de pousar em grande número em fios elétricos e faz ninhos em cavidades próximas umas das outras, formando colônias.",
+        "mastodon": "🐦 Andorinha-pequena-de-casa\n🔬 Pygochelidon cyanoleuca\n🌳 Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Tem grande afinidade pelas habitações humanas. Gosta de pousar em grande número em fios elétricos e faz ninhos em cavidades próximas umas das outras, formando colônias.\n\n#BiodiversidadeBrasileira #Aves #Cerrado",
+        "instagram": "🐦 Andorinha-pequena-de-casa\n🔬 Pygochelidon cyanoleuca\n🌳 Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Tem grande afinidade pelas habitações humanas. Gosta de pousar em grande número em fios elétricos e faz ninhos em cavidades próximas umas das outras, formando colônias.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/andorinha-pequena-de-casa\n📷 Pablo Cauã da Silva Toledo (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Cerrado"
+      }
+    },
+    {
+      "id": "andorinha-pequena-de-casa-06",
+      "categoria": "alimentacao",
+      "curto": "Nas revoadas de cupins e formigas aladas, forma bandos de dezenas de aves sobre os cupinzeiros e formigueiros.",
+      "longo": "Caça pequenos insetos voadores sobre os mais variados tipos de vegetação. Segundo a Prefeitura de São Paulo, também apanha vespas e abelhas em voo.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/andorinha-pequena-de-casa",
+          "trecho": "É especialmente abundante em campos, principalmente na época de revoadas de formigas e cupins alados, quando forma bandos de dezenas de indivíduos nas áreas dos formigueiros e cupinzeiros.",
+          "acessado_em": "2026-12-10"
+        },
+        {
+          "titulo": "Prefeitura de São Paulo – SVMA",
+          "url": "https://prefeitura.sp.gov.br/web/meio_ambiente/w/servicos/fauna/especies_da_cidade/11298",
+          "trecho": "Alimentação: Insetos. Apanha em vôo revoadas de cupins e formigas, vespas e abelhas.",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves, seção Alimentação; ficha Espécies da Cidade da SVMA (São Paulo), item Alimentação"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/579839976/large.jpg",
+          "alt": "Uma andorinha voa rente à superfície de um rio de água barrenta, com as asas meio abertas. A cabeça e o dorso brilham em azul-metálico, e a barriga é branca.\n\nFoto: Adam Jackson (CC0), via iNaturalist: https://www.inaturalist.org/observations/320684626"
+        },
+        "bluesky": {
+          "principal": "🐦 Andorinha-pequena-de-casa\n🔬 Pygochelidon cyanoleuca\n🌳 Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Nas revoadas de cupins e formigas aladas, forma bandos de dezenas de aves sobre os cupinzeiros e formigueiros.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/andorinha-pequena-de-casa\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/68826\n📷 Adam Jackson (CC0)"
+        },
+        "x": "🐦 Andorinha-pequena-de-casa (Pygochelidon cyanoleuca)\n\n💡 Nas revoadas de cupins e formigas aladas, forma bandos de dezenas de aves sobre os cupinzeiros e formigueiros.",
+        "threads": "🐦 Andorinha-pequena-de-casa\n🔬 Pygochelidon cyanoleuca\n🌳 Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Caça pequenos insetos voadores sobre os mais variados tipos de vegetação. Segundo a Prefeitura de São Paulo, também apanha vespas e abelhas em voo.",
+        "mastodon": "🐦 Andorinha-pequena-de-casa\n🔬 Pygochelidon cyanoleuca\n🌳 Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Caça pequenos insetos voadores sobre os mais variados tipos de vegetação. Segundo a Prefeitura de São Paulo, também apanha vespas e abelhas em voo.\n\n#BiodiversidadeBrasileira #Aves #Cerrado",
+        "instagram": "🐦 Andorinha-pequena-de-casa\n🔬 Pygochelidon cyanoleuca\n🌳 Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Caça pequenos insetos voadores sobre os mais variados tipos de vegetação. Segundo a Prefeitura de São Paulo, também apanha vespas e abelhas em voo.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/andorinha-pequena-de-casa\nPrefeitura de São Paulo – SVMA: https://prefeitura.sp.gov.br/web/meio_ambiente/w/servicos/fauna/especies_da_cidade/11298\n📷 Adam Jackson (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Cerrado"
+      }
+    },
+    {
+      "id": "andorinha-pequena-de-casa-07",
+      "categoria": "aparencia",
+      "curto": "O dorso é azul metálico, mas, conforme a luz, parece preto; a parte branca de baixo não tem manchas escuras.",
+      "longo": "Mede cerca de 12 a 13 cm e pesa cerca de 12 g. Asas e cauda são negras, e o preto de baixo da cauda vai até a cloaca, o que a diferencia da andorinha-de-sobre-branco.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/andorinha-pequena-de-casa",
+          "trecho": "As partes superiores são azul-metálicas, mas dependendo da incidência da luz parecem negras. As asas e a cauda são negras, inclusive nas partes inferiores.",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves, seção Características: cor, ausência de manchas, cauda até a cloaca (difere de Tachycineta leucorrhoa), 12-13 cm, cerca de 12 g"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/724685765/large.jpg",
+          "alt": "Três andorinhas pousadas em três fios paralelos, cada uma num fio. Têm o dorso azul-escuro e o peito branco, e o fundo é um barranco com vegetação desfocada.\n\nFoto: filipeprates (CC0), via iNaturalist: https://www.inaturalist.org/observations/395243189"
+        },
+        "bluesky": {
+          "principal": "🐦 Andorinha-pequena-de-casa\n🔬 Pygochelidon cyanoleuca\n🌳 Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O dorso é azul metálico, mas, conforme a luz, parece preto; a parte branca de baixo não tem manchas escuras.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/andorinha-pequena-de-casa\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/68826\n📷 filipeprates (CC0)"
+        },
+        "x": "🐦 Andorinha-pequena-de-casa (Pygochelidon cyanoleuca)\n\n💡 O dorso é azul metálico, mas, conforme a luz, parece preto; a parte branca de baixo não tem manchas escuras.",
+        "threads": "🐦 Andorinha-pequena-de-casa\n🔬 Pygochelidon cyanoleuca\n🌳 Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Mede cerca de 12 a 13 cm e pesa cerca de 12 g. Asas e cauda são negras, e o preto de baixo da cauda vai até a cloaca, o que a diferencia da andorinha-de-sobre-branco.",
+        "mastodon": "🐦 Andorinha-pequena-de-casa\n🔬 Pygochelidon cyanoleuca\n🌳 Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Mede cerca de 12 a 13 cm e pesa cerca de 12 g. Asas e cauda são negras, e o preto de baixo da cauda vai até a cloaca, o que a diferencia da andorinha-de-sobre-branco.\n\n#BiodiversidadeBrasileira #Aves #Cerrado",
+        "instagram": "🐦 Andorinha-pequena-de-casa\n🔬 Pygochelidon cyanoleuca\n🌳 Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Mede cerca de 12 a 13 cm e pesa cerca de 12 g. Asas e cauda são negras, e o preto de baixo da cauda vai até a cloaca, o que a diferencia da andorinha-de-sobre-branco.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/andorinha-pequena-de-casa\n📷 filipeprates (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Cerrado"
+      }
+    },
+    {
+      "id": "andorinha-pequena-de-casa-08",
+      "categoria": "comportamento",
+      "curto": "Os pais levam embora os saquinhos de fezes dos filhotes e costumam soltá-los a 10 a 30 metros do ninho.",
+      "longo": "Num ninho filmado por 110,5 horas no Equador, três filhotes produziram 385 sacos fecais. Os adultos quase sempre os levavam para longe e só duas vezes os comeram no próprio ninho.",
+      "fontes": [
+        {
+          "titulo": "Ornitología Neotropical (Linck et al., 2019)",
+          "url": "https://ornneo.journals.publicknowledgeproject.org/index.php/ornneo/article/download/402/ON%2030%20%282019%29%205-10.pdf/2629",
+          "trecho": "Adults almost always carried fecal sacs away from the nest, in most cases dropping them 10–30 m from the nest. They consumed the fecal sac at the nest on only two occasions.",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Linck et al. 2019, Results, Sanitation: 385 sacos fecais em 110,5 h, levados a 10-30 m, consumidos no ninho só 2 vezes"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/412654606/large.jpeg",
+          "alt": "Vista de baixo, uma andorinha está pousada num cabo trançado contra o céu azul. O peito e a garganta são brancos, e a cabeça e as asas são escuras.\n\nFoto: Lucas Lopes (CC BY), via iNaturalist: https://www.inaturalist.org/observations/232282083"
+        },
+        "bluesky": {
+          "principal": "🐦 Andorinha-pequena-de-casa\n🔬 Pygochelidon cyanoleuca\n🌳 Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Os pais levam embora os saquinhos de fezes dos filhotes e costumam soltá-los a 10 a 30 metros do ninho.",
+          "resposta": "📚 Fonte: Ornitología Neotropical (Linck et al., 2019)\nhttps://ornneo.journals.publicknowledgeproject.org/index.php/ornneo/article/download/402/ON%2030%20%282019%29%205-10.pdf/2629\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/68826\n📷 Lucas Lopes (CC BY)"
+        },
+        "x": "🐦 Andorinha-pequena-de-casa (Pygochelidon cyanoleuca)\n\n💡 Os pais levam embora os saquinhos de fezes dos filhotes e costumam soltá-los a 10 a 30 metros do ninho.",
+        "threads": "🐦 Andorinha-pequena-de-casa\n🔬 Pygochelidon cyanoleuca\n🌳 Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Num ninho filmado por 110,5 horas no Equador, três filhotes produziram 385 sacos fecais. Os adultos quase sempre os levavam para longe e só duas vezes os comeram no próprio ninho.",
+        "mastodon": "🐦 Andorinha-pequena-de-casa\n🔬 Pygochelidon cyanoleuca\n🌳 Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Num ninho filmado por 110,5 horas no Equador, três filhotes produziram 385 sacos fecais. Os adultos quase sempre os levavam para longe e só duas vezes os comeram no próprio ninho.\n\n#BiodiversidadeBrasileira #Aves #Cerrado",
+        "instagram": "🐦 Andorinha-pequena-de-casa\n🔬 Pygochelidon cyanoleuca\n🌳 Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Num ninho filmado por 110,5 horas no Equador, três filhotes produziram 385 sacos fecais. Os adultos quase sempre os levavam para longe e só duas vezes os comeram no próprio ninho.\n\n📚 Fontes:\nOrnitología Neotropical (Linck et al., 2019): https://ornneo.journals.publicknowledgeproject.org/index.php/ornneo/article/download/402/ON%2030%20%282019%29%205-10.pdf/2629\n📷 Lucas Lopes (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Cerrado"
+      }
+    },
+    {
+      "id": "andorinha-pequena-de-casa-09",
+      "categoria": "recorde",
+      "curto": "É uma das aves de distribuição mais ampla da América Latina: vai da Costa Rica à Terra do Fogo.",
+      "longo": "Ocorre do nível do mar até os Andes. Tem três subespécies: uma da Costa Rica ao norte da Argentina, passando pelo Brasil; outra na costa do Peru; e a terceira do centro do Chile e da Argentina até a Terra do Fogo.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/andorinha-pequena-de-casa",
+          "trecho": "É uma das aves com distribuição mais ampla na América Latina, ocorrendo desde a Costa Rica até a Terra do Fogo, assim como desde o nível do mar até os Andes.",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves, seções Distribuição Geográfica e Subespécies (cyanoleuca, peruviana, patagonica)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/569573512/large.jpg",
+          "alt": "Uma andorinha pousada num arame farpado, de frente para a câmera. O dorso e a cabeça são azul-escuros e brilhantes, a garganta é branca e as asas negras se cruzam sobre a cauda; o fundo é um campo verde desfocado.\n\nFoto: Pablo Cauã da Silva Toledo (CC BY), via iNaturalist: https://www.inaturalist.org/observations/315303050"
+        },
+        "bluesky": {
+          "principal": "🐦 Andorinha-pequena-de-casa\n🔬 Pygochelidon cyanoleuca\n🌳 Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 É uma das aves de distribuição mais ampla da América Latina: vai da Costa Rica à Terra do Fogo.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/andorinha-pequena-de-casa\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/68826\n📷 Pablo Cauã da Silva Toledo (CC BY)"
+        },
+        "x": "🐦 Andorinha-pequena-de-casa (Pygochelidon cyanoleuca)\n\n💡 É uma das aves de distribuição mais ampla da América Latina: vai da Costa Rica à Terra do Fogo.",
+        "threads": "🐦 Andorinha-pequena-de-casa\n🔬 Pygochelidon cyanoleuca\n🌳 Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Ocorre do nível do mar até os Andes. Tem três subespécies: uma da Costa Rica ao norte da Argentina, passando pelo Brasil; outra na costa do Peru; e a terceira do centro do Chile e da Argentina até a Terra do Fogo.",
+        "mastodon": "🐦 Andorinha-pequena-de-casa\n🔬 Pygochelidon cyanoleuca\n🌳 Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Ocorre do nível do mar até os Andes. Tem três subespécies: uma da Costa Rica ao norte da Argentina, passando pelo Brasil; outra na costa do Peru; e a terceira do centro do Chile e da Argentina até a Terra do Fogo.\n\n#BiodiversidadeBrasileira #Aves #Cerrado",
+        "instagram": "🐦 Andorinha-pequena-de-casa\n🔬 Pygochelidon cyanoleuca\n🌳 Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Ocorre do nível do mar até os Andes. Tem três subespécies: uma da Costa Rica ao norte da Argentina, passando pelo Brasil; outra na costa do Peru; e a terceira do centro do Chile e da Argentina até a Terra do Fogo.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/andorinha-pequena-de-casa\n📷 Pablo Cauã da Silva Toledo (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Cerrado"
+      }
+    },
+    {
+      "id": "andorinha-pequena-de-casa-10",
+      "categoria": "conservacao",
+      "curto": "O uso de inseticidas mata muitas andorinhas, que comem insetos envenenados e pousam em galhos com agrotóxicos.",
+      "longo": "Segundo a Prefeitura de São Paulo, isso contribui para o declínio das populações de andorinhas. Na avaliação nacional do ICMBio, de 2014, a espécie aparece como Pouco Preocupante.",
+      "fontes": [
+        {
+          "titulo": "Prefeitura de São Paulo – SVMA",
+          "url": "https://prefeitura.sp.gov.br/web/meio_ambiente/w/servicos/fauna/especies_da_cidade/11298",
+          "trecho": "O emprego de inseticidas causa a morte de muitas andorinhas. Elas podem ingerir insetos envenenados e pousar em galhos envenenados também por agrotóxicos",
+          "acessado_em": "2026-12-10"
+        },
+        {
+          "titulo": "ICMBio – Livro Vermelho (via SiBBr)",
+          "url": "https://specieslist.sibbr.gov.br/speciesListItem/list/drt1572557301581",
+          "trecho": "\"name\":\"Pygochelidon cyanoleuca (Vieillot, 1817)\" ... {\"key\":\"status\",\"value\":\"LC\"},{\"key\":\"statusSource\",\"value\":\"Pouco Preocupante\"},{\"key\":\"year\",\"value\":\"2014\"}",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "ficha SVMA, item Relação com a cidade; status LC 2014 na cópia local da lista SiBBr drt1572557301581 (o site do SiBBr dá 403)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/579839976/large.jpg",
+          "alt": "Uma andorinha voa rente à superfície de um rio de água barrenta, com as asas meio abertas. A cabeça e o dorso brilham em azul-metálico, e a barriga é branca.\n\nFoto: Adam Jackson (CC0), via iNaturalist: https://www.inaturalist.org/observations/320684626"
+        },
+        "bluesky": {
+          "principal": "🐦 Andorinha-pequena-de-casa\n🔬 Pygochelidon cyanoleuca\n🌳 Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O uso de inseticidas mata muitas andorinhas, que comem insetos envenenados e pousam em galhos com agrotóxicos.",
+          "resposta": "📚 Fonte: Prefeitura de São Paulo – SVMA\nhttps://prefeitura.sp.gov.br/web/meio_ambiente/w/servicos/fauna/especies_da_cidade/11298\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/68826\n📷 Adam Jackson (CC0)"
+        },
+        "x": "🐦 Andorinha-pequena-de-casa (Pygochelidon cyanoleuca)\n\n💡 O uso de inseticidas mata muitas andorinhas, que comem insetos envenenados e pousam em galhos com agrotóxicos.",
+        "threads": "🐦 Andorinha-pequena-de-casa\n🔬 Pygochelidon cyanoleuca\n🌳 Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Segundo a Prefeitura de São Paulo, isso contribui para o declínio das populações de andorinhas. Na avaliação nacional do ICMBio, de 2014, a espécie aparece como Pouco Preocupante.",
+        "mastodon": "🐦 Andorinha-pequena-de-casa\n🔬 Pygochelidon cyanoleuca\n🌳 Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Segundo a Prefeitura de São Paulo, isso contribui para o declínio das populações de andorinhas. Na avaliação nacional do ICMBio, de 2014, a espécie aparece como Pouco Preocupante.\n\n#BiodiversidadeBrasileira #Aves #Cerrado",
+        "instagram": "🐦 Andorinha-pequena-de-casa\n🔬 Pygochelidon cyanoleuca\n🌳 Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Segundo a Prefeitura de São Paulo, isso contribui para o declínio das populações de andorinhas. Na avaliação nacional do ICMBio, de 2014, a espécie aparece como Pouco Preocupante.\n\n📚 Fontes:\nPrefeitura de São Paulo – SVMA: https://prefeitura.sp.gov.br/web/meio_ambiente/w/servicos/fauna/especies_da_cidade/11298\nICMBio – Livro Vermelho (via SiBBr): https://specieslist.sibbr.gov.br/speciesListItem/list/drt1572557301581\n📷 Adam Jackson (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Cerrado"
+      }
+    },
+    {
+      "id": "andorinha-pequena-de-casa-11",
+      "categoria": "reproducao",
+      "curto": "Em Uberlândia, só 19,4% dos ninhos acompanhados tiveram sucesso; a predação atingiu 54,8% dos ninhos ativos.",
+      "longo": "Houve dois picos de ninhos, em agosto e em novembro. O primeiro, num mês sem chuva, foi o de maior sucesso. No segundo, predação e ovos inviáveis responderam por mais de 70% das falhas.",
+      "fontes": [
+        {
+          "titulo": "Revista Biotemas (Pereira & Melo, 2010)",
+          "url": "https://periodicos.ufsc.br/index.php/biotemas/article/download/2175-7925.2010v23n3p117/14440/49001",
+          "trecho": "Houve sucesso em 19,4% dos ninhos. As causas de insucesso foram predação e inviabilidade de ovos.",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Pereira & Melo 2010: resumo (19,4%); resultados (predação em 54,8% dos ninhos ativos; picos em agosto e novembro; agosto sem precipitação e com maior sucesso; no segundo pico predação e ovos inviáveis passam de 70% das falhas)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/724685765/large.jpg",
+          "alt": "Três andorinhas pousadas em três fios paralelos, cada uma num fio. Têm o dorso azul-escuro e o peito branco, e o fundo é um barranco com vegetação desfocada.\n\nFoto: filipeprates (CC0), via iNaturalist: https://www.inaturalist.org/observations/395243189"
+        },
+        "bluesky": {
+          "principal": "🐦 Andorinha-pequena-de-casa\n🔬 Pygochelidon cyanoleuca\n🌳 Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Em Uberlândia, só 19,4% dos ninhos acompanhados tiveram sucesso; a predação atingiu 54,8% dos ninhos ativos.",
+          "resposta": "📚 Fonte: Revista Biotemas (Pereira & Melo, 2010)\nhttps://periodicos.ufsc.br/index.php/biotemas/article/download/2175-7925.2010v23n3p117/14440/49001\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/68826\n📷 filipeprates (CC0)"
+        },
+        "x": "🐦 Andorinha-pequena-de-casa (Pygochelidon cyanoleuca)\n\n💡 Em Uberlândia, só 19,4% dos ninhos acompanhados tiveram sucesso; a predação atingiu 54,8% dos ninhos ativos.",
+        "threads": "🐦 Andorinha-pequena-de-casa\n🔬 Pygochelidon cyanoleuca\n🌳 Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Houve dois picos de ninhos, em agosto e em novembro. O primeiro, num mês sem chuva, foi o de maior sucesso. No segundo, predação e ovos inviáveis responderam por mais de 70% das falhas.",
+        "mastodon": "🐦 Andorinha-pequena-de-casa\n🔬 Pygochelidon cyanoleuca\n🌳 Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Houve dois picos de ninhos, em agosto e em novembro. O primeiro, num mês sem chuva, foi o de maior sucesso. No segundo, predação e ovos inviáveis responderam por mais de 70% das falhas.\n\n#BiodiversidadeBrasileira #Aves #Cerrado",
+        "instagram": "🐦 Andorinha-pequena-de-casa\n🔬 Pygochelidon cyanoleuca\n🌳 Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Houve dois picos de ninhos, em agosto e em novembro. O primeiro, num mês sem chuva, foi o de maior sucesso. No segundo, predação e ovos inviáveis responderam por mais de 70% das falhas.\n\n📚 Fontes:\nRevista Biotemas (Pereira & Melo, 2010): https://periodicos.ufsc.br/index.php/biotemas/article/download/2175-7925.2010v23n3p117/14440/49001\n📷 filipeprates (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Cerrado"
+      }
+    },
+    {
+      "id": "andorinha-pequena-de-casa-12",
+      "categoria": "curiosidade",
+      "curto": "O nome científico vem do grego e quer dizer andorinha com rabadilha azul e branca.",
+      "longo": "Pygochelidon junta pugë (traseira, rabadilha) e khelidön (andorinha). Cyanoleuca junta kuanos (azul-escuro) e leukos (branco).",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/andorinha-pequena-de-casa",
+          "trecho": "do grego pugë = traseira, rabadilha; e khelidön = andorinha; e do grego kuanos = azul-escuro; e leukos = branco ⇒ Andorinha com rabadilha azul e branca",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves, seção Nome Científico"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/412654606/large.jpeg",
+          "alt": "Vista de baixo, uma andorinha está pousada num cabo trançado contra o céu azul. O peito e a garganta são brancos, e a cabeça e as asas são escuras.\n\nFoto: Lucas Lopes (CC BY), via iNaturalist: https://www.inaturalist.org/observations/232282083"
+        },
+        "bluesky": {
+          "principal": "🐦 Andorinha-pequena-de-casa\n🔬 Pygochelidon cyanoleuca\n🌳 Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O nome científico vem do grego e quer dizer andorinha com rabadilha azul e branca.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/andorinha-pequena-de-casa\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/68826\n📷 Lucas Lopes (CC BY)"
+        },
+        "x": "🐦 Andorinha-pequena-de-casa (Pygochelidon cyanoleuca)\n\n💡 O nome científico vem do grego e quer dizer andorinha com rabadilha azul e branca.",
+        "threads": "🐦 Andorinha-pequena-de-casa\n🔬 Pygochelidon cyanoleuca\n🌳 Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Pygochelidon junta pugë (traseira, rabadilha) e khelidön (andorinha). Cyanoleuca junta kuanos (azul-escuro) e leukos (branco).",
+        "mastodon": "🐦 Andorinha-pequena-de-casa\n🔬 Pygochelidon cyanoleuca\n🌳 Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Pygochelidon junta pugë (traseira, rabadilha) e khelidön (andorinha). Cyanoleuca junta kuanos (azul-escuro) e leukos (branco).\n\n#BiodiversidadeBrasileira #Aves #Cerrado",
+        "instagram": "🐦 Andorinha-pequena-de-casa\n🔬 Pygochelidon cyanoleuca\n🌳 Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Pygochelidon junta pugë (traseira, rabadilha) e khelidön (andorinha). Cyanoleuca junta kuanos (azul-escuro) e leukos (branco).\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/andorinha-pequena-de-casa\n📷 Lucas Lopes (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Cerrado"
+      }
+    },
+    {
+      "id": "andorinha-pequena-de-casa-13",
+      "categoria": "habitat",
+      "curto": "Na natureza, faz ninho e dorme em buracos de barrancos e rochas, hábito que a ajudou a ocupar telhados nas cidades.",
+      "longo": "A WikiAves chama isso de pré-adaptação ao meio urbano: as frestas de telhados e outros vãos das construções servem como as cavidades naturais. O ninho é uma tigela de palha, às vezes cimentada com fezes de gado e recoberta de penas.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/andorinha-pequena-de-casa",
+          "trecho": "Na natureza usa buracos em barrancos, escarpas e rochas tanto para nidificar quanto para pernoitar. Este hábito representou uma pré-adaptação desta ave ao meio urbano",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves, seção Reprodução: buracos em barrancos, escarpas e rochas; pré-adaptação ao meio urbano; frestas de telhados; ninho de palha com fezes de gado e penas"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/569573512/large.jpg",
+          "alt": "Uma andorinha pousada num arame farpado, de frente para a câmera. O dorso e a cabeça são azul-escuros e brilhantes, a garganta é branca e as asas negras se cruzam sobre a cauda; o fundo é um campo verde desfocado.\n\nFoto: Pablo Cauã da Silva Toledo (CC BY), via iNaturalist: https://www.inaturalist.org/observations/315303050"
+        },
+        "bluesky": {
+          "principal": "🐦 Andorinha-pequena-de-casa\n🔬 Pygochelidon cyanoleuca\n🌳 Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Na natureza, faz ninho e dorme em buracos de barrancos e rochas, hábito que a ajudou a ocupar telhados nas cidades.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/andorinha-pequena-de-casa\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/68826\n📷 Pablo Cauã da Silva Toledo (CC BY)"
+        },
+        "x": "🐦 Andorinha-pequena-de-casa (Pygochelidon cyanoleuca)\n\n💡 Na natureza, faz ninho e dorme em buracos de barrancos e rochas, hábito que a ajudou a ocupar telhados nas cidades.",
+        "threads": "🐦 Andorinha-pequena-de-casa\n🔬 Pygochelidon cyanoleuca\n🌳 Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A WikiAves chama isso de pré-adaptação ao meio urbano: as frestas de telhados e outros vãos das construções servem como as cavidades naturais. O ninho é uma tigela de palha, às vezes cimentada com fezes de gado e recoberta de penas.",
+        "mastodon": "🐦 Andorinha-pequena-de-casa\n🔬 Pygochelidon cyanoleuca\n🌳 Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A WikiAves chama isso de pré-adaptação ao meio urbano: as frestas de telhados e outros vãos das construções servem como as cavidades naturais. O ninho é uma tigela de palha, às vezes cimentada com fezes de gado e recoberta de penas.\n\n#BiodiversidadeBrasileira #Aves #Cerrado",
+        "instagram": "🐦 Andorinha-pequena-de-casa\n🔬 Pygochelidon cyanoleuca\n🌳 Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A WikiAves chama isso de pré-adaptação ao meio urbano: as frestas de telhados e outros vãos das construções servem como as cavidades naturais. O ninho é uma tigela de palha, às vezes cimentada com fezes de gado e recoberta de penas.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/andorinha-pequena-de-casa\n📷 Pablo Cauã da Silva Toledo (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Cerrado"
+      }
+    },
+    {
+      "id": "andorinha-pequena-de-casa-14",
+      "categoria": "comportamento",
+      "curto": "O mesmo ninho é muitas vezes usado durante anos seguidos.",
+      "longo": "Nas épocas de migração, essas andorinhas se juntam às centenas, sobretudo antes de dormir, segundo a ficha da Prefeitura de São Paulo.",
+      "fontes": [
+        {
+          "titulo": "Prefeitura de São Paulo – SVMA",
+          "url": "https://prefeitura.sp.gov.br/web/meio_ambiente/w/servicos/fauna/especies_da_cidade/11298",
+          "trecho": "Frequentemente o mesmo ninho é usado durante anos seguidos. Possue hábitos migratórios, congregando-se às centenas nesses períodos e sobretudo antes de dormir.",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "ficha SVMA (São Paulo), item Comportamento"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/579839976/large.jpg",
+          "alt": "Uma andorinha voa rente à superfície de um rio de água barrenta, com as asas meio abertas. A cabeça e o dorso brilham em azul-metálico, e a barriga é branca.\n\nFoto: Adam Jackson (CC0), via iNaturalist: https://www.inaturalist.org/observations/320684626"
+        },
+        "bluesky": {
+          "principal": "🐦 Andorinha-pequena-de-casa\n🔬 Pygochelidon cyanoleuca\n🌳 Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O mesmo ninho é muitas vezes usado durante anos seguidos.",
+          "resposta": "📚 Fonte: Prefeitura de São Paulo – SVMA\nhttps://prefeitura.sp.gov.br/web/meio_ambiente/w/servicos/fauna/especies_da_cidade/11298\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/68826\n📷 Adam Jackson (CC0)"
+        },
+        "x": "🐦 Andorinha-pequena-de-casa (Pygochelidon cyanoleuca)\n\n💡 O mesmo ninho é muitas vezes usado durante anos seguidos.",
+        "threads": "🐦 Andorinha-pequena-de-casa\n🔬 Pygochelidon cyanoleuca\n🌳 Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Nas épocas de migração, essas andorinhas se juntam às centenas, sobretudo antes de dormir, segundo a ficha da Prefeitura de São Paulo.",
+        "mastodon": "🐦 Andorinha-pequena-de-casa\n🔬 Pygochelidon cyanoleuca\n🌳 Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Nas épocas de migração, essas andorinhas se juntam às centenas, sobretudo antes de dormir, segundo a ficha da Prefeitura de São Paulo.\n\n#BiodiversidadeBrasileira #Aves #Cerrado",
+        "instagram": "🐦 Andorinha-pequena-de-casa\n🔬 Pygochelidon cyanoleuca\n🌳 Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Nas épocas de migração, essas andorinhas se juntam às centenas, sobretudo antes de dormir, segundo a ficha da Prefeitura de São Paulo.\n\n📚 Fontes:\nPrefeitura de São Paulo – SVMA: https://prefeitura.sp.gov.br/web/meio_ambiente/w/servicos/fauna/especies_da_cidade/11298\n📷 Adam Jackson (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Cerrado"
+      }
+    },
+    {
+      "id": "andorinha-pequena-de-casa-15",
+      "categoria": "curiosidade",
+      "curto": "Ao contrário dos andorinhões, que não conseguem se empoleirar, ela pousa em fios, antenas de TV e galhos.",
+      "longo": "Por isso os andorinhões só são vistos voando. Já a andorinha-pequena-de-casa passa a maior parte do dia no ar e pousa em árvores, antenas e fios para descansar ou quando o tempo está ruim.",
+      "fontes": [
+        {
+          "titulo": "Prefeitura de São Paulo – SVMA",
+          "url": "https://prefeitura.sp.gov.br/web/meio_ambiente/w/servicos/fauna/especies_da_cidade/11298",
+          "trecho": "As andorinhas-pequenas-de-casa pousam frequentemente em fios, antenas de tv e galhos, no entanto os andorinhões são completamente incapazes de se empoleirar.",
+          "acessado_em": "2026-12-10"
+        },
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/andorinha-pequena-de-casa",
+          "trecho": "Passa a maior parte do dia voando, só pousando em árvores, antenas e fios de eletricidade para descansar ou quando o tempo está ruim.",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "ficha SVMA, item Curiosidades (andorinhões incapazes de se empoleirar); WikiAves, seção Hábitos"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/724685765/large.jpg",
+          "alt": "Três andorinhas pousadas em três fios paralelos, cada uma num fio. Têm o dorso azul-escuro e o peito branco, e o fundo é um barranco com vegetação desfocada.\n\nFoto: filipeprates (CC0), via iNaturalist: https://www.inaturalist.org/observations/395243189"
+        },
+        "bluesky": {
+          "principal": "🐦 Andorinha-pequena-de-casa\n🔬 Pygochelidon cyanoleuca\n🌳 Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Ao contrário dos andorinhões, que não conseguem se empoleirar, ela pousa em fios, antenas de TV e galhos.",
+          "resposta": "📚 Fonte: Prefeitura de São Paulo – SVMA\nhttps://prefeitura.sp.gov.br/web/meio_ambiente/w/servicos/fauna/especies_da_cidade/11298\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/68826\n📷 filipeprates (CC0)"
+        },
+        "x": "🐦 Andorinha-pequena-de-casa (Pygochelidon cyanoleuca)\n\n💡 Ao contrário dos andorinhões, que não conseguem se empoleirar, ela pousa em fios, antenas de TV e galhos.",
+        "threads": "🐦 Andorinha-pequena-de-casa\n🔬 Pygochelidon cyanoleuca\n🌳 Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Por isso os andorinhões só são vistos voando. Já a andorinha-pequena-de-casa passa a maior parte do dia no ar e pousa em árvores, antenas e fios para descansar ou quando o tempo está ruim.",
+        "mastodon": "🐦 Andorinha-pequena-de-casa\n🔬 Pygochelidon cyanoleuca\n🌳 Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Por isso os andorinhões só são vistos voando. Já a andorinha-pequena-de-casa passa a maior parte do dia no ar e pousa em árvores, antenas e fios para descansar ou quando o tempo está ruim.\n\n#BiodiversidadeBrasileira #Aves #Cerrado",
+        "instagram": "🐦 Andorinha-pequena-de-casa\n🔬 Pygochelidon cyanoleuca\n🌳 Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Por isso os andorinhões só são vistos voando. Já a andorinha-pequena-de-casa passa a maior parte do dia no ar e pousa em árvores, antenas e fios para descansar ou quando o tempo está ruim.\n\n📚 Fontes:\nPrefeitura de São Paulo – SVMA: https://prefeitura.sp.gov.br/web/meio_ambiente/w/servicos/fauna/especies_da_cidade/11298\nWikiAves: https://www.wikiaves.com.br/wiki/andorinha-pequena-de-casa\n📷 filipeprates (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Cerrado"
+      }
+    },
+    {
+      "id": "andorinha-pequena-de-casa-16",
+      "categoria": "aparencia",
+      "curto": "Existem andorinhas-pequenas-de-casa leucísticas, de plumagem branca por causa de um gene recessivo.",
+      "longo": "O leucismo é diferente do albinismo: os animais leucísticos não são mais sensíveis ao sol do que os outros. A WikiAves reúne registros desses indivíduos.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/andorinha-pequena-de-casa",
+          "trecho": "Indivíduos com plumagem leucística ... O leucismo ... é uma particularidade genética devida a um gene recessivo, que confere a cor branca a animais geralmente escuros.",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves, seção 'Indivíduos com plumagem leucística' (com foto de exemplar da espécie) e definição de leucismo"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/412654606/large.jpeg",
+          "alt": "Vista de baixo, uma andorinha está pousada num cabo trançado contra o céu azul. O peito e a garganta são brancos, e a cabeça e as asas são escuras.\n\nFoto: Lucas Lopes (CC BY), via iNaturalist: https://www.inaturalist.org/observations/232282083"
+        },
+        "bluesky": {
+          "principal": "🐦 Andorinha-pequena-de-casa\n🔬 Pygochelidon cyanoleuca\n🌳 Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Existem andorinhas-pequenas-de-casa leucísticas, de plumagem branca por causa de um gene recessivo.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/andorinha-pequena-de-casa\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/68826\n📷 Lucas Lopes (CC BY)"
+        },
+        "x": "🐦 Andorinha-pequena-de-casa (Pygochelidon cyanoleuca)\n\n💡 Existem andorinhas-pequenas-de-casa leucísticas, de plumagem branca por causa de um gene recessivo.",
+        "threads": "🐦 Andorinha-pequena-de-casa\n🔬 Pygochelidon cyanoleuca\n🌳 Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O leucismo é diferente do albinismo: os animais leucísticos não são mais sensíveis ao sol do que os outros. A WikiAves reúne registros desses indivíduos.",
+        "mastodon": "🐦 Andorinha-pequena-de-casa\n🔬 Pygochelidon cyanoleuca\n🌳 Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O leucismo é diferente do albinismo: os animais leucísticos não são mais sensíveis ao sol do que os outros. A WikiAves reúne registros desses indivíduos.\n\n#BiodiversidadeBrasileira #Aves #Cerrado",
+        "instagram": "🐦 Andorinha-pequena-de-casa\n🔬 Pygochelidon cyanoleuca\n🌳 Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O leucismo é diferente do albinismo: os animais leucísticos não são mais sensíveis ao sol do que os outros. A WikiAves reúne registros desses indivíduos.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/andorinha-pequena-de-casa\n📷 Lucas Lopes (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Cerrado"
+      }
+    },
+    {
+      "id": "andorinha-pequena-de-casa-17",
+      "categoria": "reproducao",
+      "curto": "Põe de 2 a 6 ovos brancos, chocados por 15 dias, e os filhotes ficam 26 dias sendo alimentados no ninho.",
+      "longo": "Segundo a Prefeitura de São Paulo, os filhotes ficam independentes aos 40 dias. Num estudo no Equador, todos os 9 ninhos com ovos ou filhotes tinham exatamente três ovos.",
+      "fontes": [
+        {
+          "titulo": "Prefeitura de São Paulo – SVMA",
+          "url": "https://prefeitura.sp.gov.br/web/meio_ambiente/w/servicos/fauna/especies_da_cidade/11298",
+          "trecho": "Põe 2 a 6 ovos brancos incubados pelo casal por 15 dias. Os filhotes são alimentados no ninho por 26 dias e se tornam independentes aos 40 dias.",
+          "acessado_em": "2026-12-10"
+        },
+        {
+          "titulo": "Ornitología Neotropical (Linck et al., 2019)",
+          "url": "https://ornneo.journals.publicknowledgeproject.org/index.php/ornneo/article/download/402/ON%2030%20%282019%29%205-10.pdf/2629",
+          "trecho": "Among the nests (n = 9) we observed that had eggs or nestlings, clutch size was always three.",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "ficha SVMA, item Reprodução; Linck et al. 2019, Results, Eggs. Obs.: a SVMA diz que o casal choca, e a WikiAves diz que a fêmea choca enquanto o macho a alimenta; por isso o texto não diz quem choca"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/569573512/large.jpg",
+          "alt": "Uma andorinha pousada num arame farpado, de frente para a câmera. O dorso e a cabeça são azul-escuros e brilhantes, a garganta é branca e as asas negras se cruzam sobre a cauda; o fundo é um campo verde desfocado.\n\nFoto: Pablo Cauã da Silva Toledo (CC BY), via iNaturalist: https://www.inaturalist.org/observations/315303050"
+        },
+        "bluesky": {
+          "principal": "🐦 Andorinha-pequena-de-casa\n🔬 Pygochelidon cyanoleuca\n🌳 Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Põe de 2 a 6 ovos brancos, chocados por 15 dias, e os filhotes ficam 26 dias sendo alimentados no ninho.",
+          "resposta": "📚 Fonte: Prefeitura de São Paulo – SVMA\nhttps://prefeitura.sp.gov.br/web/meio_ambiente/w/servicos/fauna/especies_da_cidade/11298\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/68826\n📷 Pablo Cauã da Silva Toledo (CC BY)"
+        },
+        "x": "🐦 Andorinha-pequena-de-casa (Pygochelidon cyanoleuca)\n\n💡 Põe de 2 a 6 ovos brancos, chocados por 15 dias, e os filhotes ficam 26 dias sendo alimentados no ninho.",
+        "threads": "🐦 Andorinha-pequena-de-casa\n🔬 Pygochelidon cyanoleuca\n🌳 Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Segundo a Prefeitura de São Paulo, os filhotes ficam independentes aos 40 dias. Num estudo no Equador, todos os 9 ninhos com ovos ou filhotes tinham exatamente três ovos.",
+        "mastodon": "🐦 Andorinha-pequena-de-casa\n🔬 Pygochelidon cyanoleuca\n🌳 Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Segundo a Prefeitura de São Paulo, os filhotes ficam independentes aos 40 dias. Num estudo no Equador, todos os 9 ninhos com ovos ou filhotes tinham exatamente três ovos.\n\n#BiodiversidadeBrasileira #Aves #Cerrado",
+        "instagram": "🐦 Andorinha-pequena-de-casa\n🔬 Pygochelidon cyanoleuca\n🌳 Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Segundo a Prefeitura de São Paulo, os filhotes ficam independentes aos 40 dias. Num estudo no Equador, todos os 9 ninhos com ovos ou filhotes tinham exatamente três ovos.\n\n📚 Fontes:\nPrefeitura de São Paulo – SVMA: https://prefeitura.sp.gov.br/web/meio_ambiente/w/servicos/fauna/especies_da_cidade/11298\nOrnitología Neotropical (Linck et al., 2019): https://ornneo.journals.publicknowledgeproject.org/index.php/ornneo/article/download/402/ON%2030%20%282019%29%205-10.pdf/2629\n📷 Pablo Cauã da Silva Toledo (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Cerrado"
+      }
+    },
+    {
+      "id": "andorinha-pequena-de-casa-18",
+      "categoria": "comportamento",
+      "curto": "Para beber água, às vezes dá voos rasantes sobre lagos.",
+      "longo": "Árvores floridas, como as tipuanas, atraem insetos, e as andorinhas logo aparecem voando sobre as copas. O voo é um pouco irregular, de lá para cá, à procura de insetos.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/andorinha-pequena-de-casa",
+          "trecho": "Às vezes é vista fazendo voos rasantes sobre lagos para beber água.",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves, seção Hábitos: voos rasantes para beber, voo irregular procurando insetos, tipuanas floridas"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/579839976/large.jpg",
+          "alt": "Uma andorinha voa rente à superfície de um rio de água barrenta, com as asas meio abertas. A cabeça e o dorso brilham em azul-metálico, e a barriga é branca.\n\nFoto: Adam Jackson (CC0), via iNaturalist: https://www.inaturalist.org/observations/320684626"
+        },
+        "bluesky": {
+          "principal": "🐦 Andorinha-pequena-de-casa\n🔬 Pygochelidon cyanoleuca\n🌳 Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Para beber água, às vezes dá voos rasantes sobre lagos.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/andorinha-pequena-de-casa\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/68826\n📷 Adam Jackson (CC0)"
+        },
+        "x": "🐦 Andorinha-pequena-de-casa (Pygochelidon cyanoleuca)\n\n💡 Para beber água, às vezes dá voos rasantes sobre lagos.",
+        "threads": "🐦 Andorinha-pequena-de-casa\n🔬 Pygochelidon cyanoleuca\n🌳 Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Árvores floridas, como as tipuanas, atraem insetos, e as andorinhas logo aparecem voando sobre as copas. O voo é um pouco irregular, de lá para cá, à procura de insetos.",
+        "mastodon": "🐦 Andorinha-pequena-de-casa\n🔬 Pygochelidon cyanoleuca\n🌳 Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Árvores floridas, como as tipuanas, atraem insetos, e as andorinhas logo aparecem voando sobre as copas. O voo é um pouco irregular, de lá para cá, à procura de insetos.\n\n#BiodiversidadeBrasileira #Aves #Cerrado",
+        "instagram": "🐦 Andorinha-pequena-de-casa\n🔬 Pygochelidon cyanoleuca\n🌳 Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Árvores floridas, como as tipuanas, atraem insetos, e as andorinhas logo aparecem voando sobre as copas. O voo é um pouco irregular, de lá para cá, à procura de insetos.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/andorinha-pequena-de-casa\n📷 Adam Jackson (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Cerrado"
+      }
+    }
+  ],
+  "atualizado_em": "2026-12-10",
+  "inaturalist_taxon_id": 68826
+}

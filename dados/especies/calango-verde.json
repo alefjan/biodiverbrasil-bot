@@ -1,0 +1,817 @@
+{
+  "id": "calango-verde",
+  "nome": "calango-verde",
+  "artigo": "o",
+  "cientifico": "Ameiva ameiva",
+  "grupo": "reptil",
+  "emoji": "🦎",
+  "tipo": "conhecida",
+  "outros_nomes": [
+    "lagarto-verde",
+    "bico-doce",
+    "tijubina",
+    "tejubina",
+    "calango-tijibu",
+    "jacaré-pinima",
+    "sardão-grande"
+  ],
+  "biomas": [
+    "Amazônia",
+    "Cerrado",
+    "Caatinga",
+    "Mata Atlântica",
+    "Pantanal"
+  ],
+  "endemica_brasil": false,
+  "status_brasil": {
+    "sigla": "LC",
+    "fonte": {
+      "titulo": "ICMBio – Livro Vermelho (via SiBBr)",
+      "url": "https://specieslist.sibbr.gov.br/speciesListItem/list/drt1572557301581"
+    },
+    "nota": "Pouco Preocupante (LC) na avaliação nacional do ICMBio (ano 2014), conferida pela API do SiBBr (lista drt1572557301581, item 'Ameiva ameiva (Linnaeus, 1758)', status LC) em 10/12/2026. Não consta do Anexo I da Portaria MMA 1.704/2026 (lista nacional da fauna ameaçada vigente, conferida no texto do PDF; lá aparecem só Ameiva jacuba VU e Ameiva parecis EN). Biomas pelo artigo de Ramalho & Almeida-Santos (2026, Royal Society Open Science): Amazônia, Cerrado, Mata Atlântica, Caatinga e Pantanal. Taxonomia: o nome segue válido no Reptile Database, mas a espécie é tratada como um complexo de espécies (Ugueto & Harvey 2011 separaram formas da Venezuela), então o nome das populações brasileiras pode mudar."
+  },
+  "fotos": [
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/575486935/large.jpg",
+      "autor": "Giovanna Roque de Castro",
+      "licenca": "cc-by-sa",
+      "link": "https://www.inaturalist.org/observations/318422212",
+      "largura": 2048,
+      "altura": 1431,
+      "descricao": "Um lagarto esguio, de cauda longa, anda sobre folhas secas no chão da mata. O corpo é marrom, com o dorso esverdeado e listras claras e escuras nas laterais."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/601886127/large.jpg",
+      "autor": "Laila Núbia",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/331745068",
+      "largura": 2048,
+      "altura": 1152,
+      "descricao": "De frente, entre folhas verdes iluminadas pelo sol, um calango de cabeça esverdeada segura na boca uma lagarta grande e amarelada. Nas laterais do corpo aparecem pintas azul-turquesa."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/431227082/large.jpg",
+      "autor": "Carlos Henrique Russi",
+      "licenca": "cc0",
+      "link": "https://www.inaturalist.org/observations/241923879",
+      "largura": 1826,
+      "altura": 1826,
+      "descricao": "Um calango de perfil, sobre folhas secas, com a língua bifurcada rosada para fora. A cabeça e o dorso são marrons, e a parte de trás do corpo e a cauda são verde-vivo, com fileiras de pintas amarelas nas laterais."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/280159565/large.jpg",
+      "autor": "Francisco V. Bezerra Neto",
+      "licenca": "cc-by-sa",
+      "link": "https://www.inaturalist.org/observations/162050734",
+      "largura": 2048,
+      "altura": 1365,
+      "descricao": "Um calango toma sol rente ao chão, entre plantinhas e musgo. A cabeça é marrom-acinzentada e manchada, o corpo e a cauda são verdes, e as patas têm tons azul-turquesa."
+    }
+  ],
+  "fatos": [
+    {
+      "id": "calango-verde-01",
+      "categoria": "alimentacao",
+      "curto": "Numa savana amazônica, cientistas acharam calangos-verdes com o estômago cheio de pétalas de flores.",
+      "longo": "Em 2026, pesquisadores relataram estômagos tomados por pétalas de Chamaecrista em lagartos de duas espécies, entre elas Ameiva ameiva. As pétalas são ricas em água e carboidratos e não são tóxicas: um alimento importante e pouco notado.",
+      "fontes": [
+        {
+          "titulo": "Anais da ABC (Magnusson et al., 2026)",
+          "url": "https://doi.org/10.1590/0001-3765202620260354"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo do artigo lido no Europe PMC: pétalas de Chamaecrista enchendo o estômago de três lagartos de Cnemidophorus lemniscatus e Ameiva ameiva numa savana amazônica; ricas em água e carboidratos, não tóxicas. O resumo não diz quantos dos três eram A. ameiva."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/575486935/large.jpg",
+          "alt": "Um lagarto esguio, de cauda longa, anda sobre folhas secas no chão da mata. O corpo é marrom, com o dorso esverdeado e listras claras e escuras nas laterais.\n\nFoto: Giovanna Roque de Castro (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/318422212"
+        },
+        "bluesky": {
+          "principal": "🦎 Calango-verde\n🔬 Ameiva ameiva\n🌳 Amazônia · Cerrado · Caatinga · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Numa savana amazônica, cientistas acharam calangos-verdes com o estômago cheio de pétalas de flores.",
+          "resposta": "📚 Fonte: Anais da ABC (Magnusson et al., 2026)\nhttps://doi.org/10.1590/0001-3765202620260354\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/38913\n📷 Giovanna Roque de Castro (CC BY-SA)"
+        },
+        "x": "🦎 Calango-verde (Ameiva ameiva)\n\n💡 Numa savana amazônica, cientistas acharam calangos-verdes com o estômago cheio de pétalas de flores.",
+        "threads": "🦎 Calango-verde\n🔬 Ameiva ameiva\n🌳 Amazônia · Cerrado · Caatinga · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Em 2026, pesquisadores relataram estômagos tomados por pétalas de Chamaecrista em lagartos de duas espécies, entre elas Ameiva ameiva. As pétalas são ricas em água e carboidratos e não são tóxicas: um alimento importante e pouco notado.",
+        "mastodon": "🦎 Calango-verde\n🔬 Ameiva ameiva\n🌳 Amazônia · Cerrado · Caatinga · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Em 2026, pesquisadores relataram estômagos tomados por pétalas de Chamaecrista em lagartos de duas espécies, entre elas Ameiva ameiva. As pétalas são ricas em água e carboidratos e não são tóxicas: um alimento importante e pouco notado.\n\n#BiodiversidadeBrasileira #Répteis #Amazônia",
+        "instagram": "🦎 Calango-verde\n🔬 Ameiva ameiva\n🌳 Amazônia · Cerrado · Caatinga · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Em 2026, pesquisadores relataram estômagos tomados por pétalas de Chamaecrista em lagartos de duas espécies, entre elas Ameiva ameiva. As pétalas são ricas em água e carboidratos e não são tóxicas: um alimento importante e pouco notado.\n\n📚 Fontes:\nAnais da ABC (Magnusson et al., 2026): https://doi.org/10.1590/0001-3765202620260354\n📷 Giovanna Roque de Castro (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Répteis #Amazônia"
+      }
+    },
+    {
+      "id": "calango-verde-02",
+      "categoria": "reproducao",
+      "curto": "Em 2026, cientistas descreveram pela primeira vez “tampões de cópula” nas fêmeas desse lagarto.",
+      "longo": "Estudando 207 exemplares de museus, pesquisadores acharam fêmeas com tampões de cópula e com esperma guardado no corpo. Isso indica que uma fêmea pode botar várias ninhadas na mesma estação depois de acasalar.",
+      "fontes": [
+        {
+          "titulo": "Royal Society Open Science (2026)",
+          "url": "https://doi.org/10.1098/rsos.262126"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Ramalho & Almeida-Santos (2026), texto completo no Europe PMC (PMC13714389): 207 espécimes (121 machos, 86 fêmeas), primeira descrição de mating plugs na espécie, esperma armazenado no útero aglandular e infundíbulo, várias ninhadas por estação"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/601886127/large.jpg",
+          "alt": "De frente, entre folhas verdes iluminadas pelo sol, um calango de cabeça esverdeada segura na boca uma lagarta grande e amarelada. Nas laterais do corpo aparecem pintas azul-turquesa.\n\nFoto: Laila Núbia (CC BY), via iNaturalist: https://www.inaturalist.org/observations/331745068"
+        },
+        "bluesky": {
+          "principal": "🦎 Calango-verde\n🔬 Ameiva ameiva\n🌳 Amazônia · Cerrado · Caatinga · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Em 2026, cientistas descreveram pela primeira vez “tampões de cópula” nas fêmeas desse lagarto.",
+          "resposta": "📚 Fonte: Royal Society Open Science (2026)\nhttps://doi.org/10.1098/rsos.262126\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/38913\n📷 Laila Núbia (CC BY)"
+        },
+        "x": "🦎 Calango-verde (Ameiva ameiva)\n\n💡 Em 2026, cientistas descreveram pela primeira vez “tampões de cópula” nas fêmeas desse lagarto.",
+        "threads": "🦎 Calango-verde\n🔬 Ameiva ameiva\n🌳 Amazônia · Cerrado · Caatinga · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Estudando 207 exemplares de museus, pesquisadores acharam fêmeas com tampões de cópula e com esperma guardado no corpo. Isso indica que uma fêmea pode botar várias ninhadas na mesma estação depois de acasalar.",
+        "mastodon": "🦎 Calango-verde\n🔬 Ameiva ameiva\n🌳 Amazônia · Cerrado · Caatinga · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Estudando 207 exemplares de museus, pesquisadores acharam fêmeas com tampões de cópula e com esperma guardado no corpo. Isso indica que uma fêmea pode botar várias ninhadas na mesma estação depois de acasalar.\n\n#BiodiversidadeBrasileira #Répteis #Amazônia",
+        "instagram": "🦎 Calango-verde\n🔬 Ameiva ameiva\n🌳 Amazônia · Cerrado · Caatinga · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Estudando 207 exemplares de museus, pesquisadores acharam fêmeas com tampões de cópula e com esperma guardado no corpo. Isso indica que uma fêmea pode botar várias ninhadas na mesma estação depois de acasalar.\n\n📚 Fontes:\nRoyal Society Open Science (2026): https://doi.org/10.1098/rsos.262126\n📷 Laila Núbia (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Répteis #Amazônia"
+      }
+    },
+    {
+      "id": "calango-verde-03",
+      "categoria": "comportamento",
+      "curto": "É um caçador ativo: em vez de esperar a presa passar, percorre o chão o tempo todo à procura de comida.",
+      "longo": "Muitos lagartos sul-americanos ficam parados de tocaia. O calango-verde faz o contrário e passa a maior parte do tempo ativo, alternando banhos de sol com buscas pelo chão.",
+      "fontes": [
+        {
+          "titulo": "Animal Diversity Web",
+          "url": "https://animaldiversity.org/accounts/Ameiva_ameiva/"
+        },
+        {
+          "titulo": "Reptiles of Ecuador",
+          "url": "https://www.reptilesofecuador.com/ameiva_ameiva.html"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "ADW, Behavior: forrageador ativo, ao contrário de outros lagartos sul-americanos que esperam a presa; Reptiles of Ecuador: passa a maior parte do tempo ativo, tomando sol ou forrageando"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/431227082/large.jpg",
+          "alt": "Um calango de perfil, sobre folhas secas, com a língua bifurcada rosada para fora. A cabeça e o dorso são marrons, e a parte de trás do corpo e a cauda são verde-vivo, com fileiras de pintas amarelas nas laterais.\n\nFoto: Carlos Henrique Russi (CC0), via iNaturalist: https://www.inaturalist.org/observations/241923879"
+        },
+        "bluesky": {
+          "principal": "🦎 Calango-verde\n🔬 Ameiva ameiva\n🌳 Amazônia · Cerrado · Caatinga · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 É um caçador ativo: em vez de esperar a presa passar, percorre o chão o tempo todo à procura de comida.",
+          "resposta": "📚 Fonte: Animal Diversity Web\nhttps://animaldiversity.org/accounts/Ameiva_ameiva/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/38913\n📷 Carlos Henrique Russi (CC0)"
+        },
+        "x": "🦎 Calango-verde (Ameiva ameiva)\n\n💡 É um caçador ativo: em vez de esperar a presa passar, percorre o chão o tempo todo à procura de comida.",
+        "threads": "🦎 Calango-verde\n🔬 Ameiva ameiva\n🌳 Amazônia · Cerrado · Caatinga · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Muitos lagartos sul-americanos ficam parados de tocaia. O calango-verde faz o contrário e passa a maior parte do tempo ativo, alternando banhos de sol com buscas pelo chão.",
+        "mastodon": "🦎 Calango-verde\n🔬 Ameiva ameiva\n🌳 Amazônia · Cerrado · Caatinga · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Muitos lagartos sul-americanos ficam parados de tocaia. O calango-verde faz o contrário e passa a maior parte do tempo ativo, alternando banhos de sol com buscas pelo chão.\n\n#BiodiversidadeBrasileira #Répteis #Amazônia",
+        "instagram": "🦎 Calango-verde\n🔬 Ameiva ameiva\n🌳 Amazônia · Cerrado · Caatinga · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Muitos lagartos sul-americanos ficam parados de tocaia. O calango-verde faz o contrário e passa a maior parte do tempo ativo, alternando banhos de sol com buscas pelo chão.\n\n📚 Fontes:\nAnimal Diversity Web: https://animaldiversity.org/accounts/Ameiva_ameiva/\nReptiles of Ecuador: https://www.reptilesofecuador.com/ameiva_ameiva.html\n📷 Carlos Henrique Russi (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Répteis #Amazônia"
+      }
+    },
+    {
+      "id": "calango-verde-04",
+      "categoria": "curiosidade",
+      "curto": "O nome Ameiva vem do tupi e já era usado para esses lagartos no Brasil holandês do século XVII.",
+      "longo": "Povos indígenas do Brasil já chamavam esses lagartos assim no século XVII, no período holandês, e a palavra tupi acabou virando o nome científico do gênero.",
+      "fontes": [
+        {
+          "titulo": "Reptiles of Ecuador",
+          "url": "https://www.reptilesofecuador.com/ameiva_ameiva.html"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Reptiles of Ecuador, Etymology: Ameiva de origem tupi, usado por povos ameríndios no Brasil holandês do século XVII (Angeli 2018)."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/280159565/large.jpg",
+          "alt": "Um calango toma sol rente ao chão, entre plantinhas e musgo. A cabeça é marrom-acinzentada e manchada, o corpo e a cauda são verdes, e as patas têm tons azul-turquesa.\n\nFoto: Francisco V. Bezerra Neto (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/162050734"
+        },
+        "bluesky": {
+          "principal": "🦎 Calango-verde\n🔬 Ameiva ameiva\n🌳 Amazônia · Cerrado · Caatinga · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O nome Ameiva vem do tupi e já era usado para esses lagartos no Brasil holandês do século XVII.",
+          "resposta": "📚 Fonte: Reptiles of Ecuador\nhttps://www.reptilesofecuador.com/ameiva_ameiva.html\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/38913\n📷 Francisco V. Bezerra Neto (CC BY-SA)"
+        },
+        "x": "🦎 Calango-verde (Ameiva ameiva)\n\n💡 O nome Ameiva vem do tupi e já era usado para esses lagartos no Brasil holandês do século XVII.",
+        "threads": "🦎 Calango-verde\n🔬 Ameiva ameiva\n🌳 Amazônia · Cerrado · Caatinga · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Povos indígenas do Brasil já chamavam esses lagartos assim no século XVII, no período holandês, e a palavra tupi acabou virando o nome científico do gênero.",
+        "mastodon": "🦎 Calango-verde\n🔬 Ameiva ameiva\n🌳 Amazônia · Cerrado · Caatinga · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Povos indígenas do Brasil já chamavam esses lagartos assim no século XVII, no período holandês, e a palavra tupi acabou virando o nome científico do gênero.\n\n#BiodiversidadeBrasileira #Répteis #Amazônia",
+        "instagram": "🦎 Calango-verde\n🔬 Ameiva ameiva\n🌳 Amazônia · Cerrado · Caatinga · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Povos indígenas do Brasil já chamavam esses lagartos assim no século XVII, no período holandês, e a palavra tupi acabou virando o nome científico do gênero.\n\n📚 Fontes:\nReptiles of Ecuador: https://www.reptilesofecuador.com/ameiva_ameiva.html\n📷 Francisco V. Bezerra Neto (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Répteis #Amazônia"
+      }
+    },
+    {
+      "id": "calango-verde-05",
+      "categoria": "habitat",
+      "curto": "Precisa de muito sol: só fica ativo quando a temperatura passa de 26 °C e, em dias nublados, fica escondido.",
+      "longo": "Fica ativo do fim da manhã ao começo da tarde nos dias quentes. Prefere clareiras, bordas de mata, roças, pastos e até quintais. À noite dorme em buracos no chão ou sob troncos.",
+      "fontes": [
+        {
+          "titulo": "Reptiles of Ecuador",
+          "url": "https://www.reptilesofecuador.com/ameiva_ameiva.html"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Reptiles of Ecuador, Natural history: ativo do fim da manhã ao início da tarde quando a temperatura passa de 26 °C, escondido em dias nublados; clareiras, bordas, plantações, pastagens, áreas periurbanas; noite em tocas ou sob troncos."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/575486935/large.jpg",
+          "alt": "Um lagarto esguio, de cauda longa, anda sobre folhas secas no chão da mata. O corpo é marrom, com o dorso esverdeado e listras claras e escuras nas laterais.\n\nFoto: Giovanna Roque de Castro (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/318422212"
+        },
+        "bluesky": {
+          "principal": "🦎 Calango-verde\n🔬 Ameiva ameiva\n🌳 Amazônia · Cerrado · Caatinga · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Precisa de muito sol: só fica ativo quando a temperatura passa de 26 °C e, em dias nublados, fica escondido.",
+          "resposta": "📚 Fonte: Reptiles of Ecuador\nhttps://www.reptilesofecuador.com/ameiva_ameiva.html\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/38913\n📷 Giovanna Roque de Castro (CC BY-SA)"
+        },
+        "x": "🦎 Calango-verde (Ameiva ameiva)\n\n💡 Precisa de muito sol: só fica ativo quando a temperatura passa de 26 °C e, em dias nublados, fica escondido.",
+        "threads": "🦎 Calango-verde\n🔬 Ameiva ameiva\n🌳 Amazônia · Cerrado · Caatinga · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Fica ativo do fim da manhã ao começo da tarde nos dias quentes. Prefere clareiras, bordas de mata, roças, pastos e até quintais. À noite dorme em buracos no chão ou sob troncos.",
+        "mastodon": "🦎 Calango-verde\n🔬 Ameiva ameiva\n🌳 Amazônia · Cerrado · Caatinga · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Fica ativo do fim da manhã ao começo da tarde nos dias quentes. Prefere clareiras, bordas de mata, roças, pastos e até quintais. À noite dorme em buracos no chão ou sob troncos.\n\n#BiodiversidadeBrasileira #Répteis #Amazônia",
+        "instagram": "🦎 Calango-verde\n🔬 Ameiva ameiva\n🌳 Amazônia · Cerrado · Caatinga · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Fica ativo do fim da manhã ao começo da tarde nos dias quentes. Prefere clareiras, bordas de mata, roças, pastos e até quintais. À noite dorme em buracos no chão ou sob troncos.\n\n📚 Fontes:\nReptiles of Ecuador: https://www.reptilesofecuador.com/ameiva_ameiva.html\n📷 Giovanna Roque de Castro (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Répteis #Amazônia"
+      }
+    },
+    {
+      "id": "calango-verde-06",
+      "categoria": "ciencia",
+      "curto": "Quando está ativo, o corpo desse lagarto fica entre 33 e 40 °C, uma das razões para viver sempre ao sol.",
+      "longo": "Como todo lagarto, ele depende do sol para se aquecer. Em atividade, a temperatura do corpo fica entre 33 e 40 °C, por isso vive em lugares abertos e ensolarados.",
+      "fontes": [
+        {
+          "titulo": "Royal Society Open Science (2026)",
+          "url": "https://doi.org/10.1098/rsos.262126"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Ramalho & Almeida-Santos (2026), Introdução: temperatura corporal em atividade de cerca de 33–40 °C, forrageador ativo de áreas abertas e ensolaradas"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/601886127/large.jpg",
+          "alt": "De frente, entre folhas verdes iluminadas pelo sol, um calango de cabeça esverdeada segura na boca uma lagarta grande e amarelada. Nas laterais do corpo aparecem pintas azul-turquesa.\n\nFoto: Laila Núbia (CC BY), via iNaturalist: https://www.inaturalist.org/observations/331745068"
+        },
+        "bluesky": {
+          "principal": "🦎 Calango-verde\n🔬 Ameiva ameiva\n🌳 Amazônia · Cerrado · Caatinga · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Quando está ativo, o corpo desse lagarto fica entre 33 e 40 °C, uma das razões para viver sempre ao sol.",
+          "resposta": "📚 Fonte: Royal Society Open Science (2026)\nhttps://doi.org/10.1098/rsos.262126\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/38913\n📷 Laila Núbia (CC BY)"
+        },
+        "x": "🦎 Calango-verde (Ameiva ameiva)\n\n💡 Quando está ativo, o corpo desse lagarto fica entre 33 e 40 °C, uma das razões para viver sempre ao sol.",
+        "threads": "🦎 Calango-verde\n🔬 Ameiva ameiva\n🌳 Amazônia · Cerrado · Caatinga · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Como todo lagarto, ele depende do sol para se aquecer. Em atividade, a temperatura do corpo fica entre 33 e 40 °C, por isso vive em lugares abertos e ensolarados.",
+        "mastodon": "🦎 Calango-verde\n🔬 Ameiva ameiva\n🌳 Amazônia · Cerrado · Caatinga · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Como todo lagarto, ele depende do sol para se aquecer. Em atividade, a temperatura do corpo fica entre 33 e 40 °C, por isso vive em lugares abertos e ensolarados.\n\n#BiodiversidadeBrasileira #Répteis #Amazônia",
+        "instagram": "🦎 Calango-verde\n🔬 Ameiva ameiva\n🌳 Amazônia · Cerrado · Caatinga · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Como todo lagarto, ele depende do sol para se aquecer. Em atividade, a temperatura do corpo fica entre 33 e 40 °C, por isso vive em lugares abertos e ensolarados.\n\n📚 Fontes:\nRoyal Society Open Science (2026): https://doi.org/10.1098/rsos.262126\n📷 Laila Núbia (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Répteis #Amazônia"
+      }
+    },
+    {
+      "id": "calango-verde-07",
+      "categoria": "aparencia",
+      "curto": "Machos grandes chegam a 56 cm do focinho à ponta da cauda e ficam verdes no dorso; fêmeas e jovens são listrados.",
+      "longo": "Os machos adultos têm cabeça larga e cor que vai do marrom na cabeça ao verde nas costas. Fêmeas, de até uns 48 cm, e jovens são marrons, com listras e manchas claras.",
+      "fontes": [
+        {
+          "titulo": "Reptiles of Ecuador",
+          "url": "https://www.reptilesofecuador.com/ameiva_ameiva.html"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Reptiles of Ecuador, Identification: machos até 56 cm totais, fêmeas até 47,9 cm; machos com cabeça larga, marrom na cabeça a verde no dorso; fêmeas e jovens marrons com listras e manchas creme"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/431227082/large.jpg",
+          "alt": "Um calango de perfil, sobre folhas secas, com a língua bifurcada rosada para fora. A cabeça e o dorso são marrons, e a parte de trás do corpo e a cauda são verde-vivo, com fileiras de pintas amarelas nas laterais.\n\nFoto: Carlos Henrique Russi (CC0), via iNaturalist: https://www.inaturalist.org/observations/241923879"
+        },
+        "bluesky": {
+          "principal": "🦎 Calango-verde\n🔬 Ameiva ameiva\n🌳 Amazônia · Cerrado · Caatinga · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Machos grandes chegam a 56 cm do focinho à ponta da cauda e ficam verdes no dorso; fêmeas e jovens são listrados.",
+          "resposta": "📚 Fonte: Reptiles of Ecuador\nhttps://www.reptilesofecuador.com/ameiva_ameiva.html\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/38913\n📷 Carlos Henrique Russi (CC0)"
+        },
+        "x": "🦎 Calango-verde (Ameiva ameiva)\n\n💡 Machos grandes chegam a 56 cm do focinho à ponta da cauda e ficam verdes no dorso; fêmeas e jovens são listrados.",
+        "threads": "🦎 Calango-verde\n🔬 Ameiva ameiva\n🌳 Amazônia · Cerrado · Caatinga · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Os machos adultos têm cabeça larga e cor que vai do marrom na cabeça ao verde nas costas. Fêmeas, de até uns 48 cm, e jovens são marrons, com listras e manchas claras.",
+        "mastodon": "🦎 Calango-verde\n🔬 Ameiva ameiva\n🌳 Amazônia · Cerrado · Caatinga · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Os machos adultos têm cabeça larga e cor que vai do marrom na cabeça ao verde nas costas. Fêmeas, de até uns 48 cm, e jovens são marrons, com listras e manchas claras.\n\n#BiodiversidadeBrasileira #Répteis #Amazônia",
+        "instagram": "🦎 Calango-verde\n🔬 Ameiva ameiva\n🌳 Amazônia · Cerrado · Caatinga · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Os machos adultos têm cabeça larga e cor que vai do marrom na cabeça ao verde nas costas. Fêmeas, de até uns 48 cm, e jovens são marrons, com listras e manchas claras.\n\n📚 Fontes:\nReptiles of Ecuador: https://www.reptilesofecuador.com/ameiva_ameiva.html\n📷 Carlos Henrique Russi (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Répteis #Amazônia"
+      }
+    },
+    {
+      "id": "calango-verde-08",
+      "categoria": "comportamento",
+      "curto": "Deixa recados químicos no chão: poros na parte de baixo das coxas soltam uma secreção que marca o caminho.",
+      "longo": "Essas glândulas femorais formam pequenos tampões de secreção. Escamas em forma de roseta ao redor dos poros quebram esses tampões, e pedacinhos ficam no chão por onde o lagarto passa ou descansa.",
+      "fontes": [
+        {
+          "titulo": "Journal of Morphology (Antoniazzi et al., 2007)",
+          "url": "https://doi.org/10.1002/jmor.10473"
+        },
+        {
+          "titulo": "Animal Diversity Web",
+          "url": "https://animaldiversity.org/accounts/Ameiva_ameiva/"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo de Antoniazzi et al. (2007) no Europe PMC: secreção forma tampão, escamas em roseta rompem os tampões em repouso e espalham porções no substrato, dispersão ligada ao deslocamento no território; ADW: poros femorais, semioquímicos para comportamento sexual e territorial"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/280159565/large.jpg",
+          "alt": "Um calango toma sol rente ao chão, entre plantinhas e musgo. A cabeça é marrom-acinzentada e manchada, o corpo e a cauda são verdes, e as patas têm tons azul-turquesa.\n\nFoto: Francisco V. Bezerra Neto (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/162050734"
+        },
+        "bluesky": {
+          "principal": "🦎 Calango-verde\n🔬 Ameiva ameiva\n🌳 Amazônia · Cerrado · Caatinga · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Deixa recados químicos no chão: poros na parte de baixo das coxas soltam uma secreção que marca o caminho.",
+          "resposta": "📚 Fonte: Journal of Morphology (Antoniazzi et al., 2007)\nhttps://doi.org/10.1002/jmor.10473\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/38913\n📷 Francisco V. Bezerra Neto (CC BY-SA)"
+        },
+        "x": "🦎 Calango-verde (Ameiva ameiva)\n\n💡 Deixa recados químicos no chão: poros na parte de baixo das coxas soltam uma secreção que marca o caminho.",
+        "threads": "🦎 Calango-verde\n🔬 Ameiva ameiva\n🌳 Amazônia · Cerrado · Caatinga · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Essas glândulas femorais formam pequenos tampões de secreção. Escamas em forma de roseta ao redor dos poros quebram esses tampões, e pedacinhos ficam no chão por onde o lagarto passa ou descansa.",
+        "mastodon": "🦎 Calango-verde\n🔬 Ameiva ameiva\n🌳 Amazônia · Cerrado · Caatinga · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Essas glândulas femorais formam pequenos tampões de secreção. Escamas em forma de roseta ao redor dos poros quebram esses tampões, e pedacinhos ficam no chão por onde o lagarto passa ou descansa.\n\n#BiodiversidadeBrasileira #Répteis #Amazônia",
+        "instagram": "🦎 Calango-verde\n🔬 Ameiva ameiva\n🌳 Amazônia · Cerrado · Caatinga · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Essas glândulas femorais formam pequenos tampões de secreção. Escamas em forma de roseta ao redor dos poros quebram esses tampões, e pedacinhos ficam no chão por onde o lagarto passa ou descansa.\n\n📚 Fontes:\nJournal of Morphology (Antoniazzi et al., 2007): https://doi.org/10.1002/jmor.10473\nAnimal Diversity Web: https://animaldiversity.org/accounts/Ameiva_ameiva/\n📷 Francisco V. Bezerra Neto (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Répteis #Amazônia"
+      }
+    },
+    {
+      "id": "calango-verde-09",
+      "categoria": "alimentacao",
+      "curto": "O cardápio é variado: gafanhotos, baratas, lagartas, caracóis, cobras-de-duas-cabeças e até outros lagartos.",
+      "longo": "Come sobretudo insetos e aranhas, mas não dispensa pequenos vertebrados, inclusive indivíduos da própria espécie, além de um pouco de matéria vegetal. As presas ficam maiores conforme o lagarto cresce.",
+      "fontes": [
+        {
+          "titulo": "Reptiles of Ecuador",
+          "url": "https://www.reptilesofecuador.com/ameiva_ameiva.html"
+        },
+        {
+          "titulo": "Animal Diversity Web",
+          "url": "https://animaldiversity.org/accounts/Ameiva_ameiva/"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Reptiles of Ecuador, Diet: artrópodes, lagartos (incluindo coespecíficos), anfisbenídeos, caracóis, matéria vegetal; ADW: insetos, aranhas, cupins, outros lagartos, presas maiores com o crescimento."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/575486935/large.jpg",
+          "alt": "Um lagarto esguio, de cauda longa, anda sobre folhas secas no chão da mata. O corpo é marrom, com o dorso esverdeado e listras claras e escuras nas laterais.\n\nFoto: Giovanna Roque de Castro (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/318422212"
+        },
+        "bluesky": {
+          "principal": "🦎 Calango-verde\n🔬 Ameiva ameiva\n🌳 Amazônia · Cerrado · Caatinga · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O cardápio é variado: gafanhotos, baratas, lagartas, caracóis, cobras-de-duas-cabeças e até outros lagartos.",
+          "resposta": "📚 Fonte: Reptiles of Ecuador\nhttps://www.reptilesofecuador.com/ameiva_ameiva.html\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/38913\n📷 Giovanna Roque de Castro (CC BY-SA)"
+        },
+        "x": "🦎 Calango-verde (Ameiva ameiva)\n\n💡 O cardápio é variado: gafanhotos, baratas, lagartas, caracóis, cobras-de-duas-cabeças e até outros lagartos.",
+        "threads": "🦎 Calango-verde\n🔬 Ameiva ameiva\n🌳 Amazônia · Cerrado · Caatinga · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Come sobretudo insetos e aranhas, mas não dispensa pequenos vertebrados, inclusive indivíduos da própria espécie, além de um pouco de matéria vegetal. As presas ficam maiores conforme o lagarto cresce.",
+        "mastodon": "🦎 Calango-verde\n🔬 Ameiva ameiva\n🌳 Amazônia · Cerrado · Caatinga · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Come sobretudo insetos e aranhas, mas não dispensa pequenos vertebrados, inclusive indivíduos da própria espécie, além de um pouco de matéria vegetal. As presas ficam maiores conforme o lagarto cresce.\n\n#BiodiversidadeBrasileira #Répteis #Amazônia",
+        "instagram": "🦎 Calango-verde\n🔬 Ameiva ameiva\n🌳 Amazônia · Cerrado · Caatinga · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Come sobretudo insetos e aranhas, mas não dispensa pequenos vertebrados, inclusive indivíduos da própria espécie, além de um pouco de matéria vegetal. As presas ficam maiores conforme o lagarto cresce.\n\n📚 Fontes:\nReptiles of Ecuador: https://www.reptilesofecuador.com/ameiva_ameiva.html\nAnimal Diversity Web: https://animaldiversity.org/accounts/Ameiva_ameiva/\n📷 Giovanna Roque de Castro (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Répteis #Amazônia"
+      }
+    },
+    {
+      "id": "calango-verde-10",
+      "categoria": "reproducao",
+      "curto": "A fêmea enterra de 1 a 11 ovos em areia ou terra fofa, e eles levam de 4 a 5 meses para eclodir.",
+      "longo": "Não há cuidado com os filhotes: a fêmea investe energia nos ovos e vai embora. Fêmeas maiores botam mais ovos, e no Cerrado uma fêmea pode fazer até três ninhadas por temporada.",
+      "fontes": [
+        {
+          "titulo": "Reptiles of Ecuador",
+          "url": "https://www.reptilesofecuador.com/ameiva_ameiva.html"
+        },
+        {
+          "titulo": "Animal Diversity Web",
+          "url": "https://animaldiversity.org/accounts/Ameiva_ameiva/"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Reptiles of Ecuador: 1 a 11 ovos em ninhos escavados em areia ou solo macio, incubação de 129 a 140 dias; ADW: sem cuidado parental, ninhada aumenta com o tamanho da fêmea, até 3 ninhadas por temporada no Cerrado"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/601886127/large.jpg",
+          "alt": "De frente, entre folhas verdes iluminadas pelo sol, um calango de cabeça esverdeada segura na boca uma lagarta grande e amarelada. Nas laterais do corpo aparecem pintas azul-turquesa.\n\nFoto: Laila Núbia (CC BY), via iNaturalist: https://www.inaturalist.org/observations/331745068"
+        },
+        "bluesky": {
+          "principal": "🦎 Calango-verde\n🔬 Ameiva ameiva\n🌳 Amazônia · Cerrado · Caatinga · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A fêmea enterra de 1 a 11 ovos em areia ou terra fofa, e eles levam de 4 a 5 meses para eclodir.",
+          "resposta": "📚 Fonte: Reptiles of Ecuador\nhttps://www.reptilesofecuador.com/ameiva_ameiva.html\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/38913\n📷 Laila Núbia (CC BY)"
+        },
+        "x": "🦎 Calango-verde (Ameiva ameiva)\n\n💡 A fêmea enterra de 1 a 11 ovos em areia ou terra fofa, e eles levam de 4 a 5 meses para eclodir.",
+        "threads": "🦎 Calango-verde\n🔬 Ameiva ameiva\n🌳 Amazônia · Cerrado · Caatinga · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Não há cuidado com os filhotes: a fêmea investe energia nos ovos e vai embora. Fêmeas maiores botam mais ovos, e no Cerrado uma fêmea pode fazer até três ninhadas por temporada.",
+        "mastodon": "🦎 Calango-verde\n🔬 Ameiva ameiva\n🌳 Amazônia · Cerrado · Caatinga · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Não há cuidado com os filhotes: a fêmea investe energia nos ovos e vai embora. Fêmeas maiores botam mais ovos, e no Cerrado uma fêmea pode fazer até três ninhadas por temporada.\n\n#BiodiversidadeBrasileira #Répteis #Amazônia",
+        "instagram": "🦎 Calango-verde\n🔬 Ameiva ameiva\n🌳 Amazônia · Cerrado · Caatinga · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Não há cuidado com os filhotes: a fêmea investe energia nos ovos e vai embora. Fêmeas maiores botam mais ovos, e no Cerrado uma fêmea pode fazer até três ninhadas por temporada.\n\n📚 Fontes:\nReptiles of Ecuador: https://www.reptilesofecuador.com/ameiva_ameiva.html\nAnimal Diversity Web: https://animaldiversity.org/accounts/Ameiva_ameiva/\n📷 Laila Núbia (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Répteis #Amazônia"
+      }
+    },
+    {
+      "id": "calango-verde-11",
+      "categoria": "cultura",
+      "curto": "Bico-doce, tijubina, jacaré-pinima, sardão-grande: pelo Brasil, esse calango tem uma penca de nomes.",
+      "longo": "O Reptile Database lista também calango-bico-doce, calango-tijibu, tejubina, camaleão-ferro e lagarto-verde.",
+      "fontes": [
+        {
+          "titulo": "The Reptile Database",
+          "url": "https://reptile-database.reptarium.cz/species?genus=Ameiva&species=ameiva"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Reptile Database, nomes em português: Bico-Doce, Calango-Bico-Doce, Calango-Tijibu, Tijibu, Calango, Calango-Verde, Camaleão-Ferro, Jacaré-Pinima, Lagarto, Lagarto-Verde, Sardão-Grande, Tejubina, Tijubina."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/431227082/large.jpg",
+          "alt": "Um calango de perfil, sobre folhas secas, com a língua bifurcada rosada para fora. A cabeça e o dorso são marrons, e a parte de trás do corpo e a cauda são verde-vivo, com fileiras de pintas amarelas nas laterais.\n\nFoto: Carlos Henrique Russi (CC0), via iNaturalist: https://www.inaturalist.org/observations/241923879"
+        },
+        "bluesky": {
+          "principal": "🦎 Calango-verde\n🔬 Ameiva ameiva\n🌳 Amazônia · Cerrado · Caatinga · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Bico-doce, tijubina, jacaré-pinima, sardão-grande: pelo Brasil, esse calango tem uma penca de nomes.",
+          "resposta": "📚 Fonte: The Reptile Database\nhttps://reptile-database.reptarium.cz/species?genus=Ameiva&species=ameiva\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/38913\n📷 Carlos Henrique Russi (CC0)"
+        },
+        "x": "🦎 Calango-verde (Ameiva ameiva)\n\n💡 Bico-doce, tijubina, jacaré-pinima, sardão-grande: pelo Brasil, esse calango tem uma penca de nomes.",
+        "threads": "🦎 Calango-verde\n🔬 Ameiva ameiva\n🌳 Amazônia · Cerrado · Caatinga · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O Reptile Database lista também calango-bico-doce, calango-tijibu, tejubina, camaleão-ferro e lagarto-verde.",
+        "mastodon": "🦎 Calango-verde\n🔬 Ameiva ameiva\n🌳 Amazônia · Cerrado · Caatinga · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O Reptile Database lista também calango-bico-doce, calango-tijibu, tejubina, camaleão-ferro e lagarto-verde.\n\n#BiodiversidadeBrasileira #Répteis #Amazônia",
+        "instagram": "🦎 Calango-verde\n🔬 Ameiva ameiva\n🌳 Amazônia · Cerrado · Caatinga · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O Reptile Database lista também calango-bico-doce, calango-tijibu, tejubina, camaleão-ferro e lagarto-verde.\n\n📚 Fontes:\nThe Reptile Database: https://reptile-database.reptarium.cz/species?genus=Ameiva&species=ameiva\n📷 Carlos Henrique Russi (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Répteis #Amazônia"
+      }
+    },
+    {
+      "id": "calango-verde-12",
+      "categoria": "reproducao",
+      "curto": "Os machos produzem espermatozoides o ano inteiro, e cada população ajusta a época de reprodução ao clima local.",
+      "longo": "Comparando lagartos do Norte, do Nordeste e do Centro-Sul do Brasil, um estudo de 2026 viu que a época dos ovos e dos acasalamentos muda de região para região. Essa flexibilidade pode ajudar a espécie a viver em climas tão diferentes.",
+      "fontes": [
+        {
+          "titulo": "Royal Society Open Science (2026)",
+          "url": "https://doi.org/10.1098/rsos.262126"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Ramalho & Almeida-Santos (2026): espermatogênese contínua, ciclo individual contínuo e populacional sazonal, diferenças entre domínios equatorial (Norte), tropical com seca (Centro-Oeste/Sudeste) e tropical equatorial (Nordeste), plasticidade reprodutiva"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/280159565/large.jpg",
+          "alt": "Um calango toma sol rente ao chão, entre plantinhas e musgo. A cabeça é marrom-acinzentada e manchada, o corpo e a cauda são verdes, e as patas têm tons azul-turquesa.\n\nFoto: Francisco V. Bezerra Neto (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/162050734"
+        },
+        "bluesky": {
+          "principal": "🦎 Calango-verde\n🔬 Ameiva ameiva\n🌳 Amazônia · Cerrado · Caatinga · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Os machos produzem espermatozoides o ano inteiro, e cada população ajusta a época de reprodução ao clima local.",
+          "resposta": "📚 Fonte: Royal Society Open Science (2026)\nhttps://doi.org/10.1098/rsos.262126\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/38913\n📷 Francisco V. Bezerra Neto (CC BY-SA)"
+        },
+        "x": "🦎 Calango-verde (Ameiva ameiva)\n\n💡 Os machos produzem espermatozoides o ano inteiro, e cada população ajusta a época de reprodução ao clima local.",
+        "threads": "🦎 Calango-verde\n🔬 Ameiva ameiva\n🌳 Amazônia · Cerrado · Caatinga · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Comparando lagartos do Norte, do Nordeste e do Centro-Sul do Brasil, um estudo de 2026 viu que a época dos ovos e dos acasalamentos muda de região para região. Essa flexibilidade pode ajudar a espécie a viver em climas tão diferentes.",
+        "mastodon": "🦎 Calango-verde\n🔬 Ameiva ameiva\n🌳 Amazônia · Cerrado · Caatinga · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Comparando lagartos do Norte, do Nordeste e do Centro-Sul do Brasil, um estudo de 2026 viu que a época dos ovos e dos acasalamentos muda de região para região. Essa flexibilidade pode ajudar a espécie a viver em climas tão diferentes.\n\n#BiodiversidadeBrasileira #Répteis #Amazônia",
+        "instagram": "🦎 Calango-verde\n🔬 Ameiva ameiva\n🌳 Amazônia · Cerrado · Caatinga · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Comparando lagartos do Norte, do Nordeste e do Centro-Sul do Brasil, um estudo de 2026 viu que a época dos ovos e dos acasalamentos muda de região para região. Essa flexibilidade pode ajudar a espécie a viver em climas tão diferentes.\n\n📚 Fontes:\nRoyal Society Open Science (2026): https://doi.org/10.1098/rsos.262126\n📷 Francisco V. Bezerra Neto (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Répteis #Amazônia"
+      }
+    },
+    {
+      "id": "calango-verde-13",
+      "categoria": "habitat",
+      "curto": "Gosta de áreas abertas e chega a ficar mais comum onde a floresta amazônica foi aberta pela extração de madeira.",
+      "longo": "Prefere clareiras, bordas e roças a matas fechadas. Na Amazônia brasileira, sua abundância aumentou onde florestas densas viraram ambientes semiabertos com a exploração seletiva de madeira.",
+      "fontes": [
+        {
+          "titulo": "Reptiles of Ecuador",
+          "url": "https://www.reptilesofecuador.com/ameiva_ameiva.html"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Reptiles of Ecuador, Conservation e Natural history: prefere ambientes mais abertos; no Brasil, aumento de abundância com a conversão de florestas densas em semiabertas por exploração seletiva de madeira (Lima et al. 2001)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/575486935/large.jpg",
+          "alt": "Um lagarto esguio, de cauda longa, anda sobre folhas secas no chão da mata. O corpo é marrom, com o dorso esverdeado e listras claras e escuras nas laterais.\n\nFoto: Giovanna Roque de Castro (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/318422212"
+        },
+        "bluesky": {
+          "principal": "🦎 Calango-verde\n🔬 Ameiva ameiva\n🌳 Amazônia · Cerrado · Caatinga · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Gosta de áreas abertas e chega a ficar mais comum onde a floresta amazônica foi aberta pela extração de madeira.",
+          "resposta": "📚 Fonte: Reptiles of Ecuador\nhttps://www.reptilesofecuador.com/ameiva_ameiva.html\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/38913\n📷 Giovanna Roque de Castro (CC BY-SA)"
+        },
+        "x": "🦎 Calango-verde (Ameiva ameiva)\n\n💡 Gosta de áreas abertas e chega a ficar mais comum onde a floresta amazônica foi aberta pela extração de madeira.",
+        "threads": "🦎 Calango-verde\n🔬 Ameiva ameiva\n🌳 Amazônia · Cerrado · Caatinga · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Prefere clareiras, bordas e roças a matas fechadas. Na Amazônia brasileira, sua abundância aumentou onde florestas densas viraram ambientes semiabertos com a exploração seletiva de madeira.",
+        "mastodon": "🦎 Calango-verde\n🔬 Ameiva ameiva\n🌳 Amazônia · Cerrado · Caatinga · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Prefere clareiras, bordas e roças a matas fechadas. Na Amazônia brasileira, sua abundância aumentou onde florestas densas viraram ambientes semiabertos com a exploração seletiva de madeira.\n\n#BiodiversidadeBrasileira #Répteis #Amazônia",
+        "instagram": "🦎 Calango-verde\n🔬 Ameiva ameiva\n🌳 Amazônia · Cerrado · Caatinga · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Prefere clareiras, bordas e roças a matas fechadas. Na Amazônia brasileira, sua abundância aumentou onde florestas densas viraram ambientes semiabertos com a exploração seletiva de madeira.\n\n📚 Fontes:\nReptiles of Ecuador: https://www.reptilesofecuador.com/ameiva_ameiva.html\n📷 Giovanna Roque de Castro (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Répteis #Amazônia"
+      }
+    },
+    {
+      "id": "calango-verde-14",
+      "categoria": "papel-ecologico",
+      "curto": "É presa de pelo menos 12 espécies de serpentes, além de gaviões, jaguatiricas e outros lagartos.",
+      "longo": "Jiboia, muçurana e jararaca-do-norte (Bothrops atrox) estão entre os predadores. Para escapar, conta com cautela e velocidade e, se for pego, pode morder e soltar a cauda.",
+      "fontes": [
+        {
+          "titulo": "Reptiles of Ecuador",
+          "url": "https://www.reptilesofecuador.com/ameiva_ameiva.html"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Reptiles of Ecuador: doze espécies de serpentes (Boa constrictor, Corallus hortulana, Clelia clelia, Drymarchon corais, Bothrops atrox, Xenodon severus...), outros lagartos, gaviões e jaguatiricas; defesa por cautela e velocidade, morde e descarta a cauda."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/601886127/large.jpg",
+          "alt": "De frente, entre folhas verdes iluminadas pelo sol, um calango de cabeça esverdeada segura na boca uma lagarta grande e amarelada. Nas laterais do corpo aparecem pintas azul-turquesa.\n\nFoto: Laila Núbia (CC BY), via iNaturalist: https://www.inaturalist.org/observations/331745068"
+        },
+        "bluesky": {
+          "principal": "🦎 Calango-verde\n🔬 Ameiva ameiva\n🌳 Amazônia · Cerrado · Caatinga · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 É presa de pelo menos 12 espécies de serpentes, além de gaviões, jaguatiricas e outros lagartos.",
+          "resposta": "📚 Fonte: Reptiles of Ecuador\nhttps://www.reptilesofecuador.com/ameiva_ameiva.html\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/38913\n📷 Laila Núbia (CC BY)"
+        },
+        "x": "🦎 Calango-verde (Ameiva ameiva)\n\n💡 É presa de pelo menos 12 espécies de serpentes, além de gaviões, jaguatiricas e outros lagartos.",
+        "threads": "🦎 Calango-verde\n🔬 Ameiva ameiva\n🌳 Amazônia · Cerrado · Caatinga · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Jiboia, muçurana e jararaca-do-norte (Bothrops atrox) estão entre os predadores. Para escapar, conta com cautela e velocidade e, se for pego, pode morder e soltar a cauda.",
+        "mastodon": "🦎 Calango-verde\n🔬 Ameiva ameiva\n🌳 Amazônia · Cerrado · Caatinga · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Jiboia, muçurana e jararaca-do-norte (Bothrops atrox) estão entre os predadores. Para escapar, conta com cautela e velocidade e, se for pego, pode morder e soltar a cauda.\n\n#BiodiversidadeBrasileira #Répteis #Amazônia",
+        "instagram": "🦎 Calango-verde\n🔬 Ameiva ameiva\n🌳 Amazônia · Cerrado · Caatinga · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Jiboia, muçurana e jararaca-do-norte (Bothrops atrox) estão entre os predadores. Para escapar, conta com cautela e velocidade e, se for pego, pode morder e soltar a cauda.\n\n📚 Fontes:\nReptiles of Ecuador: https://www.reptilesofecuador.com/ameiva_ameiva.html\n📷 Laila Núbia (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Répteis #Amazônia"
+      }
+    },
+    {
+      "id": "calango-verde-15",
+      "categoria": "cultura",
+      "curto": "No semiárido, o calango-verde aparece na medicina popular e já foi usado como alimento.",
+      "longo": "Um catálogo de répteis caçados no semiárido brasileiro registra o uso da espécie em remédios caseiros contra infecções, dermatites e picadas de cobra, e o consumo como alimento, em menor escala que o teiú. São registros culturais, não tratamentos comprovados.",
+      "fontes": [
+        {
+          "titulo": "J. Ethnobiol. Ethnomed. (Alves et al., 2012)",
+          "url": "https://doi.org/10.1186/1746-4269-8-27"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Alves et al. (2012), texto completo no Europe PMC (PMC3480920): Ameiva ameiva com usos alimentar e medicinal na Tabela 1; medicina popular contra infecções, dermatites, doenças venéreas e picadas de cobra; consumida em menor escala que Tupinambis merianae"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/431227082/large.jpg",
+          "alt": "Um calango de perfil, sobre folhas secas, com a língua bifurcada rosada para fora. A cabeça e o dorso são marrons, e a parte de trás do corpo e a cauda são verde-vivo, com fileiras de pintas amarelas nas laterais.\n\nFoto: Carlos Henrique Russi (CC0), via iNaturalist: https://www.inaturalist.org/observations/241923879"
+        },
+        "bluesky": {
+          "principal": "🦎 Calango-verde\n🔬 Ameiva ameiva\n🌳 Amazônia · Cerrado · Caatinga · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 No semiárido, o calango-verde aparece na medicina popular e já foi usado como alimento.",
+          "resposta": "📚 Fonte: J. Ethnobiol. Ethnomed. (Alves et al., 2012)\nhttps://doi.org/10.1186/1746-4269-8-27\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/38913\n📷 Carlos Henrique Russi (CC0)"
+        },
+        "x": "🦎 Calango-verde (Ameiva ameiva)\n\n💡 No semiárido, o calango-verde aparece na medicina popular e já foi usado como alimento.",
+        "threads": "🦎 Calango-verde\n🔬 Ameiva ameiva\n🌳 Amazônia · Cerrado · Caatinga · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Um catálogo de répteis caçados no semiárido brasileiro registra o uso da espécie em remédios caseiros contra infecções, dermatites e picadas de cobra, e o consumo como alimento, em menor escala que o teiú. São registros culturais, não tratamentos comprovados.",
+        "mastodon": "🦎 Calango-verde\n🔬 Ameiva ameiva\n🌳 Amazônia · Cerrado · Caatinga · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Um catálogo de répteis caçados no semiárido brasileiro registra o uso da espécie em remédios caseiros contra infecções, dermatites e picadas de cobra, e o consumo como alimento, em menor escala que o teiú. São registros culturais, não tratamentos comprovados.\n\n#BiodiversidadeBrasileira #Répteis #Amazônia",
+        "instagram": "🦎 Calango-verde\n🔬 Ameiva ameiva\n🌳 Amazônia · Cerrado · Caatinga · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Um catálogo de répteis caçados no semiárido brasileiro registra o uso da espécie em remédios caseiros contra infecções, dermatites e picadas de cobra, e o consumo como alimento, em menor escala que o teiú. São registros culturais, não tratamentos comprovados.\n\n📚 Fontes:\nJ. Ethnobiol. Ethnomed. (Alves et al., 2012): https://doi.org/10.1186/1746-4269-8-27\n📷 Carlos Henrique Russi (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Répteis #Amazônia"
+      }
+    },
+    {
+      "id": "calango-verde-16",
+      "categoria": "ciencia",
+      "curto": "O que se chama de Ameiva ameiva é, na verdade, um complexo de espécies parecidas que a ciência ainda está separando.",
+      "longo": "Em 2011, uma revisão reconheceu quatro espécies onde antes se via só uma na Venezuela, e formas antes tratadas como subespécies viraram espécies próprias. As populações brasileiras ainda podem render novidades.",
+      "fontes": [
+        {
+          "titulo": "The Reptile Database",
+          "url": "https://reptile-database.reptarium.cz/species?genus=Ameiva&species=ameiva"
+        },
+        {
+          "titulo": "Reptiles of Ecuador",
+          "url": "https://www.reptilesofecuador.com/ameiva_ameiva.html"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Reptile Database: Ugueto & Harvey (2011) 'Revision of Ameiva ameiva... in Venezuela: Recognition of Four Species', praesignis e atrigularis elevadas a espécie; Reptiles of Ecuador: atualmente considerada um complexo de espécies"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/280159565/large.jpg",
+          "alt": "Um calango toma sol rente ao chão, entre plantinhas e musgo. A cabeça é marrom-acinzentada e manchada, o corpo e a cauda são verdes, e as patas têm tons azul-turquesa.\n\nFoto: Francisco V. Bezerra Neto (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/162050734"
+        },
+        "bluesky": {
+          "principal": "🦎 Calango-verde\n🔬 Ameiva ameiva\n🌳 Amazônia · Cerrado · Caatinga · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O que se chama de Ameiva ameiva é, na verdade, um complexo de espécies parecidas que a ciência ainda está separando.",
+          "resposta": "📚 Fonte: The Reptile Database\nhttps://reptile-database.reptarium.cz/species?genus=Ameiva&species=ameiva\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/38913\n📷 Francisco V. Bezerra Neto (CC BY-SA)"
+        },
+        "x": "🦎 Calango-verde (Ameiva ameiva)\n\n💡 O que se chama de Ameiva ameiva é, na verdade, um complexo de espécies parecidas que a ciência ainda está separando.",
+        "threads": "🦎 Calango-verde\n🔬 Ameiva ameiva\n🌳 Amazônia · Cerrado · Caatinga · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Em 2011, uma revisão reconheceu quatro espécies onde antes se via só uma na Venezuela, e formas antes tratadas como subespécies viraram espécies próprias. As populações brasileiras ainda podem render novidades.",
+        "mastodon": "🦎 Calango-verde\n🔬 Ameiva ameiva\n🌳 Amazônia · Cerrado · Caatinga · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Em 2011, uma revisão reconheceu quatro espécies onde antes se via só uma na Venezuela, e formas antes tratadas como subespécies viraram espécies próprias. As populações brasileiras ainda podem render novidades.\n\n#BiodiversidadeBrasileira #Répteis #Amazônia",
+        "instagram": "🦎 Calango-verde\n🔬 Ameiva ameiva\n🌳 Amazônia · Cerrado · Caatinga · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Em 2011, uma revisão reconheceu quatro espécies onde antes se via só uma na Venezuela, e formas antes tratadas como subespécies viraram espécies próprias. As populações brasileiras ainda podem render novidades.\n\n📚 Fontes:\nThe Reptile Database: https://reptile-database.reptarium.cz/species?genus=Ameiva&species=ameiva\nReptiles of Ecuador: https://www.reptilesofecuador.com/ameiva_ameiva.html\n📷 Francisco V. Bezerra Neto (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Répteis #Amazônia"
+      }
+    },
+    {
+      "id": "calango-verde-17",
+      "categoria": "curiosidade",
+      "curto": "Levado por gente, o calango-verde formou populações no sul da Flórida, nos Estados Unidos.",
+      "longo": "A espécie é nativa da América do Sul e do Panamá, mas foi introduzida na Flórida, onde se estabeleceu. A mesma revisão de 2011 estudou a origem dessas populações introduzidas.",
+      "fontes": [
+        {
+          "titulo": "The Reptile Database",
+          "url": "https://reptile-database.reptarium.cz/species?genus=Ameiva&species=ameiva"
+        },
+        {
+          "titulo": "Animal Diversity Web",
+          "url": "https://animaldiversity.org/accounts/Ameiva_ameiva/"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Reptile Database: introduzida no sul da Flórida; título de Ugueto & Harvey 2011 inclui 'Status of Introduced Populations in Southern Florida'; ADW: introduzida recentemente na Flórida"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/575486935/large.jpg",
+          "alt": "Um lagarto esguio, de cauda longa, anda sobre folhas secas no chão da mata. O corpo é marrom, com o dorso esverdeado e listras claras e escuras nas laterais.\n\nFoto: Giovanna Roque de Castro (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/318422212"
+        },
+        "bluesky": {
+          "principal": "🦎 Calango-verde\n🔬 Ameiva ameiva\n🌳 Amazônia · Cerrado · Caatinga · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Levado por gente, o calango-verde formou populações no sul da Flórida, nos Estados Unidos.",
+          "resposta": "📚 Fonte: The Reptile Database\nhttps://reptile-database.reptarium.cz/species?genus=Ameiva&species=ameiva\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/38913\n📷 Giovanna Roque de Castro (CC BY-SA)"
+        },
+        "x": "🦎 Calango-verde (Ameiva ameiva)\n\n💡 Levado por gente, o calango-verde formou populações no sul da Flórida, nos Estados Unidos.",
+        "threads": "🦎 Calango-verde\n🔬 Ameiva ameiva\n🌳 Amazônia · Cerrado · Caatinga · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A espécie é nativa da América do Sul e do Panamá, mas foi introduzida na Flórida, onde se estabeleceu. A mesma revisão de 2011 estudou a origem dessas populações introduzidas.",
+        "mastodon": "🦎 Calango-verde\n🔬 Ameiva ameiva\n🌳 Amazônia · Cerrado · Caatinga · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A espécie é nativa da América do Sul e do Panamá, mas foi introduzida na Flórida, onde se estabeleceu. A mesma revisão de 2011 estudou a origem dessas populações introduzidas.\n\n#BiodiversidadeBrasileira #Répteis #Amazônia",
+        "instagram": "🦎 Calango-verde\n🔬 Ameiva ameiva\n🌳 Amazônia · Cerrado · Caatinga · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A espécie é nativa da América do Sul e do Panamá, mas foi introduzida na Flórida, onde se estabeleceu. A mesma revisão de 2011 estudou a origem dessas populações introduzidas.\n\n📚 Fontes:\nThe Reptile Database: https://reptile-database.reptarium.cz/species?genus=Ameiva&species=ameiva\nAnimal Diversity Web: https://animaldiversity.org/accounts/Ameiva_ameiva/\n📷 Giovanna Roque de Castro (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Répteis #Amazônia"
+      }
+    },
+    {
+      "id": "calango-verde-18",
+      "categoria": "conservacao",
+      "curto": "Não está ameaçado no Brasil, e cerca de metade da área onde vive na Amazônia brasileira fica em áreas protegidas.",
+      "longo": "A avaliação nacional o considera Pouco Preocupante, e a IUCN também. É comum, tem distribuição ampla e tolera ambientes alterados.",
+      "fontes": [
+        {
+          "titulo": "ICMBio – Livro Vermelho (via SiBBr)",
+          "url": "https://specieslist.sibbr.gov.br/speciesListItem/list/drt1572557301581"
+        },
+        {
+          "titulo": "Reptiles of Ecuador",
+          "url": "https://www.reptilesofecuador.com/ameiva_ameiva.html"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "SiBBr: LC (2014, ICMBio); Reptiles of Ecuador, Conservation: LC na IUCN, ampla distribuição e abundância, cerca de metade da ocorrência na Amazônia brasileira em áreas protegidas."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/601886127/large.jpg",
+          "alt": "De frente, entre folhas verdes iluminadas pelo sol, um calango de cabeça esverdeada segura na boca uma lagarta grande e amarelada. Nas laterais do corpo aparecem pintas azul-turquesa.\n\nFoto: Laila Núbia (CC BY), via iNaturalist: https://www.inaturalist.org/observations/331745068"
+        },
+        "bluesky": {
+          "principal": "🦎 Calango-verde\n🔬 Ameiva ameiva\n🌳 Amazônia · Cerrado · Caatinga · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Não está ameaçado no Brasil, e cerca de metade da área onde vive na Amazônia brasileira fica em áreas protegidas.",
+          "resposta": "📚 Fonte: ICMBio – Livro Vermelho (via SiBBr)\nhttps://specieslist.sibbr.gov.br/speciesListItem/list/drt1572557301581\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/38913\n📷 Laila Núbia (CC BY)"
+        },
+        "x": "🦎 Calango-verde (Ameiva ameiva)\n\n💡 Não está ameaçado no Brasil, e cerca de metade da área onde vive na Amazônia brasileira fica em áreas protegidas.",
+        "threads": "🦎 Calango-verde\n🔬 Ameiva ameiva\n🌳 Amazônia · Cerrado · Caatinga · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A avaliação nacional o considera Pouco Preocupante, e a IUCN também. É comum, tem distribuição ampla e tolera ambientes alterados.",
+        "mastodon": "🦎 Calango-verde\n🔬 Ameiva ameiva\n🌳 Amazônia · Cerrado · Caatinga · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A avaliação nacional o considera Pouco Preocupante, e a IUCN também. É comum, tem distribuição ampla e tolera ambientes alterados.\n\n#BiodiversidadeBrasileira #Répteis #Amazônia",
+        "instagram": "🦎 Calango-verde\n🔬 Ameiva ameiva\n🌳 Amazônia · Cerrado · Caatinga · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A avaliação nacional o considera Pouco Preocupante, e a IUCN também. É comum, tem distribuição ampla e tolera ambientes alterados.\n\n📚 Fontes:\nICMBio – Livro Vermelho (via SiBBr): https://specieslist.sibbr.gov.br/speciesListItem/list/drt1572557301581\nReptiles of Ecuador: https://www.reptilesofecuador.com/ameiva_ameiva.html\n📷 Laila Núbia (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Répteis #Amazônia"
+      }
+    },
+    {
+      "id": "calango-verde-19",
+      "categoria": "como-ajudar",
+      "curto": "Não compre lagarto silvestre como bicho de estimação: ter ou vender animal silvestre sem licença é crime.",
+      "longo": "O calango-verde é procurado no comércio de pets por causa das cores dos machos. No Brasil, a Lei de Crimes Ambientais pune quem vende, compra ou mantém animais silvestres sem autorização.",
+      "fontes": [
+        {
+          "titulo": "Lei 9.605/1998",
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l9605.htm"
+        },
+        {
+          "titulo": "Animal Diversity Web",
+          "url": "https://animaldiversity.org/accounts/Ameiva_ameiva/"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Lei 9.605/1998, art. 29, §1º, III; ADW, Economic Importance: mantida no comércio de animais de estimação"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/431227082/large.jpg",
+          "alt": "Um calango de perfil, sobre folhas secas, com a língua bifurcada rosada para fora. A cabeça e o dorso são marrons, e a parte de trás do corpo e a cauda são verde-vivo, com fileiras de pintas amarelas nas laterais.\n\nFoto: Carlos Henrique Russi (CC0), via iNaturalist: https://www.inaturalist.org/observations/241923879"
+        },
+        "bluesky": {
+          "principal": "🦎 Calango-verde\n🔬 Ameiva ameiva\n🌳 Amazônia · Cerrado · Caatinga · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Não compre lagarto silvestre como bicho de estimação: ter ou vender animal silvestre sem licença é crime.",
+          "resposta": "📚 Fonte: Lei 9.605/1998\nhttps://www.planalto.gov.br/ccivil_03/leis/l9605.htm\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/38913\n📷 Carlos Henrique Russi (CC0)"
+        },
+        "x": "🦎 Calango-verde (Ameiva ameiva)\n\n💡 Não compre lagarto silvestre como bicho de estimação: ter ou vender animal silvestre sem licença é crime.",
+        "threads": "🦎 Calango-verde\n🔬 Ameiva ameiva\n🌳 Amazônia · Cerrado · Caatinga · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O calango-verde é procurado no comércio de pets por causa das cores dos machos. No Brasil, a Lei de Crimes Ambientais pune quem vende, compra ou mantém animais silvestres sem autorização.",
+        "mastodon": "🦎 Calango-verde\n🔬 Ameiva ameiva\n🌳 Amazônia · Cerrado · Caatinga · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O calango-verde é procurado no comércio de pets por causa das cores dos machos. No Brasil, a Lei de Crimes Ambientais pune quem vende, compra ou mantém animais silvestres sem autorização.\n\n#BiodiversidadeBrasileira #Répteis #Amazônia",
+        "instagram": "🦎 Calango-verde\n🔬 Ameiva ameiva\n🌳 Amazônia · Cerrado · Caatinga · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O calango-verde é procurado no comércio de pets por causa das cores dos machos. No Brasil, a Lei de Crimes Ambientais pune quem vende, compra ou mantém animais silvestres sem autorização.\n\n📚 Fontes:\nLei 9.605/1998: https://www.planalto.gov.br/ccivil_03/leis/l9605.htm\nAnimal Diversity Web: https://animaldiversity.org/accounts/Ameiva_ameiva/\n📷 Carlos Henrique Russi (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Répteis #Amazônia"
+      }
+    }
+  ],
+  "atualizado_em": "2026-12-10",
+  "inaturalist_taxon_id": 38913,
+  "ids": {
+    "jbrj": "26092",
+    "inaturalist": 38913,
+    "wikidata": "Q461237"
+  },
+  "ficha": {
+    "medidas": [
+      {
+        "atributo": "peso",
+        "valor": 68,
+        "unidade": "g",
+        "fontes": [
+          {
+            "titulo": "AnAge",
+            "url": "https://genomics.senescence.info/species/dataset.zip",
+            "licenca": "CC BY 3.0 (termos do HAGR: livre para qualquer fim, citando o HAGR)",
+            "versao": "Build 15 (03/07/2023)"
+          }
+        ],
+        "origem": "base"
+      },
+      {
+        "atributo": "peso_maximo",
+        "valor": 298.6,
+        "unidade": "g",
+        "nota": "estimada por equação alométrica comprimento→massa (Feldman et al. 2016, equação de Teiidae); não é pesagem",
+        "fontes": [
+          {
+            "titulo": "SquamBase",
+            "url": "https://doi.org/10.5061/dryad.76hdr7t3b",
+            "licenca": "CC0 1.0 (Dryad/Zenodo)",
+            "versao": "1.0 (Dryad, 31/01/2024; cópia no Zenodo 10602503)"
+          }
+        ],
+        "origem": "base"
+      },
+      {
+        "atributo": "comprimento_rostro_cloaca",
+        "valor": 21,
+        "unidade": "cm",
+        "nota": "convertido de mm",
+        "fontes": [
+          {
+            "titulo": "SquamBase",
+            "url": "https://doi.org/10.5061/dryad.76hdr7t3b",
+            "licenca": "CC0 1.0 (Dryad/Zenodo)",
+            "versao": "1.0 (Dryad, 31/01/2024; cópia no Zenodo 10602503)"
+          }
+        ],
+        "origem": "base"
+      },
+      {
+        "atributo": "longevidade",
+        "valor": 4.6,
+        "unidade": "anos",
+        "nota": "origem do registro: cativeiro; qualidade dos dados aceitável; amostra pequena",
+        "fontes": [
+          {
+            "titulo": "AnAge",
+            "url": "https://genomics.senescence.info/species/dataset.zip",
+            "licenca": "CC BY 3.0 (termos do HAGR: livre para qualquer fim, citando o HAGR)",
+            "versao": "Build 15 (03/07/2023)"
+          }
+        ],
+        "origem": "base"
+      },
+      {
+        "atributo": "incubacao",
+        "valor": 152,
+        "unidade": "dias",
+        "fontes": [
+          {
+            "titulo": "AnAge",
+            "url": "https://genomics.senescence.info/species/dataset.zip",
+            "licenca": "CC BY 3.0 (termos do HAGR: livre para qualquer fim, citando o HAGR)",
+            "versao": "Build 15 (03/07/2023)"
+          }
+        ],
+        "origem": "base"
+      },
+      {
+        "atributo": "filhotes_por_ninhada",
+        "valor": 5.25,
+        "unidade": "ovos ou filhotes por ninhada",
+        "nota": "média da faixa 2.5–8 da fonte",
+        "fontes": [
+          {
+            "titulo": "SquamBase",
+            "url": "https://doi.org/10.5061/dryad.76hdr7t3b",
+            "licenca": "CC0 1.0 (Dryad/Zenodo)",
+            "versao": "1.0 (Dryad, 31/01/2024; cópia no Zenodo 10602503)"
+          }
+        ],
+        "origem": "base"
+      }
+    ],
+    "dieta": {
+      "valor": "carnívoro",
+      "fontes": [
+        {
+          "titulo": "SquamBase",
+          "url": "https://doi.org/10.5061/dryad.76hdr7t3b",
+          "licenca": "CC0 1.0 (Dryad/Zenodo)",
+          "versao": "1.0 (Dryad, 31/01/2024; cópia no Zenodo 10602503)"
+        }
+      ],
+      "origem": "base"
+    },
+    "habitat": {
+      "valor": "terrestre",
+      "fontes": [
+        {
+          "titulo": "SquamBase",
+          "url": "https://doi.org/10.5061/dryad.76hdr7t3b",
+          "licenca": "CC0 1.0 (Dryad/Zenodo)",
+          "versao": "1.0 (Dryad, 31/01/2024; cópia no Zenodo 10602503)"
+        }
+      ],
+      "origem": "base"
+    },
+    "atividade": {
+      "valor": "diurna",
+      "fontes": [
+        {
+          "titulo": "SquamBase",
+          "url": "https://doi.org/10.5061/dryad.76hdr7t3b",
+          "licenca": "CC0 1.0 (Dryad/Zenodo)",
+          "versao": "1.0 (Dryad, 31/01/2024; cópia no Zenodo 10602503)"
+        }
+      ],
+      "nota": "categoria única da fonte (Diurnal/Nocturnal/Cathemeral/Crepuscular): falso = não é a principal",
+      "origem": "base"
+    },
+    "verificacao": {
+      "status": "pendente",
+      "nota": "Preenchida por script (lotes/enriquecer.mjs) a partir de fontes/base/atributos.jsonl; valores das bases citadas, ainda não conferidos.",
+      "origem": "base"
+    }
+  }
+}

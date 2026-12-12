@@ -1,0 +1,654 @@
+{
+  "id": "mangue-vermelho",
+  "nome": "mangue-vermelho",
+  "artigo": "o",
+  "cientifico": "Rhizophora mangle",
+  "grupo": "arvore",
+  "emoji": "🌳",
+  "tipo": "conhecida",
+  "outros_nomes": [
+    "mangueiro (Bragança, PA)"
+  ],
+  "biomas": [
+    "Amazônia",
+    "Caatinga",
+    "Mata Atlântica",
+    "Marinho-costeiro"
+  ],
+  "endemica_brasil": false,
+  "status_brasil": {
+    "sigla": "NE",
+    "fonte": {
+      "titulo": "Portaria GM/MMA 1.783/2026",
+      "url": "https://dados.mma.gov.br/dataset/41a79b71-445f-4a6a-8c70-d46af991292a/resource/c724ad59-cf6d-4cf8-a513-997e927260e2/download/portaria_gm_mma_1783_2026_dou.pdf"
+    },
+    "nota": "Não consta da lista nacional da flora ameaçada (Portaria GM/MMA 1.783/2026): nenhuma Rhizophora no texto extraído do anexo (lotes/fotos-tmp/_ag_onda02_erva4/p1783.txt). Sem avaliação nacional LC aberta (o CNCFlora e a Flora e Funga exigem JavaScript/antibot), por isso NE. O PAN Manguezal (ICMBio, 2015) lista a espécie como de importância socioeconômica, sem categoria de ameaça. Nome científico aceito e distribuição (AP a SC, 16 estados; domínios Amazônia, Caatinga e Mata Atlântica; vegetação Manguezal, Restinga, Vegetação Aquática; não endêmica) conferidos no recorte local da Flora e Funga do Brasil (fontes/base/jbrj.jsonl e jbrj-cache/flora, id FB13821). Acrescentei 'Marinho-costeiro' aos biomas porque a espécie vive nos manguezais da costa, na zona entremarés."
+  },
+  "fotos": [
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/732312994/large.jpg",
+      "autor": "zebedeugalinha",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/399161198",
+      "largura": 2048,
+      "altura": 1536,
+      "descricao": "Galhos com folhas verdes e lisas pendem sobre um emaranhado de rizóforos finos e retos que descem até a lama de um manguezal. No chão lamacento há folhas caídas e uma poça rasa de água."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/412716131/large.jpeg",
+      "autor": "Fernando",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/232315611",
+      "largura": 2048,
+      "altura": 1542,
+      "descricao": "Árvores de mangue-vermelho à beira d'água, com muitos rizóforos em arco saindo dos troncos e chegando ao chão. Ao fundo aparece a água clara da baía, e no chão de lama há restos de madeira e lixo plástico."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/472315845/large.jpg",
+      "autor": "Clarice Dorocinski",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/262963206",
+      "largura": 2048,
+      "altura": 1536,
+      "descricao": "Close de ramos com folhas ovais, grossas e brilhantes, verde-escuras. Algumas folhas estão amarelas, com manchas marrons nas pontas."
+    }
+  ],
+  "fatos": [
+    {
+      "id": "mangue-vermelho-01",
+      "categoria": "reproducao",
+      "curto": "A semente germina ainda presa à árvore, e a muda pode chegar a 30 cm antes de se soltar.",
+      "longo": "Isso se chama viviparidade. O que cai da árvore é o propágulo, em forma de lança, e um estudo de 2019 mostrou que ele é caule de ponta a ponta, sem raiz.",
+      "fontes": [
+        {
+          "titulo": "Flora Fanerogâmica do Estado de São Paulo",
+          "url": "https://www.infraestruturameioambiente.sp.gov.br/institutodebotanica/wp-content/uploads/sites/235/2016/02/Rhizophoraceae.pdf",
+          "trecho": "embrião com hipocótilo atingindo até 30cm antes de se desprender da planta-mãe",
+          "acessado_em": "2026-12-10"
+        },
+        {
+          "titulo": "Anais da Academia Brasileira de Ciências (Menezes, 2019)",
+          "url": "https://www.scielo.br/j/aabc/a/5ZRMyvNxtK73KDdWT54dcsK/?lang=en",
+          "trecho": "It has been verified that the propagule is stem from end to end and does not present radicle",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Flora Fanerogâmica de SP (Souza & Magossi 2002): semente 'germinando dentro do fruto ainda preso na planta' (viviparidade) e hipocótilo até 30 cm; Menezes 2019 (resumo): propágulos 'in the form of spears', caule de ponta a ponta, sem radícula"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/732312994/large.jpg",
+          "alt": "Galhos com folhas verdes e lisas pendem sobre um emaranhado de rizóforos finos e retos que descem até a lama de um manguezal. No chão lamacento há folhas caídas e uma poça rasa de água.\n\nFoto: zebedeugalinha (CC BY), via iNaturalist: https://www.inaturalist.org/observations/399161198"
+        },
+        "bluesky": {
+          "principal": "🌳 Mangue-vermelho\n🔬 Rhizophora mangle\n🌳 Amazônia · Caatinga · Mata Atlântica · Marinho-costeiro\n\n💡 A semente germina ainda presa à árvore, e a muda pode chegar a 30 cm antes de se soltar.",
+          "resposta": "📚 Fonte: Flora Fanerogâmica do Estado de São Paulo\nhttps://www.infraestruturameioambiente.sp.gov.br/institutodebotanica/wp-content/uploads/sites/235/2016/02/Rhizophoraceae.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/60335\n📷 zebedeugalinha (CC BY)"
+        },
+        "x": "🌳 Mangue-vermelho (Rhizophora mangle)\n\n💡 A semente germina ainda presa à árvore, e a muda pode chegar a 30 cm antes de se soltar.",
+        "threads": "🌳 Mangue-vermelho\n🔬 Rhizophora mangle\n🌳 Amazônia · Caatinga · Mata Atlântica · Marinho-costeiro\n\n💡 Isso se chama viviparidade. O que cai da árvore é o propágulo, em forma de lança, e um estudo de 2019 mostrou que ele é caule de ponta a ponta, sem raiz.",
+        "mastodon": "🌳 Mangue-vermelho\n🔬 Rhizophora mangle\n🌳 Amazônia · Caatinga · Mata Atlântica · Marinho-costeiro\n\n💡 Isso se chama viviparidade. O que cai da árvore é o propágulo, em forma de lança, e um estudo de 2019 mostrou que ele é caule de ponta a ponta, sem raiz.\n\n#BiodiversidadeBrasileira #Árvores #Amazônia",
+        "instagram": "🌳 Mangue-vermelho\n🔬 Rhizophora mangle\n🌳 Amazônia · Caatinga · Mata Atlântica · Marinho-costeiro\n\n💡 Isso se chama viviparidade. O que cai da árvore é o propágulo, em forma de lança, e um estudo de 2019 mostrou que ele é caule de ponta a ponta, sem raiz.\n\n📚 Fontes:\nFlora Fanerogâmica do Estado de São Paulo: https://www.infraestruturameioambiente.sp.gov.br/institutodebotanica/wp-content/uploads/sites/235/2016/02/Rhizophoraceae.pdf\nAnais da Academia Brasileira de Ciências (Menezes, 2019): https://www.scielo.br/j/aabc/a/5ZRMyvNxtK73KDdWT54dcsK/?lang=en\n📷 zebedeugalinha (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Amazônia"
+      }
+    },
+    {
+      "id": "mangue-vermelho-02",
+      "categoria": "curiosidade",
+      "curto": "As 'raízes' em arco que escoram o mangue-vermelho são, na verdade, caules que crescem para baixo: os rizóforos.",
+      "longo": "A botânica Nanuza de Menezes mostrou isso em 2006 e chamou essas estruturas de rizóforos. Ela registrou raízes adventícias saindo da ponta deles, o que não seria possível se fossem raízes.",
+      "fontes": [
+        {
+          "titulo": "Anais da Academia Brasileira de Ciências (Menezes, 2019)",
+          "url": "https://www.scielo.br/j/aabc/a/5ZRMyvNxtK73KDdWT54dcsK/?lang=en",
+          "trecho": "the so-called “stilt roots” or “prop roots” in R. mangle of previous authors are in reality stems with positive geotropism, which she called rhizophores",
+          "acessado_em": "2026-12-10"
+        },
+        {
+          "titulo": "Flora Fanerogâmica do Estado de São Paulo",
+          "url": "https://www.infraestruturameioambiente.sp.gov.br/institutodebotanica/wp-content/uploads/sites/235/2016/02/Rhizophoraceae.pdf",
+          "trecho": "Árvores 2,5-4m, com eixos caulinares com geotropismo positivo (rizóforos)",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Menezes 2019 (Introdução), citando Menezes 2006: rizóforos e duas raízes adventícias na extremidade do rizóforo secundário; a Flora de SP também descreve 'eixos caulinares com geotropismo positivo'"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/412716131/large.jpeg",
+          "alt": "Árvores de mangue-vermelho à beira d'água, com muitos rizóforos em arco saindo dos troncos e chegando ao chão. Ao fundo aparece a água clara da baía, e no chão de lama há restos de madeira e lixo plástico.\n\nFoto: Fernando (CC BY), via iNaturalist: https://www.inaturalist.org/observations/232315611"
+        },
+        "bluesky": {
+          "principal": "🌳 Mangue-vermelho\n🔬 Rhizophora mangle\n🌳 Amazônia · Caatinga · Mata Atlântica · Marinho-costeiro\n\n💡 As 'raízes' em arco que escoram o mangue-vermelho são, na verdade, caules que crescem para baixo: os rizóforos.",
+          "resposta": "📚 Fonte: Anais da Academia Brasileira de Ciências (Menezes, 2019)\nhttps://www.scielo.br/j/aabc/a/5ZRMyvNxtK73KDdWT54dcsK/?lang=en\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/60335\n📷 Fernando (CC BY)"
+        },
+        "x": "🌳 Mangue-vermelho (Rhizophora mangle)\n\n💡 As 'raízes' em arco que escoram o mangue-vermelho são, na verdade, caules que crescem para baixo: os rizóforos.",
+        "threads": "🌳 Mangue-vermelho\n🔬 Rhizophora mangle\n🌳 Amazônia · Caatinga · Mata Atlântica · Marinho-costeiro\n\n💡 A botânica Nanuza de Menezes mostrou isso em 2006 e chamou essas estruturas de rizóforos. Ela registrou raízes adventícias saindo da ponta deles, o que não seria possível se fossem raízes.",
+        "mastodon": "🌳 Mangue-vermelho\n🔬 Rhizophora mangle\n🌳 Amazônia · Caatinga · Mata Atlântica · Marinho-costeiro\n\n💡 A botânica Nanuza de Menezes mostrou isso em 2006 e chamou essas estruturas de rizóforos. Ela registrou raízes adventícias saindo da ponta deles, o que não seria possível se fossem raízes.\n\n#BiodiversidadeBrasileira #Árvores #Amazônia",
+        "instagram": "🌳 Mangue-vermelho\n🔬 Rhizophora mangle\n🌳 Amazônia · Caatinga · Mata Atlântica · Marinho-costeiro\n\n💡 A botânica Nanuza de Menezes mostrou isso em 2006 e chamou essas estruturas de rizóforos. Ela registrou raízes adventícias saindo da ponta deles, o que não seria possível se fossem raízes.\n\n📚 Fontes:\nAnais da Academia Brasileira de Ciências (Menezes, 2019): https://www.scielo.br/j/aabc/a/5ZRMyvNxtK73KDdWT54dcsK/?lang=en\nFlora Fanerogâmica do Estado de São Paulo: https://www.infraestruturameioambiente.sp.gov.br/institutodebotanica/wp-content/uploads/sites/235/2016/02/Rhizophoraceae.pdf\n📷 Fernando (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Amazônia"
+      }
+    },
+    {
+      "id": "mangue-vermelho-03",
+      "categoria": "cultura",
+      "curto": "As panelas de barro de Goiabeiras, em Vitória (ES), são pintadas com uma tinta feita da casca do mangue-vermelho.",
+      "longo": "A casca, rica em tanino, fica de molho na água de 2 a 4 dias até virar uma tinta avermelhada, usada para pintar e principalmente impermeabilizar as panelas. O modo de fazer essas panelas foi o primeiro patrimônio cultural imaterial do Brasil.",
+      "fontes": [
+        {
+          "titulo": "Revista Guará – UFES (Almeida et al.)",
+          "url": "https://periodicos.ufes.br/guara/article/download/40789/29001/147871",
+          "trecho": "são artesãs tradicionais que utilizam cascas da árvore Rhizophora mangle para pintar panelas de barro",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "artigo 'Educação ambiental junto às Paneleiras de Goiabeiras' (Revista Guará, UFES): resumo, nota 2 (casca macerada 2 a 4 dias, tinta avermelhada para pintar e impermeabilizar) e Introdução (registro do IPHAN em 2002; 'primeiro patrimônio cultural imaterial brasileiro')"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/472315845/large.jpg",
+          "alt": "Close de ramos com folhas ovais, grossas e brilhantes, verde-escuras. Algumas folhas estão amarelas, com manchas marrons nas pontas.\n\nFoto: Clarice Dorocinski (CC BY), via iNaturalist: https://www.inaturalist.org/observations/262963206"
+        },
+        "bluesky": {
+          "principal": "🌳 Mangue-vermelho\n🔬 Rhizophora mangle\n🌳 Amazônia · Caatinga · Mata Atlântica · Marinho-costeiro\n\n💡 As panelas de barro de Goiabeiras, em Vitória (ES), são pintadas com uma tinta feita da casca do mangue-vermelho.",
+          "resposta": "📚 Fonte: Revista Guará – UFES (Almeida et al.)\nhttps://periodicos.ufes.br/guara/article/download/40789/29001/147871\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/60335\n📷 Clarice Dorocinski (CC BY)"
+        },
+        "x": "🌳 Mangue-vermelho (Rhizophora mangle)\n\n💡 As panelas de barro de Goiabeiras, em Vitória (ES), são pintadas com uma tinta feita da casca do mangue-vermelho.",
+        "threads": "🌳 Mangue-vermelho\n🔬 Rhizophora mangle\n🌳 Amazônia · Caatinga · Mata Atlântica · Marinho-costeiro\n\n💡 A casca, rica em tanino, fica de molho na água de 2 a 4 dias até virar uma tinta avermelhada, usada para pintar e principalmente impermeabilizar as panelas. O modo de fazer essas panelas foi o primeiro patrimônio cultural imaterial do Brasil.",
+        "mastodon": "🌳 Mangue-vermelho\n🔬 Rhizophora mangle\n🌳 Amazônia · Caatinga · Mata Atlântica · Marinho-costeiro\n\n💡 A casca, rica em tanino, fica de molho na água de 2 a 4 dias até virar uma tinta avermelhada, usada para pintar e principalmente impermeabilizar as panelas. O modo de fazer essas panelas foi o primeiro patrimônio cultural imaterial do Brasil.\n\n#BiodiversidadeBrasileira #Árvores #Amazônia",
+        "instagram": "🌳 Mangue-vermelho\n🔬 Rhizophora mangle\n🌳 Amazônia · Caatinga · Mata Atlântica · Marinho-costeiro\n\n💡 A casca, rica em tanino, fica de molho na água de 2 a 4 dias até virar uma tinta avermelhada, usada para pintar e principalmente impermeabilizar as panelas. O modo de fazer essas panelas foi o primeiro patrimônio cultural imaterial do Brasil.\n\n📚 Fontes:\nRevista Guará – UFES (Almeida et al.): https://periodicos.ufes.br/guara/article/download/40789/29001/147871\n📷 Clarice Dorocinski (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Amazônia"
+      }
+    },
+    {
+      "id": "mangue-vermelho-04",
+      "categoria": "conservacao",
+      "curto": "Tirar a casca em toda a volta do tronco mata o mangue-vermelho em até cerca de cinco meses.",
+      "longo": "Num estudo em Vitória (ES), a árvore anelada perdia água, folhas e morria. As que tiveram a casca retirada em até metade da volta do tronco sobreviveram, mas a casca não se regenerou. Por isso, os pesquisadores viram na retirada parcial algum uso sustentável.",
+      "fontes": [
+        {
+          "titulo": "Revista Guará – UFES (Almeida et al.)",
+          "url": "https://periodicos.ufes.br/guara/article/download/40789/29001/147871",
+          "trecho": "a rápida senescência e desfolhamento intenso culmina com a morte da árvore nos primeiros cinco meses após o impacto",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "seção Contribuições da Pesquisa Ecológica: anelamento de 100% do perímetro gera déficit hídrico e morte nos primeiros cinco meses; injúrias de até 50% do perímetro: árvores vivas, sem regeneração da casca; monitoramento no Manguezal do Canal da Passagem, 1994-1997"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/732312994/large.jpg",
+          "alt": "Galhos com folhas verdes e lisas pendem sobre um emaranhado de rizóforos finos e retos que descem até a lama de um manguezal. No chão lamacento há folhas caídas e uma poça rasa de água.\n\nFoto: zebedeugalinha (CC BY), via iNaturalist: https://www.inaturalist.org/observations/399161198"
+        },
+        "bluesky": {
+          "principal": "🌳 Mangue-vermelho\n🔬 Rhizophora mangle\n🌳 Amazônia · Caatinga · Mata Atlântica · Marinho-costeiro\n\n💡 Tirar a casca em toda a volta do tronco mata o mangue-vermelho em até cerca de cinco meses.",
+          "resposta": "📚 Fonte: Revista Guará – UFES (Almeida et al.)\nhttps://periodicos.ufes.br/guara/article/download/40789/29001/147871\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/60335\n📷 zebedeugalinha (CC BY)"
+        },
+        "x": "🌳 Mangue-vermelho (Rhizophora mangle)\n\n💡 Tirar a casca em toda a volta do tronco mata o mangue-vermelho em até cerca de cinco meses.",
+        "threads": "🌳 Mangue-vermelho\n🔬 Rhizophora mangle\n🌳 Amazônia · Caatinga · Mata Atlântica · Marinho-costeiro\n\n💡 Num estudo em Vitória (ES), a árvore anelada perdia água, folhas e morria. As que tiveram a casca retirada em até metade da volta do tronco sobreviveram, mas a casca não se regenerou. Por isso, os pesquisadores viram na retirada parcial algum uso sustentável.",
+        "mastodon": "🌳 Mangue-vermelho\n🔬 Rhizophora mangle\n🌳 Amazônia · Caatinga · Mata Atlântica · Marinho-costeiro\n\n💡 Num estudo em Vitória (ES), a árvore anelada perdia água, folhas e morria. As que tiveram a casca retirada em até metade da volta do tronco sobreviveram, mas a casca não se regenerou. Por isso, os pesquisadores viram na retirada parcial algum uso sustentável.\n\n#BiodiversidadeBrasileira #Árvores #Amazônia",
+        "instagram": "🌳 Mangue-vermelho\n🔬 Rhizophora mangle\n🌳 Amazônia · Caatinga · Mata Atlântica · Marinho-costeiro\n\n💡 Num estudo em Vitória (ES), a árvore anelada perdia água, folhas e morria. As que tiveram a casca retirada em até metade da volta do tronco sobreviveram, mas a casca não se regenerou. Por isso, os pesquisadores viram na retirada parcial algum uso sustentável.\n\n📚 Fontes:\nRevista Guará – UFES (Almeida et al.): https://periodicos.ufes.br/guara/article/download/40789/29001/147871\n📷 zebedeugalinha (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Amazônia"
+      }
+    },
+    {
+      "id": "mangue-vermelho-05",
+      "categoria": "reproducao",
+      "curto": "O mangue-vermelho é polinizado pelo vento, e só cerca de 14% das flores viram propágulos maduros.",
+      "longo": "Num manguezal de Goiana (PE), frutos por autopolinização espontânea foram raros (2,56%), contra 19,44% com polinização pelo vento. As primeiras fases do fruto foram as mais atacadas por predadores.",
+      "fontes": [
+        {
+          "titulo": "Anais da Academia Brasileira de Ciências (Nadia & Machado, 2014)",
+          "url": "https://www.scielo.br/j/aabc/a/4j799577xF6yb9znJsJGGtH/?lang=en",
+          "trecho": "Only 13.79% of the flowers formed mature propagules. The early stages of fruit development are the most critical and susceptible to predation.",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo de Nadia & Machado 2014 (mangue em Goiana, norte de PE): autopolinização 2,56%, vento 19,44%, índice de anemofilia 0,98, 'exclusively anemophilous in the study area'"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/412716131/large.jpeg",
+          "alt": "Árvores de mangue-vermelho à beira d'água, com muitos rizóforos em arco saindo dos troncos e chegando ao chão. Ao fundo aparece a água clara da baía, e no chão de lama há restos de madeira e lixo plástico.\n\nFoto: Fernando (CC BY), via iNaturalist: https://www.inaturalist.org/observations/232315611"
+        },
+        "bluesky": {
+          "principal": "🌳 Mangue-vermelho\n🔬 Rhizophora mangle\n🌳 Amazônia · Caatinga · Mata Atlântica · Marinho-costeiro\n\n💡 O mangue-vermelho é polinizado pelo vento, e só cerca de 14% das flores viram propágulos maduros.",
+          "resposta": "📚 Fonte: Anais da Academia Brasileira de Ciências (Nadia & Machado, 2014)\nhttps://www.scielo.br/j/aabc/a/4j799577xF6yb9znJsJGGtH/?lang=en\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/60335\n📷 Fernando (CC BY)"
+        },
+        "x": "🌳 Mangue-vermelho (Rhizophora mangle)\n\n💡 O mangue-vermelho é polinizado pelo vento, e só cerca de 14% das flores viram propágulos maduros.",
+        "threads": "🌳 Mangue-vermelho\n🔬 Rhizophora mangle\n🌳 Amazônia · Caatinga · Mata Atlântica · Marinho-costeiro\n\n💡 Num manguezal de Goiana (PE), frutos por autopolinização espontânea foram raros (2,56%), contra 19,44% com polinização pelo vento. As primeiras fases do fruto foram as mais atacadas por predadores.",
+        "mastodon": "🌳 Mangue-vermelho\n🔬 Rhizophora mangle\n🌳 Amazônia · Caatinga · Mata Atlântica · Marinho-costeiro\n\n💡 Num manguezal de Goiana (PE), frutos por autopolinização espontânea foram raros (2,56%), contra 19,44% com polinização pelo vento. As primeiras fases do fruto foram as mais atacadas por predadores.\n\n#BiodiversidadeBrasileira #Árvores #Amazônia",
+        "instagram": "🌳 Mangue-vermelho\n🔬 Rhizophora mangle\n🌳 Amazônia · Caatinga · Mata Atlântica · Marinho-costeiro\n\n💡 Num manguezal de Goiana (PE), frutos por autopolinização espontânea foram raros (2,56%), contra 19,44% com polinização pelo vento. As primeiras fases do fruto foram as mais atacadas por predadores.\n\n📚 Fontes:\nAnais da Academia Brasileira de Ciências (Nadia & Machado, 2014): https://www.scielo.br/j/aabc/a/4j799577xF6yb9znJsJGGtH/?lang=en\n📷 Fernando (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Amazônia"
+      }
+    },
+    {
+      "id": "mangue-vermelho-06",
+      "categoria": "curiosidade",
+      "curto": "Moscas visitam as flores do mangue-vermelho sem polinizar: provavelmente comem ácaros que se alimentam do pólen.",
+      "longo": "Em Goiana (PE), as moscas apareceram nas flores só na fase masculina. Já uma abelha do gênero Trigona coletava pólen das anteras sem polinizar, e por isso foi considerada ladra de pólen.",
+      "fontes": [
+        {
+          "titulo": "Anais da Academia Brasileira de Ciências (Nadia & Machado, 2014)",
+          "url": "https://www.scielo.br/j/aabc/a/4j799577xF6yb9znJsJGGtH/?lang=en",
+          "trecho": "Flies were observed on flowers only during the male phase, probably feeding on mites that consume pollen.",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo e Discussão de Nadia & Machado 2014: moscas Sarcophagidae só na fase masculina; Trigona sp. 'pollen robber'"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/472315845/large.jpg",
+          "alt": "Close de ramos com folhas ovais, grossas e brilhantes, verde-escuras. Algumas folhas estão amarelas, com manchas marrons nas pontas.\n\nFoto: Clarice Dorocinski (CC BY), via iNaturalist: https://www.inaturalist.org/observations/262963206"
+        },
+        "bluesky": {
+          "principal": "🌳 Mangue-vermelho\n🔬 Rhizophora mangle\n🌳 Amazônia · Caatinga · Mata Atlântica · Marinho-costeiro\n\n💡 Moscas visitam as flores do mangue-vermelho sem polinizar: provavelmente comem ácaros que se alimentam do pólen.",
+          "resposta": "📚 Fonte: Anais da Academia Brasileira de Ciências (Nadia & Machado, 2014)\nhttps://www.scielo.br/j/aabc/a/4j799577xF6yb9znJsJGGtH/?lang=en\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/60335\n📷 Clarice Dorocinski (CC BY)"
+        },
+        "x": "🌳 Mangue-vermelho (Rhizophora mangle)\n\n💡 Moscas visitam as flores do mangue-vermelho sem polinizar: provavelmente comem ácaros que se alimentam do pólen.",
+        "threads": "🌳 Mangue-vermelho\n🔬 Rhizophora mangle\n🌳 Amazônia · Caatinga · Mata Atlântica · Marinho-costeiro\n\n💡 Em Goiana (PE), as moscas apareceram nas flores só na fase masculina. Já uma abelha do gênero Trigona coletava pólen das anteras sem polinizar, e por isso foi considerada ladra de pólen.",
+        "mastodon": "🌳 Mangue-vermelho\n🔬 Rhizophora mangle\n🌳 Amazônia · Caatinga · Mata Atlântica · Marinho-costeiro\n\n💡 Em Goiana (PE), as moscas apareceram nas flores só na fase masculina. Já uma abelha do gênero Trigona coletava pólen das anteras sem polinizar, e por isso foi considerada ladra de pólen.\n\n#BiodiversidadeBrasileira #Árvores #Amazônia",
+        "instagram": "🌳 Mangue-vermelho\n🔬 Rhizophora mangle\n🌳 Amazônia · Caatinga · Mata Atlântica · Marinho-costeiro\n\n💡 Em Goiana (PE), as moscas apareceram nas flores só na fase masculina. Já uma abelha do gênero Trigona coletava pólen das anteras sem polinizar, e por isso foi considerada ladra de pólen.\n\n📚 Fontes:\nAnais da Academia Brasileira de Ciências (Nadia & Machado, 2014): https://www.scielo.br/j/aabc/a/4j799577xF6yb9znJsJGGtH/?lang=en\n📷 Clarice Dorocinski (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Amazônia"
+      }
+    },
+    {
+      "id": "mangue-vermelho-07",
+      "categoria": "ciencia",
+      "curto": "Os propágulos boiam na água salgada por meses, mas no Caribe o pólen espalhou mais os genes da espécie.",
+      "longo": "Um estudo genético no Caribe viu que as correntes marinhas ajudam a dispersão, mas não explicam tudo. No mangue-vermelho, o pólen contribuiu mais que os propágulos para ligar as populações; no mangue-branco, foi o contrário.",
+      "fontes": [
+        {
+          "titulo": "Molecular Ecology (Hodel et al., 2018)",
+          "url": "https://www.floridamuseum.ufl.edu/soltis-lab/2018/12/19/terrestrial-species-adapted-to-sea-dispersal-differences-in-propagule-dispersal-of-two-caribbean-mangroves",
+          "trecho": "Both coastal tree species have viviparous propagules that can float in salt water for months ... in red mangroves, the opposite was true: pollen contributed more.",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo de Hodel et al. 2018 (Molecular Ecology 27:4612-4626) na página do laboratório Soltis (Florida Museum): estudo no Caribe com Laguncularia racemosa (mangue-branco) e Rhizophora mangle"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/732312994/large.jpg",
+          "alt": "Galhos com folhas verdes e lisas pendem sobre um emaranhado de rizóforos finos e retos que descem até a lama de um manguezal. No chão lamacento há folhas caídas e uma poça rasa de água.\n\nFoto: zebedeugalinha (CC BY), via iNaturalist: https://www.inaturalist.org/observations/399161198"
+        },
+        "bluesky": {
+          "principal": "🌳 Mangue-vermelho\n🔬 Rhizophora mangle\n🌳 Amazônia · Caatinga · Mata Atlântica · Marinho-costeiro\n\n💡 Os propágulos boiam na água salgada por meses, mas no Caribe o pólen espalhou mais os genes da espécie.",
+          "resposta": "📚 Fonte: Molecular Ecology (Hodel et al., 2018)\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/60335\n📷 zebedeugalinha (CC BY)"
+        },
+        "x": "🌳 Mangue-vermelho (Rhizophora mangle)\n\n💡 Os propágulos boiam na água salgada por meses, mas no Caribe o pólen espalhou mais os genes da espécie.",
+        "threads": "🌳 Mangue-vermelho\n🔬 Rhizophora mangle\n🌳 Amazônia · Caatinga · Mata Atlântica · Marinho-costeiro\n\n💡 Um estudo genético no Caribe viu que as correntes marinhas ajudam a dispersão, mas não explicam tudo. No mangue-vermelho, o pólen contribuiu mais que os propágulos para ligar as populações; no mangue-branco, foi o contrário.",
+        "mastodon": "🌳 Mangue-vermelho\n🔬 Rhizophora mangle\n🌳 Amazônia · Caatinga · Mata Atlântica · Marinho-costeiro\n\n💡 Um estudo genético no Caribe viu que as correntes marinhas ajudam a dispersão, mas não explicam tudo. No mangue-vermelho, o pólen contribuiu mais que os propágulos para ligar as populações; no mangue-branco, foi o contrário.\n\n#BiodiversidadeBrasileira #Árvores #Amazônia",
+        "instagram": "🌳 Mangue-vermelho\n🔬 Rhizophora mangle\n🌳 Amazônia · Caatinga · Mata Atlântica · Marinho-costeiro\n\n💡 Um estudo genético no Caribe viu que as correntes marinhas ajudam a dispersão, mas não explicam tudo. No mangue-vermelho, o pólen contribuiu mais que os propágulos para ligar as populações; no mangue-branco, foi o contrário.\n\n📚 Fontes:\nMolecular Ecology (Hodel et al., 2018): https://www.floridamuseum.ufl.edu/soltis-lab/2018/12/19/terrestrial-species-adapted-to-sea-dispersal-differences-in-propagule-dispersal-of-two-caribbean-mangroves\n📷 zebedeugalinha (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Amazônia"
+      }
+    },
+    {
+      "id": "mangue-vermelho-08",
+      "categoria": "recorde",
+      "curto": "Um propágulo de mangue-vermelho plantado 12 meses depois de cair da árvore ainda conseguiu crescer.",
+      "longo": "A observação é de um estudo de 1940, citado num artigo de 2019. Outro trabalho antigo viu propágulos perderem um terço do peso em 68 dias depois de caírem e, mesmo assim, crescerem quando plantados.",
+      "fontes": [
+        {
+          "titulo": "Anais da Academia Brasileira de Ciências (Menezes, 2019)",
+          "url": "https://www.scielo.br/j/aabc/a/5ZRMyvNxtK73KDdWT54dcsK/?lang=en",
+          "trecho": "Davis (1940) observed that propagules planted 12 months after falling from the fruit were still able to grow.",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Menezes 2019, Introdução: Davis (1940), 12 meses; La Rue & Muzik (1951), 68 dias e perda de um terço do peso"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/412716131/large.jpeg",
+          "alt": "Árvores de mangue-vermelho à beira d'água, com muitos rizóforos em arco saindo dos troncos e chegando ao chão. Ao fundo aparece a água clara da baía, e no chão de lama há restos de madeira e lixo plástico.\n\nFoto: Fernando (CC BY), via iNaturalist: https://www.inaturalist.org/observations/232315611"
+        },
+        "bluesky": {
+          "principal": "🌳 Mangue-vermelho\n🔬 Rhizophora mangle\n🌳 Amazônia · Caatinga · Mata Atlântica · Marinho-costeiro\n\n💡 Um propágulo de mangue-vermelho plantado 12 meses depois de cair da árvore ainda conseguiu crescer.",
+          "resposta": "📚 Fonte: Anais da Academia Brasileira de Ciências (Menezes, 2019)\nhttps://www.scielo.br/j/aabc/a/5ZRMyvNxtK73KDdWT54dcsK/?lang=en\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/60335\n📷 Fernando (CC BY)"
+        },
+        "x": "🌳 Mangue-vermelho (Rhizophora mangle)\n\n💡 Um propágulo de mangue-vermelho plantado 12 meses depois de cair da árvore ainda conseguiu crescer.",
+        "threads": "🌳 Mangue-vermelho\n🔬 Rhizophora mangle\n🌳 Amazônia · Caatinga · Mata Atlântica · Marinho-costeiro\n\n💡 A observação é de um estudo de 1940, citado num artigo de 2019. Outro trabalho antigo viu propágulos perderem um terço do peso em 68 dias depois de caírem e, mesmo assim, crescerem quando plantados.",
+        "mastodon": "🌳 Mangue-vermelho\n🔬 Rhizophora mangle\n🌳 Amazônia · Caatinga · Mata Atlântica · Marinho-costeiro\n\n💡 A observação é de um estudo de 1940, citado num artigo de 2019. Outro trabalho antigo viu propágulos perderem um terço do peso em 68 dias depois de caírem e, mesmo assim, crescerem quando plantados.\n\n#BiodiversidadeBrasileira #Árvores #Amazônia",
+        "instagram": "🌳 Mangue-vermelho\n🔬 Rhizophora mangle\n🌳 Amazônia · Caatinga · Mata Atlântica · Marinho-costeiro\n\n💡 A observação é de um estudo de 1940, citado num artigo de 2019. Outro trabalho antigo viu propágulos perderem um terço do peso em 68 dias depois de caírem e, mesmo assim, crescerem quando plantados.\n\n📚 Fontes:\nAnais da Academia Brasileira de Ciências (Menezes, 2019): https://www.scielo.br/j/aabc/a/5ZRMyvNxtK73KDdWT54dcsK/?lang=en\n📷 Fernando (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Amazônia"
+      }
+    },
+    {
+      "id": "mangue-vermelho-09",
+      "categoria": "ciencia",
+      "curto": "Na maré alta, o propágulo boia em pé; na baixa, pode se fincar sozinho na lama ou deitar e se erguer depois.",
+      "longo": "As mudas que se fincaram direto crescem retas de ponta a ponta; as que se levantaram depois ficam com a base curvada em forma de J. A ideia de que os propágulos se plantam sozinhos foi questionada por autores dos últimos 30 anos.",
+      "fontes": [
+        {
+          "titulo": "Anais da Academia Brasileira de Ciências (Menezes, 2019)",
+          "url": "https://www.scielo.br/j/aabc/a/5ZRMyvNxtK73KDdWT54dcsK/?lang=en",
+          "trecho": "With low tide the propagules self-planting or remain prostrate on the soil but later become upright later.",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo de Menezes 2019: boiam 'in vertical during the high tide'; autoplantadas retas, as que se ergueram depois em J; 'Authors of the last 30 years have questioned the self-planting'"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/472315845/large.jpg",
+          "alt": "Close de ramos com folhas ovais, grossas e brilhantes, verde-escuras. Algumas folhas estão amarelas, com manchas marrons nas pontas.\n\nFoto: Clarice Dorocinski (CC BY), via iNaturalist: https://www.inaturalist.org/observations/262963206"
+        },
+        "bluesky": {
+          "principal": "🌳 Mangue-vermelho\n🔬 Rhizophora mangle\n🌳 Amazônia · Caatinga · Mata Atlântica · Marinho-costeiro\n\n💡 Na maré alta, o propágulo boia em pé; na baixa, pode se fincar sozinho na lama ou deitar e se erguer depois.",
+          "resposta": "📚 Fonte: Anais da Academia Brasileira de Ciências (Menezes, 2019)\nhttps://www.scielo.br/j/aabc/a/5ZRMyvNxtK73KDdWT54dcsK/?lang=en\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/60335\n📷 Clarice Dorocinski (CC BY)"
+        },
+        "x": "🌳 Mangue-vermelho (Rhizophora mangle)\n\n💡 Na maré alta, o propágulo boia em pé; na baixa, pode se fincar sozinho na lama ou deitar e se erguer depois.",
+        "threads": "🌳 Mangue-vermelho\n🔬 Rhizophora mangle\n🌳 Amazônia · Caatinga · Mata Atlântica · Marinho-costeiro\n\n💡 As mudas que se fincaram direto crescem retas de ponta a ponta; as que se levantaram depois ficam com a base curvada em forma de J. A ideia de que os propágulos se plantam sozinhos foi questionada por autores dos últimos 30 anos.",
+        "mastodon": "🌳 Mangue-vermelho\n🔬 Rhizophora mangle\n🌳 Amazônia · Caatinga · Mata Atlântica · Marinho-costeiro\n\n💡 As mudas que se fincaram direto crescem retas de ponta a ponta; as que se levantaram depois ficam com a base curvada em forma de J. A ideia de que os propágulos se plantam sozinhos foi questionada por autores dos últimos 30 anos.\n\n#BiodiversidadeBrasileira #Árvores #Amazônia",
+        "instagram": "🌳 Mangue-vermelho\n🔬 Rhizophora mangle\n🌳 Amazônia · Caatinga · Mata Atlântica · Marinho-costeiro\n\n💡 As mudas que se fincaram direto crescem retas de ponta a ponta; as que se levantaram depois ficam com a base curvada em forma de J. A ideia de que os propágulos se plantam sozinhos foi questionada por autores dos últimos 30 anos.\n\n📚 Fontes:\nAnais da Academia Brasileira de Ciências (Menezes, 2019): https://www.scielo.br/j/aabc/a/5ZRMyvNxtK73KDdWT54dcsK/?lang=en\n📷 Clarice Dorocinski (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Amazônia"
+      }
+    },
+    {
+      "id": "mangue-vermelho-10",
+      "categoria": "papel-ecologico",
+      "curto": "As folhas do mangue-vermelho são o alimento preferido do caranguejo-uçá.",
+      "longo": "Segundo um estudo publicado pelo Museu Goeldi, a dieta do uçá é feita de preferência dessas folhas e de matéria orgânica em decomposição, além de sementes das plantas do mangue.",
+      "fontes": [
+        {
+          "titulo": "Boletim do Museu Goeldi",
+          "url": "https://boletimcn.museu-goeldi.br/bcnaturais/article/download/734/456",
+          "trecho": "A dieta é constituída preferencialmente de folhas de mangue vermelho (Rhizophora mangle) e de matéria orgânica em decomposição",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Boletim do Museu Paraense Emílio Goeldi, Ciências Naturais 1(3), 2006, Introdução (citando Castro 1986 e Wolff et al. 1998)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/732312994/large.jpg",
+          "alt": "Galhos com folhas verdes e lisas pendem sobre um emaranhado de rizóforos finos e retos que descem até a lama de um manguezal. No chão lamacento há folhas caídas e uma poça rasa de água.\n\nFoto: zebedeugalinha (CC BY), via iNaturalist: https://www.inaturalist.org/observations/399161198"
+        },
+        "bluesky": {
+          "principal": "🌳 Mangue-vermelho\n🔬 Rhizophora mangle\n🌳 Amazônia · Caatinga · Mata Atlântica · Marinho-costeiro\n\n💡 As folhas do mangue-vermelho são o alimento preferido do caranguejo-uçá.",
+          "resposta": "📚 Fonte: Boletim do Museu Goeldi\nhttps://boletimcn.museu-goeldi.br/bcnaturais/article/download/734/456\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/60335\n📷 zebedeugalinha (CC BY)"
+        },
+        "x": "🌳 Mangue-vermelho (Rhizophora mangle)\n\n💡 As folhas do mangue-vermelho são o alimento preferido do caranguejo-uçá.",
+        "threads": "🌳 Mangue-vermelho\n🔬 Rhizophora mangle\n🌳 Amazônia · Caatinga · Mata Atlântica · Marinho-costeiro\n\n💡 Segundo um estudo publicado pelo Museu Goeldi, a dieta do uçá é feita de preferência dessas folhas e de matéria orgânica em decomposição, além de sementes das plantas do mangue.",
+        "mastodon": "🌳 Mangue-vermelho\n🔬 Rhizophora mangle\n🌳 Amazônia · Caatinga · Mata Atlântica · Marinho-costeiro\n\n💡 Segundo um estudo publicado pelo Museu Goeldi, a dieta do uçá é feita de preferência dessas folhas e de matéria orgânica em decomposição, além de sementes das plantas do mangue.\n\n#BiodiversidadeBrasileira #Árvores #Amazônia",
+        "instagram": "🌳 Mangue-vermelho\n🔬 Rhizophora mangle\n🌳 Amazônia · Caatinga · Mata Atlântica · Marinho-costeiro\n\n💡 Segundo um estudo publicado pelo Museu Goeldi, a dieta do uçá é feita de preferência dessas folhas e de matéria orgânica em decomposição, além de sementes das plantas do mangue.\n\n📚 Fontes:\nBoletim do Museu Goeldi: https://boletimcn.museu-goeldi.br/bcnaturais/article/download/734/456\n📷 zebedeugalinha (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Amazônia"
+      }
+    },
+    {
+      "id": "mangue-vermelho-11",
+      "categoria": "papel-ecologico",
+      "curto": "Quando árvores de mangue-vermelho morrem juntas, a lama exposta ao sol fica ácida e afasta caranguejos e moluscos.",
+      "longo": "No estudo de Vitória (ES), as árvores mortas pela retirada da casca podiam tombar e abrir clareiras. Isso gerava conflito entre os tiradores de casca e os catadores de caranguejo, e a lama solta contribuía para assorear os canais.",
+      "fontes": [
+        {
+          "titulo": "Revista Guará – UFES (Almeida et al.)",
+          "url": "https://periodicos.ufes.br/guara/article/download/40789/29001/147871",
+          "trecho": "Os sedimentos ricos em matéria orgânica, agora expostos ao sol, tornam-se ácidos e pouco atrativos a crustáceos e moluscos",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "seção Contribuições da Pesquisa Ecológica: árvores mortas agrupadas tombam e formam clareiras; conflito entre casqueiros e catadores de caranguejo; assoreamento do Canal da Passagem no longo prazo"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/412716131/large.jpeg",
+          "alt": "Árvores de mangue-vermelho à beira d'água, com muitos rizóforos em arco saindo dos troncos e chegando ao chão. Ao fundo aparece a água clara da baía, e no chão de lama há restos de madeira e lixo plástico.\n\nFoto: Fernando (CC BY), via iNaturalist: https://www.inaturalist.org/observations/232315611"
+        },
+        "bluesky": {
+          "principal": "🌳 Mangue-vermelho\n🔬 Rhizophora mangle\n🌳 Amazônia · Caatinga · Mata Atlântica · Marinho-costeiro\n\n💡 Quando árvores de mangue-vermelho morrem juntas, a lama exposta ao sol fica ácida e afasta caranguejos e moluscos.",
+          "resposta": "📚 Fonte: Revista Guará – UFES (Almeida et al.)\nhttps://periodicos.ufes.br/guara/article/download/40789/29001/147871\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/60335\n📷 Fernando (CC BY)"
+        },
+        "x": "🌳 Mangue-vermelho (Rhizophora mangle)\n\n💡 Quando árvores de mangue-vermelho morrem juntas, a lama exposta ao sol fica ácida e afasta caranguejos e moluscos.",
+        "threads": "🌳 Mangue-vermelho\n🔬 Rhizophora mangle\n🌳 Amazônia · Caatinga · Mata Atlântica · Marinho-costeiro\n\n💡 No estudo de Vitória (ES), as árvores mortas pela retirada da casca podiam tombar e abrir clareiras. Isso gerava conflito entre os tiradores de casca e os catadores de caranguejo, e a lama solta contribuía para assorear os canais.",
+        "mastodon": "🌳 Mangue-vermelho\n🔬 Rhizophora mangle\n🌳 Amazônia · Caatinga · Mata Atlântica · Marinho-costeiro\n\n💡 No estudo de Vitória (ES), as árvores mortas pela retirada da casca podiam tombar e abrir clareiras. Isso gerava conflito entre os tiradores de casca e os catadores de caranguejo, e a lama solta contribuía para assorear os canais.\n\n#BiodiversidadeBrasileira #Árvores #Amazônia",
+        "instagram": "🌳 Mangue-vermelho\n🔬 Rhizophora mangle\n🌳 Amazônia · Caatinga · Mata Atlântica · Marinho-costeiro\n\n💡 No estudo de Vitória (ES), as árvores mortas pela retirada da casca podiam tombar e abrir clareiras. Isso gerava conflito entre os tiradores de casca e os catadores de caranguejo, e a lama solta contribuía para assorear os canais.\n\n📚 Fontes:\nRevista Guará – UFES (Almeida et al.): https://periodicos.ufes.br/guara/article/download/40789/29001/147871\n📷 Fernando (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Amazônia"
+      }
+    },
+    {
+      "id": "mangue-vermelho-12",
+      "categoria": "cultura",
+      "curto": "A casca do mangue-vermelho é fervida para tirar tanino, usado para tingir redes de pesca e couro de boi.",
+      "longo": "Em Bragança (PA), o tronco das árvores de mangue-vermelho, ali chamadas de mangueiro, vira caibro de casa, andaime e carvão. A flora de São Paulo registra o tanino da casca como um dos adstringentes mais importantes para uso industrial.",
+      "fontes": [
+        {
+          "titulo": "UFPA – Vivendo e Aprendendo com os Manguezais",
+          "url": "https://livroaberto.ufpa.br/bitstreams/53e47ce8-3cef-4144-97c1-40b0d79a98d8/download",
+          "trecho": "A casca é cozida para extrair o tanino, utilizado para tingir as redes de pesca e couros de boi.",
+          "acessado_em": "2026-12-10"
+        },
+        {
+          "titulo": "Flora Fanerogâmica do Estado de São Paulo",
+          "url": "https://www.infraestruturameioambiente.sp.gov.br/institutodebotanica/wp-content/uploads/sites/235/2016/02/Rhizophoraceae.pdf",
+          "trecho": "Possui importância econômica como fornecedora de tanino, extraído da casca, sendo esta planta um dos mais importantes adstringentes para uso industrial.",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "livro 'Vivendo e Aprendendo com os Manguezais' (Tsuji et al., Bragança-PA, 2006), capítulo 2: o verbete 'Mangueiro, Mangue-vermelho' cobre as três Rhizophora da região (R. mangle, R. harrisonii, R. racemosa); usos do tronco e da casca; Flora de SP sobre R. mangle"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/472315845/large.jpg",
+          "alt": "Close de ramos com folhas ovais, grossas e brilhantes, verde-escuras. Algumas folhas estão amarelas, com manchas marrons nas pontas.\n\nFoto: Clarice Dorocinski (CC BY), via iNaturalist: https://www.inaturalist.org/observations/262963206"
+        },
+        "bluesky": {
+          "principal": "🌳 Mangue-vermelho\n🔬 Rhizophora mangle\n🌳 Amazônia · Caatinga · Mata Atlântica · Marinho-costeiro\n\n💡 A casca do mangue-vermelho é fervida para tirar tanino, usado para tingir redes de pesca e couro de boi.",
+          "resposta": "📚 Fonte: UFPA – Vivendo e Aprendendo com os Manguezais\nhttps://livroaberto.ufpa.br/bitstreams/53e47ce8-3cef-4144-97c1-40b0d79a98d8/download\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/60335\n📷 Clarice Dorocinski (CC BY)"
+        },
+        "x": "🌳 Mangue-vermelho (Rhizophora mangle)\n\n💡 A casca do mangue-vermelho é fervida para tirar tanino, usado para tingir redes de pesca e couro de boi.",
+        "threads": "🌳 Mangue-vermelho\n🔬 Rhizophora mangle\n🌳 Amazônia · Caatinga · Mata Atlântica · Marinho-costeiro\n\n💡 Em Bragança (PA), o tronco das árvores de mangue-vermelho, ali chamadas de mangueiro, vira caibro de casa, andaime e carvão. A flora de São Paulo registra o tanino da casca como um dos adstringentes mais importantes para uso industrial.",
+        "mastodon": "🌳 Mangue-vermelho\n🔬 Rhizophora mangle\n🌳 Amazônia · Caatinga · Mata Atlântica · Marinho-costeiro\n\n💡 Em Bragança (PA), o tronco das árvores de mangue-vermelho, ali chamadas de mangueiro, vira caibro de casa, andaime e carvão. A flora de São Paulo registra o tanino da casca como um dos adstringentes mais importantes para uso industrial.\n\n#BiodiversidadeBrasileira #Árvores #Amazônia",
+        "instagram": "🌳 Mangue-vermelho\n🔬 Rhizophora mangle\n🌳 Amazônia · Caatinga · Mata Atlântica · Marinho-costeiro\n\n💡 Em Bragança (PA), o tronco das árvores de mangue-vermelho, ali chamadas de mangueiro, vira caibro de casa, andaime e carvão. A flora de São Paulo registra o tanino da casca como um dos adstringentes mais importantes para uso industrial.\n\n📚 Fontes:\nUFPA – Vivendo e Aprendendo com os Manguezais: https://livroaberto.ufpa.br/bitstreams/53e47ce8-3cef-4144-97c1-40b0d79a98d8/download\nFlora Fanerogâmica do Estado de São Paulo: https://www.infraestruturameioambiente.sp.gov.br/institutodebotanica/wp-content/uploads/sites/235/2016/02/Rhizophoraceae.pdf\n📷 Clarice Dorocinski (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Amazônia"
+      }
+    },
+    {
+      "id": "mangue-vermelho-13",
+      "categoria": "habitat",
+      "curto": "No Brasil, o mangue-vermelho ocorre do Amapá até Santa Catarina, nos manguezais da costa.",
+      "longo": "Das Rhizophoraceae do país, é a que tem maior distribuição e uma das principais espécies dos manguezais. No mundo, o gênero Rhizophora ocorre sobretudo nas margens do Atlântico, na costa leste das Américas e na costa oeste da África.",
+      "fontes": [
+        {
+          "titulo": "Flora Fanerogâmica do Estado de São Paulo",
+          "url": "https://www.infraestruturameioambiente.sp.gov.br/institutodebotanica/wp-content/uploads/sites/235/2016/02/Rhizophoraceae.pdf",
+          "trecho": "No Brasil, a espécie é encontrada desde o Amapá até Santa Catarina.",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Flora Fanerogâmica de SP: família com 5 gêneros e 16 espécies no Brasil, 'apenas Rhizophora mangle L. tem maior distribuição, sendo uma das principais espécies dos manguezais'; distribuição do gênero"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/732312994/large.jpg",
+          "alt": "Galhos com folhas verdes e lisas pendem sobre um emaranhado de rizóforos finos e retos que descem até a lama de um manguezal. No chão lamacento há folhas caídas e uma poça rasa de água.\n\nFoto: zebedeugalinha (CC BY), via iNaturalist: https://www.inaturalist.org/observations/399161198"
+        },
+        "bluesky": {
+          "principal": "🌳 Mangue-vermelho\n🔬 Rhizophora mangle\n🌳 Amazônia · Caatinga · Mata Atlântica · Marinho-costeiro\n\n💡 No Brasil, o mangue-vermelho ocorre do Amapá até Santa Catarina, nos manguezais da costa.",
+          "resposta": "📚 Fonte: Flora Fanerogâmica do Estado de São Paulo\nhttps://www.infraestruturameioambiente.sp.gov.br/institutodebotanica/wp-content/uploads/sites/235/2016/02/Rhizophoraceae.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/60335\n📷 zebedeugalinha (CC BY)"
+        },
+        "x": "🌳 Mangue-vermelho (Rhizophora mangle)\n\n💡 No Brasil, o mangue-vermelho ocorre do Amapá até Santa Catarina, nos manguezais da costa.",
+        "threads": "🌳 Mangue-vermelho\n🔬 Rhizophora mangle\n🌳 Amazônia · Caatinga · Mata Atlântica · Marinho-costeiro\n\n💡 Das Rhizophoraceae do país, é a que tem maior distribuição e uma das principais espécies dos manguezais. No mundo, o gênero Rhizophora ocorre sobretudo nas margens do Atlântico, na costa leste das Américas e na costa oeste da África.",
+        "mastodon": "🌳 Mangue-vermelho\n🔬 Rhizophora mangle\n🌳 Amazônia · Caatinga · Mata Atlântica · Marinho-costeiro\n\n💡 Das Rhizophoraceae do país, é a que tem maior distribuição e uma das principais espécies dos manguezais. No mundo, o gênero Rhizophora ocorre sobretudo nas margens do Atlântico, na costa leste das Américas e na costa oeste da África.\n\n#BiodiversidadeBrasileira #Árvores #Amazônia",
+        "instagram": "🌳 Mangue-vermelho\n🔬 Rhizophora mangle\n🌳 Amazônia · Caatinga · Mata Atlântica · Marinho-costeiro\n\n💡 Das Rhizophoraceae do país, é a que tem maior distribuição e uma das principais espécies dos manguezais. No mundo, o gênero Rhizophora ocorre sobretudo nas margens do Atlântico, na costa leste das Américas e na costa oeste da África.\n\n📚 Fontes:\nFlora Fanerogâmica do Estado de São Paulo: https://www.infraestruturameioambiente.sp.gov.br/institutodebotanica/wp-content/uploads/sites/235/2016/02/Rhizophoraceae.pdf\n📷 zebedeugalinha (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Amazônia"
+      }
+    },
+    {
+      "id": "mangue-vermelho-14",
+      "categoria": "habitat",
+      "curto": "Os manguezais, casa do mangue-vermelho, cobriam cerca de 10 mil km² no Brasil, uns 7% do total do planeta.",
+      "longo": "A estimativa é do ICMBio, em 2015. Os manguezais vão de Oiapoque (AP) a Laguna (SC), em áreas protegidas das ondas onde a água doce se mistura com a salgada, e servem de lugar de alimentação, proteção e reprodução para muitas espécies aquáticas.",
+      "fontes": [
+        {
+          "titulo": "ICMBio – PAN Manguezal",
+          "url": "https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/pan-manguezal/1-ciclo/pan-manguezal-sumario.pdf",
+          "trecho": "No Brasil estima-se que existam aproximadamente 10.000 km2, cerca de 7% do total global deste ecossistema.",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "sumário executivo do PAN Manguezal (ICMBio, nov/2015), seção O Ecossistema Manguezal. Obs.: o Atlas dos Manguezais (ICMBio, 2018) traz outra estimativa (cerca de 14 mil km², segundo resultados de busca, não aberto); mantive o número da fonte lida e a data no texto"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/412716131/large.jpeg",
+          "alt": "Árvores de mangue-vermelho à beira d'água, com muitos rizóforos em arco saindo dos troncos e chegando ao chão. Ao fundo aparece a água clara da baía, e no chão de lama há restos de madeira e lixo plástico.\n\nFoto: Fernando (CC BY), via iNaturalist: https://www.inaturalist.org/observations/232315611"
+        },
+        "bluesky": {
+          "principal": "🌳 Mangue-vermelho\n🔬 Rhizophora mangle\n🌳 Amazônia · Caatinga · Mata Atlântica · Marinho-costeiro\n\n💡 Os manguezais, casa do mangue-vermelho, cobriam cerca de 10 mil km² no Brasil, uns 7% do total do planeta.",
+          "resposta": "📚 Fonte: ICMBio – PAN Manguezal\nhttps://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/pan-manguezal/1-ciclo/pan-manguezal-sumario.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/60335\n📷 Fernando (CC BY)"
+        },
+        "x": "🌳 Mangue-vermelho (Rhizophora mangle)\n\n💡 Os manguezais, casa do mangue-vermelho, cobriam cerca de 10 mil km² no Brasil, uns 7% do total do planeta.",
+        "threads": "🌳 Mangue-vermelho\n🔬 Rhizophora mangle\n🌳 Amazônia · Caatinga · Mata Atlântica · Marinho-costeiro\n\n💡 A estimativa é do ICMBio, em 2015. Os manguezais vão de Oiapoque (AP) a Laguna (SC), em áreas protegidas das ondas onde a água doce se mistura com a salgada, e servem de lugar de alimentação, proteção e reprodução para muitas espécies aquáticas.",
+        "mastodon": "🌳 Mangue-vermelho\n🔬 Rhizophora mangle\n🌳 Amazônia · Caatinga · Mata Atlântica · Marinho-costeiro\n\n💡 A estimativa é do ICMBio, em 2015. Os manguezais vão de Oiapoque (AP) a Laguna (SC), em áreas protegidas das ondas onde a água doce se mistura com a salgada, e servem de lugar de alimentação, proteção e reprodução para muitas espécies aquáticas.\n\n#BiodiversidadeBrasileira #Árvores #Amazônia",
+        "instagram": "🌳 Mangue-vermelho\n🔬 Rhizophora mangle\n🌳 Amazônia · Caatinga · Mata Atlântica · Marinho-costeiro\n\n💡 A estimativa é do ICMBio, em 2015. Os manguezais vão de Oiapoque (AP) a Laguna (SC), em áreas protegidas das ondas onde a água doce se mistura com a salgada, e servem de lugar de alimentação, proteção e reprodução para muitas espécies aquáticas.\n\n📚 Fontes:\nICMBio – PAN Manguezal: https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/pan-manguezal/1-ciclo/pan-manguezal-sumario.pdf\n📷 Fernando (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Amazônia"
+      }
+    },
+    {
+      "id": "mangue-vermelho-15",
+      "categoria": "conservacao",
+      "curto": "Manguezais do Brasil vêm sendo substituídos por salinas, criação de camarão, portos, estradas e construções.",
+      "longo": "Segundo o ICMBio, a água de lastro de navios também traz espécies exóticas, e óleo e outros poluentes contaminam as águas. Isso ameaça as espécies do mangue e as comunidades tradicionais que dependem dele.",
+      "fontes": [
+        {
+          "titulo": "ICMBio – PAN Manguezal",
+          "url": "https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/pan-manguezal/1-ciclo/pan-manguezal-sumario.pdf",
+          "trecho": "Os mangues vêm sendo constantemente substituídos para a implantação de salinas, empreendimentos turísticos e habitacionais, carcinicultura, monoculturas",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "PAN Manguezal, Ameaças aos Manguezais Brasileiros: salinas, turismo, habitação, carcinicultura, monoculturas, indústrias, portos, aeroportos, rodovias; água de lastro e espécies exóticas; contaminação por hidrocarbonetos e outros poluentes; ameaças às espécies e comunidades tradicionais"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/472315845/large.jpg",
+          "alt": "Close de ramos com folhas ovais, grossas e brilhantes, verde-escuras. Algumas folhas estão amarelas, com manchas marrons nas pontas.\n\nFoto: Clarice Dorocinski (CC BY), via iNaturalist: https://www.inaturalist.org/observations/262963206"
+        },
+        "bluesky": {
+          "principal": "🌳 Mangue-vermelho\n🔬 Rhizophora mangle\n🌳 Amazônia · Caatinga · Mata Atlântica · Marinho-costeiro\n\n💡 Manguezais do Brasil vêm sendo substituídos por salinas, criação de camarão, portos, estradas e construções.",
+          "resposta": "📚 Fonte: ICMBio – PAN Manguezal\nhttps://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/pan-manguezal/1-ciclo/pan-manguezal-sumario.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/60335\n📷 Clarice Dorocinski (CC BY)"
+        },
+        "x": "🌳 Mangue-vermelho (Rhizophora mangle)\n\n💡 Manguezais do Brasil vêm sendo substituídos por salinas, criação de camarão, portos, estradas e construções.",
+        "threads": "🌳 Mangue-vermelho\n🔬 Rhizophora mangle\n🌳 Amazônia · Caatinga · Mata Atlântica · Marinho-costeiro\n\n💡 Segundo o ICMBio, a água de lastro de navios também traz espécies exóticas, e óleo e outros poluentes contaminam as águas. Isso ameaça as espécies do mangue e as comunidades tradicionais que dependem dele.",
+        "mastodon": "🌳 Mangue-vermelho\n🔬 Rhizophora mangle\n🌳 Amazônia · Caatinga · Mata Atlântica · Marinho-costeiro\n\n💡 Segundo o ICMBio, a água de lastro de navios também traz espécies exóticas, e óleo e outros poluentes contaminam as águas. Isso ameaça as espécies do mangue e as comunidades tradicionais que dependem dele.\n\n#BiodiversidadeBrasileira #Árvores #Amazônia",
+        "instagram": "🌳 Mangue-vermelho\n🔬 Rhizophora mangle\n🌳 Amazônia · Caatinga · Mata Atlântica · Marinho-costeiro\n\n💡 Segundo o ICMBio, a água de lastro de navios também traz espécies exóticas, e óleo e outros poluentes contaminam as águas. Isso ameaça as espécies do mangue e as comunidades tradicionais que dependem dele.\n\n📚 Fontes:\nICMBio – PAN Manguezal: https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/pan-manguezal/1-ciclo/pan-manguezal-sumario.pdf\n📷 Clarice Dorocinski (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Amazônia"
+      }
+    },
+    {
+      "id": "mangue-vermelho-16",
+      "categoria": "cultura",
+      "curto": "Comunidades tradicionais apontaram o mangue-vermelho como espécie de importância socioeconômica no plano nacional dos manguezais.",
+      "longo": "O Plano de Ação Nacional para os manguezais (ICMBio, 2015) tem 74 espécies-alvo. As 45 de importância socioeconômica foram indicadas por povos e comunidades tradicionais, com critérios como tipo de uso, importância comercial e dependência do manguezal.",
+      "fontes": [
+        {
+          "titulo": "ICMBio – PAN Manguezal",
+          "url": "https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/pan-manguezal/1-ciclo/pan-manguezal-sumario.pdf",
+          "trecho": "Estas últimas foram indicadas por representantes de Povos e Comunidades Tradicionais obedecendo aos seguintes critérios: tipo de uso, importância comercial, ameaça, dependência do manguezal e espécie bandeira.",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "PAN Manguezal: tabela de espécies-alvo traz 'Rhizophora mangle Mangue-vermelho N, NE e ES, SE/S - - Sim' (importância socioeconômica = Sim)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/732312994/large.jpg",
+          "alt": "Galhos com folhas verdes e lisas pendem sobre um emaranhado de rizóforos finos e retos que descem até a lama de um manguezal. No chão lamacento há folhas caídas e uma poça rasa de água.\n\nFoto: zebedeugalinha (CC BY), via iNaturalist: https://www.inaturalist.org/observations/399161198"
+        },
+        "bluesky": {
+          "principal": "🌳 Mangue-vermelho\n🔬 Rhizophora mangle\n🌳 Amazônia · Caatinga · Mata Atlântica · Marinho-costeiro\n\n💡 Comunidades tradicionais apontaram o mangue-vermelho como espécie de importância socioeconômica no plano nacional dos manguezais.",
+          "resposta": "📚 Fonte: ICMBio – PAN Manguezal\nhttps://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/pan-manguezal/1-ciclo/pan-manguezal-sumario.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/60335\n📷 zebedeugalinha (CC BY)"
+        },
+        "x": "🌳 Mangue-vermelho (Rhizophora mangle)\n\n💡 Comunidades tradicionais apontaram o mangue-vermelho como espécie de importância socioeconômica no plano nacional dos manguezais.",
+        "threads": "🌳 Mangue-vermelho\n🔬 Rhizophora mangle\n🌳 Amazônia · Caatinga · Mata Atlântica · Marinho-costeiro\n\n💡 O Plano de Ação Nacional para os manguezais (ICMBio, 2015) tem 74 espécies-alvo. As 45 de importância socioeconômica foram indicadas por povos e comunidades tradicionais, com critérios como tipo de uso, importância comercial e dependência do manguezal.",
+        "mastodon": "🌳 Mangue-vermelho\n🔬 Rhizophora mangle\n🌳 Amazônia · Caatinga · Mata Atlântica · Marinho-costeiro\n\n💡 O Plano de Ação Nacional para os manguezais (ICMBio, 2015) tem 74 espécies-alvo. As 45 de importância socioeconômica foram indicadas por povos e comunidades tradicionais, com critérios como tipo de uso, importância comercial e dependência do manguezal.\n\n#BiodiversidadeBrasileira #Árvores #Amazônia",
+        "instagram": "🌳 Mangue-vermelho\n🔬 Rhizophora mangle\n🌳 Amazônia · Caatinga · Mata Atlântica · Marinho-costeiro\n\n💡 O Plano de Ação Nacional para os manguezais (ICMBio, 2015) tem 74 espécies-alvo. As 45 de importância socioeconômica foram indicadas por povos e comunidades tradicionais, com critérios como tipo de uso, importância comercial e dependência do manguezal.\n\n📚 Fontes:\nICMBio – PAN Manguezal: https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/pan-manguezal/1-ciclo/pan-manguezal-sumario.pdf\n📷 zebedeugalinha (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Amazônia"
+      }
+    },
+    {
+      "id": "mangue-vermelho-17",
+      "categoria": "aparencia",
+      "curto": "As folhas do mangue-vermelho são grossas, lisas e salpicadas de pontinhos negros nas duas faces.",
+      "longo": "Os pontinhos são mais densos na face de baixo. Em São Paulo, a flora estadual registra árvores de 2,5 a 4 m de altura e frutos ovais de 3 a 3,5 cm.",
+      "fontes": [
+        {
+          "titulo": "Flora Fanerogâmica do Estado de São Paulo",
+          "url": "https://www.infraestruturameioambiente.sp.gov.br/institutodebotanica/wp-content/uploads/sites/235/2016/02/Rhizophoraceae.pdf",
+          "trecho": "pontuações negras presentes em ambas as faces, mais densamente na inferior",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Flora Fanerogâmica de SP: folhas glabras e coriáceas (descrição do gênero), pontuações negras (descrição da espécie), árvores 2,5-4 m, fruto 3-3,5 cm, oval"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/412716131/large.jpeg",
+          "alt": "Árvores de mangue-vermelho à beira d'água, com muitos rizóforos em arco saindo dos troncos e chegando ao chão. Ao fundo aparece a água clara da baía, e no chão de lama há restos de madeira e lixo plástico.\n\nFoto: Fernando (CC BY), via iNaturalist: https://www.inaturalist.org/observations/232315611"
+        },
+        "bluesky": {
+          "principal": "🌳 Mangue-vermelho\n🔬 Rhizophora mangle\n🌳 Amazônia · Caatinga · Mata Atlântica · Marinho-costeiro\n\n💡 As folhas do mangue-vermelho são grossas, lisas e salpicadas de pontinhos negros nas duas faces.",
+          "resposta": "📚 Fonte: Flora Fanerogâmica do Estado de São Paulo\nhttps://www.infraestruturameioambiente.sp.gov.br/institutodebotanica/wp-content/uploads/sites/235/2016/02/Rhizophoraceae.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/60335\n📷 Fernando (CC BY)"
+        },
+        "x": "🌳 Mangue-vermelho (Rhizophora mangle)\n\n💡 As folhas do mangue-vermelho são grossas, lisas e salpicadas de pontinhos negros nas duas faces.",
+        "threads": "🌳 Mangue-vermelho\n🔬 Rhizophora mangle\n🌳 Amazônia · Caatinga · Mata Atlântica · Marinho-costeiro\n\n💡 Os pontinhos são mais densos na face de baixo. Em São Paulo, a flora estadual registra árvores de 2,5 a 4 m de altura e frutos ovais de 3 a 3,5 cm.",
+        "mastodon": "🌳 Mangue-vermelho\n🔬 Rhizophora mangle\n🌳 Amazônia · Caatinga · Mata Atlântica · Marinho-costeiro\n\n💡 Os pontinhos são mais densos na face de baixo. Em São Paulo, a flora estadual registra árvores de 2,5 a 4 m de altura e frutos ovais de 3 a 3,5 cm.\n\n#BiodiversidadeBrasileira #Árvores #Amazônia",
+        "instagram": "🌳 Mangue-vermelho\n🔬 Rhizophora mangle\n🌳 Amazônia · Caatinga · Mata Atlântica · Marinho-costeiro\n\n💡 Os pontinhos são mais densos na face de baixo. Em São Paulo, a flora estadual registra árvores de 2,5 a 4 m de altura e frutos ovais de 3 a 3,5 cm.\n\n📚 Fontes:\nFlora Fanerogâmica do Estado de São Paulo: https://www.infraestruturameioambiente.sp.gov.br/institutodebotanica/wp-content/uploads/sites/235/2016/02/Rhizophoraceae.pdf\n📷 Fernando (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Amazônia"
+      }
+    },
+    {
+      "id": "mangue-vermelho-18",
+      "categoria": "reproducao",
+      "curto": "Num manguezal de Pernambuco, o mangue-vermelho floresce e dá frutos o ano inteiro, com picos na época de chuva.",
+      "longo": "Na área estudada, em Goiana (PE), ele é a espécie dominante, com média de 0,6 árvore por metro quadrado, e ocorre também na transição entre o mangue e a terra firme.",
+      "fontes": [
+        {
+          "titulo": "Anais da Academia Brasileira de Ciências (Nadia & Machado, 2014)",
+          "url": "https://www.scielo.br/j/aabc/a/4j799577xF6yb9znJsJGGtH/?lang=en",
+          "trecho": "Flowering and fruiting occur throughout the year, with both phenophases having their peaks in the rainy season",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Nadia & Machado 2014, Material e Métodos: espécie dominante, 0,6 indivíduo/m² (dado não publicado de T.L. Nadia), ecótono mangue-terra firme; fenologia citando Nadia et al. 2012"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/472315845/large.jpg",
+          "alt": "Close de ramos com folhas ovais, grossas e brilhantes, verde-escuras. Algumas folhas estão amarelas, com manchas marrons nas pontas.\n\nFoto: Clarice Dorocinski (CC BY), via iNaturalist: https://www.inaturalist.org/observations/262963206"
+        },
+        "bluesky": {
+          "principal": "🌳 Mangue-vermelho\n🔬 Rhizophora mangle\n🌳 Amazônia · Caatinga · Mata Atlântica · Marinho-costeiro\n\n💡 Num manguezal de Pernambuco, o mangue-vermelho floresce e dá frutos o ano inteiro, com picos na época de chuva.",
+          "resposta": "📚 Fonte: Anais da Academia Brasileira de Ciências (Nadia & Machado, 2014)\nhttps://www.scielo.br/j/aabc/a/4j799577xF6yb9znJsJGGtH/?lang=en\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/60335\n📷 Clarice Dorocinski (CC BY)"
+        },
+        "x": "🌳 Mangue-vermelho (Rhizophora mangle)\n\n💡 Num manguezal de Pernambuco, o mangue-vermelho floresce e dá frutos o ano inteiro, com picos na época de chuva.",
+        "threads": "🌳 Mangue-vermelho\n🔬 Rhizophora mangle\n🌳 Amazônia · Caatinga · Mata Atlântica · Marinho-costeiro\n\n💡 Na área estudada, em Goiana (PE), ele é a espécie dominante, com média de 0,6 árvore por metro quadrado, e ocorre também na transição entre o mangue e a terra firme.",
+        "mastodon": "🌳 Mangue-vermelho\n🔬 Rhizophora mangle\n🌳 Amazônia · Caatinga · Mata Atlântica · Marinho-costeiro\n\n💡 Na área estudada, em Goiana (PE), ele é a espécie dominante, com média de 0,6 árvore por metro quadrado, e ocorre também na transição entre o mangue e a terra firme.\n\n#BiodiversidadeBrasileira #Árvores #Amazônia",
+        "instagram": "🌳 Mangue-vermelho\n🔬 Rhizophora mangle\n🌳 Amazônia · Caatinga · Mata Atlântica · Marinho-costeiro\n\n💡 Na área estudada, em Goiana (PE), ele é a espécie dominante, com média de 0,6 árvore por metro quadrado, e ocorre também na transição entre o mangue e a terra firme.\n\n📚 Fontes:\nAnais da Academia Brasileira de Ciências (Nadia & Machado, 2014): https://www.scielo.br/j/aabc/a/4j799577xF6yb9znJsJGGtH/?lang=en\n📷 Clarice Dorocinski (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Amazônia"
+      }
+    }
+  ],
+  "atualizado_em": "2026-12-10",
+  "inaturalist_taxon_id": 60335
+}

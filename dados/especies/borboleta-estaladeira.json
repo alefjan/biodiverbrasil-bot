@@ -1,0 +1,715 @@
+{
+  "id": "borboleta-estaladeira",
+  "nome": "borboleta-estaladeira",
+  "artigo": "a",
+  "cientifico": "Hamadryas amphinome",
+  "grupo": "inseto",
+  "emoji": "🦋",
+  "tipo": "surpresa",
+  "outros_nomes": [
+    "estaladeira",
+    "assenta-pau"
+  ],
+  "biomas": [
+    "Amazônia",
+    "Mata Atlântica",
+    "Cerrado"
+  ],
+  "endemica_brasil": false,
+  "status_brasil": {
+    "sigla": "NE",
+    "fonte": {
+      "titulo": "Portaria MMA 1.704/2026",
+      "url": "https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/saiba-mais/documentos-e-downloads/10-portaria-mma-no-1-704-de-16-de-junho-de-2026.pdf"
+    },
+    "nota": "Não consta do Anexo I da Portaria MMA 1.704/2026 (conferido no PDF: nenhuma Hamadryas na lista) nem do Livro Vermelho 2018 (cópia local da lista do SiBBr drt1572557301581: do gênero só aparece H. velutina browni, EN em 2013). Sem avaliação nacional LC encontrada, por isso NE. Na lista estadual do Paraná (2025, via SiBBr) aparece como LC. Lista NT/DD 2026 do ICMBio não conferida. Biomas pelos registros do Brasil no GBIF (1.892 ocorrências; muitas em SP, MG, RJ e PR, e também PA, AM, MT, DF e GO), sem fonte textual por bioma: conferir. Ocorre do México à Amazônia, por isso não é endêmica. Nome aceito Hamadryas amphinome (Linnaeus, 1767) no Catálogo Taxonômico da Fauna do Brasil (cópia local); o artigo de 1998 usa a autoria antiga 'Lucas, 1853'. Nomes: 'borboleta-estaladeira' na lista Espécies Icônicas do SiBBr; 'assenta-pau' é o nome em português no iNaturalist (colaborativo)."
+  },
+  "fotos": [
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/263180550/large.jpeg",
+      "autor": "Lucas Kaminski",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/152453225",
+      "largura": 1536,
+      "altura": 2048,
+      "descricao": "Uma borboleta-estaladeira pousada num tronco de casca marrom e rugosa, de cabeça para baixo e com as asas bem abertas. As asas são pretas com desenhos azul-claros em forma de gotas e anéis e uma faixa branca nas asas da frente."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/336033474/large.jpg",
+      "autor": "....Christopher Borges....",
+      "licenca": "cc-by-sa",
+      "link": "https://www.inaturalist.org/observations/191535125",
+      "largura": 2048,
+      "altura": 1381,
+      "descricao": "Uma borboleta-estaladeira de asas abertas sobre um tronco coberto de musgo verde e liquens. As asas pretas têm manchas azuis em forma de olhos e gotas e uma faixa clara atravessando as asas da frente."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/175076638/large.jpeg",
+      "autor": "Daniel Schelesky",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/104481620",
+      "largura": 1536,
+      "altura": 2048,
+      "descricao": "Uma lagarta preta da borboleta-estaladeira sobre uma superfície de pedra, com desenhos amarelos no dorso, espinhos ramificados alaranjados nas laterais e dois chifres compridos na cabeça, terminados em bolinhas claras."
+    }
+  ],
+  "fatos": [
+    {
+      "categoria": "comportamento",
+      "curto": "Essa borboleta faz barulho: em voo, ela solta estalos secos que as pessoas conseguem ouvir.",
+      "longo": "Os estalos aparecem quando dois machos se encontram e rodopiam um em volta do outro, quando um predador se aproxima e, em algumas espécies do gênero, durante a corte. Machos e fêmeas conseguem estalar.",
+      "fontes": [
+        {
+          "titulo": "Revista de Biología Tropical (Monge-Nájera et al., 1998)",
+          "url": "https://tropicalstudies.org/rbt/attachments/volumes/vol46-2/14_Monge_Cryptic_butterflies.pdf"
+        },
+        {
+          "titulo": "J. New York Entomol. Soc. (Muyshondt & Muyshondt, 1975)",
+          "url": "https://archive.org/download/biostor-170486/biostor-170486.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Monge-Nájera et al. 1998 (estudou H. amphinome e outras 4 Hamadryas): ambos os sexos emitem som; estalos audíveis quando predadores se aproximam, na defesa de território e em ao menos uma espécie na corte. Muyshondt 1975: encontros entre machos de H. amphinome com voltas frenéticas e estalos | validador 09/12: conferido na fonte"
+      },
+      "id": "borboleta-estaladeira-01",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/263180550/large.jpeg",
+          "alt": "Uma borboleta-estaladeira pousada num tronco de casca marrom e rugosa, de cabeça para baixo e com as asas bem abertas. As asas são pretas com desenhos azul-claros em forma de gotas e anéis e uma faixa branca nas asas da frente.\n\nFoto: Lucas Kaminski (CC BY), via iNaturalist: https://www.inaturalist.org/observations/152453225"
+        },
+        "bluesky": {
+          "principal": "🦋 Borboleta-estaladeira\n🔬 Hamadryas amphinome\n🌳 Amazônia · Mata Atlântica · Cerrado\n\n💡 Essa borboleta faz barulho: em voo, ela solta estalos secos que as pessoas conseguem ouvir.",
+          "resposta": "📚 Fonte: Revista de Biología Tropical (Monge-Nájera et al., 1998)\nhttps://tropicalstudies.org/rbt/attachments/volumes/vol46-2/14_Monge_Cryptic_butterflies.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/85449\n📷 Lucas Kaminski (CC BY)"
+        },
+        "x": "🦋 Borboleta-estaladeira (Hamadryas amphinome)\n\n💡 Essa borboleta faz barulho: em voo, ela solta estalos secos que as pessoas conseguem ouvir.",
+        "threads": "🦋 Borboleta-estaladeira\n🔬 Hamadryas amphinome\n🌳 Amazônia · Mata Atlântica · Cerrado\n\n💡 Os estalos aparecem quando dois machos se encontram e rodopiam um em volta do outro, quando um predador se aproxima e, em algumas espécies do gênero, durante a corte. Machos e fêmeas conseguem estalar.",
+        "mastodon": "🦋 Borboleta-estaladeira\n🔬 Hamadryas amphinome\n🌳 Amazônia · Mata Atlântica · Cerrado\n\n💡 Os estalos aparecem quando dois machos se encontram e rodopiam um em volta do outro, quando um predador se aproxima e, em algumas espécies do gênero, durante a corte. Machos e fêmeas conseguem estalar.\n\n#BiodiversidadeBrasileira #Insetos #Amazônia",
+        "instagram": "🦋 Borboleta-estaladeira\n🔬 Hamadryas amphinome\n🌳 Amazônia · Mata Atlântica · Cerrado\n\n💡 Os estalos aparecem quando dois machos se encontram e rodopiam um em volta do outro, quando um predador se aproxima e, em algumas espécies do gênero, durante a corte. Machos e fêmeas conseguem estalar.\n\n📚 Fontes:\nRevista de Biología Tropical (Monge-Nájera et al., 1998): https://tropicalstudies.org/rbt/attachments/volumes/vol46-2/14_Monge_Cryptic_butterflies.pdf\nJ. New York Entomol. Soc. (Muyshondt & Muyshondt, 1975): https://archive.org/download/biostor-170486/biostor-170486.pdf\n📷 Lucas Kaminski (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Insetos #Amazônia"
+      }
+    },
+    {
+      "categoria": "ciencia",
+      "curto": "O estalo vem das asas: no fim da batida para cima, duas veias se chocam a cerca de 1,4 metro por segundo.",
+      "longo": "Cada estalo dura só cerca de 1,4 milésimo de segundo, com frequências perto de 2,4 kHz. Uma veia inchada da asa da frente, que só as estaladeiras têm, tem uma estrutura em serpentina por dentro e deve funcionar como caixa de ressonância.",
+      "fontes": [
+        {
+          "titulo": "Revista de Biología Tropical (Monge-Nájera et al., 1998)",
+          "url": "https://tropicalstudies.org/rbt/attachments/volumes/vol46-2/14_Monge_Cryptic_butterflies.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo do artigo: aparelho sonoro na asa anterior, percussivo; asas batem no fim do movimento para cima e veias se encontram a ~1.420 mm/s; estalos de 1,38 ms, intervalo 43,74 ms, ~2,4 kHz; veia Sc inchada exclusiva de Hamadryas, com estrutura serpentina, provável caixa de ressonância (dados do gênero, não só de H. amphinome) | validador 09/12: conferido na fonte"
+      },
+      "id": "borboleta-estaladeira-02",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/336033474/large.jpg",
+          "alt": "Uma borboleta-estaladeira de asas abertas sobre um tronco coberto de musgo verde e liquens. As asas pretas têm manchas azuis em forma de olhos e gotas e uma faixa clara atravessando as asas da frente.\n\nFoto: ....Christopher Borges.... (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/191535125"
+        },
+        "bluesky": {
+          "principal": "🦋 Borboleta-estaladeira\n🔬 Hamadryas amphinome\n🌳 Amazônia · Mata Atlântica · Cerrado\n\n💡 O estalo vem das asas: no fim da batida para cima, duas veias se chocam a cerca de 1,4 metro por segundo.",
+          "resposta": "📚 Fonte: Revista de Biología Tropical (Monge-Nájera et al., 1998)\nhttps://tropicalstudies.org/rbt/attachments/volumes/vol46-2/14_Monge_Cryptic_butterflies.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/85449\n📷 ....Christopher Borges.... (CC BY-SA)"
+        },
+        "x": "🦋 Borboleta-estaladeira (Hamadryas amphinome)\n\n💡 O estalo vem das asas: no fim da batida para cima, duas veias se chocam a cerca de 1,4 metro por segundo.",
+        "threads": "🦋 Borboleta-estaladeira\n🔬 Hamadryas amphinome\n🌳 Amazônia · Mata Atlântica · Cerrado\n\n💡 Cada estalo dura só cerca de 1,4 milésimo de segundo, com frequências perto de 2,4 kHz. Uma veia inchada da asa da frente, que só as estaladeiras têm, tem uma estrutura em serpentina por dentro e deve funcionar como caixa de ressonância.",
+        "mastodon": "🦋 Borboleta-estaladeira\n🔬 Hamadryas amphinome\n🌳 Amazônia · Mata Atlântica · Cerrado\n\n💡 Cada estalo dura só cerca de 1,4 milésimo de segundo, com frequências perto de 2,4 kHz. Uma veia inchada da asa da frente, que só as estaladeiras têm, tem uma estrutura em serpentina por dentro e deve funcionar como caixa de ressonância.\n\n#BiodiversidadeBrasileira #Insetos #Amazônia",
+        "instagram": "🦋 Borboleta-estaladeira\n🔬 Hamadryas amphinome\n🌳 Amazônia · Mata Atlântica · Cerrado\n\n💡 Cada estalo dura só cerca de 1,4 milésimo de segundo, com frequências perto de 2,4 kHz. Uma veia inchada da asa da frente, que só as estaladeiras têm, tem uma estrutura em serpentina por dentro e deve funcionar como caixa de ressonância.\n\n📚 Fontes:\nRevista de Biología Tropical (Monge-Nájera et al., 1998): https://tropicalstudies.org/rbt/attachments/volumes/vol46-2/14_Monge_Cryptic_butterflies.pdf\n📷 ....Christopher Borges.... (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Insetos #Amazônia"
+      }
+    },
+    {
+      "categoria": "aparencia",
+      "curto": "Ela tem 'ouvidos' nas asas: uma membrana em forma de cúpula que capta os estalos das outras estaladeiras.",
+      "longo": "Todas as borboletas do gênero têm essa membrana na asa da frente. Há ainda um segundo ouvido, menor e com quatro câmaras, que pode servir para perceber morcegos caçadores quando elas estão pousadas à noite.",
+      "fontes": [
+        {
+          "titulo": "Revista de Biología Tropical (Monge-Nájera et al., 1998)",
+          "url": "https://tropicalstudies.org/rbt/attachments/volumes/vol46-2/14_Monge_Cryptic_butterflies.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo: todas as Hamadryas têm uma membrana em forma de cúpula alongada na célula costal que funciona como ouvido; um segundo ouvido menor, com quatro câmaras, pode detectar morcegos predadores quando pousadas à noite; frequência dos estalos compatível com a audição do gênero | validador 09/12: conferido na fonte"
+      },
+      "id": "borboleta-estaladeira-03",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/175076638/large.jpeg",
+          "alt": "Uma lagarta preta da borboleta-estaladeira sobre uma superfície de pedra, com desenhos amarelos no dorso, espinhos ramificados alaranjados nas laterais e dois chifres compridos na cabeça, terminados em bolinhas claras.\n\nFoto: Daniel Schelesky (CC BY), via iNaturalist: https://www.inaturalist.org/observations/104481620"
+        },
+        "bluesky": {
+          "principal": "🦋 Borboleta-estaladeira\n🔬 Hamadryas amphinome\n🌳 Amazônia · Mata Atlântica · Cerrado\n\n💡 Ela tem 'ouvidos' nas asas: uma membrana em forma de cúpula que capta os estalos das outras estaladeiras.",
+          "resposta": "📚 Fonte: Revista de Biología Tropical (Monge-Nájera et al., 1998)\nhttps://tropicalstudies.org/rbt/attachments/volumes/vol46-2/14_Monge_Cryptic_butterflies.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/85449\n📷 Daniel Schelesky (CC BY)"
+        },
+        "x": "🦋 Borboleta-estaladeira (Hamadryas amphinome)\n\n💡 Ela tem 'ouvidos' nas asas: uma membrana em forma de cúpula que capta os estalos das outras estaladeiras.",
+        "threads": "🦋 Borboleta-estaladeira\n🔬 Hamadryas amphinome\n🌳 Amazônia · Mata Atlântica · Cerrado\n\n💡 Todas as borboletas do gênero têm essa membrana na asa da frente. Há ainda um segundo ouvido, menor e com quatro câmaras, que pode servir para perceber morcegos caçadores quando elas estão pousadas à noite.",
+        "mastodon": "🦋 Borboleta-estaladeira\n🔬 Hamadryas amphinome\n🌳 Amazônia · Mata Atlântica · Cerrado\n\n💡 Todas as borboletas do gênero têm essa membrana na asa da frente. Há ainda um segundo ouvido, menor e com quatro câmaras, que pode servir para perceber morcegos caçadores quando elas estão pousadas à noite.\n\n#BiodiversidadeBrasileira #Insetos #Amazônia",
+        "instagram": "🦋 Borboleta-estaladeira\n🔬 Hamadryas amphinome\n🌳 Amazônia · Mata Atlântica · Cerrado\n\n💡 Todas as borboletas do gênero têm essa membrana na asa da frente. Há ainda um segundo ouvido, menor e com quatro câmaras, que pode servir para perceber morcegos caçadores quando elas estão pousadas à noite.\n\n📚 Fontes:\nRevista de Biología Tropical (Monge-Nájera et al., 1998): https://tropicalstudies.org/rbt/attachments/volumes/vol46-2/14_Monge_Cryptic_butterflies.pdf\n📷 Daniel Schelesky (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Insetos #Amazônia"
+      }
+    },
+    {
+      "categoria": "comportamento",
+      "curto": "Pousa nos troncos sempre de cabeça para baixo e, de dia, com as asas abertas.",
+      "longo": "As estaladeiras passam muito tempo pousadas em árvores. Depois do primeiro voo, mantêm as asas abertas quase o tempo todo e só as fecham para dormir.",
+      "fontes": [
+        {
+          "titulo": "Revista de Biología Tropical (Monge-Nájera et al., 1998)",
+          "url": "https://tropicalstudies.org/rbt/attachments/volumes/vol46-2/14_Monge_Cryptic_butterflies.pdf"
+        },
+        {
+          "titulo": "J. New York Entomol. Soc. (Muyshondt & Muyshondt, 1975)",
+          "url": "https://archive.org/download/biostor-170486/biostor-170486.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Monge-Nájera 1998: todas as espécies estudadas pousam com a cabeça para baixo; passam muito tempo pousadas em árvores. Muyshondt 1975 (H. amphinome): após o primeiro voo as asas ficam abertas, exceto no repouso noturno"
+      },
+      "id": "borboleta-estaladeira-04",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/263180550/large.jpeg",
+          "alt": "Uma borboleta-estaladeira pousada num tronco de casca marrom e rugosa, de cabeça para baixo e com as asas bem abertas. As asas são pretas com desenhos azul-claros em forma de gotas e anéis e uma faixa branca nas asas da frente.\n\nFoto: Lucas Kaminski (CC BY), via iNaturalist: https://www.inaturalist.org/observations/152453225"
+        },
+        "bluesky": {
+          "principal": "🦋 Borboleta-estaladeira\n🔬 Hamadryas amphinome\n🌳 Amazônia · Mata Atlântica · Cerrado\n\n💡 Pousa nos troncos sempre de cabeça para baixo e, de dia, com as asas abertas.",
+          "resposta": "📚 Fonte: Revista de Biología Tropical (Monge-Nájera et al., 1998)\nhttps://tropicalstudies.org/rbt/attachments/volumes/vol46-2/14_Monge_Cryptic_butterflies.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/85449\n📷 Lucas Kaminski (CC BY)"
+        },
+        "x": "🦋 Borboleta-estaladeira (Hamadryas amphinome)\n\n💡 Pousa nos troncos sempre de cabeça para baixo e, de dia, com as asas abertas.",
+        "threads": "🦋 Borboleta-estaladeira\n🔬 Hamadryas amphinome\n🌳 Amazônia · Mata Atlântica · Cerrado\n\n💡 As estaladeiras passam muito tempo pousadas em árvores. Depois do primeiro voo, mantêm as asas abertas quase o tempo todo e só as fecham para dormir.",
+        "mastodon": "🦋 Borboleta-estaladeira\n🔬 Hamadryas amphinome\n🌳 Amazônia · Mata Atlântica · Cerrado\n\n💡 As estaladeiras passam muito tempo pousadas em árvores. Depois do primeiro voo, mantêm as asas abertas quase o tempo todo e só as fecham para dormir.\n\n#BiodiversidadeBrasileira #Insetos #Amazônia",
+        "instagram": "🦋 Borboleta-estaladeira\n🔬 Hamadryas amphinome\n🌳 Amazônia · Mata Atlântica · Cerrado\n\n💡 As estaladeiras passam muito tempo pousadas em árvores. Depois do primeiro voo, mantêm as asas abertas quase o tempo todo e só as fecham para dormir.\n\n📚 Fontes:\nRevista de Biología Tropical (Monge-Nájera et al., 1998): https://tropicalstudies.org/rbt/attachments/volumes/vol46-2/14_Monge_Cryptic_butterflies.pdf\nJ. New York Entomol. Soc. (Muyshondt & Muyshondt, 1975): https://archive.org/download/biostor-170486/biostor-170486.pdf\n📷 Lucas Kaminski (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Insetos #Amazônia"
+      }
+    },
+    {
+      "categoria": "aparencia",
+      "curto": "O desenho das asas imita a casca das árvores, e elas preferem pousar justo nos troncos de cor parecida.",
+      "longo": "Num estudo na Costa Rica e no Panamá, a cor geral da casca foi o que mais explicou a escolha das árvores. Na árvore mais usada, 81% das borboletas pousadas ficavam camufladas, contra 60% nas árvores pouco usadas.",
+      "fontes": [
+        {
+          "titulo": "Revista de Biología Tropical (Monge-Nájera et al., 1998)",
+          "url": "https://tropicalstudies.org/rbt/attachments/volumes/vol46-2/14_Monge_Cryptic_butterflies.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Monge-Nájera 1998: cor do tronco associada ao uso (Kruskal-Wallis p=0,003); comida, rotas de voo, tamanho, textura e liquens não tiveram associação; 60% crípticas nas árvores pouco usadas, 72% nas intermediárias e 81% na mais usada (dados das 5 espécies juntas)"
+      },
+      "id": "borboleta-estaladeira-05",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/336033474/large.jpg",
+          "alt": "Uma borboleta-estaladeira de asas abertas sobre um tronco coberto de musgo verde e liquens. As asas pretas têm manchas azuis em forma de olhos e gotas e uma faixa clara atravessando as asas da frente.\n\nFoto: ....Christopher Borges.... (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/191535125"
+        },
+        "bluesky": {
+          "principal": "🦋 Borboleta-estaladeira\n🔬 Hamadryas amphinome\n🌳 Amazônia · Mata Atlântica · Cerrado\n\n💡 O desenho das asas imita a casca das árvores, e elas preferem pousar justo nos troncos de cor parecida.",
+          "resposta": "📚 Fonte: Revista de Biología Tropical (Monge-Nájera et al., 1998)\nhttps://tropicalstudies.org/rbt/attachments/volumes/vol46-2/14_Monge_Cryptic_butterflies.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/85449\n📷 ....Christopher Borges.... (CC BY-SA)"
+        },
+        "x": "🦋 Borboleta-estaladeira (Hamadryas amphinome)\n\n💡 O desenho das asas imita a casca das árvores, e elas preferem pousar justo nos troncos de cor parecida.",
+        "threads": "🦋 Borboleta-estaladeira\n🔬 Hamadryas amphinome\n🌳 Amazônia · Mata Atlântica · Cerrado\n\n💡 Num estudo na Costa Rica e no Panamá, a cor geral da casca foi o que mais explicou a escolha das árvores. Na árvore mais usada, 81% das borboletas pousadas ficavam camufladas, contra 60% nas árvores pouco usadas.",
+        "mastodon": "🦋 Borboleta-estaladeira\n🔬 Hamadryas amphinome\n🌳 Amazônia · Mata Atlântica · Cerrado\n\n💡 Num estudo na Costa Rica e no Panamá, a cor geral da casca foi o que mais explicou a escolha das árvores. Na árvore mais usada, 81% das borboletas pousadas ficavam camufladas, contra 60% nas árvores pouco usadas.\n\n#BiodiversidadeBrasileira #Insetos #Amazônia",
+        "instagram": "🦋 Borboleta-estaladeira\n🔬 Hamadryas amphinome\n🌳 Amazônia · Mata Atlântica · Cerrado\n\n💡 Num estudo na Costa Rica e no Panamá, a cor geral da casca foi o que mais explicou a escolha das árvores. Na árvore mais usada, 81% das borboletas pousadas ficavam camufladas, contra 60% nas árvores pouco usadas.\n\n📚 Fontes:\nRevista de Biología Tropical (Monge-Nájera et al., 1998): https://tropicalstudies.org/rbt/attachments/volumes/vol46-2/14_Monge_Cryptic_butterflies.pdf\n📷 ....Christopher Borges.... (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Insetos #Amazônia"
+      }
+    },
+    {
+      "categoria": "reproducao",
+      "curto": "A fêmea bota os ovos um embaixo do outro, formando cordõezinhos pendurados sob as folhas.",
+      "longo": "Cada postura reúne de 30 a mais de 100 ovos, quase sempre de 40 a 50, em cordões de 1 a 13 ovos. Os ovos nascem brancos ou creme e ficam cinza-escuros perto da eclosão.",
+      "fontes": [
+        {
+          "titulo": "J. New York Entomol. Soc. (Muyshondt & Muyshondt, 1975)",
+          "url": "https://archive.org/download/biostor-170486/biostor-170486.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Muyshondt 1975 (El Salvador): ovos postos um abaixo do outro em cordões pendentes sob as folhas; 30 a mais de 100 ovos por postura, média de 40-50; cordões de 1 a 13 ovos (a maioria de 5 a 10); brancos/creme, ficam cinza-escuros antes de eclodir"
+      },
+      "id": "borboleta-estaladeira-06",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/175076638/large.jpeg",
+          "alt": "Uma lagarta preta da borboleta-estaladeira sobre uma superfície de pedra, com desenhos amarelos no dorso, espinhos ramificados alaranjados nas laterais e dois chifres compridos na cabeça, terminados em bolinhas claras.\n\nFoto: Daniel Schelesky (CC BY), via iNaturalist: https://www.inaturalist.org/observations/104481620"
+        },
+        "bluesky": {
+          "principal": "🦋 Borboleta-estaladeira\n🔬 Hamadryas amphinome\n🌳 Amazônia · Mata Atlântica · Cerrado\n\n💡 A fêmea bota os ovos um embaixo do outro, formando cordõezinhos pendurados sob as folhas.",
+          "resposta": "📚 Fonte: J. New York Entomol. Soc. (Muyshondt & Muyshondt, 1975)\nhttps://archive.org/download/biostor-170486/biostor-170486.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/85449\n📷 Daniel Schelesky (CC BY)"
+        },
+        "x": "🦋 Borboleta-estaladeira (Hamadryas amphinome)\n\n💡 A fêmea bota os ovos um embaixo do outro, formando cordõezinhos pendurados sob as folhas.",
+        "threads": "🦋 Borboleta-estaladeira\n🔬 Hamadryas amphinome\n🌳 Amazônia · Mata Atlântica · Cerrado\n\n💡 Cada postura reúne de 30 a mais de 100 ovos, quase sempre de 40 a 50, em cordões de 1 a 13 ovos. Os ovos nascem brancos ou creme e ficam cinza-escuros perto da eclosão.",
+        "mastodon": "🦋 Borboleta-estaladeira\n🔬 Hamadryas amphinome\n🌳 Amazônia · Mata Atlântica · Cerrado\n\n💡 Cada postura reúne de 30 a mais de 100 ovos, quase sempre de 40 a 50, em cordões de 1 a 13 ovos. Os ovos nascem brancos ou creme e ficam cinza-escuros perto da eclosão.\n\n#BiodiversidadeBrasileira #Insetos #Amazônia",
+        "instagram": "🦋 Borboleta-estaladeira\n🔬 Hamadryas amphinome\n🌳 Amazônia · Mata Atlântica · Cerrado\n\n💡 Cada postura reúne de 30 a mais de 100 ovos, quase sempre de 40 a 50, em cordões de 1 a 13 ovos. Os ovos nascem brancos ou creme e ficam cinza-escuros perto da eclosão.\n\n📚 Fontes:\nJ. New York Entomol. Soc. (Muyshondt & Muyshondt, 1975): https://archive.org/download/biostor-170486/biostor-170486.pdf\n📷 Daniel Schelesky (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Insetos #Amazônia"
+      }
+    },
+    {
+      "categoria": "comportamento",
+      "curto": "Os machos defendem árvores como territórios de namoro e partem para cima de qualquer estaladeira que passe.",
+      "longo": "Quando os pesquisadores tiraram o macho dono de uma árvore, ela foi ocupada por recém-chegados 32 vezes mais do que as árvores que ainda tinham dono. Os machos chegam a voar até contra modelos de papelão amarrados.",
+      "fontes": [
+        {
+          "titulo": "Revista de Biología Tropical (Monge-Nájera et al., 1998)",
+          "url": "https://tropicalstudies.org/rbt/attachments/volumes/vol46-2/14_Monge_Cryptic_butterflies.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo: machos usam as árvores como territórios de corte; voam contra outras Hamadryas e modelos de papelão; árvores com o macho removido foram tomadas por novatos 32 vezes mais que as com residentes (dados do gênero)"
+      },
+      "id": "borboleta-estaladeira-07",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/263180550/large.jpeg",
+          "alt": "Uma borboleta-estaladeira pousada num tronco de casca marrom e rugosa, de cabeça para baixo e com as asas bem abertas. As asas são pretas com desenhos azul-claros em forma de gotas e anéis e uma faixa branca nas asas da frente.\n\nFoto: Lucas Kaminski (CC BY), via iNaturalist: https://www.inaturalist.org/observations/152453225"
+        },
+        "bluesky": {
+          "principal": "🦋 Borboleta-estaladeira\n🔬 Hamadryas amphinome\n🌳 Amazônia · Mata Atlântica · Cerrado\n\n💡 Os machos defendem árvores como territórios de namoro e partem para cima de qualquer estaladeira que passe.",
+          "resposta": "📚 Fonte: Revista de Biología Tropical (Monge-Nájera et al., 1998)\nhttps://tropicalstudies.org/rbt/attachments/volumes/vol46-2/14_Monge_Cryptic_butterflies.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/85449\n📷 Lucas Kaminski (CC BY)"
+        },
+        "x": "🦋 Borboleta-estaladeira (Hamadryas amphinome)\n\n💡 Os machos defendem árvores como territórios de namoro e partem para cima de qualquer estaladeira que passe.",
+        "threads": "🦋 Borboleta-estaladeira\n🔬 Hamadryas amphinome\n🌳 Amazônia · Mata Atlântica · Cerrado\n\n💡 Quando os pesquisadores tiraram o macho dono de uma árvore, ela foi ocupada por recém-chegados 32 vezes mais do que as árvores que ainda tinham dono. Os machos chegam a voar até contra modelos de papelão amarrados.",
+        "mastodon": "🦋 Borboleta-estaladeira\n🔬 Hamadryas amphinome\n🌳 Amazônia · Mata Atlântica · Cerrado\n\n💡 Quando os pesquisadores tiraram o macho dono de uma árvore, ela foi ocupada por recém-chegados 32 vezes mais do que as árvores que ainda tinham dono. Os machos chegam a voar até contra modelos de papelão amarrados.\n\n#BiodiversidadeBrasileira #Insetos #Amazônia",
+        "instagram": "🦋 Borboleta-estaladeira\n🔬 Hamadryas amphinome\n🌳 Amazônia · Mata Atlântica · Cerrado\n\n💡 Quando os pesquisadores tiraram o macho dono de uma árvore, ela foi ocupada por recém-chegados 32 vezes mais do que as árvores que ainda tinham dono. Os machos chegam a voar até contra modelos de papelão amarrados.\n\n📚 Fontes:\nRevista de Biología Tropical (Monge-Nájera et al., 1998): https://tropicalstudies.org/rbt/attachments/volumes/vol46-2/14_Monge_Cryptic_butterflies.pdf\n📷 Lucas Kaminski (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Insetos #Amazônia"
+      }
+    },
+    {
+      "categoria": "reproducao",
+      "curto": "As lagartinhas saem do ovo pelo lado, e não pelo topo, e assim não derrubam os ovos vizinhos do cordão.",
+      "longo": "Depois de nascer, elas sobem pelo cordão até a folha e se juntam em grupo. Diferente de outras estaladeiras, que vivem sozinhas, as lagartas dessa espécie comem juntas, enfileiradas na borda da folha.",
+      "fontes": [
+        {
+          "titulo": "J. New York Entomol. Soc. (Muyshondt & Muyshondt, 1975)",
+          "url": "https://archive.org/download/biostor-170486/biostor-170486.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Muyshondt 1975: lagartas comem a parede lateral do ovo para sair, adaptação que evita derrubar os ovos vizinhos; sobem pelo cordão e formam grupo; lagartas gregárias, ao contrário de H. februa e H. guatemalena, que são solitárias; fila perpendicular à borda da folha"
+      },
+      "id": "borboleta-estaladeira-08",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/336033474/large.jpg",
+          "alt": "Uma borboleta-estaladeira de asas abertas sobre um tronco coberto de musgo verde e liquens. As asas pretas têm manchas azuis em forma de olhos e gotas e uma faixa clara atravessando as asas da frente.\n\nFoto: ....Christopher Borges.... (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/191535125"
+        },
+        "bluesky": {
+          "principal": "🦋 Borboleta-estaladeira\n🔬 Hamadryas amphinome\n🌳 Amazônia · Mata Atlântica · Cerrado\n\n💡 As lagartinhas saem do ovo pelo lado, e não pelo topo, e assim não derrubam os ovos vizinhos do cordão.",
+          "resposta": "📚 Fonte: J. New York Entomol. Soc. (Muyshondt & Muyshondt, 1975)\nhttps://archive.org/download/biostor-170486/biostor-170486.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/85449\n📷 ....Christopher Borges.... (CC BY-SA)"
+        },
+        "x": "🦋 Borboleta-estaladeira (Hamadryas amphinome)\n\n💡 As lagartinhas saem do ovo pelo lado, e não pelo topo, e assim não derrubam os ovos vizinhos do cordão.",
+        "threads": "🦋 Borboleta-estaladeira\n🔬 Hamadryas amphinome\n🌳 Amazônia · Mata Atlântica · Cerrado\n\n💡 Depois de nascer, elas sobem pelo cordão até a folha e se juntam em grupo. Diferente de outras estaladeiras, que vivem sozinhas, as lagartas dessa espécie comem juntas, enfileiradas na borda da folha.",
+        "mastodon": "🦋 Borboleta-estaladeira\n🔬 Hamadryas amphinome\n🌳 Amazônia · Mata Atlântica · Cerrado\n\n💡 Depois de nascer, elas sobem pelo cordão até a folha e se juntam em grupo. Diferente de outras estaladeiras, que vivem sozinhas, as lagartas dessa espécie comem juntas, enfileiradas na borda da folha.\n\n#BiodiversidadeBrasileira #Insetos #Amazônia",
+        "instagram": "🦋 Borboleta-estaladeira\n🔬 Hamadryas amphinome\n🌳 Amazônia · Mata Atlântica · Cerrado\n\n💡 Depois de nascer, elas sobem pelo cordão até a folha e se juntam em grupo. Diferente de outras estaladeiras, que vivem sozinhas, as lagartas dessa espécie comem juntas, enfileiradas na borda da folha.\n\n📚 Fontes:\nJ. New York Entomol. Soc. (Muyshondt & Muyshondt, 1975): https://archive.org/download/biostor-170486/biostor-170486.pdf\n📷 ....Christopher Borges.... (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Insetos #Amazônia"
+      }
+    },
+    {
+      "categoria": "alimentacao",
+      "curto": "As lagartas comem folhas de trepadeiras do gênero Dalechampia, da família das euforbiáceas.",
+      "longo": "As estaladeiras estudadas na América Central usam as mesmas trepadeiras como planta hospedeira. A espécie registrada para esta borboleta foi Dalechampia scandens, da família das euforbiáceas.",
+      "fontes": [
+        {
+          "titulo": "J. New York Entomol. Soc. (Muyshondt & Muyshondt, 1975)",
+          "url": "https://archive.org/download/biostor-170486/biostor-170486.pdf"
+        },
+        {
+          "titulo": "Revista de Biología Tropical (Monge-Nájera et al., 1998)",
+          "url": "https://tropicalstudies.org/rbt/attachments/volumes/vol46-2/14_Monge_Cryptic_butterflies.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Muyshondt 1975: planta das lagartas Dalechampia scandens (Euphorbiaceae) em El Salvador. Monge-Nájera 1998: as 5 espécies usam trepadeiras euforbiáceas Dalechampia"
+      },
+      "id": "borboleta-estaladeira-09",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/175076638/large.jpeg",
+          "alt": "Uma lagarta preta da borboleta-estaladeira sobre uma superfície de pedra, com desenhos amarelos no dorso, espinhos ramificados alaranjados nas laterais e dois chifres compridos na cabeça, terminados em bolinhas claras.\n\nFoto: Daniel Schelesky (CC BY), via iNaturalist: https://www.inaturalist.org/observations/104481620"
+        },
+        "bluesky": {
+          "principal": "🦋 Borboleta-estaladeira\n🔬 Hamadryas amphinome\n🌳 Amazônia · Mata Atlântica · Cerrado\n\n💡 As lagartas comem folhas de trepadeiras do gênero Dalechampia, da família das euforbiáceas.",
+          "resposta": "📚 Fonte: J. New York Entomol. Soc. (Muyshondt & Muyshondt, 1975)\nhttps://archive.org/download/biostor-170486/biostor-170486.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/85449\n📷 Daniel Schelesky (CC BY)"
+        },
+        "x": "🦋 Borboleta-estaladeira (Hamadryas amphinome)\n\n💡 As lagartas comem folhas de trepadeiras do gênero Dalechampia, da família das euforbiáceas.",
+        "threads": "🦋 Borboleta-estaladeira\n🔬 Hamadryas amphinome\n🌳 Amazônia · Mata Atlântica · Cerrado\n\n💡 As estaladeiras estudadas na América Central usam as mesmas trepadeiras como planta hospedeira. A espécie registrada para esta borboleta foi Dalechampia scandens, da família das euforbiáceas.",
+        "mastodon": "🦋 Borboleta-estaladeira\n🔬 Hamadryas amphinome\n🌳 Amazônia · Mata Atlântica · Cerrado\n\n💡 As estaladeiras estudadas na América Central usam as mesmas trepadeiras como planta hospedeira. A espécie registrada para esta borboleta foi Dalechampia scandens, da família das euforbiáceas.\n\n#BiodiversidadeBrasileira #Insetos #Amazônia",
+        "instagram": "🦋 Borboleta-estaladeira\n🔬 Hamadryas amphinome\n🌳 Amazônia · Mata Atlântica · Cerrado\n\n💡 As estaladeiras estudadas na América Central usam as mesmas trepadeiras como planta hospedeira. A espécie registrada para esta borboleta foi Dalechampia scandens, da família das euforbiáceas.\n\n📚 Fontes:\nJ. New York Entomol. Soc. (Muyshondt & Muyshondt, 1975): https://archive.org/download/biostor-170486/biostor-170486.pdf\nRevista de Biología Tropical (Monge-Nájera et al., 1998): https://tropicalstudies.org/rbt/attachments/volumes/vol46-2/14_Monge_Cryptic_butterflies.pdf\n📷 Daniel Schelesky (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Insetos #Amazônia"
+      }
+    },
+    {
+      "categoria": "alimentacao",
+      "curto": "Os adultos se alimentam de líquidos fermentados, e por isso caem em armadilhas com banana amassada e cerveja.",
+      "longo": "Pesquisadores usam essas iscas para capturar estaladeiras na floresta. Depois, marcam cada borboleta com tinta para reconhecê-la nas observações seguintes.",
+      "fontes": [
+        {
+          "titulo": "Revista de Biología Tropical (Monge-Nájera et al., 1998)",
+          "url": "https://tropicalstudies.org/rbt/attachments/volumes/vol46-2/14_Monge_Cryptic_butterflies.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Monge-Nájera 1998: adultos se alimentam de líquidos fermentados; coleta com armadilhas iscadas com polpa de banana e cerveja; borboletas marcadas individualmente com esmalte azul de secagem rápida"
+      },
+      "id": "borboleta-estaladeira-10",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/263180550/large.jpeg",
+          "alt": "Uma borboleta-estaladeira pousada num tronco de casca marrom e rugosa, de cabeça para baixo e com as asas bem abertas. As asas são pretas com desenhos azul-claros em forma de gotas e anéis e uma faixa branca nas asas da frente.\n\nFoto: Lucas Kaminski (CC BY), via iNaturalist: https://www.inaturalist.org/observations/152453225"
+        },
+        "bluesky": {
+          "principal": "🦋 Borboleta-estaladeira\n🔬 Hamadryas amphinome\n🌳 Amazônia · Mata Atlântica · Cerrado\n\n💡 Os adultos se alimentam de líquidos fermentados, e por isso caem em armadilhas com banana amassada e cerveja.",
+          "resposta": "📚 Fonte: Revista de Biología Tropical (Monge-Nájera et al., 1998)\nhttps://tropicalstudies.org/rbt/attachments/volumes/vol46-2/14_Monge_Cryptic_butterflies.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/85449\n📷 Lucas Kaminski (CC BY)"
+        },
+        "x": "🦋 Borboleta-estaladeira (Hamadryas amphinome)\n\n💡 Os adultos se alimentam de líquidos fermentados, e por isso caem em armadilhas com banana amassada e cerveja.",
+        "threads": "🦋 Borboleta-estaladeira\n🔬 Hamadryas amphinome\n🌳 Amazônia · Mata Atlântica · Cerrado\n\n💡 Pesquisadores usam essas iscas para capturar estaladeiras na floresta. Depois, marcam cada borboleta com tinta para reconhecê-la nas observações seguintes.",
+        "mastodon": "🦋 Borboleta-estaladeira\n🔬 Hamadryas amphinome\n🌳 Amazônia · Mata Atlântica · Cerrado\n\n💡 Pesquisadores usam essas iscas para capturar estaladeiras na floresta. Depois, marcam cada borboleta com tinta para reconhecê-la nas observações seguintes.\n\n#BiodiversidadeBrasileira #Insetos #Amazônia",
+        "instagram": "🦋 Borboleta-estaladeira\n🔬 Hamadryas amphinome\n🌳 Amazônia · Mata Atlântica · Cerrado\n\n💡 Pesquisadores usam essas iscas para capturar estaladeiras na floresta. Depois, marcam cada borboleta com tinta para reconhecê-la nas observações seguintes.\n\n📚 Fontes:\nRevista de Biología Tropical (Monge-Nájera et al., 1998): https://tropicalstudies.org/rbt/attachments/volumes/vol46-2/14_Monge_Cryptic_butterflies.pdf\n📷 Lucas Kaminski (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Insetos #Amazônia"
+      }
+    },
+    {
+      "categoria": "aparencia",
+      "curto": "A pupa parece uma folha seca enrolada e, se alguém mexe nela, balança com força de um lado para o outro.",
+      "longo": "Ela mede até 4,5 cm, é marrom-clara com bordas verdes e tem dois prolongamentos achatados na cabeça. Fica bem presa pela ponta e volta à posição vertical mesmo se o galho virar.",
+      "fontes": [
+        {
+          "titulo": "J. New York Entomol. Soc. (Muyshondt & Muyshondt, 1975)",
+          "url": "https://archive.org/download/biostor-170486/biostor-170486.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Muyshondt 1975: pupa parece folha enrolada em decomposição, até 4,5 cm com os prolongamentos da cabeça, marrom-clara com verde, balança violentamente à menor provocação, firme pelo cremaster e fica vertical mesmo com o suporte de cabeça para baixo"
+      },
+      "id": "borboleta-estaladeira-11",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/336033474/large.jpg",
+          "alt": "Uma borboleta-estaladeira de asas abertas sobre um tronco coberto de musgo verde e liquens. As asas pretas têm manchas azuis em forma de olhos e gotas e uma faixa clara atravessando as asas da frente.\n\nFoto: ....Christopher Borges.... (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/191535125"
+        },
+        "bluesky": {
+          "principal": "🦋 Borboleta-estaladeira\n🔬 Hamadryas amphinome\n🌳 Amazônia · Mata Atlântica · Cerrado\n\n💡 A pupa parece uma folha seca enrolada e, se alguém mexe nela, balança com força de um lado para o outro.",
+          "resposta": "📚 Fonte: J. New York Entomol. Soc. (Muyshondt & Muyshondt, 1975)\nhttps://archive.org/download/biostor-170486/biostor-170486.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/85449\n📷 ....Christopher Borges.... (CC BY-SA)"
+        },
+        "x": "🦋 Borboleta-estaladeira (Hamadryas amphinome)\n\n💡 A pupa parece uma folha seca enrolada e, se alguém mexe nela, balança com força de um lado para o outro.",
+        "threads": "🦋 Borboleta-estaladeira\n🔬 Hamadryas amphinome\n🌳 Amazônia · Mata Atlântica · Cerrado\n\n💡 Ela mede até 4,5 cm, é marrom-clara com bordas verdes e tem dois prolongamentos achatados na cabeça. Fica bem presa pela ponta e volta à posição vertical mesmo se o galho virar.",
+        "mastodon": "🦋 Borboleta-estaladeira\n🔬 Hamadryas amphinome\n🌳 Amazônia · Mata Atlântica · Cerrado\n\n💡 Ela mede até 4,5 cm, é marrom-clara com bordas verdes e tem dois prolongamentos achatados na cabeça. Fica bem presa pela ponta e volta à posição vertical mesmo se o galho virar.\n\n#BiodiversidadeBrasileira #Insetos #Amazônia",
+        "instagram": "🦋 Borboleta-estaladeira\n🔬 Hamadryas amphinome\n🌳 Amazônia · Mata Atlântica · Cerrado\n\n💡 Ela mede até 4,5 cm, é marrom-clara com bordas verdes e tem dois prolongamentos achatados na cabeça. Fica bem presa pela ponta e volta à posição vertical mesmo se o galho virar.\n\n📚 Fontes:\nJ. New York Entomol. Soc. (Muyshondt & Muyshondt, 1975): https://archive.org/download/biostor-170486/biostor-170486.pdf\n📷 ....Christopher Borges.... (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Insetos #Amazônia"
+      }
+    },
+    {
+      "categoria": "recorde",
+      "curto": "Entre cinco estaladeiras estudadas, ela foi a que pousou mais alto: em média a 5,4 metros do chão.",
+      "longo": "As outras espécies ficavam em torno de 3 metros ou menos. Ela também teve a maior variação de altura, usando de troncos baixos a galhos bem mais altos.",
+      "fontes": [
+        {
+          "titulo": "Revista de Biología Tropical (Monge-Nájera et al., 1998)",
+          "url": "https://tropicalstudies.org/rbt/attachments/volumes/vol46-2/14_Monge_Cryptic_butterflies.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Monge-Nájera 1998: H. guatemalena e H. februa médias abaixo de 3 m; H. feronia e H. glauconome ~3 m; H. amphinome com poleiros mais altos, maior amplitude e variância (média 5,4 m), Costa Rica e Panamá"
+      },
+      "id": "borboleta-estaladeira-12",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/175076638/large.jpeg",
+          "alt": "Uma lagarta preta da borboleta-estaladeira sobre uma superfície de pedra, com desenhos amarelos no dorso, espinhos ramificados alaranjados nas laterais e dois chifres compridos na cabeça, terminados em bolinhas claras.\n\nFoto: Daniel Schelesky (CC BY), via iNaturalist: https://www.inaturalist.org/observations/104481620"
+        },
+        "bluesky": {
+          "principal": "🦋 Borboleta-estaladeira\n🔬 Hamadryas amphinome\n🌳 Amazônia · Mata Atlântica · Cerrado\n\n💡 Entre cinco estaladeiras estudadas, ela foi a que pousou mais alto: em média a 5,4 metros do chão.",
+          "resposta": "📚 Fonte: Revista de Biología Tropical (Monge-Nájera et al., 1998)\nhttps://tropicalstudies.org/rbt/attachments/volumes/vol46-2/14_Monge_Cryptic_butterflies.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/85449\n📷 Daniel Schelesky (CC BY)"
+        },
+        "x": "🦋 Borboleta-estaladeira (Hamadryas amphinome)\n\n💡 Entre cinco estaladeiras estudadas, ela foi a que pousou mais alto: em média a 5,4 metros do chão.",
+        "threads": "🦋 Borboleta-estaladeira\n🔬 Hamadryas amphinome\n🌳 Amazônia · Mata Atlântica · Cerrado\n\n💡 As outras espécies ficavam em torno de 3 metros ou menos. Ela também teve a maior variação de altura, usando de troncos baixos a galhos bem mais altos.",
+        "mastodon": "🦋 Borboleta-estaladeira\n🔬 Hamadryas amphinome\n🌳 Amazônia · Mata Atlântica · Cerrado\n\n💡 As outras espécies ficavam em torno de 3 metros ou menos. Ela também teve a maior variação de altura, usando de troncos baixos a galhos bem mais altos.\n\n#BiodiversidadeBrasileira #Insetos #Amazônia",
+        "instagram": "🦋 Borboleta-estaladeira\n🔬 Hamadryas amphinome\n🌳 Amazônia · Mata Atlântica · Cerrado\n\n💡 As outras espécies ficavam em torno de 3 metros ou menos. Ela também teve a maior variação de altura, usando de troncos baixos a galhos bem mais altos.\n\n📚 Fontes:\nRevista de Biología Tropical (Monge-Nájera et al., 1998): https://tropicalstudies.org/rbt/attachments/volumes/vol46-2/14_Monge_Cryptic_butterflies.pdf\n📷 Daniel Schelesky (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Insetos #Amazônia"
+      }
+    },
+    {
+      "categoria": "comportamento",
+      "curto": "Às vezes voam em grupos de cinco a oito, uma atrás da outra, como numa brincadeira de siga o mestre.",
+      "longo": "Quando uma levanta voo, o grupo todo a segue e, depois de algumas manobras, pousa de novo nos mesmos postes ou árvores, um ao lado do outro. Esse vaivém pode durar bastante tempo.",
+      "fontes": [
+        {
+          "titulo": "J. New York Entomol. Soc. (Muyshondt & Muyshondt, 1975)",
+          "url": "https://archive.org/download/biostor-170486/biostor-170486.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Muyshondt 1975: adultos voando rápido em grupos de cinco a oito, 'como se brincassem de siga o líder'; pousam em postes de cerca ou árvores contíguos; observado por longos períodos. 'Siga o mestre' é a comparação dos próprios autores"
+      },
+      "id": "borboleta-estaladeira-13",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/263180550/large.jpeg",
+          "alt": "Uma borboleta-estaladeira pousada num tronco de casca marrom e rugosa, de cabeça para baixo e com as asas bem abertas. As asas são pretas com desenhos azul-claros em forma de gotas e anéis e uma faixa branca nas asas da frente.\n\nFoto: Lucas Kaminski (CC BY), via iNaturalist: https://www.inaturalist.org/observations/152453225"
+        },
+        "bluesky": {
+          "principal": "🦋 Borboleta-estaladeira\n🔬 Hamadryas amphinome\n🌳 Amazônia · Mata Atlântica · Cerrado\n\n💡 Às vezes voam em grupos de cinco a oito, uma atrás da outra, como numa brincadeira de siga o mestre.",
+          "resposta": "📚 Fonte: J. New York Entomol. Soc. (Muyshondt & Muyshondt, 1975)\nhttps://archive.org/download/biostor-170486/biostor-170486.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/85449\n📷 Lucas Kaminski (CC BY)"
+        },
+        "x": "🦋 Borboleta-estaladeira (Hamadryas amphinome)\n\n💡 Às vezes voam em grupos de cinco a oito, uma atrás da outra, como numa brincadeira de siga o mestre.",
+        "threads": "🦋 Borboleta-estaladeira\n🔬 Hamadryas amphinome\n🌳 Amazônia · Mata Atlântica · Cerrado\n\n💡 Quando uma levanta voo, o grupo todo a segue e, depois de algumas manobras, pousa de novo nos mesmos postes ou árvores, um ao lado do outro. Esse vaivém pode durar bastante tempo.",
+        "mastodon": "🦋 Borboleta-estaladeira\n🔬 Hamadryas amphinome\n🌳 Amazônia · Mata Atlântica · Cerrado\n\n💡 Quando uma levanta voo, o grupo todo a segue e, depois de algumas manobras, pousa de novo nos mesmos postes ou árvores, um ao lado do outro. Esse vaivém pode durar bastante tempo.\n\n#BiodiversidadeBrasileira #Insetos #Amazônia",
+        "instagram": "🦋 Borboleta-estaladeira\n🔬 Hamadryas amphinome\n🌳 Amazônia · Mata Atlântica · Cerrado\n\n💡 Quando uma levanta voo, o grupo todo a segue e, depois de algumas manobras, pousa de novo nos mesmos postes ou árvores, um ao lado do outro. Esse vaivém pode durar bastante tempo.\n\n📚 Fontes:\nJ. New York Entomol. Soc. (Muyshondt & Muyshondt, 1975): https://archive.org/download/biostor-170486/biostor-170486.pdf\n📷 Lucas Kaminski (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Insetos #Amazônia"
+      }
+    },
+    {
+      "categoria": "reproducao",
+      "curto": "Para pôr cerca de 50 ovos, a fêmea gasta uns 45 minutos fazendo acrobacias embaixo das folhas.",
+      "longo": "Ela deposita os ovos um a um, sob folhas de tamanho médio da planta hospedeira, de uns dois metros de altura até perto do chão. Os cordões são rígidos e mantêm o mesmo ângulo mesmo se a folha virar.",
+      "fontes": [
+        {
+          "titulo": "J. New York Entomol. Soc. (Muyshondt & Muyshondt, 1975)",
+          "url": "https://archive.org/download/biostor-170486/biostor-170486.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Muyshondt 1975: fêmeas fazem acrobacias e levam cerca de 45 minutos para pôr uns 50 ovos, um a um; face inferior de folhas médias de D. scandens, de ~2 m até perto do chão; cordões rígidos que mantêm o ângulo"
+      },
+      "id": "borboleta-estaladeira-14",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/336033474/large.jpg",
+          "alt": "Uma borboleta-estaladeira de asas abertas sobre um tronco coberto de musgo verde e liquens. As asas pretas têm manchas azuis em forma de olhos e gotas e uma faixa clara atravessando as asas da frente.\n\nFoto: ....Christopher Borges.... (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/191535125"
+        },
+        "bluesky": {
+          "principal": "🦋 Borboleta-estaladeira\n🔬 Hamadryas amphinome\n🌳 Amazônia · Mata Atlântica · Cerrado\n\n💡 Para pôr cerca de 50 ovos, a fêmea gasta uns 45 minutos fazendo acrobacias embaixo das folhas.",
+          "resposta": "📚 Fonte: J. New York Entomol. Soc. (Muyshondt & Muyshondt, 1975)\nhttps://archive.org/download/biostor-170486/biostor-170486.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/85449\n📷 ....Christopher Borges.... (CC BY-SA)"
+        },
+        "x": "🦋 Borboleta-estaladeira (Hamadryas amphinome)\n\n💡 Para pôr cerca de 50 ovos, a fêmea gasta uns 45 minutos fazendo acrobacias embaixo das folhas.",
+        "threads": "🦋 Borboleta-estaladeira\n🔬 Hamadryas amphinome\n🌳 Amazônia · Mata Atlântica · Cerrado\n\n💡 Ela deposita os ovos um a um, sob folhas de tamanho médio da planta hospedeira, de uns dois metros de altura até perto do chão. Os cordões são rígidos e mantêm o mesmo ângulo mesmo se a folha virar.",
+        "mastodon": "🦋 Borboleta-estaladeira\n🔬 Hamadryas amphinome\n🌳 Amazônia · Mata Atlântica · Cerrado\n\n💡 Ela deposita os ovos um a um, sob folhas de tamanho médio da planta hospedeira, de uns dois metros de altura até perto do chão. Os cordões são rígidos e mantêm o mesmo ângulo mesmo se a folha virar.\n\n#BiodiversidadeBrasileira #Insetos #Amazônia",
+        "instagram": "🦋 Borboleta-estaladeira\n🔬 Hamadryas amphinome\n🌳 Amazônia · Mata Atlântica · Cerrado\n\n💡 Ela deposita os ovos um a um, sob folhas de tamanho médio da planta hospedeira, de uns dois metros de altura até perto do chão. Os cordões são rígidos e mantêm o mesmo ângulo mesmo se a folha virar.\n\n📚 Fontes:\nJ. New York Entomol. Soc. (Muyshondt & Muyshondt, 1975): https://archive.org/download/biostor-170486/biostor-170486.pdf\n📷 ....Christopher Borges.... (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Insetos #Amazônia"
+      }
+    },
+    {
+      "categoria": "aparencia",
+      "curto": "Por cima é preta com desenhos azuis; por baixo, a asa de trás é laranja vivo com bolinhas cor de creme.",
+      "longo": "A envergadura vai de 6 a 7 cm, e as fêmeas são um pouco maiores que os machos. A face de baixo da asa da frente é quase toda preta, com um triângulo laranja na base.",
+      "fontes": [
+        {
+          "titulo": "J. New York Entomol. Soc. (Muyshondt & Muyshondt, 1975)",
+          "url": "https://archive.org/download/biostor-170486/biostor-170486.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Muyshondt 1975: sem dimorfismo marcado, fêmeas maiores; fundo preto com muitas marcas azuis por cima; asa anterior por baixo preta fosca com triângulo basal laranja; asa posterior por baixo laranja viva com fileira de pintas creme; envergadura de 6 a 7 cm"
+      },
+      "id": "borboleta-estaladeira-15",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/175076638/large.jpeg",
+          "alt": "Uma lagarta preta da borboleta-estaladeira sobre uma superfície de pedra, com desenhos amarelos no dorso, espinhos ramificados alaranjados nas laterais e dois chifres compridos na cabeça, terminados em bolinhas claras.\n\nFoto: Daniel Schelesky (CC BY), via iNaturalist: https://www.inaturalist.org/observations/104481620"
+        },
+        "bluesky": {
+          "principal": "🦋 Borboleta-estaladeira\n🔬 Hamadryas amphinome\n🌳 Amazônia · Mata Atlântica · Cerrado\n\n💡 Por cima é preta com desenhos azuis; por baixo, a asa de trás é laranja vivo com bolinhas cor de creme.",
+          "resposta": "📚 Fonte: J. New York Entomol. Soc. (Muyshondt & Muyshondt, 1975)\nhttps://archive.org/download/biostor-170486/biostor-170486.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/85449\n📷 Daniel Schelesky (CC BY)"
+        },
+        "x": "🦋 Borboleta-estaladeira (Hamadryas amphinome)\n\n💡 Por cima é preta com desenhos azuis; por baixo, a asa de trás é laranja vivo com bolinhas cor de creme.",
+        "threads": "🦋 Borboleta-estaladeira\n🔬 Hamadryas amphinome\n🌳 Amazônia · Mata Atlântica · Cerrado\n\n💡 A envergadura vai de 6 a 7 cm, e as fêmeas são um pouco maiores que os machos. A face de baixo da asa da frente é quase toda preta, com um triângulo laranja na base.",
+        "mastodon": "🦋 Borboleta-estaladeira\n🔬 Hamadryas amphinome\n🌳 Amazônia · Mata Atlântica · Cerrado\n\n💡 A envergadura vai de 6 a 7 cm, e as fêmeas são um pouco maiores que os machos. A face de baixo da asa da frente é quase toda preta, com um triângulo laranja na base.\n\n#BiodiversidadeBrasileira #Insetos #Amazônia",
+        "instagram": "🦋 Borboleta-estaladeira\n🔬 Hamadryas amphinome\n🌳 Amazônia · Mata Atlântica · Cerrado\n\n💡 A envergadura vai de 6 a 7 cm, e as fêmeas são um pouco maiores que os machos. A face de baixo da asa da frente é quase toda preta, com um triângulo laranja na base.\n\n📚 Fontes:\nJ. New York Entomol. Soc. (Muyshondt & Muyshondt, 1975): https://archive.org/download/biostor-170486/biostor-170486.pdf\n📷 Daniel Schelesky (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Insetos #Amazônia"
+      }
+    },
+    {
+      "categoria": "curiosidade",
+      "curto": "As lagartinhas grudam bolinhas do próprio cocô no corpo, o que parece servir de proteção contra inimigos.",
+      "longo": "Ainda pequenas, elas tecem um tapetinho de seda na folha, e as fezes ficam presas nele e no corpo. Ao menor incômodo, as lagartas se contorcem e muitas se jogam da folha, depois sobem de volta à planta.",
+      "fontes": [
+        {
+          "titulo": "J. New York Entomol. Soc. (Muyshondt & Muyshondt, 1975)",
+          "url": "https://archive.org/download/biostor-170486/biostor-170486.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Muyshondt 1975: excrementos aderem à seda e as larvinhas prendem bolinhas ao corpo, acúmulo que 'parece ser' defesa contra inimigos; lagartas se contorcem à menor perturbação e caem em massa, depois voltam rastejando à planta"
+      },
+      "id": "borboleta-estaladeira-16",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/263180550/large.jpeg",
+          "alt": "Uma borboleta-estaladeira pousada num tronco de casca marrom e rugosa, de cabeça para baixo e com as asas bem abertas. As asas são pretas com desenhos azul-claros em forma de gotas e anéis e uma faixa branca nas asas da frente.\n\nFoto: Lucas Kaminski (CC BY), via iNaturalist: https://www.inaturalist.org/observations/152453225"
+        },
+        "bluesky": {
+          "principal": "🦋 Borboleta-estaladeira\n🔬 Hamadryas amphinome\n🌳 Amazônia · Mata Atlântica · Cerrado\n\n💡 As lagartinhas grudam bolinhas do próprio cocô no corpo, o que parece servir de proteção contra inimigos.",
+          "resposta": "📚 Fonte: J. New York Entomol. Soc. (Muyshondt & Muyshondt, 1975)\nhttps://archive.org/download/biostor-170486/biostor-170486.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/85449\n📷 Lucas Kaminski (CC BY)"
+        },
+        "x": "🦋 Borboleta-estaladeira (Hamadryas amphinome)\n\n💡 As lagartinhas grudam bolinhas do próprio cocô no corpo, o que parece servir de proteção contra inimigos.",
+        "threads": "🦋 Borboleta-estaladeira\n🔬 Hamadryas amphinome\n🌳 Amazônia · Mata Atlântica · Cerrado\n\n💡 Ainda pequenas, elas tecem um tapetinho de seda na folha, e as fezes ficam presas nele e no corpo. Ao menor incômodo, as lagartas se contorcem e muitas se jogam da folha, depois sobem de volta à planta.",
+        "mastodon": "🦋 Borboleta-estaladeira\n🔬 Hamadryas amphinome\n🌳 Amazônia · Mata Atlântica · Cerrado\n\n💡 Ainda pequenas, elas tecem um tapetinho de seda na folha, e as fezes ficam presas nele e no corpo. Ao menor incômodo, as lagartas se contorcem e muitas se jogam da folha, depois sobem de volta à planta.\n\n#BiodiversidadeBrasileira #Insetos #Amazônia",
+        "instagram": "🦋 Borboleta-estaladeira\n🔬 Hamadryas amphinome\n🌳 Amazônia · Mata Atlântica · Cerrado\n\n💡 Ainda pequenas, elas tecem um tapetinho de seda na folha, e as fezes ficam presas nele e no corpo. Ao menor incômodo, as lagartas se contorcem e muitas se jogam da folha, depois sobem de volta à planta.\n\n📚 Fontes:\nJ. New York Entomol. Soc. (Muyshondt & Muyshondt, 1975): https://archive.org/download/biostor-170486/biostor-170486.pdf\n📷 Lucas Kaminski (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Insetos #Amazônia"
+      }
+    },
+    {
+      "categoria": "ciencia",
+      "curto": "Mais de 50 espécies de borboletas e mariposas fazem sons que as pessoas conseguem ouvir, e as estaladeiras são uma delas.",
+      "longo": "Uma revisão encontrou sons audíveis em mais de 50 espécies de 11 famílias de lepidópteros, o que sugere que os mecanismos de som surgiram várias vezes na evolução. Em geral, servem de alerta a predadores e para comunicação entre indivíduos da mesma espécie.",
+      "fontes": [
+        {
+          "titulo": "Revista de Biología Tropical (Monge-Nájera et al., 1998)",
+          "url": "https://tropicalstudies.org/rbt/attachments/volumes/vol46-2/14_Monge_Cryptic_butterflies.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo: revisão da literatura mostra que mais de 50 espécies de lepidópteros (11 famílias) emitem som audível para humanos; mecanismos evoluíram várias vezes; uso como alerta a predadores e comunicação intraespecífica"
+      },
+      "id": "borboleta-estaladeira-17",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/336033474/large.jpg",
+          "alt": "Uma borboleta-estaladeira de asas abertas sobre um tronco coberto de musgo verde e liquens. As asas pretas têm manchas azuis em forma de olhos e gotas e uma faixa clara atravessando as asas da frente.\n\nFoto: ....Christopher Borges.... (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/191535125"
+        },
+        "bluesky": {
+          "principal": "🦋 Borboleta-estaladeira\n🔬 Hamadryas amphinome\n🌳 Amazônia · Mata Atlântica · Cerrado\n\n💡 Mais de 50 espécies de borboletas e mariposas fazem sons que as pessoas conseguem ouvir, e as estaladeiras são uma delas.",
+          "resposta": "📚 Fonte: Revista de Biología Tropical (Monge-Nájera et al., 1998)\nhttps://tropicalstudies.org/rbt/attachments/volumes/vol46-2/14_Monge_Cryptic_butterflies.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/85449\n📷 ....Christopher Borges.... (CC BY-SA)"
+        },
+        "x": "🦋 Borboleta-estaladeira (Hamadryas amphinome)\n\n💡 Mais de 50 espécies de borboletas e mariposas fazem sons que as pessoas conseguem ouvir, e as estaladeiras são uma delas.",
+        "threads": "🦋 Borboleta-estaladeira\n🔬 Hamadryas amphinome\n🌳 Amazônia · Mata Atlântica · Cerrado\n\n💡 Uma revisão encontrou sons audíveis em mais de 50 espécies de 11 famílias de lepidópteros, o que sugere que os mecanismos de som surgiram várias vezes na evolução. Em geral, servem de alerta a predadores e para comunicação entre indivíduos da mesma espécie.",
+        "mastodon": "🦋 Borboleta-estaladeira\n🔬 Hamadryas amphinome\n🌳 Amazônia · Mata Atlântica · Cerrado\n\n💡 Uma revisão encontrou sons audíveis em mais de 50 espécies de 11 famílias de lepidópteros, o que sugere que os mecanismos de som surgiram várias vezes na evolução. Em geral, servem de alerta a predadores e para comunicação entre indivíduos da mesma espécie.\n\n#BiodiversidadeBrasileira #Insetos #Amazônia",
+        "instagram": "🦋 Borboleta-estaladeira\n🔬 Hamadryas amphinome\n🌳 Amazônia · Mata Atlântica · Cerrado\n\n💡 Uma revisão encontrou sons audíveis em mais de 50 espécies de 11 famílias de lepidópteros, o que sugere que os mecanismos de som surgiram várias vezes na evolução. Em geral, servem de alerta a predadores e para comunicação entre indivíduos da mesma espécie.\n\n📚 Fontes:\nRevista de Biología Tropical (Monge-Nájera et al., 1998): https://tropicalstudies.org/rbt/attachments/volumes/vol46-2/14_Monge_Cryptic_butterflies.pdf\n📷 ....Christopher Borges.... (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Insetos #Amazônia"
+      }
+    },
+    {
+      "categoria": "curiosidade",
+      "curto": "Mesmo quando as asas estão rasgadas, a parte que produz o estalo quase nunca está danificada.",
+      "longo": "Danos graves nas asas são comuns nas estaladeiras da natureza, mas a região do aparelho sonoro escapa quase sempre. Os pesquisadores sugerem que o tamanho desse aparelho é limitado pelo custo que ele traz para o voo.",
+      "fontes": [
+        {
+          "titulo": "Revista de Biología Tropical (Monge-Nájera et al., 1998)",
+          "url": "https://tropicalstudies.org/rbt/attachments/volumes/vol46-2/14_Monge_Cryptic_butterflies.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo: danos graves nas asas, comuns em Hamadryas selvagens, quase nunca afetam a seção com o mecanismo sonoro; o crescimento do aparelho pode ser limitado pelo efeito no voo, custos fisiológicos e razões ecológicas (dados do gênero)"
+      },
+      "id": "borboleta-estaladeira-18",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/175076638/large.jpeg",
+          "alt": "Uma lagarta preta da borboleta-estaladeira sobre uma superfície de pedra, com desenhos amarelos no dorso, espinhos ramificados alaranjados nas laterais e dois chifres compridos na cabeça, terminados em bolinhas claras.\n\nFoto: Daniel Schelesky (CC BY), via iNaturalist: https://www.inaturalist.org/observations/104481620"
+        },
+        "bluesky": {
+          "principal": "🦋 Borboleta-estaladeira\n🔬 Hamadryas amphinome\n🌳 Amazônia · Mata Atlântica · Cerrado\n\n💡 Mesmo quando as asas estão rasgadas, a parte que produz o estalo quase nunca está danificada.",
+          "resposta": "📚 Fonte: Revista de Biología Tropical (Monge-Nájera et al., 1998)\nhttps://tropicalstudies.org/rbt/attachments/volumes/vol46-2/14_Monge_Cryptic_butterflies.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/85449\n📷 Daniel Schelesky (CC BY)"
+        },
+        "x": "🦋 Borboleta-estaladeira (Hamadryas amphinome)\n\n💡 Mesmo quando as asas estão rasgadas, a parte que produz o estalo quase nunca está danificada.",
+        "threads": "🦋 Borboleta-estaladeira\n🔬 Hamadryas amphinome\n🌳 Amazônia · Mata Atlântica · Cerrado\n\n💡 Danos graves nas asas são comuns nas estaladeiras da natureza, mas a região do aparelho sonoro escapa quase sempre. Os pesquisadores sugerem que o tamanho desse aparelho é limitado pelo custo que ele traz para o voo.",
+        "mastodon": "🦋 Borboleta-estaladeira\n🔬 Hamadryas amphinome\n🌳 Amazônia · Mata Atlântica · Cerrado\n\n💡 Danos graves nas asas são comuns nas estaladeiras da natureza, mas a região do aparelho sonoro escapa quase sempre. Os pesquisadores sugerem que o tamanho desse aparelho é limitado pelo custo que ele traz para o voo.\n\n#BiodiversidadeBrasileira #Insetos #Amazônia",
+        "instagram": "🦋 Borboleta-estaladeira\n🔬 Hamadryas amphinome\n🌳 Amazônia · Mata Atlântica · Cerrado\n\n💡 Danos graves nas asas são comuns nas estaladeiras da natureza, mas a região do aparelho sonoro escapa quase sempre. Os pesquisadores sugerem que o tamanho desse aparelho é limitado pelo custo que ele traz para o voo.\n\n📚 Fontes:\nRevista de Biología Tropical (Monge-Nájera et al., 1998): https://tropicalstudies.org/rbt/attachments/volumes/vol46-2/14_Monge_Cryptic_butterflies.pdf\n📷 Daniel Schelesky (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Insetos #Amazônia"
+      }
+    },
+    {
+      "categoria": "comportamento",
+      "curto": "Durante o dia os machos brigam pelas árvores, mas à noite chegam a dividir o mesmo poleiro.",
+      "longo": "Num estudo com estaladeiras, as disputas eram mais comuns no começo da tarde. Ao anoitecer, porém, os machos foram vistos repousando juntos no mesmo lugar.",
+      "fontes": [
+        {
+          "titulo": "Revista de Biología Tropical (Monge-Nájera et al., 1998)",
+          "url": "https://tropicalstudies.org/rbt/attachments/volumes/vol46-2/14_Monge_Cryptic_butterflies.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo: 'At night males share perches'; a maioria das interações de H. feronia ocorre das 13h às 15h. O horário é de H. feronia, não de H. amphinome: a 2ª frase fala de 'estaladeiras' em geral"
+      },
+      "id": "borboleta-estaladeira-19",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/263180550/large.jpeg",
+          "alt": "Uma borboleta-estaladeira pousada num tronco de casca marrom e rugosa, de cabeça para baixo e com as asas bem abertas. As asas são pretas com desenhos azul-claros em forma de gotas e anéis e uma faixa branca nas asas da frente.\n\nFoto: Lucas Kaminski (CC BY), via iNaturalist: https://www.inaturalist.org/observations/152453225"
+        },
+        "bluesky": {
+          "principal": "🦋 Borboleta-estaladeira\n🔬 Hamadryas amphinome\n🌳 Amazônia · Mata Atlântica · Cerrado\n\n💡 Durante o dia os machos brigam pelas árvores, mas à noite chegam a dividir o mesmo poleiro.",
+          "resposta": "📚 Fonte: Revista de Biología Tropical (Monge-Nájera et al., 1998)\nhttps://tropicalstudies.org/rbt/attachments/volumes/vol46-2/14_Monge_Cryptic_butterflies.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/85449\n📷 Lucas Kaminski (CC BY)"
+        },
+        "x": "🦋 Borboleta-estaladeira (Hamadryas amphinome)\n\n💡 Durante o dia os machos brigam pelas árvores, mas à noite chegam a dividir o mesmo poleiro.",
+        "threads": "🦋 Borboleta-estaladeira\n🔬 Hamadryas amphinome\n🌳 Amazônia · Mata Atlântica · Cerrado\n\n💡 Num estudo com estaladeiras, as disputas eram mais comuns no começo da tarde. Ao anoitecer, porém, os machos foram vistos repousando juntos no mesmo lugar.",
+        "mastodon": "🦋 Borboleta-estaladeira\n🔬 Hamadryas amphinome\n🌳 Amazônia · Mata Atlântica · Cerrado\n\n💡 Num estudo com estaladeiras, as disputas eram mais comuns no começo da tarde. Ao anoitecer, porém, os machos foram vistos repousando juntos no mesmo lugar.\n\n#BiodiversidadeBrasileira #Insetos #Amazônia",
+        "instagram": "🦋 Borboleta-estaladeira\n🔬 Hamadryas amphinome\n🌳 Amazônia · Mata Atlântica · Cerrado\n\n💡 Num estudo com estaladeiras, as disputas eram mais comuns no começo da tarde. Ao anoitecer, porém, os machos foram vistos repousando juntos no mesmo lugar.\n\n📚 Fontes:\nRevista de Biología Tropical (Monge-Nájera et al., 1998): https://tropicalstudies.org/rbt/attachments/volumes/vol46-2/14_Monge_Cryptic_butterflies.pdf\n📷 Lucas Kaminski (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Insetos #Amazônia"
+      }
+    },
+    {
+      "categoria": "habitat",
+      "curto": "Tem registros em quase todos os estados do Brasil, da Amazônia à Mata Atlântica.",
+      "longo": "No GBIF há quase 1.900 registros dela no Brasil, a maioria em São Paulo, Minas Gerais, Rio de Janeiro e Paraná. O estudo de 1998 a observou na Costa Rica e no Panamá, o que mostra que ela vive bem além do Brasil.",
+      "fontes": [
+        {
+          "titulo": "GBIF",
+          "url": "https://api.gbif.org/v1/occurrence/search?taxon_key=5129489&country=BR&facet=stateProvince&facetLimit=40&limit=0"
+        },
+        {
+          "titulo": "Revista de Biología Tropical (Monge-Nájera et al., 1998)",
+          "url": "https://tropicalstudies.org/rbt/attachments/volumes/vol46-2/14_Monge_Cryptic_butterflies.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "GBIF (consulta de 09/12/2026): 1.892 ocorrências no Brasil; SP 410+, MG 304, RJ 137+, PR 107, PA 89, PE 88... registros em quase todos os estados; Monge-Nájera 1998: observada na Costa Rica e no Panamá"
+      },
+      "id": "borboleta-estaladeira-20",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/336033474/large.jpg",
+          "alt": "Uma borboleta-estaladeira de asas abertas sobre um tronco coberto de musgo verde e liquens. As asas pretas têm manchas azuis em forma de olhos e gotas e uma faixa clara atravessando as asas da frente.\n\nFoto: ....Christopher Borges.... (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/191535125"
+        },
+        "bluesky": {
+          "principal": "🦋 Borboleta-estaladeira\n🔬 Hamadryas amphinome\n🌳 Amazônia · Mata Atlântica · Cerrado\n\n💡 Tem registros em quase todos os estados do Brasil, da Amazônia à Mata Atlântica.",
+          "resposta": "📚 Fonte: GBIF\nhttps://api.gbif.org/v1/occurrence/search?taxon_key=5129489&country=BR&facet=stateProvince&facetLimit=40&limit=0\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/85449\n📷 ....Christopher Borges.... (CC BY-SA)"
+        },
+        "x": "🦋 Borboleta-estaladeira (Hamadryas amphinome)\n\n💡 Tem registros em quase todos os estados do Brasil, da Amazônia à Mata Atlântica.",
+        "threads": "🦋 Borboleta-estaladeira\n🔬 Hamadryas amphinome\n🌳 Amazônia · Mata Atlântica · Cerrado\n\n💡 No GBIF há quase 1.900 registros dela no Brasil, a maioria em São Paulo, Minas Gerais, Rio de Janeiro e Paraná. O estudo de 1998 a observou na Costa Rica e no Panamá, o que mostra que ela vive bem além do Brasil.",
+        "mastodon": "🦋 Borboleta-estaladeira\n🔬 Hamadryas amphinome\n🌳 Amazônia · Mata Atlântica · Cerrado\n\n💡 No GBIF há quase 1.900 registros dela no Brasil, a maioria em São Paulo, Minas Gerais, Rio de Janeiro e Paraná. O estudo de 1998 a observou na Costa Rica e no Panamá, o que mostra que ela vive bem além do Brasil.\n\n#BiodiversidadeBrasileira #Insetos #Amazônia",
+        "instagram": "🦋 Borboleta-estaladeira\n🔬 Hamadryas amphinome\n🌳 Amazônia · Mata Atlântica · Cerrado\n\n💡 No GBIF há quase 1.900 registros dela no Brasil, a maioria em São Paulo, Minas Gerais, Rio de Janeiro e Paraná. O estudo de 1998 a observou na Costa Rica e no Panamá, o que mostra que ela vive bem além do Brasil.\n\n📚 Fontes:\nGBIF: https://api.gbif.org/v1/occurrence/search?taxon_key=5129489&country=BR&facet=stateProvince&facetLimit=40&limit=0\nRevista de Biología Tropical (Monge-Nájera et al., 1998): https://tropicalstudies.org/rbt/attachments/volumes/vol46-2/14_Monge_Cryptic_butterflies.pdf\n📷 ....Christopher Borges.... (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Insetos #Amazônia"
+      }
+    },
+    {
+      "categoria": "conservacao",
+      "curto": "Não está na lista de espécies ameaçadas do Brasil e ainda é comum, mas depende de árvores e das trepadeiras das lagartas.",
+      "longo": "A espécie nunca teve avaliação nacional de risco. No Paraná, a lista estadual de 2025 a classifica como Pouco Preocupante. Ela depende de árvores para pousar e de trepadeiras Dalechampia para alimentar as lagartas.",
+      "fontes": [
+        {
+          "titulo": "Portaria MMA 1.704/2026",
+          "url": "https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/saiba-mais/documentos-e-downloads/10-portaria-mma-no-1-704-de-16-de-junho-de-2026.pdf"
+        },
+        {
+          "titulo": "SiBBr – lista do Paraná",
+          "url": "https://specieslist.sibbr.gov.br/speciesListItem/list/drt1781792743629"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Portaria 1.704/2026: nenhuma Hamadryas no Anexo I. Livro Vermelho 2018 (cópia local do SiBBr): só H. velutina browni. Lista do Paraná 2025 (cópia local do SiBBr, drt1781792743629): H. amphinome LC. 'Depende de árvores e trepadeiras' resume o uso de troncos como poleiro e da Dalechampia pelas lagartas (Monge-Nájera; Muyshondt), não é dito como ameaça nas fontes"
+      },
+      "id": "borboleta-estaladeira-21",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/175076638/large.jpeg",
+          "alt": "Uma lagarta preta da borboleta-estaladeira sobre uma superfície de pedra, com desenhos amarelos no dorso, espinhos ramificados alaranjados nas laterais e dois chifres compridos na cabeça, terminados em bolinhas claras.\n\nFoto: Daniel Schelesky (CC BY), via iNaturalist: https://www.inaturalist.org/observations/104481620"
+        },
+        "bluesky": {
+          "principal": "🦋 Borboleta-estaladeira\n🔬 Hamadryas amphinome\n🌳 Amazônia · Mata Atlântica · Cerrado\n\n💡 Não está na lista de espécies ameaçadas do Brasil e ainda é comum, mas depende de árvores e das trepadeiras das lagartas.",
+          "resposta": "📚 Fonte: Portaria MMA 1.704/2026\nhttps://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/saiba-mais/documentos-e-downloads/10-portaria-mma-no-1-704-de-16-de-junho-de-2026.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/85449\n📷 Daniel Schelesky (CC BY)"
+        },
+        "x": "🦋 Borboleta-estaladeira (Hamadryas amphinome)\n\n💡 Não está na lista de espécies ameaçadas do Brasil e ainda é comum, mas depende de árvores e das trepadeiras das lagartas.",
+        "threads": "🦋 Borboleta-estaladeira\n🔬 Hamadryas amphinome\n🌳 Amazônia · Mata Atlântica · Cerrado\n\n💡 A espécie nunca teve avaliação nacional de risco. No Paraná, a lista estadual de 2025 a classifica como Pouco Preocupante. Ela depende de árvores para pousar e de trepadeiras Dalechampia para alimentar as lagartas.",
+        "mastodon": "🦋 Borboleta-estaladeira\n🔬 Hamadryas amphinome\n🌳 Amazônia · Mata Atlântica · Cerrado\n\n💡 A espécie nunca teve avaliação nacional de risco. No Paraná, a lista estadual de 2025 a classifica como Pouco Preocupante. Ela depende de árvores para pousar e de trepadeiras Dalechampia para alimentar as lagartas.\n\n#BiodiversidadeBrasileira #Insetos #Amazônia",
+        "instagram": "🦋 Borboleta-estaladeira\n🔬 Hamadryas amphinome\n🌳 Amazônia · Mata Atlântica · Cerrado\n\n💡 A espécie nunca teve avaliação nacional de risco. No Paraná, a lista estadual de 2025 a classifica como Pouco Preocupante. Ela depende de árvores para pousar e de trepadeiras Dalechampia para alimentar as lagartas.\n\n📚 Fontes:\nPortaria MMA 1.704/2026: https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/saiba-mais/documentos-e-downloads/10-portaria-mma-no-1-704-de-16-de-junho-de-2026.pdf\nSiBBr – lista do Paraná: https://specieslist.sibbr.gov.br/speciesListItem/list/drt1781792743629\n📷 Daniel Schelesky (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Insetos #Amazônia"
+      }
+    }
+  ],
+  "atualizado_em": "2026-12-09",
+  "inaturalist_taxon_id": 85449,
+  "ids": {
+    "jbrj": "148992",
+    "inaturalist": 85449,
+    "wikidata": "Q2711113"
+  }
+}

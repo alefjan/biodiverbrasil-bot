@@ -1,0 +1,709 @@
+{
+  "id": "sanhaco-cinzento",
+  "nome": "sanhaço-cinzento",
+  "artigo": "o",
+  "cientifico": "Thraupis sayaca",
+  "grupo": "ave",
+  "emoji": "🐦",
+  "tipo": "conhecida",
+  "outros_nomes": [
+    "sanhaçu",
+    "sanhacinho",
+    "sanhaço-do-mamoeiro",
+    "sanhaço-comum",
+    "sanhaço-da-amoreira",
+    "pipira-azul",
+    "papa-figo",
+    "sanhaço-azul",
+    "sanhaço-de-ateira"
+  ],
+  "biomas": [
+    "Caatinga",
+    "Cerrado",
+    "Mata Atlântica",
+    "Pampa"
+  ],
+  "endemica_brasil": false,
+  "status_brasil": {
+    "sigla": "LC",
+    "fonte": {
+      "titulo": "ICMBio – Livro Vermelho (via SiBBr)",
+      "url": "https://specieslist.sibbr.gov.br/speciesListItem/list/drt1572557301581"
+    },
+    "nota": "Pouco Preocupante (LC) na avaliação nacional do ICMBio (2014), registrada no Livro Vermelho; conferida na cópia local da lista do SiBBr (fontes/sibbr-cache/drt1572557301581.json), onde aparece como Tangara sayaca. Não consta do Anexo I da Portaria MMA 1.704/2026 (conferido no PDF). Nome: Thraupis sayaca, como no Catálogo Taxonômico da Fauna do Brasil e no WikiAves (que seguem o CBRO); IOC e o SiBBr usam Tangara sayaca. Biomas: Caatinga (Catimbau, PE), Cerrado (Uberlândia, MG), Mata Atlântica e Pampa (ocorre até o Uruguai e o RS, WikiAves); Pantanal e Amazônia não conferidos em fonte e deixados de fora."
+  },
+  "fotos": [
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/255376692/large.jpeg",
+      "autor": "André Ambrozio",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/148311828",
+      "largura": 2048,
+      "altura": 1536,
+      "descricao": "Um sanhaço-cinzento pousado de lado num galho fino, com a cabeça e o peito cinza-claros e as asas e a cauda azul-turquesa. Ao fundo há folhagem verde desfocada."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/101539714/large.jpg",
+      "autor": "Helio Lourencini",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/63285027",
+      "largura": 2048,
+      "altura": 1658,
+      "descricao": "Um sanhaço-cinzento pousado num galho, acima de um grande ninho de capim seco e raízes preso numa forquilha. O céu está azul-claro e à direita pendem frutos verdes arredondados."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/550122102/large.jpg",
+      "autor": "Luciano Silveira",
+      "licenca": "cc-by-sa",
+      "link": "https://www.inaturalist.org/observations/305129227",
+      "largura": 2048,
+      "altura": 1365,
+      "descricao": "Um sanhaço-cinzento de frente, pousado num galho sem folhas contra o céu claro. O corpo é cinza e as bordas das asas e da cauda têm tom azul-esverdeado."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/608026971/large.jpg",
+      "autor": "Chris Kirby-Lambert",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/334778109",
+      "largura": 2048,
+      "altura": 1365,
+      "descricao": "Um sanhaço-cinzento de perfil, com o bico aberto, pousado na borda de uma tábua de madeira. As asas e a cauda são azuladas, e o fundo está claro e desfocado."
+    }
+  ],
+  "fatos": [
+    {
+      "id": "sanhaco-cinzento-01",
+      "categoria": "alimentacao",
+      "curto": "Além de frutas, caça cupins em pleno voo e come folhas, brotos e até flores de eucalipto.",
+      "longo": "Costuma comer no alto das copas, mas também cata frutas caídas no chão, às vezes já com larvas. Entre as frutas citadas estão as de aroeira e amora.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/sanhaco-cinzento"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves, seção Alimentação: frutos (aroeira-mansa, amora, aroeira-do-campo), folhas, brotos, flores de eucalipto, cupins em voo, frutas caídas | validador: conferido na fonte"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/255376692/large.jpeg",
+          "alt": "Um sanhaço-cinzento pousado de lado num galho fino, com a cabeça e o peito cinza-claros e as asas e a cauda azul-turquesa. Ao fundo há folhagem verde desfocada.\n\nFoto: André Ambrozio (CC BY), via iNaturalist: https://www.inaturalist.org/observations/148311828"
+        },
+        "bluesky": {
+          "principal": "🐦 Sanhaço-cinzento\n🔬 Thraupis sayaca\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Além de frutas, caça cupins em pleno voo e come folhas, brotos e até flores de eucalipto.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/sanhaco-cinzento\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/10293\n📷 André Ambrozio (CC BY)"
+        },
+        "x": "🐦 Sanhaço-cinzento (Thraupis sayaca)\n\n💡 Além de frutas, caça cupins em pleno voo e come folhas, brotos e até flores de eucalipto.",
+        "threads": "🐦 Sanhaço-cinzento\n🔬 Thraupis sayaca\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Costuma comer no alto das copas, mas também cata frutas caídas no chão, às vezes já com larvas. Entre as frutas citadas estão as de aroeira e amora.",
+        "mastodon": "🐦 Sanhaço-cinzento\n🔬 Thraupis sayaca\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Costuma comer no alto das copas, mas também cata frutas caídas no chão, às vezes já com larvas. Entre as frutas citadas estão as de aroeira e amora.\n\n#BiodiversidadeBrasileira #Aves #Caatinga",
+        "instagram": "🐦 Sanhaço-cinzento\n🔬 Thraupis sayaca\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Costuma comer no alto das copas, mas também cata frutas caídas no chão, às vezes já com larvas. Entre as frutas citadas estão as de aroeira e amora.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/sanhaco-cinzento\n📷 André Ambrozio (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Caatinga"
+      }
+    },
+    {
+      "id": "sanhaco-cinzento-02",
+      "categoria": "papel-ecologico",
+      "curto": "Numa revisão de 34 estudos brasileiros, foi a ave mais frequente entre as boas dispersoras de sementes.",
+      "longo": "Apareceu em 65% dos trabalhos e foi a única classificada como constante. Costuma engolir frutos pequenos inteiros, sem danificar as sementes.",
+      "fontes": [
+        {
+          "titulo": "Revista Brasileira de Zoociências (Ferreira et al.)",
+          "url": "https://periodicos.ufjf.br/index.php/zoociencias/article/view/24595/13779"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Ferreira, Santos & Vogel (Rev. Bras. Zoociências): 34 artigos de 1990 a 2010, Tangara sayaca com FO de 65%, única constante, não danifica sementes"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/101539714/large.jpg",
+          "alt": "Um sanhaço-cinzento pousado num galho, acima de um grande ninho de capim seco e raízes preso numa forquilha. O céu está azul-claro e à direita pendem frutos verdes arredondados.\n\nFoto: Helio Lourencini (CC BY), via iNaturalist: https://www.inaturalist.org/observations/63285027"
+        },
+        "bluesky": {
+          "principal": "🐦 Sanhaço-cinzento\n🔬 Thraupis sayaca\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Numa revisão de 34 estudos brasileiros, foi a ave mais frequente entre as boas dispersoras de sementes.",
+          "resposta": "📚 Fonte: Revista Brasileira de Zoociências (Ferreira et al.)\nhttps://periodicos.ufjf.br/index.php/zoociencias/article/view/24595/13779\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/10293\n📷 Helio Lourencini (CC BY)"
+        },
+        "x": "🐦 Sanhaço-cinzento (Thraupis sayaca)\n\n💡 Numa revisão de 34 estudos brasileiros, foi a ave mais frequente entre as boas dispersoras de sementes.",
+        "threads": "🐦 Sanhaço-cinzento\n🔬 Thraupis sayaca\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Apareceu em 65% dos trabalhos e foi a única classificada como constante. Costuma engolir frutos pequenos inteiros, sem danificar as sementes.",
+        "mastodon": "🐦 Sanhaço-cinzento\n🔬 Thraupis sayaca\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Apareceu em 65% dos trabalhos e foi a única classificada como constante. Costuma engolir frutos pequenos inteiros, sem danificar as sementes.\n\n#BiodiversidadeBrasileira #Aves #Caatinga",
+        "instagram": "🐦 Sanhaço-cinzento\n🔬 Thraupis sayaca\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Apareceu em 65% dos trabalhos e foi a única classificada como constante. Costuma engolir frutos pequenos inteiros, sem danificar as sementes.\n\n📚 Fontes:\nRevista Brasileira de Zoociências (Ferreira et al.): https://periodicos.ufjf.br/index.php/zoociencias/article/view/24595/13779\n📷 Helio Lourencini (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Caatinga"
+      }
+    },
+    {
+      "id": "sanhaco-cinzento-03",
+      "categoria": "comportamento",
+      "curto": "O canto muda de lugar para lugar: sanhaços do mesmo bairro podem cantar diferente.",
+      "longo": "Quando um macho se prepara para atacar um rival, o canto fica rouco e monótono. Ele anda muito com o sanhaço-do-coqueiro, que tem canto parecido.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/sanhaco-cinzento"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves, seções Hábitos e Curiosidades: variação do canto, canto rouco antes de ataque, associação com o sanhaço-do-coqueiro"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/550122102/large.jpg",
+          "alt": "Um sanhaço-cinzento de frente, pousado num galho sem folhas contra o céu claro. O corpo é cinza e as bordas das asas e da cauda têm tom azul-esverdeado.\n\nFoto: Luciano Silveira (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/305129227"
+        },
+        "bluesky": {
+          "principal": "🐦 Sanhaço-cinzento\n🔬 Thraupis sayaca\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 O canto muda de lugar para lugar: sanhaços do mesmo bairro podem cantar diferente.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/sanhaco-cinzento\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/10293\n📷 Luciano Silveira (CC BY-SA)"
+        },
+        "x": "🐦 Sanhaço-cinzento (Thraupis sayaca)\n\n💡 O canto muda de lugar para lugar: sanhaços do mesmo bairro podem cantar diferente.",
+        "threads": "🐦 Sanhaço-cinzento\n🔬 Thraupis sayaca\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Quando um macho se prepara para atacar um rival, o canto fica rouco e monótono. Ele anda muito com o sanhaço-do-coqueiro, que tem canto parecido.",
+        "mastodon": "🐦 Sanhaço-cinzento\n🔬 Thraupis sayaca\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Quando um macho se prepara para atacar um rival, o canto fica rouco e monótono. Ele anda muito com o sanhaço-do-coqueiro, que tem canto parecido.\n\n#BiodiversidadeBrasileira #Aves #Caatinga",
+        "instagram": "🐦 Sanhaço-cinzento\n🔬 Thraupis sayaca\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Quando um macho se prepara para atacar um rival, o canto fica rouco e monótono. Ele anda muito com o sanhaço-do-coqueiro, que tem canto parecido.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/sanhaco-cinzento\n📷 Luciano Silveira (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Caatinga"
+      }
+    },
+    {
+      "id": "sanhaco-cinzento-04",
+      "categoria": "aparencia",
+      "curto": "Parece todo cinza, mas as asas e a cauda são azul-turquesa, com reflexos verde-metálicos.",
+      "longo": "Machos e fêmeas são iguais. Os jovens são mais esverdeados e apagados. Mede de 16 a 19 cm e pesa de 28 a 43 g.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/sanhaco-cinzento"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves, Características: plumagem, ausência de dimorfismo sexual, jovens, 16-19 cm, 28-43 g"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/608026971/large.jpg",
+          "alt": "Um sanhaço-cinzento de perfil, com o bico aberto, pousado na borda de uma tábua de madeira. As asas e a cauda são azuladas, e o fundo está claro e desfocado.\n\nFoto: Chris Kirby-Lambert (CC BY), via iNaturalist: https://www.inaturalist.org/observations/334778109"
+        },
+        "bluesky": {
+          "principal": "🐦 Sanhaço-cinzento\n🔬 Thraupis sayaca\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Parece todo cinza, mas as asas e a cauda são azul-turquesa, com reflexos verde-metálicos.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/sanhaco-cinzento\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/10293\n📷 Chris Kirby-Lambert (CC BY)"
+        },
+        "x": "🐦 Sanhaço-cinzento (Thraupis sayaca)\n\n💡 Parece todo cinza, mas as asas e a cauda são azul-turquesa, com reflexos verde-metálicos.",
+        "threads": "🐦 Sanhaço-cinzento\n🔬 Thraupis sayaca\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Machos e fêmeas são iguais. Os jovens são mais esverdeados e apagados. Mede de 16 a 19 cm e pesa de 28 a 43 g.",
+        "mastodon": "🐦 Sanhaço-cinzento\n🔬 Thraupis sayaca\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Machos e fêmeas são iguais. Os jovens são mais esverdeados e apagados. Mede de 16 a 19 cm e pesa de 28 a 43 g.\n\n#BiodiversidadeBrasileira #Aves #Caatinga",
+        "instagram": "🐦 Sanhaço-cinzento\n🔬 Thraupis sayaca\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Machos e fêmeas são iguais. Os jovens são mais esverdeados e apagados. Mede de 16 a 19 cm e pesa de 28 a 43 g.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/sanhaco-cinzento\n📷 Chris Kirby-Lambert (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Caatinga"
+      }
+    },
+    {
+      "id": "sanhaco-cinzento-05",
+      "categoria": "papel-ecologico",
+      "curto": "Na Caatinga, come a polpa dos frutos do mandacaru e de outros cactos e ajuda a espalhar as sementes.",
+      "longo": "No Parque Nacional do Catimbau (PE), 20 espécies de aves foram vistas comendo frutos de cactos. O sanhaço-cinzento ficou entre as quatro principais dispersoras potenciais.",
+      "fontes": [
+        {
+          "titulo": "Iheringia (Santos et al., 2019)",
+          "url": "https://scielo.br/pdf/isz/v109/1678-4766-isz-109-e2019034.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Santos et al. 2019 (Iheringia Sér. Zool.): 20 espécies em 78 h; T. sayaca entre os 4 potenciais dispersores de Cereus jamacaru, Pilosocereus pachycladus e P. gounellei"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/255376692/large.jpeg",
+          "alt": "Um sanhaço-cinzento pousado de lado num galho fino, com a cabeça e o peito cinza-claros e as asas e a cauda azul-turquesa. Ao fundo há folhagem verde desfocada.\n\nFoto: André Ambrozio (CC BY), via iNaturalist: https://www.inaturalist.org/observations/148311828"
+        },
+        "bluesky": {
+          "principal": "🐦 Sanhaço-cinzento\n🔬 Thraupis sayaca\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Na Caatinga, come a polpa dos frutos do mandacaru e de outros cactos e ajuda a espalhar as sementes.",
+          "resposta": "📚 Fonte: Iheringia (Santos et al., 2019)\nhttps://scielo.br/pdf/isz/v109/1678-4766-isz-109-e2019034.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/10293\n📷 André Ambrozio (CC BY)"
+        },
+        "x": "🐦 Sanhaço-cinzento (Thraupis sayaca)\n\n💡 Na Caatinga, come a polpa dos frutos do mandacaru e de outros cactos e ajuda a espalhar as sementes.",
+        "threads": "🐦 Sanhaço-cinzento\n🔬 Thraupis sayaca\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 No Parque Nacional do Catimbau (PE), 20 espécies de aves foram vistas comendo frutos de cactos. O sanhaço-cinzento ficou entre as quatro principais dispersoras potenciais.",
+        "mastodon": "🐦 Sanhaço-cinzento\n🔬 Thraupis sayaca\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 No Parque Nacional do Catimbau (PE), 20 espécies de aves foram vistas comendo frutos de cactos. O sanhaço-cinzento ficou entre as quatro principais dispersoras potenciais.\n\n#BiodiversidadeBrasileira #Aves #Caatinga",
+        "instagram": "🐦 Sanhaço-cinzento\n🔬 Thraupis sayaca\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 No Parque Nacional do Catimbau (PE), 20 espécies de aves foram vistas comendo frutos de cactos. O sanhaço-cinzento ficou entre as quatro principais dispersoras potenciais.\n\n📚 Fontes:\nIheringia (Santos et al., 2019): https://scielo.br/pdf/isz/v109/1678-4766-isz-109-e2019034.pdf\n📷 André Ambrozio (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Caatinga"
+      }
+    },
+    {
+      "id": "sanhaco-cinzento-06",
+      "categoria": "reproducao",
+      "curto": "Costuma esconder o ninho na forquilha de uma árvore, mas já foi achado fazendo ninho em galpão e garagem.",
+      "longo": "O casal monta uma tigela compacta de raízes finas, musgo e talos de folhas, com cerca de 11 cm de diâmetro por fora.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/sanhaco-cinzento"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves, Reprodução: ninho de raízes, musgo e pecíolos, 11 cm, em forquilha ou construções como galpões e garagens"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/101539714/large.jpg",
+          "alt": "Um sanhaço-cinzento pousado num galho, acima de um grande ninho de capim seco e raízes preso numa forquilha. O céu está azul-claro e à direita pendem frutos verdes arredondados.\n\nFoto: Helio Lourencini (CC BY), via iNaturalist: https://www.inaturalist.org/observations/63285027"
+        },
+        "bluesky": {
+          "principal": "🐦 Sanhaço-cinzento\n🔬 Thraupis sayaca\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Costuma esconder o ninho na forquilha de uma árvore, mas já foi achado fazendo ninho em galpão e garagem.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/sanhaco-cinzento\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/10293\n📷 Helio Lourencini (CC BY)"
+        },
+        "x": "🐦 Sanhaço-cinzento (Thraupis sayaca)\n\n💡 Costuma esconder o ninho na forquilha de uma árvore, mas já foi achado fazendo ninho em galpão e garagem.",
+        "threads": "🐦 Sanhaço-cinzento\n🔬 Thraupis sayaca\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 O casal monta uma tigela compacta de raízes finas, musgo e talos de folhas, com cerca de 11 cm de diâmetro por fora.",
+        "mastodon": "🐦 Sanhaço-cinzento\n🔬 Thraupis sayaca\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 O casal monta uma tigela compacta de raízes finas, musgo e talos de folhas, com cerca de 11 cm de diâmetro por fora.\n\n#BiodiversidadeBrasileira #Aves #Caatinga",
+        "instagram": "🐦 Sanhaço-cinzento\n🔬 Thraupis sayaca\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 O casal monta uma tigela compacta de raízes finas, musgo e talos de folhas, com cerca de 11 cm de diâmetro por fora.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/sanhaco-cinzento\n📷 Helio Lourencini (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Caatinga"
+      }
+    },
+    {
+      "id": "sanhaco-cinzento-07",
+      "categoria": "cultura",
+      "curto": "O nome sayaca vem do tupi saí-açu, que designava uma ave muito ativa ou várias saíras.",
+      "longo": "Já o nome do gênero, Thraupis, vem do grego e quer dizer passarinho. A tradução do nome completo seria algo como passarinho dançante.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/sanhaco-cinzento"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves, Etimologia: Thraupis (gr. passarinho) e sayaca (tupi saí-açu)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/550122102/large.jpg",
+          "alt": "Um sanhaço-cinzento de frente, pousado num galho sem folhas contra o céu claro. O corpo é cinza e as bordas das asas e da cauda têm tom azul-esverdeado.\n\nFoto: Luciano Silveira (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/305129227"
+        },
+        "bluesky": {
+          "principal": "🐦 Sanhaço-cinzento\n🔬 Thraupis sayaca\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 O nome sayaca vem do tupi saí-açu, que designava uma ave muito ativa ou várias saíras.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/sanhaco-cinzento\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/10293\n📷 Luciano Silveira (CC BY-SA)"
+        },
+        "x": "🐦 Sanhaço-cinzento (Thraupis sayaca)\n\n💡 O nome sayaca vem do tupi saí-açu, que designava uma ave muito ativa ou várias saíras.",
+        "threads": "🐦 Sanhaço-cinzento\n🔬 Thraupis sayaca\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Já o nome do gênero, Thraupis, vem do grego e quer dizer passarinho. A tradução do nome completo seria algo como passarinho dançante.",
+        "mastodon": "🐦 Sanhaço-cinzento\n🔬 Thraupis sayaca\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Já o nome do gênero, Thraupis, vem do grego e quer dizer passarinho. A tradução do nome completo seria algo como passarinho dançante.\n\n#BiodiversidadeBrasileira #Aves #Caatinga",
+        "instagram": "🐦 Sanhaço-cinzento\n🔬 Thraupis sayaca\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Já o nome do gênero, Thraupis, vem do grego e quer dizer passarinho. A tradução do nome completo seria algo como passarinho dançante.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/sanhaco-cinzento\n📷 Luciano Silveira (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Caatinga"
+      }
+    },
+    {
+      "id": "sanhaco-cinzento-08",
+      "categoria": "alimentacao",
+      "curto": "Às vezes amassa o fruto no bico e engole só a polpa; outras vezes engole o fruto inteiro.",
+      "longo": "Em bordas de mata de Uberlândia (MG), amassou os frutos em 62% das vezes e engoliu inteiros em 38%. Foi a ave que mais visitou o arbusto Miconia chamissois, com 17,8% das visitas.",
+      "fontes": [
+        {
+          "titulo": "Horizonte Científico – UFU (Amâncio & Melo)",
+          "url": "https://seer.ufu.br/index.php/horizontecientifico/article/view/3914/2916"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Amâncio & Melo (Horizonte Científico, UFU): particulador 62%, engolidor 38%; 21 visitas de 118 (17,8%) em Miconia chamissois"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/608026971/large.jpg",
+          "alt": "Um sanhaço-cinzento de perfil, com o bico aberto, pousado na borda de uma tábua de madeira. As asas e a cauda são azuladas, e o fundo está claro e desfocado.\n\nFoto: Chris Kirby-Lambert (CC BY), via iNaturalist: https://www.inaturalist.org/observations/334778109"
+        },
+        "bluesky": {
+          "principal": "🐦 Sanhaço-cinzento\n🔬 Thraupis sayaca\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Às vezes amassa o fruto no bico e engole só a polpa; outras vezes engole o fruto inteiro.",
+          "resposta": "📚 Fonte: Horizonte Científico – UFU (Amâncio & Melo)\nhttps://seer.ufu.br/index.php/horizontecientifico/article/view/3914/2916\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/10293\n📷 Chris Kirby-Lambert (CC BY)"
+        },
+        "x": "🐦 Sanhaço-cinzento (Thraupis sayaca)\n\n💡 Às vezes amassa o fruto no bico e engole só a polpa; outras vezes engole o fruto inteiro.",
+        "threads": "🐦 Sanhaço-cinzento\n🔬 Thraupis sayaca\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Em bordas de mata de Uberlândia (MG), amassou os frutos em 62% das vezes e engoliu inteiros em 38%. Foi a ave que mais visitou o arbusto Miconia chamissois, com 17,8% das visitas.",
+        "mastodon": "🐦 Sanhaço-cinzento\n🔬 Thraupis sayaca\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Em bordas de mata de Uberlândia (MG), amassou os frutos em 62% das vezes e engoliu inteiros em 38%. Foi a ave que mais visitou o arbusto Miconia chamissois, com 17,8% das visitas.\n\n#BiodiversidadeBrasileira #Aves #Caatinga",
+        "instagram": "🐦 Sanhaço-cinzento\n🔬 Thraupis sayaca\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Em bordas de mata de Uberlândia (MG), amassou os frutos em 62% das vezes e engoliu inteiros em 38%. Foi a ave que mais visitou o arbusto Miconia chamissois, com 17,8% das visitas.\n\n📚 Fontes:\nHorizonte Científico – UFU (Amâncio & Melo): https://seer.ufu.br/index.php/horizontecientifico/article/view/3914/2916\n📷 Chris Kirby-Lambert (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Caatinga"
+      }
+    },
+    {
+      "id": "sanhaco-cinzento-09",
+      "categoria": "ciencia",
+      "curto": "Um estudo publicado na Science citou o sanhaço-cinzento como exemplo de ave longeva nas redes de dispersão de sementes.",
+      "longo": "A pesquisa da USP reuniu dados de 468 espécies de aves em 29 redes. Espécies com mais interações e mais centrais nessas redes tendem a ser mais estáveis ao longo da evolução.",
+      "fontes": [
+        {
+          "titulo": "Agência FAPESP",
+          "url": "https://agencia.fapesp.br/36344"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Agência FAPESP sobre Burin, Guimarães & Quental 2021 (Science): 468 espécies, 29 redes; Thraupis sayaca e sabiá-laranjeira citados como espécies longevas"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/255376692/large.jpeg",
+          "alt": "Um sanhaço-cinzento pousado de lado num galho fino, com a cabeça e o peito cinza-claros e as asas e a cauda azul-turquesa. Ao fundo há folhagem verde desfocada.\n\nFoto: André Ambrozio (CC BY), via iNaturalist: https://www.inaturalist.org/observations/148311828"
+        },
+        "bluesky": {
+          "principal": "🐦 Sanhaço-cinzento\n🔬 Thraupis sayaca\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Um estudo publicado na Science citou o sanhaço-cinzento como exemplo de ave longeva nas redes de dispersão de sementes.",
+          "resposta": "📚 Fonte: Agência FAPESP\nhttps://agencia.fapesp.br/36344\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/10293\n📷 André Ambrozio (CC BY)"
+        },
+        "x": "🐦 Sanhaço-cinzento (Thraupis sayaca)\n\n💡 Um estudo publicado na Science citou o sanhaço-cinzento como exemplo de ave longeva nas redes de dispersão de sementes.",
+        "threads": "🐦 Sanhaço-cinzento\n🔬 Thraupis sayaca\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 A pesquisa da USP reuniu dados de 468 espécies de aves em 29 redes. Espécies com mais interações e mais centrais nessas redes tendem a ser mais estáveis ao longo da evolução.",
+        "mastodon": "🐦 Sanhaço-cinzento\n🔬 Thraupis sayaca\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 A pesquisa da USP reuniu dados de 468 espécies de aves em 29 redes. Espécies com mais interações e mais centrais nessas redes tendem a ser mais estáveis ao longo da evolução.\n\n#BiodiversidadeBrasileira #Aves #Caatinga",
+        "instagram": "🐦 Sanhaço-cinzento\n🔬 Thraupis sayaca\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 A pesquisa da USP reuniu dados de 468 espécies de aves em 29 redes. Espécies com mais interações e mais centrais nessas redes tendem a ser mais estáveis ao longo da evolução.\n\n📚 Fontes:\nAgência FAPESP: https://agencia.fapesp.br/36344\n📷 André Ambrozio (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Caatinga"
+      }
+    },
+    {
+      "id": "sanhaco-cinzento-10",
+      "categoria": "curiosidade",
+      "curto": "Já foram registrados sanhaços-cinzentos parcial ou totalmente brancos, por leucismo.",
+      "longo": "Diferente dos albinos, essas aves leucísticas têm os olhos de cor normal.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/sanhaco-cinzento"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves, Curiosidades: registros de indivíduos leucísticos, com olhos de cor normal"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/101539714/large.jpg",
+          "alt": "Um sanhaço-cinzento pousado num galho, acima de um grande ninho de capim seco e raízes preso numa forquilha. O céu está azul-claro e à direita pendem frutos verdes arredondados.\n\nFoto: Helio Lourencini (CC BY), via iNaturalist: https://www.inaturalist.org/observations/63285027"
+        },
+        "bluesky": {
+          "principal": "🐦 Sanhaço-cinzento\n🔬 Thraupis sayaca\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Já foram registrados sanhaços-cinzentos parcial ou totalmente brancos, por leucismo.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/sanhaco-cinzento\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/10293\n📷 Helio Lourencini (CC BY)"
+        },
+        "x": "🐦 Sanhaço-cinzento (Thraupis sayaca)\n\n💡 Já foram registrados sanhaços-cinzentos parcial ou totalmente brancos, por leucismo.",
+        "threads": "🐦 Sanhaço-cinzento\n🔬 Thraupis sayaca\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Diferente dos albinos, essas aves leucísticas têm os olhos de cor normal.",
+        "mastodon": "🐦 Sanhaço-cinzento\n🔬 Thraupis sayaca\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Diferente dos albinos, essas aves leucísticas têm os olhos de cor normal.\n\n#BiodiversidadeBrasileira #Aves #Caatinga",
+        "instagram": "🐦 Sanhaço-cinzento\n🔬 Thraupis sayaca\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Diferente dos albinos, essas aves leucísticas têm os olhos de cor normal.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/sanhaco-cinzento\n📷 Helio Lourencini (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Caatinga"
+      }
+    },
+    {
+      "id": "sanhaco-cinzento-11",
+      "categoria": "reproducao",
+      "curto": "A fêmea põe 2 ou 3 ovos brancos com manchas marrons e choca por 12 a 14 dias.",
+      "longo": "O pai e a mãe alimentam os filhotes, que deixam o ninho com cerca de 20 dias. Os ninhegos são cinzentos e têm o canto do bico rosado.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/sanhaco-cinzento"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves, Reprodução: 2-3 ovos, incubação 12-14 dias, filhotes saem com ~20 dias, ninhego cinza com comissura rosada"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/550122102/large.jpg",
+          "alt": "Um sanhaço-cinzento de frente, pousado num galho sem folhas contra o céu claro. O corpo é cinza e as bordas das asas e da cauda têm tom azul-esverdeado.\n\nFoto: Luciano Silveira (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/305129227"
+        },
+        "bluesky": {
+          "principal": "🐦 Sanhaço-cinzento\n🔬 Thraupis sayaca\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 A fêmea põe 2 ou 3 ovos brancos com manchas marrons e choca por 12 a 14 dias.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/sanhaco-cinzento\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/10293\n📷 Luciano Silveira (CC BY-SA)"
+        },
+        "x": "🐦 Sanhaço-cinzento (Thraupis sayaca)\n\n💡 A fêmea põe 2 ou 3 ovos brancos com manchas marrons e choca por 12 a 14 dias.",
+        "threads": "🐦 Sanhaço-cinzento\n🔬 Thraupis sayaca\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 O pai e a mãe alimentam os filhotes, que deixam o ninho com cerca de 20 dias. Os ninhegos são cinzentos e têm o canto do bico rosado.",
+        "mastodon": "🐦 Sanhaço-cinzento\n🔬 Thraupis sayaca\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 O pai e a mãe alimentam os filhotes, que deixam o ninho com cerca de 20 dias. Os ninhegos são cinzentos e têm o canto do bico rosado.\n\n#BiodiversidadeBrasileira #Aves #Caatinga",
+        "instagram": "🐦 Sanhaço-cinzento\n🔬 Thraupis sayaca\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 O pai e a mãe alimentam os filhotes, que deixam o ninho com cerca de 20 dias. Os ninhegos são cinzentos e têm o canto do bico rosado.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/sanhaco-cinzento\n📷 Luciano Silveira (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Caatinga"
+      }
+    },
+    {
+      "id": "sanhaco-cinzento-12",
+      "categoria": "habitat",
+      "curto": "Vive de matas a pomares, parques e jardins, em climas que vão do úmido ao semiárido.",
+      "longo": "Ocupa matas abertas, beiras de rio, plantações e matas em regeneração, e é uma das aves mais comuns do Brasil.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/sanhaco-cinzento"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves, Hábitos e Curiosidades: ambientes, tolerância de clima úmido a semiárido, uma das aves mais comuns"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/608026971/large.jpg",
+          "alt": "Um sanhaço-cinzento de perfil, com o bico aberto, pousado na borda de uma tábua de madeira. As asas e a cauda são azuladas, e o fundo está claro e desfocado.\n\nFoto: Chris Kirby-Lambert (CC BY), via iNaturalist: https://www.inaturalist.org/observations/334778109"
+        },
+        "bluesky": {
+          "principal": "🐦 Sanhaço-cinzento\n🔬 Thraupis sayaca\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Vive de matas a pomares, parques e jardins, em climas que vão do úmido ao semiárido.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/sanhaco-cinzento\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/10293\n📷 Chris Kirby-Lambert (CC BY)"
+        },
+        "x": "🐦 Sanhaço-cinzento (Thraupis sayaca)\n\n💡 Vive de matas a pomares, parques e jardins, em climas que vão do úmido ao semiárido.",
+        "threads": "🐦 Sanhaço-cinzento\n🔬 Thraupis sayaca\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Ocupa matas abertas, beiras de rio, plantações e matas em regeneração, e é uma das aves mais comuns do Brasil.",
+        "mastodon": "🐦 Sanhaço-cinzento\n🔬 Thraupis sayaca\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Ocupa matas abertas, beiras de rio, plantações e matas em regeneração, e é uma das aves mais comuns do Brasil.\n\n#BiodiversidadeBrasileira #Aves #Caatinga",
+        "instagram": "🐦 Sanhaço-cinzento\n🔬 Thraupis sayaca\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Ocupa matas abertas, beiras de rio, plantações e matas em regeneração, e é uma das aves mais comuns do Brasil.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/sanhaco-cinzento\n📷 Chris Kirby-Lambert (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Caatinga"
+      }
+    },
+    {
+      "id": "sanhaco-cinzento-13",
+      "categoria": "cultura",
+      "curto": "No Piauí é pipira-azul; no Rio Grande do Sul, papa-figo; no Ceará, sanhaço-de-ateira.",
+      "longo": "Também é chamado de sanhaçu, sanhaço-do-mamoeiro e sanhaço-da-amoreira. Em Natal (RN), é o sanhaço-azul.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/sanhaco-cinzento"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves, Nomes populares regionais | validador: conferido na fonte"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/255376692/large.jpeg",
+          "alt": "Um sanhaço-cinzento pousado de lado num galho fino, com a cabeça e o peito cinza-claros e as asas e a cauda azul-turquesa. Ao fundo há folhagem verde desfocada.\n\nFoto: André Ambrozio (CC BY), via iNaturalist: https://www.inaturalist.org/observations/148311828"
+        },
+        "bluesky": {
+          "principal": "🐦 Sanhaço-cinzento\n🔬 Thraupis sayaca\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 No Piauí é pipira-azul; no Rio Grande do Sul, papa-figo; no Ceará, sanhaço-de-ateira.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/sanhaco-cinzento\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/10293\n📷 André Ambrozio (CC BY)"
+        },
+        "x": "🐦 Sanhaço-cinzento (Thraupis sayaca)\n\n💡 No Piauí é pipira-azul; no Rio Grande do Sul, papa-figo; no Ceará, sanhaço-de-ateira.",
+        "threads": "🐦 Sanhaço-cinzento\n🔬 Thraupis sayaca\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Também é chamado de sanhaçu, sanhaço-do-mamoeiro e sanhaço-da-amoreira. Em Natal (RN), é o sanhaço-azul.",
+        "mastodon": "🐦 Sanhaço-cinzento\n🔬 Thraupis sayaca\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Também é chamado de sanhaçu, sanhaço-do-mamoeiro e sanhaço-da-amoreira. Em Natal (RN), é o sanhaço-azul.\n\n#BiodiversidadeBrasileira #Aves #Caatinga",
+        "instagram": "🐦 Sanhaço-cinzento\n🔬 Thraupis sayaca\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Também é chamado de sanhaçu, sanhaço-do-mamoeiro e sanhaço-da-amoreira. Em Natal (RN), é o sanhaço-azul.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/sanhaco-cinzento\n📷 André Ambrozio (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Caatinga"
+      }
+    },
+    {
+      "id": "sanhaco-cinzento-14",
+      "categoria": "alimentacao",
+      "curto": "Frequenta comedouros com banana e laranja e faz acrobacias nos galhos ao disputar frutas com outras aves.",
+      "longo": "É muito ativo e vive em casais ou pequenos bandos, sempre se movendo entre as copas. Fica desconfiado com gente e voa assustado quando é surpreendido.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/sanhaco-cinzento"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves, Alimentação, Hábitos e Curiosidades: comedouros, acrobacias na disputa por frutos, desconfiança de humanos"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/101539714/large.jpg",
+          "alt": "Um sanhaço-cinzento pousado num galho, acima de um grande ninho de capim seco e raízes preso numa forquilha. O céu está azul-claro e à direita pendem frutos verdes arredondados.\n\nFoto: Helio Lourencini (CC BY), via iNaturalist: https://www.inaturalist.org/observations/63285027"
+        },
+        "bluesky": {
+          "principal": "🐦 Sanhaço-cinzento\n🔬 Thraupis sayaca\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Frequenta comedouros com banana e laranja e faz acrobacias nos galhos ao disputar frutas com outras aves.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/sanhaco-cinzento\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/10293\n📷 Helio Lourencini (CC BY)"
+        },
+        "x": "🐦 Sanhaço-cinzento (Thraupis sayaca)\n\n💡 Frequenta comedouros com banana e laranja e faz acrobacias nos galhos ao disputar frutas com outras aves.",
+        "threads": "🐦 Sanhaço-cinzento\n🔬 Thraupis sayaca\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 É muito ativo e vive em casais ou pequenos bandos, sempre se movendo entre as copas. Fica desconfiado com gente e voa assustado quando é surpreendido.",
+        "mastodon": "🐦 Sanhaço-cinzento\n🔬 Thraupis sayaca\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 É muito ativo e vive em casais ou pequenos bandos, sempre se movendo entre as copas. Fica desconfiado com gente e voa assustado quando é surpreendido.\n\n#BiodiversidadeBrasileira #Aves #Caatinga",
+        "instagram": "🐦 Sanhaço-cinzento\n🔬 Thraupis sayaca\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 É muito ativo e vive em casais ou pequenos bandos, sempre se movendo entre as copas. Fica desconfiado com gente e voa assustado quando é surpreendido.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/sanhaco-cinzento\n📷 Helio Lourencini (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Caatinga"
+      }
+    },
+    {
+      "id": "sanhaco-cinzento-15",
+      "categoria": "comportamento",
+      "curto": "Nos casais de sanhaço-cinzento, é comum o macho levar comida para a fêmea.",
+      "longo": "O cuidado continua depois: os dois pais alimentam os filhotes no ninho.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/sanhaco-cinzento"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves, Alimentação e Reprodução: macho alimenta a fêmea no casal; ambos alimentam os filhotes"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/550122102/large.jpg",
+          "alt": "Um sanhaço-cinzento de frente, pousado num galho sem folhas contra o céu claro. O corpo é cinza e as bordas das asas e da cauda têm tom azul-esverdeado.\n\nFoto: Luciano Silveira (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/305129227"
+        },
+        "bluesky": {
+          "principal": "🐦 Sanhaço-cinzento\n🔬 Thraupis sayaca\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Nos casais de sanhaço-cinzento, é comum o macho levar comida para a fêmea.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/sanhaco-cinzento\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/10293\n📷 Luciano Silveira (CC BY-SA)"
+        },
+        "x": "🐦 Sanhaço-cinzento (Thraupis sayaca)\n\n💡 Nos casais de sanhaço-cinzento, é comum o macho levar comida para a fêmea.",
+        "threads": "🐦 Sanhaço-cinzento\n🔬 Thraupis sayaca\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 O cuidado continua depois: os dois pais alimentam os filhotes no ninho.",
+        "mastodon": "🐦 Sanhaço-cinzento\n🔬 Thraupis sayaca\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 O cuidado continua depois: os dois pais alimentam os filhotes no ninho.\n\n#BiodiversidadeBrasileira #Aves #Caatinga",
+        "instagram": "🐦 Sanhaço-cinzento\n🔬 Thraupis sayaca\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 O cuidado continua depois: os dois pais alimentam os filhotes no ninho.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/sanhaco-cinzento\n📷 Luciano Silveira (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Caatinga"
+      }
+    },
+    {
+      "id": "sanhaco-cinzento-16",
+      "categoria": "curiosidade",
+      "curto": "Entre os predadores registrados estão a cobra-verde, o teiú e gaviões como o tauató-miúdo.",
+      "longo": "Os registros, feitos por observadores e reunidos no WikiAves, incluem também o tauató-passarinho.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/sanhaco-cinzento"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves, predadores registrados na galeria: Philodryas olfersii, Salvator merianae, tauató-passarinho e tauató-miúdo | validador: conferido na fonte"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/608026971/large.jpg",
+          "alt": "Um sanhaço-cinzento de perfil, com o bico aberto, pousado na borda de uma tábua de madeira. As asas e a cauda são azuladas, e o fundo está claro e desfocado.\n\nFoto: Chris Kirby-Lambert (CC BY), via iNaturalist: https://www.inaturalist.org/observations/334778109"
+        },
+        "bluesky": {
+          "principal": "🐦 Sanhaço-cinzento\n🔬 Thraupis sayaca\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Entre os predadores registrados estão a cobra-verde, o teiú e gaviões como o tauató-miúdo.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/sanhaco-cinzento\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/10293\n📷 Chris Kirby-Lambert (CC BY)"
+        },
+        "x": "🐦 Sanhaço-cinzento (Thraupis sayaca)\n\n💡 Entre os predadores registrados estão a cobra-verde, o teiú e gaviões como o tauató-miúdo.",
+        "threads": "🐦 Sanhaço-cinzento\n🔬 Thraupis sayaca\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Os registros, feitos por observadores e reunidos no WikiAves, incluem também o tauató-passarinho.",
+        "mastodon": "🐦 Sanhaço-cinzento\n🔬 Thraupis sayaca\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Os registros, feitos por observadores e reunidos no WikiAves, incluem também o tauató-passarinho.\n\n#BiodiversidadeBrasileira #Aves #Caatinga",
+        "instagram": "🐦 Sanhaço-cinzento\n🔬 Thraupis sayaca\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Os registros, feitos por observadores e reunidos no WikiAves, incluem também o tauató-passarinho.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/sanhaco-cinzento\n📷 Chris Kirby-Lambert (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Caatinga"
+      }
+    },
+    {
+      "id": "sanhaco-cinzento-17",
+      "categoria": "habitat",
+      "curto": "Ocorre ao sul da Amazônia e a leste dos Andes, do Nordeste do Brasil ao Uruguai e à Argentina.",
+      "longo": "São reconhecidas três subespécies. A que vive no Brasil, T. s. sayaca, vai do Nordeste ao Paraguai, ao Uruguai e ao nordeste da Argentina.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/sanhaco-cinzento"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves, Distribuição geográfica e subespécies | validador: conferido na fonte"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/255376692/large.jpeg",
+          "alt": "Um sanhaço-cinzento pousado de lado num galho fino, com a cabeça e o peito cinza-claros e as asas e a cauda azul-turquesa. Ao fundo há folhagem verde desfocada.\n\nFoto: André Ambrozio (CC BY), via iNaturalist: https://www.inaturalist.org/observations/148311828"
+        },
+        "bluesky": {
+          "principal": "🐦 Sanhaço-cinzento\n🔬 Thraupis sayaca\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Ocorre ao sul da Amazônia e a leste dos Andes, do Nordeste do Brasil ao Uruguai e à Argentina.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/sanhaco-cinzento\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/10293\n📷 André Ambrozio (CC BY)"
+        },
+        "x": "🐦 Sanhaço-cinzento (Thraupis sayaca)\n\n💡 Ocorre ao sul da Amazônia e a leste dos Andes, do Nordeste do Brasil ao Uruguai e à Argentina.",
+        "threads": "🐦 Sanhaço-cinzento\n🔬 Thraupis sayaca\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 São reconhecidas três subespécies. A que vive no Brasil, T. s. sayaca, vai do Nordeste ao Paraguai, ao Uruguai e ao nordeste da Argentina.",
+        "mastodon": "🐦 Sanhaço-cinzento\n🔬 Thraupis sayaca\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 São reconhecidas três subespécies. A que vive no Brasil, T. s. sayaca, vai do Nordeste ao Paraguai, ao Uruguai e ao nordeste da Argentina.\n\n#BiodiversidadeBrasileira #Aves #Caatinga",
+        "instagram": "🐦 Sanhaço-cinzento\n🔬 Thraupis sayaca\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 São reconhecidas três subespécies. A que vive no Brasil, T. s. sayaca, vai do Nordeste ao Paraguai, ao Uruguai e ao nordeste da Argentina.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/sanhaco-cinzento\n📷 André Ambrozio (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Caatinga"
+      }
+    },
+    {
+      "id": "sanhaco-cinzento-18",
+      "categoria": "conservacao",
+      "curto": "Não está ameaçado: a avaliação nacional do ICMBio o classifica como Pouco Preocupante.",
+      "longo": "Comum e adaptado a áreas alteradas, ele ajuda a levar sementes entre fragmentos de mata, papel típico dos frutívoros generalistas.",
+      "fontes": [
+        {
+          "titulo": "ICMBio – Livro Vermelho (via SiBBr)",
+          "url": "https://specieslist.sibbr.gov.br/speciesListItem/list/drt1572557301581"
+        },
+        {
+          "titulo": "Iheringia (Santos et al., 2019)",
+          "url": "https://scielo.br/pdf/isz/v109/1678-4766-isz-109-e2019034.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Livro Vermelho via SiBBr: LC (2014); Santos et al. 2019: frugívoros generalistas como T. sayaca são bons dispersores entre fragmentos e aumentam em áreas alteradas"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/101539714/large.jpg",
+          "alt": "Um sanhaço-cinzento pousado num galho, acima de um grande ninho de capim seco e raízes preso numa forquilha. O céu está azul-claro e à direita pendem frutos verdes arredondados.\n\nFoto: Helio Lourencini (CC BY), via iNaturalist: https://www.inaturalist.org/observations/63285027"
+        },
+        "bluesky": {
+          "principal": "🐦 Sanhaço-cinzento\n🔬 Thraupis sayaca\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Não está ameaçado: a avaliação nacional do ICMBio o classifica como Pouco Preocupante.",
+          "resposta": "📚 Fonte: ICMBio – Livro Vermelho (via SiBBr)\nhttps://specieslist.sibbr.gov.br/speciesListItem/list/drt1572557301581\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/10293\n📷 Helio Lourencini (CC BY)"
+        },
+        "x": "🐦 Sanhaço-cinzento (Thraupis sayaca)\n\n💡 Não está ameaçado: a avaliação nacional do ICMBio o classifica como Pouco Preocupante.",
+        "threads": "🐦 Sanhaço-cinzento\n🔬 Thraupis sayaca\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Comum e adaptado a áreas alteradas, ele ajuda a levar sementes entre fragmentos de mata, papel típico dos frutívoros generalistas.",
+        "mastodon": "🐦 Sanhaço-cinzento\n🔬 Thraupis sayaca\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Comum e adaptado a áreas alteradas, ele ajuda a levar sementes entre fragmentos de mata, papel típico dos frutívoros generalistas.\n\n#BiodiversidadeBrasileira #Aves #Caatinga",
+        "instagram": "🐦 Sanhaço-cinzento\n🔬 Thraupis sayaca\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Comum e adaptado a áreas alteradas, ele ajuda a levar sementes entre fragmentos de mata, papel típico dos frutívoros generalistas.\n\n📚 Fontes:\nICMBio – Livro Vermelho (via SiBBr): https://specieslist.sibbr.gov.br/speciesListItem/list/drt1572557301581\nIheringia (Santos et al., 2019): https://scielo.br/pdf/isz/v109/1678-4766-isz-109-e2019034.pdf\n📷 Helio Lourencini (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Caatinga"
+      }
+    },
+    {
+      "id": "sanhaco-cinzento-19",
+      "categoria": "como-ajudar",
+      "curto": "Plantar árvores nativas de frutos pequenos, como as aroeiras, alimenta o sanhaço e as plantas que ele espalha.",
+      "longo": "As frutas de aroeira estão entre as que ele come, e ele é um dos principais dispersores de sementes do país.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/sanhaco-cinzento"
+        },
+        {
+          "titulo": "Revista Brasileira de Zoociências (Ferreira et al.)",
+          "url": "https://periodicos.ufjf.br/index.php/zoociencias/article/view/24595/13779"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves (dieta com aroeira-mansa e aroeira-do-campo); Ferreira et al. (dispersor efetivo e constante)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/550122102/large.jpg",
+          "alt": "Um sanhaço-cinzento de frente, pousado num galho sem folhas contra o céu claro. O corpo é cinza e as bordas das asas e da cauda têm tom azul-esverdeado.\n\nFoto: Luciano Silveira (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/305129227"
+        },
+        "bluesky": {
+          "principal": "🐦 Sanhaço-cinzento\n🔬 Thraupis sayaca\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Plantar árvores nativas de frutos pequenos, como as aroeiras, alimenta o sanhaço e as plantas que ele espalha.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/sanhaco-cinzento\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/10293\n📷 Luciano Silveira (CC BY-SA)"
+        },
+        "x": "🐦 Sanhaço-cinzento (Thraupis sayaca)\n\n💡 Plantar árvores nativas de frutos pequenos, como as aroeiras, alimenta o sanhaço e as plantas que ele espalha.",
+        "threads": "🐦 Sanhaço-cinzento\n🔬 Thraupis sayaca\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 As frutas de aroeira estão entre as que ele come, e ele é um dos principais dispersores de sementes do país.",
+        "mastodon": "🐦 Sanhaço-cinzento\n🔬 Thraupis sayaca\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 As frutas de aroeira estão entre as que ele come, e ele é um dos principais dispersores de sementes do país.\n\n#BiodiversidadeBrasileira #Aves #Caatinga",
+        "instagram": "🐦 Sanhaço-cinzento\n🔬 Thraupis sayaca\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 As frutas de aroeira estão entre as que ele come, e ele é um dos principais dispersores de sementes do país.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/sanhaco-cinzento\nRevista Brasileira de Zoociências (Ferreira et al.): https://periodicos.ufjf.br/index.php/zoociencias/article/view/24595/13779\n📷 Luciano Silveira (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Caatinga"
+      }
+    }
+  ],
+  "atualizado_em": "2026-12-10",
+  "inaturalist_taxon_id": 10293,
+  "ids": {
+    "jbrj": "228934",
+    "inaturalist": 10293,
+    "wikidata": "Q1588073"
+  },
+  "ficha": {
+    "medidas": [
+      {
+        "atributo": "peso",
+        "valor": 32.5,
+        "unidade": "g",
+        "nota": "casado pelo cientifico (eBird/Clements 2021) (nome na fonte: Thraupis sayaca)",
+        "fontes": [
+          {
+            "titulo": "AVONET",
+            "url": "https://doi.org/10.6084/m9.figshare.16586228.v7",
+            "licenca": "CC BY 4.0 (declarada pelos autores; o registro do figshare não preenche o campo de licença)",
+            "versao": "figshare v7 (05/12/2022)"
+          }
+        ],
+        "origem": "base"
+      }
+    ],
+    "dieta": {
+      "valor": "onívoro",
+      "fontes": [
+        {
+          "titulo": "EltonTraits 1.0",
+          "url": "https://doi.org/10.6084/m9.figshare.c.3306933.v1",
+          "licenca": "CC0 1.0 (registro do figshare)",
+          "versao": "1.0 (2014; figshare 2016)"
+        }
+      ],
+      "origem": "base"
+    },
+    "habitat": {
+      "valor": "floresta",
+      "fontes": [
+        {
+          "titulo": "AVONET",
+          "url": "https://doi.org/10.6084/m9.figshare.16586228.v7",
+          "licenca": "CC BY 4.0 (declarada pelos autores; o registro do figshare não preenche o campo de licença)",
+          "versao": "figshare v7 (05/12/2022)"
+        }
+      ],
+      "nota": "casado pelo cientifico (eBird/Clements 2021) (nome na fonte: Thraupis sayaca)",
+      "origem": "base"
+    },
+    "verificacao": {
+      "status": "pendente",
+      "nota": "Preenchida por script (lotes/enriquecer.mjs) a partir de fontes/base/atributos.jsonl; valores das bases citadas, ainda não conferidos.",
+      "origem": "base"
+    }
+  }
+}

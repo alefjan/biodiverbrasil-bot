@@ -1,0 +1,704 @@
+{
+  "id": "pica-pau-do-campo",
+  "nome": "pica-pau-do-campo",
+  "artigo": "o",
+  "cientifico": "Colaptes campestris",
+  "grupo": "ave",
+  "emoji": "🐦",
+  "tipo": "conhecida",
+  "outros_nomes": [
+    "chanchã",
+    "picochanchã",
+    "pica-pau-chanchã"
+  ],
+  "biomas": [
+    "Cerrado",
+    "Caatinga",
+    "Mata Atlântica",
+    "Pampa",
+    "Amazônia"
+  ],
+  "endemica_brasil": false,
+  "status_brasil": {
+    "sigla": "LC",
+    "fonte": {
+      "titulo": "ICMBio – Livro Vermelho (via SiBBr)",
+      "url": "https://specieslist.sibbr.gov.br/speciesListItem/list/drt1572557301581"
+    },
+    "nota": "Pouco Preocupante (LC) na avaliação nacional do ICMBio de 2014, registrada no Livro Vermelho da Fauna Brasileira Ameaçada de Extinção (2018), conferida no cache local da lista do SiBBr (fontes/sibbr-cache/drt1572557301581.json, item 'Colaptes campestris (Vieillot, 1818)', LC, 2014) em 10/12/2026. Não consta do Anexo I da Portaria MMA 1.704/2026 (busca no texto extraído do PDF). Biomas inferidos da distribuição do WikiAves (campos e cerrados do Nordeste ao Uruguai, baixo Amazonas, avanço sobre a Amazônia e o leste com o desmatamento); sem fonte textual por bioma. O Pantanal ficou de fora por falta de fonte lida: conferir. Não é endêmico: ocorre também no Suriname, Bolívia, Paraguai, Argentina e Uruguai."
+  },
+  "fotos": [
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/527249590/large.jpg",
+      "autor": "Luciano Silveira",
+      "licenca": "cc-by-sa",
+      "link": "https://www.inaturalist.org/observations/292982185",
+      "largura": 2048,
+      "altura": 1366,
+      "descricao": "Um pica-pau-do-campo pousado num galho seco, visto de baixo contra o céu azul. A cabeça tem o alto preto e as faces amarelas, o peito é amarelo e o corpo é barrado de preto e creme."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/318334302/large.jpeg",
+      "autor": "Conrado Pável de Oliveira",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/182564711",
+      "largura": 2048,
+      "altura": 1365,
+      "descricao": "Um pica-pau-do-campo de perfil, pousado no alto de um galho seco e claro. O dorso é barrado de marrom e creme, a face é amarela com a garganta escura, e o fundo é de campo seco desfocado, em tons de bege."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/739049542/large.jpg",
+      "autor": "Frank Thomas Sautter",
+      "licenca": "cc0",
+      "link": "https://www.inaturalist.org/observations/402575051",
+      "largura": 2048,
+      "altura": 1366,
+      "descricao": "Um pica-pau-do-campo de garganta clara, parado no meio do capim verde. O alto da cabeça é preto, o pescoço e o peito são amarelos e o corpo é barrado de marrom e branco."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/687916482/large.jpg",
+      "autor": "Donald Davesne",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/376254042",
+      "largura": 2048,
+      "altura": 1365,
+      "descricao": "Um pica-pau-do-campo de garganta preta caminhando num gramado baixo, de perfil, com o bico comprido apontado para a frente. A face e o peito são amarelos, e as costas e a cauda são barradas de marrom e creme."
+    }
+  ],
+  "fatos": [
+    {
+      "id": "pica-pau-do-campo-01",
+      "categoria": "alimentacao",
+      "curto": "A língua funciona como uma vara de pescar com cola: uma glândula produz a substância que gruda formigas e cupins.",
+      "longo": "O pica-pau-do-campo se alimenta principalmente de formigas e cupins. Ele os captura com a língua, que fica pegajosa graças a uma cola produzida por uma glândula da mandíbula.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/pica-pau-do-campo"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves, Alimentação: formigas e cupins capturados com a língua, que funciona como 'vara de fisgo' com cola produzida por uma glândula mandibular | validador: conferido na fonte"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/527249590/large.jpg",
+          "alt": "Um pica-pau-do-campo pousado num galho seco, visto de baixo contra o céu azul. A cabeça tem o alto preto e as faces amarelas, o peito é amarelo e o corpo é barrado de preto e creme.\n\nFoto: Luciano Silveira (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/292982185"
+        },
+        "bluesky": {
+          "principal": "🐦 Pica-pau-do-campo\n🔬 Colaptes campestris\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 A língua funciona como uma vara de pescar com cola: uma glândula produz a substância que gruda formigas e cupins.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/pica-pau-do-campo\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/18262\n📷 Luciano Silveira (CC BY-SA)"
+        },
+        "x": "🐦 Pica-pau-do-campo (Colaptes campestris)\n\n💡 A língua funciona como uma vara de pescar com cola: uma glândula produz a substância que gruda formigas e cupins.",
+        "threads": "🐦 Pica-pau-do-campo\n🔬 Colaptes campestris\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 O pica-pau-do-campo se alimenta principalmente de formigas e cupins. Ele os captura com a língua, que fica pegajosa graças a uma cola produzida por uma glândula da mandíbula.",
+        "mastodon": "🐦 Pica-pau-do-campo\n🔬 Colaptes campestris\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 O pica-pau-do-campo se alimenta principalmente de formigas e cupins. Ele os captura com a língua, que fica pegajosa graças a uma cola produzida por uma glândula da mandíbula.\n\n#BiodiversidadeBrasileira #Aves #Cerrado",
+        "instagram": "🐦 Pica-pau-do-campo\n🔬 Colaptes campestris\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 O pica-pau-do-campo se alimenta principalmente de formigas e cupins. Ele os captura com a língua, que fica pegajosa graças a uma cola produzida por uma glândula da mandíbula.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/pica-pau-do-campo\n📷 Luciano Silveira (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Cerrado"
+      }
+    },
+    {
+      "id": "pica-pau-do-campo-02",
+      "categoria": "comportamento",
+      "curto": "Às vezes cria os filhotes em grupo: ajudantes, muitas vezes filhos do ano anterior, dão uma força ao casal.",
+      "longo": "Um estudo no Brasil mostrou, pela primeira vez com observações de comportamento, que a espécie pratica reprodução cooperativa em alguns grupos. Machos e fêmeas visitavam o ninho durante a incubação e a criação, e parte dos ajudantes eram jovens do ano anterior.",
+      "fontes": [
+        {
+          "titulo": "The Condor (Dias et al., 2013)",
+          "url": "https://doi.org/10.1525/cond.2013.120142"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo do artigo (lido pelo OpenAlex): primeira evidência comportamental de reprodução cooperativa facultativa; ajudantes jovens do ano anterior e outros aparentemente não aparentados | validador: resumo do artigo I (Condor 2013) conferido no OpenAlex; tirei do longo os ajudantes sem parentesco, que repetiam o fato 07"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/318334302/large.jpeg",
+          "alt": "Um pica-pau-do-campo de perfil, pousado no alto de um galho seco e claro. O dorso é barrado de marrom e creme, a face é amarela com a garganta escura, e o fundo é de campo seco desfocado, em tons de bege.\n\nFoto: Conrado Pável de Oliveira (CC BY), via iNaturalist: https://www.inaturalist.org/observations/182564711"
+        },
+        "bluesky": {
+          "principal": "🐦 Pica-pau-do-campo\n🔬 Colaptes campestris\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Às vezes cria os filhotes em grupo: ajudantes, muitas vezes filhos do ano anterior, dão uma força ao casal.",
+          "resposta": "📚 Fonte: The Condor (Dias et al., 2013)\nhttps://doi.org/10.1525/cond.2013.120142\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/18262\n📷 Conrado Pável de Oliveira (CC BY)"
+        },
+        "x": "🐦 Pica-pau-do-campo (Colaptes campestris)\n\n💡 Às vezes cria os filhotes em grupo: ajudantes, muitas vezes filhos do ano anterior, dão uma força ao casal.",
+        "threads": "🐦 Pica-pau-do-campo\n🔬 Colaptes campestris\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Um estudo no Brasil mostrou, pela primeira vez com observações de comportamento, que a espécie pratica reprodução cooperativa em alguns grupos. Machos e fêmeas visitavam o ninho durante a incubação e a criação, e parte dos ajudantes eram jovens do ano anterior.",
+        "mastodon": "🐦 Pica-pau-do-campo\n🔬 Colaptes campestris\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Um estudo no Brasil mostrou, pela primeira vez com observações de comportamento, que a espécie pratica reprodução cooperativa em alguns grupos. Machos e fêmeas visitavam o ninho durante a incubação e a criação, e parte dos ajudantes eram jovens do ano anterior.\n\n#BiodiversidadeBrasileira #Aves #Cerrado",
+        "instagram": "🐦 Pica-pau-do-campo\n🔬 Colaptes campestris\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Um estudo no Brasil mostrou, pela primeira vez com observações de comportamento, que a espécie pratica reprodução cooperativa em alguns grupos. Machos e fêmeas visitavam o ninho durante a incubação e a criação, e parte dos ajudantes eram jovens do ano anterior.\n\n📚 Fontes:\nThe Condor (Dias et al., 2013): https://doi.org/10.1525/cond.2013.120142\n📷 Conrado Pável de Oliveira (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Cerrado"
+      }
+    },
+    {
+      "id": "pica-pau-do-campo-03",
+      "categoria": "comportamento",
+      "curto": "É um pica-pau que vive mais no chão do que nas árvores, procurando insetos no meio do campo.",
+      "longo": "Ao contrário da imagem clássica do pica-pau batendo no tronco, ele é terrícola: anda pelo solo de campos e cerrados capturando insetos. Quando se sente ameaçado, procura árvores ou pedras grandes para se proteger.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/pica-pau-do-campo"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves, Hábitos: campos e cerrados, terrícola, captura insetos no solo; ao se sentir ameaçado procura árvores ou grandes pedras"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/739049542/large.jpg",
+          "alt": "Um pica-pau-do-campo de garganta clara, parado no meio do capim verde. O alto da cabeça é preto, o pescoço e o peito são amarelos e o corpo é barrado de marrom e branco.\n\nFoto: Frank Thomas Sautter (CC0), via iNaturalist: https://www.inaturalist.org/observations/402575051"
+        },
+        "bluesky": {
+          "principal": "🐦 Pica-pau-do-campo\n🔬 Colaptes campestris\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 É um pica-pau que vive mais no chão do que nas árvores, procurando insetos no meio do campo.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/pica-pau-do-campo\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/18262\n📷 Frank Thomas Sautter (CC0)"
+        },
+        "x": "🐦 Pica-pau-do-campo (Colaptes campestris)\n\n💡 É um pica-pau que vive mais no chão do que nas árvores, procurando insetos no meio do campo.",
+        "threads": "🐦 Pica-pau-do-campo\n🔬 Colaptes campestris\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Ao contrário da imagem clássica do pica-pau batendo no tronco, ele é terrícola: anda pelo solo de campos e cerrados capturando insetos. Quando se sente ameaçado, procura árvores ou pedras grandes para se proteger.",
+        "mastodon": "🐦 Pica-pau-do-campo\n🔬 Colaptes campestris\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Ao contrário da imagem clássica do pica-pau batendo no tronco, ele é terrícola: anda pelo solo de campos e cerrados capturando insetos. Quando se sente ameaçado, procura árvores ou pedras grandes para se proteger.\n\n#BiodiversidadeBrasileira #Aves #Cerrado",
+        "instagram": "🐦 Pica-pau-do-campo\n🔬 Colaptes campestris\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Ao contrário da imagem clássica do pica-pau batendo no tronco, ele é terrícola: anda pelo solo de campos e cerrados capturando insetos. Quando se sente ameaçado, procura árvores ou pedras grandes para se proteger.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/pica-pau-do-campo\n📷 Frank Thomas Sautter (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Cerrado"
+      }
+    },
+    {
+      "id": "pica-pau-do-campo-04",
+      "categoria": "reproducao",
+      "curto": "Cava o ninho dentro de cupinzeiros, em barrancos de terra ou em ocos de árvores.",
+      "longo": "O casal escava cavidades com entrada do tamanho do próprio corpo. Muitas vezes o ninho é refeito a cada temporada, e a ave costuma abrir mais de uma cavidade.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/pica-pau-do-campo"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves, Reprodução: cavidades em árvores, cupinzeiros e barrancos; ninhos elaborados, em muitos casos construídos a cada período reprodutivo; geralmente mais de uma cavidade, entrada do tamanho do corpo"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/687916482/large.jpg",
+          "alt": "Um pica-pau-do-campo de garganta preta caminhando num gramado baixo, de perfil, com o bico comprido apontado para a frente. A face e o peito são amarelos, e as costas e a cauda são barradas de marrom e creme.\n\nFoto: Donald Davesne (CC BY), via iNaturalist: https://www.inaturalist.org/observations/376254042"
+        },
+        "bluesky": {
+          "principal": "🐦 Pica-pau-do-campo\n🔬 Colaptes campestris\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Cava o ninho dentro de cupinzeiros, em barrancos de terra ou em ocos de árvores.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/pica-pau-do-campo\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/18262\n📷 Donald Davesne (CC BY)"
+        },
+        "x": "🐦 Pica-pau-do-campo (Colaptes campestris)\n\n💡 Cava o ninho dentro de cupinzeiros, em barrancos de terra ou em ocos de árvores.",
+        "threads": "🐦 Pica-pau-do-campo\n🔬 Colaptes campestris\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 O casal escava cavidades com entrada do tamanho do próprio corpo. Muitas vezes o ninho é refeito a cada temporada, e a ave costuma abrir mais de uma cavidade.",
+        "mastodon": "🐦 Pica-pau-do-campo\n🔬 Colaptes campestris\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 O casal escava cavidades com entrada do tamanho do próprio corpo. Muitas vezes o ninho é refeito a cada temporada, e a ave costuma abrir mais de uma cavidade.\n\n#BiodiversidadeBrasileira #Aves #Cerrado",
+        "instagram": "🐦 Pica-pau-do-campo\n🔬 Colaptes campestris\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 O casal escava cavidades com entrada do tamanho do próprio corpo. Muitas vezes o ninho é refeito a cada temporada, e a ave costuma abrir mais de uma cavidade.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/pica-pau-do-campo\n📷 Donald Davesne (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Cerrado"
+      }
+    },
+    {
+      "id": "pica-pau-do-campo-05",
+      "categoria": "reproducao",
+      "curto": "Em alguns grupos, mais de uma fêmea põe ovos no mesmo ninho.",
+      "longo": "Análises genéticas mostraram que a espécie é sobretudo monogâmica, mas em vários grupos cooperativos fêmeas auxiliares também puseram ovos no ninho do casal principal. Já machos auxiliares raramente se reproduziam.",
+      "fontes": [
+        {
+          "titulo": "The Condor (Dias et al., 2013)",
+          "url": "https://doi.org/10.1525/cond.2013.120143"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo de 'Cooperative Breeding in the Campo Flicker II' (OpenAlex): predominantemente monogâmico; várias fêmeas auxiliares contribuíram com ovos; reprodução de machos auxiliares rara | validador: conferido na fonte"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/527249590/large.jpg",
+          "alt": "Um pica-pau-do-campo pousado num galho seco, visto de baixo contra o céu azul. A cabeça tem o alto preto e as faces amarelas, o peito é amarelo e o corpo é barrado de preto e creme.\n\nFoto: Luciano Silveira (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/292982185"
+        },
+        "bluesky": {
+          "principal": "🐦 Pica-pau-do-campo\n🔬 Colaptes campestris\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Em alguns grupos, mais de uma fêmea põe ovos no mesmo ninho.",
+          "resposta": "📚 Fonte: The Condor (Dias et al., 2013)\nhttps://doi.org/10.1525/cond.2013.120143\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/18262\n📷 Luciano Silveira (CC BY-SA)"
+        },
+        "x": "🐦 Pica-pau-do-campo (Colaptes campestris)\n\n💡 Em alguns grupos, mais de uma fêmea põe ovos no mesmo ninho.",
+        "threads": "🐦 Pica-pau-do-campo\n🔬 Colaptes campestris\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Análises genéticas mostraram que a espécie é sobretudo monogâmica, mas em vários grupos cooperativos fêmeas auxiliares também puseram ovos no ninho do casal principal. Já machos auxiliares raramente se reproduziam.",
+        "mastodon": "🐦 Pica-pau-do-campo\n🔬 Colaptes campestris\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Análises genéticas mostraram que a espécie é sobretudo monogâmica, mas em vários grupos cooperativos fêmeas auxiliares também puseram ovos no ninho do casal principal. Já machos auxiliares raramente se reproduziam.\n\n#BiodiversidadeBrasileira #Aves #Cerrado",
+        "instagram": "🐦 Pica-pau-do-campo\n🔬 Colaptes campestris\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Análises genéticas mostraram que a espécie é sobretudo monogâmica, mas em vários grupos cooperativos fêmeas auxiliares também puseram ovos no ninho do casal principal. Já machos auxiliares raramente se reproduziam.\n\n📚 Fontes:\nThe Condor (Dias et al., 2013): https://doi.org/10.1525/cond.2013.120143\n📷 Luciano Silveira (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Cerrado"
+      }
+    },
+    {
+      "id": "pica-pau-do-campo-06",
+      "categoria": "aparencia",
+      "curto": "No norte a garganta é preta; no sul, branca. Há quem trate as duas formas como espécies diferentes.",
+      "longo": "A forma campestris, de garganta negra, vai do Suriname ao leste do Brasil e ao Paraguai. A campestroides, de garganta branca, ocupa o sul do Paraguai, o sul do Brasil, o Uruguai e a Argentina. Alguns taxonomistas as consideram espécies plenas.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/pica-pau-do-campo"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves, Subespécies: C. c. campestris garganta negra; C. c. campestroides garganta branca; alguns taxonomistas consideram espécies plenas"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/318334302/large.jpeg",
+          "alt": "Um pica-pau-do-campo de perfil, pousado no alto de um galho seco e claro. O dorso é barrado de marrom e creme, a face é amarela com a garganta escura, e o fundo é de campo seco desfocado, em tons de bege.\n\nFoto: Conrado Pável de Oliveira (CC BY), via iNaturalist: https://www.inaturalist.org/observations/182564711"
+        },
+        "bluesky": {
+          "principal": "🐦 Pica-pau-do-campo\n🔬 Colaptes campestris\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 No norte a garganta é preta; no sul, branca. Há quem trate as duas formas como espécies diferentes.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/pica-pau-do-campo\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/18262\n📷 Conrado Pável de Oliveira (CC BY)"
+        },
+        "x": "🐦 Pica-pau-do-campo (Colaptes campestris)\n\n💡 No norte a garganta é preta; no sul, branca. Há quem trate as duas formas como espécies diferentes.",
+        "threads": "🐦 Pica-pau-do-campo\n🔬 Colaptes campestris\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 A forma campestris, de garganta negra, vai do Suriname ao leste do Brasil e ao Paraguai. A campestroides, de garganta branca, ocupa o sul do Paraguai, o sul do Brasil, o Uruguai e a Argentina. Alguns taxonomistas as consideram espécies plenas.",
+        "mastodon": "🐦 Pica-pau-do-campo\n🔬 Colaptes campestris\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 A forma campestris, de garganta negra, vai do Suriname ao leste do Brasil e ao Paraguai. A campestroides, de garganta branca, ocupa o sul do Paraguai, o sul do Brasil, o Uruguai e a Argentina. Alguns taxonomistas as consideram espécies plenas.\n\n#BiodiversidadeBrasileira #Aves #Cerrado",
+        "instagram": "🐦 Pica-pau-do-campo\n🔬 Colaptes campestris\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 A forma campestris, de garganta negra, vai do Suriname ao leste do Brasil e ao Paraguai. A campestroides, de garganta branca, ocupa o sul do Paraguai, o sul do Brasil, o Uruguai e a Argentina. Alguns taxonomistas as consideram espécies plenas.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/pica-pau-do-campo\n📷 Conrado Pável de Oliveira (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Cerrado"
+      }
+    },
+    {
+      "id": "pica-pau-do-campo-07",
+      "categoria": "ciencia",
+      "curto": "Testes de DNA mostraram que nem todo ajudante é da família: alguns não têm parentesco com o casal.",
+      "longo": "Os auxiliares de ambos os sexos costumavam ser filhos ou irmãos do casal reprodutor, mas às vezes não eram parentes. Para os autores, o grupo mistura cooperação e disputa pela chance de se reproduzir.",
+      "fontes": [
+        {
+          "titulo": "The Condor (Dias et al., 2013)",
+          "url": "https://doi.org/10.1525/cond.2013.120143"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo de 'Cooperative Breeding in the Campo Flicker II' (OpenAlex): parentesco alto nos grupos; auxiliares muitas vezes filhos ou irmãos, às vezes não aparentados; cooperação coexiste com competição | validador: conferido na fonte"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/739049542/large.jpg",
+          "alt": "Um pica-pau-do-campo de garganta clara, parado no meio do capim verde. O alto da cabeça é preto, o pescoço e o peito são amarelos e o corpo é barrado de marrom e branco.\n\nFoto: Frank Thomas Sautter (CC0), via iNaturalist: https://www.inaturalist.org/observations/402575051"
+        },
+        "bluesky": {
+          "principal": "🐦 Pica-pau-do-campo\n🔬 Colaptes campestris\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Testes de DNA mostraram que nem todo ajudante é da família: alguns não têm parentesco com o casal.",
+          "resposta": "📚 Fonte: The Condor (Dias et al., 2013)\nhttps://doi.org/10.1525/cond.2013.120143\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/18262\n📷 Frank Thomas Sautter (CC0)"
+        },
+        "x": "🐦 Pica-pau-do-campo (Colaptes campestris)\n\n💡 Testes de DNA mostraram que nem todo ajudante é da família: alguns não têm parentesco com o casal.",
+        "threads": "🐦 Pica-pau-do-campo\n🔬 Colaptes campestris\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Os auxiliares de ambos os sexos costumavam ser filhos ou irmãos do casal reprodutor, mas às vezes não eram parentes. Para os autores, o grupo mistura cooperação e disputa pela chance de se reproduzir.",
+        "mastodon": "🐦 Pica-pau-do-campo\n🔬 Colaptes campestris\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Os auxiliares de ambos os sexos costumavam ser filhos ou irmãos do casal reprodutor, mas às vezes não eram parentes. Para os autores, o grupo mistura cooperação e disputa pela chance de se reproduzir.\n\n#BiodiversidadeBrasileira #Aves #Cerrado",
+        "instagram": "🐦 Pica-pau-do-campo\n🔬 Colaptes campestris\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Os auxiliares de ambos os sexos costumavam ser filhos ou irmãos do casal reprodutor, mas às vezes não eram parentes. Para os autores, o grupo mistura cooperação e disputa pela chance de se reproduzir.\n\n📚 Fontes:\nThe Condor (Dias et al., 2013): https://doi.org/10.1525/cond.2013.120143\n📷 Frank Thomas Sautter (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Cerrado"
+      }
+    },
+    {
+      "id": "pica-pau-do-campo-08",
+      "categoria": "habitat",
+      "curto": "Está ganhando terreno: com o desmatamento, avança sobre a Amazônia e o leste do Brasil.",
+      "longo": "Como é ave de campo aberto, o pica-pau-do-campo se espalha para áreas onde a floresta foi derrubada. Ele invade a Amazônia vindo do sul e amplia sua área no Brasil oriental.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/pica-pau-do-campo"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves, Distribuição: invade a Amazônia vindo do sul e amplia seu domínio no Brasil oriental em função dos desmatamentos | validador: conferido na fonte"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/687916482/large.jpg",
+          "alt": "Um pica-pau-do-campo de garganta preta caminhando num gramado baixo, de perfil, com o bico comprido apontado para a frente. A face e o peito são amarelos, e as costas e a cauda são barradas de marrom e creme.\n\nFoto: Donald Davesne (CC BY), via iNaturalist: https://www.inaturalist.org/observations/376254042"
+        },
+        "bluesky": {
+          "principal": "🐦 Pica-pau-do-campo\n🔬 Colaptes campestris\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Está ganhando terreno: com o desmatamento, avança sobre a Amazônia e o leste do Brasil.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/pica-pau-do-campo\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/18262\n📷 Donald Davesne (CC BY)"
+        },
+        "x": "🐦 Pica-pau-do-campo (Colaptes campestris)\n\n💡 Está ganhando terreno: com o desmatamento, avança sobre a Amazônia e o leste do Brasil.",
+        "threads": "🐦 Pica-pau-do-campo\n🔬 Colaptes campestris\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Como é ave de campo aberto, o pica-pau-do-campo se espalha para áreas onde a floresta foi derrubada. Ele invade a Amazônia vindo do sul e amplia sua área no Brasil oriental.",
+        "mastodon": "🐦 Pica-pau-do-campo\n🔬 Colaptes campestris\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Como é ave de campo aberto, o pica-pau-do-campo se espalha para áreas onde a floresta foi derrubada. Ele invade a Amazônia vindo do sul e amplia sua área no Brasil oriental.\n\n#BiodiversidadeBrasileira #Aves #Cerrado",
+        "instagram": "🐦 Pica-pau-do-campo\n🔬 Colaptes campestris\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Como é ave de campo aberto, o pica-pau-do-campo se espalha para áreas onde a floresta foi derrubada. Ele invade a Amazônia vindo do sul e amplia sua área no Brasil oriental.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/pica-pau-do-campo\n📷 Donald Davesne (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Cerrado"
+      }
+    },
+    {
+      "id": "pica-pau-do-campo-09",
+      "categoria": "curiosidade",
+      "curto": "O nome científico quer dizer \"ave do campo com bico de cinzel\".",
+      "longo": "Colaptes vem do grego e lembra um bico em forma de cinzel, que dá bicadas. Campestris vem do latim e significa do campo. O nome resume bem um pica-pau que vive em áreas abertas.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/pica-pau-do-campo"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves, etimologia: kolaptë/kolaptö = bico em forma de cinzel, bicada; campestris = relativo ao campo; 'Ave campestre com bico de cinzel'"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/527249590/large.jpg",
+          "alt": "Um pica-pau-do-campo pousado num galho seco, visto de baixo contra o céu azul. A cabeça tem o alto preto e as faces amarelas, o peito é amarelo e o corpo é barrado de preto e creme.\n\nFoto: Luciano Silveira (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/292982185"
+        },
+        "bluesky": {
+          "principal": "🐦 Pica-pau-do-campo\n🔬 Colaptes campestris\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 O nome científico quer dizer \"ave do campo com bico de cinzel\".",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/pica-pau-do-campo\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/18262\n📷 Luciano Silveira (CC BY-SA)"
+        },
+        "x": "🐦 Pica-pau-do-campo (Colaptes campestris)\n\n💡 O nome científico quer dizer \"ave do campo com bico de cinzel\".",
+        "threads": "🐦 Pica-pau-do-campo\n🔬 Colaptes campestris\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Colaptes vem do grego e lembra um bico em forma de cinzel, que dá bicadas. Campestris vem do latim e significa do campo. O nome resume bem um pica-pau que vive em áreas abertas.",
+        "mastodon": "🐦 Pica-pau-do-campo\n🔬 Colaptes campestris\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Colaptes vem do grego e lembra um bico em forma de cinzel, que dá bicadas. Campestris vem do latim e significa do campo. O nome resume bem um pica-pau que vive em áreas abertas.\n\n#BiodiversidadeBrasileira #Aves #Cerrado",
+        "instagram": "🐦 Pica-pau-do-campo\n🔬 Colaptes campestris\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Colaptes vem do grego e lembra um bico em forma de cinzel, que dá bicadas. Campestris vem do latim e significa do campo. O nome resume bem um pica-pau que vive em áreas abertas.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/pica-pau-do-campo\n📷 Luciano Silveira (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Cerrado"
+      }
+    },
+    {
+      "id": "pica-pau-do-campo-10",
+      "categoria": "aparencia",
+      "curto": "Às vezes aparecem indivíduos bem mais claros ou bem mais escuros que o normal.",
+      "longo": "Há registros de pica-paus-do-campo com flavismo, uma plumagem desbotada pela perda parcial de melanina, e com melanismo, quando o excesso de melanina deixa as penas mais escuras.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/pica-pau-do-campo"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves, Características: indivíduos com plumagem flavística (diluída, perda parcial de melanina) e melânica (mais escura, aumento de melanina)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/318334302/large.jpeg",
+          "alt": "Um pica-pau-do-campo de perfil, pousado no alto de um galho seco e claro. O dorso é barrado de marrom e creme, a face é amarela com a garganta escura, e o fundo é de campo seco desfocado, em tons de bege.\n\nFoto: Conrado Pável de Oliveira (CC BY), via iNaturalist: https://www.inaturalist.org/observations/182564711"
+        },
+        "bluesky": {
+          "principal": "🐦 Pica-pau-do-campo\n🔬 Colaptes campestris\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Às vezes aparecem indivíduos bem mais claros ou bem mais escuros que o normal.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/pica-pau-do-campo\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/18262\n📷 Conrado Pável de Oliveira (CC BY)"
+        },
+        "x": "🐦 Pica-pau-do-campo (Colaptes campestris)\n\n💡 Às vezes aparecem indivíduos bem mais claros ou bem mais escuros que o normal.",
+        "threads": "🐦 Pica-pau-do-campo\n🔬 Colaptes campestris\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Há registros de pica-paus-do-campo com flavismo, uma plumagem desbotada pela perda parcial de melanina, e com melanismo, quando o excesso de melanina deixa as penas mais escuras.",
+        "mastodon": "🐦 Pica-pau-do-campo\n🔬 Colaptes campestris\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Há registros de pica-paus-do-campo com flavismo, uma plumagem desbotada pela perda parcial de melanina, e com melanismo, quando o excesso de melanina deixa as penas mais escuras.\n\n#BiodiversidadeBrasileira #Aves #Cerrado",
+        "instagram": "🐦 Pica-pau-do-campo\n🔬 Colaptes campestris\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Há registros de pica-paus-do-campo com flavismo, uma plumagem desbotada pela perda parcial de melanina, e com melanismo, quando o excesso de melanina deixa as penas mais escuras.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/pica-pau-do-campo\n📷 Conrado Pável de Oliveira (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Cerrado"
+      }
+    },
+    {
+      "id": "pica-pau-do-campo-11",
+      "categoria": "reproducao",
+      "curto": "Os filhotes nascem pelados e cegos e comem bolinhas de insetos e larvas de cupim trazidas pelos pais.",
+      "longo": "A postura tem de 4 a 5 ovos brancos e brilhantes, chocados pelo macho e pela fêmea. Os filhotes recebem dos pais, por regurgitação, bolas de insetos aglomerados e larvas de cupim.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/pica-pau-do-campo"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves, Reprodução: 4 a 5 ovos brancos, límpidos e brilhantes; incubação por macho e fêmea; filhotes nus e cegos alimentados por regurgitação com bolas de insetos e larvas de cupim"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/739049542/large.jpg",
+          "alt": "Um pica-pau-do-campo de garganta clara, parado no meio do capim verde. O alto da cabeça é preto, o pescoço e o peito são amarelos e o corpo é barrado de marrom e branco.\n\nFoto: Frank Thomas Sautter (CC0), via iNaturalist: https://www.inaturalist.org/observations/402575051"
+        },
+        "bluesky": {
+          "principal": "🐦 Pica-pau-do-campo\n🔬 Colaptes campestris\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Os filhotes nascem pelados e cegos e comem bolinhas de insetos e larvas de cupim trazidas pelos pais.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/pica-pau-do-campo\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/18262\n📷 Frank Thomas Sautter (CC0)"
+        },
+        "x": "🐦 Pica-pau-do-campo (Colaptes campestris)\n\n💡 Os filhotes nascem pelados e cegos e comem bolinhas de insetos e larvas de cupim trazidas pelos pais.",
+        "threads": "🐦 Pica-pau-do-campo\n🔬 Colaptes campestris\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 A postura tem de 4 a 5 ovos brancos e brilhantes, chocados pelo macho e pela fêmea. Os filhotes recebem dos pais, por regurgitação, bolas de insetos aglomerados e larvas de cupim.",
+        "mastodon": "🐦 Pica-pau-do-campo\n🔬 Colaptes campestris\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 A postura tem de 4 a 5 ovos brancos e brilhantes, chocados pelo macho e pela fêmea. Os filhotes recebem dos pais, por regurgitação, bolas de insetos aglomerados e larvas de cupim.\n\n#BiodiversidadeBrasileira #Aves #Cerrado",
+        "instagram": "🐦 Pica-pau-do-campo\n🔬 Colaptes campestris\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 A postura tem de 4 a 5 ovos brancos e brilhantes, chocados pelo macho e pela fêmea. Os filhotes recebem dos pais, por regurgitação, bolas de insetos aglomerados e larvas de cupim.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/pica-pau-do-campo\n📷 Frank Thomas Sautter (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Cerrado"
+      }
+    },
+    {
+      "id": "pica-pau-do-campo-12",
+      "categoria": "cultura",
+      "curto": "Em várias regiões é chamado de chanchã, picochanchã ou pica-pau-chanchã.",
+      "longo": "Além de pica-pau-do-campo, o nome mais usado, a ave tem apelidos populares como chanchã, picochanchã e pica-pau-chanchã.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/pica-pau-do-campo"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves lista os nomes chanchã, picochanchã e pica-pau-chanchã; a origem dos nomes não foi conferida | validador: conferido na fonte"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/687916482/large.jpg",
+          "alt": "Um pica-pau-do-campo de garganta preta caminhando num gramado baixo, de perfil, com o bico comprido apontado para a frente. A face e o peito são amarelos, e as costas e a cauda são barradas de marrom e creme.\n\nFoto: Donald Davesne (CC BY), via iNaturalist: https://www.inaturalist.org/observations/376254042"
+        },
+        "bluesky": {
+          "principal": "🐦 Pica-pau-do-campo\n🔬 Colaptes campestris\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Em várias regiões é chamado de chanchã, picochanchã ou pica-pau-chanchã.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/pica-pau-do-campo\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/18262\n📷 Donald Davesne (CC BY)"
+        },
+        "x": "🐦 Pica-pau-do-campo (Colaptes campestris)\n\n💡 Em várias regiões é chamado de chanchã, picochanchã ou pica-pau-chanchã.",
+        "threads": "🐦 Pica-pau-do-campo\n🔬 Colaptes campestris\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Além de pica-pau-do-campo, o nome mais usado, a ave tem apelidos populares como chanchã, picochanchã e pica-pau-chanchã.",
+        "mastodon": "🐦 Pica-pau-do-campo\n🔬 Colaptes campestris\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Além de pica-pau-do-campo, o nome mais usado, a ave tem apelidos populares como chanchã, picochanchã e pica-pau-chanchã.\n\n#BiodiversidadeBrasileira #Aves #Cerrado",
+        "instagram": "🐦 Pica-pau-do-campo\n🔬 Colaptes campestris\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Além de pica-pau-do-campo, o nome mais usado, a ave tem apelidos populares como chanchã, picochanchã e pica-pau-chanchã.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/pica-pau-do-campo\n📷 Donald Davesne (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Cerrado"
+      }
+    },
+    {
+      "id": "pica-pau-do-campo-13",
+      "categoria": "aparencia",
+      "curto": "Tem cerca de 32 cm, cabeça e peito amarelos e um dorso branco que só aparece quando voa.",
+      "longo": "Os lados da cabeça, o pescoço e o peito são amarelos, o alto da cabeça e a nuca são negros e o manto e a barriga são barrados. O macho tem duas faixas avermelhadas de cada lado da cabeça.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/pica-pau-do-campo"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves, Características: 32 cm; cabeça, pescoço e peito amarelos; alto da cabeça e nuca negros; manto e barriga barrados; baixo dorso branco visível em voo; macho com duas faixas avermelhadas"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/527249590/large.jpg",
+          "alt": "Um pica-pau-do-campo pousado num galho seco, visto de baixo contra o céu azul. A cabeça tem o alto preto e as faces amarelas, o peito é amarelo e o corpo é barrado de preto e creme.\n\nFoto: Luciano Silveira (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/292982185"
+        },
+        "bluesky": {
+          "principal": "🐦 Pica-pau-do-campo\n🔬 Colaptes campestris\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Tem cerca de 32 cm, cabeça e peito amarelos e um dorso branco que só aparece quando voa.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/pica-pau-do-campo\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/18262\n📷 Luciano Silveira (CC BY-SA)"
+        },
+        "x": "🐦 Pica-pau-do-campo (Colaptes campestris)\n\n💡 Tem cerca de 32 cm, cabeça e peito amarelos e um dorso branco que só aparece quando voa.",
+        "threads": "🐦 Pica-pau-do-campo\n🔬 Colaptes campestris\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Os lados da cabeça, o pescoço e o peito são amarelos, o alto da cabeça e a nuca são negros e o manto e a barriga são barrados. O macho tem duas faixas avermelhadas de cada lado da cabeça.",
+        "mastodon": "🐦 Pica-pau-do-campo\n🔬 Colaptes campestris\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Os lados da cabeça, o pescoço e o peito são amarelos, o alto da cabeça e a nuca são negros e o manto e a barriga são barrados. O macho tem duas faixas avermelhadas de cada lado da cabeça.\n\n#BiodiversidadeBrasileira #Aves #Cerrado",
+        "instagram": "🐦 Pica-pau-do-campo\n🔬 Colaptes campestris\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Os lados da cabeça, o pescoço e o peito são amarelos, o alto da cabeça e a nuca são negros e o manto e a barriga são barrados. O macho tem duas faixas avermelhadas de cada lado da cabeça.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/pica-pau-do-campo\n📷 Luciano Silveira (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Cerrado"
+      }
+    },
+    {
+      "id": "pica-pau-do-campo-14",
+      "categoria": "habitat",
+      "curto": "Em Santa Catarina as duas formas, a de garganta preta e a de garganta branca, se encontram.",
+      "longo": "No Brasil, a forma de garganta preta vai do Nordeste até o norte de Santa Catarina, onde convive com a de garganta branca. Do centro de Santa Catarina ao Rio Grande do Sul, só ocorre a de garganta branca.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/pica-pau-do-campo"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves, Distribuição: campestris do Nordeste ao norte de SC, onde as duas subespécies coexistem; do centro de SC ao RS só campestroides"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/318334302/large.jpeg",
+          "alt": "Um pica-pau-do-campo de perfil, pousado no alto de um galho seco e claro. O dorso é barrado de marrom e creme, a face é amarela com a garganta escura, e o fundo é de campo seco desfocado, em tons de bege.\n\nFoto: Conrado Pável de Oliveira (CC BY), via iNaturalist: https://www.inaturalist.org/observations/182564711"
+        },
+        "bluesky": {
+          "principal": "🐦 Pica-pau-do-campo\n🔬 Colaptes campestris\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Em Santa Catarina as duas formas, a de garganta preta e a de garganta branca, se encontram.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/pica-pau-do-campo\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/18262\n📷 Conrado Pável de Oliveira (CC BY)"
+        },
+        "x": "🐦 Pica-pau-do-campo (Colaptes campestris)\n\n💡 Em Santa Catarina as duas formas, a de garganta preta e a de garganta branca, se encontram.",
+        "threads": "🐦 Pica-pau-do-campo\n🔬 Colaptes campestris\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 No Brasil, a forma de garganta preta vai do Nordeste até o norte de Santa Catarina, onde convive com a de garganta branca. Do centro de Santa Catarina ao Rio Grande do Sul, só ocorre a de garganta branca.",
+        "mastodon": "🐦 Pica-pau-do-campo\n🔬 Colaptes campestris\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 No Brasil, a forma de garganta preta vai do Nordeste até o norte de Santa Catarina, onde convive com a de garganta branca. Do centro de Santa Catarina ao Rio Grande do Sul, só ocorre a de garganta branca.\n\n#BiodiversidadeBrasileira #Aves #Cerrado",
+        "instagram": "🐦 Pica-pau-do-campo\n🔬 Colaptes campestris\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 No Brasil, a forma de garganta preta vai do Nordeste até o norte de Santa Catarina, onde convive com a de garganta branca. Do centro de Santa Catarina ao Rio Grande do Sul, só ocorre a de garganta branca.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/pica-pau-do-campo\n📷 Conrado Pável de Oliveira (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Cerrado"
+      }
+    },
+    {
+      "id": "pica-pau-do-campo-15",
+      "categoria": "comportamento",
+      "curto": "Tem voz forte e variada, e também tamborila como os outros pica-paus.",
+      "longo": "A voz serve para marcar território e para a comunicação entre macho e fêmea. O canto e o tamborilar ficam mais ligados ao período reprodutivo e só aparecem de tempos em tempos.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/pica-pau-do-campo"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves, Hábitos: voz variada e forte para marcação territorial e comunicação do casal; também tamborila; canto e tamborilar ligados ao período reprodutivo e periódicos"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/739049542/large.jpg",
+          "alt": "Um pica-pau-do-campo de garganta clara, parado no meio do capim verde. O alto da cabeça é preto, o pescoço e o peito são amarelos e o corpo é barrado de marrom e branco.\n\nFoto: Frank Thomas Sautter (CC0), via iNaturalist: https://www.inaturalist.org/observations/402575051"
+        },
+        "bluesky": {
+          "principal": "🐦 Pica-pau-do-campo\n🔬 Colaptes campestris\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Tem voz forte e variada, e também tamborila como os outros pica-paus.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/pica-pau-do-campo\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/18262\n📷 Frank Thomas Sautter (CC0)"
+        },
+        "x": "🐦 Pica-pau-do-campo (Colaptes campestris)\n\n💡 Tem voz forte e variada, e também tamborila como os outros pica-paus.",
+        "threads": "🐦 Pica-pau-do-campo\n🔬 Colaptes campestris\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 A voz serve para marcar território e para a comunicação entre macho e fêmea. O canto e o tamborilar ficam mais ligados ao período reprodutivo e só aparecem de tempos em tempos.",
+        "mastodon": "🐦 Pica-pau-do-campo\n🔬 Colaptes campestris\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 A voz serve para marcar território e para a comunicação entre macho e fêmea. O canto e o tamborilar ficam mais ligados ao período reprodutivo e só aparecem de tempos em tempos.\n\n#BiodiversidadeBrasileira #Aves #Cerrado",
+        "instagram": "🐦 Pica-pau-do-campo\n🔬 Colaptes campestris\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 A voz serve para marcar território e para a comunicação entre macho e fêmea. O canto e o tamborilar ficam mais ligados ao período reprodutivo e só aparecem de tempos em tempos.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/pica-pau-do-campo\n📷 Frank Thomas Sautter (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Cerrado"
+      }
+    },
+    {
+      "id": "pica-pau-do-campo-16",
+      "categoria": "reproducao",
+      "curto": "Nos barrancos, prefere cavar na face inclinada para baixo, que protege o ninho da chuva.",
+      "longo": "A posição ajuda a manter a cavidade seca e facilita a defesa do ninho.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/pica-pau-do-campo"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves, Reprodução: prefere a face do barranco inclinada para o solo, o que protege da chuva e facilita a defesa"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/687916482/large.jpg",
+          "alt": "Um pica-pau-do-campo de garganta preta caminhando num gramado baixo, de perfil, com o bico comprido apontado para a frente. A face e o peito são amarelos, e as costas e a cauda são barradas de marrom e creme.\n\nFoto: Donald Davesne (CC BY), via iNaturalist: https://www.inaturalist.org/observations/376254042"
+        },
+        "bluesky": {
+          "principal": "🐦 Pica-pau-do-campo\n🔬 Colaptes campestris\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Nos barrancos, prefere cavar na face inclinada para baixo, que protege o ninho da chuva.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/pica-pau-do-campo\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/18262\n📷 Donald Davesne (CC BY)"
+        },
+        "x": "🐦 Pica-pau-do-campo (Colaptes campestris)\n\n💡 Nos barrancos, prefere cavar na face inclinada para baixo, que protege o ninho da chuva.",
+        "threads": "🐦 Pica-pau-do-campo\n🔬 Colaptes campestris\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 A posição ajuda a manter a cavidade seca e facilita a defesa do ninho.",
+        "mastodon": "🐦 Pica-pau-do-campo\n🔬 Colaptes campestris\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 A posição ajuda a manter a cavidade seca e facilita a defesa do ninho.\n\n#BiodiversidadeBrasileira #Aves #Cerrado",
+        "instagram": "🐦 Pica-pau-do-campo\n🔬 Colaptes campestris\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 A posição ajuda a manter a cavidade seca e facilita a defesa do ninho.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/pica-pau-do-campo\n📷 Donald Davesne (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Cerrado"
+      }
+    },
+    {
+      "id": "pica-pau-do-campo-17",
+      "categoria": "alimentacao",
+      "curto": "Além de formigas e cupins, come de vez em quando frutinhas, sobretudo quando há muita fruta.",
+      "longo": "A dieta é dominada por insetos sociais, mas em épocas de frutificação abundante o pica-pau-do-campo também aproveita pequenos frutos.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/pica-pau-do-campo"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves, Alimentação: eventualmente come pequenos frutos, sobretudo na frutificação abundante"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/527249590/large.jpg",
+          "alt": "Um pica-pau-do-campo pousado num galho seco, visto de baixo contra o céu azul. A cabeça tem o alto preto e as faces amarelas, o peito é amarelo e o corpo é barrado de preto e creme.\n\nFoto: Luciano Silveira (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/292982185"
+        },
+        "bluesky": {
+          "principal": "🐦 Pica-pau-do-campo\n🔬 Colaptes campestris\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Além de formigas e cupins, come de vez em quando frutinhas, sobretudo quando há muita fruta.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/pica-pau-do-campo\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/18262\n📷 Luciano Silveira (CC BY-SA)"
+        },
+        "x": "🐦 Pica-pau-do-campo (Colaptes campestris)\n\n💡 Além de formigas e cupins, come de vez em quando frutinhas, sobretudo quando há muita fruta.",
+        "threads": "🐦 Pica-pau-do-campo\n🔬 Colaptes campestris\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 A dieta é dominada por insetos sociais, mas em épocas de frutificação abundante o pica-pau-do-campo também aproveita pequenos frutos.",
+        "mastodon": "🐦 Pica-pau-do-campo\n🔬 Colaptes campestris\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 A dieta é dominada por insetos sociais, mas em épocas de frutificação abundante o pica-pau-do-campo também aproveita pequenos frutos.\n\n#BiodiversidadeBrasileira #Aves #Cerrado",
+        "instagram": "🐦 Pica-pau-do-campo\n🔬 Colaptes campestris\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 A dieta é dominada por insetos sociais, mas em épocas de frutificação abundante o pica-pau-do-campo também aproveita pequenos frutos.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/pica-pau-do-campo\n📷 Luciano Silveira (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Cerrado"
+      }
+    },
+    {
+      "id": "pica-pau-do-campo-18",
+      "categoria": "conservacao",
+      "curto": "Não está ameaçado no Brasil e vive em campos e cerrados, onde precisa de cupinzeiros, barrancos ou árvores para fazer o ninho.",
+      "longo": "Na avaliação nacional do ICMBio, o pica-pau-do-campo está como Pouco Preocupante. Ele depende de campos e cerrados e usa cupinzeiros, barrancos e árvores para cavar o ninho.",
+      "fontes": [
+        {
+          "titulo": "ICMBio – Livro Vermelho (via SiBBr)",
+          "url": "https://specieslist.sibbr.gov.br/speciesListItem/list/drt1572557301581"
+        },
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/pica-pau-do-campo"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "LC (2014) no cache local da lista do SiBBr; WikiAves: campos e cerrados, ninhos em cupinzeiros, barrancos e árvores. 'Convive bem com pastos' é inferência do hábitat aberto e do avanço com o desmatamento: conferir | validador: curto reescrito: tirei \"convive bem com pastos\", que era inferência sem fonte"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/318334302/large.jpeg",
+          "alt": "Um pica-pau-do-campo de perfil, pousado no alto de um galho seco e claro. O dorso é barrado de marrom e creme, a face é amarela com a garganta escura, e o fundo é de campo seco desfocado, em tons de bege.\n\nFoto: Conrado Pável de Oliveira (CC BY), via iNaturalist: https://www.inaturalist.org/observations/182564711"
+        },
+        "bluesky": {
+          "principal": "🐦 Pica-pau-do-campo\n🔬 Colaptes campestris\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Não está ameaçado no Brasil e vive em campos e cerrados, onde precisa de cupinzeiros, barrancos ou árvores para fazer o ninho.",
+          "resposta": "📚 Fonte: ICMBio – Livro Vermelho (via SiBBr)\nhttps://specieslist.sibbr.gov.br/speciesListItem/list/drt1572557301581\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/18262\n📷 Conrado Pável de Oliveira (CC BY)"
+        },
+        "x": "🐦 Pica-pau-do-campo (Colaptes campestris)\n\n💡 Não está ameaçado no Brasil e vive em campos e cerrados, onde precisa de cupinzeiros, barrancos ou árvores para fazer o ninho.",
+        "threads": "🐦 Pica-pau-do-campo\n🔬 Colaptes campestris\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Na avaliação nacional do ICMBio, o pica-pau-do-campo está como Pouco Preocupante. Ele depende de campos e cerrados e usa cupinzeiros, barrancos e árvores para cavar o ninho.",
+        "mastodon": "🐦 Pica-pau-do-campo\n🔬 Colaptes campestris\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Na avaliação nacional do ICMBio, o pica-pau-do-campo está como Pouco Preocupante. Ele depende de campos e cerrados e usa cupinzeiros, barrancos e árvores para cavar o ninho.\n\n#BiodiversidadeBrasileira #Aves #Cerrado",
+        "instagram": "🐦 Pica-pau-do-campo\n🔬 Colaptes campestris\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Na avaliação nacional do ICMBio, o pica-pau-do-campo está como Pouco Preocupante. Ele depende de campos e cerrados e usa cupinzeiros, barrancos e árvores para cavar o ninho.\n\n📚 Fontes:\nICMBio – Livro Vermelho (via SiBBr): https://specieslist.sibbr.gov.br/speciesListItem/list/drt1572557301581\nWikiAves: https://www.wikiaves.com.br/wiki/pica-pau-do-campo\n📷 Conrado Pável de Oliveira (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Cerrado"
+      }
+    },
+    {
+      "id": "pica-pau-do-campo-19",
+      "categoria": "como-ajudar",
+      "curto": "Viu um pica-pau-do-campo? Registre no WikiAves ou no iNaturalist: os dados ajudam a mapear as aves do Brasil.",
+      "longo": "Fotos e gravações enviadas por qualquer pessoa entram nos mapas de distribuição usados por pesquisadores. Como a espécie está se espalhando para novas áreas, cada registro ajuda a acompanhar esse avanço.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/pica-pau-do-campo"
+        },
+        {
+          "titulo": "iNaturalist",
+          "url": "https://www.inaturalist.org/taxa/18262"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "página da espécie no WikiAves (mapa de registros) e táxon 18262 no iNaturalist; mesmo modelo do anu-branco"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/739049542/large.jpg",
+          "alt": "Um pica-pau-do-campo de garganta clara, parado no meio do capim verde. O alto da cabeça é preto, o pescoço e o peito são amarelos e o corpo é barrado de marrom e branco.\n\nFoto: Frank Thomas Sautter (CC0), via iNaturalist: https://www.inaturalist.org/observations/402575051"
+        },
+        "bluesky": {
+          "principal": "🐦 Pica-pau-do-campo\n🔬 Colaptes campestris\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Viu um pica-pau-do-campo? Registre no WikiAves ou no iNaturalist: os dados ajudam a mapear as aves do Brasil.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/pica-pau-do-campo\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/18262\n📷 Frank Thomas Sautter (CC0)"
+        },
+        "x": "🐦 Pica-pau-do-campo (Colaptes campestris)\n\n💡 Viu um pica-pau-do-campo? Registre no WikiAves ou no iNaturalist: os dados ajudam a mapear as aves do Brasil.",
+        "threads": "🐦 Pica-pau-do-campo\n🔬 Colaptes campestris\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Fotos e gravações enviadas por qualquer pessoa entram nos mapas de distribuição usados por pesquisadores. Como a espécie está se espalhando para novas áreas, cada registro ajuda a acompanhar esse avanço.",
+        "mastodon": "🐦 Pica-pau-do-campo\n🔬 Colaptes campestris\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Fotos e gravações enviadas por qualquer pessoa entram nos mapas de distribuição usados por pesquisadores. Como a espécie está se espalhando para novas áreas, cada registro ajuda a acompanhar esse avanço.\n\n#BiodiversidadeBrasileira #Aves #Cerrado",
+        "instagram": "🐦 Pica-pau-do-campo\n🔬 Colaptes campestris\n🌳 Cerrado · Caatinga · Mata Atlântica · Pampa · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Fotos e gravações enviadas por qualquer pessoa entram nos mapas de distribuição usados por pesquisadores. Como a espécie está se espalhando para novas áreas, cada registro ajuda a acompanhar esse avanço.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/pica-pau-do-campo\niNaturalist: https://www.inaturalist.org/taxa/18262\n📷 Frank Thomas Sautter (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Cerrado"
+      }
+    }
+  ],
+  "atualizado_em": "2026-12-10",
+  "inaturalist_taxon_id": 18262,
+  "ids": {
+    "jbrj": "229708",
+    "inaturalist": 18262,
+    "wikidata": "Q1274176"
+  },
+  "ficha": {
+    "medidas": [
+      {
+        "atributo": "peso",
+        "valor": 158,
+        "unidade": "g",
+        "nota": "casado pelo cientifico (BirdLife v5 2020) (nome na fonte: Colaptes campestris)",
+        "fontes": [
+          {
+            "titulo": "AVONET",
+            "url": "https://doi.org/10.6084/m9.figshare.16586228.v7",
+            "licenca": "CC BY 4.0 (declarada pelos autores; o registro do figshare não preenche o campo de licença)",
+            "versao": "figshare v7 (05/12/2022)"
+          }
+        ],
+        "origem": "base"
+      }
+    ],
+    "dieta": {
+      "valor": "invertebrados",
+      "fontes": [
+        {
+          "titulo": "EltonTraits 1.0",
+          "url": "https://doi.org/10.6084/m9.figshare.c.3306933.v1",
+          "licenca": "CC0 1.0 (registro do figshare)",
+          "versao": "1.0 (2014; figshare 2016)"
+        }
+      ],
+      "origem": "base"
+    },
+    "habitat": {
+      "valor": "campo",
+      "fontes": [
+        {
+          "titulo": "AVONET",
+          "url": "https://doi.org/10.6084/m9.figshare.16586228.v7",
+          "licenca": "CC BY 4.0 (declarada pelos autores; o registro do figshare não preenche o campo de licença)",
+          "versao": "figshare v7 (05/12/2022)"
+        }
+      ],
+      "nota": "casado pelo cientifico (BirdLife v5 2020) (nome na fonte: Colaptes campestris)",
+      "origem": "base"
+    },
+    "verificacao": {
+      "status": "pendente",
+      "nota": "Preenchida por script (lotes/enriquecer.mjs) a partir de fontes/base/atributos.jsonl; valores das bases citadas, ainda não conferidos.",
+      "origem": "base"
+    }
+  }
+}

@@ -1,0 +1,666 @@
+{
+  "id": "pato-do-mato",
+  "nome": "pato-do-mato",
+  "artigo": "o",
+  "cientifico": "Cairina moschata",
+  "grupo": "ave",
+  "emoji": "🐦",
+  "tipo": "conhecida",
+  "outros_nomes": [],
+  "biomas": [
+    "Amazônia",
+    "Caatinga",
+    "Cerrado",
+    "Mata Atlântica",
+    "Pampa",
+    "Pantanal"
+  ],
+  "endemica_brasil": false,
+  "status_brasil": {
+    "sigla": "LC",
+    "fonte": {
+      "titulo": "ICMBio – Livro Vermelho (via SiBBr)",
+      "url": "https://specieslist.sibbr.gov.br/speciesListItem/list/drt1572557301581"
+    },
+    "nota": "Pouco Preocupante (LC) na avaliação nacional do ICMBio de 2012, registrada no Livro Vermelho (2018), conferida na cópia local da lista do SiBBr (drt1572557301581: 'Cairina moschata (Linnaeus, 1758)', pato-do-mato, LC, 2012). Não consta do Anexo I da Portaria MMA 1.704/2026 (busca por 'moschata' no texto extraído do PDF, lotes/fotos-tmp/_scripts_agente_onda01_c/p1704.txt, em 10/12/2026). A base aponta listas estaduais (VU no CE, RJ e RN; NT no RS), que não conferi na fonte original. Não é endêmica: vai do México à Argentina (WikiAves). Biomas: o WikiAves diz que ocorre em todo o Brasil (mais rara no leste e no sul) e a base registra 27 UFs, do AC ao RS; os seis biomas terrestres foram inferidos disso, sem fonte lida bioma a bioma. Nome: 'pato-do-mato' é o do Catálogo Taxonômico da Fauna (JBRJ) e do ICMBio; o 'pato-da-asa-branca*' da base (com asterisco) não foi usado por falta de fonte."
+  },
+  "fotos": [
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/31388298/large.jpeg",
+      "autor": "Todd Boland",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/20327254",
+      "largura": 2048,
+      "altura": 1799,
+      "descricao": "Um pato-do-mato de pé em água rasa coberta de plantas flutuantes, de perfil. A plumagem é preta com reflexos verde-azulados na asa, e há verrugas vermelhas na face, junto ao bico."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/338645837/large.jpg",
+      "autor": "NINA WENÓLI",
+      "licenca": "cc0",
+      "link": "https://www.inaturalist.org/observations/192859072",
+      "largura": 1024,
+      "altura": 683,
+      "descricao": "Um pato-do-mato voando baixo sobre um rio largo, com as asas abertas para cima. A plumagem é escura e há uma grande mancha branca em cada asa; ao fundo, a margem tem mata verde."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/165588537/large.jpg",
+      "autor": "Fernando Sessegolo",
+      "licenca": "cc0",
+      "link": "https://www.inaturalist.org/observations/99347641",
+      "largura": 1031,
+      "altura": 686,
+      "descricao": "Um pato-do-mato nadando de perfil numa água esverdeada, com plantas aquáticas altas atrás. A plumagem é escura, com brilho arroxeado, e o bico é claro."
+    }
+  ],
+  "fatos": [
+    {
+      "id": "pato-do-mato-01",
+      "categoria": "cultura",
+      "curto": "Seria a única domesticação local a leste dos Andes: povos da Amazônia boliviana já o criavam antes dos europeus.",
+      "longo": "Muitos ossos de pato apareceram em sítios da cultura Casarabe (cerca de 500 a 1400 d.C.), nos Llanos de Moxos, na Bolívia. São os primeiros indícios arqueológicos dessa domesticação, e análises químicas mostraram que esses patos comiam ainda mais milho que as pessoas.",
+      "fontes": [
+        {
+          "titulo": "Revista Pesquisa FAPESP",
+          "url": "https://revistapesquisa.fapesp.br/o-grande-milharal-amazonico/"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Pesquisa FAPESP ('O grande milharal amazônico', ed. 349, mar/2025) sobre Hermenegildo et al. 2024 (Nature Human Behaviour): pato-do-mato como 'única domesticação local a leste da cordilheira dos Andes'; primeiros indícios arqueológicos; isótopos mostram proporção de milho maior que a das pessoas; cultura Casarabe, ~500-1400 | validador: curto trocado de 'o único animal domesticado' para 'a única domesticação local', como diz a Pesquisa FAPESP; resto conferido na fonte"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/31388298/large.jpeg",
+          "alt": "Um pato-do-mato de pé em água rasa coberta de plantas flutuantes, de perfil. A plumagem é preta com reflexos verde-azulados na asa, e há verrugas vermelhas na face, junto ao bico.\n\nFoto: Todd Boland (CC BY), via iNaturalist: https://www.inaturalist.org/observations/20327254"
+        },
+        "bluesky": {
+          "principal": "🐦 Pato-do-mato\n🔬 Cairina moschata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Seria a única domesticação local a leste dos Andes: povos da Amazônia boliviana já o criavam antes dos europeus.",
+          "resposta": "📚 Fonte: Revista Pesquisa FAPESP\nhttps://revistapesquisa.fapesp.br/o-grande-milharal-amazonico/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/7120\n📷 Todd Boland (CC BY)"
+        },
+        "x": "🐦 Pato-do-mato (Cairina moschata)\n\n💡 Seria a única domesticação local a leste dos Andes: povos da Amazônia boliviana já o criavam antes dos europeus.",
+        "threads": "🐦 Pato-do-mato\n🔬 Cairina moschata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Muitos ossos de pato apareceram em sítios da cultura Casarabe (cerca de 500 a 1400 d.C.), nos Llanos de Moxos, na Bolívia. São os primeiros indícios arqueológicos dessa domesticação, e análises químicas mostraram que esses patos comiam ainda mais milho que as pessoas.",
+        "mastodon": "🐦 Pato-do-mato\n🔬 Cairina moschata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Muitos ossos de pato apareceram em sítios da cultura Casarabe (cerca de 500 a 1400 d.C.), nos Llanos de Moxos, na Bolívia. São os primeiros indícios arqueológicos dessa domesticação, e análises químicas mostraram que esses patos comiam ainda mais milho que as pessoas.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Pato-do-mato\n🔬 Cairina moschata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Muitos ossos de pato apareceram em sítios da cultura Casarabe (cerca de 500 a 1400 d.C.), nos Llanos de Moxos, na Bolívia. São os primeiros indícios arqueológicos dessa domesticação, e análises químicas mostraram que esses patos comiam ainda mais milho que as pessoas.\n\n📚 Fontes:\nRevista Pesquisa FAPESP: https://revistapesquisa.fapesp.br/o-grande-milharal-amazonico/\n📷 Todd Boland (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "pato-do-mato-02",
+      "categoria": "comportamento",
+      "curto": "Em Minas Gerais, um bando foi flagrado comendo ovos num ninho de pato-mergulhão, um pato ameaçado de extinção.",
+      "longo": "O caso aconteceu em 2014, num ninho do córrego Feio, em Patrocínio (MG), durante o monitoramento do pato-mergulhão. Foi o primeiro registro de predação de ovos dessa espécie, e reduziu o sucesso reprodutivo daquele casal.",
+      "fontes": [
+        {
+          "titulo": "Oecologia Australis (Bruno et al., 2023)",
+          "url": "https://revistas.ufrj.br/index.php/oa/article/view/52136"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Página do artigo (Oecologia Australis 27(1), 2023): 'Primeiro registro de predação de ovos de pato-mergulhão'; bando de Cairina moschata predou ovos num ninho no córrego Feio, Patrocínio-MG, em 2014; reduziu o sucesso reprodutivo do casal"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/338645837/large.jpg",
+          "alt": "Um pato-do-mato voando baixo sobre um rio largo, com as asas abertas para cima. A plumagem é escura e há uma grande mancha branca em cada asa; ao fundo, a margem tem mata verde.\n\nFoto: NINA WENÓLI (CC0), via iNaturalist: https://www.inaturalist.org/observations/192859072"
+        },
+        "bluesky": {
+          "principal": "🐦 Pato-do-mato\n🔬 Cairina moschata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Em Minas Gerais, um bando foi flagrado comendo ovos num ninho de pato-mergulhão, um pato ameaçado de extinção.",
+          "resposta": "📚 Fonte: Oecologia Australis (Bruno et al., 2023)\nhttps://revistas.ufrj.br/index.php/oa/article/view/52136\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/7120\n📷 NINA WENÓLI (CC0)"
+        },
+        "x": "🐦 Pato-do-mato (Cairina moschata)\n\n💡 Em Minas Gerais, um bando foi flagrado comendo ovos num ninho de pato-mergulhão, um pato ameaçado de extinção.",
+        "threads": "🐦 Pato-do-mato\n🔬 Cairina moschata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O caso aconteceu em 2014, num ninho do córrego Feio, em Patrocínio (MG), durante o monitoramento do pato-mergulhão. Foi o primeiro registro de predação de ovos dessa espécie, e reduziu o sucesso reprodutivo daquele casal.",
+        "mastodon": "🐦 Pato-do-mato\n🔬 Cairina moschata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O caso aconteceu em 2014, num ninho do córrego Feio, em Patrocínio (MG), durante o monitoramento do pato-mergulhão. Foi o primeiro registro de predação de ovos dessa espécie, e reduziu o sucesso reprodutivo daquele casal.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Pato-do-mato\n🔬 Cairina moschata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O caso aconteceu em 2014, num ninho do córrego Feio, em Patrocínio (MG), durante o monitoramento do pato-mergulhão. Foi o primeiro registro de predação de ovos dessa espécie, e reduziu o sucesso reprodutivo daquele casal.\n\n📚 Fontes:\nOecologia Australis (Bruno et al., 2023): https://revistas.ufrj.br/index.php/oa/article/view/52136\n📷 NINA WENÓLI (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "pato-do-mato-03",
+      "categoria": "aparencia",
+      "curto": "O macho pode ter quase o dobro do tamanho da fêmea e exibe pele vermelha nua ao redor dos olhos e sobre o bico.",
+      "longo": "Os machos pesam cerca de 2,2 kg, e as fêmeas, mais ou menos a metade. Só eles têm a pele nua vermelha em volta dos olhos e a carúncula, uma saliência carnosa vermelha acima da base do bico.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/pato-do-mato"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves: macho ~2,2 kg, quase o dobro do tamanho da fêmea e dos jovens; fêmea pesa cerca da metade; machos com pele nua vermelha em volta dos olhos e carúncula vermelha acima da base do bico, ausentes nas fêmeas"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/165588537/large.jpg",
+          "alt": "Um pato-do-mato nadando de perfil numa água esverdeada, com plantas aquáticas altas atrás. A plumagem é escura, com brilho arroxeado, e o bico é claro.\n\nFoto: Fernando Sessegolo (CC0), via iNaturalist: https://www.inaturalist.org/observations/99347641"
+        },
+        "bluesky": {
+          "principal": "🐦 Pato-do-mato\n🔬 Cairina moschata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O macho pode ter quase o dobro do tamanho da fêmea e exibe pele vermelha nua ao redor dos olhos e sobre o bico.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/pato-do-mato\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/7120\n📷 Fernando Sessegolo (CC0)"
+        },
+        "x": "🐦 Pato-do-mato (Cairina moschata)\n\n💡 O macho pode ter quase o dobro do tamanho da fêmea e exibe pele vermelha nua ao redor dos olhos e sobre o bico.",
+        "threads": "🐦 Pato-do-mato\n🔬 Cairina moschata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Os machos pesam cerca de 2,2 kg, e as fêmeas, mais ou menos a metade. Só eles têm a pele nua vermelha em volta dos olhos e a carúncula, uma saliência carnosa vermelha acima da base do bico.",
+        "mastodon": "🐦 Pato-do-mato\n🔬 Cairina moschata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Os machos pesam cerca de 2,2 kg, e as fêmeas, mais ou menos a metade. Só eles têm a pele nua vermelha em volta dos olhos e a carúncula, uma saliência carnosa vermelha acima da base do bico.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Pato-do-mato\n🔬 Cairina moschata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Os machos pesam cerca de 2,2 kg, e as fêmeas, mais ou menos a metade. Só eles têm a pele nua vermelha em volta dos olhos e a carúncula, uma saliência carnosa vermelha acima da base do bico.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/pato-do-mato\n📷 Fernando Sessegolo (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "pato-do-mato-04",
+      "categoria": "reproducao",
+      "curto": "Faz o ninho em ocos de árvores, às vezes em palmeiras mortas, perto da água ou na borda da mata.",
+      "longo": "Os patinhos deixam o ninho pouco depois de nascer: a mãe os chama do lado de fora, e a ninhada a segue até a água mais próxima. No Brasil, a época de reprodução vai de outubro a março.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/pato-do-mato"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves: ninhos em ocos de árvores, às vezes palmeiras mortas ocas, perto da água ou na borda da mata; reprodução de outubro a março; filhotes saem logo após nascer, chamados pela mãe, e seguem até a água"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/31388298/large.jpeg",
+          "alt": "Um pato-do-mato de pé em água rasa coberta de plantas flutuantes, de perfil. A plumagem é preta com reflexos verde-azulados na asa, e há verrugas vermelhas na face, junto ao bico.\n\nFoto: Todd Boland (CC BY), via iNaturalist: https://www.inaturalist.org/observations/20327254"
+        },
+        "bluesky": {
+          "principal": "🐦 Pato-do-mato\n🔬 Cairina moschata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Faz o ninho em ocos de árvores, às vezes em palmeiras mortas, perto da água ou na borda da mata.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/pato-do-mato\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/7120\n📷 Todd Boland (CC BY)"
+        },
+        "x": "🐦 Pato-do-mato (Cairina moschata)\n\n💡 Faz o ninho em ocos de árvores, às vezes em palmeiras mortas, perto da água ou na borda da mata.",
+        "threads": "🐦 Pato-do-mato\n🔬 Cairina moschata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Os patinhos deixam o ninho pouco depois de nascer: a mãe os chama do lado de fora, e a ninhada a segue até a água mais próxima. No Brasil, a época de reprodução vai de outubro a março.",
+        "mastodon": "🐦 Pato-do-mato\n🔬 Cairina moschata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Os patinhos deixam o ninho pouco depois de nascer: a mãe os chama do lado de fora, e a ninhada a segue até a água mais próxima. No Brasil, a época de reprodução vai de outubro a março.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Pato-do-mato\n🔬 Cairina moschata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Os patinhos deixam o ninho pouco depois de nascer: a mãe os chama do lado de fora, e a ninhada a segue até a água mais próxima. No Brasil, a época de reprodução vai de outubro a março.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/pato-do-mato\n📷 Todd Boland (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "pato-do-mato-05",
+      "categoria": "cultura",
+      "curto": "Domesticado por indígenas sul-americanos, é o pato do pato no tucupi, prato paraense de origem indígena.",
+      "longo": "A forma doméstica é a mesma espécie da selvagem. Ela foi criada por povos indígenas da América do Sul para consumo da carne, e é o ingrediente principal do pato no tucupi, um dos pratos mais conhecidos do Pará.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/pato-do-mato"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves: domesticado pelos indígenas da América do Sul para a carne; ingrediente principal do pato no tucupi, prato paraense de origem indígena; pato-do-mato e pato doméstico são a mesma espécie"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/338645837/large.jpg",
+          "alt": "Um pato-do-mato voando baixo sobre um rio largo, com as asas abertas para cima. A plumagem é escura e há uma grande mancha branca em cada asa; ao fundo, a margem tem mata verde.\n\nFoto: NINA WENÓLI (CC0), via iNaturalist: https://www.inaturalist.org/observations/192859072"
+        },
+        "bluesky": {
+          "principal": "🐦 Pato-do-mato\n🔬 Cairina moschata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Domesticado por indígenas sul-americanos, é o pato do pato no tucupi, prato paraense de origem indígena.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/pato-do-mato\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/7120\n📷 NINA WENÓLI (CC0)"
+        },
+        "x": "🐦 Pato-do-mato (Cairina moschata)\n\n💡 Domesticado por indígenas sul-americanos, é o pato do pato no tucupi, prato paraense de origem indígena.",
+        "threads": "🐦 Pato-do-mato\n🔬 Cairina moschata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A forma doméstica é a mesma espécie da selvagem. Ela foi criada por povos indígenas da América do Sul para consumo da carne, e é o ingrediente principal do pato no tucupi, um dos pratos mais conhecidos do Pará.",
+        "mastodon": "🐦 Pato-do-mato\n🔬 Cairina moschata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A forma doméstica é a mesma espécie da selvagem. Ela foi criada por povos indígenas da América do Sul para consumo da carne, e é o ingrediente principal do pato no tucupi, um dos pratos mais conhecidos do Pará.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Pato-do-mato\n🔬 Cairina moschata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A forma doméstica é a mesma espécie da selvagem. Ela foi criada por povos indígenas da América do Sul para consumo da carne, e é o ingrediente principal do pato no tucupi, um dos pratos mais conhecidos do Pará.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/pato-do-mato\n📷 NINA WENÓLI (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "pato-do-mato-06",
+      "categoria": "alimentacao",
+      "curto": "Além de plantas aquáticas, come peixes, pequenas cobras, filhotes de tartaruga, roedores e até lacraias.",
+      "longo": "O cardápio inclui raízes, sementes e folhas de plantas aquáticas, anfíbios, crustáceos e insetos. Ele também filtra a lama e a água com o bico em busca de invertebrados, nadando com a cabeça e o pescoço submersos.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/pato-do-mato"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves, seção alimentação: raízes, sementes e folhas de plantas aquáticas; anfíbios, répteis, crustáceos, insetos, pequenos mamíferos (roedores); peixes pequenos e médios, pequenas cobras, filhotes de tartaruga, centopeias; filtra lama e água com a cabeça submersa"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/165588537/large.jpg",
+          "alt": "Um pato-do-mato nadando de perfil numa água esverdeada, com plantas aquáticas altas atrás. A plumagem é escura, com brilho arroxeado, e o bico é claro.\n\nFoto: Fernando Sessegolo (CC0), via iNaturalist: https://www.inaturalist.org/observations/99347641"
+        },
+        "bluesky": {
+          "principal": "🐦 Pato-do-mato\n🔬 Cairina moschata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Além de plantas aquáticas, come peixes, pequenas cobras, filhotes de tartaruga, roedores e até lacraias.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/pato-do-mato\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/7120\n📷 Fernando Sessegolo (CC0)"
+        },
+        "x": "🐦 Pato-do-mato (Cairina moschata)\n\n💡 Além de plantas aquáticas, come peixes, pequenas cobras, filhotes de tartaruga, roedores e até lacraias.",
+        "threads": "🐦 Pato-do-mato\n🔬 Cairina moschata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O cardápio inclui raízes, sementes e folhas de plantas aquáticas, anfíbios, crustáceos e insetos. Ele também filtra a lama e a água com o bico em busca de invertebrados, nadando com a cabeça e o pescoço submersos.",
+        "mastodon": "🐦 Pato-do-mato\n🔬 Cairina moschata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O cardápio inclui raízes, sementes e folhas de plantas aquáticas, anfíbios, crustáceos e insetos. Ele também filtra a lama e a água com o bico em busca de invertebrados, nadando com a cabeça e o pescoço submersos.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Pato-do-mato\n🔬 Cairina moschata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O cardápio inclui raízes, sementes e folhas de plantas aquáticas, anfíbios, crustáceos e insetos. Ele também filtra a lama e a água com o bico em busca de invertebrados, nadando com a cabeça e o pescoço submersos.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/pato-do-mato\n📷 Fernando Sessegolo (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "pato-do-mato-07",
+      "categoria": "comportamento",
+      "curto": "Os adultos quase não fazem som, mas o bater lento das asas solta um assobio que se ouve quando ele passa perto.",
+      "longo": "Eles não vocalizam em voo nem em repouso. Nas brigas entre machos, porém, o som é outro: eles chiam de forma agressiva.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/pato-do-mato"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves: adultos não vocalizam em voo ou em repouso; machos chiam agressivamente em brigas; batida de asa relativamente lenta, com assobio perceptível quando passa perto"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/31388298/large.jpeg",
+          "alt": "Um pato-do-mato de pé em água rasa coberta de plantas flutuantes, de perfil. A plumagem é preta com reflexos verde-azulados na asa, e há verrugas vermelhas na face, junto ao bico.\n\nFoto: Todd Boland (CC BY), via iNaturalist: https://www.inaturalist.org/observations/20327254"
+        },
+        "bluesky": {
+          "principal": "🐦 Pato-do-mato\n🔬 Cairina moschata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Os adultos quase não fazem som, mas o bater lento das asas solta um assobio que se ouve quando ele passa perto.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/pato-do-mato\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/7120\n📷 Todd Boland (CC BY)"
+        },
+        "x": "🐦 Pato-do-mato (Cairina moschata)\n\n💡 Os adultos quase não fazem som, mas o bater lento das asas solta um assobio que se ouve quando ele passa perto.",
+        "threads": "🐦 Pato-do-mato\n🔬 Cairina moschata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Eles não vocalizam em voo nem em repouso. Nas brigas entre machos, porém, o som é outro: eles chiam de forma agressiva.",
+        "mastodon": "🐦 Pato-do-mato\n🔬 Cairina moschata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Eles não vocalizam em voo nem em repouso. Nas brigas entre machos, porém, o som é outro: eles chiam de forma agressiva.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Pato-do-mato\n🔬 Cairina moschata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Eles não vocalizam em voo nem em repouso. Nas brigas entre machos, porém, o som é outro: eles chiam de forma agressiva.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/pato-do-mato\n📷 Todd Boland (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "pato-do-mato-08",
+      "categoria": "conservacao",
+      "curto": "Com o corte de árvores à beira dos rios, ocos grandes o bastante para o ninho ficam cada vez mais difíceis de achar.",
+      "longo": "A espécie também aceita caixas-ninho, e no México a organização Ducks Unlimited instalou muitas delas para oferecer lugar de reprodução a esses patos.",
+      "fontes": [
+        {
+          "titulo": "Audubon",
+          "url": "https://www.audubon.org/field-guide/bird/muscovy-duck"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Audubon Field Guide (Muscovy Duck): nidifica em ocos; cavidades grandes o bastante ficam mais difíceis de achar com o corte de árvores ribeirinhas; usa caixas-ninho, muitas instaladas pela Ducks Unlimited no México"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/338645837/large.jpg",
+          "alt": "Um pato-do-mato voando baixo sobre um rio largo, com as asas abertas para cima. A plumagem é escura e há uma grande mancha branca em cada asa; ao fundo, a margem tem mata verde.\n\nFoto: NINA WENÓLI (CC0), via iNaturalist: https://www.inaturalist.org/observations/192859072"
+        },
+        "bluesky": {
+          "principal": "🐦 Pato-do-mato\n🔬 Cairina moschata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Com o corte de árvores à beira dos rios, ocos grandes o bastante para o ninho ficam cada vez mais difíceis de achar.",
+          "resposta": "📚 Fonte: Audubon\nhttps://www.audubon.org/field-guide/bird/muscovy-duck\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/7120\n📷 NINA WENÓLI (CC0)"
+        },
+        "x": "🐦 Pato-do-mato (Cairina moschata)\n\n💡 Com o corte de árvores à beira dos rios, ocos grandes o bastante para o ninho ficam cada vez mais difíceis de achar.",
+        "threads": "🐦 Pato-do-mato\n🔬 Cairina moschata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A espécie também aceita caixas-ninho, e no México a organização Ducks Unlimited instalou muitas delas para oferecer lugar de reprodução a esses patos.",
+        "mastodon": "🐦 Pato-do-mato\n🔬 Cairina moschata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A espécie também aceita caixas-ninho, e no México a organização Ducks Unlimited instalou muitas delas para oferecer lugar de reprodução a esses patos.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Pato-do-mato\n🔬 Cairina moschata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A espécie também aceita caixas-ninho, e no México a organização Ducks Unlimited instalou muitas delas para oferecer lugar de reprodução a esses patos.\n\n📚 Fontes:\nAudubon: https://www.audubon.org/field-guide/bird/muscovy-duck\n📷 NINA WENÓLI (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "pato-do-mato-09",
+      "categoria": "comportamento",
+      "curto": "Tem garras afiadas nos pés, que usa para se empoleirar em galhos altos e para brigar por território e parceiras.",
+      "longo": "Dorme no alto de árvores grandes, como as piúvas do Pantanal, e voa ao amanhecer e ao entardecer entre os poleiros e os lugares onde come. Vive em pequenos grupos, de até uma dúzia de aves.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/pato-do-mato"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves: garras afiadas para empoleirar e para brigas por território e parceiras; dorme em árvores altas como piúvas; voa ao amanhecer/entardecer entre dormitório e áreas de alimentação; grupos de até cerca de uma dúzia"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/165588537/large.jpg",
+          "alt": "Um pato-do-mato nadando de perfil numa água esverdeada, com plantas aquáticas altas atrás. A plumagem é escura, com brilho arroxeado, e o bico é claro.\n\nFoto: Fernando Sessegolo (CC0), via iNaturalist: https://www.inaturalist.org/observations/99347641"
+        },
+        "bluesky": {
+          "principal": "🐦 Pato-do-mato\n🔬 Cairina moschata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Tem garras afiadas nos pés, que usa para se empoleirar em galhos altos e para brigar por território e parceiras.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/pato-do-mato\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/7120\n📷 Fernando Sessegolo (CC0)"
+        },
+        "x": "🐦 Pato-do-mato (Cairina moschata)\n\n💡 Tem garras afiadas nos pés, que usa para se empoleirar em galhos altos e para brigar por território e parceiras.",
+        "threads": "🐦 Pato-do-mato\n🔬 Cairina moschata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Dorme no alto de árvores grandes, como as piúvas do Pantanal, e voa ao amanhecer e ao entardecer entre os poleiros e os lugares onde come. Vive em pequenos grupos, de até uma dúzia de aves.",
+        "mastodon": "🐦 Pato-do-mato\n🔬 Cairina moschata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Dorme no alto de árvores grandes, como as piúvas do Pantanal, e voa ao amanhecer e ao entardecer entre os poleiros e os lugares onde come. Vive em pequenos grupos, de até uma dúzia de aves.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Pato-do-mato\n🔬 Cairina moschata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Dorme no alto de árvores grandes, como as piúvas do Pantanal, e voa ao amanhecer e ao entardecer entre os poleiros e os lugares onde come. Vive em pequenos grupos, de até uma dúzia de aves.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/pato-do-mato\n📷 Fernando Sessegolo (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "pato-do-mato-10",
+      "categoria": "aparencia",
+      "curto": "Na natureza é todo preto, com uma mancha branca na asa que cresce com a idade e aparece melhor em voo.",
+      "longo": "Os jovens têm só uma pequena pinta branca na asa. Já as formas domésticas da mesma espécie podem ser brancas, malhadas, marrons, cor de chocolate ou azuladas.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/pato-do-mato"
+        },
+        {
+          "titulo": "Animal Diversity Web",
+          "url": "https://animaldiversity.org/accounts/Cairina_moschata/"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves: selvagem todo preto com grande mancha branca na asa, mais visível em voo, que aumenta com a idade; jovens com pequena pinta branca. ADW (Schagene 2010): domésticos brancos, malhados, amarelados, marrons, chocolate, lilás ou azuis"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/31388298/large.jpeg",
+          "alt": "Um pato-do-mato de pé em água rasa coberta de plantas flutuantes, de perfil. A plumagem é preta com reflexos verde-azulados na asa, e há verrugas vermelhas na face, junto ao bico.\n\nFoto: Todd Boland (CC BY), via iNaturalist: https://www.inaturalist.org/observations/20327254"
+        },
+        "bluesky": {
+          "principal": "🐦 Pato-do-mato\n🔬 Cairina moschata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Na natureza é todo preto, com uma mancha branca na asa que cresce com a idade e aparece melhor em voo.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/pato-do-mato\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/7120\n📷 Todd Boland (CC BY)"
+        },
+        "x": "🐦 Pato-do-mato (Cairina moschata)\n\n💡 Na natureza é todo preto, com uma mancha branca na asa que cresce com a idade e aparece melhor em voo.",
+        "threads": "🐦 Pato-do-mato\n🔬 Cairina moschata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Os jovens têm só uma pequena pinta branca na asa. Já as formas domésticas da mesma espécie podem ser brancas, malhadas, marrons, cor de chocolate ou azuladas.",
+        "mastodon": "🐦 Pato-do-mato\n🔬 Cairina moschata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Os jovens têm só uma pequena pinta branca na asa. Já as formas domésticas da mesma espécie podem ser brancas, malhadas, marrons, cor de chocolate ou azuladas.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Pato-do-mato\n🔬 Cairina moschata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Os jovens têm só uma pequena pinta branca na asa. Já as formas domésticas da mesma espécie podem ser brancas, malhadas, marrons, cor de chocolate ou azuladas.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/pato-do-mato\nAnimal Diversity Web: https://animaldiversity.org/accounts/Cairina_moschata/\n📷 Todd Boland (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "pato-do-mato-11",
+      "categoria": "reproducao",
+      "curto": "Só a fêmea choca os ovos, por cerca de 33 a 35 dias, e cada postura costuma ter de 8 a 10 ovos.",
+      "longo": "Depois que nascem, os filhotes ficam sob a proteção da mãe por cerca de 60 a 70 dias e ganham independência por volta de 10 a 12 semanas de vida.",
+      "fontes": [
+        {
+          "titulo": "Animal Diversity Web",
+          "url": "https://animaldiversity.org/accounts/Cairina_moschata/"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "ADW (Schagene 2010): incubação de 33 a 35 dias pela fêmea; 8 a 10 ovos por postura (a tabela da página traz 24-30 por estação, número que não usei); proteção da fêmea por 60 a 70 dias; independência com 10 a 12 semanas"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/338645837/large.jpg",
+          "alt": "Um pato-do-mato voando baixo sobre um rio largo, com as asas abertas para cima. A plumagem é escura e há uma grande mancha branca em cada asa; ao fundo, a margem tem mata verde.\n\nFoto: NINA WENÓLI (CC0), via iNaturalist: https://www.inaturalist.org/observations/192859072"
+        },
+        "bluesky": {
+          "principal": "🐦 Pato-do-mato\n🔬 Cairina moschata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Só a fêmea choca os ovos, por cerca de 33 a 35 dias, e cada postura costuma ter de 8 a 10 ovos.",
+          "resposta": "📚 Fonte: Animal Diversity Web\nhttps://animaldiversity.org/accounts/Cairina_moschata/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/7120\n📷 NINA WENÓLI (CC0)"
+        },
+        "x": "🐦 Pato-do-mato (Cairina moschata)\n\n💡 Só a fêmea choca os ovos, por cerca de 33 a 35 dias, e cada postura costuma ter de 8 a 10 ovos.",
+        "threads": "🐦 Pato-do-mato\n🔬 Cairina moschata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Depois que nascem, os filhotes ficam sob a proteção da mãe por cerca de 60 a 70 dias e ganham independência por volta de 10 a 12 semanas de vida.",
+        "mastodon": "🐦 Pato-do-mato\n🔬 Cairina moschata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Depois que nascem, os filhotes ficam sob a proteção da mãe por cerca de 60 a 70 dias e ganham independência por volta de 10 a 12 semanas de vida.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Pato-do-mato\n🔬 Cairina moschata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Depois que nascem, os filhotes ficam sob a proteção da mãe por cerca de 60 a 70 dias e ganham independência por volta de 10 a 12 semanas de vida.\n\n📚 Fontes:\nAnimal Diversity Web: https://animaldiversity.org/accounts/Cairina_moschata/\n📷 NINA WENÓLI (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "pato-do-mato-12",
+      "categoria": "comportamento",
+      "curto": "Poucos machos dominantes acasalam com a maioria das fêmeas, e os outros formam pequenos grupos de 'solteiros'.",
+      "longo": "O sistema lembra um lek, em que os machos competem para ser escolhidos. Eles usam exibições com as penas da cabeça eriçadas para impor dominância e atrair as fêmeas.",
+      "fontes": [
+        {
+          "titulo": "Animal Diversity Web",
+          "url": "https://animaldiversity.org/accounts/Cairina_moschata/"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "ADW (Schagene 2010): sistema poligínico tipo lek; poucos machos dominantes acasalam com a maioria das fêmeas; machos sem sucesso formam pequenos grupos 'bachelor'; exibições de crista para dominância e atrair fêmeas"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/165588537/large.jpg",
+          "alt": "Um pato-do-mato nadando de perfil numa água esverdeada, com plantas aquáticas altas atrás. A plumagem é escura, com brilho arroxeado, e o bico é claro.\n\nFoto: Fernando Sessegolo (CC0), via iNaturalist: https://www.inaturalist.org/observations/99347641"
+        },
+        "bluesky": {
+          "principal": "🐦 Pato-do-mato\n🔬 Cairina moschata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Poucos machos dominantes acasalam com a maioria das fêmeas, e os outros formam pequenos grupos de 'solteiros'.",
+          "resposta": "📚 Fonte: Animal Diversity Web\nhttps://animaldiversity.org/accounts/Cairina_moschata/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/7120\n📷 Fernando Sessegolo (CC0)"
+        },
+        "x": "🐦 Pato-do-mato (Cairina moschata)\n\n💡 Poucos machos dominantes acasalam com a maioria das fêmeas, e os outros formam pequenos grupos de 'solteiros'.",
+        "threads": "🐦 Pato-do-mato\n🔬 Cairina moschata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O sistema lembra um lek, em que os machos competem para ser escolhidos. Eles usam exibições com as penas da cabeça eriçadas para impor dominância e atrair as fêmeas.",
+        "mastodon": "🐦 Pato-do-mato\n🔬 Cairina moschata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O sistema lembra um lek, em que os machos competem para ser escolhidos. Eles usam exibições com as penas da cabeça eriçadas para impor dominância e atrair as fêmeas.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Pato-do-mato\n🔬 Cairina moschata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O sistema lembra um lek, em que os machos competem para ser escolhidos. Eles usam exibições com as penas da cabeça eriçadas para impor dominância e atrair as fêmeas.\n\n📚 Fontes:\nAnimal Diversity Web: https://animaldiversity.org/accounts/Cairina_moschata/\n📷 Fernando Sessegolo (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "pato-do-mato-13",
+      "categoria": "conservacao",
+      "curto": "No leste e no sul do Brasil ficou mais raro, e a caça indiscriminada é apontada como a causa.",
+      "longo": "No restante do país ainda é encontrado, e sua distribuição vai do México à Argentina. No Brasil, a espécie é avaliada como Pouco Preocupante pelo ICMBio.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/pato-do-mato"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves: ocorre em todo o Brasil, em menor número no leste e no sul, devido à caça indiscriminada; do México à Argentina. Status LC do ICMBio (2012) conferido na cópia local da lista do SiBBr"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/31388298/large.jpeg",
+          "alt": "Um pato-do-mato de pé em água rasa coberta de plantas flutuantes, de perfil. A plumagem é preta com reflexos verde-azulados na asa, e há verrugas vermelhas na face, junto ao bico.\n\nFoto: Todd Boland (CC BY), via iNaturalist: https://www.inaturalist.org/observations/20327254"
+        },
+        "bluesky": {
+          "principal": "🐦 Pato-do-mato\n🔬 Cairina moschata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 No leste e no sul do Brasil ficou mais raro, e a caça indiscriminada é apontada como a causa.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/pato-do-mato\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/7120\n📷 Todd Boland (CC BY)"
+        },
+        "x": "🐦 Pato-do-mato (Cairina moschata)\n\n💡 No leste e no sul do Brasil ficou mais raro, e a caça indiscriminada é apontada como a causa.",
+        "threads": "🐦 Pato-do-mato\n🔬 Cairina moschata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 No restante do país ainda é encontrado, e sua distribuição vai do México à Argentina. No Brasil, a espécie é avaliada como Pouco Preocupante pelo ICMBio.",
+        "mastodon": "🐦 Pato-do-mato\n🔬 Cairina moschata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 No restante do país ainda é encontrado, e sua distribuição vai do México à Argentina. No Brasil, a espécie é avaliada como Pouco Preocupante pelo ICMBio.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Pato-do-mato\n🔬 Cairina moschata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 No restante do país ainda é encontrado, e sua distribuição vai do México à Argentina. No Brasil, a espécie é avaliada como Pouco Preocupante pelo ICMBio.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/pato-do-mato\n📷 Todd Boland (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "pato-do-mato-14",
+      "categoria": "curiosidade",
+      "curto": "Criados em currais de gado, patos domésticos dessa espécie chegaram a reduzir as moscas em 80% a 90%.",
+      "longo": "Eles comem moscas, caramujos, gafanhotos e lesmas, o que faz da forma doméstica uma aliada no controle de pequenos animais em criações e hortas.",
+      "fontes": [
+        {
+          "titulo": "Animal Diversity Web",
+          "url": "https://animaldiversity.org/accounts/Cairina_moschata/"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "ADW (Schagene 2010), importância econômica positiva: controle de moscas, caramujos, gafanhotos e lesmas; em currais de gado, moscas caíram 80 a 90%"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/338645837/large.jpg",
+          "alt": "Um pato-do-mato voando baixo sobre um rio largo, com as asas abertas para cima. A plumagem é escura e há uma grande mancha branca em cada asa; ao fundo, a margem tem mata verde.\n\nFoto: NINA WENÓLI (CC0), via iNaturalist: https://www.inaturalist.org/observations/192859072"
+        },
+        "bluesky": {
+          "principal": "🐦 Pato-do-mato\n🔬 Cairina moschata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Criados em currais de gado, patos domésticos dessa espécie chegaram a reduzir as moscas em 80% a 90%.",
+          "resposta": "📚 Fonte: Animal Diversity Web\nhttps://animaldiversity.org/accounts/Cairina_moschata/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/7120\n📷 NINA WENÓLI (CC0)"
+        },
+        "x": "🐦 Pato-do-mato (Cairina moschata)\n\n💡 Criados em currais de gado, patos domésticos dessa espécie chegaram a reduzir as moscas em 80% a 90%.",
+        "threads": "🐦 Pato-do-mato\n🔬 Cairina moschata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Eles comem moscas, caramujos, gafanhotos e lesmas, o que faz da forma doméstica uma aliada no controle de pequenos animais em criações e hortas.",
+        "mastodon": "🐦 Pato-do-mato\n🔬 Cairina moschata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Eles comem moscas, caramujos, gafanhotos e lesmas, o que faz da forma doméstica uma aliada no controle de pequenos animais em criações e hortas.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Pato-do-mato\n🔬 Cairina moschata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Eles comem moscas, caramujos, gafanhotos e lesmas, o que faz da forma doméstica uma aliada no controle de pequenos animais em criações e hortas.\n\n📚 Fontes:\nAnimal Diversity Web: https://animaldiversity.org/accounts/Cairina_moschata/\n📷 NINA WENÓLI (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "pato-do-mato-15",
+      "categoria": "curiosidade",
+      "curto": "O nome científico faz referência ao Cairo, no Egito, e ao almíscar, um perfume de origem animal.",
+      "longo": "Cairina vem do Cairo, e moschata, do almíscar. Apesar do nome, o pato-do-mato é nativo das Américas, do México à Argentina.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/pato-do-mato"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves: Cairina refere-se ao Cairo e moschata ao almíscar; distribuição do México à Argentina"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/165588537/large.jpg",
+          "alt": "Um pato-do-mato nadando de perfil numa água esverdeada, com plantas aquáticas altas atrás. A plumagem é escura, com brilho arroxeado, e o bico é claro.\n\nFoto: Fernando Sessegolo (CC0), via iNaturalist: https://www.inaturalist.org/observations/99347641"
+        },
+        "bluesky": {
+          "principal": "🐦 Pato-do-mato\n🔬 Cairina moschata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O nome científico faz referência ao Cairo, no Egito, e ao almíscar, um perfume de origem animal.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/pato-do-mato\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/7120\n📷 Fernando Sessegolo (CC0)"
+        },
+        "x": "🐦 Pato-do-mato (Cairina moschata)\n\n💡 O nome científico faz referência ao Cairo, no Egito, e ao almíscar, um perfume de origem animal.",
+        "threads": "🐦 Pato-do-mato\n🔬 Cairina moschata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Cairina vem do Cairo, e moschata, do almíscar. Apesar do nome, o pato-do-mato é nativo das Américas, do México à Argentina.",
+        "mastodon": "🐦 Pato-do-mato\n🔬 Cairina moschata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Cairina vem do Cairo, e moschata, do almíscar. Apesar do nome, o pato-do-mato é nativo das Américas, do México à Argentina.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Pato-do-mato\n🔬 Cairina moschata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Cairina vem do Cairo, e moschata, do almíscar. Apesar do nome, o pato-do-mato é nativo das Américas, do México à Argentina.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/pato-do-mato\n📷 Fernando Sessegolo (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "pato-do-mato-16",
+      "categoria": "cultura",
+      "curto": "Relatos de padres dos séculos XVI e XVII sugerem que, na Amazônia boliviana, esses patos tinham uso ritual.",
+      "longo": "Para o arqueólogo Tiago Hermenegildo, o uso das aves pelos povos Casarabe era provavelmente ritual. Ainda não se sabe em que contexto e em que quantidade as pessoas comiam os patos.",
+      "fontes": [
+        {
+          "titulo": "Revista Pesquisa FAPESP",
+          "url": "https://revistapesquisa.fapesp.br/o-grande-milharal-amazonico/"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Pesquisa FAPESP (mar/2025): Hermenegildo considera o uso provavelmente ritual, registrado em relatos de padres da região nos séculos XVI e XVII; não se sabe em que contexto e quantidade comiam patos | validador: conferido na fonte"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/31388298/large.jpeg",
+          "alt": "Um pato-do-mato de pé em água rasa coberta de plantas flutuantes, de perfil. A plumagem é preta com reflexos verde-azulados na asa, e há verrugas vermelhas na face, junto ao bico.\n\nFoto: Todd Boland (CC BY), via iNaturalist: https://www.inaturalist.org/observations/20327254"
+        },
+        "bluesky": {
+          "principal": "🐦 Pato-do-mato\n🔬 Cairina moschata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Relatos de padres dos séculos XVI e XVII sugerem que, na Amazônia boliviana, esses patos tinham uso ritual.",
+          "resposta": "📚 Fonte: Revista Pesquisa FAPESP\nhttps://revistapesquisa.fapesp.br/o-grande-milharal-amazonico/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/7120\n📷 Todd Boland (CC BY)"
+        },
+        "x": "🐦 Pato-do-mato (Cairina moschata)\n\n💡 Relatos de padres dos séculos XVI e XVII sugerem que, na Amazônia boliviana, esses patos tinham uso ritual.",
+        "threads": "🐦 Pato-do-mato\n🔬 Cairina moschata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Para o arqueólogo Tiago Hermenegildo, o uso das aves pelos povos Casarabe era provavelmente ritual. Ainda não se sabe em que contexto e em que quantidade as pessoas comiam os patos.",
+        "mastodon": "🐦 Pato-do-mato\n🔬 Cairina moschata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Para o arqueólogo Tiago Hermenegildo, o uso das aves pelos povos Casarabe era provavelmente ritual. Ainda não se sabe em que contexto e em que quantidade as pessoas comiam os patos.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Pato-do-mato\n🔬 Cairina moschata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Para o arqueólogo Tiago Hermenegildo, o uso das aves pelos povos Casarabe era provavelmente ritual. Ainda não se sabe em que contexto e em que quantidade as pessoas comiam os patos.\n\n📚 Fontes:\nRevista Pesquisa FAPESP: https://revistapesquisa.fapesp.br/o-grande-milharal-amazonico/\n📷 Todd Boland (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "pato-do-mato-17",
+      "categoria": "habitat",
+      "curto": "Vive em rios e brejos com mata por perto, e precisa de árvores altas com galhos horizontais livres para pousar.",
+      "longo": "Prefere rios cercados de floresta e áreas alagadas. Dorme tanto em capões isolados quanto em matas ciliares, e usa árvores sem folhas como mirante para vigiar os arredores e descansar.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/pato-do-mato"
+        },
+        {
+          "titulo": "Audubon",
+          "url": "https://www.audubon.org/field-guide/bird/muscovy-duck"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves: dorme em árvores altas em capões e matas ribeirinhas, precisa de acesso livre a galhos horizontais, pousa em árvores secas para vigiar e descansar. Audubon: prefere rios com mata e pântanos"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/338645837/large.jpg",
+          "alt": "Um pato-do-mato voando baixo sobre um rio largo, com as asas abertas para cima. A plumagem é escura e há uma grande mancha branca em cada asa; ao fundo, a margem tem mata verde.\n\nFoto: NINA WENÓLI (CC0), via iNaturalist: https://www.inaturalist.org/observations/192859072"
+        },
+        "bluesky": {
+          "principal": "🐦 Pato-do-mato\n🔬 Cairina moschata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Vive em rios e brejos com mata por perto, e precisa de árvores altas com galhos horizontais livres para pousar.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/pato-do-mato\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/7120\n📷 NINA WENÓLI (CC0)"
+        },
+        "x": "🐦 Pato-do-mato (Cairina moschata)\n\n💡 Vive em rios e brejos com mata por perto, e precisa de árvores altas com galhos horizontais livres para pousar.",
+        "threads": "🐦 Pato-do-mato\n🔬 Cairina moschata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Prefere rios cercados de floresta e áreas alagadas. Dorme tanto em capões isolados quanto em matas ciliares, e usa árvores sem folhas como mirante para vigiar os arredores e descansar.",
+        "mastodon": "🐦 Pato-do-mato\n🔬 Cairina moschata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Prefere rios cercados de floresta e áreas alagadas. Dorme tanto em capões isolados quanto em matas ciliares, e usa árvores sem folhas como mirante para vigiar os arredores e descansar.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Pato-do-mato\n🔬 Cairina moschata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Prefere rios cercados de floresta e áreas alagadas. Dorme tanto em capões isolados quanto em matas ciliares, e usa árvores sem folhas como mirante para vigiar os arredores e descansar.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/pato-do-mato\nAudubon: https://www.audubon.org/field-guide/bird/muscovy-duck\n📷 NINA WENÓLI (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "pato-do-mato-18",
+      "categoria": "aparencia",
+      "curto": "Mede cerca de 85 cm do bico à cauda, e as asas abertas chegam a cerca de 1,2 m de ponta a ponta.",
+      "longo": "É um pato grande e pesado. O voo é rápido e direto, e as aves selvagens são bem mais ariscas que as domésticas.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/pato-do-mato"
+        },
+        {
+          "titulo": "Audubon",
+          "url": "https://www.audubon.org/field-guide/bird/muscovy-duck"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves: comprimento ~85 cm, envergadura ~120 cm. Audubon: aves selvagens ariscas e de voo rápido, voo direto; 'very large'"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/165588537/large.jpg",
+          "alt": "Um pato-do-mato nadando de perfil numa água esverdeada, com plantas aquáticas altas atrás. A plumagem é escura, com brilho arroxeado, e o bico é claro.\n\nFoto: Fernando Sessegolo (CC0), via iNaturalist: https://www.inaturalist.org/observations/99347641"
+        },
+        "bluesky": {
+          "principal": "🐦 Pato-do-mato\n🔬 Cairina moschata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Mede cerca de 85 cm do bico à cauda, e as asas abertas chegam a cerca de 1,2 m de ponta a ponta.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/pato-do-mato\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/7120\n📷 Fernando Sessegolo (CC0)"
+        },
+        "x": "🐦 Pato-do-mato (Cairina moschata)\n\n💡 Mede cerca de 85 cm do bico à cauda, e as asas abertas chegam a cerca de 1,2 m de ponta a ponta.",
+        "threads": "🐦 Pato-do-mato\n🔬 Cairina moschata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 É um pato grande e pesado. O voo é rápido e direto, e as aves selvagens são bem mais ariscas que as domésticas.",
+        "mastodon": "🐦 Pato-do-mato\n🔬 Cairina moschata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 É um pato grande e pesado. O voo é rápido e direto, e as aves selvagens são bem mais ariscas que as domésticas.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Pato-do-mato\n🔬 Cairina moschata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 É um pato grande e pesado. O voo é rápido e direto, e as aves selvagens são bem mais ariscas que as domésticas.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/pato-do-mato\nAudubon: https://www.audubon.org/field-guide/bird/muscovy-duck\n📷 Fernando Sessegolo (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    }
+  ],
+  "atualizado_em": "2026-12-10",
+  "inaturalist_taxon_id": 7120,
+  "ids": {
+    "jbrj": "225585",
+    "inaturalist": 7120,
+    "wikidata": "Q242851"
+  },
+  "ficha": {
+    "medidas": [
+      {
+        "atributo": "peso",
+        "valor": 2.42,
+        "unidade": "kg",
+        "nota": "casado pelo cientifico (BirdLife v5 2020) (nome na fonte: Cairina moschata)",
+        "fontes": [
+          {
+            "titulo": "AVONET",
+            "url": "https://doi.org/10.6084/m9.figshare.16586228.v7",
+            "licenca": "CC BY 4.0 (declarada pelos autores; o registro do figshare não preenche o campo de licença)",
+            "versao": "figshare v7 (05/12/2022)"
+          }
+        ],
+        "origem": "base"
+      }
+    ],
+    "dieta": {
+      "valor": "onívoro",
+      "fontes": [
+        {
+          "titulo": "EltonTraits 1.0",
+          "url": "https://doi.org/10.6084/m9.figshare.c.3306933.v1",
+          "licenca": "CC0 1.0 (registro do figshare)",
+          "versao": "1.0 (2014; figshare 2016)"
+        }
+      ],
+      "origem": "base"
+    },
+    "habitat": {
+      "valor": "área úmida",
+      "fontes": [
+        {
+          "titulo": "AVONET",
+          "url": "https://doi.org/10.6084/m9.figshare.16586228.v7",
+          "licenca": "CC BY 4.0 (declarada pelos autores; o registro do figshare não preenche o campo de licença)",
+          "versao": "figshare v7 (05/12/2022)"
+        }
+      ],
+      "nota": "casado pelo cientifico (BirdLife v5 2020) (nome na fonte: Cairina moschata)",
+      "origem": "base"
+    },
+    "verificacao": {
+      "status": "pendente",
+      "nota": "Preenchida por script (lotes/enriquecer.mjs) a partir de fontes/base/atributos.jsonl; valores das bases citadas, ainda não conferidos.",
+      "origem": "base"
+    }
+  }
+}

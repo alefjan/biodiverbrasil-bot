@@ -1,0 +1,655 @@
+{
+  "id": "raia-viola",
+  "nome": "raia-viola",
+  "artigo": "a",
+  "cientifico": "Pseudobatos horkelii",
+  "grupo": "peixe",
+  "emoji": "🐟",
+  "tipo": "surpresa",
+  "outros_nomes": [
+    "cação-viola",
+    "viola",
+    "raia-viola-de-focinho-longo"
+  ],
+  "biomas": [
+    "Marinho-costeiro"
+  ],
+  "endemica_brasil": false,
+  "status_brasil": {
+    "sigla": "CR",
+    "fonte": {
+      "titulo": "Portaria GM/MMA 1.667/2026",
+      "url": "https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/saiba-mais/documentos-e-downloads/9-portaria-gm_mma-no-1-667-de-27-de-abril-de-2026.pdf"
+    },
+    "nota": "Criticamente em Perigo (CR) no Anexo I da Portaria GM/MMA 1.667/2026 (lista nacional de peixes e invertebrados aquáticos ameaçados, que revogou a 445/2014), item 372, conferido no PDF em 10/12/2026. A ficha do SALVE/ICMBio (DOI 10.37002/salve.ficha.9933.2, resumo lido no OpenAlex) dá CR pelo critério A2bd, com queda de mais de 80% em três gerações. Na IUCN também é CR (avaliação de 2020). Nome: o sumário executivo do PAN Tubarões (ICMBio, jun/2026) chama a espécie de raia-viola; 'cação-viola' vem da base e do shark-references; a tabela da FIPERJ (RJ) usa 'raia-viola-de-focinho-longo' para P. horkelii, mas 'raia-viola' também é aplicado a P. percellens. Não é endêmica: ocorre do sudeste do Brasil (ES/RJ; a NOAA cita até a Bahia) ao norte da Argentina."
+  },
+  "fotos": [
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/237792910/large.jpeg",
+      "autor": "vinicius_s_domingues",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/139071090",
+      "largura": 2048,
+      "altura": 1023,
+      "descricao": "Uma raia-viola inteira, vista de cima, deitada sobre areia molhada: focinho pontudo em forma de triângulo, corpo bege alongado como o de um tubarão e duas nadadeiras dorsais na cauda."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/329678438/large.jpg",
+      "autor": "Rafael Rosa",
+      "licenca": "cc-by-sa",
+      "link": "https://www.inaturalist.org/observations/188375962",
+      "largura": 1422,
+      "altura": 2048,
+      "descricao": "Uma raia-viola segurada pela mão de uma pessoa, de barriga para baixo, sobre uma caixa plástica branca. Dá para ver o dorso marrom-acinzentado, os dois olhos no alto da cabeça e o disco que se estreita na cauda."
+    }
+  ],
+  "fatos": [
+    {
+      "categoria": "reproducao",
+      "curto": "A gravidez tem uma pausa: os ovos fecundados ficam meses parados na água fria e só se desenvolvem no verão.",
+      "longo": "De abril a novembro, as fêmeas ficam em águas profundas e frias, entre 40 e 100 m, com os ovos envoltos numa casca comum e sem crescer. Quando a água esquenta, os embriões disparam e passam de 1 cm para cerca de 29 cm até o nascimento.",
+      "fontes": [
+        {
+          "titulo": "NOAA (revisão de status, 2015)",
+          "url": "https://repository.library.noaa.gov/view/noaa/17717/noaa_17717_DS1.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "PDF da revisão da NOAA (seção Growth and Reproduction, citando Lessa & Vooren 2005 e Lessa et al. 2005a): fase dormente de abril a novembro a 40-100 m, embriões de 1 a 29 cm no verão | validador: conferido na fonte"
+      },
+      "id": "raia-viola-01",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/237792910/large.jpeg",
+          "alt": "Uma raia-viola inteira, vista de cima, deitada sobre areia molhada: focinho pontudo em forma de triângulo, corpo bege alongado como o de um tubarão e duas nadadeiras dorsais na cauda.\n\nFoto: vinicius_s_domingues (CC BY), via iNaturalist: https://www.inaturalist.org/observations/139071090"
+        },
+        "bluesky": {
+          "principal": "🐟 Raia-viola\n🔬 Pseudobatos horkelii\n🌊 Marinho-costeiro\n🛡️ Criticamente em perigo no Brasil\n\n💡 A gravidez tem uma pausa: os ovos fecundados ficam meses parados na água fria e só se desenvolvem no verão.",
+          "resposta": "📚 Fonte: NOAA (revisão de status, 2015)\nhttps://repository.library.noaa.gov/view/noaa/17717/noaa_17717_DS1.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/607504\n📷 vinicius_s_domingues (CC BY)"
+        },
+        "x": "🐟 Raia-viola (Pseudobatos horkelii)\n\n💡 A gravidez tem uma pausa: os ovos fecundados ficam meses parados na água fria e só se desenvolvem no verão.",
+        "threads": "🐟 Raia-viola\n🔬 Pseudobatos horkelii\n🌊 Marinho-costeiro\n🛡️ Criticamente em perigo no Brasil\n\n💡 De abril a novembro, as fêmeas ficam em águas profundas e frias, entre 40 e 100 m, com os ovos envoltos numa casca comum e sem crescer. Quando a água esquenta, os embriões disparam e passam de 1 cm para cerca de 29 cm até o nascimento.",
+        "mastodon": "🐟 Raia-viola\n🔬 Pseudobatos horkelii\n🌊 Marinho-costeiro\n🛡️ Criticamente em perigo no Brasil\n\n💡 De abril a novembro, as fêmeas ficam em águas profundas e frias, entre 40 e 100 m, com os ovos envoltos numa casca comum e sem crescer. Quando a água esquenta, os embriões disparam e passam de 1 cm para cerca de 29 cm até o nascimento.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Raia-viola\n🔬 Pseudobatos horkelii\n🌊 Marinho-costeiro\n🛡️ Criticamente em perigo no Brasil\n\n💡 De abril a novembro, as fêmeas ficam em águas profundas e frias, entre 40 e 100 m, com os ovos envoltos numa casca comum e sem crescer. Quando a água esquenta, os embriões disparam e passam de 1 cm para cerca de 29 cm até o nascimento.\n\n📚 Fontes:\nNOAA (revisão de status, 2015): https://repository.library.noaa.gov/view/noaa/17717/noaa_17717_DS1.pdf\n📷 vinicius_s_domingues (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "categoria": "conservacao",
+      "curto": "Na pesca artesanal de praia no sul do Brasil, até 98% das raias-violas capturadas eram fêmeas grávidas.",
+      "longo": "As redes de arrasto de praia pegavam justamente as fêmeas e os machos adultos que vinham à costa para parir e acasalar. Tirar as mães antes do parto ajudou a derrubar a população.",
+      "fontes": [
+        {
+          "titulo": "NOAA (revisão de status, 2015)",
+          "url": "https://repository.library.noaa.gov/view/noaa/17717/noaa_17717_DS1.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "PDF da NOAA (Commercial Fishing, citando Lessa & Vooren 2005 e Miranda & Vooren 2003): arrasto de praia capturava fêmeas grávidas e machos adultos na migração; até 98% da captura artesanal eram fêmeas grávidas | validador: conferido na fonte"
+      },
+      "id": "raia-viola-02",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/329678438/large.jpg",
+          "alt": "Uma raia-viola segurada pela mão de uma pessoa, de barriga para baixo, sobre uma caixa plástica branca. Dá para ver o dorso marrom-acinzentado, os dois olhos no alto da cabeça e o disco que se estreita na cauda.\n\nFoto: Rafael Rosa (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/188375962"
+        },
+        "bluesky": {
+          "principal": "🐟 Raia-viola\n🔬 Pseudobatos horkelii\n🌊 Marinho-costeiro\n🛡️ Criticamente em perigo no Brasil\n\n💡 Na pesca artesanal de praia no sul do Brasil, até 98% das raias-violas capturadas eram fêmeas grávidas.",
+          "resposta": "📚 Fonte: NOAA (revisão de status, 2015)\nhttps://repository.library.noaa.gov/view/noaa/17717/noaa_17717_DS1.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/607504\n📷 Rafael Rosa (CC BY-SA)"
+        },
+        "x": "🐟 Raia-viola (Pseudobatos horkelii)\n\n💡 Na pesca artesanal de praia no sul do Brasil, até 98% das raias-violas capturadas eram fêmeas grávidas.",
+        "threads": "🐟 Raia-viola\n🔬 Pseudobatos horkelii\n🌊 Marinho-costeiro\n🛡️ Criticamente em perigo no Brasil\n\n💡 As redes de arrasto de praia pegavam justamente as fêmeas e os machos adultos que vinham à costa para parir e acasalar. Tirar as mães antes do parto ajudou a derrubar a população.",
+        "mastodon": "🐟 Raia-viola\n🔬 Pseudobatos horkelii\n🌊 Marinho-costeiro\n🛡️ Criticamente em perigo no Brasil\n\n💡 As redes de arrasto de praia pegavam justamente as fêmeas e os machos adultos que vinham à costa para parir e acasalar. Tirar as mães antes do parto ajudou a derrubar a população.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Raia-viola\n🔬 Pseudobatos horkelii\n🌊 Marinho-costeiro\n🛡️ Criticamente em perigo no Brasil\n\n💡 As redes de arrasto de praia pegavam justamente as fêmeas e os machos adultos que vinham à costa para parir e acasalar. Tirar as mães antes do parto ajudou a derrubar a população.\n\n📚 Fontes:\nNOAA (revisão de status, 2015): https://repository.library.noaa.gov/view/noaa/17717/noaa_17717_DS1.pdf\n📷 Rafael Rosa (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "categoria": "aparencia",
+      "curto": "Parece um cruzamento de tubarão com raia: corpo alongado, focinho pontudo e duas nadadeiras dorsais na cauda.",
+      "longo": "As raias-violas são raias com formato de tubarão. O dorso é cinza-oliva ou marrom-chocolate, sem pintas, com uma fileira de tubérculos em forma de espinho no meio das costas e uma mancha escura oval no focinho.",
+      "fontes": [
+        {
+          "titulo": "NOAA (revisão de status, 2015)",
+          "url": "https://repository.library.noaa.gov/view/noaa/17717/noaa_17717_DS1.pdf"
+        },
+        {
+          "titulo": "IUCN (via CONICET)",
+          "url": "http://hdl.handle.net/11336/145934"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "NOAA: dorso cinza-oliva ou marrom-chocolate sem marcas, mancha escura no focinho, tubérculos na linha média, duas dorsais triangulares; IUCN 2020 (resumo no OpenAlex/CONICET): 'shark-like ray' de até 138 cm"
+      },
+      "id": "raia-viola-03",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/237792910/large.jpeg",
+          "alt": "Uma raia-viola inteira, vista de cima, deitada sobre areia molhada: focinho pontudo em forma de triângulo, corpo bege alongado como o de um tubarão e duas nadadeiras dorsais na cauda.\n\nFoto: vinicius_s_domingues (CC BY), via iNaturalist: https://www.inaturalist.org/observations/139071090"
+        },
+        "bluesky": {
+          "principal": "🐟 Raia-viola\n🔬 Pseudobatos horkelii\n🌊 Marinho-costeiro\n🛡️ Criticamente em perigo no Brasil\n\n💡 Parece um cruzamento de tubarão com raia: corpo alongado, focinho pontudo e duas nadadeiras dorsais na cauda.",
+          "resposta": "📚 Fonte: NOAA (revisão de status, 2015)\nhttps://repository.library.noaa.gov/view/noaa/17717/noaa_17717_DS1.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/607504\n📷 vinicius_s_domingues (CC BY)"
+        },
+        "x": "🐟 Raia-viola (Pseudobatos horkelii)\n\n💡 Parece um cruzamento de tubarão com raia: corpo alongado, focinho pontudo e duas nadadeiras dorsais na cauda.",
+        "threads": "🐟 Raia-viola\n🔬 Pseudobatos horkelii\n🌊 Marinho-costeiro\n🛡️ Criticamente em perigo no Brasil\n\n💡 As raias-violas são raias com formato de tubarão. O dorso é cinza-oliva ou marrom-chocolate, sem pintas, com uma fileira de tubérculos em forma de espinho no meio das costas e uma mancha escura oval no focinho.",
+        "mastodon": "🐟 Raia-viola\n🔬 Pseudobatos horkelii\n🌊 Marinho-costeiro\n🛡️ Criticamente em perigo no Brasil\n\n💡 As raias-violas são raias com formato de tubarão. O dorso é cinza-oliva ou marrom-chocolate, sem pintas, com uma fileira de tubérculos em forma de espinho no meio das costas e uma mancha escura oval no focinho.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Raia-viola\n🔬 Pseudobatos horkelii\n🌊 Marinho-costeiro\n🛡️ Criticamente em perigo no Brasil\n\n💡 As raias-violas são raias com formato de tubarão. O dorso é cinza-oliva ou marrom-chocolate, sem pintas, com uma fileira de tubérculos em forma de espinho no meio das costas e uma mancha escura oval no focinho.\n\n📚 Fontes:\nNOAA (revisão de status, 2015): https://repository.library.noaa.gov/view/noaa/17717/noaa_17717_DS1.pdf\nIUCN (via CONICET): http://hdl.handle.net/11336/145934\n📷 vinicius_s_domingues (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "categoria": "conservacao",
+      "curto": "No Rio Grande do Sul, os desembarques caíram de cerca de 1.800 toneladas em 1984 para 157 em 2001.",
+      "longo": "A avaliação da IUCN de 2020 calcula que essa queda equivale a uma redução de mais de 99% em três gerações. Cruzeiros de pesquisa nos anos 1990 também pegavam só 17% do que pegavam entre 1975 e 1986.",
+      "fontes": [
+        {
+          "titulo": "IUCN (via CONICET)",
+          "url": "http://hdl.handle.net/11336/145934"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo da avaliação IUCN 2020 lido no OpenAlex (registro CONICET 11336/145934): 842 t (1975), 1.804 t (1984), 157 t (2001), >99% em três gerações; CPUE 1993-1999 = 17% da de 1975-1986"
+      },
+      "id": "raia-viola-04",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/329678438/large.jpg",
+          "alt": "Uma raia-viola segurada pela mão de uma pessoa, de barriga para baixo, sobre uma caixa plástica branca. Dá para ver o dorso marrom-acinzentado, os dois olhos no alto da cabeça e o disco que se estreita na cauda.\n\nFoto: Rafael Rosa (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/188375962"
+        },
+        "bluesky": {
+          "principal": "🐟 Raia-viola\n🔬 Pseudobatos horkelii\n🌊 Marinho-costeiro\n🛡️ Criticamente em perigo no Brasil\n\n💡 No Rio Grande do Sul, os desembarques caíram de cerca de 1.800 toneladas em 1984 para 157 em 2001.",
+          "resposta": "📚 Fonte: IUCN (via CONICET)\nhttp://hdl.handle.net/11336/145934\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/607504\n📷 Rafael Rosa (CC BY-SA)"
+        },
+        "x": "🐟 Raia-viola (Pseudobatos horkelii)\n\n💡 No Rio Grande do Sul, os desembarques caíram de cerca de 1.800 toneladas em 1984 para 157 em 2001.",
+        "threads": "🐟 Raia-viola\n🔬 Pseudobatos horkelii\n🌊 Marinho-costeiro\n🛡️ Criticamente em perigo no Brasil\n\n💡 A avaliação da IUCN de 2020 calcula que essa queda equivale a uma redução de mais de 99% em três gerações. Cruzeiros de pesquisa nos anos 1990 também pegavam só 17% do que pegavam entre 1975 e 1986.",
+        "mastodon": "🐟 Raia-viola\n🔬 Pseudobatos horkelii\n🌊 Marinho-costeiro\n🛡️ Criticamente em perigo no Brasil\n\n💡 A avaliação da IUCN de 2020 calcula que essa queda equivale a uma redução de mais de 99% em três gerações. Cruzeiros de pesquisa nos anos 1990 também pegavam só 17% do que pegavam entre 1975 e 1986.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Raia-viola\n🔬 Pseudobatos horkelii\n🌊 Marinho-costeiro\n🛡️ Criticamente em perigo no Brasil\n\n💡 A avaliação da IUCN de 2020 calcula que essa queda equivale a uma redução de mais de 99% em três gerações. Cruzeiros de pesquisa nos anos 1990 também pegavam só 17% do que pegavam entre 1975 e 1986.\n\n📚 Fontes:\nIUCN (via CONICET): http://hdl.handle.net/11336/145934\n📷 Rafael Rosa (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "categoria": "reproducao",
+      "curto": "Uma fêmea tem de 4 a 12 filhotes por ano, depois de uma gestação de 11 a 12 meses.",
+      "longo": "As fêmeas maiores têm mais filhotes. Elas só ficam adultas entre 7 e 9 anos de idade, e os machos entre 5 e 6. Com tão poucos filhotes e maturidade tardia, a espécie se recupera devagar quando é muito pescada.",
+      "fontes": [
+        {
+          "titulo": "NOAA (revisão de status, 2015)",
+          "url": "https://repository.library.noaa.gov/view/noaa/17717/noaa_17717_DS1.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "PDF da NOAA (Lessa & Vooren 2005): gestação de 11-12 meses, 4-12 filhotes, ninhada cresce com o tamanho da fêmea, maturidade 7-9 anos (fêmeas) e 5-6 (machos); vulnerabilidade pelo ciclo lento também na ficha SALVE | validador: conferido na fonte"
+      },
+      "id": "raia-viola-05",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/237792910/large.jpeg",
+          "alt": "Uma raia-viola inteira, vista de cima, deitada sobre areia molhada: focinho pontudo em forma de triângulo, corpo bege alongado como o de um tubarão e duas nadadeiras dorsais na cauda.\n\nFoto: vinicius_s_domingues (CC BY), via iNaturalist: https://www.inaturalist.org/observations/139071090"
+        },
+        "bluesky": {
+          "principal": "🐟 Raia-viola\n🔬 Pseudobatos horkelii\n🌊 Marinho-costeiro\n🛡️ Criticamente em perigo no Brasil\n\n💡 Uma fêmea tem de 4 a 12 filhotes por ano, depois de uma gestação de 11 a 12 meses.",
+          "resposta": "📚 Fonte: NOAA (revisão de status, 2015)\nhttps://repository.library.noaa.gov/view/noaa/17717/noaa_17717_DS1.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/607504\n📷 vinicius_s_domingues (CC BY)"
+        },
+        "x": "🐟 Raia-viola (Pseudobatos horkelii)\n\n💡 Uma fêmea tem de 4 a 12 filhotes por ano, depois de uma gestação de 11 a 12 meses.",
+        "threads": "🐟 Raia-viola\n🔬 Pseudobatos horkelii\n🌊 Marinho-costeiro\n🛡️ Criticamente em perigo no Brasil\n\n💡 As fêmeas maiores têm mais filhotes. Elas só ficam adultas entre 7 e 9 anos de idade, e os machos entre 5 e 6. Com tão poucos filhotes e maturidade tardia, a espécie se recupera devagar quando é muito pescada.",
+        "mastodon": "🐟 Raia-viola\n🔬 Pseudobatos horkelii\n🌊 Marinho-costeiro\n🛡️ Criticamente em perigo no Brasil\n\n💡 As fêmeas maiores têm mais filhotes. Elas só ficam adultas entre 7 e 9 anos de idade, e os machos entre 5 e 6. Com tão poucos filhotes e maturidade tardia, a espécie se recupera devagar quando é muito pescada.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Raia-viola\n🔬 Pseudobatos horkelii\n🌊 Marinho-costeiro\n🛡️ Criticamente em perigo no Brasil\n\n💡 As fêmeas maiores têm mais filhotes. Elas só ficam adultas entre 7 e 9 anos de idade, e os machos entre 5 e 6. Com tão poucos filhotes e maturidade tardia, a espécie se recupera devagar quando é muito pescada.\n\n📚 Fontes:\nNOAA (revisão de status, 2015): https://repository.library.noaa.gov/view/noaa/17717/noaa_17717_DS1.pdf\n📷 vinicius_s_domingues (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "categoria": "conservacao",
+      "curto": "A pesca da raia-viola é proibida no Brasil desde 2004, mas testes de DNA a encontraram em desembarques anos depois.",
+      "longo": "Em amostras de 2008 e 2009, 55,8% das 267 raias-violas analisadas eram desta espécie, e nos barcos de Santa Catarina foram 100% de 85. Pescadores costumam tirar cabeça e vísceras antes do porto, o que dificulta a fiscalização.",
+      "fontes": [
+        {
+          "titulo": "NOAA (revisão de status, 2015)",
+          "url": "https://repository.library.noaa.gov/view/noaa/17717/noaa_17717_DS1.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "PDF da NOAA (Adequacy of Existing Regulatory Mechanisms, citando De-Franco et al. 2012): listada no Anexo 1 em 2004 com proibição de pesca; 267 amostras, 55,8% P. horkelii, 85 de SC 100%; cabeça e vísceras removidas | validador: conferido na fonte"
+      },
+      "id": "raia-viola-06",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/329678438/large.jpg",
+          "alt": "Uma raia-viola segurada pela mão de uma pessoa, de barriga para baixo, sobre uma caixa plástica branca. Dá para ver o dorso marrom-acinzentado, os dois olhos no alto da cabeça e o disco que se estreita na cauda.\n\nFoto: Rafael Rosa (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/188375962"
+        },
+        "bluesky": {
+          "principal": "🐟 Raia-viola\n🔬 Pseudobatos horkelii\n🌊 Marinho-costeiro\n🛡️ Criticamente em perigo no Brasil\n\n💡 A pesca da raia-viola é proibida no Brasil desde 2004, mas testes de DNA a encontraram em desembarques anos depois.",
+          "resposta": "📚 Fonte: NOAA (revisão de status, 2015)\nhttps://repository.library.noaa.gov/view/noaa/17717/noaa_17717_DS1.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/607504\n📷 Rafael Rosa (CC BY-SA)"
+        },
+        "x": "🐟 Raia-viola (Pseudobatos horkelii)\n\n💡 A pesca da raia-viola é proibida no Brasil desde 2004, mas testes de DNA a encontraram em desembarques anos depois.",
+        "threads": "🐟 Raia-viola\n🔬 Pseudobatos horkelii\n🌊 Marinho-costeiro\n🛡️ Criticamente em perigo no Brasil\n\n💡 Em amostras de 2008 e 2009, 55,8% das 267 raias-violas analisadas eram desta espécie, e nos barcos de Santa Catarina foram 100% de 85. Pescadores costumam tirar cabeça e vísceras antes do porto, o que dificulta a fiscalização.",
+        "mastodon": "🐟 Raia-viola\n🔬 Pseudobatos horkelii\n🌊 Marinho-costeiro\n🛡️ Criticamente em perigo no Brasil\n\n💡 Em amostras de 2008 e 2009, 55,8% das 267 raias-violas analisadas eram desta espécie, e nos barcos de Santa Catarina foram 100% de 85. Pescadores costumam tirar cabeça e vísceras antes do porto, o que dificulta a fiscalização.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Raia-viola\n🔬 Pseudobatos horkelii\n🌊 Marinho-costeiro\n🛡️ Criticamente em perigo no Brasil\n\n💡 Em amostras de 2008 e 2009, 55,8% das 267 raias-violas analisadas eram desta espécie, e nos barcos de Santa Catarina foram 100% de 85. Pescadores costumam tirar cabeça e vísceras antes do porto, o que dificulta a fiscalização.\n\n📚 Fontes:\nNOAA (revisão de status, 2015): https://repository.library.noaa.gov/view/noaa/17717/noaa_17717_DS1.pdf\n📷 Rafael Rosa (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "categoria": "habitat",
+      "curto": "Recém-nascidos e jovens passam o ano inteiro em águas costeiras com menos de 20 metros de profundidade.",
+      "longo": "Os adultos só se juntam a eles entre novembro e março, para parir e acasalar, e no resto do ano ficam ao largo, a mais de 40 m. A faixa rasa perto da praia funciona como berçário da espécie.",
+      "fontes": [
+        {
+          "titulo": "NOAA (revisão de status, 2015)",
+          "url": "https://repository.library.noaa.gov/view/noaa/17717/noaa_17717_DS1.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "PDF da NOAA (Range and Habitat Use, Lessa & Vooren 2005): neonatos e juvenis o ano todo a menos de 20 m; adultos em águas rasas de novembro a março, no resto do ano a mais de 40 m; o PAN de 2014 propõe exclusão de pesca até 20 m para proteger berçários | validador: conferido na fonte"
+      },
+      "id": "raia-viola-07",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/237792910/large.jpeg",
+          "alt": "Uma raia-viola inteira, vista de cima, deitada sobre areia molhada: focinho pontudo em forma de triângulo, corpo bege alongado como o de um tubarão e duas nadadeiras dorsais na cauda.\n\nFoto: vinicius_s_domingues (CC BY), via iNaturalist: https://www.inaturalist.org/observations/139071090"
+        },
+        "bluesky": {
+          "principal": "🐟 Raia-viola\n🔬 Pseudobatos horkelii\n🌊 Marinho-costeiro\n🛡️ Criticamente em perigo no Brasil\n\n💡 Recém-nascidos e jovens passam o ano inteiro em águas costeiras com menos de 20 metros de profundidade.",
+          "resposta": "📚 Fonte: NOAA (revisão de status, 2015)\nhttps://repository.library.noaa.gov/view/noaa/17717/noaa_17717_DS1.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/607504\n📷 vinicius_s_domingues (CC BY)"
+        },
+        "x": "🐟 Raia-viola (Pseudobatos horkelii)\n\n💡 Recém-nascidos e jovens passam o ano inteiro em águas costeiras com menos de 20 metros de profundidade.",
+        "threads": "🐟 Raia-viola\n🔬 Pseudobatos horkelii\n🌊 Marinho-costeiro\n🛡️ Criticamente em perigo no Brasil\n\n💡 Os adultos só se juntam a eles entre novembro e março, para parir e acasalar, e no resto do ano ficam ao largo, a mais de 40 m. A faixa rasa perto da praia funciona como berçário da espécie.",
+        "mastodon": "🐟 Raia-viola\n🔬 Pseudobatos horkelii\n🌊 Marinho-costeiro\n🛡️ Criticamente em perigo no Brasil\n\n💡 Os adultos só se juntam a eles entre novembro e março, para parir e acasalar, e no resto do ano ficam ao largo, a mais de 40 m. A faixa rasa perto da praia funciona como berçário da espécie.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Raia-viola\n🔬 Pseudobatos horkelii\n🌊 Marinho-costeiro\n🛡️ Criticamente em perigo no Brasil\n\n💡 Os adultos só se juntam a eles entre novembro e março, para parir e acasalar, e no resto do ano ficam ao largo, a mais de 40 m. A faixa rasa perto da praia funciona como berçário da espécie.\n\n📚 Fontes:\nNOAA (revisão de status, 2015): https://repository.library.noaa.gov/view/noaa/17717/noaa_17717_DS1.pdf\n📷 vinicius_s_domingues (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "categoria": "conservacao",
+      "curto": "Mesmo após 13 anos de proibição, o ICMBio não viu sinais de recuperação da raia-viola.",
+      "longo": "A ficha nacional registra quedas de mais de 90% nas capturas por esforço em cruzeiros científicos entre os anos 1970 e 2000 e estima queda de mais de 80% em 39 anos. Por isso ela segue Criticamente em Perigo.",
+      "fontes": [
+        {
+          "titulo": "ICMBio – SALVE",
+          "url": "https://doi.org/10.37002/salve.ficha.9933.2"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "justificativa da ficha SALVE lida no OpenAlex (DOI 10.37002/salve.ficha.9933.2): declínio >90% nas CPUEs 1970-2000, 13 anos de proibição sem indícios de recuperação, >80% em 39 anos, CR A2bd"
+      },
+      "id": "raia-viola-08",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/329678438/large.jpg",
+          "alt": "Uma raia-viola segurada pela mão de uma pessoa, de barriga para baixo, sobre uma caixa plástica branca. Dá para ver o dorso marrom-acinzentado, os dois olhos no alto da cabeça e o disco que se estreita na cauda.\n\nFoto: Rafael Rosa (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/188375962"
+        },
+        "bluesky": {
+          "principal": "🐟 Raia-viola\n🔬 Pseudobatos horkelii\n🌊 Marinho-costeiro\n🛡️ Criticamente em perigo no Brasil\n\n💡 Mesmo após 13 anos de proibição, o ICMBio não viu sinais de recuperação da raia-viola.",
+          "resposta": "📚 Fonte: ICMBio – SALVE\nhttps://doi.org/10.37002/salve.ficha.9933.2\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/607504\n📷 Rafael Rosa (CC BY-SA)"
+        },
+        "x": "🐟 Raia-viola (Pseudobatos horkelii)\n\n💡 Mesmo após 13 anos de proibição, o ICMBio não viu sinais de recuperação da raia-viola.",
+        "threads": "🐟 Raia-viola\n🔬 Pseudobatos horkelii\n🌊 Marinho-costeiro\n🛡️ Criticamente em perigo no Brasil\n\n💡 A ficha nacional registra quedas de mais de 90% nas capturas por esforço em cruzeiros científicos entre os anos 1970 e 2000 e estima queda de mais de 80% em 39 anos. Por isso ela segue Criticamente em Perigo.",
+        "mastodon": "🐟 Raia-viola\n🔬 Pseudobatos horkelii\n🌊 Marinho-costeiro\n🛡️ Criticamente em perigo no Brasil\n\n💡 A ficha nacional registra quedas de mais de 90% nas capturas por esforço em cruzeiros científicos entre os anos 1970 e 2000 e estima queda de mais de 80% em 39 anos. Por isso ela segue Criticamente em Perigo.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Raia-viola\n🔬 Pseudobatos horkelii\n🌊 Marinho-costeiro\n🛡️ Criticamente em perigo no Brasil\n\n💡 A ficha nacional registra quedas de mais de 90% nas capturas por esforço em cruzeiros científicos entre os anos 1970 e 2000 e estima queda de mais de 80% em 39 anos. Por isso ela segue Criticamente em Perigo.\n\n📚 Fontes:\nICMBio – SALVE: https://doi.org/10.37002/salve.ficha.9933.2\n📷 Rafael Rosa (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "categoria": "reproducao",
+      "curto": "As fêmeas acasalam logo depois de parir, em águas rasas, e o ciclo recomeça todo ano.",
+      "longo": "As grávidas vivem a mais de 20 m de profundidade quase o ano todo e migram para o raso na primavera e no verão. Lá nascem os filhotes e acontece o novo acasalamento, antes de as fêmeas voltarem ao fundo.",
+      "fontes": [
+        {
+          "titulo": "NOAA (revisão de status, 2015)",
+          "url": "https://repository.library.noaa.gov/view/noaa/17717/noaa_17717_DS1.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "PDF da NOAA (Vooren 1997, Lessa & Vooren 2005): ciclo anual, grávidas a mais de 20 m, migram ao raso na primavera e verão para parir, acasalam depois de parir | validador: conferido na fonte"
+      },
+      "id": "raia-viola-09",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/237792910/large.jpeg",
+          "alt": "Uma raia-viola inteira, vista de cima, deitada sobre areia molhada: focinho pontudo em forma de triângulo, corpo bege alongado como o de um tubarão e duas nadadeiras dorsais na cauda.\n\nFoto: vinicius_s_domingues (CC BY), via iNaturalist: https://www.inaturalist.org/observations/139071090"
+        },
+        "bluesky": {
+          "principal": "🐟 Raia-viola\n🔬 Pseudobatos horkelii\n🌊 Marinho-costeiro\n🛡️ Criticamente em perigo no Brasil\n\n💡 As fêmeas acasalam logo depois de parir, em águas rasas, e o ciclo recomeça todo ano.",
+          "resposta": "📚 Fonte: NOAA (revisão de status, 2015)\nhttps://repository.library.noaa.gov/view/noaa/17717/noaa_17717_DS1.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/607504\n📷 vinicius_s_domingues (CC BY)"
+        },
+        "x": "🐟 Raia-viola (Pseudobatos horkelii)\n\n💡 As fêmeas acasalam logo depois de parir, em águas rasas, e o ciclo recomeça todo ano.",
+        "threads": "🐟 Raia-viola\n🔬 Pseudobatos horkelii\n🌊 Marinho-costeiro\n🛡️ Criticamente em perigo no Brasil\n\n💡 As grávidas vivem a mais de 20 m de profundidade quase o ano todo e migram para o raso na primavera e no verão. Lá nascem os filhotes e acontece o novo acasalamento, antes de as fêmeas voltarem ao fundo.",
+        "mastodon": "🐟 Raia-viola\n🔬 Pseudobatos horkelii\n🌊 Marinho-costeiro\n🛡️ Criticamente em perigo no Brasil\n\n💡 As grávidas vivem a mais de 20 m de profundidade quase o ano todo e migram para o raso na primavera e no verão. Lá nascem os filhotes e acontece o novo acasalamento, antes de as fêmeas voltarem ao fundo.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Raia-viola\n🔬 Pseudobatos horkelii\n🌊 Marinho-costeiro\n🛡️ Criticamente em perigo no Brasil\n\n💡 As grávidas vivem a mais de 20 m de profundidade quase o ano todo e migram para o raso na primavera e no verão. Lá nascem os filhotes e acontece o novo acasalamento, antes de as fêmeas voltarem ao fundo.\n\n📚 Fontes:\nNOAA (revisão de status, 2015): https://repository.library.noaa.gov/view/noaa/17717/noaa_17717_DS1.pdf\n📷 vinicius_s_domingues (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "categoria": "ciencia",
+      "curto": "Pesquisadores acharam diclofenaco, um anti-inflamatório comum, passando de fêmeas grávidas para os embriões.",
+      "longo": "Num estudo da Universidade Federal do Rio Grande com cinco fêmeas grávidas, diclofenaco e metilparabeno, conservante de cosméticos, apareceram no conteúdo do útero. Os embriões ficam expostos a níveis parecidos com os de peixes adultos.",
+      "fontes": [
+        {
+          "titulo": "Environmental Advances (Martins et al., 2022)",
+          "url": "https://doi.org/10.1016/j.envadv.2022.100228"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo lido no OpenAlex (autores da FURG): 5 fêmeas grávidas, diclofenaco e metilparabeno no conteúdo uterino, transferência máxima de 27% e 6%, níveis semelhantes aos de elasmobrânquios e teleósteos adultos"
+      },
+      "id": "raia-viola-10",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/329678438/large.jpg",
+          "alt": "Uma raia-viola segurada pela mão de uma pessoa, de barriga para baixo, sobre uma caixa plástica branca. Dá para ver o dorso marrom-acinzentado, os dois olhos no alto da cabeça e o disco que se estreita na cauda.\n\nFoto: Rafael Rosa (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/188375962"
+        },
+        "bluesky": {
+          "principal": "🐟 Raia-viola\n🔬 Pseudobatos horkelii\n🌊 Marinho-costeiro\n🛡️ Criticamente em perigo no Brasil\n\n💡 Pesquisadores acharam diclofenaco, um anti-inflamatório comum, passando de fêmeas grávidas para os embriões.",
+          "resposta": "📚 Fonte: Environmental Advances (Martins et al., 2022)\nhttps://doi.org/10.1016/j.envadv.2022.100228\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/607504\n📷 Rafael Rosa (CC BY-SA)"
+        },
+        "x": "🐟 Raia-viola (Pseudobatos horkelii)\n\n💡 Pesquisadores acharam diclofenaco, um anti-inflamatório comum, passando de fêmeas grávidas para os embriões.",
+        "threads": "🐟 Raia-viola\n🔬 Pseudobatos horkelii\n🌊 Marinho-costeiro\n🛡️ Criticamente em perigo no Brasil\n\n💡 Num estudo da Universidade Federal do Rio Grande com cinco fêmeas grávidas, diclofenaco e metilparabeno, conservante de cosméticos, apareceram no conteúdo do útero. Os embriões ficam expostos a níveis parecidos com os de peixes adultos.",
+        "mastodon": "🐟 Raia-viola\n🔬 Pseudobatos horkelii\n🌊 Marinho-costeiro\n🛡️ Criticamente em perigo no Brasil\n\n💡 Num estudo da Universidade Federal do Rio Grande com cinco fêmeas grávidas, diclofenaco e metilparabeno, conservante de cosméticos, apareceram no conteúdo do útero. Os embriões ficam expostos a níveis parecidos com os de peixes adultos.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Raia-viola\n🔬 Pseudobatos horkelii\n🌊 Marinho-costeiro\n🛡️ Criticamente em perigo no Brasil\n\n💡 Num estudo da Universidade Federal do Rio Grande com cinco fêmeas grávidas, diclofenaco e metilparabeno, conservante de cosméticos, apareceram no conteúdo do útero. Os embriões ficam expostos a níveis parecidos com os de peixes adultos.\n\n📚 Fontes:\nEnvironmental Advances (Martins et al., 2022): https://doi.org/10.1016/j.envadv.2022.100228\n📷 Rafael Rosa (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "categoria": "recorde",
+      "curto": "Pode chegar a 1,5 m de comprimento e 12 kg, e as fêmeas podem viver cerca de 28 anos.",
+      "longo": "As estimativas de longevidade variam conforme o método: uma delas dá 28 anos para fêmeas e 15 para machos. Antes da proibição, era a única raia de valor comercial importante no sul do Brasil.",
+      "fontes": [
+        {
+          "titulo": "NOAA (revisão de status, 2015)",
+          "url": "https://repository.library.noaa.gov/view/noaa/17717/noaa_17717_DS1.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "PDF da NOAA: até 1,5 m e 12 kg (Martins & Schwingel 2003); longevidade 28 anos fêmeas e 15 machos (Lessa & Vooren 2007), outras estimativas menores (Caltabellotta 2014); única Rajiformes economicamente importante no sul (Lessa & Vooren 2005) | validador: conferido na fonte"
+      },
+      "id": "raia-viola-11",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/237792910/large.jpeg",
+          "alt": "Uma raia-viola inteira, vista de cima, deitada sobre areia molhada: focinho pontudo em forma de triângulo, corpo bege alongado como o de um tubarão e duas nadadeiras dorsais na cauda.\n\nFoto: vinicius_s_domingues (CC BY), via iNaturalist: https://www.inaturalist.org/observations/139071090"
+        },
+        "bluesky": {
+          "principal": "🐟 Raia-viola\n🔬 Pseudobatos horkelii\n🌊 Marinho-costeiro\n🛡️ Criticamente em perigo no Brasil\n\n💡 Pode chegar a 1,5 m de comprimento e 12 kg, e as fêmeas podem viver cerca de 28 anos.",
+          "resposta": "📚 Fonte: NOAA (revisão de status, 2015)\nhttps://repository.library.noaa.gov/view/noaa/17717/noaa_17717_DS1.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/607504\n📷 vinicius_s_domingues (CC BY)"
+        },
+        "x": "🐟 Raia-viola (Pseudobatos horkelii)\n\n💡 Pode chegar a 1,5 m de comprimento e 12 kg, e as fêmeas podem viver cerca de 28 anos.",
+        "threads": "🐟 Raia-viola\n🔬 Pseudobatos horkelii\n🌊 Marinho-costeiro\n🛡️ Criticamente em perigo no Brasil\n\n💡 As estimativas de longevidade variam conforme o método: uma delas dá 28 anos para fêmeas e 15 para machos. Antes da proibição, era a única raia de valor comercial importante no sul do Brasil.",
+        "mastodon": "🐟 Raia-viola\n🔬 Pseudobatos horkelii\n🌊 Marinho-costeiro\n🛡️ Criticamente em perigo no Brasil\n\n💡 As estimativas de longevidade variam conforme o método: uma delas dá 28 anos para fêmeas e 15 para machos. Antes da proibição, era a única raia de valor comercial importante no sul do Brasil.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Raia-viola\n🔬 Pseudobatos horkelii\n🌊 Marinho-costeiro\n🛡️ Criticamente em perigo no Brasil\n\n💡 As estimativas de longevidade variam conforme o método: uma delas dá 28 anos para fêmeas e 15 para machos. Antes da proibição, era a única raia de valor comercial importante no sul do Brasil.\n\n📚 Fontes:\nNOAA (revisão de status, 2015): https://repository.library.noaa.gov/view/noaa/17717/noaa_17717_DS1.pdf\n📷 vinicius_s_domingues (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "categoria": "habitat",
+      "curto": "Ela aguenta de 9 °C no inverno a cerca de 26 °C no verão, no fundo de areia e lama da plataforma.",
+      "longo": "Vive junto ao fundo macio da plataforma continental, até cerca de 150 m. A maior parte da população fica entre as latitudes 28° e 34° Sul, ou seja, do litoral catarinense ao extremo sul do Rio Grande do Sul.",
+      "fontes": [
+        {
+          "titulo": "NOAA (revisão de status, 2015)",
+          "url": "https://repository.library.noaa.gov/view/noaa/17717/noaa_17717_DS1.pdf"
+        },
+        {
+          "titulo": "IUCN (via CONICET)",
+          "url": "http://hdl.handle.net/11336/145934"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "NOAA: temperaturas de 9 °C no inverno a 26 °C de média no verão, concentração entre 28° e 34° S; IUCN 2020: demersal em fundos moles até 150 m. A tradução das latitudes para 'litoral catarinense ao extremo sul' é do agente"
+      },
+      "id": "raia-viola-12",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/329678438/large.jpg",
+          "alt": "Uma raia-viola segurada pela mão de uma pessoa, de barriga para baixo, sobre uma caixa plástica branca. Dá para ver o dorso marrom-acinzentado, os dois olhos no alto da cabeça e o disco que se estreita na cauda.\n\nFoto: Rafael Rosa (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/188375962"
+        },
+        "bluesky": {
+          "principal": "🐟 Raia-viola\n🔬 Pseudobatos horkelii\n🌊 Marinho-costeiro\n🛡️ Criticamente em perigo no Brasil\n\n💡 Ela aguenta de 9 °C no inverno a cerca de 26 °C no verão, no fundo de areia e lama da plataforma.",
+          "resposta": "📚 Fonte: NOAA (revisão de status, 2015)\nhttps://repository.library.noaa.gov/view/noaa/17717/noaa_17717_DS1.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/607504\n📷 Rafael Rosa (CC BY-SA)"
+        },
+        "x": "🐟 Raia-viola (Pseudobatos horkelii)\n\n💡 Ela aguenta de 9 °C no inverno a cerca de 26 °C no verão, no fundo de areia e lama da plataforma.",
+        "threads": "🐟 Raia-viola\n🔬 Pseudobatos horkelii\n🌊 Marinho-costeiro\n🛡️ Criticamente em perigo no Brasil\n\n💡 Vive junto ao fundo macio da plataforma continental, até cerca de 150 m. A maior parte da população fica entre as latitudes 28° e 34° Sul, ou seja, do litoral catarinense ao extremo sul do Rio Grande do Sul.",
+        "mastodon": "🐟 Raia-viola\n🔬 Pseudobatos horkelii\n🌊 Marinho-costeiro\n🛡️ Criticamente em perigo no Brasil\n\n💡 Vive junto ao fundo macio da plataforma continental, até cerca de 150 m. A maior parte da população fica entre as latitudes 28° e 34° Sul, ou seja, do litoral catarinense ao extremo sul do Rio Grande do Sul.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Raia-viola\n🔬 Pseudobatos horkelii\n🌊 Marinho-costeiro\n🛡️ Criticamente em perigo no Brasil\n\n💡 Vive junto ao fundo macio da plataforma continental, até cerca de 150 m. A maior parte da população fica entre as latitudes 28° e 34° Sul, ou seja, do litoral catarinense ao extremo sul do Rio Grande do Sul.\n\n📚 Fontes:\nNOAA (revisão de status, 2015): https://repository.library.noaa.gov/view/noaa/17717/noaa_17717_DS1.pdf\nIUCN (via CONICET): http://hdl.handle.net/11336/145934\n📷 Rafael Rosa (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "categoria": "alimentacao",
+      "curto": "Come bichos do fundo do mar, como polvos, camarões, pequenos crustáceos e vermes marinhos.",
+      "longo": "O registro clássico vem de estômagos de animais pescados em Mar del Plata, na Argentina, com polvo, camarão, isópodes e poliquetas. Há poucos estudos sobre a dieta da espécie no Brasil.",
+      "fontes": [
+        {
+          "titulo": "NOAA (revisão de status, 2015)",
+          "url": "https://repository.library.noaa.gov/view/noaa/17717/noaa_17717_DS1.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "PDF da NOAA (Diet and Feeding, Refi 1973): seis estômagos de Mar del Plata com Octopus tehuelchus, camarão, decápodes, isópodes e poliquetas; seção de dieta só traz esse estudo | validador: conferido na fonte"
+      },
+      "id": "raia-viola-13",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/237792910/large.jpeg",
+          "alt": "Uma raia-viola inteira, vista de cima, deitada sobre areia molhada: focinho pontudo em forma de triângulo, corpo bege alongado como o de um tubarão e duas nadadeiras dorsais na cauda.\n\nFoto: vinicius_s_domingues (CC BY), via iNaturalist: https://www.inaturalist.org/observations/139071090"
+        },
+        "bluesky": {
+          "principal": "🐟 Raia-viola\n🔬 Pseudobatos horkelii\n🌊 Marinho-costeiro\n🛡️ Criticamente em perigo no Brasil\n\n💡 Come bichos do fundo do mar, como polvos, camarões, pequenos crustáceos e vermes marinhos.",
+          "resposta": "📚 Fonte: NOAA (revisão de status, 2015)\nhttps://repository.library.noaa.gov/view/noaa/17717/noaa_17717_DS1.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/607504\n📷 vinicius_s_domingues (CC BY)"
+        },
+        "x": "🐟 Raia-viola (Pseudobatos horkelii)\n\n💡 Come bichos do fundo do mar, como polvos, camarões, pequenos crustáceos e vermes marinhos.",
+        "threads": "🐟 Raia-viola\n🔬 Pseudobatos horkelii\n🌊 Marinho-costeiro\n🛡️ Criticamente em perigo no Brasil\n\n💡 O registro clássico vem de estômagos de animais pescados em Mar del Plata, na Argentina, com polvo, camarão, isópodes e poliquetas. Há poucos estudos sobre a dieta da espécie no Brasil.",
+        "mastodon": "🐟 Raia-viola\n🔬 Pseudobatos horkelii\n🌊 Marinho-costeiro\n🛡️ Criticamente em perigo no Brasil\n\n💡 O registro clássico vem de estômagos de animais pescados em Mar del Plata, na Argentina, com polvo, camarão, isópodes e poliquetas. Há poucos estudos sobre a dieta da espécie no Brasil.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Raia-viola\n🔬 Pseudobatos horkelii\n🌊 Marinho-costeiro\n🛡️ Criticamente em perigo no Brasil\n\n💡 O registro clássico vem de estômagos de animais pescados em Mar del Plata, na Argentina, com polvo, camarão, isópodes e poliquetas. Há poucos estudos sobre a dieta da espécie no Brasil.\n\n📚 Fontes:\nNOAA (revisão de status, 2015): https://repository.library.noaa.gov/view/noaa/17717/noaa_17717_DS1.pdf\n📷 vinicius_s_domingues (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "categoria": "ciencia",
+      "curto": "Sem pesca, a população poderia crescer cerca de 9% ao ano e dobrar em pouco mais de 7 anos, segundo um modelo.",
+      "longo": "No mesmo estudo, pescar animais de 2 anos levaria a uma queda de 25% a cada 2,7 anos. Se a captura só começasse depois da maturidade, a população ainda cresceria cerca de 4% ao ano.",
+      "fontes": [
+        {
+          "titulo": "NOAA (revisão de status, 2015)",
+          "url": "https://repository.library.noaa.gov/view/noaa/17717/noaa_17717_DS1.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "PDF da NOAA (Demography, Caltabellotta 2014, UNESP): +9% ao ano, dobra em 7,41 anos sem pesca; -25% a cada 2,73 anos com captura aos 2 anos; +4% com captura após 5 anos | validador: conferido na fonte"
+      },
+      "id": "raia-viola-14",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/329678438/large.jpg",
+          "alt": "Uma raia-viola segurada pela mão de uma pessoa, de barriga para baixo, sobre uma caixa plástica branca. Dá para ver o dorso marrom-acinzentado, os dois olhos no alto da cabeça e o disco que se estreita na cauda.\n\nFoto: Rafael Rosa (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/188375962"
+        },
+        "bluesky": {
+          "principal": "🐟 Raia-viola\n🔬 Pseudobatos horkelii\n🌊 Marinho-costeiro\n🛡️ Criticamente em perigo no Brasil\n\n💡 Sem pesca, a população poderia crescer cerca de 9% ao ano e dobrar em pouco mais de 7 anos, segundo um modelo.",
+          "resposta": "📚 Fonte: NOAA (revisão de status, 2015)\nhttps://repository.library.noaa.gov/view/noaa/17717/noaa_17717_DS1.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/607504\n📷 Rafael Rosa (CC BY-SA)"
+        },
+        "x": "🐟 Raia-viola (Pseudobatos horkelii)\n\n💡 Sem pesca, a população poderia crescer cerca de 9% ao ano e dobrar em pouco mais de 7 anos, segundo um modelo.",
+        "threads": "🐟 Raia-viola\n🔬 Pseudobatos horkelii\n🌊 Marinho-costeiro\n🛡️ Criticamente em perigo no Brasil\n\n💡 No mesmo estudo, pescar animais de 2 anos levaria a uma queda de 25% a cada 2,7 anos. Se a captura só começasse depois da maturidade, a população ainda cresceria cerca de 4% ao ano.",
+        "mastodon": "🐟 Raia-viola\n🔬 Pseudobatos horkelii\n🌊 Marinho-costeiro\n🛡️ Criticamente em perigo no Brasil\n\n💡 No mesmo estudo, pescar animais de 2 anos levaria a uma queda de 25% a cada 2,7 anos. Se a captura só começasse depois da maturidade, a população ainda cresceria cerca de 4% ao ano.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Raia-viola\n🔬 Pseudobatos horkelii\n🌊 Marinho-costeiro\n🛡️ Criticamente em perigo no Brasil\n\n💡 No mesmo estudo, pescar animais de 2 anos levaria a uma queda de 25% a cada 2,7 anos. Se a captura só começasse depois da maturidade, a população ainda cresceria cerca de 4% ao ano.\n\n📚 Fontes:\nNOAA (revisão de status, 2015): https://repository.library.noaa.gov/view/noaa/17717/noaa_17717_DS1.pdf\n📷 Rafael Rosa (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "categoria": "conservacao",
+      "curto": "Em 2010, São Paulo declarou oficialmente colapsado o estoque da raia-viola no litoral paulista.",
+      "longo": "A exploração intensa reduziu tanto a biomassa e a capacidade de reprodução que a recuperação ficou seriamente comprometida. Foi um dos sinais de que o problema não se limitava ao Rio Grande do Sul.",
+      "fontes": [
+        {
+          "titulo": "NOAA (revisão de status, 2015)",
+          "url": "https://repository.library.noaa.gov/view/noaa/17717/noaa_17717_DS1.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "PDF da NOAA: em julho de 2010 o estado de São Paulo declarou o estoque colapsado (Ato nº 56.031), por exploração intensa que comprometeu a recuperação | validador: conferido na fonte"
+      },
+      "id": "raia-viola-15",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/237792910/large.jpeg",
+          "alt": "Uma raia-viola inteira, vista de cima, deitada sobre areia molhada: focinho pontudo em forma de triângulo, corpo bege alongado como o de um tubarão e duas nadadeiras dorsais na cauda.\n\nFoto: vinicius_s_domingues (CC BY), via iNaturalist: https://www.inaturalist.org/observations/139071090"
+        },
+        "bluesky": {
+          "principal": "🐟 Raia-viola\n🔬 Pseudobatos horkelii\n🌊 Marinho-costeiro\n🛡️ Criticamente em perigo no Brasil\n\n💡 Em 2010, São Paulo declarou oficialmente colapsado o estoque da raia-viola no litoral paulista.",
+          "resposta": "📚 Fonte: NOAA (revisão de status, 2015)\nhttps://repository.library.noaa.gov/view/noaa/17717/noaa_17717_DS1.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/607504\n📷 vinicius_s_domingues (CC BY)"
+        },
+        "x": "🐟 Raia-viola (Pseudobatos horkelii)\n\n💡 Em 2010, São Paulo declarou oficialmente colapsado o estoque da raia-viola no litoral paulista.",
+        "threads": "🐟 Raia-viola\n🔬 Pseudobatos horkelii\n🌊 Marinho-costeiro\n🛡️ Criticamente em perigo no Brasil\n\n💡 A exploração intensa reduziu tanto a biomassa e a capacidade de reprodução que a recuperação ficou seriamente comprometida. Foi um dos sinais de que o problema não se limitava ao Rio Grande do Sul.",
+        "mastodon": "🐟 Raia-viola\n🔬 Pseudobatos horkelii\n🌊 Marinho-costeiro\n🛡️ Criticamente em perigo no Brasil\n\n💡 A exploração intensa reduziu tanto a biomassa e a capacidade de reprodução que a recuperação ficou seriamente comprometida. Foi um dos sinais de que o problema não se limitava ao Rio Grande do Sul.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Raia-viola\n🔬 Pseudobatos horkelii\n🌊 Marinho-costeiro\n🛡️ Criticamente em perigo no Brasil\n\n💡 A exploração intensa reduziu tanto a biomassa e a capacidade de reprodução que a recuperação ficou seriamente comprometida. Foi um dos sinais de que o problema não se limitava ao Rio Grande do Sul.\n\n📚 Fontes:\nNOAA (revisão de status, 2015): https://repository.library.noaa.gov/view/noaa/17717/noaa_17717_DS1.pdf\n📷 vinicius_s_domingues (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "categoria": "ciencia",
+      "curto": "O DNA de 135 raias mostrou que a espécie não é uma população única ao longo da costa.",
+      "longo": "As amostras foram de Mar del Plata (Argentina) ao Rio de Janeiro. A diversidade genética ainda é relativamente alta, apesar da pesca histórica, e os autores pedem que o manejo trate a espécie como mais de uma unidade.",
+      "fontes": [
+        {
+          "titulo": "Neotropical Ichthyology (Cruz et al., 2021)",
+          "url": "https://www.scielo.br/j/ni/a/B4nnDZZL8RRFyMCcMh467Pp/"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "artigo na SciELO: 135 P. horkelii de seis localidades, ΦST 0,4277 rejeita panmixia, diversidade relativamente alta, manejo com mais de uma unidade"
+      },
+      "id": "raia-viola-16",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/329678438/large.jpg",
+          "alt": "Uma raia-viola segurada pela mão de uma pessoa, de barriga para baixo, sobre uma caixa plástica branca. Dá para ver o dorso marrom-acinzentado, os dois olhos no alto da cabeça e o disco que se estreita na cauda.\n\nFoto: Rafael Rosa (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/188375962"
+        },
+        "bluesky": {
+          "principal": "🐟 Raia-viola\n🔬 Pseudobatos horkelii\n🌊 Marinho-costeiro\n🛡️ Criticamente em perigo no Brasil\n\n💡 O DNA de 135 raias mostrou que a espécie não é uma população única ao longo da costa.",
+          "resposta": "📚 Fonte: Neotropical Ichthyology (Cruz et al., 2021)\nhttps://www.scielo.br/j/ni/a/B4nnDZZL8RRFyMCcMh467Pp/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/607504\n📷 Rafael Rosa (CC BY-SA)"
+        },
+        "x": "🐟 Raia-viola (Pseudobatos horkelii)\n\n💡 O DNA de 135 raias mostrou que a espécie não é uma população única ao longo da costa.",
+        "threads": "🐟 Raia-viola\n🔬 Pseudobatos horkelii\n🌊 Marinho-costeiro\n🛡️ Criticamente em perigo no Brasil\n\n💡 As amostras foram de Mar del Plata (Argentina) ao Rio de Janeiro. A diversidade genética ainda é relativamente alta, apesar da pesca histórica, e os autores pedem que o manejo trate a espécie como mais de uma unidade.",
+        "mastodon": "🐟 Raia-viola\n🔬 Pseudobatos horkelii\n🌊 Marinho-costeiro\n🛡️ Criticamente em perigo no Brasil\n\n💡 As amostras foram de Mar del Plata (Argentina) ao Rio de Janeiro. A diversidade genética ainda é relativamente alta, apesar da pesca histórica, e os autores pedem que o manejo trate a espécie como mais de uma unidade.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Raia-viola\n🔬 Pseudobatos horkelii\n🌊 Marinho-costeiro\n🛡️ Criticamente em perigo no Brasil\n\n💡 As amostras foram de Mar del Plata (Argentina) ao Rio de Janeiro. A diversidade genética ainda é relativamente alta, apesar da pesca histórica, e os autores pedem que o manejo trate a espécie como mais de uma unidade.\n\n📚 Fontes:\nNeotropical Ichthyology (Cruz et al., 2021): https://www.scielo.br/j/ni/a/B4nnDZZL8RRFyMCcMh467Pp/\n📷 Rafael Rosa (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "categoria": "conservacao",
+      "curto": "Criado em 2026, o Parque Nacional do Albardão, no extremo sul, protege áreas onde vive a raia-viola.",
+      "longo": "Junto com a APA do Albardão, o parque abrange cerca de 1 milhão de hectares de mar e é hoje o maior parque marinho do Brasil, segundo o ICMBio. A raia-viola está entre as espécies do Plano de Ação Nacional para tubarões e raias encontradas ali.",
+      "fontes": [
+        {
+          "titulo": "ICMBio – PAN Tubarões",
+          "url": "https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/pan-tubaroes/2-ciclo/20260622-pan-tubaroes-sumario-executivo.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "sumário executivo do PAN Tubarões (2º ciclo, jun/2026), PDF lido: APA e PARNA do Albardão criadas em 2026, área marinha de cerca de 1 milhão de ha, maior parque marinho do Brasil, Pseudobatos horkelii entre as espécies encontradas"
+      },
+      "id": "raia-viola-17",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/237792910/large.jpeg",
+          "alt": "Uma raia-viola inteira, vista de cima, deitada sobre areia molhada: focinho pontudo em forma de triângulo, corpo bege alongado como o de um tubarão e duas nadadeiras dorsais na cauda.\n\nFoto: vinicius_s_domingues (CC BY), via iNaturalist: https://www.inaturalist.org/observations/139071090"
+        },
+        "bluesky": {
+          "principal": "🐟 Raia-viola\n🔬 Pseudobatos horkelii\n🌊 Marinho-costeiro\n🛡️ Criticamente em perigo no Brasil\n\n💡 Criado em 2026, o Parque Nacional do Albardão, no extremo sul, protege áreas onde vive a raia-viola.",
+          "resposta": "📚 Fonte: ICMBio – PAN Tubarões\nhttps://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/pan-tubaroes/2-ciclo/20260622-pan-tubaroes-sumario-executivo.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/607504\n📷 vinicius_s_domingues (CC BY)"
+        },
+        "x": "🐟 Raia-viola (Pseudobatos horkelii)\n\n💡 Criado em 2026, o Parque Nacional do Albardão, no extremo sul, protege áreas onde vive a raia-viola.",
+        "threads": "🐟 Raia-viola\n🔬 Pseudobatos horkelii\n🌊 Marinho-costeiro\n🛡️ Criticamente em perigo no Brasil\n\n💡 Junto com a APA do Albardão, o parque abrange cerca de 1 milhão de hectares de mar e é hoje o maior parque marinho do Brasil, segundo o ICMBio. A raia-viola está entre as espécies do Plano de Ação Nacional para tubarões e raias encontradas ali.",
+        "mastodon": "🐟 Raia-viola\n🔬 Pseudobatos horkelii\n🌊 Marinho-costeiro\n🛡️ Criticamente em perigo no Brasil\n\n💡 Junto com a APA do Albardão, o parque abrange cerca de 1 milhão de hectares de mar e é hoje o maior parque marinho do Brasil, segundo o ICMBio. A raia-viola está entre as espécies do Plano de Ação Nacional para tubarões e raias encontradas ali.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Raia-viola\n🔬 Pseudobatos horkelii\n🌊 Marinho-costeiro\n🛡️ Criticamente em perigo no Brasil\n\n💡 Junto com a APA do Albardão, o parque abrange cerca de 1 milhão de hectares de mar e é hoje o maior parque marinho do Brasil, segundo o ICMBio. A raia-viola está entre as espécies do Plano de Ação Nacional para tubarões e raias encontradas ali.\n\n📚 Fontes:\nICMBio – PAN Tubarões: https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/pan-tubaroes/2-ciclo/20260622-pan-tubaroes-sumario-executivo.pdf\n📷 vinicius_s_domingues (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "categoria": "como-ajudar",
+      "curto": "Ao comprar 'cação', pergunte qual é a espécie: raias e tubarões ameaçados podem ser vendidos com esse nome genérico.",
+      "longo": "Desembarques são registrados em categorias como 'cação' e 'raia', e raias são cortadas, o que esconde a espécie. Testes de DNA acharam espécies protegidas, entre elas a raia-viola, e o ICMBio aponta o consumo de ameaçadas como causa de declínio.",
+      "fontes": [
+        {
+          "titulo": "Agência FAPESP",
+          "url": "https://agencia.fapesp.br/30933"
+        },
+        {
+          "titulo": "ICMBio – PAN Tubarões",
+          "url": "https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/pan-tubaroes/2-ciclo/20260622-pan-tubaroes-sumario-executivo.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Agência FAPESP (11/07/2019): DNA barcoding, P. horkelii entre as protegidas encontradas, desembarques em categorias genéricas ('cação, raia'), raias cortadas; PAN Tubarões 2026: 'o consumo de espécies ameaçadas contribui para seu declínio'"
+      },
+      "id": "raia-viola-18",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/329678438/large.jpg",
+          "alt": "Uma raia-viola segurada pela mão de uma pessoa, de barriga para baixo, sobre uma caixa plástica branca. Dá para ver o dorso marrom-acinzentado, os dois olhos no alto da cabeça e o disco que se estreita na cauda.\n\nFoto: Rafael Rosa (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/188375962"
+        },
+        "bluesky": {
+          "principal": "🐟 Raia-viola\n🔬 Pseudobatos horkelii\n🌊 Marinho-costeiro\n🛡️ Criticamente em perigo no Brasil\n\n💡 Ao comprar 'cação', pergunte qual é a espécie: raias e tubarões ameaçados podem ser vendidos com esse nome genérico.",
+          "resposta": "📚 Fonte: Agência FAPESP\nhttps://agencia.fapesp.br/30933\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/607504\n📷 Rafael Rosa (CC BY-SA)"
+        },
+        "x": "🐟 Raia-viola (Pseudobatos horkelii)\n\n💡 Ao comprar 'cação', pergunte qual é a espécie: raias e tubarões ameaçados podem ser vendidos com esse nome genérico.",
+        "threads": "🐟 Raia-viola\n🔬 Pseudobatos horkelii\n🌊 Marinho-costeiro\n🛡️ Criticamente em perigo no Brasil\n\n💡 Desembarques são registrados em categorias como 'cação' e 'raia', e raias são cortadas, o que esconde a espécie. Testes de DNA acharam espécies protegidas, entre elas a raia-viola, e o ICMBio aponta o consumo de ameaçadas como causa de declínio.",
+        "mastodon": "🐟 Raia-viola\n🔬 Pseudobatos horkelii\n🌊 Marinho-costeiro\n🛡️ Criticamente em perigo no Brasil\n\n💡 Desembarques são registrados em categorias como 'cação' e 'raia', e raias são cortadas, o que esconde a espécie. Testes de DNA acharam espécies protegidas, entre elas a raia-viola, e o ICMBio aponta o consumo de ameaçadas como causa de declínio.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Raia-viola\n🔬 Pseudobatos horkelii\n🌊 Marinho-costeiro\n🛡️ Criticamente em perigo no Brasil\n\n💡 Desembarques são registrados em categorias como 'cação' e 'raia', e raias são cortadas, o que esconde a espécie. Testes de DNA acharam espécies protegidas, entre elas a raia-viola, e o ICMBio aponta o consumo de ameaçadas como causa de declínio.\n\n📚 Fontes:\nAgência FAPESP: https://agencia.fapesp.br/30933\nICMBio – PAN Tubarões: https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/pan-tubaroes/2-ciclo/20260622-pan-tubaroes-sumario-executivo.pdf\n📷 Rafael Rosa (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    }
+  ],
+  "atualizado_em": "2026-12-10",
+  "inaturalist_taxon_id": 607504,
+  "ids": {
+    "jbrj": "50223",
+    "inaturalist": 607504,
+    "wikidata": "Q25403655"
+  },
+  "ficha": {
+    "medidas": [
+      {
+        "atributo": "comprimento",
+        "valor": 138,
+        "unidade": "cm",
+        "nota": "tipo de medida: comprimento total",
+        "fontes": [
+          {
+            "titulo": "FishBase",
+            "url": "https://huggingface.co/datasets/cboettig/fishbase",
+            "licenca": "CC BY-NC 4.0 (uso não comercial; FishBase.org Team)",
+            "versao": "v24.07 (instantâneo de jul/2024, CSV do rfishbase no Hugging Face; a v25.04 só existe em parquet)"
+          }
+        ],
+        "origem": "base"
+      }
+    ],
+    "dieta": {
+      "valor": "principalmente animais",
+      "fontes": [
+        {
+          "titulo": "FishBase",
+          "url": "https://huggingface.co/datasets/cboettig/fishbase",
+          "licenca": "CC BY-NC 4.0 (uso não comercial; FishBase.org Team)",
+          "versao": "v24.07 (instantâneo de jul/2024, CSV do rfishbase no Hugging Face; a v25.04 só existe em parquet)"
+        }
+      ],
+      "origem": "base"
+    },
+    "habitat": {
+      "valor": "demersal (junto ao fundo)",
+      "fontes": [
+        {
+          "titulo": "FishBase",
+          "url": "https://huggingface.co/datasets/cboettig/fishbase",
+          "licenca": "CC BY-NC 4.0 (uso não comercial; FishBase.org Team)",
+          "versao": "v24.07 (instantâneo de jul/2024, CSV do rfishbase no Hugging Face; a v25.04 só existe em parquet)"
+        }
+      ],
+      "origem": "base"
+    },
+    "verificacao": {
+      "status": "pendente",
+      "nota": "Preenchida por script (lotes/enriquecer.mjs) a partir de fontes/base/atributos.jsonl; valores das bases citadas, ainda não conferidos.",
+      "origem": "base"
+    }
+  }
+}

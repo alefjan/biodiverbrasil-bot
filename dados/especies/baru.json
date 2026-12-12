@@ -1,0 +1,711 @@
+{
+  "id": "baru",
+  "nome": "baru",
+  "artigo": "o",
+  "cientifico": "Dipteryx alata",
+  "grupo": "arvore",
+  "emoji": "🌳",
+  "tipo": "conhecida",
+  "outros_nomes": [
+    "baruzeiro",
+    "cumbaru",
+    "cumaru"
+  ],
+  "biomas": [
+    "Cerrado"
+  ],
+  "endemica_brasil": false,
+  "status_brasil": {
+    "sigla": "VU",
+    "fonte": {
+      "titulo": "Portaria GM/MMA 1.783/2026",
+      "url": "https://dados.mma.gov.br/dataset/41a79b71-445f-4a6a-8c70-d46af991292a/resource/c724ad59-cf6d-4cf8-a513-997e927260e2/download/portaria_gm_mma_1783_2026_dou.pdf"
+    },
+    "nota": "Vulnerável (VU) no anexo da Portaria GM/MMA 1.783/2026 (lista nacional da flora ameaçada vigente, de 26/10/2026, que revogou a 148/2022), conferido no PDF baixado em 09/12/2026 (linha 'Dipteryx alata VU'). Na lista anterior do CNCFlora/SiBBr (2014) estava LC. A ficha nova do CNCFlora e a Flora e Funga do Brasil não abriram (proteção anti-robô); o nome Dipteryx alata Vogel consta como aceito na lista do SiBBr (Flora do Brasil). Nativa e não endêmica: chega ao Paraguai, Peru e Bolívia (Sano et al., Plantas para o Futuro)."
+  },
+  "fatos": [
+    {
+      "id": "baru-01",
+      "categoria": "papel-ecologico",
+      "curto": "Dá frutos na estação seca, com a árvore quase sem folhas, e vira comida para aves, morcegos, macacos e roedores.",
+      "longo": "Os frutos amadurecem de julho a outubro, com o baruzeiro quase pelado. Por isso a Embrapa o considera uma espécie importante para a alimentação de aves, morcegos, primatas e roedores.",
+      "fontes": [
+        {
+          "titulo": "Embrapa – Plantas para o Futuro",
+          "url": "https://www.alice.cnptia.embrapa.br/bitstream/doc/1074669/1/baru.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Sano, Brito e Ribeiro (Embrapa Cerrados), capítulo do baru em Plantas para o Futuro – Centro-Oeste (MMA), PDF no Alice/Embrapa: frutos na estação seca, árvore quase sem folhas, julho a outubro, alimento de aves, quirópteros, primatas e roedores | validador: \"quando quase nada frutifica\" não está na fonte; texto ajustado ao que a Embrapa diz | validador 09/12: conferido na fonte"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/256660960/large.jpeg",
+          "alt": "Um baruzeiro isolado num terreno de terra avermelhada, com copa larga e densa de folhas verdes sob o céu azul. O tronco é único e reto, e ao fundo aparecem casas e capim.\n\nFoto: Fabrício Mil Homens Riella (CC BY), via iNaturalist: https://www.inaturalist.org/observations/148987054"
+        },
+        "bluesky": {
+          "principal": "🌳 Baru\n🔬 Dipteryx alata\n🌳 Cerrado\n🛡️ Vulnerável no Brasil\n\n💡 Dá frutos na estação seca, com a árvore quase sem folhas, e vira comida para aves, morcegos, macacos e roedores.",
+          "resposta": "📚 Fonte: Embrapa – Plantas para o Futuro\nhttps://www.alice.cnptia.embrapa.br/bitstream/doc/1074669/1/baru.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/153017\n📷 Fabrício Mil Homens Riella (CC BY)"
+        },
+        "x": "🌳 Baru (Dipteryx alata)\n\n💡 Dá frutos na estação seca, com a árvore quase sem folhas, e vira comida para aves, morcegos, macacos e roedores.",
+        "threads": "🌳 Baru\n🔬 Dipteryx alata\n🌳 Cerrado\n🛡️ Vulnerável no Brasil\n\n💡 Os frutos amadurecem de julho a outubro, com o baruzeiro quase pelado. Por isso a Embrapa o considera uma espécie importante para a alimentação de aves, morcegos, primatas e roedores.",
+        "mastodon": "🌳 Baru\n🔬 Dipteryx alata\n🌳 Cerrado\n🛡️ Vulnerável no Brasil\n\n💡 Os frutos amadurecem de julho a outubro, com o baruzeiro quase pelado. Por isso a Embrapa o considera uma espécie importante para a alimentação de aves, morcegos, primatas e roedores.\n\n#BiodiversidadeBrasileira #Árvores #Cerrado",
+        "instagram": "🌳 Baru\n🔬 Dipteryx alata\n🌳 Cerrado\n🛡️ Vulnerável no Brasil\n\n💡 Os frutos amadurecem de julho a outubro, com o baruzeiro quase pelado. Por isso a Embrapa o considera uma espécie importante para a alimentação de aves, morcegos, primatas e roedores.\n\n📚 Fontes:\nEmbrapa – Plantas para o Futuro: https://www.alice.cnptia.embrapa.br/bitstream/doc/1074669/1/baru.pdf\n📷 Fabrício Mil Homens Riella (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Cerrado"
+      }
+    },
+    {
+      "id": "baru-02",
+      "categoria": "papel-ecologico",
+      "curto": "Morcegos arrancam os frutos e os levam para comer em outro lugar, espalhando as sementes pelo caminho.",
+      "longo": "Além de cair por gravidade, o fruto do baru é levado por morcegos até seus poleiros de alimentação, onde a semente acaba no chão. O gado também ajuda: come o fruto e larga o caroço nos pastos e onde descansa para ruminar.",
+      "fontes": [
+        {
+          "titulo": "Embrapa – Plantas para o Futuro",
+          "url": "https://www.alice.cnptia.embrapa.br/bitstream/doc/1074669/1/baru.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Sano et al. (Plantas para o Futuro), aspectos ecológicos: dispersão barocórica e zoocórica; morcegos levam frutos ao pouso de alimentação; bovinos eliminam o caroço (Macedo et al. 2000) | validador 09/12: conferido na fonte"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/648282190/large.jpg",
+          "alt": "Galhos de um baruzeiro carregados de frutos marrons e arredondados, pendurados em cachos entre folhas compostas verdes e amareladas, com o céu claro ao fundo.\n\nFoto: Wallace Carneiro Almeida (CC BY), via iNaturalist: https://www.inaturalist.org/observations/355480643"
+        },
+        "bluesky": {
+          "principal": "🌳 Baru\n🔬 Dipteryx alata\n🌳 Cerrado\n🛡️ Vulnerável no Brasil\n\n💡 Morcegos arrancam os frutos e os levam para comer em outro lugar, espalhando as sementes pelo caminho.",
+          "resposta": "📚 Fonte: Embrapa – Plantas para o Futuro\nhttps://www.alice.cnptia.embrapa.br/bitstream/doc/1074669/1/baru.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/153017\n📷 Wallace Carneiro Almeida (CC BY)"
+        },
+        "x": "🌳 Baru (Dipteryx alata)\n\n💡 Morcegos arrancam os frutos e os levam para comer em outro lugar, espalhando as sementes pelo caminho.",
+        "threads": "🌳 Baru\n🔬 Dipteryx alata\n🌳 Cerrado\n🛡️ Vulnerável no Brasil\n\n💡 Além de cair por gravidade, o fruto do baru é levado por morcegos até seus poleiros de alimentação, onde a semente acaba no chão. O gado também ajuda: come o fruto e larga o caroço nos pastos e onde descansa para ruminar.",
+        "mastodon": "🌳 Baru\n🔬 Dipteryx alata\n🌳 Cerrado\n🛡️ Vulnerável no Brasil\n\n💡 Além de cair por gravidade, o fruto do baru é levado por morcegos até seus poleiros de alimentação, onde a semente acaba no chão. O gado também ajuda: come o fruto e larga o caroço nos pastos e onde descansa para ruminar.\n\n#BiodiversidadeBrasileira #Árvores #Cerrado",
+        "instagram": "🌳 Baru\n🔬 Dipteryx alata\n🌳 Cerrado\n🛡️ Vulnerável no Brasil\n\n💡 Além de cair por gravidade, o fruto do baru é levado por morcegos até seus poleiros de alimentação, onde a semente acaba no chão. O gado também ajuda: come o fruto e larga o caroço nos pastos e onde descansa para ruminar.\n\n📚 Fontes:\nEmbrapa – Plantas para o Futuro: https://www.alice.cnptia.embrapa.br/bitstream/doc/1074669/1/baru.pdf\n📷 Wallace Carneiro Almeida (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Cerrado"
+      }
+    },
+    {
+      "id": "baru-03",
+      "categoria": "papel-ecologico",
+      "curto": "Cutias comem a semente do baru, mas também enterram frutos em pontos escolhidos para comer depois.",
+      "longo": "Roedores como a cutia e aves como a arara-azul consomem a semente. As cutias, além disso, enterram frutos em pontos estratégicos para comer depois. Já os primatas, inclusive os humanos, comem polpa e semente e são mais predadores que dispersores.",
+      "fontes": [
+        {
+          "titulo": "Embrapa – Plantas para o Futuro",
+          "url": "https://www.alice.cnptia.embrapa.br/bitstream/doc/1074669/1/baru.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Sano et al.: arara-azul (Pinho 1998) e cutia consomem a semente e enterram o fruto (Macedo et al. 2000); primatas mais predadores que dispersores | validador 09/12: conferido na fonte"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/637797706/large.jpg",
+          "alt": "Close de um cacho de flores de baru: pétalas brancas com um toque rosado no centro e muitos botões verdes e arredondados ainda fechados.\n\nFoto: Paulo C. O. Cunha (CC BY), via iNaturalist: https://www.inaturalist.org/observations/349617088"
+        },
+        "bluesky": {
+          "principal": "🌳 Baru\n🔬 Dipteryx alata\n🌳 Cerrado\n🛡️ Vulnerável no Brasil\n\n💡 Cutias comem a semente do baru, mas também enterram frutos em pontos escolhidos para comer depois.",
+          "resposta": "📚 Fonte: Embrapa – Plantas para o Futuro\nhttps://www.alice.cnptia.embrapa.br/bitstream/doc/1074669/1/baru.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/153017\n📷 Paulo C. O. Cunha (CC BY)"
+        },
+        "x": "🌳 Baru (Dipteryx alata)\n\n💡 Cutias comem a semente do baru, mas também enterram frutos em pontos escolhidos para comer depois.",
+        "threads": "🌳 Baru\n🔬 Dipteryx alata\n🌳 Cerrado\n🛡️ Vulnerável no Brasil\n\n💡 Roedores como a cutia e aves como a arara-azul consomem a semente. As cutias, além disso, enterram frutos em pontos estratégicos para comer depois. Já os primatas, inclusive os humanos, comem polpa e semente e são mais predadores que dispersores.",
+        "mastodon": "🌳 Baru\n🔬 Dipteryx alata\n🌳 Cerrado\n🛡️ Vulnerável no Brasil\n\n💡 Roedores como a cutia e aves como a arara-azul consomem a semente. As cutias, além disso, enterram frutos em pontos estratégicos para comer depois. Já os primatas, inclusive os humanos, comem polpa e semente e são mais predadores que dispersores.\n\n#BiodiversidadeBrasileira #Árvores #Cerrado",
+        "instagram": "🌳 Baru\n🔬 Dipteryx alata\n🌳 Cerrado\n🛡️ Vulnerável no Brasil\n\n💡 Roedores como a cutia e aves como a arara-azul consomem a semente. As cutias, além disso, enterram frutos em pontos estratégicos para comer depois. Já os primatas, inclusive os humanos, comem polpa e semente e são mais predadores que dispersores.\n\n📚 Fontes:\nEmbrapa – Plantas para o Futuro: https://www.alice.cnptia.embrapa.br/bitstream/doc/1074669/1/baru.pdf\n📷 Paulo C. O. Cunha (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Cerrado"
+      }
+    },
+    {
+      "id": "baru-04",
+      "categoria": "recorde",
+      "curto": "Um só baruzeiro pode produzir até 5 mil frutos, mas nem todo ano ele frutifica.",
+      "longo": "A produção é irregular: há anos de muita safra e anos de pouca, e nem todas as árvores dão frutos anualmente. Cada fruto tem uma única semente, a castanha de baru.",
+      "fontes": [
+        {
+          "titulo": "Embrapa – Plantas para o Futuro",
+          "url": "https://www.alice.cnptia.embrapa.br/bitstream/doc/1074669/1/baru.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Sano et al.: produção pode chegar a 5000 unidades por planta, irregular (Sano e Vivaldi 1996; Brito 2004); uma única semente por fruto (Melhem 1974) | validador 09/12: conferido na fonte"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/762735583/large.jpg",
+          "alt": "Uma folha composta de baru vista de cima, com vários folíolos verdes e alongados presos a um eixo central, sobre o chão de folhas secas e samambaias.\n\nFoto: Thomaz Ricardo Favreto Sinani (CC BY), via iNaturalist: https://www.inaturalist.org/observations/413257745"
+        },
+        "bluesky": {
+          "principal": "🌳 Baru\n🔬 Dipteryx alata\n🌳 Cerrado\n🛡️ Vulnerável no Brasil\n\n💡 Um só baruzeiro pode produzir até 5 mil frutos, mas nem todo ano ele frutifica.",
+          "resposta": "📚 Fonte: Embrapa – Plantas para o Futuro\nhttps://www.alice.cnptia.embrapa.br/bitstream/doc/1074669/1/baru.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/153017\n📷 Thomaz Ricardo Favreto Sinani (CC BY)"
+        },
+        "x": "🌳 Baru (Dipteryx alata)\n\n💡 Um só baruzeiro pode produzir até 5 mil frutos, mas nem todo ano ele frutifica.",
+        "threads": "🌳 Baru\n🔬 Dipteryx alata\n🌳 Cerrado\n🛡️ Vulnerável no Brasil\n\n💡 A produção é irregular: há anos de muita safra e anos de pouca, e nem todas as árvores dão frutos anualmente. Cada fruto tem uma única semente, a castanha de baru.",
+        "mastodon": "🌳 Baru\n🔬 Dipteryx alata\n🌳 Cerrado\n🛡️ Vulnerável no Brasil\n\n💡 A produção é irregular: há anos de muita safra e anos de pouca, e nem todas as árvores dão frutos anualmente. Cada fruto tem uma única semente, a castanha de baru.\n\n#BiodiversidadeBrasileira #Árvores #Cerrado",
+        "instagram": "🌳 Baru\n🔬 Dipteryx alata\n🌳 Cerrado\n🛡️ Vulnerável no Brasil\n\n💡 A produção é irregular: há anos de muita safra e anos de pouca, e nem todas as árvores dão frutos anualmente. Cada fruto tem uma única semente, a castanha de baru.\n\n📚 Fontes:\nEmbrapa – Plantas para o Futuro: https://www.alice.cnptia.embrapa.br/bitstream/doc/1074669/1/baru.pdf\n📷 Thomaz Ricardo Favreto Sinani (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Cerrado"
+      }
+    },
+    {
+      "id": "baru-05",
+      "categoria": "reproducao",
+      "curto": "As flores abrem antes das 6 da manhã, duram cerca de 10 horas e recebem a visita de 34 espécies de abelhas.",
+      "longo": "Abelhas fizeram 97,3% das visitas matutinas às flores, mas a polinizadora principal é a mamangava Xylocopa suspecta, que leva pólen de uma árvore a outra. A abelha-europeia visita muito, porém fica na mesma copa.",
+      "fontes": [
+        {
+          "titulo": "Embrapa – Plantas para o Futuro",
+          "url": "https://www.alice.cnptia.embrapa.br/bitstream/doc/1074669/1/baru.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Sano et al.: flores abrem antes das 6 h e duram ~10 h; 5 famílias, 32 gêneros e 34 espécies de abelhas (Damasceno 1998); 97,3% das visitas por abelhas; Xylocopa suspecta polinizador efetivo, Apis mellifera fica na mesma copa (Oliveira e Sigrist 2008)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/256660960/large.jpeg",
+          "alt": "Um baruzeiro isolado num terreno de terra avermelhada, com copa larga e densa de folhas verdes sob o céu azul. O tronco é único e reto, e ao fundo aparecem casas e capim.\n\nFoto: Fabrício Mil Homens Riella (CC BY), via iNaturalist: https://www.inaturalist.org/observations/148987054"
+        },
+        "bluesky": {
+          "principal": "🌳 Baru\n🔬 Dipteryx alata\n🌳 Cerrado\n🛡️ Vulnerável no Brasil\n\n💡 As flores abrem antes das 6 da manhã, duram cerca de 10 horas e recebem a visita de 34 espécies de abelhas.",
+          "resposta": "📚 Fonte: Embrapa – Plantas para o Futuro\nhttps://www.alice.cnptia.embrapa.br/bitstream/doc/1074669/1/baru.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/153017\n📷 Fabrício Mil Homens Riella (CC BY)"
+        },
+        "x": "🌳 Baru (Dipteryx alata)\n\n💡 As flores abrem antes das 6 da manhã, duram cerca de 10 horas e recebem a visita de 34 espécies de abelhas.",
+        "threads": "🌳 Baru\n🔬 Dipteryx alata\n🌳 Cerrado\n🛡️ Vulnerável no Brasil\n\n💡 Abelhas fizeram 97,3% das visitas matutinas às flores, mas a polinizadora principal é a mamangava Xylocopa suspecta, que leva pólen de uma árvore a outra. A abelha-europeia visita muito, porém fica na mesma copa.",
+        "mastodon": "🌳 Baru\n🔬 Dipteryx alata\n🌳 Cerrado\n🛡️ Vulnerável no Brasil\n\n💡 Abelhas fizeram 97,3% das visitas matutinas às flores, mas a polinizadora principal é a mamangava Xylocopa suspecta, que leva pólen de uma árvore a outra. A abelha-europeia visita muito, porém fica na mesma copa.\n\n#BiodiversidadeBrasileira #Árvores #Cerrado",
+        "instagram": "🌳 Baru\n🔬 Dipteryx alata\n🌳 Cerrado\n🛡️ Vulnerável no Brasil\n\n💡 Abelhas fizeram 97,3% das visitas matutinas às flores, mas a polinizadora principal é a mamangava Xylocopa suspecta, que leva pólen de uma árvore a outra. A abelha-europeia visita muito, porém fica na mesma copa.\n\n📚 Fontes:\nEmbrapa – Plantas para o Futuro: https://www.alice.cnptia.embrapa.br/bitstream/doc/1074669/1/baru.pdf\n📷 Fabrício Mil Homens Riella (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Cerrado"
+      }
+    },
+    {
+      "id": "baru-06",
+      "categoria": "aparencia",
+      "curto": "Tem em média 15 metros e pode passar de 25; o nome alata, 'alada', vem das folhas com o eixo achatado como asa.",
+      "longo": "As folhas são compostas, com 7 a 12 folíolos presos a um eixo com abas laterais, a 'raque alada' que deu o nome à espécie. O tronco é cinza-claro ou creme e às vezes solta placas.",
+      "fontes": [
+        {
+          "titulo": "Embrapa – Plantas para o Futuro",
+          "url": "https://www.alice.cnptia.embrapa.br/bitstream/doc/1074669/1/baru.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Sano et al., características botânicas: altura média 15 m, mais de 25 m; raque alada originou o nome; 7 a 12 folíolos; tronco cinza-claro/creme com placas descamantes"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/648282190/large.jpg",
+          "alt": "Galhos de um baruzeiro carregados de frutos marrons e arredondados, pendurados em cachos entre folhas compostas verdes e amareladas, com o céu claro ao fundo.\n\nFoto: Wallace Carneiro Almeida (CC BY), via iNaturalist: https://www.inaturalist.org/observations/355480643"
+        },
+        "bluesky": {
+          "principal": "🌳 Baru\n🔬 Dipteryx alata\n🌳 Cerrado\n🛡️ Vulnerável no Brasil\n\n💡 Tem em média 15 metros e pode passar de 25; o nome alata, 'alada', vem das folhas com o eixo achatado como asa.",
+          "resposta": "📚 Fonte: Embrapa – Plantas para o Futuro\nhttps://www.alice.cnptia.embrapa.br/bitstream/doc/1074669/1/baru.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/153017\n📷 Wallace Carneiro Almeida (CC BY)"
+        },
+        "x": "🌳 Baru (Dipteryx alata)\n\n💡 Tem em média 15 metros e pode passar de 25; o nome alata, 'alada', vem das folhas com o eixo achatado como asa.",
+        "threads": "🌳 Baru\n🔬 Dipteryx alata\n🌳 Cerrado\n🛡️ Vulnerável no Brasil\n\n💡 As folhas são compostas, com 7 a 12 folíolos presos a um eixo com abas laterais, a 'raque alada' que deu o nome à espécie. O tronco é cinza-claro ou creme e às vezes solta placas.",
+        "mastodon": "🌳 Baru\n🔬 Dipteryx alata\n🌳 Cerrado\n🛡️ Vulnerável no Brasil\n\n💡 As folhas são compostas, com 7 a 12 folíolos presos a um eixo com abas laterais, a 'raque alada' que deu o nome à espécie. O tronco é cinza-claro ou creme e às vezes solta placas.\n\n#BiodiversidadeBrasileira #Árvores #Cerrado",
+        "instagram": "🌳 Baru\n🔬 Dipteryx alata\n🌳 Cerrado\n🛡️ Vulnerável no Brasil\n\n💡 As folhas são compostas, com 7 a 12 folíolos presos a um eixo com abas laterais, a 'raque alada' que deu o nome à espécie. O tronco é cinza-claro ou creme e às vezes solta placas.\n\n📚 Fontes:\nEmbrapa – Plantas para o Futuro: https://www.alice.cnptia.embrapa.br/bitstream/doc/1074669/1/baru.pdf\n📷 Wallace Carneiro Almeida (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Cerrado"
+      }
+    },
+    {
+      "id": "baru-07",
+      "categoria": "conservacao",
+      "curto": "Desde outubro de 2026, o baru está na lista oficial da flora ameaçada do Brasil, como vulnerável.",
+      "longo": "A Portaria GM/MMA 1.783/2026 incluiu o baru como vulnerável (VU). Outras espécies do mesmo gênero também entraram, como Dipteryx odorata e D. ferrea, vulneráveis, e duas em perigo.",
+      "fontes": [
+        {
+          "titulo": "Portaria GM/MMA 1.783/2026",
+          "url": "https://dados.mma.gov.br/dataset/41a79b71-445f-4a6a-8c70-d46af991292a/resource/c724ad59-cf6d-4cf8-a513-997e927260e2/download/portaria_gm_mma_1783_2026_dou.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "anexo da portaria (PDF): Dipteryx alata VU, D. ferrea VU, D. odorata VU, D. hermetopascoaliana EN, D. micrantha EN"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/637797706/large.jpg",
+          "alt": "Close de um cacho de flores de baru: pétalas brancas com um toque rosado no centro e muitos botões verdes e arredondados ainda fechados.\n\nFoto: Paulo C. O. Cunha (CC BY), via iNaturalist: https://www.inaturalist.org/observations/349617088"
+        },
+        "bluesky": {
+          "principal": "🌳 Baru\n🔬 Dipteryx alata\n🌳 Cerrado\n🛡️ Vulnerável no Brasil\n\n💡 Desde outubro de 2026, o baru está na lista oficial da flora ameaçada do Brasil, como vulnerável.",
+          "resposta": "📚 Fonte: Portaria GM/MMA 1.783/2026\nhttps://dados.mma.gov.br/dataset/41a79b71-445f-4a6a-8c70-d46af991292a/resource/c724ad59-cf6d-4cf8-a513-997e927260e2/download/portaria_gm_mma_1783_2026_dou.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/153017\n📷 Paulo C. O. Cunha (CC BY)"
+        },
+        "x": "🌳 Baru (Dipteryx alata)\n\n💡 Desde outubro de 2026, o baru está na lista oficial da flora ameaçada do Brasil, como vulnerável.",
+        "threads": "🌳 Baru\n🔬 Dipteryx alata\n🌳 Cerrado\n🛡️ Vulnerável no Brasil\n\n💡 A Portaria GM/MMA 1.783/2026 incluiu o baru como vulnerável (VU). Outras espécies do mesmo gênero também entraram, como Dipteryx odorata e D. ferrea, vulneráveis, e duas em perigo.",
+        "mastodon": "🌳 Baru\n🔬 Dipteryx alata\n🌳 Cerrado\n🛡️ Vulnerável no Brasil\n\n💡 A Portaria GM/MMA 1.783/2026 incluiu o baru como vulnerável (VU). Outras espécies do mesmo gênero também entraram, como Dipteryx odorata e D. ferrea, vulneráveis, e duas em perigo.\n\n#BiodiversidadeBrasileira #Árvores #Cerrado",
+        "instagram": "🌳 Baru\n🔬 Dipteryx alata\n🌳 Cerrado\n🛡️ Vulnerável no Brasil\n\n💡 A Portaria GM/MMA 1.783/2026 incluiu o baru como vulnerável (VU). Outras espécies do mesmo gênero também entraram, como Dipteryx odorata e D. ferrea, vulneráveis, e duas em perigo.\n\n📚 Fontes:\nPortaria GM/MMA 1.783/2026: https://dados.mma.gov.br/dataset/41a79b71-445f-4a6a-8c70-d46af991292a/resource/c724ad59-cf6d-4cf8-a513-997e927260e2/download/portaria_gm_mma_1783_2026_dou.pdf\n📷 Paulo C. O. Cunha (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Cerrado"
+      }
+    },
+    {
+      "id": "baru-08",
+      "categoria": "habitat",
+      "curto": "Os baruzeiros que mais produzem frutos costumam estar no meio de pastos, poupados para dar sombra ao gado.",
+      "longo": "Muitos foram deixados de pé por causa da madeira difícil de cortar e para alimentar e abrigar o gado. Sob a copa, o capim braquiária tinha mais nutrientes nas folhas do que em áreas sem árvores.",
+      "fontes": [
+        {
+          "titulo": "Embrapa – Plantas para o Futuro",
+          "url": "https://www.alice.cnptia.embrapa.br/bitstream/doc/1074669/1/baru.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Sano et al.: árvores mais produtivas nas pastagens (Brito 2004), deixadas para o gado ou pela madeira dura, sombra e ciclagem de nutrientes; braquiária sob baruzeiro com mais nutrientes foliares (Oliveira 1999)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/762735583/large.jpg",
+          "alt": "Uma folha composta de baru vista de cima, com vários folíolos verdes e alongados presos a um eixo central, sobre o chão de folhas secas e samambaias.\n\nFoto: Thomaz Ricardo Favreto Sinani (CC BY), via iNaturalist: https://www.inaturalist.org/observations/413257745"
+        },
+        "bluesky": {
+          "principal": "🌳 Baru\n🔬 Dipteryx alata\n🌳 Cerrado\n🛡️ Vulnerável no Brasil\n\n💡 Os baruzeiros que mais produzem frutos costumam estar no meio de pastos, poupados para dar sombra ao gado.",
+          "resposta": "📚 Fonte: Embrapa – Plantas para o Futuro\nhttps://www.alice.cnptia.embrapa.br/bitstream/doc/1074669/1/baru.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/153017\n📷 Thomaz Ricardo Favreto Sinani (CC BY)"
+        },
+        "x": "🌳 Baru (Dipteryx alata)\n\n💡 Os baruzeiros que mais produzem frutos costumam estar no meio de pastos, poupados para dar sombra ao gado.",
+        "threads": "🌳 Baru\n🔬 Dipteryx alata\n🌳 Cerrado\n🛡️ Vulnerável no Brasil\n\n💡 Muitos foram deixados de pé por causa da madeira difícil de cortar e para alimentar e abrigar o gado. Sob a copa, o capim braquiária tinha mais nutrientes nas folhas do que em áreas sem árvores.",
+        "mastodon": "🌳 Baru\n🔬 Dipteryx alata\n🌳 Cerrado\n🛡️ Vulnerável no Brasil\n\n💡 Muitos foram deixados de pé por causa da madeira difícil de cortar e para alimentar e abrigar o gado. Sob a copa, o capim braquiária tinha mais nutrientes nas folhas do que em áreas sem árvores.\n\n#BiodiversidadeBrasileira #Árvores #Cerrado",
+        "instagram": "🌳 Baru\n🔬 Dipteryx alata\n🌳 Cerrado\n🛡️ Vulnerável no Brasil\n\n💡 Muitos foram deixados de pé por causa da madeira difícil de cortar e para alimentar e abrigar o gado. Sob a copa, o capim braquiária tinha mais nutrientes nas folhas do que em áreas sem árvores.\n\n📚 Fontes:\nEmbrapa – Plantas para o Futuro: https://www.alice.cnptia.embrapa.br/bitstream/doc/1074669/1/baru.pdf\n📷 Thomaz Ricardo Favreto Sinani (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Cerrado"
+      }
+    },
+    {
+      "id": "baru-09",
+      "categoria": "cultura",
+      "curto": "A castanha tem cerca de 40% de gordura e 30% de proteína, e deve ser torrada antes de comer.",
+      "longo": "Torrar ou cozinhar reduz substâncias que atrapalham a digestão, como o inibidor de tripsina. A castanha de baru torrada entra em paçoca, pé-de-moleque, rapadura, barras de cereais e pesto, no lugar de amendoim, castanha-de-caju ou nozes.",
+      "fontes": [
+        {
+          "titulo": "Embrapa – Plantas para o Futuro",
+          "url": "https://www.alice.cnptia.embrapa.br/bitstream/doc/1074669/1/baru.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Sano et al.: 40,2% lipídios, 29,6% proteínas, 27,3% carboidratos (Vallilo et al. 1990); deve ser torrada ou cozida para reduzir o inibidor de tripsina; receitas e substituição de amendoim, caju e nozes; pesto"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/256660960/large.jpeg",
+          "alt": "Um baruzeiro isolado num terreno de terra avermelhada, com copa larga e densa de folhas verdes sob o céu azul. O tronco é único e reto, e ao fundo aparecem casas e capim.\n\nFoto: Fabrício Mil Homens Riella (CC BY), via iNaturalist: https://www.inaturalist.org/observations/148987054"
+        },
+        "bluesky": {
+          "principal": "🌳 Baru\n🔬 Dipteryx alata\n🌳 Cerrado\n🛡️ Vulnerável no Brasil\n\n💡 A castanha tem cerca de 40% de gordura e 30% de proteína, e deve ser torrada antes de comer.",
+          "resposta": "📚 Fonte: Embrapa – Plantas para o Futuro\nhttps://www.alice.cnptia.embrapa.br/bitstream/doc/1074669/1/baru.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/153017\n📷 Fabrício Mil Homens Riella (CC BY)"
+        },
+        "x": "🌳 Baru (Dipteryx alata)\n\n💡 A castanha tem cerca de 40% de gordura e 30% de proteína, e deve ser torrada antes de comer.",
+        "threads": "🌳 Baru\n🔬 Dipteryx alata\n🌳 Cerrado\n🛡️ Vulnerável no Brasil\n\n💡 Torrar ou cozinhar reduz substâncias que atrapalham a digestão, como o inibidor de tripsina. A castanha de baru torrada entra em paçoca, pé-de-moleque, rapadura, barras de cereais e pesto, no lugar de amendoim, castanha-de-caju ou nozes.",
+        "mastodon": "🌳 Baru\n🔬 Dipteryx alata\n🌳 Cerrado\n🛡️ Vulnerável no Brasil\n\n💡 Torrar ou cozinhar reduz substâncias que atrapalham a digestão, como o inibidor de tripsina. A castanha de baru torrada entra em paçoca, pé-de-moleque, rapadura, barras de cereais e pesto, no lugar de amendoim, castanha-de-caju ou nozes.\n\n#BiodiversidadeBrasileira #Árvores #Cerrado",
+        "instagram": "🌳 Baru\n🔬 Dipteryx alata\n🌳 Cerrado\n🛡️ Vulnerável no Brasil\n\n💡 Torrar ou cozinhar reduz substâncias que atrapalham a digestão, como o inibidor de tripsina. A castanha de baru torrada entra em paçoca, pé-de-moleque, rapadura, barras de cereais e pesto, no lugar de amendoim, castanha-de-caju ou nozes.\n\n📚 Fontes:\nEmbrapa – Plantas para o Futuro: https://www.alice.cnptia.embrapa.br/bitstream/doc/1074669/1/baru.pdf\n📷 Fabrício Mil Homens Riella (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Cerrado"
+      }
+    },
+    {
+      "id": "baru-10",
+      "categoria": "curiosidade",
+      "curto": "A polpa do fruto, misturada à massa de bolo, deixa tudo escuro, com cara de bolo de chocolate.",
+      "longo": "A polpa do baru pode ser comida crua e é rica em amido, fibras e açúcar. Também já foi testada em pão integral e em barras de cereais, e serve para fermentar bebidas, como a cachaça de baru.",
+      "fontes": [
+        {
+          "titulo": "Embrapa – Plantas para o Futuro",
+          "url": "https://www.alice.cnptia.embrapa.br/bitstream/doc/1074669/1/baru.pdf"
+        },
+        {
+          "titulo": "MAPA – Boas práticas do baru",
+          "url": "https://www.gov.br/agricultura/pt-br/assuntos/sustentabilidade/organicos/arquivos-publicacoes-organicos/boas_praticas_de_manejo_para_o_extrativismo_sustentavel_organico_do_baru.pdf/@@download/file"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Sano et al.: polpa no bolo 'aparentando chocolate', amido 38%, fibra 29,5%, açúcar 20,2%, pão integral, barra de cereais, fermentação; MAPA (boas práticas): cachaça de baru da polpa fermentada"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/648282190/large.jpg",
+          "alt": "Galhos de um baruzeiro carregados de frutos marrons e arredondados, pendurados em cachos entre folhas compostas verdes e amareladas, com o céu claro ao fundo.\n\nFoto: Wallace Carneiro Almeida (CC BY), via iNaturalist: https://www.inaturalist.org/observations/355480643"
+        },
+        "bluesky": {
+          "principal": "🌳 Baru\n🔬 Dipteryx alata\n🌳 Cerrado\n🛡️ Vulnerável no Brasil\n\n💡 A polpa do fruto, misturada à massa de bolo, deixa tudo escuro, com cara de bolo de chocolate.",
+          "resposta": "📚 Fonte: Embrapa – Plantas para o Futuro\nhttps://www.alice.cnptia.embrapa.br/bitstream/doc/1074669/1/baru.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/153017\n📷 Wallace Carneiro Almeida (CC BY)"
+        },
+        "x": "🌳 Baru (Dipteryx alata)\n\n💡 A polpa do fruto, misturada à massa de bolo, deixa tudo escuro, com cara de bolo de chocolate.",
+        "threads": "🌳 Baru\n🔬 Dipteryx alata\n🌳 Cerrado\n🛡️ Vulnerável no Brasil\n\n💡 A polpa do baru pode ser comida crua e é rica em amido, fibras e açúcar. Também já foi testada em pão integral e em barras de cereais, e serve para fermentar bebidas, como a cachaça de baru.",
+        "mastodon": "🌳 Baru\n🔬 Dipteryx alata\n🌳 Cerrado\n🛡️ Vulnerável no Brasil\n\n💡 A polpa do baru pode ser comida crua e é rica em amido, fibras e açúcar. Também já foi testada em pão integral e em barras de cereais, e serve para fermentar bebidas, como a cachaça de baru.\n\n#BiodiversidadeBrasileira #Árvores #Cerrado",
+        "instagram": "🌳 Baru\n🔬 Dipteryx alata\n🌳 Cerrado\n🛡️ Vulnerável no Brasil\n\n💡 A polpa do baru pode ser comida crua e é rica em amido, fibras e açúcar. Também já foi testada em pão integral e em barras de cereais, e serve para fermentar bebidas, como a cachaça de baru.\n\n📚 Fontes:\nEmbrapa – Plantas para o Futuro: https://www.alice.cnptia.embrapa.br/bitstream/doc/1074669/1/baru.pdf\nMAPA – Boas práticas do baru: https://www.gov.br/agricultura/pt-br/assuntos/sustentabilidade/organicos/arquivos-publicacoes-organicos/boas_praticas_de_manejo_para_o_extrativismo_sustentavel_organico_do_baru.pdf/@@download/file\n📷 Wallace Carneiro Almeida (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Cerrado"
+      }
+    },
+    {
+      "id": "baru-11",
+      "categoria": "curiosidade",
+      "curto": "A madeira é muito densa, com 1,1 grama por cm³, e resiste ao ataque de fungos e cupins.",
+      "longo": "Com densidade de 1,1 g/cm³, a madeira do baru é compacta e durável. Por isso já foi usada em postes, mourões, dormentes, vigas e carrocerias.",
+      "fontes": [
+        {
+          "titulo": "Embrapa – Plantas para o Futuro",
+          "url": "https://www.alice.cnptia.embrapa.br/bitstream/doc/1074669/1/baru.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Sano et al.: densidade 1,1 g/cm³, alta durabilidade, resistência a fungos e cupins, usos em estacas, postes, moirões, dormentes, construção, carrocerias"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/637797706/large.jpg",
+          "alt": "Close de um cacho de flores de baru: pétalas brancas com um toque rosado no centro e muitos botões verdes e arredondados ainda fechados.\n\nFoto: Paulo C. O. Cunha (CC BY), via iNaturalist: https://www.inaturalist.org/observations/349617088"
+        },
+        "bluesky": {
+          "principal": "🌳 Baru\n🔬 Dipteryx alata\n🌳 Cerrado\n🛡️ Vulnerável no Brasil\n\n💡 A madeira é muito densa, com 1,1 grama por cm³, e resiste ao ataque de fungos e cupins.",
+          "resposta": "📚 Fonte: Embrapa – Plantas para o Futuro\nhttps://www.alice.cnptia.embrapa.br/bitstream/doc/1074669/1/baru.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/153017\n📷 Paulo C. O. Cunha (CC BY)"
+        },
+        "x": "🌳 Baru (Dipteryx alata)\n\n💡 A madeira é muito densa, com 1,1 grama por cm³, e resiste ao ataque de fungos e cupins.",
+        "threads": "🌳 Baru\n🔬 Dipteryx alata\n🌳 Cerrado\n🛡️ Vulnerável no Brasil\n\n💡 Com densidade de 1,1 g/cm³, a madeira do baru é compacta e durável. Por isso já foi usada em postes, mourões, dormentes, vigas e carrocerias.",
+        "mastodon": "🌳 Baru\n🔬 Dipteryx alata\n🌳 Cerrado\n🛡️ Vulnerável no Brasil\n\n💡 Com densidade de 1,1 g/cm³, a madeira do baru é compacta e durável. Por isso já foi usada em postes, mourões, dormentes, vigas e carrocerias.\n\n#BiodiversidadeBrasileira #Árvores #Cerrado",
+        "instagram": "🌳 Baru\n🔬 Dipteryx alata\n🌳 Cerrado\n🛡️ Vulnerável no Brasil\n\n💡 Com densidade de 1,1 g/cm³, a madeira do baru é compacta e durável. Por isso já foi usada em postes, mourões, dormentes, vigas e carrocerias.\n\n📚 Fontes:\nEmbrapa – Plantas para o Futuro: https://www.alice.cnptia.embrapa.br/bitstream/doc/1074669/1/baru.pdf\n📷 Paulo C. O. Cunha (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Cerrado"
+      }
+    },
+    {
+      "id": "baru-12",
+      "categoria": "reproducao",
+      "curto": "A florada dura meses porque, a cada dia, só cerca de 10% dos botões de cada cacho se abrem.",
+      "longo": "O baru floresce de novembro a fevereiro, na estação chuvosa. Cada cacho pode ter de 200 a mil flores pequenas e brancas, que se abrem aos poucos ao longo dessa temporada.",
+      "fontes": [
+        {
+          "titulo": "Embrapa – Plantas para o Futuro",
+          "url": "https://www.alice.cnptia.embrapa.br/bitstream/doc/1074669/1/baru.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Sano et al.: floração de novembro a fevereiro; baixa taxa (10%) de abertura diária dos botões por panícula; panícula com 200 a 1000 flores; corola alva"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/762735583/large.jpg",
+          "alt": "Uma folha composta de baru vista de cima, com vários folíolos verdes e alongados presos a um eixo central, sobre o chão de folhas secas e samambaias.\n\nFoto: Thomaz Ricardo Favreto Sinani (CC BY), via iNaturalist: https://www.inaturalist.org/observations/413257745"
+        },
+        "bluesky": {
+          "principal": "🌳 Baru\n🔬 Dipteryx alata\n🌳 Cerrado\n🛡️ Vulnerável no Brasil\n\n💡 A florada dura meses porque, a cada dia, só cerca de 10% dos botões de cada cacho se abrem.",
+          "resposta": "📚 Fonte: Embrapa – Plantas para o Futuro\nhttps://www.alice.cnptia.embrapa.br/bitstream/doc/1074669/1/baru.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/153017\n📷 Thomaz Ricardo Favreto Sinani (CC BY)"
+        },
+        "x": "🌳 Baru (Dipteryx alata)\n\n💡 A florada dura meses porque, a cada dia, só cerca de 10% dos botões de cada cacho se abrem.",
+        "threads": "🌳 Baru\n🔬 Dipteryx alata\n🌳 Cerrado\n🛡️ Vulnerável no Brasil\n\n💡 O baru floresce de novembro a fevereiro, na estação chuvosa. Cada cacho pode ter de 200 a mil flores pequenas e brancas, que se abrem aos poucos ao longo dessa temporada.",
+        "mastodon": "🌳 Baru\n🔬 Dipteryx alata\n🌳 Cerrado\n🛡️ Vulnerável no Brasil\n\n💡 O baru floresce de novembro a fevereiro, na estação chuvosa. Cada cacho pode ter de 200 a mil flores pequenas e brancas, que se abrem aos poucos ao longo dessa temporada.\n\n#BiodiversidadeBrasileira #Árvores #Cerrado",
+        "instagram": "🌳 Baru\n🔬 Dipteryx alata\n🌳 Cerrado\n🛡️ Vulnerável no Brasil\n\n💡 O baru floresce de novembro a fevereiro, na estação chuvosa. Cada cacho pode ter de 200 a mil flores pequenas e brancas, que se abrem aos poucos ao longo dessa temporada.\n\n📚 Fontes:\nEmbrapa – Plantas para o Futuro: https://www.alice.cnptia.embrapa.br/bitstream/doc/1074669/1/baru.pdf\n📷 Thomaz Ricardo Favreto Sinani (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Cerrado"
+      }
+    },
+    {
+      "id": "baru-13",
+      "categoria": "papel-ecologico",
+      "curto": "Cupins, formigas e besourinhos que limpam a polpa do fruto ajudam a semente a germinar melhor.",
+      "longo": "Esses insetos retiram a polpa e deixam só o caroço, que germina melhor que o fruto inteiro. Isso favorece o surgimento de novas mudas.",
+      "fontes": [
+        {
+          "titulo": "Embrapa – Plantas para o Futuro",
+          "url": "https://www.alice.cnptia.embrapa.br/bitstream/doc/1074669/1/baru.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Sano et al.: cupins, formigas e pequenos besouros retiram a polpa, caroços germinam melhor que frutos inteiros, favorecendo plântulas"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/256660960/large.jpeg",
+          "alt": "Um baruzeiro isolado num terreno de terra avermelhada, com copa larga e densa de folhas verdes sob o céu azul. O tronco é único e reto, e ao fundo aparecem casas e capim.\n\nFoto: Fabrício Mil Homens Riella (CC BY), via iNaturalist: https://www.inaturalist.org/observations/148987054"
+        },
+        "bluesky": {
+          "principal": "🌳 Baru\n🔬 Dipteryx alata\n🌳 Cerrado\n🛡️ Vulnerável no Brasil\n\n💡 Cupins, formigas e besourinhos que limpam a polpa do fruto ajudam a semente a germinar melhor.",
+          "resposta": "📚 Fonte: Embrapa – Plantas para o Futuro\nhttps://www.alice.cnptia.embrapa.br/bitstream/doc/1074669/1/baru.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/153017\n📷 Fabrício Mil Homens Riella (CC BY)"
+        },
+        "x": "🌳 Baru (Dipteryx alata)\n\n💡 Cupins, formigas e besourinhos que limpam a polpa do fruto ajudam a semente a germinar melhor.",
+        "threads": "🌳 Baru\n🔬 Dipteryx alata\n🌳 Cerrado\n🛡️ Vulnerável no Brasil\n\n💡 Esses insetos retiram a polpa e deixam só o caroço, que germina melhor que o fruto inteiro. Isso favorece o surgimento de novas mudas.",
+        "mastodon": "🌳 Baru\n🔬 Dipteryx alata\n🌳 Cerrado\n🛡️ Vulnerável no Brasil\n\n💡 Esses insetos retiram a polpa e deixam só o caroço, que germina melhor que o fruto inteiro. Isso favorece o surgimento de novas mudas.\n\n#BiodiversidadeBrasileira #Árvores #Cerrado",
+        "instagram": "🌳 Baru\n🔬 Dipteryx alata\n🌳 Cerrado\n🛡️ Vulnerável no Brasil\n\n💡 Esses insetos retiram a polpa e deixam só o caroço, que germina melhor que o fruto inteiro. Isso favorece o surgimento de novas mudas.\n\n📚 Fontes:\nEmbrapa – Plantas para o Futuro: https://www.alice.cnptia.embrapa.br/bitstream/doc/1074669/1/baru.pdf\n📷 Fabrício Mil Homens Riella (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Cerrado"
+      }
+    },
+    {
+      "id": "baru-14",
+      "categoria": "ciencia",
+      "curto": "A casca dura do fruto atrasa a germinação para até dois meses; sem ela, a semente brota em cerca de 5 dias.",
+      "longo": "O endocarpo lenhoso funciona como barreira física e retarda a germinação para 40 a 60 dias. Quando a semente é retirada do fruto, a germinação começa em 5 dias e atinge o pico em cerca de 10.",
+      "fontes": [
+        {
+          "titulo": "Embrapa – Plantas para o Futuro",
+          "url": "https://www.alice.cnptia.embrapa.br/bitstream/doc/1074669/1/baru.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Sano et al., propagação: endocarpo retarda a germinação para 40-60 dias (Filgueiras e Silva 1975); semente isolada germina em 5 dias, pico em 10 (Melhem 1974; Botezelli et al. 2000)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/648282190/large.jpg",
+          "alt": "Galhos de um baruzeiro carregados de frutos marrons e arredondados, pendurados em cachos entre folhas compostas verdes e amareladas, com o céu claro ao fundo.\n\nFoto: Wallace Carneiro Almeida (CC BY), via iNaturalist: https://www.inaturalist.org/observations/355480643"
+        },
+        "bluesky": {
+          "principal": "🌳 Baru\n🔬 Dipteryx alata\n🌳 Cerrado\n🛡️ Vulnerável no Brasil\n\n💡 A casca dura do fruto atrasa a germinação para até dois meses; sem ela, a semente brota em cerca de 5 dias.",
+          "resposta": "📚 Fonte: Embrapa – Plantas para o Futuro\nhttps://www.alice.cnptia.embrapa.br/bitstream/doc/1074669/1/baru.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/153017\n📷 Wallace Carneiro Almeida (CC BY)"
+        },
+        "x": "🌳 Baru (Dipteryx alata)\n\n💡 A casca dura do fruto atrasa a germinação para até dois meses; sem ela, a semente brota em cerca de 5 dias.",
+        "threads": "🌳 Baru\n🔬 Dipteryx alata\n🌳 Cerrado\n🛡️ Vulnerável no Brasil\n\n💡 O endocarpo lenhoso funciona como barreira física e retarda a germinação para 40 a 60 dias. Quando a semente é retirada do fruto, a germinação começa em 5 dias e atinge o pico em cerca de 10.",
+        "mastodon": "🌳 Baru\n🔬 Dipteryx alata\n🌳 Cerrado\n🛡️ Vulnerável no Brasil\n\n💡 O endocarpo lenhoso funciona como barreira física e retarda a germinação para 40 a 60 dias. Quando a semente é retirada do fruto, a germinação começa em 5 dias e atinge o pico em cerca de 10.\n\n#BiodiversidadeBrasileira #Árvores #Cerrado",
+        "instagram": "🌳 Baru\n🔬 Dipteryx alata\n🌳 Cerrado\n🛡️ Vulnerável no Brasil\n\n💡 O endocarpo lenhoso funciona como barreira física e retarda a germinação para 40 a 60 dias. Quando a semente é retirada do fruto, a germinação começa em 5 dias e atinge o pico em cerca de 10.\n\n📚 Fontes:\nEmbrapa – Plantas para o Futuro: https://www.alice.cnptia.embrapa.br/bitstream/doc/1074669/1/baru.pdf\n📷 Wallace Carneiro Almeida (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Cerrado"
+      }
+    },
+    {
+      "id": "baru-15",
+      "categoria": "conservacao",
+      "curto": "O Cerrado foi muito ocupado pela agricultura e restam poucas áreas protegidas com baru; o vale do Araguaia é prioritário.",
+      "longo": "A diversidade genética do baru ainda é alta, mas a ocupação agrícola intensa deixou áreas de conservação irrisórias. Com base em modelagem, pesquisadores apontaram o vale do rio Araguaia como prioridade, por concentrar muitas populações.",
+      "fontes": [
+        {
+          "titulo": "Embrapa – Plantas para o Futuro",
+          "url": "https://www.alice.cnptia.embrapa.br/bitstream/doc/1074669/1/baru.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Sano et al., situação de conservação: variabilidade genética alta; ocupação agrícola intensa e áreas de conservação 'irrisórias'; vale do Araguaia prioritário (Nabout et al. 2010)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/637797706/large.jpg",
+          "alt": "Close de um cacho de flores de baru: pétalas brancas com um toque rosado no centro e muitos botões verdes e arredondados ainda fechados.\n\nFoto: Paulo C. O. Cunha (CC BY), via iNaturalist: https://www.inaturalist.org/observations/349617088"
+        },
+        "bluesky": {
+          "principal": "🌳 Baru\n🔬 Dipteryx alata\n🌳 Cerrado\n🛡️ Vulnerável no Brasil\n\n💡 O Cerrado foi muito ocupado pela agricultura e restam poucas áreas protegidas com baru; o vale do Araguaia é prioritário.",
+          "resposta": "📚 Fonte: Embrapa – Plantas para o Futuro\nhttps://www.alice.cnptia.embrapa.br/bitstream/doc/1074669/1/baru.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/153017\n📷 Paulo C. O. Cunha (CC BY)"
+        },
+        "x": "🌳 Baru (Dipteryx alata)\n\n💡 O Cerrado foi muito ocupado pela agricultura e restam poucas áreas protegidas com baru; o vale do Araguaia é prioritário.",
+        "threads": "🌳 Baru\n🔬 Dipteryx alata\n🌳 Cerrado\n🛡️ Vulnerável no Brasil\n\n💡 A diversidade genética do baru ainda é alta, mas a ocupação agrícola intensa deixou áreas de conservação irrisórias. Com base em modelagem, pesquisadores apontaram o vale do rio Araguaia como prioridade, por concentrar muitas populações.",
+        "mastodon": "🌳 Baru\n🔬 Dipteryx alata\n🌳 Cerrado\n🛡️ Vulnerável no Brasil\n\n💡 A diversidade genética do baru ainda é alta, mas a ocupação agrícola intensa deixou áreas de conservação irrisórias. Com base em modelagem, pesquisadores apontaram o vale do rio Araguaia como prioridade, por concentrar muitas populações.\n\n#BiodiversidadeBrasileira #Árvores #Cerrado",
+        "instagram": "🌳 Baru\n🔬 Dipteryx alata\n🌳 Cerrado\n🛡️ Vulnerável no Brasil\n\n💡 A diversidade genética do baru ainda é alta, mas a ocupação agrícola intensa deixou áreas de conservação irrisórias. Com base em modelagem, pesquisadores apontaram o vale do rio Araguaia como prioridade, por concentrar muitas populações.\n\n📚 Fontes:\nEmbrapa – Plantas para o Futuro: https://www.alice.cnptia.embrapa.br/bitstream/doc/1074669/1/baru.pdf\n📷 Paulo C. O. Cunha (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Cerrado"
+      }
+    },
+    {
+      "id": "baru-16",
+      "categoria": "como-ajudar",
+      "curto": "Comprar baru de cooperativas de agroextrativistas ajuda a renda de quem conserva o Cerrado em pé.",
+      "longo": "A coleta e a venda do baru têm melhorado a renda de agroextrativistas e valorizado áreas nativas usadas de forma sustentável. O WWF-Brasil aponta o comércio justo e a transparência na cadeia como caminhos para fortalecer esse uso.",
+      "fontes": [
+        {
+          "titulo": "WWF-Brasil",
+          "url": "https://wwfbr.awsassets.panda.org/downloads/baru_versaof_por__2_.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WWF-Brasil e Conexsus, 'Baru: análise de riscos e oportunidades' (2021), apresentação: uso e comércio melhoram a renda dos agroextrativistas e contribuem para conservar áreas nativas; comércio justo, transparência e equidade"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/762735583/large.jpg",
+          "alt": "Uma folha composta de baru vista de cima, com vários folíolos verdes e alongados presos a um eixo central, sobre o chão de folhas secas e samambaias.\n\nFoto: Thomaz Ricardo Favreto Sinani (CC BY), via iNaturalist: https://www.inaturalist.org/observations/413257745"
+        },
+        "bluesky": {
+          "principal": "🌳 Baru\n🔬 Dipteryx alata\n🌳 Cerrado\n🛡️ Vulnerável no Brasil\n\n💡 Comprar baru de cooperativas de agroextrativistas ajuda a renda de quem conserva o Cerrado em pé.",
+          "resposta": "📚 Fonte: WWF-Brasil\nhttps://wwfbr.awsassets.panda.org/downloads/baru_versaof_por__2_.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/153017\n📷 Thomaz Ricardo Favreto Sinani (CC BY)"
+        },
+        "x": "🌳 Baru (Dipteryx alata)\n\n💡 Comprar baru de cooperativas de agroextrativistas ajuda a renda de quem conserva o Cerrado em pé.",
+        "threads": "🌳 Baru\n🔬 Dipteryx alata\n🌳 Cerrado\n🛡️ Vulnerável no Brasil\n\n💡 A coleta e a venda do baru têm melhorado a renda de agroextrativistas e valorizado áreas nativas usadas de forma sustentável. O WWF-Brasil aponta o comércio justo e a transparência na cadeia como caminhos para fortalecer esse uso.",
+        "mastodon": "🌳 Baru\n🔬 Dipteryx alata\n🌳 Cerrado\n🛡️ Vulnerável no Brasil\n\n💡 A coleta e a venda do baru têm melhorado a renda de agroextrativistas e valorizado áreas nativas usadas de forma sustentável. O WWF-Brasil aponta o comércio justo e a transparência na cadeia como caminhos para fortalecer esse uso.\n\n#BiodiversidadeBrasileira #Árvores #Cerrado",
+        "instagram": "🌳 Baru\n🔬 Dipteryx alata\n🌳 Cerrado\n🛡️ Vulnerável no Brasil\n\n💡 A coleta e a venda do baru têm melhorado a renda de agroextrativistas e valorizado áreas nativas usadas de forma sustentável. O WWF-Brasil aponta o comércio justo e a transparência na cadeia como caminhos para fortalecer esse uso.\n\n📚 Fontes:\nWWF-Brasil: https://wwfbr.awsassets.panda.org/downloads/baru_versaof_por__2_.pdf\n📷 Thomaz Ricardo Favreto Sinani (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Cerrado"
+      }
+    },
+    {
+      "id": "baru-17",
+      "categoria": "conservacao",
+      "curto": "Coletores costumam ouvir que devem deixar um terço dos frutos no chão para a fauna, mas ainda falta estudo sobre isso.",
+      "longo": "Um guia do Ministério da Agricultura relata que a maioria dos coletores recolhe todos os frutos caídos. Instituições recomendam deixar um terço, mas não há estudos que confirmem a quantidade certa, nem limites de coleta que protejam a fauna e a regeneração.",
+      "fontes": [
+        {
+          "titulo": "MAPA – Boas práticas do baru",
+          "url": "https://www.gov.br/agricultura/pt-br/assuntos/sustentabilidade/organicos/arquivos-publicacoes-organicos/boas_praticas_de_manejo_para_o_extrativismo_sustentavel_organico_do_baru.pdf/@@download/file"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "MAPA, Boas práticas de manejo para o extrativismo sustentável orgânico do baru: maioria coleta todos os frutos; recomendação de deixar um terço por ONGs, cooperativas etc.; sem estudos que confirmem; plano de coleta deve manter árvores sem coleta para a fauna"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/256660960/large.jpeg",
+          "alt": "Um baruzeiro isolado num terreno de terra avermelhada, com copa larga e densa de folhas verdes sob o céu azul. O tronco é único e reto, e ao fundo aparecem casas e capim.\n\nFoto: Fabrício Mil Homens Riella (CC BY), via iNaturalist: https://www.inaturalist.org/observations/148987054"
+        },
+        "bluesky": {
+          "principal": "🌳 Baru\n🔬 Dipteryx alata\n🌳 Cerrado\n🛡️ Vulnerável no Brasil\n\n💡 Coletores costumam ouvir que devem deixar um terço dos frutos no chão para a fauna, mas ainda falta estudo sobre isso.",
+          "resposta": "📚 Fonte: MAPA – Boas práticas do baru\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/153017\n📷 Fabrício Mil Homens Riella (CC BY)"
+        },
+        "x": "🌳 Baru (Dipteryx alata)\n\n💡 Coletores costumam ouvir que devem deixar um terço dos frutos no chão para a fauna, mas ainda falta estudo sobre isso.",
+        "threads": "🌳 Baru\n🔬 Dipteryx alata\n🌳 Cerrado\n🛡️ Vulnerável no Brasil\n\n💡 Um guia do Ministério da Agricultura relata que a maioria dos coletores recolhe todos os frutos caídos. Instituições recomendam deixar um terço, mas não há estudos que confirmem a quantidade certa, nem limites de coleta que protejam a fauna e a regeneração.",
+        "mastodon": "🌳 Baru\n🔬 Dipteryx alata\n🌳 Cerrado\n🛡️ Vulnerável no Brasil\n\n💡 Um guia do Ministério da Agricultura relata que a maioria dos coletores recolhe todos os frutos caídos. Instituições recomendam deixar um terço, mas não há estudos que confirmem a quantidade certa, nem limites de coleta que protejam a fauna e a regeneração.\n\n#BiodiversidadeBrasileira #Árvores #Cerrado",
+        "instagram": "🌳 Baru\n🔬 Dipteryx alata\n🌳 Cerrado\n🛡️ Vulnerável no Brasil\n\n💡 Um guia do Ministério da Agricultura relata que a maioria dos coletores recolhe todos os frutos caídos. Instituições recomendam deixar um terço, mas não há estudos que confirmem a quantidade certa, nem limites de coleta que protejam a fauna e a regeneração.\n\n📚 Fontes:\nMAPA – Boas práticas do baru: https://www.gov.br/agricultura/pt-br/assuntos/sustentabilidade/organicos/arquivos-publicacoes-organicos/boas_praticas_de_manejo_para_o_extrativismo_sustentavel_organico_do_baru.pdf/@@download/file\n📷 Fabrício Mil Homens Riella (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Cerrado"
+      }
+    },
+    {
+      "id": "baru-18",
+      "categoria": "cultura",
+      "curto": "A castanha de baru só começou a ser vendida em escala nos anos 1990, e até hoje vem do extrativismo.",
+      "longo": "A exploração comercial das amêndoas começou na década de 1990 e depende da coleta em árvores nativas. Hoje a castanha aparece em bombons, pães, bolos, licores e pratos salgados.",
+      "fontes": [
+        {
+          "titulo": "Embrapa – Plantas para o Futuro",
+          "url": "https://www.alice.cnptia.embrapa.br/bitstream/doc/1074669/1/baru.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Sano et al.: exploração comercial iniciou nos anos 1990, sustentada pelo extrativismo; usos em barras, bombons, pães, bolos, licores, pesto e pratos salgados"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/648282190/large.jpg",
+          "alt": "Galhos de um baruzeiro carregados de frutos marrons e arredondados, pendurados em cachos entre folhas compostas verdes e amareladas, com o céu claro ao fundo.\n\nFoto: Wallace Carneiro Almeida (CC BY), via iNaturalist: https://www.inaturalist.org/observations/355480643"
+        },
+        "bluesky": {
+          "principal": "🌳 Baru\n🔬 Dipteryx alata\n🌳 Cerrado\n🛡️ Vulnerável no Brasil\n\n💡 A castanha de baru só começou a ser vendida em escala nos anos 1990, e até hoje vem do extrativismo.",
+          "resposta": "📚 Fonte: Embrapa – Plantas para o Futuro\nhttps://www.alice.cnptia.embrapa.br/bitstream/doc/1074669/1/baru.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/153017\n📷 Wallace Carneiro Almeida (CC BY)"
+        },
+        "x": "🌳 Baru (Dipteryx alata)\n\n💡 A castanha de baru só começou a ser vendida em escala nos anos 1990, e até hoje vem do extrativismo.",
+        "threads": "🌳 Baru\n🔬 Dipteryx alata\n🌳 Cerrado\n🛡️ Vulnerável no Brasil\n\n💡 A exploração comercial das amêndoas começou na década de 1990 e depende da coleta em árvores nativas. Hoje a castanha aparece em bombons, pães, bolos, licores e pratos salgados.",
+        "mastodon": "🌳 Baru\n🔬 Dipteryx alata\n🌳 Cerrado\n🛡️ Vulnerável no Brasil\n\n💡 A exploração comercial das amêndoas começou na década de 1990 e depende da coleta em árvores nativas. Hoje a castanha aparece em bombons, pães, bolos, licores e pratos salgados.\n\n#BiodiversidadeBrasileira #Árvores #Cerrado",
+        "instagram": "🌳 Baru\n🔬 Dipteryx alata\n🌳 Cerrado\n🛡️ Vulnerável no Brasil\n\n💡 A exploração comercial das amêndoas começou na década de 1990 e depende da coleta em árvores nativas. Hoje a castanha aparece em bombons, pães, bolos, licores e pratos salgados.\n\n📚 Fontes:\nEmbrapa – Plantas para o Futuro: https://www.alice.cnptia.embrapa.br/bitstream/doc/1074669/1/baru.pdf\n📷 Wallace Carneiro Almeida (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Cerrado"
+      }
+    },
+    {
+      "id": "baru-19",
+      "categoria": "ciencia",
+      "curto": "Baruzeiros isolados no pasto recebem pólen de poucas árvores, e muitas sementes vêm de parentes ou da própria planta.",
+      "longo": "A análise de DNA de sementes de 25 árvores isoladas em pastagem mostrou muito cruzamento entre parentes e autofecundação, com poucos doadores de pólen. Por isso, proteger as abelhas polinizadoras pode ser decisivo para o futuro do baru.",
+      "fontes": [
+        {
+          "titulo": "Embrapa – Plantas para o Futuro",
+          "url": "https://www.alice.cnptia.embrapa.br/bitstream/doc/1074669/1/baru.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Sano et al. citando Tarazi et al. 2010: sistema reprodutivo misto, cruzamento entre parentes e autofecundação altos, poucos doadores de pólen em 25 árvores isoladas; manutenção dos polinizadores (Xylocopa suspecta, Augochloropsis) fundamental"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/637797706/large.jpg",
+          "alt": "Close de um cacho de flores de baru: pétalas brancas com um toque rosado no centro e muitos botões verdes e arredondados ainda fechados.\n\nFoto: Paulo C. O. Cunha (CC BY), via iNaturalist: https://www.inaturalist.org/observations/349617088"
+        },
+        "bluesky": {
+          "principal": "🌳 Baru\n🔬 Dipteryx alata\n🌳 Cerrado\n🛡️ Vulnerável no Brasil\n\n💡 Baruzeiros isolados no pasto recebem pólen de poucas árvores, e muitas sementes vêm de parentes ou da própria planta.",
+          "resposta": "📚 Fonte: Embrapa – Plantas para o Futuro\nhttps://www.alice.cnptia.embrapa.br/bitstream/doc/1074669/1/baru.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/153017\n📷 Paulo C. O. Cunha (CC BY)"
+        },
+        "x": "🌳 Baru (Dipteryx alata)\n\n💡 Baruzeiros isolados no pasto recebem pólen de poucas árvores, e muitas sementes vêm de parentes ou da própria planta.",
+        "threads": "🌳 Baru\n🔬 Dipteryx alata\n🌳 Cerrado\n🛡️ Vulnerável no Brasil\n\n💡 A análise de DNA de sementes de 25 árvores isoladas em pastagem mostrou muito cruzamento entre parentes e autofecundação, com poucos doadores de pólen. Por isso, proteger as abelhas polinizadoras pode ser decisivo para o futuro do baru.",
+        "mastodon": "🌳 Baru\n🔬 Dipteryx alata\n🌳 Cerrado\n🛡️ Vulnerável no Brasil\n\n💡 A análise de DNA de sementes de 25 árvores isoladas em pastagem mostrou muito cruzamento entre parentes e autofecundação, com poucos doadores de pólen. Por isso, proteger as abelhas polinizadoras pode ser decisivo para o futuro do baru.\n\n#BiodiversidadeBrasileira #Árvores #Cerrado",
+        "instagram": "🌳 Baru\n🔬 Dipteryx alata\n🌳 Cerrado\n🛡️ Vulnerável no Brasil\n\n💡 A análise de DNA de sementes de 25 árvores isoladas em pastagem mostrou muito cruzamento entre parentes e autofecundação, com poucos doadores de pólen. Por isso, proteger as abelhas polinizadoras pode ser decisivo para o futuro do baru.\n\n📚 Fontes:\nEmbrapa – Plantas para o Futuro: https://www.alice.cnptia.embrapa.br/bitstream/doc/1074669/1/baru.pdf\n📷 Paulo C. O. Cunha (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Cerrado"
+      }
+    },
+    {
+      "id": "baru-20",
+      "categoria": "habitat",
+      "curto": "Vive no Cerrado, do cerradão às beiras de mata, e prefere solos bem drenados, de areia com argila.",
+      "longo": "O baru ocorre do Centro-Oeste ao Pará, Maranhão, Bahia, Minas Gerais e São Paulo, e chega ao Paraguai, ao Peru e à Bolívia. Cresce em cerradão, cerrado típico e transições com matas, em solos de fertilidade média.",
+      "fontes": [
+        {
+          "titulo": "Embrapa – Plantas para o Futuro",
+          "url": "https://www.alice.cnptia.embrapa.br/bitstream/doc/1074669/1/baru.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Sano et al., distribuição e habitat: nativa, não endêmica, ampla no Cerrado; estados listados; Paraguai, Peru, Bolívia; cerradão, mata, transições, cerrado sentido restrito; solos bem drenados arenoargilosos, fertilidade média"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/762735583/large.jpg",
+          "alt": "Uma folha composta de baru vista de cima, com vários folíolos verdes e alongados presos a um eixo central, sobre o chão de folhas secas e samambaias.\n\nFoto: Thomaz Ricardo Favreto Sinani (CC BY), via iNaturalist: https://www.inaturalist.org/observations/413257745"
+        },
+        "bluesky": {
+          "principal": "🌳 Baru\n🔬 Dipteryx alata\n🌳 Cerrado\n🛡️ Vulnerável no Brasil\n\n💡 Vive no Cerrado, do cerradão às beiras de mata, e prefere solos bem drenados, de areia com argila.",
+          "resposta": "📚 Fonte: Embrapa – Plantas para o Futuro\nhttps://www.alice.cnptia.embrapa.br/bitstream/doc/1074669/1/baru.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/153017\n📷 Thomaz Ricardo Favreto Sinani (CC BY)"
+        },
+        "x": "🌳 Baru (Dipteryx alata)\n\n💡 Vive no Cerrado, do cerradão às beiras de mata, e prefere solos bem drenados, de areia com argila.",
+        "threads": "🌳 Baru\n🔬 Dipteryx alata\n🌳 Cerrado\n🛡️ Vulnerável no Brasil\n\n💡 O baru ocorre do Centro-Oeste ao Pará, Maranhão, Bahia, Minas Gerais e São Paulo, e chega ao Paraguai, ao Peru e à Bolívia. Cresce em cerradão, cerrado típico e transições com matas, em solos de fertilidade média.",
+        "mastodon": "🌳 Baru\n🔬 Dipteryx alata\n🌳 Cerrado\n🛡️ Vulnerável no Brasil\n\n💡 O baru ocorre do Centro-Oeste ao Pará, Maranhão, Bahia, Minas Gerais e São Paulo, e chega ao Paraguai, ao Peru e à Bolívia. Cresce em cerradão, cerrado típico e transições com matas, em solos de fertilidade média.\n\n#BiodiversidadeBrasileira #Árvores #Cerrado",
+        "instagram": "🌳 Baru\n🔬 Dipteryx alata\n🌳 Cerrado\n🛡️ Vulnerável no Brasil\n\n💡 O baru ocorre do Centro-Oeste ao Pará, Maranhão, Bahia, Minas Gerais e São Paulo, e chega ao Paraguai, ao Peru e à Bolívia. Cresce em cerradão, cerrado típico e transições com matas, em solos de fertilidade média.\n\n📚 Fontes:\nEmbrapa – Plantas para o Futuro: https://www.alice.cnptia.embrapa.br/bitstream/doc/1074669/1/baru.pdf\n📷 Thomaz Ricardo Favreto Sinani (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Cerrado"
+      }
+    },
+    {
+      "id": "baru-21",
+      "categoria": "reproducao",
+      "curto": "Plantado, o baruzeiro começa a dar frutos a partir dos seis anos de idade.",
+      "longo": "As mudas crescem rápido e devem ficar a pleno sol, pois na sombra sofrem mais com fungos e pragas. Em campo, plantios a pleno sol tiveram 96% de sobrevivência.",
+      "fontes": [
+        {
+          "titulo": "MAPA – Boas práticas do baru",
+          "url": "https://www.gov.br/agricultura/pt-br/assuntos/sustentabilidade/organicos/arquivos-publicacoes-organicos/boas_praticas_de_manejo_para_o_extrativismo_sustentavel_organico_do_baru.pdf/@@download/file"
+        },
+        {
+          "titulo": "Embrapa – Plantas para o Futuro",
+          "url": "https://www.alice.cnptia.embrapa.br/bitstream/doc/1074669/1/baru.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "MAPA (boas práticas): frutificação de plantas cultivadas a partir dos seis anos; mudas a pleno sol, na sombra sofrem ataques de Cylindrocladium e pragas. Sano et al.: 96% de sobrevivência a pleno sol (Sano e Fonseca 2003)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/256660960/large.jpeg",
+          "alt": "Um baruzeiro isolado num terreno de terra avermelhada, com copa larga e densa de folhas verdes sob o céu azul. O tronco é único e reto, e ao fundo aparecem casas e capim.\n\nFoto: Fabrício Mil Homens Riella (CC BY), via iNaturalist: https://www.inaturalist.org/observations/148987054"
+        },
+        "bluesky": {
+          "principal": "🌳 Baru\n🔬 Dipteryx alata\n🌳 Cerrado\n🛡️ Vulnerável no Brasil\n\n💡 Plantado, o baruzeiro começa a dar frutos a partir dos seis anos de idade.",
+          "resposta": "📚 Fonte: MAPA – Boas práticas do baru\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/153017\n📷 Fabrício Mil Homens Riella (CC BY)"
+        },
+        "x": "🌳 Baru (Dipteryx alata)\n\n💡 Plantado, o baruzeiro começa a dar frutos a partir dos seis anos de idade.",
+        "threads": "🌳 Baru\n🔬 Dipteryx alata\n🌳 Cerrado\n🛡️ Vulnerável no Brasil\n\n💡 As mudas crescem rápido e devem ficar a pleno sol, pois na sombra sofrem mais com fungos e pragas. Em campo, plantios a pleno sol tiveram 96% de sobrevivência.",
+        "mastodon": "🌳 Baru\n🔬 Dipteryx alata\n🌳 Cerrado\n🛡️ Vulnerável no Brasil\n\n💡 As mudas crescem rápido e devem ficar a pleno sol, pois na sombra sofrem mais com fungos e pragas. Em campo, plantios a pleno sol tiveram 96% de sobrevivência.\n\n#BiodiversidadeBrasileira #Árvores #Cerrado",
+        "instagram": "🌳 Baru\n🔬 Dipteryx alata\n🌳 Cerrado\n🛡️ Vulnerável no Brasil\n\n💡 As mudas crescem rápido e devem ficar a pleno sol, pois na sombra sofrem mais com fungos e pragas. Em campo, plantios a pleno sol tiveram 96% de sobrevivência.\n\n📚 Fontes:\nMAPA – Boas práticas do baru: https://www.gov.br/agricultura/pt-br/assuntos/sustentabilidade/organicos/arquivos-publicacoes-organicos/boas_praticas_de_manejo_para_o_extrativismo_sustentavel_organico_do_baru.pdf/@@download/file\nEmbrapa – Plantas para o Futuro: https://www.alice.cnptia.embrapa.br/bitstream/doc/1074669/1/baru.pdf\n📷 Fabrício Mil Homens Riella (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Cerrado"
+      }
+    }
+  ],
+  "atualizado_em": "2026-12-09",
+  "fotos": [
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/256660960/large.jpeg",
+      "autor": "Fabrício Mil Homens Riella",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/148987054",
+      "largura": 921,
+      "altura": 2048,
+      "descricao": "Um baruzeiro isolado num terreno de terra avermelhada, com copa larga e densa de folhas verdes sob o céu azul. O tronco é único e reto, e ao fundo aparecem casas e capim."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/648282190/large.jpg",
+      "autor": "Wallace Carneiro Almeida",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/355480643",
+      "largura": 1365,
+      "altura": 2048,
+      "descricao": "Galhos de um baruzeiro carregados de frutos marrons e arredondados, pendurados em cachos entre folhas compostas verdes e amareladas, com o céu claro ao fundo."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/637797706/large.jpg",
+      "autor": "Paulo C. O. Cunha",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/349617088",
+      "largura": 899,
+      "altura": 2048,
+      "descricao": "Close de um cacho de flores de baru: pétalas brancas com um toque rosado no centro e muitos botões verdes e arredondados ainda fechados."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/762735583/large.jpg",
+      "autor": "Thomaz Ricardo Favreto Sinani",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/413257745",
+      "largura": 535,
+      "altura": 535,
+      "descricao": "Uma folha composta de baru vista de cima, com vários folíolos verdes e alongados presos a um eixo central, sobre o chão de folhas secas e samambaias."
+    }
+  ],
+  "inaturalist_taxon_id": 153017,
+  "ids": {
+    "jbrj": "29628",
+    "inaturalist": 153017,
+    "wikidata": "Q2715516"
+  }
+}

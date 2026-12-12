@@ -1,0 +1,748 @@
+{
+  "id": "tiziu",
+  "nome": "tiziu",
+  "artigo": "o",
+  "cientifico": "Volatinia jacarina",
+  "grupo": "ave",
+  "emoji": "🐦",
+  "tipo": "conhecida",
+  "outros_nomes": [
+    "tizirro",
+    "saltador",
+    "veludinho",
+    "papa-arroz",
+    "bate-estaca",
+    "serrador",
+    "serra-serra",
+    "alfaiate"
+  ],
+  "biomas": [
+    "Amazônia",
+    "Caatinga",
+    "Cerrado",
+    "Mata Atlântica",
+    "Pampa",
+    "Pantanal"
+  ],
+  "endemica_brasil": false,
+  "status_brasil": {
+    "sigla": "LC",
+    "fonte": {
+      "titulo": "ICMBio – Livro Vermelho (via SiBBr)",
+      "url": "https://specieslist.sibbr.gov.br/speciesListItem/list/drt1572557301581"
+    },
+    "nota": "Pouco Preocupante (LC) na avaliação nacional do ICMBio de 2014, conferida na cópia local da lista do SiBBr (fontes/sibbr-cache/drt1572557301581.json: 'Volatinia jacarina (Linnaeus, 1766)', 'tiziu', LC, 2014) em 10/12/2026. Não consta do Anexo I da Portaria MMA 1.704/2026 (busca por 'Volatinia' no texto do PDF, sem ocorrências). Na IUCN é LC (WikiAves). Biomas: o WikiAves diz 'Presente em todo o Brasil', por isso entram os seis biomas terrestres; nenhuma fonte lida nomeia cada bioma, e no Sul e Sudeste a espécie some no inverno. Não é endêmica: ocorre do México a todos os países da América do Sul."
+  },
+  "inaturalist_taxon_id": 10288,
+  "fotos": [
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/30153765/large.jpeg",
+      "autor": "Douglas",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/19587562",
+      "largura": 2048,
+      "altura": 1363,
+      "descricao": "Um tiziu de plumagem parda, com o peito claro e estriado de marrom, pousado num caule verde entre folhas largas. O fundo é de folhagem escura e desfocada."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/344896269/large.jpeg",
+      "autor": "Alan Valentino",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/195967380",
+      "largura": 951,
+      "altura": 1691,
+      "descricao": "Um macho de tiziu, todo preto-azulado, agarrado a uma haste de capim com cachos de sementes. Ao fundo, um capinzal verde desfocado."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/757663695/large.jpg",
+      "autor": "Wallace Carneiro Almeida",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/411824170",
+      "largura": 2048,
+      "altura": 1365,
+      "descricao": "Um tiziu de plumagem parda e peito estriado pousado num arame farpado, de frente para a câmera. O fundo é de vegetação seca e verde, bem desfocada."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/606745122/large.jpg",
+      "autor": "Claudio Martins de Souza",
+      "licenca": "cc-by-sa",
+      "link": "https://www.inaturalist.org/observations/334146919",
+      "largura": 2048,
+      "altura": 1363,
+      "descricao": "Um macho de tiziu preto-azulado, com brilho nas penas e algumas pintas claras na barriga, pousado num galho fino entre folhas verdes."
+    }
+  ],
+  "fatos": [
+    {
+      "id": "tiziu-01",
+      "categoria": "comportamento",
+      "curto": "Para se exibir, o macho canta e dá um pulo vertical no ar, mostrando o branco sob as asas, e volta ao mesmo poleiro.",
+      "longo": "O salto acontece sobretudo na época de reprodução, junto com o canto, que lembra a palavra \"tiziu\" e deu o nome popular à ave. Acredita-se que esse ritual sirva para defender o território.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/tiziu",
+          "trecho": "o macho dá um salto curto para o ar e mostra uma região branca sob a asa, voltando a empoleirar-se no mesmo local. Acredita-se que este ritual seja para defender seu território",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves, seção Reprodução: salto curto, mancha branca sob a asa, volta ao mesmo poleiro, canto semelhante a 'tiziu' que deu o nome, ritual de defesa do território"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/30153765/large.jpeg",
+          "alt": "Um tiziu de plumagem parda, com o peito claro e estriado de marrom, pousado num caule verde entre folhas largas. O fundo é de folhagem escura e desfocada.\n\nFoto: Douglas (CC BY), via iNaturalist: https://www.inaturalist.org/observations/19587562"
+        },
+        "bluesky": {
+          "principal": "🐦 Tiziu\n🔬 Volatinia jacarina\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Para se exibir, o macho canta e dá um pulo vertical no ar, mostrando o branco sob as asas, e volta ao mesmo poleiro.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/tiziu\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/10288\n📷 Douglas (CC BY)"
+        },
+        "x": "🐦 Tiziu (Volatinia jacarina)\n\n💡 Para se exibir, o macho canta e dá um pulo vertical no ar, mostrando o branco sob as asas, e volta ao mesmo poleiro.",
+        "threads": "🐦 Tiziu\n🔬 Volatinia jacarina\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O salto acontece sobretudo na época de reprodução, junto com o canto, que lembra a palavra \"tiziu\" e deu o nome popular à ave. Acredita-se que esse ritual sirva para defender o território.",
+        "mastodon": "🐦 Tiziu\n🔬 Volatinia jacarina\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O salto acontece sobretudo na época de reprodução, junto com o canto, que lembra a palavra \"tiziu\" e deu o nome popular à ave. Acredita-se que esse ritual sirva para defender o território.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Tiziu\n🔬 Volatinia jacarina\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O salto acontece sobretudo na época de reprodução, junto com o canto, que lembra a palavra \"tiziu\" e deu o nome popular à ave. Acredita-se que esse ritual sirva para defender o território.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/tiziu\n📷 Douglas (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "tiziu-02",
+      "categoria": "aparencia",
+      "curto": "O preto-azulado brilhante do macho é cor estrutural: nasce da estrutura microscópica das penas, não só de pigmento.",
+      "longo": "Pesquisadores da UnB viram ao microscópio eletrônico que as bárbulas das penas do macho têm uma camada de queratina sobre uma camada de melanina. Os modelos indicaram que as duas camadas são essenciais para produzir a cor iridescente.",
+      "fontes": [
+        {
+          "titulo": "J. R. Soc. Interface (Maia et al., 2009)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2706474/",
+          "trecho": "characterized by a keratin layer overlying a single melanin layer. Our models indicate that both the keratin and the melanin layers are essential for production of the observed colour",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo do artigo (PMC): espectrometria, microscopia eletrônica e modelagem; camada de queratina sobre uma única camada de melanina; as duas são essenciais para a cor iridescente estrutural"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/344896269/large.jpeg",
+          "alt": "Um macho de tiziu, todo preto-azulado, agarrado a uma haste de capim com cachos de sementes. Ao fundo, um capinzal verde desfocado.\n\nFoto: Alan Valentino (CC BY), via iNaturalist: https://www.inaturalist.org/observations/195967380"
+        },
+        "bluesky": {
+          "principal": "🐦 Tiziu\n🔬 Volatinia jacarina\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O preto-azulado brilhante do macho é cor estrutural: nasce da estrutura microscópica das penas, não só de pigmento.",
+          "resposta": "📚 Fonte: J. R. Soc. Interface (Maia et al., 2009)\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC2706474/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/10288\n📷 Alan Valentino (CC BY)"
+        },
+        "x": "🐦 Tiziu (Volatinia jacarina)\n\n💡 O preto-azulado brilhante do macho é cor estrutural: nasce da estrutura microscópica das penas, não só de pigmento.",
+        "threads": "🐦 Tiziu\n🔬 Volatinia jacarina\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Pesquisadores da UnB viram ao microscópio eletrônico que as bárbulas das penas do macho têm uma camada de queratina sobre uma camada de melanina. Os modelos indicaram que as duas camadas são essenciais para produzir a cor iridescente.",
+        "mastodon": "🐦 Tiziu\n🔬 Volatinia jacarina\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Pesquisadores da UnB viram ao microscópio eletrônico que as bárbulas das penas do macho têm uma camada de queratina sobre uma camada de melanina. Os modelos indicaram que as duas camadas são essenciais para produzir a cor iridescente.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Tiziu\n🔬 Volatinia jacarina\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Pesquisadores da UnB viram ao microscópio eletrônico que as bárbulas das penas do macho têm uma camada de queratina sobre uma camada de melanina. Os modelos indicaram que as duas camadas são essenciais para produzir a cor iridescente.\n\n📚 Fontes:\nJ. R. Soc. Interface (Maia et al., 2009): https://pmc.ncbi.nlm.nih.gov/articles/PMC2706474/\n📷 Alan Valentino (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "tiziu-03",
+      "categoria": "recorde",
+      "curto": "Perto de Brasília, os machos foram vistos dando em média 13,5 saltos de exibição por minuto.",
+      "longo": "A média veio de 66 observações de 5 minutos com 21 machos, numa fazenda experimental da UnB no Cerrado. Os saltos eram mais frequentes no começo da manhã e no fim da tarde, e no meio da estação reprodutiva.",
+      "fontes": [
+        {
+          "titulo": "Brazilian Journal of Biology (Carvalho et al., 2007)",
+          "url": "https://www.scielo.br/j/bjb/a/mMJK6hP3vknMLV7RxS3WmyH/?lang=en",
+          "trecho": "The average display execution rate was 13.5 ± 3.5 displays per minute.",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "artigo completo no SciELO: Fazenda Água Limpa (UnB), 66 observações de 5 min de 21 indivíduos, 13,5 ± 3,5 exibições/min; picos no início da manhã, fim da tarde e meio da estação"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/757663695/large.jpg",
+          "alt": "Um tiziu de plumagem parda e peito estriado pousado num arame farpado, de frente para a câmera. O fundo é de vegetação seca e verde, bem desfocada.\n\nFoto: Wallace Carneiro Almeida (CC BY), via iNaturalist: https://www.inaturalist.org/observations/411824170"
+        },
+        "bluesky": {
+          "principal": "🐦 Tiziu\n🔬 Volatinia jacarina\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Perto de Brasília, os machos foram vistos dando em média 13,5 saltos de exibição por minuto.",
+          "resposta": "📚 Fonte: Brazilian Journal of Biology (Carvalho et al., 2007)\nhttps://www.scielo.br/j/bjb/a/mMJK6hP3vknMLV7RxS3WmyH/?lang=en\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/10288\n📷 Wallace Carneiro Almeida (CC BY)"
+        },
+        "x": "🐦 Tiziu (Volatinia jacarina)\n\n💡 Perto de Brasília, os machos foram vistos dando em média 13,5 saltos de exibição por minuto.",
+        "threads": "🐦 Tiziu\n🔬 Volatinia jacarina\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A média veio de 66 observações de 5 minutos com 21 machos, numa fazenda experimental da UnB no Cerrado. Os saltos eram mais frequentes no começo da manhã e no fim da tarde, e no meio da estação reprodutiva.",
+        "mastodon": "🐦 Tiziu\n🔬 Volatinia jacarina\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A média veio de 66 observações de 5 minutos com 21 machos, numa fazenda experimental da UnB no Cerrado. Os saltos eram mais frequentes no começo da manhã e no fim da tarde, e no meio da estação reprodutiva.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Tiziu\n🔬 Volatinia jacarina\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A média veio de 66 observações de 5 minutos com 21 machos, numa fazenda experimental da UnB no Cerrado. Os saltos eram mais frequentes no começo da manhã e no fim da tarde, e no meio da estação reprodutiva.\n\n📚 Fontes:\nBrazilian Journal of Biology (Carvalho et al., 2007): https://www.scielo.br/j/bjb/a/mMJK6hP3vknMLV7RxS3WmyH/?lang=en\n📷 Wallace Carneiro Almeida (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "tiziu-04",
+      "categoria": "cultura",
+      "curto": "O nome científico descreve o salto: \"jacarina\" vem do tupi e quer dizer \"aquele que voa para cima e para baixo\".",
+      "longo": "Já \"Volatinia\" vem do latim e significa \"pequeno voo\". O nome popular tiziu imita o canto da ave, que soa como \"ti-ti-tiziu\".",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/tiziu",
+          "trecho": "do latim volatinia diminutivo de volatus = voo, pequeno voo; e do tupi jacarini = aquele que voa para cima e para baixo",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves, seção Nome Científico: latim volatinia (pequeno voo) e tupi jacarini; canto 'ti' 'ti' 'tiziu'"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/606745122/large.jpg",
+          "alt": "Um macho de tiziu preto-azulado, com brilho nas penas e algumas pintas claras na barriga, pousado num galho fino entre folhas verdes.\n\nFoto: Claudio Martins de Souza (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/334146919"
+        },
+        "bluesky": {
+          "principal": "🐦 Tiziu\n🔬 Volatinia jacarina\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O nome científico descreve o salto: \"jacarina\" vem do tupi e quer dizer \"aquele que voa para cima e para baixo\".",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/tiziu\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/10288\n📷 Claudio Martins de Souza (CC BY-SA)"
+        },
+        "x": "🐦 Tiziu (Volatinia jacarina)\n\n💡 O nome científico descreve o salto: \"jacarina\" vem do tupi e quer dizer \"aquele que voa para cima e para baixo\".",
+        "threads": "🐦 Tiziu\n🔬 Volatinia jacarina\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Já \"Volatinia\" vem do latim e significa \"pequeno voo\". O nome popular tiziu imita o canto da ave, que soa como \"ti-ti-tiziu\".",
+        "mastodon": "🐦 Tiziu\n🔬 Volatinia jacarina\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Já \"Volatinia\" vem do latim e significa \"pequeno voo\". O nome popular tiziu imita o canto da ave, que soa como \"ti-ti-tiziu\".\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Tiziu\n🔬 Volatinia jacarina\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Já \"Volatinia\" vem do latim e significa \"pequeno voo\". O nome popular tiziu imita o canto da ave, que soa como \"ti-ti-tiziu\".\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/tiziu\n📷 Claudio Martins de Souza (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "tiziu-05",
+      "categoria": "ciencia",
+      "curto": "A plumagem do macho reflete luz ultravioleta, invisível para nós, mas que a maioria das aves consegue enxergar.",
+      "longo": "Pesquisadores da UnB mediram a cor das penas do macho e acharam reflexo no ultravioleta. Como lembram os autores, estudos indicam que a maioria das aves tem visão com quatro tipos de cone e enxerga essa faixa de luz.",
+      "fontes": [
+        {
+          "titulo": "J. R. Soc. Interface (Maia et al., 2009)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2706474/",
+          "trecho": "The ultraviolet component of the spectrum is invisible to the human eye. However, several studies (...) have indicated that most birds have tetrachromatic vision",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo ('UV-reflecting iridescent colour of feather barbules of male blue-black grassquits') e introdução do artigo (UV invisível ao olho humano; maioria das aves tetracromática)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/30153765/large.jpeg",
+          "alt": "Um tiziu de plumagem parda, com o peito claro e estriado de marrom, pousado num caule verde entre folhas largas. O fundo é de folhagem escura e desfocada.\n\nFoto: Douglas (CC BY), via iNaturalist: https://www.inaturalist.org/observations/19587562"
+        },
+        "bluesky": {
+          "principal": "🐦 Tiziu\n🔬 Volatinia jacarina\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A plumagem do macho reflete luz ultravioleta, invisível para nós, mas que a maioria das aves consegue enxergar.",
+          "resposta": "📚 Fonte: J. R. Soc. Interface (Maia et al., 2009)\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC2706474/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/10288\n📷 Douglas (CC BY)"
+        },
+        "x": "🐦 Tiziu (Volatinia jacarina)\n\n💡 A plumagem do macho reflete luz ultravioleta, invisível para nós, mas que a maioria das aves consegue enxergar.",
+        "threads": "🐦 Tiziu\n🔬 Volatinia jacarina\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Pesquisadores da UnB mediram a cor das penas do macho e acharam reflexo no ultravioleta. Como lembram os autores, estudos indicam que a maioria das aves tem visão com quatro tipos de cone e enxerga essa faixa de luz.",
+        "mastodon": "🐦 Tiziu\n🔬 Volatinia jacarina\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Pesquisadores da UnB mediram a cor das penas do macho e acharam reflexo no ultravioleta. Como lembram os autores, estudos indicam que a maioria das aves tem visão com quatro tipos de cone e enxerga essa faixa de luz.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Tiziu\n🔬 Volatinia jacarina\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Pesquisadores da UnB mediram a cor das penas do macho e acharam reflexo no ultravioleta. Como lembram os autores, estudos indicam que a maioria das aves tem visão com quatro tipos de cone e enxerga essa faixa de luz.\n\n📚 Fontes:\nJ. R. Soc. Interface (Maia et al., 2009): https://pmc.ncbi.nlm.nih.gov/articles/PMC2706474/\n📷 Douglas (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "tiziu-06",
+      "categoria": "reproducao",
+      "curto": "Pai presente: o macho do tiziu ajuda a construir o ninho e dedica parte do tempo a cuidar da família.",
+      "longo": "No Cerrado perto de Brasília, os dois sexos construíram juntos o ninho, em cerca de cinco dias. Machos com ninho no território gastavam parte do tempo em cuidado parental, que no estudo incluía alimentar filhotes e fêmea e vigiar o ninho.",
+      "fontes": [
+        {
+          "titulo": "Brazilian Journal of Biology (Carvalho et al., 2007)",
+          "url": "https://www.scielo.br/j/bjb/a/mMJK6hP3vknMLV7RxS3WmyH/?lang=en",
+          "trecho": "both sexes participated actively in the construction. It took pairs approximately five days to complete the nest",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "artigo completo: construção do ninho pelos dois sexos (~5 dias); machos com ninho dedicaram parte do tempo ao investimento parental (categoria definida nos métodos: construir ninho, alimentar filhotes, alimentar a fêmea, vigiar o ninho)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/344896269/large.jpeg",
+          "alt": "Um macho de tiziu, todo preto-azulado, agarrado a uma haste de capim com cachos de sementes. Ao fundo, um capinzal verde desfocado.\n\nFoto: Alan Valentino (CC BY), via iNaturalist: https://www.inaturalist.org/observations/195967380"
+        },
+        "bluesky": {
+          "principal": "🐦 Tiziu\n🔬 Volatinia jacarina\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Pai presente: o macho do tiziu ajuda a construir o ninho e dedica parte do tempo a cuidar da família.",
+          "resposta": "📚 Fonte: Brazilian Journal of Biology (Carvalho et al., 2007)\nhttps://www.scielo.br/j/bjb/a/mMJK6hP3vknMLV7RxS3WmyH/?lang=en\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/10288\n📷 Alan Valentino (CC BY)"
+        },
+        "x": "🐦 Tiziu (Volatinia jacarina)\n\n💡 Pai presente: o macho do tiziu ajuda a construir o ninho e dedica parte do tempo a cuidar da família.",
+        "threads": "🐦 Tiziu\n🔬 Volatinia jacarina\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 No Cerrado perto de Brasília, os dois sexos construíram juntos o ninho, em cerca de cinco dias. Machos com ninho no território gastavam parte do tempo em cuidado parental, que no estudo incluía alimentar filhotes e fêmea e vigiar o ninho.",
+        "mastodon": "🐦 Tiziu\n🔬 Volatinia jacarina\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 No Cerrado perto de Brasília, os dois sexos construíram juntos o ninho, em cerca de cinco dias. Machos com ninho no território gastavam parte do tempo em cuidado parental, que no estudo incluía alimentar filhotes e fêmea e vigiar o ninho.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Tiziu\n🔬 Volatinia jacarina\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 No Cerrado perto de Brasília, os dois sexos construíram juntos o ninho, em cerca de cinco dias. Machos com ninho no território gastavam parte do tempo em cuidado parental, que no estudo incluía alimentar filhotes e fêmea e vigiar o ninho.\n\n📚 Fontes:\nBrazilian Journal of Biology (Carvalho et al., 2007): https://www.scielo.br/j/bjb/a/mMJK6hP3vknMLV7RxS3WmyH/?lang=en\n📷 Alan Valentino (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "tiziu-07",
+      "categoria": "habitat",
+      "curto": "Os territórios dos machos são minúsculos: no Cerrado, tinham em média de 47 a 72 metros quadrados.",
+      "longo": "Na Costa Rica, um pesquisador já tinha sugerido que estão entre os menores territórios de todos os pássaros (Passeriformes). Perto de Brasília, os tizius muitas vezes buscavam comida fora do território que defendiam.",
+      "fontes": [
+        {
+          "titulo": "Brazilian Journal of Biology (Carvalho et al., 2007)",
+          "url": "https://www.scielo.br/j/bjb/a/mMJK6hP3vknMLV7RxS3WmyH/?lang=en",
+          "trecho": "Murray (1982) also found great variation in the size of territories and suggested that they are among the smallest of any Passeriformes",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "artigo completo: média de 47,39 m² (área agrícola, n=5) e 72,36 m² (savana, n=15); Murray (1982), Costa Rica; indivíduos vistos forrageando fora dos territórios"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/757663695/large.jpg",
+          "alt": "Um tiziu de plumagem parda e peito estriado pousado num arame farpado, de frente para a câmera. O fundo é de vegetação seca e verde, bem desfocada.\n\nFoto: Wallace Carneiro Almeida (CC BY), via iNaturalist: https://www.inaturalist.org/observations/411824170"
+        },
+        "bluesky": {
+          "principal": "🐦 Tiziu\n🔬 Volatinia jacarina\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Os territórios dos machos são minúsculos: no Cerrado, tinham em média de 47 a 72 metros quadrados.",
+          "resposta": "📚 Fonte: Brazilian Journal of Biology (Carvalho et al., 2007)\nhttps://www.scielo.br/j/bjb/a/mMJK6hP3vknMLV7RxS3WmyH/?lang=en\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/10288\n📷 Wallace Carneiro Almeida (CC BY)"
+        },
+        "x": "🐦 Tiziu (Volatinia jacarina)\n\n💡 Os territórios dos machos são minúsculos: no Cerrado, tinham em média de 47 a 72 metros quadrados.",
+        "threads": "🐦 Tiziu\n🔬 Volatinia jacarina\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Na Costa Rica, um pesquisador já tinha sugerido que estão entre os menores territórios de todos os pássaros (Passeriformes). Perto de Brasília, os tizius muitas vezes buscavam comida fora do território que defendiam.",
+        "mastodon": "🐦 Tiziu\n🔬 Volatinia jacarina\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Na Costa Rica, um pesquisador já tinha sugerido que estão entre os menores territórios de todos os pássaros (Passeriformes). Perto de Brasília, os tizius muitas vezes buscavam comida fora do território que defendiam.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Tiziu\n🔬 Volatinia jacarina\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Na Costa Rica, um pesquisador já tinha sugerido que estão entre os menores territórios de todos os pássaros (Passeriformes). Perto de Brasília, os tizius muitas vezes buscavam comida fora do território que defendiam.\n\n📚 Fontes:\nBrazilian Journal of Biology (Carvalho et al., 2007): https://www.scielo.br/j/bjb/a/mMJK6hP3vknMLV7RxS3WmyH/?lang=en\n📷 Wallace Carneiro Almeida (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "tiziu-08",
+      "categoria": "comportamento",
+      "curto": "Machos que chegam mais cedo à área de reprodução saltam mais alto, cantam por mais tempo e têm mais chance de ser pais fora do par.",
+      "longo": "Os machos migram para as áreas de reprodução e montam territórios agrupados. No estudo, as fêmeas se beneficiaram ao escolher machos que saltam mais alto e chegam mais cedo.",
+      "fontes": [
+        {
+          "titulo": "Behavioral Ecology (Manica et al., 2020)",
+          "url": "https://ideas.repec.org/a/oup/beheco/v31y2020i5p1180-1191..html",
+          "trecho": "We found that earlier-arriving males executed higher leaps and longer songs (...) We also found that earlier-arriving males were more likely to obtain extrapair fertilizations.",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo do artigo no RePEc ('Hidden leks in a migratory songbird'): machos migram, territórios em aglomerados; os que chegam antes saltam mais alto, cantam mais longo e obtêm mais fertilizações extrapar"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/606745122/large.jpg",
+          "alt": "Um macho de tiziu preto-azulado, com brilho nas penas e algumas pintas claras na barriga, pousado num galho fino entre folhas verdes.\n\nFoto: Claudio Martins de Souza (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/334146919"
+        },
+        "bluesky": {
+          "principal": "🐦 Tiziu\n🔬 Volatinia jacarina\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Machos que chegam mais cedo à área de reprodução saltam mais alto, cantam por mais tempo e têm mais chance de ser pais fora do par.",
+          "resposta": "📚 Fonte: Behavioral Ecology (Manica et al., 2020)\nhttps://ideas.repec.org/a/oup/beheco/v31y2020i5p1180-1191..html\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/10288\n📷 Claudio Martins de Souza (CC BY-SA)"
+        },
+        "x": "🐦 Tiziu (Volatinia jacarina)\n\n💡 Machos que chegam mais cedo à área de reprodução saltam mais alto, cantam por mais tempo e têm mais chance de ser pais fora do par.",
+        "threads": "🐦 Tiziu\n🔬 Volatinia jacarina\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Os machos migram para as áreas de reprodução e montam territórios agrupados. No estudo, as fêmeas se beneficiaram ao escolher machos que saltam mais alto e chegam mais cedo.",
+        "mastodon": "🐦 Tiziu\n🔬 Volatinia jacarina\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Os machos migram para as áreas de reprodução e montam territórios agrupados. No estudo, as fêmeas se beneficiaram ao escolher machos que saltam mais alto e chegam mais cedo.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Tiziu\n🔬 Volatinia jacarina\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Os machos migram para as áreas de reprodução e montam territórios agrupados. No estudo, as fêmeas se beneficiaram ao escolher machos que saltam mais alto e chegam mais cedo.\n\n📚 Fontes:\nBehavioral Ecology (Manica et al., 2020): https://ideas.repec.org/a/oup/beheco/v31y2020i5p1180-1191..html\n📷 Claudio Martins de Souza (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "tiziu-09",
+      "categoria": "alimentacao",
+      "curto": "Come principalmente sementes de capins, como a braquiária, mas também captura insetos.",
+      "longo": "Costuma aparecer em comedouros com sementes e quirera de milho.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/tiziu",
+          "trecho": "Alimenta-se principalmente de sementes de gramíneas como a braquiária, mas também captura insetos. Costuma frequentar comedouros com sementes e quirera de milho",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves, seção Alimentação"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/30153765/large.jpeg",
+          "alt": "Um tiziu de plumagem parda, com o peito claro e estriado de marrom, pousado num caule verde entre folhas largas. O fundo é de folhagem escura e desfocada.\n\nFoto: Douglas (CC BY), via iNaturalist: https://www.inaturalist.org/observations/19587562"
+        },
+        "bluesky": {
+          "principal": "🐦 Tiziu\n🔬 Volatinia jacarina\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Come principalmente sementes de capins, como a braquiária, mas também captura insetos.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/tiziu\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/10288\n📷 Douglas (CC BY)"
+        },
+        "x": "🐦 Tiziu (Volatinia jacarina)\n\n💡 Come principalmente sementes de capins, como a braquiária, mas também captura insetos.",
+        "threads": "🐦 Tiziu\n🔬 Volatinia jacarina\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Costuma aparecer em comedouros com sementes e quirera de milho.",
+        "mastodon": "🐦 Tiziu\n🔬 Volatinia jacarina\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Costuma aparecer em comedouros com sementes e quirera de milho.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Tiziu\n🔬 Volatinia jacarina\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Costuma aparecer em comedouros com sementes e quirera de milho.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/tiziu\n📷 Douglas (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "tiziu-10",
+      "categoria": "aparencia",
+      "curto": "Machos têm asas e caudas maiores, mas são as fêmeas que pesam mais.",
+      "longo": "A diferença apareceu na medição de 174 aves perto de Brasília. Os autores sugerem que asas maiores e corpo leve podem ajudar o macho a saltar mais alto, e que o peso das fêmeas pode incluir ovos ainda não postos.",
+      "fontes": [
+        {
+          "titulo": "Brazilian Journal of Biology (Carvalho et al., 2007)",
+          "url": "https://www.scielo.br/j/bjb/a/mMJK6hP3vknMLV7RxS3WmyH/?lang=en",
+          "trecho": "Males had larger wings (t 144 = 7.5, p < 0.001) and tails (t 143 = 3.1, p = 0.003) while females weighed more",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "artigo completo: biometria de 174 machos e fêmeas; discussão sugere asas maiores e menor massa ligadas a saltos mais vigorosos e massa das fêmeas refletindo ovos não postos"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/344896269/large.jpeg",
+          "alt": "Um macho de tiziu, todo preto-azulado, agarrado a uma haste de capim com cachos de sementes. Ao fundo, um capinzal verde desfocado.\n\nFoto: Alan Valentino (CC BY), via iNaturalist: https://www.inaturalist.org/observations/195967380"
+        },
+        "bluesky": {
+          "principal": "🐦 Tiziu\n🔬 Volatinia jacarina\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Machos têm asas e caudas maiores, mas são as fêmeas que pesam mais.",
+          "resposta": "📚 Fonte: Brazilian Journal of Biology (Carvalho et al., 2007)\nhttps://www.scielo.br/j/bjb/a/mMJK6hP3vknMLV7RxS3WmyH/?lang=en\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/10288\n📷 Alan Valentino (CC BY)"
+        },
+        "x": "🐦 Tiziu (Volatinia jacarina)\n\n💡 Machos têm asas e caudas maiores, mas são as fêmeas que pesam mais.",
+        "threads": "🐦 Tiziu\n🔬 Volatinia jacarina\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A diferença apareceu na medição de 174 aves perto de Brasília. Os autores sugerem que asas maiores e corpo leve podem ajudar o macho a saltar mais alto, e que o peso das fêmeas pode incluir ovos ainda não postos.",
+        "mastodon": "🐦 Tiziu\n🔬 Volatinia jacarina\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A diferença apareceu na medição de 174 aves perto de Brasília. Os autores sugerem que asas maiores e corpo leve podem ajudar o macho a saltar mais alto, e que o peso das fêmeas pode incluir ovos ainda não postos.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Tiziu\n🔬 Volatinia jacarina\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A diferença apareceu na medição de 174 aves perto de Brasília. Os autores sugerem que asas maiores e corpo leve podem ajudar o macho a saltar mais alto, e que o peso das fêmeas pode incluir ovos ainda não postos.\n\n📚 Fontes:\nBrazilian Journal of Biology (Carvalho et al., 2007): https://www.scielo.br/j/bjb/a/mMJK6hP3vknMLV7RxS3WmyH/?lang=en\n📷 Alan Valentino (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "tiziu-11",
+      "categoria": "comportamento",
+      "curto": "Quanto mais alto o poleiro, mais baixo o salto: no Cerrado, os tizius que se exibiam do alto pulavam menos.",
+      "longo": "Em 559 saltos de 24 machos, o pulo teve em média cerca de 32 cm, e o poleiro, cerca de 1,7 m. Os autores sugerem que, num poleiro alto, o macho continua bem visível gastando menos energia no salto.",
+      "fontes": [
+        {
+          "titulo": "Brazilian Journal of Biology (Carvalho et al., 2007)",
+          "url": "https://www.scielo.br/j/bjb/a/mMJK6hP3vknMLV7RxS3WmyH/?lang=en",
+          "trecho": "the mean leap height was 32.3 ± 13.8 cm. The mean height of the perches used for execution of such leaps was 166.9 ± 88.8 cm. Leap and perch heights were inversely correlated",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "artigo completo: 559 saltos de 24 indivíduos; salto 32,3 cm, poleiro 166,9 cm, correlação inversa; discussão sobre visibilidade com menor gasto de energia"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/757663695/large.jpg",
+          "alt": "Um tiziu de plumagem parda e peito estriado pousado num arame farpado, de frente para a câmera. O fundo é de vegetação seca e verde, bem desfocada.\n\nFoto: Wallace Carneiro Almeida (CC BY), via iNaturalist: https://www.inaturalist.org/observations/411824170"
+        },
+        "bluesky": {
+          "principal": "🐦 Tiziu\n🔬 Volatinia jacarina\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Quanto mais alto o poleiro, mais baixo o salto: no Cerrado, os tizius que se exibiam do alto pulavam menos.",
+          "resposta": "📚 Fonte: Brazilian Journal of Biology (Carvalho et al., 2007)\nhttps://www.scielo.br/j/bjb/a/mMJK6hP3vknMLV7RxS3WmyH/?lang=en\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/10288\n📷 Wallace Carneiro Almeida (CC BY)"
+        },
+        "x": "🐦 Tiziu (Volatinia jacarina)\n\n💡 Quanto mais alto o poleiro, mais baixo o salto: no Cerrado, os tizius que se exibiam do alto pulavam menos.",
+        "threads": "🐦 Tiziu\n🔬 Volatinia jacarina\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Em 559 saltos de 24 machos, o pulo teve em média cerca de 32 cm, e o poleiro, cerca de 1,7 m. Os autores sugerem que, num poleiro alto, o macho continua bem visível gastando menos energia no salto.",
+        "mastodon": "🐦 Tiziu\n🔬 Volatinia jacarina\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Em 559 saltos de 24 machos, o pulo teve em média cerca de 32 cm, e o poleiro, cerca de 1,7 m. Os autores sugerem que, num poleiro alto, o macho continua bem visível gastando menos energia no salto.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Tiziu\n🔬 Volatinia jacarina\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Em 559 saltos de 24 machos, o pulo teve em média cerca de 32 cm, e o poleiro, cerca de 1,7 m. Os autores sugerem que, num poleiro alto, o macho continua bem visível gastando menos energia no salto.\n\n📚 Fontes:\nBrazilian Journal of Biology (Carvalho et al., 2007): https://www.scielo.br/j/bjb/a/mMJK6hP3vknMLV7RxS3WmyH/?lang=en\n📷 Wallace Carneiro Almeida (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "tiziu-12",
+      "categoria": "reproducao",
+      "curto": "Os ovos eclodem com só 10 ou 11 dias de incubação, e uns 10 dias depois os filhotes já deixam o ninho.",
+      "longo": "No Cerrado do DF, o mais comum foram dois ovos esbranquiçados com pintinhas avermelhadas, postos com 24 horas de intervalo. Depois de sair do ninho, os filhotes ainda foram alimentados pelos pais por 4 a 5 dias.",
+      "fontes": [
+        {
+          "titulo": "Brazilian Journal of Biology (Carvalho et al., 2007)",
+          "url": "https://www.scielo.br/j/bjb/a/mMJK6hP3vknMLV7RxS3WmyH/?lang=en",
+          "trecho": "eggs were laid with 24 hours intervals and hatched after 10 (n = 5) or 11 (n = 1) days of incubation",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "artigo completo: postura típica de 2 ovos (16 de 18 ninhos), ovos esbranquiçados com pequenas manchas avermelhadas, intervalo de 24 h, incubação 10–11 dias, saída do ninho após 10 dias (n=2), alimentados pelos pais por 4–5 dias"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/606745122/large.jpg",
+          "alt": "Um macho de tiziu preto-azulado, com brilho nas penas e algumas pintas claras na barriga, pousado num galho fino entre folhas verdes.\n\nFoto: Claudio Martins de Souza (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/334146919"
+        },
+        "bluesky": {
+          "principal": "🐦 Tiziu\n🔬 Volatinia jacarina\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Os ovos eclodem com só 10 ou 11 dias de incubação, e uns 10 dias depois os filhotes já deixam o ninho.",
+          "resposta": "📚 Fonte: Brazilian Journal of Biology (Carvalho et al., 2007)\nhttps://www.scielo.br/j/bjb/a/mMJK6hP3vknMLV7RxS3WmyH/?lang=en\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/10288\n📷 Claudio Martins de Souza (CC BY-SA)"
+        },
+        "x": "🐦 Tiziu (Volatinia jacarina)\n\n💡 Os ovos eclodem com só 10 ou 11 dias de incubação, e uns 10 dias depois os filhotes já deixam o ninho.",
+        "threads": "🐦 Tiziu\n🔬 Volatinia jacarina\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 No Cerrado do DF, o mais comum foram dois ovos esbranquiçados com pintinhas avermelhadas, postos com 24 horas de intervalo. Depois de sair do ninho, os filhotes ainda foram alimentados pelos pais por 4 a 5 dias.",
+        "mastodon": "🐦 Tiziu\n🔬 Volatinia jacarina\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 No Cerrado do DF, o mais comum foram dois ovos esbranquiçados com pintinhas avermelhadas, postos com 24 horas de intervalo. Depois de sair do ninho, os filhotes ainda foram alimentados pelos pais por 4 a 5 dias.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Tiziu\n🔬 Volatinia jacarina\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 No Cerrado do DF, o mais comum foram dois ovos esbranquiçados com pintinhas avermelhadas, postos com 24 horas de intervalo. Depois de sair do ninho, os filhotes ainda foram alimentados pelos pais por 4 a 5 dias.\n\n📚 Fontes:\nBrazilian Journal of Biology (Carvalho et al., 2007): https://www.scielo.br/j/bjb/a/mMJK6hP3vknMLV7RxS3WmyH/?lang=en\n📷 Claudio Martins de Souza (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "tiziu-13",
+      "categoria": "ciencia",
+      "curto": "No tiziu, a quantidade de plumagem de reprodução do macho e a exibição estão ligadas à carga de parasitas.",
+      "longo": "A cor dos machos também depende da condição do corpo, segundo estudos citados por pesquisadores da UnB.",
+      "fontes": [
+        {
+          "titulo": "J. R. Soc. Interface (Maia et al., 2009)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2706474/",
+          "trecho": "coloration characteristics of this species have been shown to be condition dependent ( Doucet 2002 ), and both the amount of nuptial plumage and display characteristics are related to parasite load",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "introdução do artigo, que cita Doucet 2002, Costa & Macedo 2005 e Aguilar et al. 2008"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/30153765/large.jpeg",
+          "alt": "Um tiziu de plumagem parda, com o peito claro e estriado de marrom, pousado num caule verde entre folhas largas. O fundo é de folhagem escura e desfocada.\n\nFoto: Douglas (CC BY), via iNaturalist: https://www.inaturalist.org/observations/19587562"
+        },
+        "bluesky": {
+          "principal": "🐦 Tiziu\n🔬 Volatinia jacarina\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 No tiziu, a quantidade de plumagem de reprodução do macho e a exibição estão ligadas à carga de parasitas.",
+          "resposta": "📚 Fonte: J. R. Soc. Interface (Maia et al., 2009)\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC2706474/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/10288\n📷 Douglas (CC BY)"
+        },
+        "x": "🐦 Tiziu (Volatinia jacarina)\n\n💡 No tiziu, a quantidade de plumagem de reprodução do macho e a exibição estão ligadas à carga de parasitas.",
+        "threads": "🐦 Tiziu\n🔬 Volatinia jacarina\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A cor dos machos também depende da condição do corpo, segundo estudos citados por pesquisadores da UnB.",
+        "mastodon": "🐦 Tiziu\n🔬 Volatinia jacarina\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A cor dos machos também depende da condição do corpo, segundo estudos citados por pesquisadores da UnB.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Tiziu\n🔬 Volatinia jacarina\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A cor dos machos também depende da condição do corpo, segundo estudos citados por pesquisadores da UnB.\n\n📚 Fontes:\nJ. R. Soc. Interface (Maia et al., 2009): https://pmc.ncbi.nlm.nih.gov/articles/PMC2706474/\n📷 Douglas (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "tiziu-14",
+      "categoria": "comportamento",
+      "curto": "Perto de Brasília, o tiziu praticamente desaparece de maio a agosto; em São Paulo, também some no inverno.",
+      "longo": "No Brasil central, a reprodução vai de novembro a abril e coincide com a estação das chuvas. Fora dela, o tiziu forma bandos que podem chegar a dezenas de aves, muitas vezes junto com outros pássaros que comem sementes.",
+      "fontes": [
+        {
+          "titulo": "Brazilian Journal of Biology (Carvalho et al., 2007)",
+          "url": "https://www.scielo.br/j/bjb/a/mMJK6hP3vknMLV7RxS3WmyH/?lang=en",
+          "trecho": "it is possible to find the Blue-black Grassquit most of the year, except from May to August, when individuals practically disappear",
+          "acessado_em": "2026-12-10"
+        },
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/tiziu",
+          "trecho": "reúne-se em bandos que podem chegar a dezenas de indivíduos (...) Em regiões do Sudeste e Sul do País, como em São Paulo, desaparece durante o inverno",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Carvalho et al. 2007: some de maio a agosto no Brasil central, reprodução de novembro a abril, coincide com a estação chuvosa; WikiAves, Hábitos: bandos de dezenas, mistura com outros granívoros, some no inverno em SP"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/344896269/large.jpeg",
+          "alt": "Um macho de tiziu, todo preto-azulado, agarrado a uma haste de capim com cachos de sementes. Ao fundo, um capinzal verde desfocado.\n\nFoto: Alan Valentino (CC BY), via iNaturalist: https://www.inaturalist.org/observations/195967380"
+        },
+        "bluesky": {
+          "principal": "🐦 Tiziu\n🔬 Volatinia jacarina\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Perto de Brasília, o tiziu praticamente desaparece de maio a agosto; em São Paulo, também some no inverno.",
+          "resposta": "📚 Fonte: Brazilian Journal of Biology (Carvalho et al., 2007)\nhttps://www.scielo.br/j/bjb/a/mMJK6hP3vknMLV7RxS3WmyH/?lang=en\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/10288\n📷 Alan Valentino (CC BY)"
+        },
+        "x": "🐦 Tiziu (Volatinia jacarina)\n\n💡 Perto de Brasília, o tiziu praticamente desaparece de maio a agosto; em São Paulo, também some no inverno.",
+        "threads": "🐦 Tiziu\n🔬 Volatinia jacarina\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 No Brasil central, a reprodução vai de novembro a abril e coincide com a estação das chuvas. Fora dela, o tiziu forma bandos que podem chegar a dezenas de aves, muitas vezes junto com outros pássaros que comem sementes.",
+        "mastodon": "🐦 Tiziu\n🔬 Volatinia jacarina\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 No Brasil central, a reprodução vai de novembro a abril e coincide com a estação das chuvas. Fora dela, o tiziu forma bandos que podem chegar a dezenas de aves, muitas vezes junto com outros pássaros que comem sementes.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Tiziu\n🔬 Volatinia jacarina\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 No Brasil central, a reprodução vai de novembro a abril e coincide com a estação das chuvas. Fora dela, o tiziu forma bandos que podem chegar a dezenas de aves, muitas vezes junto com outros pássaros que comem sementes.\n\n📚 Fontes:\nBrazilian Journal of Biology (Carvalho et al., 2007): https://www.scielo.br/j/bjb/a/mMJK6hP3vknMLV7RxS3WmyH/?lang=en\nWikiAves: https://www.wikiaves.com.br/wiki/tiziu\n📷 Alan Valentino (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "tiziu-15",
+      "categoria": "papel-ecologico",
+      "curto": "Cascavel e jiboia estão entre os predadores registrados do tiziu.",
+      "longo": "Ovos e filhotes também morrem muito nos ninhos. Pesquisadores da UnB sugerem que o risco de predação pode ser um dos motivos de os tizius se agruparem: em grupo, cada um corre menos risco e o predador é percebido antes.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/tiziu",
+          "trecho": "Predadores Cascavel (Crotalus durissus) Jiboia (Boa constrictor)",
+          "acessado_em": "2026-12-10"
+        },
+        {
+          "titulo": "Brazilian Journal of Biology (Carvalho et al., 2007)",
+          "url": "https://www.scielo.br/j/bjb/a/mMJK6hP3vknMLV7RxS3WmyH/?lang=en",
+          "trecho": "Possibly, this is a factor that contributes to the grouping of Blue-black Grassquits, decreasing individual chances of predation and enhancing predator detection",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves, seção Predadores; Carvalho et al. 2007, discussão sobre predação e agrupamento"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/757663695/large.jpg",
+          "alt": "Um tiziu de plumagem parda e peito estriado pousado num arame farpado, de frente para a câmera. O fundo é de vegetação seca e verde, bem desfocada.\n\nFoto: Wallace Carneiro Almeida (CC BY), via iNaturalist: https://www.inaturalist.org/observations/411824170"
+        },
+        "bluesky": {
+          "principal": "🐦 Tiziu\n🔬 Volatinia jacarina\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Cascavel e jiboia estão entre os predadores registrados do tiziu.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/tiziu\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/10288\n📷 Wallace Carneiro Almeida (CC BY)"
+        },
+        "x": "🐦 Tiziu (Volatinia jacarina)\n\n💡 Cascavel e jiboia estão entre os predadores registrados do tiziu.",
+        "threads": "🐦 Tiziu\n🔬 Volatinia jacarina\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Ovos e filhotes também morrem muito nos ninhos. Pesquisadores da UnB sugerem que o risco de predação pode ser um dos motivos de os tizius se agruparem: em grupo, cada um corre menos risco e o predador é percebido antes.",
+        "mastodon": "🐦 Tiziu\n🔬 Volatinia jacarina\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Ovos e filhotes também morrem muito nos ninhos. Pesquisadores da UnB sugerem que o risco de predação pode ser um dos motivos de os tizius se agruparem: em grupo, cada um corre menos risco e o predador é percebido antes.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Tiziu\n🔬 Volatinia jacarina\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Ovos e filhotes também morrem muito nos ninhos. Pesquisadores da UnB sugerem que o risco de predação pode ser um dos motivos de os tizius se agruparem: em grupo, cada um corre menos risco e o predador é percebido antes.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/tiziu\nBrazilian Journal of Biology (Carvalho et al., 2007): https://www.scielo.br/j/bjb/a/mMJK6hP3vknMLV7RxS3WmyH/?lang=en\n📷 Wallace Carneiro Almeida (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "tiziu-16",
+      "categoria": "reproducao",
+      "curto": "Num estudo no Cerrado, o sucesso final estimado dos ninhos de tiziu foi de só 4,7%.",
+      "longo": "A mortalidade diária foi de 14,2% para ovos e 12,9% para filhotes, mais alta que a registrada no Panamá. Os autores lembram que outra ave estudada na mesma área também teve perdas muito altas, o que sugere a predação como fator importante ali.",
+      "fontes": [
+        {
+          "titulo": "Brazilian Journal of Biology (Carvalho et al., 2007)",
+          "url": "https://www.scielo.br/j/bjb/a/mMJK6hP3vknMLV7RxS3WmyH/?lang=en",
+          "trecho": "the daily mortality rate (DMR) was 14.2% for eggs and 12.9% for nestlings (...) and the final success was 4.7%",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "artigo completo: método de Mayfield, DMR 14,2% (ovos) e 12,9% (filhotes), sucesso final 4,7%; comparação com Alderton (1963, Panamá) e Neothraupis fasciata na mesma área"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/606745122/large.jpg",
+          "alt": "Um macho de tiziu preto-azulado, com brilho nas penas e algumas pintas claras na barriga, pousado num galho fino entre folhas verdes.\n\nFoto: Claudio Martins de Souza (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/334146919"
+        },
+        "bluesky": {
+          "principal": "🐦 Tiziu\n🔬 Volatinia jacarina\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Num estudo no Cerrado, o sucesso final estimado dos ninhos de tiziu foi de só 4,7%.",
+          "resposta": "📚 Fonte: Brazilian Journal of Biology (Carvalho et al., 2007)\nhttps://www.scielo.br/j/bjb/a/mMJK6hP3vknMLV7RxS3WmyH/?lang=en\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/10288\n📷 Claudio Martins de Souza (CC BY-SA)"
+        },
+        "x": "🐦 Tiziu (Volatinia jacarina)\n\n💡 Num estudo no Cerrado, o sucesso final estimado dos ninhos de tiziu foi de só 4,7%.",
+        "threads": "🐦 Tiziu\n🔬 Volatinia jacarina\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A mortalidade diária foi de 14,2% para ovos e 12,9% para filhotes, mais alta que a registrada no Panamá. Os autores lembram que outra ave estudada na mesma área também teve perdas muito altas, o que sugere a predação como fator importante ali.",
+        "mastodon": "🐦 Tiziu\n🔬 Volatinia jacarina\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A mortalidade diária foi de 14,2% para ovos e 12,9% para filhotes, mais alta que a registrada no Panamá. Os autores lembram que outra ave estudada na mesma área também teve perdas muito altas, o que sugere a predação como fator importante ali.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Tiziu\n🔬 Volatinia jacarina\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A mortalidade diária foi de 14,2% para ovos e 12,9% para filhotes, mais alta que a registrada no Panamá. Os autores lembram que outra ave estudada na mesma área também teve perdas muito altas, o que sugere a predação como fator importante ali.\n\n📚 Fontes:\nBrazilian Journal of Biology (Carvalho et al., 2007): https://www.scielo.br/j/bjb/a/mMJK6hP3vknMLV7RxS3WmyH/?lang=en\n📷 Claudio Martins de Souza (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "tiziu-17",
+      "categoria": "aparencia",
+      "curto": "Troca de plumagem duas vezes por ano, e depois da reprodução o macho perde boa parte do preto-azulado.",
+      "longo": "Após a muda, o macho adulto perde a plumagem preta azulada da cabeça, do dorso e do peito, e a fêmea fica parecida com os machos jovens. Poucas aves residentes no Brasil têm esse padrão.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/tiziu",
+          "trecho": "Apresenta duas mudas de plumagem por ano. (...) O macho adulto perde a plumagem preta azulada da cabeça, do dorso e do peito",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves, seção Características (cita Mallet-Rodrigues 2000): duas mudas por ano, plumagem de descanso, 'São raras as espécies residentes no Brasil que apresentam esse padrão'"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/30153765/large.jpeg",
+          "alt": "Um tiziu de plumagem parda, com o peito claro e estriado de marrom, pousado num caule verde entre folhas largas. O fundo é de folhagem escura e desfocada.\n\nFoto: Douglas (CC BY), via iNaturalist: https://www.inaturalist.org/observations/19587562"
+        },
+        "bluesky": {
+          "principal": "🐦 Tiziu\n🔬 Volatinia jacarina\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Troca de plumagem duas vezes por ano, e depois da reprodução o macho perde boa parte do preto-azulado.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/tiziu\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/10288\n📷 Douglas (CC BY)"
+        },
+        "x": "🐦 Tiziu (Volatinia jacarina)\n\n💡 Troca de plumagem duas vezes por ano, e depois da reprodução o macho perde boa parte do preto-azulado.",
+        "threads": "🐦 Tiziu\n🔬 Volatinia jacarina\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Após a muda, o macho adulto perde a plumagem preta azulada da cabeça, do dorso e do peito, e a fêmea fica parecida com os machos jovens. Poucas aves residentes no Brasil têm esse padrão.",
+        "mastodon": "🐦 Tiziu\n🔬 Volatinia jacarina\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Após a muda, o macho adulto perde a plumagem preta azulada da cabeça, do dorso e do peito, e a fêmea fica parecida com os machos jovens. Poucas aves residentes no Brasil têm esse padrão.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Tiziu\n🔬 Volatinia jacarina\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Após a muda, o macho adulto perde a plumagem preta azulada da cabeça, do dorso e do peito, e a fêmea fica parecida com os machos jovens. Poucas aves residentes no Brasil têm esse padrão.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/tiziu\n📷 Douglas (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "tiziu-18",
+      "categoria": "cultura",
+      "curto": "Também é chamado de veludinho, papa-arroz, saltador, alfaiate, serra-serra e, no Rio de Janeiro, bate-estaca.",
+      "longo": "Outros nomes populares registrados são tizirro e serrador.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/tiziu",
+          "trecho": "Conhecido também como tizirro, saltador, veludinho, papa-arroz, bate-estaca (Rio de Janeiro), serrador, serra-serra e alfaiate",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves, parágrafo inicial"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/344896269/large.jpeg",
+          "alt": "Um macho de tiziu, todo preto-azulado, agarrado a uma haste de capim com cachos de sementes. Ao fundo, um capinzal verde desfocado.\n\nFoto: Alan Valentino (CC BY), via iNaturalist: https://www.inaturalist.org/observations/195967380"
+        },
+        "bluesky": {
+          "principal": "🐦 Tiziu\n🔬 Volatinia jacarina\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Também é chamado de veludinho, papa-arroz, saltador, alfaiate, serra-serra e, no Rio de Janeiro, bate-estaca.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/tiziu\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/10288\n📷 Alan Valentino (CC BY)"
+        },
+        "x": "🐦 Tiziu (Volatinia jacarina)\n\n💡 Também é chamado de veludinho, papa-arroz, saltador, alfaiate, serra-serra e, no Rio de Janeiro, bate-estaca.",
+        "threads": "🐦 Tiziu\n🔬 Volatinia jacarina\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Outros nomes populares registrados são tizirro e serrador.",
+        "mastodon": "🐦 Tiziu\n🔬 Volatinia jacarina\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Outros nomes populares registrados são tizirro e serrador.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Tiziu\n🔬 Volatinia jacarina\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Outros nomes populares registrados são tizirro e serrador.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/tiziu\n📷 Alan Valentino (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "tiziu-19",
+      "categoria": "habitat",
+      "curto": "Presente em todo o Brasil, vive em campos, savanas, capoeiras baixas e áreas alteradas pelo ser humano.",
+      "longo": "Ocorre do México até todos os países da América do Sul. Também aparece em áreas de cultivo e pastagens, segundo a Animal Diversity Web.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/tiziu",
+          "trecho": "em áreas alteradas, descampados, savanas, campos e capoeiras baixas (...) Presente em todo o Brasil e também do México ao Panamá e em todos os países da América do Sul",
+          "acessado_em": "2026-12-10"
+        },
+        {
+          "titulo": "Animal Diversity Web (Univ. Michigan)",
+          "url": "https://animaldiversity.org/accounts/Volatinia_jacarina/",
+          "trecho": "inhabit forest edges, woodland, wet grassland, and cultivated area. They are also found around tangles of weeds and vines, cropped pastures, sugar cane",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves, Hábitos e Distribuição Geográfica; ADW, Habitat"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/757663695/large.jpg",
+          "alt": "Um tiziu de plumagem parda e peito estriado pousado num arame farpado, de frente para a câmera. O fundo é de vegetação seca e verde, bem desfocada.\n\nFoto: Wallace Carneiro Almeida (CC BY), via iNaturalist: https://www.inaturalist.org/observations/411824170"
+        },
+        "bluesky": {
+          "principal": "🐦 Tiziu\n🔬 Volatinia jacarina\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Presente em todo o Brasil, vive em campos, savanas, capoeiras baixas e áreas alteradas pelo ser humano.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/tiziu\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/10288\n📷 Wallace Carneiro Almeida (CC BY)"
+        },
+        "x": "🐦 Tiziu (Volatinia jacarina)\n\n💡 Presente em todo o Brasil, vive em campos, savanas, capoeiras baixas e áreas alteradas pelo ser humano.",
+        "threads": "🐦 Tiziu\n🔬 Volatinia jacarina\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Ocorre do México até todos os países da América do Sul. Também aparece em áreas de cultivo e pastagens, segundo a Animal Diversity Web.",
+        "mastodon": "🐦 Tiziu\n🔬 Volatinia jacarina\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Ocorre do México até todos os países da América do Sul. Também aparece em áreas de cultivo e pastagens, segundo a Animal Diversity Web.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Tiziu\n🔬 Volatinia jacarina\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Ocorre do México até todos os países da América do Sul. Também aparece em áreas de cultivo e pastagens, segundo a Animal Diversity Web.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/tiziu\nAnimal Diversity Web (Univ. Michigan): https://animaldiversity.org/accounts/Volatinia_jacarina/\n📷 Wallace Carneiro Almeida (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "tiziu-20",
+      "categoria": "conservacao",
+      "curto": "Comum e espalhado, o tiziu foi avaliado como Pouco Preocupante e não está na lista nacional de ameaçados.",
+      "longo": "Na avaliação nacional do ICMBio de 2014, ficou como Pouco Preocupante, e a espécie não aparece na lista oficial da fauna ameaçada de 2026. A Animal Diversity Web lembra que é uma espécie comum e de ampla distribuição.",
+      "fontes": [
+        {
+          "titulo": "ICMBio – Livro Vermelho (via SiBBr)",
+          "url": "https://specieslist.sibbr.gov.br/speciesListItem/list/drt1572557301581",
+          "trecho": "Volatinia jacarina (Linnaeus, 1766) tiziu status LC Pouco Preocupante year 2014",
+          "acessado_em": "2026-12-10"
+        },
+        {
+          "titulo": "Animal Diversity Web (Univ. Michigan)",
+          "url": "https://animaldiversity.org/accounts/Volatinia_jacarina/",
+          "trecho": "have no special conservation status as they are a common and widespread species",
+          "acessado_em": "2026-12-10"
+        },
+        {
+          "titulo": "Portaria MMA 1.704/2026",
+          "url": "https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/saiba-mais/documentos-e-downloads/10-portaria-mma-no-1-704-de-16-de-junho-de-2026.pdf",
+          "trecho": "(ausência conferida: 'Volatinia' não aparece no Anexo I)",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "SiBBr (cópia local, pois o site dá 403): LC, 2014; ADW, Conservation Status; PDF da Portaria 1.704/2026 sem 'Volatinia'"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/606745122/large.jpg",
+          "alt": "Um macho de tiziu preto-azulado, com brilho nas penas e algumas pintas claras na barriga, pousado num galho fino entre folhas verdes.\n\nFoto: Claudio Martins de Souza (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/334146919"
+        },
+        "bluesky": {
+          "principal": "🐦 Tiziu\n🔬 Volatinia jacarina\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Comum e espalhado, o tiziu foi avaliado como Pouco Preocupante e não está na lista nacional de ameaçados.",
+          "resposta": "📚 Fonte: ICMBio – Livro Vermelho (via SiBBr)\nhttps://specieslist.sibbr.gov.br/speciesListItem/list/drt1572557301581\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/10288\n📷 Claudio Martins de Souza (CC BY-SA)"
+        },
+        "x": "🐦 Tiziu (Volatinia jacarina)\n\n💡 Comum e espalhado, o tiziu foi avaliado como Pouco Preocupante e não está na lista nacional de ameaçados.",
+        "threads": "🐦 Tiziu\n🔬 Volatinia jacarina\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Na avaliação nacional do ICMBio de 2014, ficou como Pouco Preocupante, e a espécie não aparece na lista oficial da fauna ameaçada de 2026. A Animal Diversity Web lembra que é uma espécie comum e de ampla distribuição.",
+        "mastodon": "🐦 Tiziu\n🔬 Volatinia jacarina\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Na avaliação nacional do ICMBio de 2014, ficou como Pouco Preocupante, e a espécie não aparece na lista oficial da fauna ameaçada de 2026. A Animal Diversity Web lembra que é uma espécie comum e de ampla distribuição.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Tiziu\n🔬 Volatinia jacarina\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Na avaliação nacional do ICMBio de 2014, ficou como Pouco Preocupante, e a espécie não aparece na lista oficial da fauna ameaçada de 2026. A Animal Diversity Web lembra que é uma espécie comum e de ampla distribuição.\n\n📚 Fontes:\nICMBio – Livro Vermelho (via SiBBr): https://specieslist.sibbr.gov.br/speciesListItem/list/drt1572557301581\nAnimal Diversity Web (Univ. Michigan): https://animaldiversity.org/accounts/Volatinia_jacarina/\nPortaria MMA 1.704/2026: https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/saiba-mais/documentos-e-downloads/10-portaria-mma-no-1-704-de-16-de-junho-de-2026.pdf\n📷 Claudio Martins de Souza (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    }
+  ],
+  "atualizado_em": "2026-12-10"
+}

@@ -1,5 +1,7 @@
 # Bot do @biodiverbrasil (Biodiversidade do Brasil)
 
+> ⚠️ **Rascunhos.** Só são oficiais os fatos com `verificacao.status: "humano"`, conferidos por uma pessoa do projeto. O resto do catálogo é rascunho não revisado e pode ter erro. Licenças: código MIT (`LICENSE`), textos e dados CC BY 4.0, fotos com a licença de cada autor. Detalhes em [`LICENCA-DADOS.md`](LICENCA-DADOS.md).
+
 Publica no Bluesky (`biodiverbrasil.bsky.social`) **1 fato de uma espécie brasileira a cada 3,5 horas**, pelo GitHub Actions. Sem dependências: só Node 20+.
 
 O mesmo fato também sai no **Mastodon**, no **Threads** e no **Instagram** quando as credenciais deles estão configuradas: veja o `GUIA-CONTAS.md`.

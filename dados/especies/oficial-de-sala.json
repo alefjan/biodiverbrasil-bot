@@ -1,0 +1,610 @@
+{
+  "id": "oficial-de-sala",
+  "nome": "oficial-de-sala",
+  "artigo": "o",
+  "cientifico": "Asclepias curassavica",
+  "grupo": "planta",
+  "emoji": "🌸",
+  "tipo": "conhecida",
+  "outros_nomes": [
+    "cega-olho",
+    "margarida",
+    "chibança",
+    "paina-de-sapo",
+    "pitchula-de-leite"
+  ],
+  "biomas": [
+    "Amazônia",
+    "Caatinga",
+    "Cerrado",
+    "Mata Atlântica",
+    "Pampa",
+    "Pantanal"
+  ],
+  "endemica_brasil": false,
+  "status_brasil": {
+    "sigla": "NE",
+    "fonte": {
+      "titulo": "Portaria GM/MMA 1.783/2026",
+      "url": "https://dados.mma.gov.br/dataset/41a79b71-445f-4a6a-8c70-d46af991292a/resource/c724ad59-cf6d-4cf8-a513-997e927260e2/download/portaria_gm_mma_1783_2026_dou.pdf"
+    },
+    "nota": "Não consta da lista nacional da flora ameaçada vigente (Portaria GM/MMA 1.783/2026, que revogou a 148/2022; conferido no texto do PDF: nenhum Asclepias). Avaliação LC do CNCFlora não conferida, por isso NE. Nome aceito, nativa e não endêmica, domínios e nomes populares conferidos na cópia local do DwC-A da Flora e Funga do Brasil (fontes/jbrj-cache/flora, id 4517)."
+  },
+  "fotos": [
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/16820745/large.jpg",
+      "autor": "alessandradalia",
+      "licenca": "cc-by-sa",
+      "link": "https://www.inaturalist.org/observations/11762001",
+      "largura": 2048,
+      "altura": 1152,
+      "descricao": "Cacho de flores com pétalas vermelho-alaranjadas viradas para trás e uma coroa amarela no centro de cada flor, entre folhas verdes alongadas. Ao lado há flores já murchas e uma teia fina de aranha sobre o cacho."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/659365118/large.jpg",
+      "autor": "filipeprates",
+      "licenca": "cc0",
+      "link": "https://www.inaturalist.org/observations/361307286",
+      "largura": 1638,
+      "altura": 2048,
+      "descricao": "Uma borboleta laranja, de nervuras e bordas pretas com pintas brancas, pendurada de asas fechadas num cacho de flores vermelhas e amarelas. Ao redor há folhas verdes e, no alto, botões cor-de-rosa."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/511231715/large.jpg",
+      "autor": "Michel Pick",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/284462345",
+      "largura": 2048,
+      "altura": 1365,
+      "descricao": "Close de um cacho de flores abertas, com pétalas vermelho-alaranjadas e coroa amarela, misturadas a botões redondos vermelhos. O fundo verde está desfocado e as folhas são estreitas e compridas."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/525830737/large.jpg",
+      "autor": "Marcelino Dias",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/292212162",
+      "largura": 1152,
+      "altura": 2048,
+      "descricao": "Um cacho de botões alaranjados e arredondados no alto de um caule verde, com uma única flor aberta, de coroa amarela. As folhas, verdes e alongadas, saem abaixo do cacho."
+    }
+  ],
+  "fatos": [
+    {
+      "id": "oficial-de-sala-01",
+      "categoria": "comportamento",
+      "curto": "Antes de comer a folha, a lagarta da monarca-do-sul corta as nervuras dela, um hábito chamado de sabotagem.",
+      "longo": "Os cortes interrompem o fluxo de látex. O hábito aparece na 2ª fase da lagarta, fica mais intenso na 3ª e na 4ª e diminui na 5ª. Um estudo da Unicamp mostrou que ele não atrasa o crescimento das lagartas.",
+      "fontes": [
+        {
+          "titulo": "Ecological Entomology (Rodrigues et al., 2010)",
+          "url": "https://bv.fapesp.br/en/publicacao/32403/sabotaging-behaviour-and-minimal-latex-of-asclepias-curassav/"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo de Rodrigues, Maia & Trigo 2010 na Biblioteca Virtual da FAPESP: sabotagem a partir do 2º ínstar, pico no 3º e 4º, queda no 5º, sem custo de crescimento | validador: conferido na fonte"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/16820745/large.jpg",
+          "alt": "Cacho de flores com pétalas vermelho-alaranjadas viradas para trás e uma coroa amarela no centro de cada flor, entre folhas verdes alongadas. Ao lado há flores já murchas e uma teia fina de aranha sobre o cacho.\n\nFoto: alessandradalia (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/11762001"
+        },
+        "bluesky": {
+          "principal": "🌸 Oficial-de-sala\n🔬 Asclepias curassavica\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Antes de comer a folha, a lagarta da monarca-do-sul corta as nervuras dela, um hábito chamado de sabotagem.",
+          "resposta": "📚 Fonte: Ecological Entomology (Rodrigues et al., 2010)\nhttps://bv.fapesp.br/en/publicacao/32403/sabotaging-behaviour-and-minimal-latex-of-asclepias-curassav/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/75602\n📷 alessandradalia (CC BY-SA)"
+        },
+        "x": "🌸 Oficial-de-sala (Asclepias curassavica)\n\n💡 Antes de comer a folha, a lagarta da monarca-do-sul corta as nervuras dela, um hábito chamado de sabotagem.",
+        "threads": "🌸 Oficial-de-sala\n🔬 Asclepias curassavica\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Os cortes interrompem o fluxo de látex. O hábito aparece na 2ª fase da lagarta, fica mais intenso na 3ª e na 4ª e diminui na 5ª. Um estudo da Unicamp mostrou que ele não atrasa o crescimento das lagartas.",
+        "mastodon": "🌸 Oficial-de-sala\n🔬 Asclepias curassavica\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Os cortes interrompem o fluxo de látex. O hábito aparece na 2ª fase da lagarta, fica mais intenso na 3ª e na 4ª e diminui na 5ª. Um estudo da Unicamp mostrou que ele não atrasa o crescimento das lagartas.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌸 Oficial-de-sala\n🔬 Asclepias curassavica\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Os cortes interrompem o fluxo de látex. O hábito aparece na 2ª fase da lagarta, fica mais intenso na 3ª e na 4ª e diminui na 5ª. Um estudo da Unicamp mostrou que ele não atrasa o crescimento das lagartas.\n\n📚 Fontes:\nEcological Entomology (Rodrigues et al., 2010): https://bv.fapesp.br/en/publicacao/32403/sabotaging-behaviour-and-minimal-latex-of-asclepias-curassav/\n📷 alessandradalia (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "oficial-de-sala-02",
+      "categoria": "papel-ecologico",
+      "curto": "É a principal planta de que se alimentam as lagartas da monarca-do-sul nos trópicos das Américas.",
+      "longo": "A monarca-do-sul (Danaus erippus) é uma borboleta do mesmo gênero da monarca. Na região neotropical, as lagartas dela usam sobretudo esta erva como planta hospedeira.",
+      "fontes": [
+        {
+          "titulo": "Ecological Entomology (Rodrigues et al., 2010)",
+          "url": "https://bv.fapesp.br/en/publicacao/32403/sabotaging-behaviour-and-minimal-latex-of-asclepias-curassav/"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo de Rodrigues et al. 2010: D. erippus usa principalmente A. curassavica como hospedeira na região neotropical | validador: conferido na fonte"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/659365118/large.jpg",
+          "alt": "Uma borboleta laranja, de nervuras e bordas pretas com pintas brancas, pendurada de asas fechadas num cacho de flores vermelhas e amarelas. Ao redor há folhas verdes e, no alto, botões cor-de-rosa.\n\nFoto: filipeprates (CC0), via iNaturalist: https://www.inaturalist.org/observations/361307286"
+        },
+        "bluesky": {
+          "principal": "🌸 Oficial-de-sala\n🔬 Asclepias curassavica\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 É a principal planta de que se alimentam as lagartas da monarca-do-sul nos trópicos das Américas.",
+          "resposta": "📚 Fonte: Ecological Entomology (Rodrigues et al., 2010)\nhttps://bv.fapesp.br/en/publicacao/32403/sabotaging-behaviour-and-minimal-latex-of-asclepias-curassav/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/75602\n📷 filipeprates (CC0)"
+        },
+        "x": "🌸 Oficial-de-sala (Asclepias curassavica)\n\n💡 É a principal planta de que se alimentam as lagartas da monarca-do-sul nos trópicos das Américas.",
+        "threads": "🌸 Oficial-de-sala\n🔬 Asclepias curassavica\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 A monarca-do-sul (Danaus erippus) é uma borboleta do mesmo gênero da monarca. Na região neotropical, as lagartas dela usam sobretudo esta erva como planta hospedeira.",
+        "mastodon": "🌸 Oficial-de-sala\n🔬 Asclepias curassavica\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 A monarca-do-sul (Danaus erippus) é uma borboleta do mesmo gênero da monarca. Na região neotropical, as lagartas dela usam sobretudo esta erva como planta hospedeira.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌸 Oficial-de-sala\n🔬 Asclepias curassavica\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 A monarca-do-sul (Danaus erippus) é uma borboleta do mesmo gênero da monarca. Na região neotropical, as lagartas dela usam sobretudo esta erva como planta hospedeira.\n\n📚 Fontes:\nEcological Entomology (Rodrigues et al., 2010): https://bv.fapesp.br/en/publicacao/32403/sabotaging-behaviour-and-minimal-latex-of-asclepias-curassav/\n📷 filipeprates (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "oficial-de-sala-03",
+      "categoria": "ciencia",
+      "curto": "Ao contrário de outras asclépias, quase não solta látex: menos de 1 microlitro por vez quando a folha é ferida.",
+      "longo": "Como o látex é pouco, os pesquisadores concluíram que ele não é a principal defesa da planta contra a monarca-do-sul. Só volumes cerca de dez vezes maiores aumentaram a morte das lagartas.",
+      "fontes": [
+        {
+          "titulo": "Ecological Entomology (Rodrigues et al., 2010)",
+          "url": "https://bv.fapesp.br/en/publicacao/32403/sabotaging-behaviour-and-minimal-latex-of-asclepias-curassav/"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo de Rodrigues et al. 2010: fluxo nunca maior que 1 µl; só volumes ~10 vezes maiores aumentaram a mortalidade; látex não é defesa principal | validador: conferido na fonte"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/511231715/large.jpg",
+          "alt": "Close de um cacho de flores abertas, com pétalas vermelho-alaranjadas e coroa amarela, misturadas a botões redondos vermelhos. O fundo verde está desfocado e as folhas são estreitas e compridas.\n\nFoto: Michel Pick (CC BY), via iNaturalist: https://www.inaturalist.org/observations/284462345"
+        },
+        "bluesky": {
+          "principal": "🌸 Oficial-de-sala\n🔬 Asclepias curassavica\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Ao contrário de outras asclépias, quase não solta látex: menos de 1 microlitro por vez quando a folha é ferida.",
+          "resposta": "📚 Fonte: Ecological Entomology (Rodrigues et al., 2010)\nhttps://bv.fapesp.br/en/publicacao/32403/sabotaging-behaviour-and-minimal-latex-of-asclepias-curassav/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/75602\n📷 Michel Pick (CC BY)"
+        },
+        "x": "🌸 Oficial-de-sala (Asclepias curassavica)\n\n💡 Ao contrário de outras asclépias, quase não solta látex: menos de 1 microlitro por vez quando a folha é ferida.",
+        "threads": "🌸 Oficial-de-sala\n🔬 Asclepias curassavica\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Como o látex é pouco, os pesquisadores concluíram que ele não é a principal defesa da planta contra a monarca-do-sul. Só volumes cerca de dez vezes maiores aumentaram a morte das lagartas.",
+        "mastodon": "🌸 Oficial-de-sala\n🔬 Asclepias curassavica\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Como o látex é pouco, os pesquisadores concluíram que ele não é a principal defesa da planta contra a monarca-do-sul. Só volumes cerca de dez vezes maiores aumentaram a morte das lagartas.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌸 Oficial-de-sala\n🔬 Asclepias curassavica\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Como o látex é pouco, os pesquisadores concluíram que ele não é a principal defesa da planta contra a monarca-do-sul. Só volumes cerca de dez vezes maiores aumentaram a morte das lagartas.\n\n📚 Fontes:\nEcological Entomology (Rodrigues et al., 2010): https://bv.fapesp.br/en/publicacao/32403/sabotaging-behaviour-and-minimal-latex-of-asclepias-curassav/\n📷 Michel Pick (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "oficial-de-sala-04",
+      "categoria": "curiosidade",
+      "curto": "O leite da planta pode turvar a visão: um homem que o esfregou sem querer num olho teve a córnea inchada.",
+      "longo": "Os sintomas apareceram 12 horas depois, e ele se recuperou em 2 dias. O efeito vem de substâncias parecidas com a digitalina, que travam a bomba de sódio e potássio das células da córnea.",
+      "fontes": [
+        {
+          "titulo": "Hospital Authority de Hong Kong",
+          "url": "https://www3.ha.org.hk/toxicplant/en/asclepias_curassavica.html"
+        },
+        {
+          "titulo": "EyeWiki (Academia Americana de Oftalmologia)",
+          "url": "https://eyewiki.aao.org/Milkweed_Corneal_Toxicity"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Hospital Authority de Hong Kong: caso de homem de 60 anos, edema de córnea 12 h após, recuperação em 2 dias, glicosídeos cardíacos; EyeWiki: mecanismo na Na+/K+-ATPase e referência \"Corneal edema due to Asclepias curassavica\""
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/525830737/large.jpg",
+          "alt": "Um cacho de botões alaranjados e arredondados no alto de um caule verde, com uma única flor aberta, de coroa amarela. As folhas, verdes e alongadas, saem abaixo do cacho.\n\nFoto: Marcelino Dias (CC BY), via iNaturalist: https://www.inaturalist.org/observations/292212162"
+        },
+        "bluesky": {
+          "principal": "🌸 Oficial-de-sala\n🔬 Asclepias curassavica\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 O leite da planta pode turvar a visão: um homem que o esfregou sem querer num olho teve a córnea inchada.",
+          "resposta": "📚 Fonte: Hospital Authority de Hong Kong\nhttps://www3.ha.org.hk/toxicplant/en/asclepias_curassavica.html\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/75602\n📷 Marcelino Dias (CC BY)"
+        },
+        "x": "🌸 Oficial-de-sala (Asclepias curassavica)\n\n💡 O leite da planta pode turvar a visão: um homem que o esfregou sem querer num olho teve a córnea inchada.",
+        "threads": "🌸 Oficial-de-sala\n🔬 Asclepias curassavica\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Os sintomas apareceram 12 horas depois, e ele se recuperou em 2 dias. O efeito vem de substâncias parecidas com a digitalina, que travam a bomba de sódio e potássio das células da córnea.",
+        "mastodon": "🌸 Oficial-de-sala\n🔬 Asclepias curassavica\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Os sintomas apareceram 12 horas depois, e ele se recuperou em 2 dias. O efeito vem de substâncias parecidas com a digitalina, que travam a bomba de sódio e potássio das células da córnea.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌸 Oficial-de-sala\n🔬 Asclepias curassavica\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Os sintomas apareceram 12 horas depois, e ele se recuperou em 2 dias. O efeito vem de substâncias parecidas com a digitalina, que travam a bomba de sódio e potássio das células da córnea.\n\n📚 Fontes:\nHospital Authority de Hong Kong: https://www3.ha.org.hk/toxicplant/en/asclepias_curassavica.html\nEyeWiki (Academia Americana de Oftalmologia): https://eyewiki.aao.org/Milkweed_Corneal_Toxicity\n📷 Marcelino Dias (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "oficial-de-sala-05",
+      "categoria": "conservacao",
+      "curto": "Nos EUA, onde não é nativa, ela atrapalha a migração da monarca, porque fica verde o ano inteiro.",
+      "longo": "Com comida no inverno, parte das monarcas para de migrar e se reproduz no mesmo lugar. Um estudo de 2018 achou parasitas em 95% dessas residentes, contra 9% das migrantes. Lá, a recomendação é plantar asclépias nativas.",
+      "fontes": [
+        {
+          "titulo": "Universidade da Geórgia (UGA)",
+          "url": "https://news.uga.edu/migrating-monarchs-facing-parasite-risks"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "notícia da UGA sobre Satterfield et al. 2018 (Ecology Letters): 95% vs 9% de infecção, planta não morre no inverno em áreas quentes, recomendação de asclépias nativas"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/16820745/large.jpg",
+          "alt": "Cacho de flores com pétalas vermelho-alaranjadas viradas para trás e uma coroa amarela no centro de cada flor, entre folhas verdes alongadas. Ao lado há flores já murchas e uma teia fina de aranha sobre o cacho.\n\nFoto: alessandradalia (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/11762001"
+        },
+        "bluesky": {
+          "principal": "🌸 Oficial-de-sala\n🔬 Asclepias curassavica\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Nos EUA, onde não é nativa, ela atrapalha a migração da monarca, porque fica verde o ano inteiro.",
+          "resposta": "📚 Fonte: Universidade da Geórgia (UGA)\nhttps://news.uga.edu/migrating-monarchs-facing-parasite-risks\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/75602\n📷 alessandradalia (CC BY-SA)"
+        },
+        "x": "🌸 Oficial-de-sala (Asclepias curassavica)\n\n💡 Nos EUA, onde não é nativa, ela atrapalha a migração da monarca, porque fica verde o ano inteiro.",
+        "threads": "🌸 Oficial-de-sala\n🔬 Asclepias curassavica\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Com comida no inverno, parte das monarcas para de migrar e se reproduz no mesmo lugar. Um estudo de 2018 achou parasitas em 95% dessas residentes, contra 9% das migrantes. Lá, a recomendação é plantar asclépias nativas.",
+        "mastodon": "🌸 Oficial-de-sala\n🔬 Asclepias curassavica\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Com comida no inverno, parte das monarcas para de migrar e se reproduz no mesmo lugar. Um estudo de 2018 achou parasitas em 95% dessas residentes, contra 9% das migrantes. Lá, a recomendação é plantar asclépias nativas.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌸 Oficial-de-sala\n🔬 Asclepias curassavica\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Com comida no inverno, parte das monarcas para de migrar e se reproduz no mesmo lugar. Um estudo de 2018 achou parasitas em 95% dessas residentes, contra 9% das migrantes. Lá, a recomendação é plantar asclépias nativas.\n\n📚 Fontes:\nUniversidade da Geórgia (UGA): https://news.uga.edu/migrating-monarchs-facing-parasite-risks\n📷 alessandradalia (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "oficial-de-sala-06",
+      "categoria": "reproducao",
+      "curto": "O pólen não fica solto: vem em pacotinhos, as polínias, que grudam em pares no corpo dos insetos.",
+      "longo": "Como nas outras asclépias, cada polinário tem duas polínias unidas por uma peça pegajosa. Uma fenda na flor guia a perna ou a língua do inseto até o néctar, e ao sair ele arranca o pacote inteiro.",
+      "fontes": [
+        {
+          "titulo": "Acta Botanica Brasilica (Demarco, 2017)",
+          "url": "https://www.scielo.br/j/abb/a/Sx8HgXCNbbxK7mXHTKLjsgM/?lang=en"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Demarco 2017 (Acta Bot. Bras.), revisão das glândulas florais de asclepiadoideas, que usa A. curassavica como exemplo de flor: polinário com duas polínias, translador, guide rail"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/659365118/large.jpg",
+          "alt": "Uma borboleta laranja, de nervuras e bordas pretas com pintas brancas, pendurada de asas fechadas num cacho de flores vermelhas e amarelas. Ao redor há folhas verdes e, no alto, botões cor-de-rosa.\n\nFoto: filipeprates (CC0), via iNaturalist: https://www.inaturalist.org/observations/361307286"
+        },
+        "bluesky": {
+          "principal": "🌸 Oficial-de-sala\n🔬 Asclepias curassavica\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 O pólen não fica solto: vem em pacotinhos, as polínias, que grudam em pares no corpo dos insetos.",
+          "resposta": "📚 Fonte: Acta Botanica Brasilica (Demarco, 2017)\nhttps://www.scielo.br/j/abb/a/Sx8HgXCNbbxK7mXHTKLjsgM/?lang=en\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/75602\n📷 filipeprates (CC0)"
+        },
+        "x": "🌸 Oficial-de-sala (Asclepias curassavica)\n\n💡 O pólen não fica solto: vem em pacotinhos, as polínias, que grudam em pares no corpo dos insetos.",
+        "threads": "🌸 Oficial-de-sala\n🔬 Asclepias curassavica\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Como nas outras asclépias, cada polinário tem duas polínias unidas por uma peça pegajosa. Uma fenda na flor guia a perna ou a língua do inseto até o néctar, e ao sair ele arranca o pacote inteiro.",
+        "mastodon": "🌸 Oficial-de-sala\n🔬 Asclepias curassavica\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Como nas outras asclépias, cada polinário tem duas polínias unidas por uma peça pegajosa. Uma fenda na flor guia a perna ou a língua do inseto até o néctar, e ao sair ele arranca o pacote inteiro.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌸 Oficial-de-sala\n🔬 Asclepias curassavica\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Como nas outras asclépias, cada polinário tem duas polínias unidas por uma peça pegajosa. Uma fenda na flor guia a perna ou a língua do inseto até o néctar, e ao sair ele arranca o pacote inteiro.\n\n📚 Fontes:\nActa Botanica Brasilica (Demarco, 2017): https://www.scielo.br/j/abb/a/Sx8HgXCNbbxK7mXHTKLjsgM/?lang=en\n📷 filipeprates (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "oficial-de-sala-07",
+      "categoria": "papel-ecologico",
+      "curto": "As lagartas da monarca guardam os venenos desta planta no corpo, e a borboleta adulta fica intragável para aves.",
+      "longo": "As substâncias são cardenolídeos. Gaios-azuis que comeram monarcas criadas nesta erva vomitaram repetidas vezes, um exemplo clássico de defesa química.",
+      "fontes": [
+        {
+          "titulo": "J. Braz. Chem. Soc. (Trigo, 2000)",
+          "url": "https://scielo.br/j/jbchs/a/C6MP6cfCDxKnMdK8dFtjP6B/?lang=en"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trigo 2000 (J. Braz. Chem. Soc.): larvas de Danaus plexippus sequestram cardenolídeos de A. curassavica; Blue Jays com vômitos"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/511231715/large.jpg",
+          "alt": "Close de um cacho de flores abertas, com pétalas vermelho-alaranjadas e coroa amarela, misturadas a botões redondos vermelhos. O fundo verde está desfocado e as folhas são estreitas e compridas.\n\nFoto: Michel Pick (CC BY), via iNaturalist: https://www.inaturalist.org/observations/284462345"
+        },
+        "bluesky": {
+          "principal": "🌸 Oficial-de-sala\n🔬 Asclepias curassavica\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 As lagartas da monarca guardam os venenos desta planta no corpo, e a borboleta adulta fica intragável para aves.",
+          "resposta": "📚 Fonte: J. Braz. Chem. Soc. (Trigo, 2000)\nhttps://scielo.br/j/jbchs/a/C6MP6cfCDxKnMdK8dFtjP6B/?lang=en\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/75602\n📷 Michel Pick (CC BY)"
+        },
+        "x": "🌸 Oficial-de-sala (Asclepias curassavica)\n\n💡 As lagartas da monarca guardam os venenos desta planta no corpo, e a borboleta adulta fica intragável para aves.",
+        "threads": "🌸 Oficial-de-sala\n🔬 Asclepias curassavica\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 As substâncias são cardenolídeos. Gaios-azuis que comeram monarcas criadas nesta erva vomitaram repetidas vezes, um exemplo clássico de defesa química.",
+        "mastodon": "🌸 Oficial-de-sala\n🔬 Asclepias curassavica\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 As substâncias são cardenolídeos. Gaios-azuis que comeram monarcas criadas nesta erva vomitaram repetidas vezes, um exemplo clássico de defesa química.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌸 Oficial-de-sala\n🔬 Asclepias curassavica\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 As substâncias são cardenolídeos. Gaios-azuis que comeram monarcas criadas nesta erva vomitaram repetidas vezes, um exemplo clássico de defesa química.\n\n📚 Fontes:\nJ. Braz. Chem. Soc. (Trigo, 2000): https://scielo.br/j/jbchs/a/C6MP6cfCDxKnMdK8dFtjP6B/?lang=en\n📷 Michel Pick (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "oficial-de-sala-08",
+      "categoria": "cultura",
+      "curto": "Tem um nome em cada canto: cega-olho e chibança na Bahia, margarida no Acre, pitchula-de-leite no Maranhão.",
+      "longo": "Oficial-de-sala é o nome registrado para o Brasil inteiro e, num estudo de 1972, foi citado como o mais comum.",
+      "fontes": [
+        {
+          "titulo": "Flora e Funga do Brasil",
+          "url": "https://floradobrasil.jbrj.gov.br/FB4517"
+        },
+        {
+          "titulo": "Pesquisa Agropecuária Brasileira (Tokarnia et al., 1972)",
+          "url": "https://apct.sede.embrapa.br/pab/article/download/17454/11704/75315"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Flora e Funga do Brasil (DwC-A local, id 4517): nomes populares por estado; Tokarnia et al. 1972: \"conhecida mais comumente pelo nome popular de oficial de sala\""
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/525830737/large.jpg",
+          "alt": "Um cacho de botões alaranjados e arredondados no alto de um caule verde, com uma única flor aberta, de coroa amarela. As folhas, verdes e alongadas, saem abaixo do cacho.\n\nFoto: Marcelino Dias (CC BY), via iNaturalist: https://www.inaturalist.org/observations/292212162"
+        },
+        "bluesky": {
+          "principal": "🌸 Oficial-de-sala\n🔬 Asclepias curassavica\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Tem um nome em cada canto: cega-olho e chibança na Bahia, margarida no Acre, pitchula-de-leite no Maranhão.",
+          "resposta": "📚 Fonte: Flora e Funga do Brasil\nhttps://floradobrasil.jbrj.gov.br/FB4517\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/75602\n📷 Marcelino Dias (CC BY)"
+        },
+        "x": "🌸 Oficial-de-sala (Asclepias curassavica)\n\n💡 Tem um nome em cada canto: cega-olho e chibança na Bahia, margarida no Acre, pitchula-de-leite no Maranhão.",
+        "threads": "🌸 Oficial-de-sala\n🔬 Asclepias curassavica\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Oficial-de-sala é o nome registrado para o Brasil inteiro e, num estudo de 1972, foi citado como o mais comum.",
+        "mastodon": "🌸 Oficial-de-sala\n🔬 Asclepias curassavica\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Oficial-de-sala é o nome registrado para o Brasil inteiro e, num estudo de 1972, foi citado como o mais comum.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌸 Oficial-de-sala\n🔬 Asclepias curassavica\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Oficial-de-sala é o nome registrado para o Brasil inteiro e, num estudo de 1972, foi citado como o mais comum.\n\n📚 Fontes:\nFlora e Funga do Brasil: https://floradobrasil.jbrj.gov.br/FB4517\nPesquisa Agropecuária Brasileira (Tokarnia et al., 1972): https://apct.sede.embrapa.br/pab/article/download/17454/11704/75315\n📷 Marcelino Dias (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "oficial-de-sala-09",
+      "categoria": "ciencia",
+      "curto": "Num experimento de 1972, a menor dose que matou um bovino jovem foi de 10 g da planta fresca por quilo de peso.",
+      "longo": "A planta foi dada a 38 bezerros desmamados. Os sintomas foram falta de apetite, diarreia, inchaço do rúmen, inchaço sob a mandíbula e alterações no coração. Quem sobrevivia se recuperava rápido.",
+      "fontes": [
+        {
+          "titulo": "Pesquisa Agropecuária Brasileira (Tokarnia et al., 1972)",
+          "url": "https://apct.sede.embrapa.br/pab/article/download/17454/11704/75315"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Tokarnia, Döbereiner & Canella 1972 (Pesq. Agropec. Bras.), sinopse: 38 bovinos, sintomas a partir de 5 g/kg, morte a partir de 10 g/kg, sintomas e recuperação"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/16820745/large.jpg",
+          "alt": "Cacho de flores com pétalas vermelho-alaranjadas viradas para trás e uma coroa amarela no centro de cada flor, entre folhas verdes alongadas. Ao lado há flores já murchas e uma teia fina de aranha sobre o cacho.\n\nFoto: alessandradalia (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/11762001"
+        },
+        "bluesky": {
+          "principal": "🌸 Oficial-de-sala\n🔬 Asclepias curassavica\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Num experimento de 1972, a menor dose que matou um bovino jovem foi de 10 g da planta fresca por quilo de peso.",
+          "resposta": "📚 Fonte: Pesquisa Agropecuária Brasileira (Tokarnia et al., 1972)\nhttps://apct.sede.embrapa.br/pab/article/download/17454/11704/75315\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/75602\n📷 alessandradalia (CC BY-SA)"
+        },
+        "x": "🌸 Oficial-de-sala (Asclepias curassavica)\n\n💡 Num experimento de 1972, a menor dose que matou um bovino jovem foi de 10 g da planta fresca por quilo de peso.",
+        "threads": "🌸 Oficial-de-sala\n🔬 Asclepias curassavica\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 A planta foi dada a 38 bezerros desmamados. Os sintomas foram falta de apetite, diarreia, inchaço do rúmen, inchaço sob a mandíbula e alterações no coração. Quem sobrevivia se recuperava rápido.",
+        "mastodon": "🌸 Oficial-de-sala\n🔬 Asclepias curassavica\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 A planta foi dada a 38 bezerros desmamados. Os sintomas foram falta de apetite, diarreia, inchaço do rúmen, inchaço sob a mandíbula e alterações no coração. Quem sobrevivia se recuperava rápido.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌸 Oficial-de-sala\n🔬 Asclepias curassavica\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 A planta foi dada a 38 bezerros desmamados. Os sintomas foram falta de apetite, diarreia, inchaço do rúmen, inchaço sob a mandíbula e alterações no coração. Quem sobrevivia se recuperava rápido.\n\n📚 Fontes:\nPesquisa Agropecuária Brasileira (Tokarnia et al., 1972): https://apct.sede.embrapa.br/pab/article/download/17454/11704/75315\n📷 alessandradalia (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "oficial-de-sala-10",
+      "categoria": "habitat",
+      "curto": "É nativa do Brasil e cresce nos seis biomas terrestres, da Amazônia ao Pampa.",
+      "longo": "A Flora e Funga do Brasil registra a erva em 22 estados e no Distrito Federal. Não é exclusiva do país: ocorre também em outras partes da América do Sul e Central.",
+      "fontes": [
+        {
+          "titulo": "Flora e Funga do Brasil",
+          "url": "https://floradobrasil.jbrj.gov.br/FB4517"
+        },
+        {
+          "titulo": "Universidade da Geórgia (UGA)",
+          "url": "https://news.uga.edu/migrating-monarchs-facing-parasite-risks"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Flora e Funga do Brasil (DwC-A local): nativa, não endêmica, 6 domínios, 22 UFs + DF; UGA: cresce normalmente na América do Sul e Central"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/659365118/large.jpg",
+          "alt": "Uma borboleta laranja, de nervuras e bordas pretas com pintas brancas, pendurada de asas fechadas num cacho de flores vermelhas e amarelas. Ao redor há folhas verdes e, no alto, botões cor-de-rosa.\n\nFoto: filipeprates (CC0), via iNaturalist: https://www.inaturalist.org/observations/361307286"
+        },
+        "bluesky": {
+          "principal": "🌸 Oficial-de-sala\n🔬 Asclepias curassavica\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 É nativa do Brasil e cresce nos seis biomas terrestres, da Amazônia ao Pampa.",
+          "resposta": "📚 Fonte: Flora e Funga do Brasil\nhttps://floradobrasil.jbrj.gov.br/FB4517\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/75602\n📷 filipeprates (CC0)"
+        },
+        "x": "🌸 Oficial-de-sala (Asclepias curassavica)\n\n💡 É nativa do Brasil e cresce nos seis biomas terrestres, da Amazônia ao Pampa.",
+        "threads": "🌸 Oficial-de-sala\n🔬 Asclepias curassavica\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 A Flora e Funga do Brasil registra a erva em 22 estados e no Distrito Federal. Não é exclusiva do país: ocorre também em outras partes da América do Sul e Central.",
+        "mastodon": "🌸 Oficial-de-sala\n🔬 Asclepias curassavica\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 A Flora e Funga do Brasil registra a erva em 22 estados e no Distrito Federal. Não é exclusiva do país: ocorre também em outras partes da América do Sul e Central.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌸 Oficial-de-sala\n🔬 Asclepias curassavica\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 A Flora e Funga do Brasil registra a erva em 22 estados e no Distrito Federal. Não é exclusiva do país: ocorre também em outras partes da América do Sul e Central.\n\n📚 Fontes:\nFlora e Funga do Brasil: https://floradobrasil.jbrj.gov.br/FB4517\nUniversidade da Geórgia (UGA): https://news.uga.edu/migrating-monarchs-facing-parasite-risks\n📷 filipeprates (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "oficial-de-sala-11",
+      "categoria": "aparencia",
+      "curto": "As flores são vermelhas ou roxas, com uma coroa amarela ou laranja no centro, em cachos de 10 a 20.",
+      "longo": "É uma erva de até cerca de 1 m, com folhas opostas e látex branco. Cada flor mede menos de 1 cm.",
+      "fontes": [
+        {
+          "titulo": "Hospital Authority de Hong Kong",
+          "url": "https://www3.ha.org.hk/toxicplant/en/asclepias_curassavica.html"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Hospital Authority de Hong Kong, descrição: erva perene até 1 m, látex branco, cimeiras de 10-20 flores, corola roxa ou vermelha de 7-9 mm, corona amarela ou laranja"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/511231715/large.jpg",
+          "alt": "Close de um cacho de flores abertas, com pétalas vermelho-alaranjadas e coroa amarela, misturadas a botões redondos vermelhos. O fundo verde está desfocado e as folhas são estreitas e compridas.\n\nFoto: Michel Pick (CC BY), via iNaturalist: https://www.inaturalist.org/observations/284462345"
+        },
+        "bluesky": {
+          "principal": "🌸 Oficial-de-sala\n🔬 Asclepias curassavica\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 As flores são vermelhas ou roxas, com uma coroa amarela ou laranja no centro, em cachos de 10 a 20.",
+          "resposta": "📚 Fonte: Hospital Authority de Hong Kong\nhttps://www3.ha.org.hk/toxicplant/en/asclepias_curassavica.html\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/75602\n📷 Michel Pick (CC BY)"
+        },
+        "x": "🌸 Oficial-de-sala (Asclepias curassavica)\n\n💡 As flores são vermelhas ou roxas, com uma coroa amarela ou laranja no centro, em cachos de 10 a 20.",
+        "threads": "🌸 Oficial-de-sala\n🔬 Asclepias curassavica\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 É uma erva de até cerca de 1 m, com folhas opostas e látex branco. Cada flor mede menos de 1 cm.",
+        "mastodon": "🌸 Oficial-de-sala\n🔬 Asclepias curassavica\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 É uma erva de até cerca de 1 m, com folhas opostas e látex branco. Cada flor mede menos de 1 cm.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌸 Oficial-de-sala\n🔬 Asclepias curassavica\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 É uma erva de até cerca de 1 m, com folhas opostas e látex branco. Cada flor mede menos de 1 cm.\n\n📚 Fontes:\nHospital Authority de Hong Kong: https://www3.ha.org.hk/toxicplant/en/asclepias_curassavica.html\n📷 Michel Pick (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "oficial-de-sala-12",
+      "categoria": "reproducao",
+      "curto": "O néctar fica numa câmara junto ao estigma, onde pode até ajudar o pólen a germinar.",
+      "longo": "Nas asclépias, os nectários principais ficam no tubo formado pelos filetes dos estames. O néctar da câmara do estigma é feito principalmente de açúcares.",
+      "fontes": [
+        {
+          "titulo": "Acta Botanica Brasilica (Demarco, 2017)",
+          "url": "https://www.scielo.br/j/abb/a/Sx8HgXCNbbxK7mXHTKLjsgM/?lang=en"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Demarco 2017: nectários primários no tubo dos filetes, néctar na câmara estigmática pode induzir a germinação do pólen, composto de carboidratos"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/525830737/large.jpg",
+          "alt": "Um cacho de botões alaranjados e arredondados no alto de um caule verde, com uma única flor aberta, de coroa amarela. As folhas, verdes e alongadas, saem abaixo do cacho.\n\nFoto: Marcelino Dias (CC BY), via iNaturalist: https://www.inaturalist.org/observations/292212162"
+        },
+        "bluesky": {
+          "principal": "🌸 Oficial-de-sala\n🔬 Asclepias curassavica\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 O néctar fica numa câmara junto ao estigma, onde pode até ajudar o pólen a germinar.",
+          "resposta": "📚 Fonte: Acta Botanica Brasilica (Demarco, 2017)\nhttps://www.scielo.br/j/abb/a/Sx8HgXCNbbxK7mXHTKLjsgM/?lang=en\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/75602\n📷 Marcelino Dias (CC BY)"
+        },
+        "x": "🌸 Oficial-de-sala (Asclepias curassavica)\n\n💡 O néctar fica numa câmara junto ao estigma, onde pode até ajudar o pólen a germinar.",
+        "threads": "🌸 Oficial-de-sala\n🔬 Asclepias curassavica\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Nas asclépias, os nectários principais ficam no tubo formado pelos filetes dos estames. O néctar da câmara do estigma é feito principalmente de açúcares.",
+        "mastodon": "🌸 Oficial-de-sala\n🔬 Asclepias curassavica\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Nas asclépias, os nectários principais ficam no tubo formado pelos filetes dos estames. O néctar da câmara do estigma é feito principalmente de açúcares.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌸 Oficial-de-sala\n🔬 Asclepias curassavica\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Nas asclépias, os nectários principais ficam no tubo formado pelos filetes dos estames. O néctar da câmara do estigma é feito principalmente de açúcares.\n\n📚 Fontes:\nActa Botanica Brasilica (Demarco, 2017): https://www.scielo.br/j/abb/a/Sx8HgXCNbbxK7mXHTKLjsgM/?lang=en\n📷 Marcelino Dias (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "oficial-de-sala-13",
+      "categoria": "curiosidade",
+      "curto": "Mesmo com fome, em pastos rapados na seca, o gado costuma não comer esta erva.",
+      "longo": "Por isso, os autores do estudo de 1972 acharam pouco provável que bovinos se intoxiquem com ela no campo. A planta parece ter baixa palatabilidade, ou seja, não agrada ao paladar dos animais.",
+      "fontes": [
+        {
+          "titulo": "Pesquisa Agropecuária Brasileira (Tokarnia et al., 1972)",
+          "url": "https://apct.sede.embrapa.br/pab/article/download/17454/11704/75315"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Tokarnia et al. 1972, sinopse: baixa palatabilidade, animais não a ingerem mesmo com fome em pastos batidos na seca"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/16820745/large.jpg",
+          "alt": "Cacho de flores com pétalas vermelho-alaranjadas viradas para trás e uma coroa amarela no centro de cada flor, entre folhas verdes alongadas. Ao lado há flores já murchas e uma teia fina de aranha sobre o cacho.\n\nFoto: alessandradalia (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/11762001"
+        },
+        "bluesky": {
+          "principal": "🌸 Oficial-de-sala\n🔬 Asclepias curassavica\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Mesmo com fome, em pastos rapados na seca, o gado costuma não comer esta erva.",
+          "resposta": "📚 Fonte: Pesquisa Agropecuária Brasileira (Tokarnia et al., 1972)\nhttps://apct.sede.embrapa.br/pab/article/download/17454/11704/75315\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/75602\n📷 alessandradalia (CC BY-SA)"
+        },
+        "x": "🌸 Oficial-de-sala (Asclepias curassavica)\n\n💡 Mesmo com fome, em pastos rapados na seca, o gado costuma não comer esta erva.",
+        "threads": "🌸 Oficial-de-sala\n🔬 Asclepias curassavica\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Por isso, os autores do estudo de 1972 acharam pouco provável que bovinos se intoxiquem com ela no campo. A planta parece ter baixa palatabilidade, ou seja, não agrada ao paladar dos animais.",
+        "mastodon": "🌸 Oficial-de-sala\n🔬 Asclepias curassavica\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Por isso, os autores do estudo de 1972 acharam pouco provável que bovinos se intoxiquem com ela no campo. A planta parece ter baixa palatabilidade, ou seja, não agrada ao paladar dos animais.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌸 Oficial-de-sala\n🔬 Asclepias curassavica\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Por isso, os autores do estudo de 1972 acharam pouco provável que bovinos se intoxiquem com ela no campo. A planta parece ter baixa palatabilidade, ou seja, não agrada ao paladar dos animais.\n\n📚 Fontes:\nPesquisa Agropecuária Brasileira (Tokarnia et al., 1972): https://apct.sede.embrapa.br/pab/article/download/17454/11704/75315\n📷 alessandradalia (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "oficial-de-sala-14",
+      "categoria": "curiosidade",
+      "curto": "Aparece em listas de plantas tóxicas comuns em jardins: toda a planta é venenosa se for engolida.",
+      "longo": "A ingestão pode causar náusea, cólica, vômito, diarreia e alterações neurológicas. O látex concentra a maior parte das substâncias tóxicas.",
+      "fontes": [
+        {
+          "titulo": "Câmara dos Deputados – EcoCâmara",
+          "url": "https://www2.camara.leg.br/a-camara/estruturaadm/gestao-na-camara-dos-deputados/responsabilidade-social-e-ambiental/ecocamara/noticias/relacaoplantastoxicas.html"
+        },
+        {
+          "titulo": "Hospital Authority de Hong Kong",
+          "url": "https://www3.ha.org.hk/toxicplant/en/asclepias_curassavica.html"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "EcoCâmara (Câmara dos Deputados): oficial-de-sala/cega-olho, toda a planta muito tóxica, sintomas; Hong Kong: partes tóxicas, sobretudo o látex"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/659365118/large.jpg",
+          "alt": "Uma borboleta laranja, de nervuras e bordas pretas com pintas brancas, pendurada de asas fechadas num cacho de flores vermelhas e amarelas. Ao redor há folhas verdes e, no alto, botões cor-de-rosa.\n\nFoto: filipeprates (CC0), via iNaturalist: https://www.inaturalist.org/observations/361307286"
+        },
+        "bluesky": {
+          "principal": "🌸 Oficial-de-sala\n🔬 Asclepias curassavica\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Aparece em listas de plantas tóxicas comuns em jardins: toda a planta é venenosa se for engolida.",
+          "resposta": "📚 Fonte: Câmara dos Deputados – EcoCâmara\nhttps://www2.camara.leg.br/a-camara/estruturaadm/gestao-na-camara-dos-deputados/responsabilidade-social-e-ambiental/ecocamara/noticias/relacaoplantastoxicas.html\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/75602\n📷 filipeprates (CC0)"
+        },
+        "x": "🌸 Oficial-de-sala (Asclepias curassavica)\n\n💡 Aparece em listas de plantas tóxicas comuns em jardins: toda a planta é venenosa se for engolida.",
+        "threads": "🌸 Oficial-de-sala\n🔬 Asclepias curassavica\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 A ingestão pode causar náusea, cólica, vômito, diarreia e alterações neurológicas. O látex concentra a maior parte das substâncias tóxicas.",
+        "mastodon": "🌸 Oficial-de-sala\n🔬 Asclepias curassavica\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 A ingestão pode causar náusea, cólica, vômito, diarreia e alterações neurológicas. O látex concentra a maior parte das substâncias tóxicas.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌸 Oficial-de-sala\n🔬 Asclepias curassavica\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 A ingestão pode causar náusea, cólica, vômito, diarreia e alterações neurológicas. O látex concentra a maior parte das substâncias tóxicas.\n\n📚 Fontes:\nCâmara dos Deputados – EcoCâmara: https://www2.camara.leg.br/a-camara/estruturaadm/gestao-na-camara-dos-deputados/responsabilidade-social-e-ambiental/ecocamara/noticias/relacaoplantastoxicas.html\nHospital Authority de Hong Kong: https://www3.ha.org.hk/toxicplant/en/asclepias_curassavica.html\n📷 filipeprates (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "oficial-de-sala-15",
+      "categoria": "reproducao",
+      "curto": "Os frutos, de 5 a 10 cm, guardam sementes com um tufo de pelos na ponta.",
+      "longo": "Esse tufo é chamado de coma. Cada semente mede cerca de 6 a 7 mm.",
+      "fontes": [
+        {
+          "titulo": "Hospital Authority de Hong Kong",
+          "url": "https://www3.ha.org.hk/toxicplant/en/asclepias_curassavica.html"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Hospital Authority de Hong Kong, descrição: folículos de 5-10 x 1-1,5 cm; sementes de 6-7 x 3 mm com coma"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/511231715/large.jpg",
+          "alt": "Close de um cacho de flores abertas, com pétalas vermelho-alaranjadas e coroa amarela, misturadas a botões redondos vermelhos. O fundo verde está desfocado e as folhas são estreitas e compridas.\n\nFoto: Michel Pick (CC BY), via iNaturalist: https://www.inaturalist.org/observations/284462345"
+        },
+        "bluesky": {
+          "principal": "🌸 Oficial-de-sala\n🔬 Asclepias curassavica\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Os frutos, de 5 a 10 cm, guardam sementes com um tufo de pelos na ponta.",
+          "resposta": "📚 Fonte: Hospital Authority de Hong Kong\nhttps://www3.ha.org.hk/toxicplant/en/asclepias_curassavica.html\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/75602\n📷 Michel Pick (CC BY)"
+        },
+        "x": "🌸 Oficial-de-sala (Asclepias curassavica)\n\n💡 Os frutos, de 5 a 10 cm, guardam sementes com um tufo de pelos na ponta.",
+        "threads": "🌸 Oficial-de-sala\n🔬 Asclepias curassavica\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Esse tufo é chamado de coma. Cada semente mede cerca de 6 a 7 mm.",
+        "mastodon": "🌸 Oficial-de-sala\n🔬 Asclepias curassavica\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Esse tufo é chamado de coma. Cada semente mede cerca de 6 a 7 mm.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌸 Oficial-de-sala\n🔬 Asclepias curassavica\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Esse tufo é chamado de coma. Cada semente mede cerca de 6 a 7 mm.\n\n📚 Fontes:\nHospital Authority de Hong Kong: https://www3.ha.org.hk/toxicplant/en/asclepias_curassavica.html\n📷 Michel Pick (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "oficial-de-sala-16",
+      "categoria": "habitat",
+      "curto": "Cresce em ambientes muito diferentes, de restingas e campos a florestas úmidas e matas de araucária.",
+      "longo": "A Flora e Funga do Brasil a registra também no Cerrado e na Caatinga, em matas ciliares e em áreas abertas pelo ser humano.",
+      "fontes": [
+        {
+          "titulo": "Flora e Funga do Brasil",
+          "url": "https://floradobrasil.jbrj.gov.br/FB4517"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Flora e Funga do Brasil (DwC-A local, speciesprofile 4517): tipos de vegetação, inclusive Floresta Ombrófila Mista, Restinga, Campo Limpo e Área Antrópica"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/525830737/large.jpg",
+          "alt": "Um cacho de botões alaranjados e arredondados no alto de um caule verde, com uma única flor aberta, de coroa amarela. As folhas, verdes e alongadas, saem abaixo do cacho.\n\nFoto: Marcelino Dias (CC BY), via iNaturalist: https://www.inaturalist.org/observations/292212162"
+        },
+        "bluesky": {
+          "principal": "🌸 Oficial-de-sala\n🔬 Asclepias curassavica\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Cresce em ambientes muito diferentes, de restingas e campos a florestas úmidas e matas de araucária.",
+          "resposta": "📚 Fonte: Flora e Funga do Brasil\nhttps://floradobrasil.jbrj.gov.br/FB4517\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/75602\n📷 Marcelino Dias (CC BY)"
+        },
+        "x": "🌸 Oficial-de-sala (Asclepias curassavica)\n\n💡 Cresce em ambientes muito diferentes, de restingas e campos a florestas úmidas e matas de araucária.",
+        "threads": "🌸 Oficial-de-sala\n🔬 Asclepias curassavica\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 A Flora e Funga do Brasil a registra também no Cerrado e na Caatinga, em matas ciliares e em áreas abertas pelo ser humano.",
+        "mastodon": "🌸 Oficial-de-sala\n🔬 Asclepias curassavica\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 A Flora e Funga do Brasil a registra também no Cerrado e na Caatinga, em matas ciliares e em áreas abertas pelo ser humano.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌸 Oficial-de-sala\n🔬 Asclepias curassavica\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 A Flora e Funga do Brasil a registra também no Cerrado e na Caatinga, em matas ciliares e em áreas abertas pelo ser humano.\n\n📚 Fontes:\nFlora e Funga do Brasil: https://floradobrasil.jbrj.gov.br/FB4517\n📷 Marcelino Dias (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "oficial-de-sala-17",
+      "categoria": "conservacao",
+      "curto": "Não está ameaçada no Brasil: fica fora da lista nacional da flora ameaçada de 2026.",
+      "longo": "Por ser comum e aparecer até em áreas alteradas, não é foco de conservação. Ainda assim, tem papel importante: é a principal planta hospedeira da monarca-do-sul.",
+      "fontes": [
+        {
+          "titulo": "Portaria GM/MMA 1.783/2026",
+          "url": "https://dados.mma.gov.br/dataset/41a79b71-445f-4a6a-8c70-d46af991292a/resource/c724ad59-cf6d-4cf8-a513-997e927260e2/download/portaria_gm_mma_1783_2026_dou.pdf"
+        },
+        {
+          "titulo": "Ecological Entomology (Rodrigues et al., 2010)",
+          "url": "https://bv.fapesp.br/en/publicacao/32403/sabotaging-behaviour-and-minimal-latex-of-asclepias-curassav/"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Portaria GM/MMA 1.783/2026 (texto do PDF sem Asclepias); Rodrigues et al. 2010: D. erippus usa principalmente A. curassavica"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/16820745/large.jpg",
+          "alt": "Cacho de flores com pétalas vermelho-alaranjadas viradas para trás e uma coroa amarela no centro de cada flor, entre folhas verdes alongadas. Ao lado há flores já murchas e uma teia fina de aranha sobre o cacho.\n\nFoto: alessandradalia (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/11762001"
+        },
+        "bluesky": {
+          "principal": "🌸 Oficial-de-sala\n🔬 Asclepias curassavica\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Não está ameaçada no Brasil: fica fora da lista nacional da flora ameaçada de 2026.",
+          "resposta": "📚 Fonte: Portaria GM/MMA 1.783/2026\nhttps://dados.mma.gov.br/dataset/41a79b71-445f-4a6a-8c70-d46af991292a/resource/c724ad59-cf6d-4cf8-a513-997e927260e2/download/portaria_gm_mma_1783_2026_dou.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/75602\n📷 alessandradalia (CC BY-SA)"
+        },
+        "x": "🌸 Oficial-de-sala (Asclepias curassavica)\n\n💡 Não está ameaçada no Brasil: fica fora da lista nacional da flora ameaçada de 2026.",
+        "threads": "🌸 Oficial-de-sala\n🔬 Asclepias curassavica\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Por ser comum e aparecer até em áreas alteradas, não é foco de conservação. Ainda assim, tem papel importante: é a principal planta hospedeira da monarca-do-sul.",
+        "mastodon": "🌸 Oficial-de-sala\n🔬 Asclepias curassavica\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Por ser comum e aparecer até em áreas alteradas, não é foco de conservação. Ainda assim, tem papel importante: é a principal planta hospedeira da monarca-do-sul.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌸 Oficial-de-sala\n🔬 Asclepias curassavica\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Por ser comum e aparecer até em áreas alteradas, não é foco de conservação. Ainda assim, tem papel importante: é a principal planta hospedeira da monarca-do-sul.\n\n📚 Fontes:\nPortaria GM/MMA 1.783/2026: https://dados.mma.gov.br/dataset/41a79b71-445f-4a6a-8c70-d46af991292a/resource/c724ad59-cf6d-4cf8-a513-997e927260e2/download/portaria_gm_mma_1783_2026_dou.pdf\nEcological Entomology (Rodrigues et al., 2010): https://bv.fapesp.br/en/publicacao/32403/sabotaging-behaviour-and-minimal-latex-of-asclepias-curassav/\n📷 alessandradalia (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    }
+  ],
+  "atualizado_em": "2026-12-10",
+  "inaturalist_taxon_id": 75602,
+  "ids": {
+    "jbrj": "4517",
+    "inaturalist": 75602,
+    "wikidata": "Q939991"
+  }
+}

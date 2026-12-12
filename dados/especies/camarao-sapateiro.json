@@ -1,0 +1,704 @@
+{
+  "id": "camarao-sapateiro",
+  "nome": "camarão-sapateiro",
+  "artigo": "o",
+  "cientifico": "Macrobrachium olfersii",
+  "grupo": "invertebrado",
+  "emoji": "🦐",
+  "tipo": "surpresa",
+  "outros_nomes": [
+    "pitu",
+    "camarão pitú"
+  ],
+  "biomas": [
+    "Mata Atlântica",
+    "Caatinga",
+    "Amazônia"
+  ],
+  "endemica_brasil": false,
+  "status_brasil": {
+    "sigla": "LC",
+    "fonte": {
+      "titulo": "ICMBio – Livro Vermelho (via SiBBr)",
+      "url": "https://specieslist.sibbr.gov.br/speciesListItem/list/drt1572557301581"
+    },
+    "nota": "Pouco Preocupante (LC) na avaliação nacional do ICMBio (ano 2012), conferida na cópia local da lista do SiBBr (fontes/sibbr-cache/drt1572557301581.json: 'Macrobrachium olfersii (Wiegmann, 1836)', LC, 2012) em 10/12/2026; Massariol & Preto (2024) também citam o Livro Vermelho do ICMBio (2018) com status menos preocupante. Não consta do Anexo I da Portaria GM/MMA 1.667/2026 (peixes e invertebrados aquáticos; no gênero só aparece Macrobrachium denticulatum, VU), conferido no texto do PDF (lotes/fotos-tmp/_p1667.txt). A pista 'EN' do lote vem da lista do SiBBr drt1704256447204, que não é a lista nacional (lista sem nome de origem, provavelmente estadual); há ainda VU no Espírito Santo (lista estadual de 2019, drt1731416291447) e NT em outra lista estadual (drt1781792743629, que a base associa ao PR). Nome: 'camarão-sapateiro' é como Massariol & Preto (2024) chamam M. olfersii no rio Itapemirim (ES); foi escolhido para não confundir com o camarao-pitu.json (Macrobrachium carcinus), já que 'pitu' é usado para várias espécies do gênero. Biomas: Catálogo Taxonômico da Fauna do Brasil (base local) e Lianos et al. 2018 dão registros do Amapá e Pará (Amazônia), do Piauí, Ceará e Rio Grande do Norte (litoral da Caatinga) e de Alagoas ao Rio Grande do Sul (Mata Atlântica); nenhuma fonte lida nomeia os biomas, a atribuição é por estado. Não é endêmica: ocorre do sudeste dos EUA ao sul do Brasil (Ribeiro et al. 2020)."
+  },
+  "fotos": [
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/454938172/large.jpeg",
+      "autor": "Inacio Oliveira",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/254032601",
+      "largura": 2048,
+      "altura": 1535,
+      "descricao": "Um camarão de corpo verde-oliva escuro, com faixas mais claras na cauda, está sobre um fundo de areia e pedrinhas, debaixo de água rasa e transparente. As duas pinças compridas e escuras estão abertas para a frente, uma ao lado da outra, e as antenas longas se estendem pela areia."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/743541466/large.jpg",
+      "autor": "Marcello Mastroianni Albuquerque Araújo",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/404853332",
+      "largura": 1536,
+      "altura": 2048,
+      "descricao": "Um camarão marrom-claro e meio translúcido, visto de cima, sobre barro úmido e pedras. As pinças compridas ficam dobradas junto ao corpo, e as antenas finas se espalham pelo chão."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/547598401/large.jpg",
+      "autor": "Gabriel Jovêncio Ribeiro",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/303801036",
+      "largura": 2048,
+      "altura": 1536,
+      "descricao": "Um camarão pequeno, cor de caramelo e translúcido, na palma aberta de uma mão. Uma antena comprida sobe para fora da mão, e ao fundo aparece um chão de terra."
+    }
+  ],
+  "fatos": [
+    {
+      "id": "camarao-sapateiro-01",
+      "categoria": "comportamento",
+      "curto": "Migra duas vezes na vida: as larvas descem o rio boiando até o estuário, e os jovens depois sobem o rio para viver como adultos.",
+      "longo": "Esse ciclo de vida se chama anfídromo. Os adultos vivem na água doce, mas as larvas precisam ir para a água salobra para completar o desenvolvimento.",
+      "fontes": [
+        {
+          "titulo": "Nauplius (Ribeiro et al., 2020)",
+          "url": "https://www.scielo.br/j/nau/a/BYryKvqYPwYXTdqKXS8vvYr/?lang=en",
+          "trecho": "migrate twice during their life cycle: first as planktonic larvae that float passively towards an estuary ... later as juveniles that migrate upstream in rivers and creeks to live there as adults",
+          "acessado_em": "2026-12-10"
+        },
+        {
+          "titulo": "Boletim do Instituto de Pesca (Guimarães Junior et al., 2026)",
+          "url": "https://www.scielo.br/j/bip/a/FtTw3mYFFW7pyQphqYRXWmQ/?lang=en",
+          "trecho": "Both species exhibit an amphidromous life cycle, in which larvae migrate to brackish waters to complete their development.",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Ribeiro et al. 2020 (Nauplius 28), introdução: duas migrações (larvas planctônicas para o estuário; juvenis rio acima). Guimarães Junior et al. 2026 (Bol. Inst. Pesca 52), resumo: ciclo anfídromo, larvas em água salobra; adultos em água doce."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/454938172/large.jpeg",
+          "alt": "Um camarão de corpo verde-oliva escuro, com faixas mais claras na cauda, está sobre um fundo de areia e pedrinhas, debaixo de água rasa e transparente. As duas pinças compridas e escuras estão abertas para a frente, uma ao lado da outra, e as antenas longas se estendem pela areia.\n\nFoto: Inacio Oliveira (CC BY), via iNaturalist: https://www.inaturalist.org/observations/254032601"
+        },
+        "bluesky": {
+          "principal": "🦐 Camarão-sapateiro\n🔬 Macrobrachium olfersii\n🌳 Mata Atlântica · Caatinga · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Migra duas vezes na vida: as larvas descem o rio boiando até o estuário, e os jovens depois sobem o rio para viver como adultos.",
+          "resposta": "📚 Fonte: Nauplius (Ribeiro et al., 2020)\nhttps://www.scielo.br/j/nau/a/BYryKvqYPwYXTdqKXS8vvYr/?lang=en\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/224301\n📷 Inacio Oliveira (CC BY)"
+        },
+        "x": "🦐 Camarão-sapateiro (Macrobrachium olfersii)\n\n💡 Migra duas vezes na vida: as larvas descem o rio boiando até o estuário, e os jovens depois sobem o rio para viver como adultos.",
+        "threads": "🦐 Camarão-sapateiro\n🔬 Macrobrachium olfersii\n🌳 Mata Atlântica · Caatinga · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Esse ciclo de vida se chama anfídromo. Os adultos vivem na água doce, mas as larvas precisam ir para a água salobra para completar o desenvolvimento.",
+        "mastodon": "🦐 Camarão-sapateiro\n🔬 Macrobrachium olfersii\n🌳 Mata Atlântica · Caatinga · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Esse ciclo de vida se chama anfídromo. Os adultos vivem na água doce, mas as larvas precisam ir para a água salobra para completar o desenvolvimento.\n\n#BiodiversidadeBrasileira #Invertebrados #MataAtlântica",
+        "instagram": "🦐 Camarão-sapateiro\n🔬 Macrobrachium olfersii\n🌳 Mata Atlântica · Caatinga · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Esse ciclo de vida se chama anfídromo. Os adultos vivem na água doce, mas as larvas precisam ir para a água salobra para completar o desenvolvimento.\n\n📚 Fontes:\nNauplius (Ribeiro et al., 2020): https://www.scielo.br/j/nau/a/BYryKvqYPwYXTdqKXS8vvYr/?lang=en\nBoletim do Instituto de Pesca (Guimarães Junior et al., 2026): https://www.scielo.br/j/bip/a/FtTw3mYFFW7pyQphqYRXWmQ/?lang=en\n📷 Inacio Oliveira (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Invertebrados #MataAtlântica"
+      }
+    },
+    {
+      "id": "camarao-sapateiro-02",
+      "categoria": "comportamento",
+      "curto": "Há três tipos de macho adulto, e o mais robusto tem uma pinça exagerada, com mais espinhos, descrita como uma arma.",
+      "longo": "Num estudo com 264 machos do rio Jequitinhonha, os pesquisadores ligaram essa pinça a uma hierarquia social: ela garantiria aos dominantes acesso aos melhores recursos, como abrigo, comida ou parceiras.",
+      "fontes": [
+        {
+          "titulo": "Zoological Studies (Santos et al., 2022)",
+          "url": "https://zoolstud.sinica.edu.tw/Journals/61/61-83.html",
+          "trecho": "confirmed the presence of three adult male morphotypes ... the exaggerated development of a cheliped (weapon) ... guarantee access to the best resources, whether they are shelter, food, or sexual partners",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo e resultados de Santos et al. 2022 (Zool. Stud. 61:83): três morfotipos (M1, M2, M3), própodo do M3 mais robusto e com mais espinhos, 264 machos de sete pontos do rio Jequitinhonha (2018–2021), pinça como arma ligada à dominância social"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/743541466/large.jpg",
+          "alt": "Um camarão marrom-claro e meio translúcido, visto de cima, sobre barro úmido e pedras. As pinças compridas ficam dobradas junto ao corpo, e as antenas finas se espalham pelo chão.\n\nFoto: Marcello Mastroianni Albuquerque Araújo (CC BY), via iNaturalist: https://www.inaturalist.org/observations/404853332"
+        },
+        "bluesky": {
+          "principal": "🦐 Camarão-sapateiro\n🔬 Macrobrachium olfersii\n🌳 Mata Atlântica · Caatinga · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Há três tipos de macho adulto, e o mais robusto tem uma pinça exagerada, com mais espinhos, descrita como uma arma.",
+          "resposta": "📚 Fonte: Zoological Studies (Santos et al., 2022)\nhttps://zoolstud.sinica.edu.tw/Journals/61/61-83.html\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/224301\n📷 Marcello Mastroianni Albuquerque Araújo (CC BY)"
+        },
+        "x": "🦐 Camarão-sapateiro (Macrobrachium olfersii)\n\n💡 Há três tipos de macho adulto, e o mais robusto tem uma pinça exagerada, com mais espinhos, descrita como uma arma.",
+        "threads": "🦐 Camarão-sapateiro\n🔬 Macrobrachium olfersii\n🌳 Mata Atlântica · Caatinga · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Num estudo com 264 machos do rio Jequitinhonha, os pesquisadores ligaram essa pinça a uma hierarquia social: ela garantiria aos dominantes acesso aos melhores recursos, como abrigo, comida ou parceiras.",
+        "mastodon": "🦐 Camarão-sapateiro\n🔬 Macrobrachium olfersii\n🌳 Mata Atlântica · Caatinga · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Num estudo com 264 machos do rio Jequitinhonha, os pesquisadores ligaram essa pinça a uma hierarquia social: ela garantiria aos dominantes acesso aos melhores recursos, como abrigo, comida ou parceiras.\n\n#BiodiversidadeBrasileira #Invertebrados #MataAtlântica",
+        "instagram": "🦐 Camarão-sapateiro\n🔬 Macrobrachium olfersii\n🌳 Mata Atlântica · Caatinga · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Num estudo com 264 machos do rio Jequitinhonha, os pesquisadores ligaram essa pinça a uma hierarquia social: ela garantiria aos dominantes acesso aos melhores recursos, como abrigo, comida ou parceiras.\n\n📚 Fontes:\nZoological Studies (Santos et al., 2022): https://zoolstud.sinica.edu.tw/Journals/61/61-83.html\n📷 Marcello Mastroianni Albuquerque Araújo (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Invertebrados #MataAtlântica"
+      }
+    },
+    {
+      "id": "camarao-sapateiro-03",
+      "categoria": "curiosidade",
+      "curto": "Nos Estados Unidos, foi achado a até 100 km do mar, numa represa do rio Grande, no Texas.",
+      "longo": "Segundo o banco NEMESIS, do Instituto Smithsonian, a espécie sobe rios por mais de 100 km a partir do mar e, ao que se supõe, volta aos estuários para desovar. Lá ela é tratada como introduzida e ocorre do Texas à Carolina do Norte, sem impactos relatados.",
+      "fontes": [
+        {
+          "titulo": "Smithsonian – NEMESIS",
+          "url": "https://invasions.si.edu/nemesis/species_summary/96236",
+          "trecho": "It was found up to 100 km from the Gulf at Anzalduas Dam on the Rio Grande, Texas (Bowles et al. 2000)",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "NEMESIS: registro a 100 km do Golfo na represa de Anzalduas (Bowles et al. 2000); 'can ascend up rivers more than 100 km from the sea, but presumably return to estuaries to spawn'; introduzida nas costas Leste e do Golfo dos EUA, do Texas à Carolina do Norte; sem impactos econômicos ou ecológicos relatados. Observação: Ribeiro et al. 2020 dão a distribuição natural do sudeste dos EUA ao sul do Brasil, então o status de introduzida nos EUA é a posição do NEMESIS."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/547598401/large.jpg",
+          "alt": "Um camarão pequeno, cor de caramelo e translúcido, na palma aberta de uma mão. Uma antena comprida sobe para fora da mão, e ao fundo aparece um chão de terra.\n\nFoto: Gabriel Jovêncio Ribeiro (CC BY), via iNaturalist: https://www.inaturalist.org/observations/303801036"
+        },
+        "bluesky": {
+          "principal": "🦐 Camarão-sapateiro\n🔬 Macrobrachium olfersii\n🌳 Mata Atlântica · Caatinga · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Nos Estados Unidos, foi achado a até 100 km do mar, numa represa do rio Grande, no Texas.",
+          "resposta": "📚 Fonte: Smithsonian – NEMESIS\nhttps://invasions.si.edu/nemesis/species_summary/96236\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/224301\n📷 Gabriel Jovêncio Ribeiro (CC BY)"
+        },
+        "x": "🦐 Camarão-sapateiro (Macrobrachium olfersii)\n\n💡 Nos Estados Unidos, foi achado a até 100 km do mar, numa represa do rio Grande, no Texas.",
+        "threads": "🦐 Camarão-sapateiro\n🔬 Macrobrachium olfersii\n🌳 Mata Atlântica · Caatinga · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Segundo o banco NEMESIS, do Instituto Smithsonian, a espécie sobe rios por mais de 100 km a partir do mar e, ao que se supõe, volta aos estuários para desovar. Lá ela é tratada como introduzida e ocorre do Texas à Carolina do Norte, sem impactos relatados.",
+        "mastodon": "🦐 Camarão-sapateiro\n🔬 Macrobrachium olfersii\n🌳 Mata Atlântica · Caatinga · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Segundo o banco NEMESIS, do Instituto Smithsonian, a espécie sobe rios por mais de 100 km a partir do mar e, ao que se supõe, volta aos estuários para desovar. Lá ela é tratada como introduzida e ocorre do Texas à Carolina do Norte, sem impactos relatados.\n\n#BiodiversidadeBrasileira #Invertebrados #MataAtlântica",
+        "instagram": "🦐 Camarão-sapateiro\n🔬 Macrobrachium olfersii\n🌳 Mata Atlântica · Caatinga · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Segundo o banco NEMESIS, do Instituto Smithsonian, a espécie sobe rios por mais de 100 km a partir do mar e, ao que se supõe, volta aos estuários para desovar. Lá ela é tratada como introduzida e ocorre do Texas à Carolina do Norte, sem impactos relatados.\n\n📚 Fontes:\nSmithsonian – NEMESIS: https://invasions.si.edu/nemesis/species_summary/96236\n📷 Gabriel Jovêncio Ribeiro (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Invertebrados #MataAtlântica"
+      }
+    },
+    {
+      "id": "camarao-sapateiro-04",
+      "categoria": "ciencia",
+      "curto": "As fêmeas carregam os ovos numa bolsa por fora do corpo, o que levou cientistas a testar o efeito do sol nos embriões.",
+      "longo": "Em laboratório, a radiação UVB danificou o DNA dos embriões. Depois de 48 horas, o dano diminuiu nos embriões mantidos sob luz visível e continuou igual nos mantidos no escuro: com luz, eles conseguiram reparar o DNA.",
+      "fontes": [
+        {
+          "titulo": "Photochemistry and Photobiology (Zeni et al., 2015)",
+          "url": "https://europepmc.org/article/MED/25869065",
+          "trecho": "females carry eggs in an external brood pouch. Therefore, we hypothesize that eggs are also exposed to environmental UVB radiation",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo (Europe PMC): bolsa incubadora externa, hipótese de exposição à UVB, dímeros de timina; após 48 h, queda dos dímeros sob luz visível e nível constante no escuro; 'under visible light these embryos showed successful DNA repair'"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/454938172/large.jpeg",
+          "alt": "Um camarão de corpo verde-oliva escuro, com faixas mais claras na cauda, está sobre um fundo de areia e pedrinhas, debaixo de água rasa e transparente. As duas pinças compridas e escuras estão abertas para a frente, uma ao lado da outra, e as antenas longas se estendem pela areia.\n\nFoto: Inacio Oliveira (CC BY), via iNaturalist: https://www.inaturalist.org/observations/254032601"
+        },
+        "bluesky": {
+          "principal": "🦐 Camarão-sapateiro\n🔬 Macrobrachium olfersii\n🌳 Mata Atlântica · Caatinga · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 As fêmeas carregam os ovos numa bolsa por fora do corpo, o que levou cientistas a testar o efeito do sol nos embriões.",
+          "resposta": "📚 Fonte: Photochemistry and Photobiology (Zeni et al., 2015)\nhttps://europepmc.org/article/MED/25869065\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/224301\n📷 Inacio Oliveira (CC BY)"
+        },
+        "x": "🦐 Camarão-sapateiro (Macrobrachium olfersii)\n\n💡 As fêmeas carregam os ovos numa bolsa por fora do corpo, o que levou cientistas a testar o efeito do sol nos embriões.",
+        "threads": "🦐 Camarão-sapateiro\n🔬 Macrobrachium olfersii\n🌳 Mata Atlântica · Caatinga · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Em laboratório, a radiação UVB danificou o DNA dos embriões. Depois de 48 horas, o dano diminuiu nos embriões mantidos sob luz visível e continuou igual nos mantidos no escuro: com luz, eles conseguiram reparar o DNA.",
+        "mastodon": "🦐 Camarão-sapateiro\n🔬 Macrobrachium olfersii\n🌳 Mata Atlântica · Caatinga · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Em laboratório, a radiação UVB danificou o DNA dos embriões. Depois de 48 horas, o dano diminuiu nos embriões mantidos sob luz visível e continuou igual nos mantidos no escuro: com luz, eles conseguiram reparar o DNA.\n\n#BiodiversidadeBrasileira #Invertebrados #MataAtlântica",
+        "instagram": "🦐 Camarão-sapateiro\n🔬 Macrobrachium olfersii\n🌳 Mata Atlântica · Caatinga · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Em laboratório, a radiação UVB danificou o DNA dos embriões. Depois de 48 horas, o dano diminuiu nos embriões mantidos sob luz visível e continuou igual nos mantidos no escuro: com luz, eles conseguiram reparar o DNA.\n\n📚 Fontes:\nPhotochemistry and Photobiology (Zeni et al., 2015): https://europepmc.org/article/MED/25869065\n📷 Inacio Oliveira (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Invertebrados #MataAtlântica"
+      }
+    },
+    {
+      "id": "camarao-sapateiro-05",
+      "categoria": "aparencia",
+      "curto": "O segundo par de patas termina em pinças fortes de tamanhos diferentes, com os dedos entreabertos e cobertas de cerdas.",
+      "longo": "As pinças desiguais, com palma e bordas de corte densamente pilosas, e o rostro (a ponta da carapaça) curto e quase reto ajudam a diferenciá-lo de outros camarões do gênero. O mero, o carpo e o própodo das duas patas são cobertos por fileiras densas de cerdas.",
+      "fontes": [
+        {
+          "titulo": "Nauplius (Lianos et al., 2018)",
+          "url": "https://www.scielo.br/scielo.php?script=sci_arttext&pid=S0104-64972018000100213&lng=en&tlng=en",
+          "trecho": "almost straight and relatively short rostrum, and the strong second pair of pereopods with chelae of unequal sizes and gaping fingers and a dense pubescence on the palm and cutting edges",
+          "acessado_em": "2026-12-10"
+        },
+        {
+          "titulo": "Smithsonian – NEMESIS",
+          "url": "https://invasions.si.edu/nemesis/species_summary/96236",
+          "trecho": "The merus, carpus, and propodus of both second legs are covered densely with rows of bristles.",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Lianos et al. 2018, Remarks de M. olfersii (diagnose: rostro curto e quase reto, quelas desiguais com dedos entreabertos e pubescência densa); NEMESIS, descrição: segundas patas com fileiras densas de cerdas"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/743541466/large.jpg",
+          "alt": "Um camarão marrom-claro e meio translúcido, visto de cima, sobre barro úmido e pedras. As pinças compridas ficam dobradas junto ao corpo, e as antenas finas se espalham pelo chão.\n\nFoto: Marcello Mastroianni Albuquerque Araújo (CC BY), via iNaturalist: https://www.inaturalist.org/observations/404853332"
+        },
+        "bluesky": {
+          "principal": "🦐 Camarão-sapateiro\n🔬 Macrobrachium olfersii\n🌳 Mata Atlântica · Caatinga · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 O segundo par de patas termina em pinças fortes de tamanhos diferentes, com os dedos entreabertos e cobertas de cerdas.",
+          "resposta": "📚 Fonte: Nauplius (Lianos et al., 2018)\nhttps://www.scielo.br/scielo.php?script=sci_arttext&pid=S0104-64972018000100213&lng=en&tlng=en\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/224301\n📷 Marcello Mastroianni Albuquerque Araújo (CC BY)"
+        },
+        "x": "🦐 Camarão-sapateiro (Macrobrachium olfersii)\n\n💡 O segundo par de patas termina em pinças fortes de tamanhos diferentes, com os dedos entreabertos e cobertas de cerdas.",
+        "threads": "🦐 Camarão-sapateiro\n🔬 Macrobrachium olfersii\n🌳 Mata Atlântica · Caatinga · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 As pinças desiguais, com palma e bordas de corte densamente pilosas, e o rostro (a ponta da carapaça) curto e quase reto ajudam a diferenciá-lo de outros camarões do gênero. O mero, o carpo e o própodo das duas patas são cobertos por fileiras densas de cerdas.",
+        "mastodon": "🦐 Camarão-sapateiro\n🔬 Macrobrachium olfersii\n🌳 Mata Atlântica · Caatinga · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 As pinças desiguais, com palma e bordas de corte densamente pilosas, e o rostro (a ponta da carapaça) curto e quase reto ajudam a diferenciá-lo de outros camarões do gênero. O mero, o carpo e o própodo das duas patas são cobertos por fileiras densas de cerdas.\n\n#BiodiversidadeBrasileira #Invertebrados #MataAtlântica",
+        "instagram": "🦐 Camarão-sapateiro\n🔬 Macrobrachium olfersii\n🌳 Mata Atlântica · Caatinga · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 As pinças desiguais, com palma e bordas de corte densamente pilosas, e o rostro (a ponta da carapaça) curto e quase reto ajudam a diferenciá-lo de outros camarões do gênero. O mero, o carpo e o própodo das duas patas são cobertos por fileiras densas de cerdas.\n\n📚 Fontes:\nNauplius (Lianos et al., 2018): https://www.scielo.br/scielo.php?script=sci_arttext&pid=S0104-64972018000100213&lng=en&tlng=en\nSmithsonian – NEMESIS: https://invasions.si.edu/nemesis/species_summary/96236\n📷 Marcello Mastroianni Albuquerque Araújo (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Invertebrados #MataAtlântica"
+      }
+    },
+    {
+      "id": "camarao-sapateiro-06",
+      "categoria": "habitat",
+      "curto": "No rio Ribeira de Iguape (SP), apareceu até em Eldorado, a cerca de 155 km rio acima da foz.",
+      "longo": "Um estudo coletou camarões todo mês em quatro pontos ao longo de uns 150 km do rio e achou a espécie em todos. A abundância foi maior em Iguape, o ponto mais próximo do estuário.",
+      "fontes": [
+        {
+          "titulo": "Nauplius (Ribeiro et al., 2020)",
+          "url": "https://www.scielo.br/j/nau/a/BYryKvqYPwYXTdqKXS8vvYr/?lang=en",
+          "trecho": "It was found throughout all the studied sites, including Eldorado, which is ~155 km upstream the river mouth.",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Ribeiro et al. 2020: coletas mensais em Eldorado, Sete Barros, Registro e Iguape (~150 km de transecto); presente em todos os pontos, Eldorado a ~155 km da foz; abundância significativamente maior em Iguape, o mais próximo do estuário"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/547598401/large.jpg",
+          "alt": "Um camarão pequeno, cor de caramelo e translúcido, na palma aberta de uma mão. Uma antena comprida sobe para fora da mão, e ao fundo aparece um chão de terra.\n\nFoto: Gabriel Jovêncio Ribeiro (CC BY), via iNaturalist: https://www.inaturalist.org/observations/303801036"
+        },
+        "bluesky": {
+          "principal": "🦐 Camarão-sapateiro\n🔬 Macrobrachium olfersii\n🌳 Mata Atlântica · Caatinga · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 No rio Ribeira de Iguape (SP), apareceu até em Eldorado, a cerca de 155 km rio acima da foz.",
+          "resposta": "📚 Fonte: Nauplius (Ribeiro et al., 2020)\nhttps://www.scielo.br/j/nau/a/BYryKvqYPwYXTdqKXS8vvYr/?lang=en\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/224301\n📷 Gabriel Jovêncio Ribeiro (CC BY)"
+        },
+        "x": "🦐 Camarão-sapateiro (Macrobrachium olfersii)\n\n💡 No rio Ribeira de Iguape (SP), apareceu até em Eldorado, a cerca de 155 km rio acima da foz.",
+        "threads": "🦐 Camarão-sapateiro\n🔬 Macrobrachium olfersii\n🌳 Mata Atlântica · Caatinga · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Um estudo coletou camarões todo mês em quatro pontos ao longo de uns 150 km do rio e achou a espécie em todos. A abundância foi maior em Iguape, o ponto mais próximo do estuário.",
+        "mastodon": "🦐 Camarão-sapateiro\n🔬 Macrobrachium olfersii\n🌳 Mata Atlântica · Caatinga · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Um estudo coletou camarões todo mês em quatro pontos ao longo de uns 150 km do rio e achou a espécie em todos. A abundância foi maior em Iguape, o ponto mais próximo do estuário.\n\n#BiodiversidadeBrasileira #Invertebrados #MataAtlântica",
+        "instagram": "🦐 Camarão-sapateiro\n🔬 Macrobrachium olfersii\n🌳 Mata Atlântica · Caatinga · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Um estudo coletou camarões todo mês em quatro pontos ao longo de uns 150 km do rio e achou a espécie em todos. A abundância foi maior em Iguape, o ponto mais próximo do estuário.\n\n📚 Fontes:\nNauplius (Ribeiro et al., 2020): https://www.scielo.br/j/nau/a/BYryKvqYPwYXTdqKXS8vvYr/?lang=en\n📷 Gabriel Jovêncio Ribeiro (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Invertebrados #MataAtlântica"
+      }
+    },
+    {
+      "id": "camarao-sapateiro-07",
+      "categoria": "reproducao",
+      "curto": "Na Ilha de Santa Catarina, as fêmeas carregavam em média 3.464 ovos num local e só 1.440 em outro.",
+      "longo": "O estudo analisou 503 camarões de riachos da bacia do rio Ratones e da Lagoa do Peri. Para os autores, as diferenças mostram uma plasticidade da espécie, que pode estar ligada às variações do ambiente.",
+      "fontes": [
+        {
+          "titulo": "Revista Brasileira de Zoologia (Ammar et al., 2001)",
+          "url": "https://scielo.br/j/rbzool/a/gy3wVRf7XgSRMW43tDTSj8C",
+          "trecho": "The ovigerous females carried an average of 3464 eggs at site A1, and 1440 eggs at site A2.",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo em inglês: 503 indivíduos (129 em A1, riachos da bacia do Ratones; 374 em A2, Lagoa do Peri); média de 3464 e 1440 ovos; 'show the species' plasticity, which can be associated with environmental variations'"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/454938172/large.jpeg",
+          "alt": "Um camarão de corpo verde-oliva escuro, com faixas mais claras na cauda, está sobre um fundo de areia e pedrinhas, debaixo de água rasa e transparente. As duas pinças compridas e escuras estão abertas para a frente, uma ao lado da outra, e as antenas longas se estendem pela areia.\n\nFoto: Inacio Oliveira (CC BY), via iNaturalist: https://www.inaturalist.org/observations/254032601"
+        },
+        "bluesky": {
+          "principal": "🦐 Camarão-sapateiro\n🔬 Macrobrachium olfersii\n🌳 Mata Atlântica · Caatinga · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Na Ilha de Santa Catarina, as fêmeas carregavam em média 3.464 ovos num local e só 1.440 em outro.",
+          "resposta": "📚 Fonte: Revista Brasileira de Zoologia (Ammar et al., 2001)\nhttps://scielo.br/j/rbzool/a/gy3wVRf7XgSRMW43tDTSj8C\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/224301\n📷 Inacio Oliveira (CC BY)"
+        },
+        "x": "🦐 Camarão-sapateiro (Macrobrachium olfersii)\n\n💡 Na Ilha de Santa Catarina, as fêmeas carregavam em média 3.464 ovos num local e só 1.440 em outro.",
+        "threads": "🦐 Camarão-sapateiro\n🔬 Macrobrachium olfersii\n🌳 Mata Atlântica · Caatinga · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 O estudo analisou 503 camarões de riachos da bacia do rio Ratones e da Lagoa do Peri. Para os autores, as diferenças mostram uma plasticidade da espécie, que pode estar ligada às variações do ambiente.",
+        "mastodon": "🦐 Camarão-sapateiro\n🔬 Macrobrachium olfersii\n🌳 Mata Atlântica · Caatinga · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 O estudo analisou 503 camarões de riachos da bacia do rio Ratones e da Lagoa do Peri. Para os autores, as diferenças mostram uma plasticidade da espécie, que pode estar ligada às variações do ambiente.\n\n#BiodiversidadeBrasileira #Invertebrados #MataAtlântica",
+        "instagram": "🦐 Camarão-sapateiro\n🔬 Macrobrachium olfersii\n🌳 Mata Atlântica · Caatinga · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 O estudo analisou 503 camarões de riachos da bacia do rio Ratones e da Lagoa do Peri. Para os autores, as diferenças mostram uma plasticidade da espécie, que pode estar ligada às variações do ambiente.\n\n📚 Fontes:\nRevista Brasileira de Zoologia (Ammar et al., 2001): https://scielo.br/j/rbzool/a/gy3wVRf7XgSRMW43tDTSj8C\n📷 Inacio Oliveira (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Invertebrados #MataAtlântica"
+      }
+    },
+    {
+      "id": "camarao-sapateiro-08",
+      "categoria": "conservacao",
+      "curto": "Na avaliação nacional é Pouco Preocupante, mas no Espírito Santo aparece como ameaçado pela pressão sobre os seus habitats.",
+      "longo": "No rio Itapemirim (ES), pescadores relatam que as populações de camarões vêm diminuindo e atribuem a queda aos impactos humanos. O rio sofre com desmatamento, extração de areia, resíduos de rochas ornamentais e esgoto.",
+      "fontes": [
+        {
+          "titulo": "Cadernos de Agroecologia (Massariol & Preto, 2024)",
+          "url": "https://cadernos.aba-agroecologia.org.br/cadernos/article/download/8573/6291/33026",
+          "trecho": "O M. olfersi também possui um status menos preocupante, porém, aparece com status de ameaçado no Espírito Santo, devido à pressão antrópica que seus habitats vêm sofrendo.",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "PDF do resumo expandido (convertido com pdftotext): status LC no Livro Vermelho do ICMBio (2018), ameaçado no ES; relatos de pescadores sobre a diminuição e impactos antrópicos; impactos do rio: degradação florestal, extração de areia, rochas ornamentais, esgoto"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/743541466/large.jpg",
+          "alt": "Um camarão marrom-claro e meio translúcido, visto de cima, sobre barro úmido e pedras. As pinças compridas ficam dobradas junto ao corpo, e as antenas finas se espalham pelo chão.\n\nFoto: Marcello Mastroianni Albuquerque Araújo (CC BY), via iNaturalist: https://www.inaturalist.org/observations/404853332"
+        },
+        "bluesky": {
+          "principal": "🦐 Camarão-sapateiro\n🔬 Macrobrachium olfersii\n🌳 Mata Atlântica · Caatinga · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Na avaliação nacional é Pouco Preocupante, mas no Espírito Santo aparece como ameaçado pela pressão sobre os seus habitats.",
+          "resposta": "📚 Fonte: Cadernos de Agroecologia (Massariol & Preto, 2024)\nhttps://cadernos.aba-agroecologia.org.br/cadernos/article/download/8573/6291/33026\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/224301\n📷 Marcello Mastroianni Albuquerque Araújo (CC BY)"
+        },
+        "x": "🦐 Camarão-sapateiro (Macrobrachium olfersii)\n\n💡 Na avaliação nacional é Pouco Preocupante, mas no Espírito Santo aparece como ameaçado pela pressão sobre os seus habitats.",
+        "threads": "🦐 Camarão-sapateiro\n🔬 Macrobrachium olfersii\n🌳 Mata Atlântica · Caatinga · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 No rio Itapemirim (ES), pescadores relatam que as populações de camarões vêm diminuindo e atribuem a queda aos impactos humanos. O rio sofre com desmatamento, extração de areia, resíduos de rochas ornamentais e esgoto.",
+        "mastodon": "🦐 Camarão-sapateiro\n🔬 Macrobrachium olfersii\n🌳 Mata Atlântica · Caatinga · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 No rio Itapemirim (ES), pescadores relatam que as populações de camarões vêm diminuindo e atribuem a queda aos impactos humanos. O rio sofre com desmatamento, extração de areia, resíduos de rochas ornamentais e esgoto.\n\n#BiodiversidadeBrasileira #Invertebrados #MataAtlântica",
+        "instagram": "🦐 Camarão-sapateiro\n🔬 Macrobrachium olfersii\n🌳 Mata Atlântica · Caatinga · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 No rio Itapemirim (ES), pescadores relatam que as populações de camarões vêm diminuindo e atribuem a queda aos impactos humanos. O rio sofre com desmatamento, extração de areia, resíduos de rochas ornamentais e esgoto.\n\n📚 Fontes:\nCadernos de Agroecologia (Massariol & Preto, 2024): https://cadernos.aba-agroecologia.org.br/cadernos/article/download/8573/6291/33026\n📷 Marcello Mastroianni Albuquerque Araújo (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Invertebrados #MataAtlântica"
+      }
+    },
+    {
+      "id": "camarao-sapateiro-09",
+      "categoria": "cultura",
+      "curto": "Pitu e camarão-sapateiro são nomes dele no Brasil; em inglês, é o 'bristled river shrimp', algo como camarão-de-rio-cerdoso.",
+      "longo": "Também é chamado em inglês de 'Buchura river prawn'. No rio Itapemirim (ES), o nome pitu é usado para outra espécie do gênero, o Macrobrachium acanthurus, e o M. olfersii é o camarão-sapateiro.",
+      "fontes": [
+        {
+          "titulo": "Nauplius (Ribeiro et al., 2020)",
+          "url": "https://www.scielo.br/j/nau/a/BYryKvqYPwYXTdqKXS8vvYr/?lang=en",
+          "trecho": "\"Pitu\", \"Bristled River Shrimp\" or \"Buchura River Prawn\"",
+          "acessado_em": "2026-12-10"
+        },
+        {
+          "titulo": "Cadernos de Agroecologia (Massariol & Preto, 2024)",
+          "url": "https://cadernos.aba-agroecologia.org.br/cadernos/article/download/8573/6291/33026",
+          "trecho": "M. olfersii (camarão sapateiro), M. carcinus (lagosta do rio), M. acanthurus (pitu)",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Ribeiro et al. 2020 (nomes populares na introdução); Massariol & Preto 2024, Metodologia (nomes usados no rio Itapemirim). 'Camarão-de-rio-cerdoso' é só tradução literal, não nome usado."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/547598401/large.jpg",
+          "alt": "Um camarão pequeno, cor de caramelo e translúcido, na palma aberta de uma mão. Uma antena comprida sobe para fora da mão, e ao fundo aparece um chão de terra.\n\nFoto: Gabriel Jovêncio Ribeiro (CC BY), via iNaturalist: https://www.inaturalist.org/observations/303801036"
+        },
+        "bluesky": {
+          "principal": "🦐 Camarão-sapateiro\n🔬 Macrobrachium olfersii\n🌳 Mata Atlântica · Caatinga · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Pitu e camarão-sapateiro são nomes dele no Brasil; em inglês, é o 'bristled river shrimp', algo como camarão-de-rio-cerdoso.",
+          "resposta": "📚 Fonte: Nauplius (Ribeiro et al., 2020)\nhttps://www.scielo.br/j/nau/a/BYryKvqYPwYXTdqKXS8vvYr/?lang=en\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/224301\n📷 Gabriel Jovêncio Ribeiro (CC BY)"
+        },
+        "x": "🦐 Camarão-sapateiro (Macrobrachium olfersii)\n\n💡 Pitu e camarão-sapateiro são nomes dele no Brasil; em inglês, é o 'bristled river shrimp', algo como camarão-de-rio-cerdoso.",
+        "threads": "🦐 Camarão-sapateiro\n🔬 Macrobrachium olfersii\n🌳 Mata Atlântica · Caatinga · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Também é chamado em inglês de 'Buchura river prawn'. No rio Itapemirim (ES), o nome pitu é usado para outra espécie do gênero, o Macrobrachium acanthurus, e o M. olfersii é o camarão-sapateiro.",
+        "mastodon": "🦐 Camarão-sapateiro\n🔬 Macrobrachium olfersii\n🌳 Mata Atlântica · Caatinga · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Também é chamado em inglês de 'Buchura river prawn'. No rio Itapemirim (ES), o nome pitu é usado para outra espécie do gênero, o Macrobrachium acanthurus, e o M. olfersii é o camarão-sapateiro.\n\n#BiodiversidadeBrasileira #Invertebrados #MataAtlântica",
+        "instagram": "🦐 Camarão-sapateiro\n🔬 Macrobrachium olfersii\n🌳 Mata Atlântica · Caatinga · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Também é chamado em inglês de 'Buchura river prawn'. No rio Itapemirim (ES), o nome pitu é usado para outra espécie do gênero, o Macrobrachium acanthurus, e o M. olfersii é o camarão-sapateiro.\n\n📚 Fontes:\nNauplius (Ribeiro et al., 2020): https://www.scielo.br/j/nau/a/BYryKvqYPwYXTdqKXS8vvYr/?lang=en\nCadernos de Agroecologia (Massariol & Preto, 2024): https://cadernos.aba-agroecologia.org.br/cadernos/article/download/8573/6291/33026\n📷 Gabriel Jovêncio Ribeiro (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Invertebrados #MataAtlântica"
+      }
+    },
+    {
+      "id": "camarao-sapateiro-10",
+      "categoria": "ciencia",
+      "curto": "Cientistas veem nele um forte candidato a modelo para estudar o desenvolvimento dos embriões de crustáceos.",
+      "longo": "Um estudo de 2016 leu os genes ativos nos embriões e achou 35 semelhantes aos do 'kit de ferramentas' do desenvolvimento embrionário, entre eles quatro genes Hox. Outro estudo lembra que, mesmo sem grande apelo comercial, a espécie é valiosa para experimentos de laboratório.",
+      "fontes": [
+        {
+          "titulo": "Development Genes and Evolution (Jaramillo et al., 2016)",
+          "url": "https://europepmc.org/article/MED/27278761",
+          "trecho": "This species is a freshwater decapod and has great potential to become a model for developmental biology, as well as for evolutionary and environmental studies.",
+          "acessado_em": "2026-12-10"
+        },
+        {
+          "titulo": "Boletim do Instituto de Pesca (Guimarães Junior et al., 2026)",
+          "url": "https://www.scielo.br/j/bip/a/FtTw3mYFFW7pyQphqYRXWmQ/?lang=en",
+          "trecho": "Although M. olfersii does not have the same commercial appeal, it serves as a valuable model for laboratory experiments.",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo de Jaramillo et al. 2016 (Europe PMC): transcriptoma embrionário, 35 homólogos de genes do 'toolkit' do desenvolvimento, incluindo Hox (quatro); Guimarães Junior et al. 2026, introdução"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/454938172/large.jpeg",
+          "alt": "Um camarão de corpo verde-oliva escuro, com faixas mais claras na cauda, está sobre um fundo de areia e pedrinhas, debaixo de água rasa e transparente. As duas pinças compridas e escuras estão abertas para a frente, uma ao lado da outra, e as antenas longas se estendem pela areia.\n\nFoto: Inacio Oliveira (CC BY), via iNaturalist: https://www.inaturalist.org/observations/254032601"
+        },
+        "bluesky": {
+          "principal": "🦐 Camarão-sapateiro\n🔬 Macrobrachium olfersii\n🌳 Mata Atlântica · Caatinga · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Cientistas veem nele um forte candidato a modelo para estudar o desenvolvimento dos embriões de crustáceos.",
+          "resposta": "📚 Fonte: Development Genes and Evolution (Jaramillo et al., 2016)\nhttps://europepmc.org/article/MED/27278761\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/224301\n📷 Inacio Oliveira (CC BY)"
+        },
+        "x": "🦐 Camarão-sapateiro (Macrobrachium olfersii)\n\n💡 Cientistas veem nele um forte candidato a modelo para estudar o desenvolvimento dos embriões de crustáceos.",
+        "threads": "🦐 Camarão-sapateiro\n🔬 Macrobrachium olfersii\n🌳 Mata Atlântica · Caatinga · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Um estudo de 2016 leu os genes ativos nos embriões e achou 35 semelhantes aos do 'kit de ferramentas' do desenvolvimento embrionário, entre eles quatro genes Hox. Outro estudo lembra que, mesmo sem grande apelo comercial, a espécie é valiosa para experimentos de laboratório.",
+        "mastodon": "🦐 Camarão-sapateiro\n🔬 Macrobrachium olfersii\n🌳 Mata Atlântica · Caatinga · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Um estudo de 2016 leu os genes ativos nos embriões e achou 35 semelhantes aos do 'kit de ferramentas' do desenvolvimento embrionário, entre eles quatro genes Hox. Outro estudo lembra que, mesmo sem grande apelo comercial, a espécie é valiosa para experimentos de laboratório.\n\n#BiodiversidadeBrasileira #Invertebrados #MataAtlântica",
+        "instagram": "🦐 Camarão-sapateiro\n🔬 Macrobrachium olfersii\n🌳 Mata Atlântica · Caatinga · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Um estudo de 2016 leu os genes ativos nos embriões e achou 35 semelhantes aos do 'kit de ferramentas' do desenvolvimento embrionário, entre eles quatro genes Hox. Outro estudo lembra que, mesmo sem grande apelo comercial, a espécie é valiosa para experimentos de laboratório.\n\n📚 Fontes:\nDevelopment Genes and Evolution (Jaramillo et al., 2016): https://europepmc.org/article/MED/27278761\nBoletim do Instituto de Pesca (Guimarães Junior et al., 2026): https://www.scielo.br/j/bip/a/FtTw3mYFFW7pyQphqYRXWmQ/?lang=en\n📷 Inacio Oliveira (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Invertebrados #MataAtlântica"
+      }
+    },
+    {
+      "id": "camarao-sapateiro-11",
+      "categoria": "habitat",
+      "curto": "Vive só nas bacias costeiras, nos trechos baixos de rios e riachos que correm direto para o mar.",
+      "longo": "Ali se abriga na vegetação das margens e em frestas entre troncos e pedras. Os machos grandes ficam no fundo do rio.",
+      "fontes": [
+        {
+          "titulo": "Nauplius (Ribeiro et al., 2020)",
+          "url": "https://www.scielo.br/j/nau/a/BYryKvqYPwYXTdqKXS8vvYr/?lang=en",
+          "trecho": "it is restricted to coastal basins and to the lower courses of rivers and streams that flow directly into the sea",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Ribeiro et al. 2020: restrito a bacias costeiras e cursos baixos; vegetação marginal e frestas entre troncos e pedras; 'Large M. olfersii males inhabit the bottom of the river'"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/743541466/large.jpg",
+          "alt": "Um camarão marrom-claro e meio translúcido, visto de cima, sobre barro úmido e pedras. As pinças compridas ficam dobradas junto ao corpo, e as antenas finas se espalham pelo chão.\n\nFoto: Marcello Mastroianni Albuquerque Araújo (CC BY), via iNaturalist: https://www.inaturalist.org/observations/404853332"
+        },
+        "bluesky": {
+          "principal": "🦐 Camarão-sapateiro\n🔬 Macrobrachium olfersii\n🌳 Mata Atlântica · Caatinga · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Vive só nas bacias costeiras, nos trechos baixos de rios e riachos que correm direto para o mar.",
+          "resposta": "📚 Fonte: Nauplius (Ribeiro et al., 2020)\nhttps://www.scielo.br/j/nau/a/BYryKvqYPwYXTdqKXS8vvYr/?lang=en\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/224301\n📷 Marcello Mastroianni Albuquerque Araújo (CC BY)"
+        },
+        "x": "🦐 Camarão-sapateiro (Macrobrachium olfersii)\n\n💡 Vive só nas bacias costeiras, nos trechos baixos de rios e riachos que correm direto para o mar.",
+        "threads": "🦐 Camarão-sapateiro\n🔬 Macrobrachium olfersii\n🌳 Mata Atlântica · Caatinga · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Ali se abriga na vegetação das margens e em frestas entre troncos e pedras. Os machos grandes ficam no fundo do rio.",
+        "mastodon": "🦐 Camarão-sapateiro\n🔬 Macrobrachium olfersii\n🌳 Mata Atlântica · Caatinga · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Ali se abriga na vegetação das margens e em frestas entre troncos e pedras. Os machos grandes ficam no fundo do rio.\n\n#BiodiversidadeBrasileira #Invertebrados #MataAtlântica",
+        "instagram": "🦐 Camarão-sapateiro\n🔬 Macrobrachium olfersii\n🌳 Mata Atlântica · Caatinga · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Ali se abriga na vegetação das margens e em frestas entre troncos e pedras. Os machos grandes ficam no fundo do rio.\n\n📚 Fontes:\nNauplius (Ribeiro et al., 2020): https://www.scielo.br/j/nau/a/BYryKvqYPwYXTdqKXS8vvYr/?lang=en\n📷 Marcello Mastroianni Albuquerque Araújo (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Invertebrados #MataAtlântica"
+      }
+    },
+    {
+      "id": "camarao-sapateiro-12",
+      "categoria": "reproducao",
+      "curto": "Criadas em laboratório, as larvas passaram por 12 mudas, mas nenhuma conseguiu virar jovem.",
+      "longo": "Segundo o banco NEMESIS, do Instituto Smithsonian, a sobrevivência das larvas foi bem maior em água com salinidade 21 (27 dias) do que com salinidade 35 (7 dias). Um estudo com larvas da Bahia também achou melhor desempenho em salinidades intermediárias do que nos extremos.",
+      "fontes": [
+        {
+          "titulo": "Smithsonian – NEMESIS",
+          "url": "https://invasions.si.edu/nemesis/species_summary/96236",
+          "trecho": "reared larvae of Macrobrachium olfersii through 12 zoeal stages, but these larvae failed to metamorphose",
+          "acessado_em": "2026-12-10"
+        },
+        {
+          "titulo": "Boletim do Instituto de Pesca (Guimarães Junior et al., 2026)",
+          "url": "https://www.scielo.br/j/bip/a/FtTw3mYFFW7pyQphqYRXWmQ/?lang=en",
+          "trecho": "Survival was significantly influenced by salinity, with higher mortality at the extremes and better performance at intermediate levels.",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "NEMESIS: 12 estágios de zoea sem metamorfose; 'Survival of larvae was much better at 21 PSU (27 days) compared to 35 PSU (7 days)'. Guimarães Junior et al. 2026: fêmeas do rio Burundanga, Itacaré (BA)."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/547598401/large.jpg",
+          "alt": "Um camarão pequeno, cor de caramelo e translúcido, na palma aberta de uma mão. Uma antena comprida sobe para fora da mão, e ao fundo aparece um chão de terra.\n\nFoto: Gabriel Jovêncio Ribeiro (CC BY), via iNaturalist: https://www.inaturalist.org/observations/303801036"
+        },
+        "bluesky": {
+          "principal": "🦐 Camarão-sapateiro\n🔬 Macrobrachium olfersii\n🌳 Mata Atlântica · Caatinga · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Criadas em laboratório, as larvas passaram por 12 mudas, mas nenhuma conseguiu virar jovem.",
+          "resposta": "📚 Fonte: Smithsonian – NEMESIS\nhttps://invasions.si.edu/nemesis/species_summary/96236\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/224301\n📷 Gabriel Jovêncio Ribeiro (CC BY)"
+        },
+        "x": "🦐 Camarão-sapateiro (Macrobrachium olfersii)\n\n💡 Criadas em laboratório, as larvas passaram por 12 mudas, mas nenhuma conseguiu virar jovem.",
+        "threads": "🦐 Camarão-sapateiro\n🔬 Macrobrachium olfersii\n🌳 Mata Atlântica · Caatinga · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Segundo o banco NEMESIS, do Instituto Smithsonian, a sobrevivência das larvas foi bem maior em água com salinidade 21 (27 dias) do que com salinidade 35 (7 dias). Um estudo com larvas da Bahia também achou melhor desempenho em salinidades intermediárias do que nos extremos.",
+        "mastodon": "🦐 Camarão-sapateiro\n🔬 Macrobrachium olfersii\n🌳 Mata Atlântica · Caatinga · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Segundo o banco NEMESIS, do Instituto Smithsonian, a sobrevivência das larvas foi bem maior em água com salinidade 21 (27 dias) do que com salinidade 35 (7 dias). Um estudo com larvas da Bahia também achou melhor desempenho em salinidades intermediárias do que nos extremos.\n\n#BiodiversidadeBrasileira #Invertebrados #MataAtlântica",
+        "instagram": "🦐 Camarão-sapateiro\n🔬 Macrobrachium olfersii\n🌳 Mata Atlântica · Caatinga · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Segundo o banco NEMESIS, do Instituto Smithsonian, a sobrevivência das larvas foi bem maior em água com salinidade 21 (27 dias) do que com salinidade 35 (7 dias). Um estudo com larvas da Bahia também achou melhor desempenho em salinidades intermediárias do que nos extremos.\n\n📚 Fontes:\nSmithsonian – NEMESIS: https://invasions.si.edu/nemesis/species_summary/96236\nBoletim do Instituto de Pesca (Guimarães Junior et al., 2026): https://www.scielo.br/j/bip/a/FtTw3mYFFW7pyQphqYRXWmQ/?lang=en\n📷 Gabriel Jovêncio Ribeiro (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Invertebrados #MataAtlântica"
+      }
+    },
+    {
+      "id": "camarao-sapateiro-13",
+      "categoria": "cultura",
+      "curto": "No rio Itapemirim (ES), pescadores vendem esse camarão como comida e como isca viva para a pesca esportiva.",
+      "longo": "Junto com outros dois camarões do gênero, ele é vendido sobretudo como alimento, e os pescadores dizem que tem sabor apreciado. Para alguns, a venda é a principal renda da família; para outros, uma renda complementar importante.",
+      "fontes": [
+        {
+          "titulo": "Cadernos de Agroecologia (Massariol & Preto, 2024)",
+          "url": "https://cadernos.aba-agroecologia.org.br/cadernos/article/download/8573/6291/33026",
+          "trecho": "As espécies destinadas a esses fins são o M. acanthurus, M. olfersii e M. carcinus. Segundo os pescadores, esses camarões possuem um sabor apreciado",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Massariol & Preto 2024, Resultados: venda para fins alimentícios e como iscas vivas para pesca esportiva; principal fonte de renda para alguns, renda complementar para outros (16 pescadores ouvidos)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/454938172/large.jpeg",
+          "alt": "Um camarão de corpo verde-oliva escuro, com faixas mais claras na cauda, está sobre um fundo de areia e pedrinhas, debaixo de água rasa e transparente. As duas pinças compridas e escuras estão abertas para a frente, uma ao lado da outra, e as antenas longas se estendem pela areia.\n\nFoto: Inacio Oliveira (CC BY), via iNaturalist: https://www.inaturalist.org/observations/254032601"
+        },
+        "bluesky": {
+          "principal": "🦐 Camarão-sapateiro\n🔬 Macrobrachium olfersii\n🌳 Mata Atlântica · Caatinga · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 No rio Itapemirim (ES), pescadores vendem esse camarão como comida e como isca viva para a pesca esportiva.",
+          "resposta": "📚 Fonte: Cadernos de Agroecologia (Massariol & Preto, 2024)\nhttps://cadernos.aba-agroecologia.org.br/cadernos/article/download/8573/6291/33026\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/224301\n📷 Inacio Oliveira (CC BY)"
+        },
+        "x": "🦐 Camarão-sapateiro (Macrobrachium olfersii)\n\n💡 No rio Itapemirim (ES), pescadores vendem esse camarão como comida e como isca viva para a pesca esportiva.",
+        "threads": "🦐 Camarão-sapateiro\n🔬 Macrobrachium olfersii\n🌳 Mata Atlântica · Caatinga · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Junto com outros dois camarões do gênero, ele é vendido sobretudo como alimento, e os pescadores dizem que tem sabor apreciado. Para alguns, a venda é a principal renda da família; para outros, uma renda complementar importante.",
+        "mastodon": "🦐 Camarão-sapateiro\n🔬 Macrobrachium olfersii\n🌳 Mata Atlântica · Caatinga · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Junto com outros dois camarões do gênero, ele é vendido sobretudo como alimento, e os pescadores dizem que tem sabor apreciado. Para alguns, a venda é a principal renda da família; para outros, uma renda complementar importante.\n\n#BiodiversidadeBrasileira #Invertebrados #MataAtlântica",
+        "instagram": "🦐 Camarão-sapateiro\n🔬 Macrobrachium olfersii\n🌳 Mata Atlântica · Caatinga · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Junto com outros dois camarões do gênero, ele é vendido sobretudo como alimento, e os pescadores dizem que tem sabor apreciado. Para alguns, a venda é a principal renda da família; para outros, uma renda complementar importante.\n\n📚 Fontes:\nCadernos de Agroecologia (Massariol & Preto, 2024): https://cadernos.aba-agroecologia.org.br/cadernos/article/download/8573/6291/33026\n📷 Inacio Oliveira (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Invertebrados #MataAtlântica"
+      }
+    },
+    {
+      "id": "camarao-sapateiro-14",
+      "categoria": "aparencia",
+      "curto": "Os machos são maiores: em Santa Catarina, mediam em média 49,7 mm e pesavam 3,8 g, contra 38,8 mm e 1,6 g das fêmeas.",
+      "longo": "Segundo o banco NEMESIS, o corpo do macho chega a 90 mm, e as fêmeas com ovos medem de 30 a 65 mm. O macho é marrom-escuro, às vezes com um tom marrom-acinzentado ou amarelado.",
+      "fontes": [
+        {
+          "titulo": "Revista Brasileira de Zoologia (Ammar et al., 2001)",
+          "url": "https://scielo.br/j/rbzool/a/gy3wVRf7XgSRMW43tDTSj8C",
+          "trecho": "The mean total size and length was 49.65 mm and 3.79 g for the males, 38.75 mm and 1.61 g for the females",
+          "acessado_em": "2026-12-10"
+        },
+        {
+          "titulo": "Smithsonian – NEMESIS",
+          "url": "https://invasions.si.edu/nemesis/species_summary/96236",
+          "trecho": "The body of the male reaches 90 mm, and ovigerous females range in size from 30 to 65 mm (Williams 1984).",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Ammar et al. 2001, resumo (comprimento total e peso médios por sexo); NEMESIS (tamanho máximo, cor do macho: 'dark brown, sometimes with an overlay of grayish or yellowish brown')"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/743541466/large.jpg",
+          "alt": "Um camarão marrom-claro e meio translúcido, visto de cima, sobre barro úmido e pedras. As pinças compridas ficam dobradas junto ao corpo, e as antenas finas se espalham pelo chão.\n\nFoto: Marcello Mastroianni Albuquerque Araújo (CC BY), via iNaturalist: https://www.inaturalist.org/observations/404853332"
+        },
+        "bluesky": {
+          "principal": "🦐 Camarão-sapateiro\n🔬 Macrobrachium olfersii\n🌳 Mata Atlântica · Caatinga · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Os machos são maiores: em Santa Catarina, mediam em média 49,7 mm e pesavam 3,8 g, contra 38,8 mm e 1,6 g das fêmeas.",
+          "resposta": "📚 Fonte: Revista Brasileira de Zoologia (Ammar et al., 2001)\nhttps://scielo.br/j/rbzool/a/gy3wVRf7XgSRMW43tDTSj8C\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/224301\n📷 Marcello Mastroianni Albuquerque Araújo (CC BY)"
+        },
+        "x": "🦐 Camarão-sapateiro (Macrobrachium olfersii)\n\n💡 Os machos são maiores: em Santa Catarina, mediam em média 49,7 mm e pesavam 3,8 g, contra 38,8 mm e 1,6 g das fêmeas.",
+        "threads": "🦐 Camarão-sapateiro\n🔬 Macrobrachium olfersii\n🌳 Mata Atlântica · Caatinga · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Segundo o banco NEMESIS, o corpo do macho chega a 90 mm, e as fêmeas com ovos medem de 30 a 65 mm. O macho é marrom-escuro, às vezes com um tom marrom-acinzentado ou amarelado.",
+        "mastodon": "🦐 Camarão-sapateiro\n🔬 Macrobrachium olfersii\n🌳 Mata Atlântica · Caatinga · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Segundo o banco NEMESIS, o corpo do macho chega a 90 mm, e as fêmeas com ovos medem de 30 a 65 mm. O macho é marrom-escuro, às vezes com um tom marrom-acinzentado ou amarelado.\n\n#BiodiversidadeBrasileira #Invertebrados #MataAtlântica",
+        "instagram": "🦐 Camarão-sapateiro\n🔬 Macrobrachium olfersii\n🌳 Mata Atlântica · Caatinga · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Segundo o banco NEMESIS, o corpo do macho chega a 90 mm, e as fêmeas com ovos medem de 30 a 65 mm. O macho é marrom-escuro, às vezes com um tom marrom-acinzentado ou amarelado.\n\n📚 Fontes:\nRevista Brasileira de Zoologia (Ammar et al., 2001): https://scielo.br/j/rbzool/a/gy3wVRf7XgSRMW43tDTSj8C\nSmithsonian – NEMESIS: https://invasions.si.edu/nemesis/species_summary/96236\n📷 Marcello Mastroianni Albuquerque Araújo (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Invertebrados #MataAtlântica"
+      }
+    },
+    {
+      "id": "camarao-sapateiro-15",
+      "categoria": "ciencia",
+      "curto": "Num estudo sobre radiação UV-B, 78% dos embriões colhidos na natureza tinham mudanças no pigmento dos olhos.",
+      "longo": "Nos embriões irradiados em laboratório, a proporção foi de 98,9%, e as alterações lembravam as vistas nos da natureza. Os autores sugerem que as mudanças recentes nas condições globais podem prejudicar ao menos os embriões de camarões de água doce.",
+      "fontes": [
+        {
+          "titulo": "Aquatic Toxicology (Nazari et al., 2010)",
+          "url": "https://europepmc.org/article/MED/20149463",
+          "trecho": "pigmentation changes in the eyes (78.0% of the total number of embryos from the environment and 98.9% of the total number of irradiated embryos)",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo (Europe PMC): alterações dos embriões irradiados semelhantes às do controle ambiental; 78,0% e 98,9% com mudança de pigmentação dos olhos; conclusão sobre mudanças globais"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/547598401/large.jpg",
+          "alt": "Um camarão pequeno, cor de caramelo e translúcido, na palma aberta de uma mão. Uma antena comprida sobe para fora da mão, e ao fundo aparece um chão de terra.\n\nFoto: Gabriel Jovêncio Ribeiro (CC BY), via iNaturalist: https://www.inaturalist.org/observations/303801036"
+        },
+        "bluesky": {
+          "principal": "🦐 Camarão-sapateiro\n🔬 Macrobrachium olfersii\n🌳 Mata Atlântica · Caatinga · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Num estudo sobre radiação UV-B, 78% dos embriões colhidos na natureza tinham mudanças no pigmento dos olhos.",
+          "resposta": "📚 Fonte: Aquatic Toxicology (Nazari et al., 2010)\nhttps://europepmc.org/article/MED/20149463\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/224301\n📷 Gabriel Jovêncio Ribeiro (CC BY)"
+        },
+        "x": "🦐 Camarão-sapateiro (Macrobrachium olfersii)\n\n💡 Num estudo sobre radiação UV-B, 78% dos embriões colhidos na natureza tinham mudanças no pigmento dos olhos.",
+        "threads": "🦐 Camarão-sapateiro\n🔬 Macrobrachium olfersii\n🌳 Mata Atlântica · Caatinga · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Nos embriões irradiados em laboratório, a proporção foi de 98,9%, e as alterações lembravam as vistas nos da natureza. Os autores sugerem que as mudanças recentes nas condições globais podem prejudicar ao menos os embriões de camarões de água doce.",
+        "mastodon": "🦐 Camarão-sapateiro\n🔬 Macrobrachium olfersii\n🌳 Mata Atlântica · Caatinga · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Nos embriões irradiados em laboratório, a proporção foi de 98,9%, e as alterações lembravam as vistas nos da natureza. Os autores sugerem que as mudanças recentes nas condições globais podem prejudicar ao menos os embriões de camarões de água doce.\n\n#BiodiversidadeBrasileira #Invertebrados #MataAtlântica",
+        "instagram": "🦐 Camarão-sapateiro\n🔬 Macrobrachium olfersii\n🌳 Mata Atlântica · Caatinga · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Nos embriões irradiados em laboratório, a proporção foi de 98,9%, e as alterações lembravam as vistas nos da natureza. Os autores sugerem que as mudanças recentes nas condições globais podem prejudicar ao menos os embriões de camarões de água doce.\n\n📚 Fontes:\nAquatic Toxicology (Nazari et al., 2010): https://europepmc.org/article/MED/20149463\n📷 Gabriel Jovêncio Ribeiro (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Invertebrados #MataAtlântica"
+      }
+    },
+    {
+      "id": "camarao-sapateiro-16",
+      "categoria": "curiosidade",
+      "curto": "Num só estudo no rio Ribeira de Iguape, foram capturados 23.818 desses camarões, com armadilhas iscadas com banana e osso de boi.",
+      "longo": "As coletas foram mensais, em quatro pontos do rio. Os pesquisadores viram que, quando a chuva diminuía, o número de camarões aumentava.",
+      "fontes": [
+        {
+          "titulo": "Nauplius (Ribeiro et al., 2020)",
+          "url": "https://www.scielo.br/j/nau/a/BYryKvqYPwYXTdqKXS8vvYr/?lang=en",
+          "trecho": "The total number of M. olfersii individuals captured in the four sites along the Ribeira de Iguape river was 23,818",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Ribeiro et al. 2020: 23.818 indivíduos; armadilhas 'baited with small banana pieces and/or cow bones'; 'when rainfall decreases the number of individuals increased'"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/454938172/large.jpeg",
+          "alt": "Um camarão de corpo verde-oliva escuro, com faixas mais claras na cauda, está sobre um fundo de areia e pedrinhas, debaixo de água rasa e transparente. As duas pinças compridas e escuras estão abertas para a frente, uma ao lado da outra, e as antenas longas se estendem pela areia.\n\nFoto: Inacio Oliveira (CC BY), via iNaturalist: https://www.inaturalist.org/observations/254032601"
+        },
+        "bluesky": {
+          "principal": "🦐 Camarão-sapateiro\n🔬 Macrobrachium olfersii\n🌳 Mata Atlântica · Caatinga · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Num só estudo no rio Ribeira de Iguape, foram capturados 23.818 desses camarões, com armadilhas iscadas com banana e osso de boi.",
+          "resposta": "📚 Fonte: Nauplius (Ribeiro et al., 2020)\nhttps://www.scielo.br/j/nau/a/BYryKvqYPwYXTdqKXS8vvYr/?lang=en\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/224301\n📷 Inacio Oliveira (CC BY)"
+        },
+        "x": "🦐 Camarão-sapateiro (Macrobrachium olfersii)\n\n💡 Num só estudo no rio Ribeira de Iguape, foram capturados 23.818 desses camarões, com armadilhas iscadas com banana e osso de boi.",
+        "threads": "🦐 Camarão-sapateiro\n🔬 Macrobrachium olfersii\n🌳 Mata Atlântica · Caatinga · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 As coletas foram mensais, em quatro pontos do rio. Os pesquisadores viram que, quando a chuva diminuía, o número de camarões aumentava.",
+        "mastodon": "🦐 Camarão-sapateiro\n🔬 Macrobrachium olfersii\n🌳 Mata Atlântica · Caatinga · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 As coletas foram mensais, em quatro pontos do rio. Os pesquisadores viram que, quando a chuva diminuía, o número de camarões aumentava.\n\n#BiodiversidadeBrasileira #Invertebrados #MataAtlântica",
+        "instagram": "🦐 Camarão-sapateiro\n🔬 Macrobrachium olfersii\n🌳 Mata Atlântica · Caatinga · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 As coletas foram mensais, em quatro pontos do rio. Os pesquisadores viram que, quando a chuva diminuía, o número de camarões aumentava.\n\n📚 Fontes:\nNauplius (Ribeiro et al., 2020): https://www.scielo.br/j/nau/a/BYryKvqYPwYXTdqKXS8vvYr/?lang=en\n📷 Inacio Oliveira (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Invertebrados #MataAtlântica"
+      }
+    },
+    {
+      "id": "camarao-sapateiro-17",
+      "categoria": "papel-ecologico",
+      "curto": "Camarões anfídromos como ele podem servir de bioindicadores da qualidade da água dos rios.",
+      "longo": "Os camarões do gênero Macrobrachium ocupam vários níveis da cadeia alimentar e ajudam no ciclo de energia e no fluxo de nutrientes dos ambientes aquáticos. Represas dificultam a migração dos anfídromos, que dependem de água salobra para se reproduzir.",
+      "fontes": [
+        {
+          "titulo": "Cadernos de Agroecologia (Massariol & Preto, 2024)",
+          "url": "https://cadernos.aba-agroecologia.org.br/cadernos/article/download/8573/6291/33026",
+          "trecho": "Dificulta a migração de organismos, como os camarões anfídromos, que dependem de água salobra para reprodução. Esses camarões podem ser utilizados como bioindicadores de qualidade do rio.",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Massariol & Preto 2024, Resultados: represas e camarões anfídromos; bioindicadores; Macrobrachium em vários níveis da cadeia trófica, ciclagem de energia e fluxo de nutrientes (citando Aguiar 2016)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/743541466/large.jpg",
+          "alt": "Um camarão marrom-claro e meio translúcido, visto de cima, sobre barro úmido e pedras. As pinças compridas ficam dobradas junto ao corpo, e as antenas finas se espalham pelo chão.\n\nFoto: Marcello Mastroianni Albuquerque Araújo (CC BY), via iNaturalist: https://www.inaturalist.org/observations/404853332"
+        },
+        "bluesky": {
+          "principal": "🦐 Camarão-sapateiro\n🔬 Macrobrachium olfersii\n🌳 Mata Atlântica · Caatinga · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Camarões anfídromos como ele podem servir de bioindicadores da qualidade da água dos rios.",
+          "resposta": "📚 Fonte: Cadernos de Agroecologia (Massariol & Preto, 2024)\nhttps://cadernos.aba-agroecologia.org.br/cadernos/article/download/8573/6291/33026\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/224301\n📷 Marcello Mastroianni Albuquerque Araújo (CC BY)"
+        },
+        "x": "🦐 Camarão-sapateiro (Macrobrachium olfersii)\n\n💡 Camarões anfídromos como ele podem servir de bioindicadores da qualidade da água dos rios.",
+        "threads": "🦐 Camarão-sapateiro\n🔬 Macrobrachium olfersii\n🌳 Mata Atlântica · Caatinga · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Os camarões do gênero Macrobrachium ocupam vários níveis da cadeia alimentar e ajudam no ciclo de energia e no fluxo de nutrientes dos ambientes aquáticos. Represas dificultam a migração dos anfídromos, que dependem de água salobra para se reproduzir.",
+        "mastodon": "🦐 Camarão-sapateiro\n🔬 Macrobrachium olfersii\n🌳 Mata Atlântica · Caatinga · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Os camarões do gênero Macrobrachium ocupam vários níveis da cadeia alimentar e ajudam no ciclo de energia e no fluxo de nutrientes dos ambientes aquáticos. Represas dificultam a migração dos anfídromos, que dependem de água salobra para se reproduzir.\n\n#BiodiversidadeBrasileira #Invertebrados #MataAtlântica",
+        "instagram": "🦐 Camarão-sapateiro\n🔬 Macrobrachium olfersii\n🌳 Mata Atlântica · Caatinga · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Os camarões do gênero Macrobrachium ocupam vários níveis da cadeia alimentar e ajudam no ciclo de energia e no fluxo de nutrientes dos ambientes aquáticos. Represas dificultam a migração dos anfídromos, que dependem de água salobra para se reproduzir.\n\n📚 Fontes:\nCadernos de Agroecologia (Massariol & Preto, 2024): https://cadernos.aba-agroecologia.org.br/cadernos/article/download/8573/6291/33026\n📷 Marcello Mastroianni Albuquerque Araújo (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Invertebrados #MataAtlântica"
+      }
+    },
+    {
+      "id": "camarao-sapateiro-18",
+      "categoria": "conservacao",
+      "curto": "Barragens que cortam a rota de migração, agrotóxicos e a pesca podem reduzir as populações, alerta um estudo em SP.",
+      "longo": "No rio Ribeira de Iguape, os autores citam a contaminação pelo carbofurano, um dos agrotóxicos mais usados. A mata das margens foi trocada por bananais e pastos em quase toda a extensão do rio.",
+      "fontes": [
+        {
+          "titulo": "Nauplius (Ribeiro et al., 2020)",
+          "url": "https://www.scielo.br/j/nau/a/BYryKvqYPwYXTdqKXS8vvYr/?lang=en",
+          "trecho": "dams, that can change and/or disrupt species migration routes ... fisheries, that can lead to declining populations",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Ribeiro et al. 2020: barragens, pesca, 'contamination by pesticides, especially carbofuran, which is one of the most commonly used agrochemicals'; 'the riparian vegetation has been replaced by banana plantations and pastures along almost all the river's extension'"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/547598401/large.jpg",
+          "alt": "Um camarão pequeno, cor de caramelo e translúcido, na palma aberta de uma mão. Uma antena comprida sobe para fora da mão, e ao fundo aparece um chão de terra.\n\nFoto: Gabriel Jovêncio Ribeiro (CC BY), via iNaturalist: https://www.inaturalist.org/observations/303801036"
+        },
+        "bluesky": {
+          "principal": "🦐 Camarão-sapateiro\n🔬 Macrobrachium olfersii\n🌳 Mata Atlântica · Caatinga · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Barragens que cortam a rota de migração, agrotóxicos e a pesca podem reduzir as populações, alerta um estudo em SP.",
+          "resposta": "📚 Fonte: Nauplius (Ribeiro et al., 2020)\nhttps://www.scielo.br/j/nau/a/BYryKvqYPwYXTdqKXS8vvYr/?lang=en\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/224301\n📷 Gabriel Jovêncio Ribeiro (CC BY)"
+        },
+        "x": "🦐 Camarão-sapateiro (Macrobrachium olfersii)\n\n💡 Barragens que cortam a rota de migração, agrotóxicos e a pesca podem reduzir as populações, alerta um estudo em SP.",
+        "threads": "🦐 Camarão-sapateiro\n🔬 Macrobrachium olfersii\n🌳 Mata Atlântica · Caatinga · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 No rio Ribeira de Iguape, os autores citam a contaminação pelo carbofurano, um dos agrotóxicos mais usados. A mata das margens foi trocada por bananais e pastos em quase toda a extensão do rio.",
+        "mastodon": "🦐 Camarão-sapateiro\n🔬 Macrobrachium olfersii\n🌳 Mata Atlântica · Caatinga · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 No rio Ribeira de Iguape, os autores citam a contaminação pelo carbofurano, um dos agrotóxicos mais usados. A mata das margens foi trocada por bananais e pastos em quase toda a extensão do rio.\n\n#BiodiversidadeBrasileira #Invertebrados #MataAtlântica",
+        "instagram": "🦐 Camarão-sapateiro\n🔬 Macrobrachium olfersii\n🌳 Mata Atlântica · Caatinga · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 No rio Ribeira de Iguape, os autores citam a contaminação pelo carbofurano, um dos agrotóxicos mais usados. A mata das margens foi trocada por bananais e pastos em quase toda a extensão do rio.\n\n📚 Fontes:\nNauplius (Ribeiro et al., 2020): https://www.scielo.br/j/nau/a/BYryKvqYPwYXTdqKXS8vvYr/?lang=en\n📷 Gabriel Jovêncio Ribeiro (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Invertebrados #MataAtlântica"
+      }
+    },
+    {
+      "id": "camarao-sapateiro-19",
+      "categoria": "habitat",
+      "curto": "Em 2018, foi registrado pela primeira vez no baixo rio Parnaíba, no Piauí, na Lagoa do Portinho.",
+      "longo": "A região faz parte da Área de Proteção Ambiental Delta do Parnaíba, com lagos e lagoas costeiras. No Brasil, já havia registros do Amapá a Santa Catarina.",
+      "fontes": [
+        {
+          "titulo": "Nauplius (Lianos et al., 2018)",
+          "url": "https://www.scielo.br/scielo.php?script=sci_arttext&pid=S0104-64972018000100213&lng=en&tlng=en",
+          "trecho": "This is the first record of M. olfersii in the lower Parnaíba River basin",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Lianos et al. 2018: primeiro registro no baixo Parnaíba (coletado na Lagoa do Portinho); região na APA Delta do Parnaíba; registros anteriores em AP, PI, CE, RN, AL, SE, BA, MG, ES, SP e SC"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/454938172/large.jpeg",
+          "alt": "Um camarão de corpo verde-oliva escuro, com faixas mais claras na cauda, está sobre um fundo de areia e pedrinhas, debaixo de água rasa e transparente. As duas pinças compridas e escuras estão abertas para a frente, uma ao lado da outra, e as antenas longas se estendem pela areia.\n\nFoto: Inacio Oliveira (CC BY), via iNaturalist: https://www.inaturalist.org/observations/254032601"
+        },
+        "bluesky": {
+          "principal": "🦐 Camarão-sapateiro\n🔬 Macrobrachium olfersii\n🌳 Mata Atlântica · Caatinga · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Em 2018, foi registrado pela primeira vez no baixo rio Parnaíba, no Piauí, na Lagoa do Portinho.",
+          "resposta": "📚 Fonte: Nauplius (Lianos et al., 2018)\nhttps://www.scielo.br/scielo.php?script=sci_arttext&pid=S0104-64972018000100213&lng=en&tlng=en\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/224301\n📷 Inacio Oliveira (CC BY)"
+        },
+        "x": "🦐 Camarão-sapateiro (Macrobrachium olfersii)\n\n💡 Em 2018, foi registrado pela primeira vez no baixo rio Parnaíba, no Piauí, na Lagoa do Portinho.",
+        "threads": "🦐 Camarão-sapateiro\n🔬 Macrobrachium olfersii\n🌳 Mata Atlântica · Caatinga · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 A região faz parte da Área de Proteção Ambiental Delta do Parnaíba, com lagos e lagoas costeiras. No Brasil, já havia registros do Amapá a Santa Catarina.",
+        "mastodon": "🦐 Camarão-sapateiro\n🔬 Macrobrachium olfersii\n🌳 Mata Atlântica · Caatinga · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 A região faz parte da Área de Proteção Ambiental Delta do Parnaíba, com lagos e lagoas costeiras. No Brasil, já havia registros do Amapá a Santa Catarina.\n\n#BiodiversidadeBrasileira #Invertebrados #MataAtlântica",
+        "instagram": "🦐 Camarão-sapateiro\n🔬 Macrobrachium olfersii\n🌳 Mata Atlântica · Caatinga · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 A região faz parte da Área de Proteção Ambiental Delta do Parnaíba, com lagos e lagoas costeiras. No Brasil, já havia registros do Amapá a Santa Catarina.\n\n📚 Fontes:\nNauplius (Lianos et al., 2018): https://www.scielo.br/scielo.php?script=sci_arttext&pid=S0104-64972018000100213&lng=en&tlng=en\n📷 Inacio Oliveira (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Invertebrados #MataAtlântica"
+      }
+    }
+  ],
+  "atualizado_em": "2026-12-10",
+  "inaturalist_taxon_id": 224301
+}

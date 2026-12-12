@@ -1,0 +1,556 @@
+{
+  "id": "orelha-de-onca",
+  "nome": "orelha-de-onça",
+  "artigo": "a",
+  "cientifico": "Pleroma heteromallum",
+  "grupo": "planta",
+  "emoji": "🌸",
+  "tipo": "conhecida",
+  "outros_nomes": [
+    "quaresmeira",
+    "Tibouchina heteromalla (nome científico antigo)"
+  ],
+  "biomas": [
+    "Cerrado",
+    "Mata Atlântica"
+  ],
+  "endemica_brasil": true,
+  "status_brasil": {
+    "sigla": "NE",
+    "fonte": {
+      "titulo": "Portaria GM/MMA 1.783/2026",
+      "url": "https://dados.mma.gov.br/dataset/41a79b71-445f-4a6a-8c70-d46af991292a/resource/c724ad59-cf6d-4cf8-a513-997e927260e2/download/portaria_gm_mma_1783_2026_dou.pdf"
+    },
+    "nota": "Não consta da lista nacional da flora ameaçada vigente (Portaria GM/MMA 1.783/2026), conferido em 10/12/2026 na cópia em texto da portaria (lotes/fotos-tmp/_scripts_agente_onda01_c/p1783.txt): a lista traz 26 espécies de Pleroma, sem P. heteromallum. Não achei avaliação nacional LC aberta (CNCFlora não consultado), por isso NE. Nome aceito Pleroma heteromallum (D.Don) D.Don, endemismo, estados (AL, BA, CE, ES, GO, MG, PB, PE, RJ, RN, SP), domínios (Cerrado e Mata Atlântica), forma de vida (arbusto), substrato (rupícola e terrícola) e vegetação (campo limpo, campo rupestre, cerrado lato sensu, floresta ombrófila, vegetação sobre afloramentos rochosos) pelos dados da Flora e Funga do Brasil (FB603036, cópia local do IPT do JBRJ). O POWO (Kew) e a Wikipédia dão distribuição da Guiana Francesa à Bolívia e ao Brasil, o que contradiz o endemismo da Flora e Funga: conferir. Nomes 'orelha-de-onça' e 'quaresmeira' pelo iNaturalist (taxon 1117609); 'orelha-de-onça' também é usado para outras plantas (ex.: Cissampelos ovalifolia, Pleroma urvilleanum)."
+  },
+  "inaturalist_taxon_id": 1117609,
+  "fotos": [
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/367543766/large.jpg",
+      "autor": "Bruno Siqueira",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/207774668",
+      "largura": 1536,
+      "altura": 2048,
+      "descricao": "Um ramo florido de orelha-de-onça se ergue numa vegetação de serra, com flores roxas de centro rosado. Embaixo, folhas grandes e aveludadas, de nervuras bem marcadas e bordas avermelhadas."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/251370673/large.jpeg",
+      "autor": "Fabrício Mil Homens Riella",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/146236748",
+      "largura": 2048,
+      "altura": 1536,
+      "descricao": "Arbusto carregado de cachos de flores roxas, entre folhas verdes ovais com nervuras paralelas bem marcadas. O fundo é de mata escura."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/30282672/large.jpg",
+      "autor": "alessandradalia",
+      "licenca": "cc-by-sa",
+      "link": "https://www.inaturalist.org/observations/19662343",
+      "largura": 2048,
+      "altura": 1309,
+      "descricao": "Close de flores roxas de cinco pétalas, com o centro branco e estames claros e curvos. Uma flor mais velha, à esquerda, tem o centro vermelho-vinho; atrás aparecem folhas largas e claras."
+    }
+  ],
+  "fatos": [
+    {
+      "id": "orelha-de-onca-01",
+      "categoria": "aparencia",
+      "curto": "O centro da flor é branco quando ela abre e fica cor de vinho com o tempo, e os estames mudam de cor junto.",
+      "longo": "Num estudo em Lavras (MG), a base das pétalas passou de branca a vinho nos dias seguintes à abertura, e o estigma também mudou de cor. Os autores sugerem que a troca de cor funcione como sinal à distância para os polinizadores, como em outras quaresmeiras.",
+      "fontes": [
+        {
+          "titulo": "Soc. de Ecologia do Brasil (UFLA)",
+          "url": "https://www.seb-ecologia.org.br/revistas/n109/Caroline%20a.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Campos et al. (UFLA), trabalho sobre Tibouchina heteromalla em publicação da Sociedade de Ecologia do Brasil (site da SEB, revistas/n109; evento e ano não identificados no texto) (texto do PDF): base da corola de branca a vinho (6 a 8 dias após a antese), estames e estigma mudam de cor; hipótese de sinalização a longa distância | validador: conferido na fonte"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/367543766/large.jpg",
+          "alt": "Um ramo florido de orelha-de-onça se ergue numa vegetação de serra, com flores roxas de centro rosado. Embaixo, folhas grandes e aveludadas, de nervuras bem marcadas e bordas avermelhadas.\n\nFoto: Bruno Siqueira (CC BY), via iNaturalist: https://www.inaturalist.org/observations/207774668"
+        },
+        "bluesky": {
+          "principal": "🌸 Orelha-de-onça\n🔬 Pleroma heteromallum\n🌳 Cerrado · Mata Atlântica\n\n💡 O centro da flor é branco quando ela abre e fica cor de vinho com o tempo, e os estames mudam de cor junto.",
+          "resposta": "📚 Fonte: Soc. de Ecologia do Brasil (UFLA)\nhttps://www.seb-ecologia.org.br/revistas/n109/Caroline%20a.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/1117609\n📷 Bruno Siqueira (CC BY)"
+        },
+        "x": "🌸 Orelha-de-onça (Pleroma heteromallum)\n\n💡 O centro da flor é branco quando ela abre e fica cor de vinho com o tempo, e os estames mudam de cor junto.",
+        "threads": "🌸 Orelha-de-onça\n🔬 Pleroma heteromallum\n🌳 Cerrado · Mata Atlântica\n\n💡 Num estudo em Lavras (MG), a base das pétalas passou de branca a vinho nos dias seguintes à abertura, e o estigma também mudou de cor. Os autores sugerem que a troca de cor funcione como sinal à distância para os polinizadores, como em outras quaresmeiras.",
+        "mastodon": "🌸 Orelha-de-onça\n🔬 Pleroma heteromallum\n🌳 Cerrado · Mata Atlântica\n\n💡 Num estudo em Lavras (MG), a base das pétalas passou de branca a vinho nos dias seguintes à abertura, e o estigma também mudou de cor. Os autores sugerem que a troca de cor funcione como sinal à distância para os polinizadores, como em outras quaresmeiras.\n\n#BiodiversidadeBrasileira #Plantas #Cerrado",
+        "instagram": "🌸 Orelha-de-onça\n🔬 Pleroma heteromallum\n🌳 Cerrado · Mata Atlântica\n\n💡 Num estudo em Lavras (MG), a base das pétalas passou de branca a vinho nos dias seguintes à abertura, e o estigma também mudou de cor. Os autores sugerem que a troca de cor funcione como sinal à distância para os polinizadores, como em outras quaresmeiras.\n\n📚 Fontes:\nSoc. de Ecologia do Brasil (UFLA): https://www.seb-ecologia.org.br/revistas/n109/Caroline%20a.pdf\n📷 Bruno Siqueira (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Cerrado"
+      }
+    },
+    {
+      "id": "orelha-de-onca-02",
+      "categoria": "reproducao",
+      "curto": "Só abelhas que vibram as anteras tiram bem o seu pólen, e a principal polinizadora é uma mamangava, a Xylocopa brasilianorum.",
+      "longo": "As anteras se abrem por pequenos poros, como um saleiro. As fêmeas da mamangava abraçam os estames e vibram os músculos de voo, e o pólen sai de uma vez. É a chamada polinização por vibração.",
+      "fontes": [
+        {
+          "titulo": "Soc. de Ecologia do Brasil (UFLA)",
+          "url": "https://www.seb-ecologia.org.br/revistas/n109/Caroline%20a.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Campos et al.: Xylocopa brasilianorum polinizador efetivo; fêmeas abraçam as anteras e vibram os músculos de voo, liberação profusa de pólen; anteras poricidas. 'Como um saleiro' é comparação nossa"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/251370673/large.jpeg",
+          "alt": "Arbusto carregado de cachos de flores roxas, entre folhas verdes ovais com nervuras paralelas bem marcadas. O fundo é de mata escura.\n\nFoto: Fabrício Mil Homens Riella (CC BY), via iNaturalist: https://www.inaturalist.org/observations/146236748"
+        },
+        "bluesky": {
+          "principal": "🌸 Orelha-de-onça\n🔬 Pleroma heteromallum\n🌳 Cerrado · Mata Atlântica\n\n💡 Só abelhas que vibram as anteras tiram bem o seu pólen, e a principal polinizadora é uma mamangava, a Xylocopa brasilianorum.",
+          "resposta": "📚 Fonte: Soc. de Ecologia do Brasil (UFLA)\nhttps://www.seb-ecologia.org.br/revistas/n109/Caroline%20a.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/1117609\n📷 Fabrício Mil Homens Riella (CC BY)"
+        },
+        "x": "🌸 Orelha-de-onça (Pleroma heteromallum)\n\n💡 Só abelhas que vibram as anteras tiram bem o seu pólen, e a principal polinizadora é uma mamangava, a Xylocopa brasilianorum.",
+        "threads": "🌸 Orelha-de-onça\n🔬 Pleroma heteromallum\n🌳 Cerrado · Mata Atlântica\n\n💡 As anteras se abrem por pequenos poros, como um saleiro. As fêmeas da mamangava abraçam os estames e vibram os músculos de voo, e o pólen sai de uma vez. É a chamada polinização por vibração.",
+        "mastodon": "🌸 Orelha-de-onça\n🔬 Pleroma heteromallum\n🌳 Cerrado · Mata Atlântica\n\n💡 As anteras se abrem por pequenos poros, como um saleiro. As fêmeas da mamangava abraçam os estames e vibram os músculos de voo, e o pólen sai de uma vez. É a chamada polinização por vibração.\n\n#BiodiversidadeBrasileira #Plantas #Cerrado",
+        "instagram": "🌸 Orelha-de-onça\n🔬 Pleroma heteromallum\n🌳 Cerrado · Mata Atlântica\n\n💡 As anteras se abrem por pequenos poros, como um saleiro. As fêmeas da mamangava abraçam os estames e vibram os músculos de voo, e o pólen sai de uma vez. É a chamada polinização por vibração.\n\n📚 Fontes:\nSoc. de Ecologia do Brasil (UFLA): https://www.seb-ecologia.org.br/revistas/n109/Caroline%20a.pdf\n📷 Fabrício Mil Homens Riella (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Cerrado"
+      }
+    },
+    {
+      "id": "orelha-de-onca-03",
+      "categoria": "curiosidade",
+      "curto": "A mamangava que a poliniza foi vista abrindo com as patas botões que estavam quase florindo.",
+      "longo": "No estudo em Lavras (MG), a abelha visitava tanto flores abertas quanto botões prestes a abrir. As flores relativamente pequenas combinam com a língua curta dessa mamangava, que não alcança o fundo de flores compridas.",
+      "fontes": [
+        {
+          "titulo": "Soc. de Ecologia do Brasil (UFLA)",
+          "url": "https://www.seb-ecologia.org.br/revistas/n109/Caroline%20a.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Campos et al.: X. brasilianorum visitou também botões em pré-antese, abrindo-os com as patas; flor relativamente pequena favorece a abelha de língua curta"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/30282672/large.jpg",
+          "alt": "Close de flores roxas de cinco pétalas, com o centro branco e estames claros e curvos. Uma flor mais velha, à esquerda, tem o centro vermelho-vinho; atrás aparecem folhas largas e claras.\n\nFoto: alessandradalia (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/19662343"
+        },
+        "bluesky": {
+          "principal": "🌸 Orelha-de-onça\n🔬 Pleroma heteromallum\n🌳 Cerrado · Mata Atlântica\n\n💡 A mamangava que a poliniza foi vista abrindo com as patas botões que estavam quase florindo.",
+          "resposta": "📚 Fonte: Soc. de Ecologia do Brasil (UFLA)\nhttps://www.seb-ecologia.org.br/revistas/n109/Caroline%20a.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/1117609\n📷 alessandradalia (CC BY-SA)"
+        },
+        "x": "🌸 Orelha-de-onça (Pleroma heteromallum)\n\n💡 A mamangava que a poliniza foi vista abrindo com as patas botões que estavam quase florindo.",
+        "threads": "🌸 Orelha-de-onça\n🔬 Pleroma heteromallum\n🌳 Cerrado · Mata Atlântica\n\n💡 No estudo em Lavras (MG), a abelha visitava tanto flores abertas quanto botões prestes a abrir. As flores relativamente pequenas combinam com a língua curta dessa mamangava, que não alcança o fundo de flores compridas.",
+        "mastodon": "🌸 Orelha-de-onça\n🔬 Pleroma heteromallum\n🌳 Cerrado · Mata Atlântica\n\n💡 No estudo em Lavras (MG), a abelha visitava tanto flores abertas quanto botões prestes a abrir. As flores relativamente pequenas combinam com a língua curta dessa mamangava, que não alcança o fundo de flores compridas.\n\n#BiodiversidadeBrasileira #Plantas #Cerrado",
+        "instagram": "🌸 Orelha-de-onça\n🔬 Pleroma heteromallum\n🌳 Cerrado · Mata Atlântica\n\n💡 No estudo em Lavras (MG), a abelha visitava tanto flores abertas quanto botões prestes a abrir. As flores relativamente pequenas combinam com a língua curta dessa mamangava, que não alcança o fundo de flores compridas.\n\n📚 Fontes:\nSoc. de Ecologia do Brasil (UFLA): https://www.seb-ecologia.org.br/revistas/n109/Caroline%20a.pdf\n📷 alessandradalia (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Cerrado"
+      }
+    },
+    {
+      "id": "orelha-de-onca-04",
+      "categoria": "reproducao",
+      "curto": "Flores polinizadas com pólen de outra planta viraram fruto em 44,6% dos casos; com o próprio pólen, só em 12,7%.",
+      "longo": "Sem a visita de polinizadores, nenhum fruto se formou, e flores sem estames também não deram fruto. As sementes do cruzamento germinaram mais: 81%, contra 20% das vindas de autopolinização.",
+      "fontes": [
+        {
+          "titulo": "Soc. de Ecologia do Brasil (UFLA)",
+          "url": "https://www.seb-ecologia.org.br/revistas/n109/Caroline%20a.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Campos et al., tabela: polinização cruzada 67/150 (44,6%), autopolinização manual 13/102 (12,7%), apomixia 0/173, autopolinização espontânea 0/76, controle 76/260 (29,2%); germinação 81% (cruzada) vs 20% (autopolinização) | validador: conferido na fonte"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/367543766/large.jpg",
+          "alt": "Um ramo florido de orelha-de-onça se ergue numa vegetação de serra, com flores roxas de centro rosado. Embaixo, folhas grandes e aveludadas, de nervuras bem marcadas e bordas avermelhadas.\n\nFoto: Bruno Siqueira (CC BY), via iNaturalist: https://www.inaturalist.org/observations/207774668"
+        },
+        "bluesky": {
+          "principal": "🌸 Orelha-de-onça\n🔬 Pleroma heteromallum\n🌳 Cerrado · Mata Atlântica\n\n💡 Flores polinizadas com pólen de outra planta viraram fruto em 44,6% dos casos; com o próprio pólen, só em 12,7%.",
+          "resposta": "📚 Fonte: Soc. de Ecologia do Brasil (UFLA)\nhttps://www.seb-ecologia.org.br/revistas/n109/Caroline%20a.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/1117609\n📷 Bruno Siqueira (CC BY)"
+        },
+        "x": "🌸 Orelha-de-onça (Pleroma heteromallum)\n\n💡 Flores polinizadas com pólen de outra planta viraram fruto em 44,6% dos casos; com o próprio pólen, só em 12,7%.",
+        "threads": "🌸 Orelha-de-onça\n🔬 Pleroma heteromallum\n🌳 Cerrado · Mata Atlântica\n\n💡 Sem a visita de polinizadores, nenhum fruto se formou, e flores sem estames também não deram fruto. As sementes do cruzamento germinaram mais: 81%, contra 20% das vindas de autopolinização.",
+        "mastodon": "🌸 Orelha-de-onça\n🔬 Pleroma heteromallum\n🌳 Cerrado · Mata Atlântica\n\n💡 Sem a visita de polinizadores, nenhum fruto se formou, e flores sem estames também não deram fruto. As sementes do cruzamento germinaram mais: 81%, contra 20% das vindas de autopolinização.\n\n#BiodiversidadeBrasileira #Plantas #Cerrado",
+        "instagram": "🌸 Orelha-de-onça\n🔬 Pleroma heteromallum\n🌳 Cerrado · Mata Atlântica\n\n💡 Sem a visita de polinizadores, nenhum fruto se formou, e flores sem estames também não deram fruto. As sementes do cruzamento germinaram mais: 81%, contra 20% das vindas de autopolinização.\n\n📚 Fontes:\nSoc. de Ecologia do Brasil (UFLA): https://www.seb-ecologia.org.br/revistas/n109/Caroline%20a.pdf\n📷 Bruno Siqueira (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Cerrado"
+      }
+    },
+    {
+      "id": "orelha-de-onca-05",
+      "categoria": "recorde",
+      "curto": "Cada fruto pode guardar cerca de 760 sementes minúsculas.",
+      "longo": "Essa foi a média em flores de cruzamento e nas polinizadas naturalmente. Nas autopolinizadas, caiu para cerca de 450. Os frutos são cápsulas que passam de verdes a marrons ao amadurecer.",
+      "fontes": [
+        {
+          "titulo": "Soc. de Ecologia do Brasil (UFLA)",
+          "url": "https://www.seb-ecologia.org.br/revistas/n109/Caroline%20a.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Campos et al.: média de ~760±21 sementes por flor (controle e cruzada) e 450±21 (autopolinização manual); cápsulas verdes a marrons"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/251370673/large.jpeg",
+          "alt": "Arbusto carregado de cachos de flores roxas, entre folhas verdes ovais com nervuras paralelas bem marcadas. O fundo é de mata escura.\n\nFoto: Fabrício Mil Homens Riella (CC BY), via iNaturalist: https://www.inaturalist.org/observations/146236748"
+        },
+        "bluesky": {
+          "principal": "🌸 Orelha-de-onça\n🔬 Pleroma heteromallum\n🌳 Cerrado · Mata Atlântica\n\n💡 Cada fruto pode guardar cerca de 760 sementes minúsculas.",
+          "resposta": "📚 Fonte: Soc. de Ecologia do Brasil (UFLA)\nhttps://www.seb-ecologia.org.br/revistas/n109/Caroline%20a.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/1117609\n📷 Fabrício Mil Homens Riella (CC BY)"
+        },
+        "x": "🌸 Orelha-de-onça (Pleroma heteromallum)\n\n💡 Cada fruto pode guardar cerca de 760 sementes minúsculas.",
+        "threads": "🌸 Orelha-de-onça\n🔬 Pleroma heteromallum\n🌳 Cerrado · Mata Atlântica\n\n💡 Essa foi a média em flores de cruzamento e nas polinizadas naturalmente. Nas autopolinizadas, caiu para cerca de 450. Os frutos são cápsulas que passam de verdes a marrons ao amadurecer.",
+        "mastodon": "🌸 Orelha-de-onça\n🔬 Pleroma heteromallum\n🌳 Cerrado · Mata Atlântica\n\n💡 Essa foi a média em flores de cruzamento e nas polinizadas naturalmente. Nas autopolinizadas, caiu para cerca de 450. Os frutos são cápsulas que passam de verdes a marrons ao amadurecer.\n\n#BiodiversidadeBrasileira #Plantas #Cerrado",
+        "instagram": "🌸 Orelha-de-onça\n🔬 Pleroma heteromallum\n🌳 Cerrado · Mata Atlântica\n\n💡 Essa foi a média em flores de cruzamento e nas polinizadas naturalmente. Nas autopolinizadas, caiu para cerca de 450. Os frutos são cápsulas que passam de verdes a marrons ao amadurecer.\n\n📚 Fontes:\nSoc. de Ecologia do Brasil (UFLA): https://www.seb-ecologia.org.br/revistas/n109/Caroline%20a.pdf\n📷 Fabrício Mil Homens Riella (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Cerrado"
+      }
+    },
+    {
+      "id": "orelha-de-onca-06",
+      "categoria": "ciencia",
+      "curto": "Até 2019 ela se chamava Tibouchina heteromalla; um grande estudo de DNA a devolveu ao gênero Pleroma.",
+      "longo": "A análise de mais de 300 espécies mostrou que Tibouchina, como era definido, não formava um grupo natural. O gênero foi dividido, e Pleroma, descrito no século 19, voltou a ser usado para esta e muitas outras quaresmeiras.",
+      "fontes": [
+        {
+          "titulo": "Taxon (Guimarães et al., 2019)",
+          "url": "https://doi.org/10.1002/tax.12151"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo de Guimarães, Michelangeli, Sosa & Santiago Gómez 2019 (Taxon 68:937-1002) via Crossref: >300 espécies sequenciadas, Tibouchina não monofilético, restabelecimento de Pleroma; Flora e Funga (cópia local) traz Pleroma heteromallum (D.Don) D.Don como aceito, com T. heteromalla como sinônimo"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/30282672/large.jpg",
+          "alt": "Close de flores roxas de cinco pétalas, com o centro branco e estames claros e curvos. Uma flor mais velha, à esquerda, tem o centro vermelho-vinho; atrás aparecem folhas largas e claras.\n\nFoto: alessandradalia (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/19662343"
+        },
+        "bluesky": {
+          "principal": "🌸 Orelha-de-onça\n🔬 Pleroma heteromallum\n🌳 Cerrado · Mata Atlântica\n\n💡 Até 2019 ela se chamava Tibouchina heteromalla; um grande estudo de DNA a devolveu ao gênero Pleroma.",
+          "resposta": "📚 Fonte: Taxon (Guimarães et al., 2019)\nhttps://doi.org/10.1002/tax.12151\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/1117609\n📷 alessandradalia (CC BY-SA)"
+        },
+        "x": "🌸 Orelha-de-onça (Pleroma heteromallum)\n\n💡 Até 2019 ela se chamava Tibouchina heteromalla; um grande estudo de DNA a devolveu ao gênero Pleroma.",
+        "threads": "🌸 Orelha-de-onça\n🔬 Pleroma heteromallum\n🌳 Cerrado · Mata Atlântica\n\n💡 A análise de mais de 300 espécies mostrou que Tibouchina, como era definido, não formava um grupo natural. O gênero foi dividido, e Pleroma, descrito no século 19, voltou a ser usado para esta e muitas outras quaresmeiras.",
+        "mastodon": "🌸 Orelha-de-onça\n🔬 Pleroma heteromallum\n🌳 Cerrado · Mata Atlântica\n\n💡 A análise de mais de 300 espécies mostrou que Tibouchina, como era definido, não formava um grupo natural. O gênero foi dividido, e Pleroma, descrito no século 19, voltou a ser usado para esta e muitas outras quaresmeiras.\n\n#BiodiversidadeBrasileira #Plantas #Cerrado",
+        "instagram": "🌸 Orelha-de-onça\n🔬 Pleroma heteromallum\n🌳 Cerrado · Mata Atlântica\n\n💡 A análise de mais de 300 espécies mostrou que Tibouchina, como era definido, não formava um grupo natural. O gênero foi dividido, e Pleroma, descrito no século 19, voltou a ser usado para esta e muitas outras quaresmeiras.\n\n📚 Fontes:\nTaxon (Guimarães et al., 2019): https://doi.org/10.1002/tax.12151\n📷 alessandradalia (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Cerrado"
+      }
+    },
+    {
+      "id": "orelha-de-onca-07",
+      "categoria": "aparencia",
+      "curto": "As folhas são grandes, aveludadas e verde-prateadas, e as mais velhas ficam alaranjadas antes de cair.",
+      "longo": "As folhas têm de 10 a 16 cm, com nervuras bem marcadas, e pelos nas duas faces. O arbusto pode passar de 2 m de altura e forma cachos de flores roxas.",
+      "fontes": [
+        {
+          "titulo": "San Marcos Growers",
+          "url": "https://www.smgrowers.com/products/plants/plantdisplay.asp?plant_id=2046"
+        },
+        {
+          "titulo": "Phytotaxa (Corrêa et al., 2017)",
+          "url": "https://tb.plazi.org/GgServer/xhtml/03FC87A2FFB7FFFF74C4FB8EFA9DF8BB"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "San Marcos Growers: folhas aveludadas verde-prateadas de 10 a 15 cm, alaranjadas antes de cair, flores violeta; Phytotaxa 323(2) 2017 (tratamento no Plazi): arbusto de ~1,8 m, lâminas de 13,5-16,5 cm com tricomas nas duas faces, pétalas roxas"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/367543766/large.jpg",
+          "alt": "Um ramo florido de orelha-de-onça se ergue numa vegetação de serra, com flores roxas de centro rosado. Embaixo, folhas grandes e aveludadas, de nervuras bem marcadas e bordas avermelhadas.\n\nFoto: Bruno Siqueira (CC BY), via iNaturalist: https://www.inaturalist.org/observations/207774668"
+        },
+        "bluesky": {
+          "principal": "🌸 Orelha-de-onça\n🔬 Pleroma heteromallum\n🌳 Cerrado · Mata Atlântica\n\n💡 As folhas são grandes, aveludadas e verde-prateadas, e as mais velhas ficam alaranjadas antes de cair.",
+          "resposta": "📚 Fonte: San Marcos Growers\nhttps://www.smgrowers.com/products/plants/plantdisplay.asp?plant_id=2046\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/1117609\n📷 Bruno Siqueira (CC BY)"
+        },
+        "x": "🌸 Orelha-de-onça (Pleroma heteromallum)\n\n💡 As folhas são grandes, aveludadas e verde-prateadas, e as mais velhas ficam alaranjadas antes de cair.",
+        "threads": "🌸 Orelha-de-onça\n🔬 Pleroma heteromallum\n🌳 Cerrado · Mata Atlântica\n\n💡 As folhas têm de 10 a 16 cm, com nervuras bem marcadas, e pelos nas duas faces. O arbusto pode passar de 2 m de altura e forma cachos de flores roxas.",
+        "mastodon": "🌸 Orelha-de-onça\n🔬 Pleroma heteromallum\n🌳 Cerrado · Mata Atlântica\n\n💡 As folhas têm de 10 a 16 cm, com nervuras bem marcadas, e pelos nas duas faces. O arbusto pode passar de 2 m de altura e forma cachos de flores roxas.\n\n#BiodiversidadeBrasileira #Plantas #Cerrado",
+        "instagram": "🌸 Orelha-de-onça\n🔬 Pleroma heteromallum\n🌳 Cerrado · Mata Atlântica\n\n💡 As folhas têm de 10 a 16 cm, com nervuras bem marcadas, e pelos nas duas faces. O arbusto pode passar de 2 m de altura e forma cachos de flores roxas.\n\n📚 Fontes:\nSan Marcos Growers: https://www.smgrowers.com/products/plants/plantdisplay.asp?plant_id=2046\nPhytotaxa (Corrêa et al., 2017): https://tb.plazi.org/GgServer/xhtml/03FC87A2FFB7FFFF74C4FB8EFA9DF8BB\n📷 Bruno Siqueira (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Cerrado"
+      }
+    },
+    {
+      "id": "orelha-de-onca-08",
+      "categoria": "cultura",
+      "curto": "É usada como planta ornamental e também no replantio para recuperar áreas degradadas.",
+      "longo": "Essa dupla utilidade foi destacada por pesquisadores da Universidade Federal de Lavras, que estudaram a planta num parque do sul de Minas. Mesmo assim, até então quase nada se sabia sobre como ela se reproduz.",
+      "fontes": [
+        {
+          "titulo": "Soc. de Ecologia do Brasil (UFLA)",
+          "url": "https://www.seb-ecologia.org.br/revistas/n109/Caroline%20a.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Campos et al., resumo: 'extensively exploited, both for ornamental purposes and use in the recovery and reforestation of degraded areas'; introdução: nenhum estudo anterior de ecologia reprodutiva | validador: conferido na fonte"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/251370673/large.jpeg",
+          "alt": "Arbusto carregado de cachos de flores roxas, entre folhas verdes ovais com nervuras paralelas bem marcadas. O fundo é de mata escura.\n\nFoto: Fabrício Mil Homens Riella (CC BY), via iNaturalist: https://www.inaturalist.org/observations/146236748"
+        },
+        "bluesky": {
+          "principal": "🌸 Orelha-de-onça\n🔬 Pleroma heteromallum\n🌳 Cerrado · Mata Atlântica\n\n💡 É usada como planta ornamental e também no replantio para recuperar áreas degradadas.",
+          "resposta": "📚 Fonte: Soc. de Ecologia do Brasil (UFLA)\nhttps://www.seb-ecologia.org.br/revistas/n109/Caroline%20a.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/1117609\n📷 Fabrício Mil Homens Riella (CC BY)"
+        },
+        "x": "🌸 Orelha-de-onça (Pleroma heteromallum)\n\n💡 É usada como planta ornamental e também no replantio para recuperar áreas degradadas.",
+        "threads": "🌸 Orelha-de-onça\n🔬 Pleroma heteromallum\n🌳 Cerrado · Mata Atlântica\n\n💡 Essa dupla utilidade foi destacada por pesquisadores da Universidade Federal de Lavras, que estudaram a planta num parque do sul de Minas. Mesmo assim, até então quase nada se sabia sobre como ela se reproduz.",
+        "mastodon": "🌸 Orelha-de-onça\n🔬 Pleroma heteromallum\n🌳 Cerrado · Mata Atlântica\n\n💡 Essa dupla utilidade foi destacada por pesquisadores da Universidade Federal de Lavras, que estudaram a planta num parque do sul de Minas. Mesmo assim, até então quase nada se sabia sobre como ela se reproduz.\n\n#BiodiversidadeBrasileira #Plantas #Cerrado",
+        "instagram": "🌸 Orelha-de-onça\n🔬 Pleroma heteromallum\n🌳 Cerrado · Mata Atlântica\n\n💡 Essa dupla utilidade foi destacada por pesquisadores da Universidade Federal de Lavras, que estudaram a planta num parque do sul de Minas. Mesmo assim, até então quase nada se sabia sobre como ela se reproduz.\n\n📚 Fontes:\nSoc. de Ecologia do Brasil (UFLA): https://www.seb-ecologia.org.br/revistas/n109/Caroline%20a.pdf\n📷 Fabrício Mil Homens Riella (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Cerrado"
+      }
+    },
+    {
+      "id": "orelha-de-onca-09",
+      "categoria": "reproducao",
+      "curto": "No sul de Minas, floresce de janeiro a junho, e os frutos amadurecem de abril a setembro.",
+      "longo": "As flores abrem quase sempre de manhã, entre 6 e 8 horas, e duram cerca de dois dias. O estigma fica receptivo nesses dois dias, sobretudo pela manhã.",
+      "fontes": [
+        {
+          "titulo": "Soc. de Ecologia do Brasil (UFLA)",
+          "url": "https://www.seb-ecologia.org.br/revistas/n109/Caroline%20a.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Campos et al.: floração de janeiro a junho, maturação dos frutos de abril a setembro; antese sobretudo entre 6 e 8 h; flores duram cerca de dois dias; estigma receptivo por dois dias, mais pela manhã | validador: conferido na fonte"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/30282672/large.jpg",
+          "alt": "Close de flores roxas de cinco pétalas, com o centro branco e estames claros e curvos. Uma flor mais velha, à esquerda, tem o centro vermelho-vinho; atrás aparecem folhas largas e claras.\n\nFoto: alessandradalia (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/19662343"
+        },
+        "bluesky": {
+          "principal": "🌸 Orelha-de-onça\n🔬 Pleroma heteromallum\n🌳 Cerrado · Mata Atlântica\n\n💡 No sul de Minas, floresce de janeiro a junho, e os frutos amadurecem de abril a setembro.",
+          "resposta": "📚 Fonte: Soc. de Ecologia do Brasil (UFLA)\nhttps://www.seb-ecologia.org.br/revistas/n109/Caroline%20a.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/1117609\n📷 alessandradalia (CC BY-SA)"
+        },
+        "x": "🌸 Orelha-de-onça (Pleroma heteromallum)\n\n💡 No sul de Minas, floresce de janeiro a junho, e os frutos amadurecem de abril a setembro.",
+        "threads": "🌸 Orelha-de-onça\n🔬 Pleroma heteromallum\n🌳 Cerrado · Mata Atlântica\n\n💡 As flores abrem quase sempre de manhã, entre 6 e 8 horas, e duram cerca de dois dias. O estigma fica receptivo nesses dois dias, sobretudo pela manhã.",
+        "mastodon": "🌸 Orelha-de-onça\n🔬 Pleroma heteromallum\n🌳 Cerrado · Mata Atlântica\n\n💡 As flores abrem quase sempre de manhã, entre 6 e 8 horas, e duram cerca de dois dias. O estigma fica receptivo nesses dois dias, sobretudo pela manhã.\n\n#BiodiversidadeBrasileira #Plantas #Cerrado",
+        "instagram": "🌸 Orelha-de-onça\n🔬 Pleroma heteromallum\n🌳 Cerrado · Mata Atlântica\n\n💡 As flores abrem quase sempre de manhã, entre 6 e 8 horas, e duram cerca de dois dias. O estigma fica receptivo nesses dois dias, sobretudo pela manhã.\n\n📚 Fontes:\nSoc. de Ecologia do Brasil (UFLA): https://www.seb-ecologia.org.br/revistas/n109/Caroline%20a.pdf\n📷 alessandradalia (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Cerrado"
+      }
+    },
+    {
+      "id": "orelha-de-onca-10",
+      "categoria": "habitat",
+      "curto": "Cresce em afloramentos rochosos, campos rupestres e cerrados do Cerrado e da Mata Atlântica, só no Brasil.",
+      "longo": "Ocorre do Ceará e do Rio Grande do Norte até São Paulo e Goiás. Num parque de Lavras (MG), entre 1.000 e 1.300 m de altitude, é extremamente abundante nas rochas, mas costuma formar populações pequenas e espalhadas.",
+      "fontes": [
+        {
+          "titulo": "Flora e Funga do Brasil",
+          "url": "https://floradobrasil.jbrj.gov.br/FB603036"
+        },
+        {
+          "titulo": "Soc. de Ecologia do Brasil (UFLA)",
+          "url": "https://www.seb-ecologia.org.br/revistas/n109/Caroline%20a.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Flora e Funga (FB603036, cópia local do IPT): endêmica, 11 estados de CE/RN a SP/GO, Cerrado e Mata Atlântica, rupícola e terrícola, campo rupestre, afloramentos; Campos et al.: abundante nos afloramentos do Parque Ecológico Quedas do Rio Bonito (1.000-1.300 m), ocorre isolada ou em pequenas populações espalhadas"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/367543766/large.jpg",
+          "alt": "Um ramo florido de orelha-de-onça se ergue numa vegetação de serra, com flores roxas de centro rosado. Embaixo, folhas grandes e aveludadas, de nervuras bem marcadas e bordas avermelhadas.\n\nFoto: Bruno Siqueira (CC BY), via iNaturalist: https://www.inaturalist.org/observations/207774668"
+        },
+        "bluesky": {
+          "principal": "🌸 Orelha-de-onça\n🔬 Pleroma heteromallum\n🌳 Cerrado · Mata Atlântica\n\n💡 Cresce em afloramentos rochosos, campos rupestres e cerrados do Cerrado e da Mata Atlântica, só no Brasil.",
+          "resposta": "📚 Fonte: Flora e Funga do Brasil\nhttps://floradobrasil.jbrj.gov.br/FB603036\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/1117609\n📷 Bruno Siqueira (CC BY)"
+        },
+        "x": "🌸 Orelha-de-onça (Pleroma heteromallum)\n\n💡 Cresce em afloramentos rochosos, campos rupestres e cerrados do Cerrado e da Mata Atlântica, só no Brasil.",
+        "threads": "🌸 Orelha-de-onça\n🔬 Pleroma heteromallum\n🌳 Cerrado · Mata Atlântica\n\n💡 Ocorre do Ceará e do Rio Grande do Norte até São Paulo e Goiás. Num parque de Lavras (MG), entre 1.000 e 1.300 m de altitude, é extremamente abundante nas rochas, mas costuma formar populações pequenas e espalhadas.",
+        "mastodon": "🌸 Orelha-de-onça\n🔬 Pleroma heteromallum\n🌳 Cerrado · Mata Atlântica\n\n💡 Ocorre do Ceará e do Rio Grande do Norte até São Paulo e Goiás. Num parque de Lavras (MG), entre 1.000 e 1.300 m de altitude, é extremamente abundante nas rochas, mas costuma formar populações pequenas e espalhadas.\n\n#BiodiversidadeBrasileira #Plantas #Cerrado",
+        "instagram": "🌸 Orelha-de-onça\n🔬 Pleroma heteromallum\n🌳 Cerrado · Mata Atlântica\n\n💡 Ocorre do Ceará e do Rio Grande do Norte até São Paulo e Goiás. Num parque de Lavras (MG), entre 1.000 e 1.300 m de altitude, é extremamente abundante nas rochas, mas costuma formar populações pequenas e espalhadas.\n\n📚 Fontes:\nFlora e Funga do Brasil: https://floradobrasil.jbrj.gov.br/FB603036\nSoc. de Ecologia do Brasil (UFLA): https://www.seb-ecologia.org.br/revistas/n109/Caroline%20a.pdf\n📷 Bruno Siqueira (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Cerrado"
+      }
+    },
+    {
+      "id": "orelha-de-onca-11",
+      "categoria": "cultura",
+      "curto": "É plantada em quintais até no Amazonas, bem longe do Cerrado e da Mata Atlântica, onde nasce.",
+      "longo": "Num levantamento das quaresmeiras da Reserva de Desenvolvimento Sustentável do Tupé, no Amazonas, ela só apareceu cultivada como ornamental. Entre as parentes do local, distingue-se pela folha de formato oval.",
+      "fontes": [
+        {
+          "titulo": "Phytotaxa (Corrêa et al., 2017)",
+          "url": "https://tb.plazi.org/GgServer/xhtml/03FC87A2FFB7FFFF74C4FB8EFA9DF8BB"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Corrêa, Scudeller & Goldenberg 2017, Melastomataceae da RDS do Tupé (AM), tratamento no Plazi: 'endemic to Brazilian Atlantic Forest and Cerrado', na reserva só cultivada em quintais como ornamental; folha oval a distingue"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/251370673/large.jpeg",
+          "alt": "Arbusto carregado de cachos de flores roxas, entre folhas verdes ovais com nervuras paralelas bem marcadas. O fundo é de mata escura.\n\nFoto: Fabrício Mil Homens Riella (CC BY), via iNaturalist: https://www.inaturalist.org/observations/146236748"
+        },
+        "bluesky": {
+          "principal": "🌸 Orelha-de-onça\n🔬 Pleroma heteromallum\n🌳 Cerrado · Mata Atlântica\n\n💡 É plantada em quintais até no Amazonas, bem longe do Cerrado e da Mata Atlântica, onde nasce.",
+          "resposta": "📚 Fonte: Phytotaxa (Corrêa et al., 2017)\nhttps://tb.plazi.org/GgServer/xhtml/03FC87A2FFB7FFFF74C4FB8EFA9DF8BB\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/1117609\n📷 Fabrício Mil Homens Riella (CC BY)"
+        },
+        "x": "🌸 Orelha-de-onça (Pleroma heteromallum)\n\n💡 É plantada em quintais até no Amazonas, bem longe do Cerrado e da Mata Atlântica, onde nasce.",
+        "threads": "🌸 Orelha-de-onça\n🔬 Pleroma heteromallum\n🌳 Cerrado · Mata Atlântica\n\n💡 Num levantamento das quaresmeiras da Reserva de Desenvolvimento Sustentável do Tupé, no Amazonas, ela só apareceu cultivada como ornamental. Entre as parentes do local, distingue-se pela folha de formato oval.",
+        "mastodon": "🌸 Orelha-de-onça\n🔬 Pleroma heteromallum\n🌳 Cerrado · Mata Atlântica\n\n💡 Num levantamento das quaresmeiras da Reserva de Desenvolvimento Sustentável do Tupé, no Amazonas, ela só apareceu cultivada como ornamental. Entre as parentes do local, distingue-se pela folha de formato oval.\n\n#BiodiversidadeBrasileira #Plantas #Cerrado",
+        "instagram": "🌸 Orelha-de-onça\n🔬 Pleroma heteromallum\n🌳 Cerrado · Mata Atlântica\n\n💡 Num levantamento das quaresmeiras da Reserva de Desenvolvimento Sustentável do Tupé, no Amazonas, ela só apareceu cultivada como ornamental. Entre as parentes do local, distingue-se pela folha de formato oval.\n\n📚 Fontes:\nPhytotaxa (Corrêa et al., 2017): https://tb.plazi.org/GgServer/xhtml/03FC87A2FFB7FFFF74C4FB8EFA9DF8BB\n📷 Fabrício Mil Homens Riella (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Cerrado"
+      }
+    },
+    {
+      "id": "orelha-de-onca-12",
+      "categoria": "papel-ecologico",
+      "curto": "Pulgões, besouros, formigas e esperanças foram os visitantes mais frequentes das flores, mas quem poliniza é a mamangava.",
+      "longo": "O que as flores oferecem aos visitantes é o pólen, os próprios estames e, provavelmente, pelos glandulares cor de vinho na base deles. No estudo, a mamangava foi apontada como a principal polinizadora.",
+      "fontes": [
+        {
+          "titulo": "Soc. de Ecologia do Brasil (UFLA)",
+          "url": "https://www.seb-ecologia.org.br/revistas/n109/Caroline%20a.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Campos et al.: visitantes mais frequentes Aphididae, Curculionidae, Formicidae e Tettigoniidae; recursos: pólen, provavelmente tricomas glandulares nos estames, e os estames; Xylocopa brasilianorum indicada como principal polinizador | validador: conferido na fonte"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/30282672/large.jpg",
+          "alt": "Close de flores roxas de cinco pétalas, com o centro branco e estames claros e curvos. Uma flor mais velha, à esquerda, tem o centro vermelho-vinho; atrás aparecem folhas largas e claras.\n\nFoto: alessandradalia (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/19662343"
+        },
+        "bluesky": {
+          "principal": "🌸 Orelha-de-onça\n🔬 Pleroma heteromallum\n🌳 Cerrado · Mata Atlântica\n\n💡 Pulgões, besouros, formigas e esperanças foram os visitantes mais frequentes das flores, mas quem poliniza é a mamangava.",
+          "resposta": "📚 Fonte: Soc. de Ecologia do Brasil (UFLA)\nhttps://www.seb-ecologia.org.br/revistas/n109/Caroline%20a.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/1117609\n📷 alessandradalia (CC BY-SA)"
+        },
+        "x": "🌸 Orelha-de-onça (Pleroma heteromallum)\n\n💡 Pulgões, besouros, formigas e esperanças foram os visitantes mais frequentes das flores, mas quem poliniza é a mamangava.",
+        "threads": "🌸 Orelha-de-onça\n🔬 Pleroma heteromallum\n🌳 Cerrado · Mata Atlântica\n\n💡 O que as flores oferecem aos visitantes é o pólen, os próprios estames e, provavelmente, pelos glandulares cor de vinho na base deles. No estudo, a mamangava foi apontada como a principal polinizadora.",
+        "mastodon": "🌸 Orelha-de-onça\n🔬 Pleroma heteromallum\n🌳 Cerrado · Mata Atlântica\n\n💡 O que as flores oferecem aos visitantes é o pólen, os próprios estames e, provavelmente, pelos glandulares cor de vinho na base deles. No estudo, a mamangava foi apontada como a principal polinizadora.\n\n#BiodiversidadeBrasileira #Plantas #Cerrado",
+        "instagram": "🌸 Orelha-de-onça\n🔬 Pleroma heteromallum\n🌳 Cerrado · Mata Atlântica\n\n💡 O que as flores oferecem aos visitantes é o pólen, os próprios estames e, provavelmente, pelos glandulares cor de vinho na base deles. No estudo, a mamangava foi apontada como a principal polinizadora.\n\n📚 Fontes:\nSoc. de Ecologia do Brasil (UFLA): https://www.seb-ecologia.org.br/revistas/n109/Caroline%20a.pdf\n📷 alessandradalia (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Cerrado"
+      }
+    },
+    {
+      "id": "orelha-de-onca-13",
+      "categoria": "ciencia",
+      "curto": "As sementes são do tipo ortodoxo: só completam o desenvolvimento depois de perder boa parte da água.",
+      "longo": "Ao amadurecer, elas passam de brancas a amarelas, marrons e, por fim, marrom-escuras. Em laboratório, a 25 °C, as raízes começaram a aparecer no 6º dia, e a germinação geral chegou a 56%.",
+      "fontes": [
+        {
+          "titulo": "Soc. de Ecologia do Brasil (UFLA)",
+          "url": "https://www.seb-ecologia.org.br/revistas/n109/Caroline%20a.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Campos et al.: sementes classificadas como ortodoxas pelo teor de água ('development in orthodox seeds is complete only when the humidity rate is low'); cor das sementes de branca a amarela, marrom e marrom-escura; protrusão da raiz no 6º dia, 56% de germinação; câmaras a 25 °C"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/367543766/large.jpg",
+          "alt": "Um ramo florido de orelha-de-onça se ergue numa vegetação de serra, com flores roxas de centro rosado. Embaixo, folhas grandes e aveludadas, de nervuras bem marcadas e bordas avermelhadas.\n\nFoto: Bruno Siqueira (CC BY), via iNaturalist: https://www.inaturalist.org/observations/207774668"
+        },
+        "bluesky": {
+          "principal": "🌸 Orelha-de-onça\n🔬 Pleroma heteromallum\n🌳 Cerrado · Mata Atlântica\n\n💡 As sementes são do tipo ortodoxo: só completam o desenvolvimento depois de perder boa parte da água.",
+          "resposta": "📚 Fonte: Soc. de Ecologia do Brasil (UFLA)\nhttps://www.seb-ecologia.org.br/revistas/n109/Caroline%20a.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/1117609\n📷 Bruno Siqueira (CC BY)"
+        },
+        "x": "🌸 Orelha-de-onça (Pleroma heteromallum)\n\n💡 As sementes são do tipo ortodoxo: só completam o desenvolvimento depois de perder boa parte da água.",
+        "threads": "🌸 Orelha-de-onça\n🔬 Pleroma heteromallum\n🌳 Cerrado · Mata Atlântica\n\n💡 Ao amadurecer, elas passam de brancas a amarelas, marrons e, por fim, marrom-escuras. Em laboratório, a 25 °C, as raízes começaram a aparecer no 6º dia, e a germinação geral chegou a 56%.",
+        "mastodon": "🌸 Orelha-de-onça\n🔬 Pleroma heteromallum\n🌳 Cerrado · Mata Atlântica\n\n💡 Ao amadurecer, elas passam de brancas a amarelas, marrons e, por fim, marrom-escuras. Em laboratório, a 25 °C, as raízes começaram a aparecer no 6º dia, e a germinação geral chegou a 56%.\n\n#BiodiversidadeBrasileira #Plantas #Cerrado",
+        "instagram": "🌸 Orelha-de-onça\n🔬 Pleroma heteromallum\n🌳 Cerrado · Mata Atlântica\n\n💡 Ao amadurecer, elas passam de brancas a amarelas, marrons e, por fim, marrom-escuras. Em laboratório, a 25 °C, as raízes começaram a aparecer no 6º dia, e a germinação geral chegou a 56%.\n\n📚 Fontes:\nSoc. de Ecologia do Brasil (UFLA): https://www.seb-ecologia.org.br/revistas/n109/Caroline%20a.pdf\n📷 Bruno Siqueira (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Cerrado"
+      }
+    },
+    {
+      "id": "orelha-de-onca-14",
+      "categoria": "curiosidade",
+      "curto": "Fora do Brasil, é vendida em viveiros da Califórnia e aguenta geadas leves, de cerca de -1 °C.",
+      "longo": "Lá ela é chamada de 'princesa de folhas prateadas'. Num inverno com cerca de -4 °C, as plantas cultivadas foram danificadas, mas se recuperaram no ano seguinte.",
+      "fontes": [
+        {
+          "titulo": "San Marcos Growers",
+          "url": "https://www.smgrowers.com/products/plants/plantdisplay.asp?plant_id=2046"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "San Marcos Growers (viveiro em Santa Barbara, Califórnia): 'Silver leafed Princess Flower', resiste a ~-1 °C (30 °F), danificada a ~-4 °C (25 °F) em 2007 e recuperada no ano seguinte"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/251370673/large.jpeg",
+          "alt": "Arbusto carregado de cachos de flores roxas, entre folhas verdes ovais com nervuras paralelas bem marcadas. O fundo é de mata escura.\n\nFoto: Fabrício Mil Homens Riella (CC BY), via iNaturalist: https://www.inaturalist.org/observations/146236748"
+        },
+        "bluesky": {
+          "principal": "🌸 Orelha-de-onça\n🔬 Pleroma heteromallum\n🌳 Cerrado · Mata Atlântica\n\n💡 Fora do Brasil, é vendida em viveiros da Califórnia e aguenta geadas leves, de cerca de -1 °C.",
+          "resposta": "📚 Fonte: San Marcos Growers\nhttps://www.smgrowers.com/products/plants/plantdisplay.asp?plant_id=2046\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/1117609\n📷 Fabrício Mil Homens Riella (CC BY)"
+        },
+        "x": "🌸 Orelha-de-onça (Pleroma heteromallum)\n\n💡 Fora do Brasil, é vendida em viveiros da Califórnia e aguenta geadas leves, de cerca de -1 °C.",
+        "threads": "🌸 Orelha-de-onça\n🔬 Pleroma heteromallum\n🌳 Cerrado · Mata Atlântica\n\n💡 Lá ela é chamada de 'princesa de folhas prateadas'. Num inverno com cerca de -4 °C, as plantas cultivadas foram danificadas, mas se recuperaram no ano seguinte.",
+        "mastodon": "🌸 Orelha-de-onça\n🔬 Pleroma heteromallum\n🌳 Cerrado · Mata Atlântica\n\n💡 Lá ela é chamada de 'princesa de folhas prateadas'. Num inverno com cerca de -4 °C, as plantas cultivadas foram danificadas, mas se recuperaram no ano seguinte.\n\n#BiodiversidadeBrasileira #Plantas #Cerrado",
+        "instagram": "🌸 Orelha-de-onça\n🔬 Pleroma heteromallum\n🌳 Cerrado · Mata Atlântica\n\n💡 Lá ela é chamada de 'princesa de folhas prateadas'. Num inverno com cerca de -4 °C, as plantas cultivadas foram danificadas, mas se recuperaram no ano seguinte.\n\n📚 Fontes:\nSan Marcos Growers: https://www.smgrowers.com/products/plants/plantdisplay.asp?plant_id=2046\n📷 Fabrício Mil Homens Riella (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Cerrado"
+      }
+    },
+    {
+      "id": "orelha-de-onca-15",
+      "categoria": "conservacao",
+      "curto": "Não está na lista nacional de plantas ameaçadas, mas 26 parentes do mesmo gênero estão.",
+      "longo": "A Portaria do Ministério do Meio Ambiente de 2026 lista 26 espécies de Pleroma ameaçadas de extinção. A orelha-de-onça é comum em afloramentos do sul de Minas, mas costuma viver em populações pequenas e espalhadas.",
+      "fontes": [
+        {
+          "titulo": "Portaria GM/MMA 1.783/2026",
+          "url": "https://dados.mma.gov.br/dataset/41a79b71-445f-4a6a-8c70-d46af991292a/resource/c724ad59-cf6d-4cf8-a513-997e927260e2/download/portaria_gm_mma_1783_2026_dou.pdf"
+        },
+        {
+          "titulo": "Soc. de Ecologia do Brasil (UFLA)",
+          "url": "https://www.seb-ecologia.org.br/revistas/n109/Caroline%20a.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "texto da Portaria 1.783/2026 (cópia local p1783.txt): 26 nomes de Pleroma, sem P. heteromallum; Campos et al.: comum na região, populações isoladas ou pequenas e espalhadas"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/30282672/large.jpg",
+          "alt": "Close de flores roxas de cinco pétalas, com o centro branco e estames claros e curvos. Uma flor mais velha, à esquerda, tem o centro vermelho-vinho; atrás aparecem folhas largas e claras.\n\nFoto: alessandradalia (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/19662343"
+        },
+        "bluesky": {
+          "principal": "🌸 Orelha-de-onça\n🔬 Pleroma heteromallum\n🌳 Cerrado · Mata Atlântica\n\n💡 Não está na lista nacional de plantas ameaçadas, mas 26 parentes do mesmo gênero estão.",
+          "resposta": "📚 Fonte: Portaria GM/MMA 1.783/2026\nhttps://dados.mma.gov.br/dataset/41a79b71-445f-4a6a-8c70-d46af991292a/resource/c724ad59-cf6d-4cf8-a513-997e927260e2/download/portaria_gm_mma_1783_2026_dou.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/1117609\n📷 alessandradalia (CC BY-SA)"
+        },
+        "x": "🌸 Orelha-de-onça (Pleroma heteromallum)\n\n💡 Não está na lista nacional de plantas ameaçadas, mas 26 parentes do mesmo gênero estão.",
+        "threads": "🌸 Orelha-de-onça\n🔬 Pleroma heteromallum\n🌳 Cerrado · Mata Atlântica\n\n💡 A Portaria do Ministério do Meio Ambiente de 2026 lista 26 espécies de Pleroma ameaçadas de extinção. A orelha-de-onça é comum em afloramentos do sul de Minas, mas costuma viver em populações pequenas e espalhadas.",
+        "mastodon": "🌸 Orelha-de-onça\n🔬 Pleroma heteromallum\n🌳 Cerrado · Mata Atlântica\n\n💡 A Portaria do Ministério do Meio Ambiente de 2026 lista 26 espécies de Pleroma ameaçadas de extinção. A orelha-de-onça é comum em afloramentos do sul de Minas, mas costuma viver em populações pequenas e espalhadas.\n\n#BiodiversidadeBrasileira #Plantas #Cerrado",
+        "instagram": "🌸 Orelha-de-onça\n🔬 Pleroma heteromallum\n🌳 Cerrado · Mata Atlântica\n\n💡 A Portaria do Ministério do Meio Ambiente de 2026 lista 26 espécies de Pleroma ameaçadas de extinção. A orelha-de-onça é comum em afloramentos do sul de Minas, mas costuma viver em populações pequenas e espalhadas.\n\n📚 Fontes:\nPortaria GM/MMA 1.783/2026: https://dados.mma.gov.br/dataset/41a79b71-445f-4a6a-8c70-d46af991292a/resource/c724ad59-cf6d-4cf8-a513-997e927260e2/download/portaria_gm_mma_1783_2026_dou.pdf\nSoc. de Ecologia do Brasil (UFLA): https://www.seb-ecologia.org.br/revistas/n109/Caroline%20a.pdf\n📷 alessandradalia (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Cerrado"
+      }
+    },
+    {
+      "id": "orelha-de-onca-16",
+      "categoria": "como-ajudar",
+      "curto": "Quer uma nativa no jardim? A orelha-de-onça já é usada como ornamental e em restauração, e suas flores alimentam mamangavas.",
+      "longo": "Prefira mudas de viveiros de plantas nativas. Em áreas degradadas, ela é uma das espécies usadas para refazer a vegetação, e as flores fornecem pólen às grandes abelhas que a polinizam.",
+      "fontes": [
+        {
+          "titulo": "Soc. de Ecologia do Brasil (UFLA)",
+          "url": "https://www.seb-ecologia.org.br/revistas/n109/Caroline%20a.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Campos et al.: uso ornamental e em recuperação de áreas degradadas; pólen como recurso coletado pelas fêmeas de Xylocopa brasilianorum"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/367543766/large.jpg",
+          "alt": "Um ramo florido de orelha-de-onça se ergue numa vegetação de serra, com flores roxas de centro rosado. Embaixo, folhas grandes e aveludadas, de nervuras bem marcadas e bordas avermelhadas.\n\nFoto: Bruno Siqueira (CC BY), via iNaturalist: https://www.inaturalist.org/observations/207774668"
+        },
+        "bluesky": {
+          "principal": "🌸 Orelha-de-onça\n🔬 Pleroma heteromallum\n🌳 Cerrado · Mata Atlântica\n\n💡 Quer uma nativa no jardim? A orelha-de-onça já é usada como ornamental e em restauração, e suas flores alimentam mamangavas.",
+          "resposta": "📚 Fonte: Soc. de Ecologia do Brasil (UFLA)\nhttps://www.seb-ecologia.org.br/revistas/n109/Caroline%20a.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/1117609\n📷 Bruno Siqueira (CC BY)"
+        },
+        "x": "🌸 Orelha-de-onça (Pleroma heteromallum)\n\n💡 Quer uma nativa no jardim? A orelha-de-onça já é usada como ornamental e em restauração, e suas flores alimentam mamangavas.",
+        "threads": "🌸 Orelha-de-onça\n🔬 Pleroma heteromallum\n🌳 Cerrado · Mata Atlântica\n\n💡 Prefira mudas de viveiros de plantas nativas. Em áreas degradadas, ela é uma das espécies usadas para refazer a vegetação, e as flores fornecem pólen às grandes abelhas que a polinizam.",
+        "mastodon": "🌸 Orelha-de-onça\n🔬 Pleroma heteromallum\n🌳 Cerrado · Mata Atlântica\n\n💡 Prefira mudas de viveiros de plantas nativas. Em áreas degradadas, ela é uma das espécies usadas para refazer a vegetação, e as flores fornecem pólen às grandes abelhas que a polinizam.\n\n#BiodiversidadeBrasileira #Plantas #Cerrado",
+        "instagram": "🌸 Orelha-de-onça\n🔬 Pleroma heteromallum\n🌳 Cerrado · Mata Atlântica\n\n💡 Prefira mudas de viveiros de plantas nativas. Em áreas degradadas, ela é uma das espécies usadas para refazer a vegetação, e as flores fornecem pólen às grandes abelhas que a polinizam.\n\n📚 Fontes:\nSoc. de Ecologia do Brasil (UFLA): https://www.seb-ecologia.org.br/revistas/n109/Caroline%20a.pdf\n📷 Bruno Siqueira (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Cerrado"
+      }
+    }
+  ],
+  "atualizado_em": "2026-12-10",
+  "ids": {
+    "jbrj": "603036",
+    "inaturalist": 1117609,
+    "wikidata": "Q80702735"
+  }
+}

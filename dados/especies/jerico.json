@@ -1,0 +1,621 @@
+{
+  "id": "jerico",
+  "nome": "jericó",
+  "artigo": "o",
+  "cientifico": "Selaginella convoluta",
+  "grupo": "planta",
+  "emoji": "🌿",
+  "tipo": "surpresa",
+  "outros_nomes": [
+    "planta-da-ressurreição"
+  ],
+  "biomas": [
+    "Caatinga",
+    "Cerrado",
+    "Mata Atlântica"
+  ],
+  "endemica_brasil": false,
+  "status_brasil": {
+    "sigla": "NE",
+    "fonte": {
+      "titulo": "Portaria GM/MMA 1.783/2026",
+      "url": "https://dados.mma.gov.br/dataset/41a79b71-445f-4a6a-8c70-d46af991292a/resource/c724ad59-cf6d-4cf8-a513-997e927260e2/download/portaria_gm_mma_1783_2026_dou.pdf"
+    },
+    "nota": "Não consta da lista nacional da flora ameaçada vigente (Portaria GM/MMA 1.783/2026, que revogou a 148/2022); conferido no texto da portaria em 09/12/2026 (a única Selaginella listada é S. mendoncae, VU). A base cruzada traz uma pista de LC do CNCFlora (2014), mas a ficha exige JavaScript e não abriu, por isso NE. No estado de São Paulo, consta como Em Perigo (EN) na lista estadual de 2004 (Resolução SMA 48/2004, conferida) e, segundo resultados de busca, também na de 2016 (Resolução SMA 57/2016, PDF bloqueado, não conferido). Nome aceito, não endêmica, domínios (Caatinga, Cerrado, Mata Atlântica), 16 estados e tipos de vegetação pelos dados da Flora e Funga do Brasil (FB92067, arquivo DwC-A do IPT do JBRJ). 'Planta-da-ressurreição' é termo genérico para plantas que revivem depois de secar (usado no artigo da Rodriguésia), não um nome exclusivo desta espécie."
+  },
+  "fotos": [
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/215056558/large.jpeg",
+      "autor": "Lucas Kaminski",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/126729422",
+      "largura": 1536,
+      "altura": 2048,
+      "descricao": "Uma roseta de jericó vista de cima, com ramos verdes e rendados que se abrem do centro para fora, sobre chão de cascalho, folhas secas e gravetos."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/345804989/large.jpeg",
+      "autor": "Gustavo Sandres",
+      "licenca": "cc-by-sa",
+      "link": "https://www.inaturalist.org/observations/196418172",
+      "largura": 2048,
+      "altura": 1733,
+      "descricao": "Vários jericós crescem juntos no chão pedregoso. A maioria tem ramos verdes e abertos, com a nervura central avermelhada, e entre eles aparecem ramos esbranquiçados e enrolados, ainda secos."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/72802491/large.jpeg",
+      "autor": "Breno Figueiredo",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/45902882",
+      "largura": 1152,
+      "altura": 864,
+      "descricao": "Um tapete de jericó cobre o chão de uma mata, visto bem de perto e rente ao solo. Os ramos verdes e recortados se sobrepõem entre folhas secas caídas."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/180356376/large.jpeg",
+      "autor": "Carlos Santana",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/107256370",
+      "largura": 921,
+      "altura": 2048,
+      "descricao": "Close de ramos de jericó, verdes e cobertos por folhinhas miúdas, sobrepostas como escamas. Ao fundo, desfocado, há musgo verde-claro e terra."
+    }
+  ],
+  "fatos": [
+    {
+      "categoria": "recorde",
+      "curto": "Pode perder mais de 90% da água, ficar com cara de morta e voltar a ficar verde quando chove.",
+      "longo": "É uma planta revivescente, ou 'planta da ressurreição': tolera a dessecação completa do corpo, sem danos permanentes. Depois de perder mais de 90% da água dos ramos, ela recupera a cor verde e volta a funcionar ao ser reidratada.",
+      "fontes": [
+        {
+          "titulo": "Rodriguésia (Aidar et al., 2023)",
+          "url": "https://doi.org/10.1590/2175-7860202374088"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "PDF do artigo (Embrapa Alice, doc 1159794): S. convoluta recupera o aspecto esverdeado dos ramos quando reidratada após perder mais de 90% do conteúdo relativo de água (Rawitscher et al. 1952; Gaff 1987; Xavier 2007); tolera dessecação sem danos permanentes | validador 09/12: conferido na fonte"
+      },
+      "id": "jerico-01",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/215056558/large.jpeg",
+          "alt": "Uma roseta de jericó vista de cima, com ramos verdes e rendados que se abrem do centro para fora, sobre chão de cascalho, folhas secas e gravetos.\n\nFoto: Lucas Kaminski (CC BY), via iNaturalist: https://www.inaturalist.org/observations/126729422"
+        },
+        "bluesky": {
+          "principal": "🌿 Jericó\n🔬 Selaginella convoluta\n🌳 Caatinga · Cerrado · Mata Atlântica\n\n💡 Pode perder mais de 90% da água, ficar com cara de morta e voltar a ficar verde quando chove.",
+          "resposta": "📚 Fonte: Rodriguésia (Aidar et al., 2023)\nhttps://doi.org/10.1590/2175-7860202374088\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/282425\n📷 Lucas Kaminski (CC BY)"
+        },
+        "x": "🌿 Jericó (Selaginella convoluta)\n\n💡 Pode perder mais de 90% da água, ficar com cara de morta e voltar a ficar verde quando chove.",
+        "threads": "🌿 Jericó\n🔬 Selaginella convoluta\n🌳 Caatinga · Cerrado · Mata Atlântica\n\n💡 É uma planta revivescente, ou 'planta da ressurreição': tolera a dessecação completa do corpo, sem danos permanentes. Depois de perder mais de 90% da água dos ramos, ela recupera a cor verde e volta a funcionar ao ser reidratada.",
+        "mastodon": "🌿 Jericó\n🔬 Selaginella convoluta\n🌳 Caatinga · Cerrado · Mata Atlântica\n\n💡 É uma planta revivescente, ou 'planta da ressurreição': tolera a dessecação completa do corpo, sem danos permanentes. Depois de perder mais de 90% da água dos ramos, ela recupera a cor verde e volta a funcionar ao ser reidratada.\n\n#BiodiversidadeBrasileira #Plantas #Caatinga",
+        "instagram": "🌿 Jericó\n🔬 Selaginella convoluta\n🌳 Caatinga · Cerrado · Mata Atlântica\n\n💡 É uma planta revivescente, ou 'planta da ressurreição': tolera a dessecação completa do corpo, sem danos permanentes. Depois de perder mais de 90% da água dos ramos, ela recupera a cor verde e volta a funcionar ao ser reidratada.\n\n📚 Fontes:\nRodriguésia (Aidar et al., 2023): https://doi.org/10.1590/2175-7860202374088\n📷 Lucas Kaminski (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Caatinga"
+      }
+    },
+    {
+      "categoria": "curiosidade",
+      "curto": "Poucas horas depois da chuva, as rosetas secas se abrem e cobrem o chão da Caatinga como um tapete verde.",
+      "longo": "Enquanto as árvores da Caatinga ainda estão sem folhas, o jericó já desenrola os ramos e se destaca na paisagem. A expressão 'cobrindo o solo como um tapete verde' vem de descrições antigas da vegetação do sertão.",
+      "fontes": [
+        {
+          "titulo": "Rodriguésia (Aidar et al., 2023)",
+          "url": "https://doi.org/10.1590/2175-7860202374088"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "PDF do artigo, Resultados: em poucas horas de reidratação os ramos se desenrolam, 'covering the soil like a green carpet' (Braga 1960 apud Andrade-Lima 1989), destacando-se na Caatinga ainda sem folhas | validador 09/12: conferido na fonte"
+      },
+      "id": "jerico-02",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/345804989/large.jpeg",
+          "alt": "Vários jericós crescem juntos no chão pedregoso. A maioria tem ramos verdes e abertos, com a nervura central avermelhada, e entre eles aparecem ramos esbranquiçados e enrolados, ainda secos.\n\nFoto: Gustavo Sandres (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/196418172"
+        },
+        "bluesky": {
+          "principal": "🌿 Jericó\n🔬 Selaginella convoluta\n🌳 Caatinga · Cerrado · Mata Atlântica\n\n💡 Poucas horas depois da chuva, as rosetas secas se abrem e cobrem o chão da Caatinga como um tapete verde.",
+          "resposta": "📚 Fonte: Rodriguésia (Aidar et al., 2023)\nhttps://doi.org/10.1590/2175-7860202374088\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/282425\n📷 Gustavo Sandres (CC BY-SA)"
+        },
+        "x": "🌿 Jericó (Selaginella convoluta)\n\n💡 Poucas horas depois da chuva, as rosetas secas se abrem e cobrem o chão da Caatinga como um tapete verde.",
+        "threads": "🌿 Jericó\n🔬 Selaginella convoluta\n🌳 Caatinga · Cerrado · Mata Atlântica\n\n💡 Enquanto as árvores da Caatinga ainda estão sem folhas, o jericó já desenrola os ramos e se destaca na paisagem. A expressão 'cobrindo o solo como um tapete verde' vem de descrições antigas da vegetação do sertão.",
+        "mastodon": "🌿 Jericó\n🔬 Selaginella convoluta\n🌳 Caatinga · Cerrado · Mata Atlântica\n\n💡 Enquanto as árvores da Caatinga ainda estão sem folhas, o jericó já desenrola os ramos e se destaca na paisagem. A expressão 'cobrindo o solo como um tapete verde' vem de descrições antigas da vegetação do sertão.\n\n#BiodiversidadeBrasileira #Plantas #Caatinga",
+        "instagram": "🌿 Jericó\n🔬 Selaginella convoluta\n🌳 Caatinga · Cerrado · Mata Atlântica\n\n💡 Enquanto as árvores da Caatinga ainda estão sem folhas, o jericó já desenrola os ramos e se destaca na paisagem. A expressão 'cobrindo o solo como um tapete verde' vem de descrições antigas da vegetação do sertão.\n\n📚 Fontes:\nRodriguésia (Aidar et al., 2023): https://doi.org/10.1590/2175-7860202374088\n📷 Gustavo Sandres (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Caatinga"
+      }
+    },
+    {
+      "categoria": "aparencia",
+      "curto": "Quando seca, enrola os ramos para o centro e vira uma bolinha parda, com a face verde escondida lá dentro.",
+      "longo": "O jericó cresce em roseta. Na falta de água, os ramos se curvam em direção ao miolo: a face verde das folhinhas fica protegida do lado de dentro, e só a face de baixo, clara e seca, fica exposta ao sol.",
+      "fontes": [
+        {
+          "titulo": "Rodriguésia (Aidar et al., 2023)",
+          "url": "https://doi.org/10.1590/2175-7860202374088"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "PDF do artigo, Resultados e Fig. 1: ramos se enrolam em direção à gema central da roseta; a face adaxial verde dos microfilos fica na parte interna e a face oposta, paleácea, exposta | validador 09/12: conferido na fonte"
+      },
+      "id": "jerico-03",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/72802491/large.jpeg",
+          "alt": "Um tapete de jericó cobre o chão de uma mata, visto bem de perto e rente ao solo. Os ramos verdes e recortados se sobrepõem entre folhas secas caídas.\n\nFoto: Breno Figueiredo (CC BY), via iNaturalist: https://www.inaturalist.org/observations/45902882"
+        },
+        "bluesky": {
+          "principal": "🌿 Jericó\n🔬 Selaginella convoluta\n🌳 Caatinga · Cerrado · Mata Atlântica\n\n💡 Quando seca, enrola os ramos para o centro e vira uma bolinha parda, com a face verde escondida lá dentro.",
+          "resposta": "📚 Fonte: Rodriguésia (Aidar et al., 2023)\nhttps://doi.org/10.1590/2175-7860202374088\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/282425\n📷 Breno Figueiredo (CC BY)"
+        },
+        "x": "🌿 Jericó (Selaginella convoluta)\n\n💡 Quando seca, enrola os ramos para o centro e vira uma bolinha parda, com a face verde escondida lá dentro.",
+        "threads": "🌿 Jericó\n🔬 Selaginella convoluta\n🌳 Caatinga · Cerrado · Mata Atlântica\n\n💡 O jericó cresce em roseta. Na falta de água, os ramos se curvam em direção ao miolo: a face verde das folhinhas fica protegida do lado de dentro, e só a face de baixo, clara e seca, fica exposta ao sol.",
+        "mastodon": "🌿 Jericó\n🔬 Selaginella convoluta\n🌳 Caatinga · Cerrado · Mata Atlântica\n\n💡 O jericó cresce em roseta. Na falta de água, os ramos se curvam em direção ao miolo: a face verde das folhinhas fica protegida do lado de dentro, e só a face de baixo, clara e seca, fica exposta ao sol.\n\n#BiodiversidadeBrasileira #Plantas #Caatinga",
+        "instagram": "🌿 Jericó\n🔬 Selaginella convoluta\n🌳 Caatinga · Cerrado · Mata Atlântica\n\n💡 O jericó cresce em roseta. Na falta de água, os ramos se curvam em direção ao miolo: a face verde das folhinhas fica protegida do lado de dentro, e só a face de baixo, clara e seca, fica exposta ao sol.\n\n📚 Fontes:\nRodriguésia (Aidar et al., 2023): https://doi.org/10.1590/2175-7860202374088\n📷 Breno Figueiredo (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Caatinga"
+      }
+    },
+    {
+      "categoria": "recorde",
+      "curto": "Seca, pode passar vários meses esperando a chuva, sem morrer.",
+      "longo": "No campo, a planta costuma tolerar a dessecação por pelo menos vários meses, até voltar a ter água. Em vasos, voltou a ter mais de 90% de água nas folhas depois de ficar com só 12% de umidade.",
+      "fontes": [
+        {
+          "titulo": "Rodriguésia (Aidar et al., 2023)",
+          "url": "https://doi.org/10.1590/2175-7860202374088"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "PDF do artigo: 'typically tolerates desiccation for at least several months in the field'; em vaso, conteúdo relativo de água das folhas caiu de 93,2% para 12,4% em 9 dias e voltou a 92,5% em 5 dias de reidratação (normalmente em 24 h)"
+      },
+      "id": "jerico-04",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/180356376/large.jpeg",
+          "alt": "Close de ramos de jericó, verdes e cobertos por folhinhas miúdas, sobrepostas como escamas. Ao fundo, desfocado, há musgo verde-claro e terra.\n\nFoto: Carlos Santana (CC BY), via iNaturalist: https://www.inaturalist.org/observations/107256370"
+        },
+        "bluesky": {
+          "principal": "🌿 Jericó\n🔬 Selaginella convoluta\n🌳 Caatinga · Cerrado · Mata Atlântica\n\n💡 Seca, pode passar vários meses esperando a chuva, sem morrer.",
+          "resposta": "📚 Fonte: Rodriguésia (Aidar et al., 2023)\nhttps://doi.org/10.1590/2175-7860202374088\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/282425\n📷 Carlos Santana (CC BY)"
+        },
+        "x": "🌿 Jericó (Selaginella convoluta)\n\n💡 Seca, pode passar vários meses esperando a chuva, sem morrer.",
+        "threads": "🌿 Jericó\n🔬 Selaginella convoluta\n🌳 Caatinga · Cerrado · Mata Atlântica\n\n💡 No campo, a planta costuma tolerar a dessecação por pelo menos vários meses, até voltar a ter água. Em vasos, voltou a ter mais de 90% de água nas folhas depois de ficar com só 12% de umidade.",
+        "mastodon": "🌿 Jericó\n🔬 Selaginella convoluta\n🌳 Caatinga · Cerrado · Mata Atlântica\n\n💡 No campo, a planta costuma tolerar a dessecação por pelo menos vários meses, até voltar a ter água. Em vasos, voltou a ter mais de 90% de água nas folhas depois de ficar com só 12% de umidade.\n\n#BiodiversidadeBrasileira #Plantas #Caatinga",
+        "instagram": "🌿 Jericó\n🔬 Selaginella convoluta\n🌳 Caatinga · Cerrado · Mata Atlântica\n\n💡 No campo, a planta costuma tolerar a dessecação por pelo menos vários meses, até voltar a ter água. Em vasos, voltou a ter mais de 90% de água nas folhas depois de ficar com só 12% de umidade.\n\n📚 Fontes:\nRodriguésia (Aidar et al., 2023): https://doi.org/10.1590/2175-7860202374088\n📷 Carlos Santana (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Caatinga"
+      }
+    },
+    {
+      "categoria": "curiosidade",
+      "curto": "É uma licófita, representante da linhagem mais antiga de plantas com vasos condutores que ainda existe.",
+      "longo": "As licófitas, grupo das selaginelas, representam a divisão mais antiga das plantas com vasos condutores que ainda existem. Por isso, o jericó ajuda a entender como plantas muito antigas lidam com a falta de água.",
+      "fontes": [
+        {
+          "titulo": "Rodriguésia (Aidar et al., 2023)",
+          "url": "https://doi.org/10.1590/2175-7860202374088"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "PDF do artigo, resumo e introdução: 'As a lycophyte, it represents the oldest division of extant vascular plants'"
+      },
+      "id": "jerico-05",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/215056558/large.jpeg",
+          "alt": "Uma roseta de jericó vista de cima, com ramos verdes e rendados que se abrem do centro para fora, sobre chão de cascalho, folhas secas e gravetos.\n\nFoto: Lucas Kaminski (CC BY), via iNaturalist: https://www.inaturalist.org/observations/126729422"
+        },
+        "bluesky": {
+          "principal": "🌿 Jericó\n🔬 Selaginella convoluta\n🌳 Caatinga · Cerrado · Mata Atlântica\n\n💡 É uma licófita, representante da linhagem mais antiga de plantas com vasos condutores que ainda existe.",
+          "resposta": "📚 Fonte: Rodriguésia (Aidar et al., 2023)\nhttps://doi.org/10.1590/2175-7860202374088\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/282425\n📷 Lucas Kaminski (CC BY)"
+        },
+        "x": "🌿 Jericó (Selaginella convoluta)\n\n💡 É uma licófita, representante da linhagem mais antiga de plantas com vasos condutores que ainda existe.",
+        "threads": "🌿 Jericó\n🔬 Selaginella convoluta\n🌳 Caatinga · Cerrado · Mata Atlântica\n\n💡 As licófitas, grupo das selaginelas, representam a divisão mais antiga das plantas com vasos condutores que ainda existem. Por isso, o jericó ajuda a entender como plantas muito antigas lidam com a falta de água.",
+        "mastodon": "🌿 Jericó\n🔬 Selaginella convoluta\n🌳 Caatinga · Cerrado · Mata Atlântica\n\n💡 As licófitas, grupo das selaginelas, representam a divisão mais antiga das plantas com vasos condutores que ainda existem. Por isso, o jericó ajuda a entender como plantas muito antigas lidam com a falta de água.\n\n#BiodiversidadeBrasileira #Plantas #Caatinga",
+        "instagram": "🌿 Jericó\n🔬 Selaginella convoluta\n🌳 Caatinga · Cerrado · Mata Atlântica\n\n💡 As licófitas, grupo das selaginelas, representam a divisão mais antiga das plantas com vasos condutores que ainda existem. Por isso, o jericó ajuda a entender como plantas muito antigas lidam com a falta de água.\n\n📚 Fontes:\nRodriguésia (Aidar et al., 2023): https://doi.org/10.1590/2175-7860202374088\n📷 Lucas Kaminski (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Caatinga"
+      }
+    },
+    {
+      "categoria": "ciencia",
+      "curto": "Ao secar, mantém a clorofila e se protege da luz enrolando os ramos, em vez de destruir o pigmento verde.",
+      "longo": "Algumas plantas revivescentes degradam a clorofila ao secar para evitar danos pelo sol. O jericó guarda a clorofila, e o enrolamento das folhas faz o papel de 'guarda-sol', o que ajuda a voltar a fazer fotossíntese rápido quando chove.",
+      "fontes": [
+        {
+          "titulo": "Rodriguésia (Aidar et al., 2023)",
+          "url": "https://doi.org/10.1590/2175-7860202374088"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "PDF do artigo, Discussão: S. convoluta conserva a clorofila no estado seco (homoioclorofilosa), ao contrário de Nanuza plicata; o enrolamento parece essencial para proteger a face clorofilada da fotoxidação; recuperação fisiológica rápida. 'Guarda-sol' é metáfora do agente"
+      },
+      "id": "jerico-06",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/345804989/large.jpeg",
+          "alt": "Vários jericós crescem juntos no chão pedregoso. A maioria tem ramos verdes e abertos, com a nervura central avermelhada, e entre eles aparecem ramos esbranquiçados e enrolados, ainda secos.\n\nFoto: Gustavo Sandres (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/196418172"
+        },
+        "bluesky": {
+          "principal": "🌿 Jericó\n🔬 Selaginella convoluta\n🌳 Caatinga · Cerrado · Mata Atlântica\n\n💡 Ao secar, mantém a clorofila e se protege da luz enrolando os ramos, em vez de destruir o pigmento verde.",
+          "resposta": "📚 Fonte: Rodriguésia (Aidar et al., 2023)\nhttps://doi.org/10.1590/2175-7860202374088\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/282425\n📷 Gustavo Sandres (CC BY-SA)"
+        },
+        "x": "🌿 Jericó (Selaginella convoluta)\n\n💡 Ao secar, mantém a clorofila e se protege da luz enrolando os ramos, em vez de destruir o pigmento verde.",
+        "threads": "🌿 Jericó\n🔬 Selaginella convoluta\n🌳 Caatinga · Cerrado · Mata Atlântica\n\n💡 Algumas plantas revivescentes degradam a clorofila ao secar para evitar danos pelo sol. O jericó guarda a clorofila, e o enrolamento das folhas faz o papel de 'guarda-sol', o que ajuda a voltar a fazer fotossíntese rápido quando chove.",
+        "mastodon": "🌿 Jericó\n🔬 Selaginella convoluta\n🌳 Caatinga · Cerrado · Mata Atlântica\n\n💡 Algumas plantas revivescentes degradam a clorofila ao secar para evitar danos pelo sol. O jericó guarda a clorofila, e o enrolamento das folhas faz o papel de 'guarda-sol', o que ajuda a voltar a fazer fotossíntese rápido quando chove.\n\n#BiodiversidadeBrasileira #Plantas #Caatinga",
+        "instagram": "🌿 Jericó\n🔬 Selaginella convoluta\n🌳 Caatinga · Cerrado · Mata Atlântica\n\n💡 Algumas plantas revivescentes degradam a clorofila ao secar para evitar danos pelo sol. O jericó guarda a clorofila, e o enrolamento das folhas faz o papel de 'guarda-sol', o que ajuda a voltar a fazer fotossíntese rápido quando chove.\n\n📚 Fontes:\nRodriguésia (Aidar et al., 2023): https://doi.org/10.1590/2175-7860202374088\n📷 Gustavo Sandres (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Caatinga"
+      }
+    },
+    {
+      "categoria": "habitat",
+      "curto": "Entre samambaias e parentes, é a espécie mais abundante das matas secas da Caatinga.",
+      "longo": "Entre as pteridófitas, grupo que junta samambaias e licófitas, o jericó é a mais comum da Caatinga. Cresce em ilhas de solo sobre lajedos e também cobre o chão plano sob arbustos e árvores da caatinga mais seca.",
+      "fontes": [
+        {
+          "titulo": "Rodriguésia (Aidar et al., 2023)",
+          "url": "https://doi.org/10.1590/2175-7860202374088"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "PDF do artigo: 'the most abundant pteridophyte in the tropical dry forest of the Brazilian Caatinga biome (Xavier 2007)'; ocorre em ilhas de solo de afloramentos e cobrindo o solo plano sob o estrato arbustivo-arbóreo da caatinga hiperxerófila (Depressão Sertaneja)"
+      },
+      "id": "jerico-07",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/72802491/large.jpeg",
+          "alt": "Um tapete de jericó cobre o chão de uma mata, visto bem de perto e rente ao solo. Os ramos verdes e recortados se sobrepõem entre folhas secas caídas.\n\nFoto: Breno Figueiredo (CC BY), via iNaturalist: https://www.inaturalist.org/observations/45902882"
+        },
+        "bluesky": {
+          "principal": "🌿 Jericó\n🔬 Selaginella convoluta\n🌳 Caatinga · Cerrado · Mata Atlântica\n\n💡 Entre samambaias e parentes, é a espécie mais abundante das matas secas da Caatinga.",
+          "resposta": "📚 Fonte: Rodriguésia (Aidar et al., 2023)\nhttps://doi.org/10.1590/2175-7860202374088\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/282425\n📷 Breno Figueiredo (CC BY)"
+        },
+        "x": "🌿 Jericó (Selaginella convoluta)\n\n💡 Entre samambaias e parentes, é a espécie mais abundante das matas secas da Caatinga.",
+        "threads": "🌿 Jericó\n🔬 Selaginella convoluta\n🌳 Caatinga · Cerrado · Mata Atlântica\n\n💡 Entre as pteridófitas, grupo que junta samambaias e licófitas, o jericó é a mais comum da Caatinga. Cresce em ilhas de solo sobre lajedos e também cobre o chão plano sob arbustos e árvores da caatinga mais seca.",
+        "mastodon": "🌿 Jericó\n🔬 Selaginella convoluta\n🌳 Caatinga · Cerrado · Mata Atlântica\n\n💡 Entre as pteridófitas, grupo que junta samambaias e licófitas, o jericó é a mais comum da Caatinga. Cresce em ilhas de solo sobre lajedos e também cobre o chão plano sob arbustos e árvores da caatinga mais seca.\n\n#BiodiversidadeBrasileira #Plantas #Caatinga",
+        "instagram": "🌿 Jericó\n🔬 Selaginella convoluta\n🌳 Caatinga · Cerrado · Mata Atlântica\n\n💡 Entre as pteridófitas, grupo que junta samambaias e licófitas, o jericó é a mais comum da Caatinga. Cresce em ilhas de solo sobre lajedos e também cobre o chão plano sob arbustos e árvores da caatinga mais seca.\n\n📚 Fontes:\nRodriguésia (Aidar et al., 2023): https://doi.org/10.1590/2175-7860202374088\n📷 Breno Figueiredo (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Caatinga"
+      }
+    },
+    {
+      "categoria": "cultura",
+      "curto": "Na medicina popular do Nordeste, é usado contra dor, inflamação, tosse e até como afrodisíaco.",
+      "longo": "Também é citado como diurético, antidepressivo e contra sangramentos. Testes em camundongos, feitos na Univasf, mostraram efeito analgésico do extrato, o que apoia em parte o uso tradicional. Não há estudos que comprovem segurança e eficácia em pessoas.",
+      "fontes": [
+        {
+          "titulo": "BMC Complement Altern Med (Sá et al., 2012)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/23082856/"
+        },
+        {
+          "titulo": "Braz J Biol (Oliveira-Macêdo et al., 2020)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/31017233/"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumos no PubMed: 'jericó', planta medicinal do Nordeste usada como antidepressivo, afrodisíaco, diurético, analgésico, anti-inflamatório, contra amenorreia, tosse e sangramento; extrato etanólico reduziu contorções em 58-82% em camundongos; frações com efeito antinociceptivo mas sem efeito anti-inflamatório claro (2020)"
+      },
+      "id": "jerico-08",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/180356376/large.jpeg",
+          "alt": "Close de ramos de jericó, verdes e cobertos por folhinhas miúdas, sobrepostas como escamas. Ao fundo, desfocado, há musgo verde-claro e terra.\n\nFoto: Carlos Santana (CC BY), via iNaturalist: https://www.inaturalist.org/observations/107256370"
+        },
+        "bluesky": {
+          "principal": "🌿 Jericó\n🔬 Selaginella convoluta\n🌳 Caatinga · Cerrado · Mata Atlântica\n\n💡 Na medicina popular do Nordeste, é usado contra dor, inflamação, tosse e até como afrodisíaco.",
+          "resposta": "📚 Fonte: BMC Complement Altern Med (Sá et al., 2012)\nhttps://pubmed.ncbi.nlm.nih.gov/23082856/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/282425\n📷 Carlos Santana (CC BY)"
+        },
+        "x": "🌿 Jericó (Selaginella convoluta)\n\n💡 Na medicina popular do Nordeste, é usado contra dor, inflamação, tosse e até como afrodisíaco.",
+        "threads": "🌿 Jericó\n🔬 Selaginella convoluta\n🌳 Caatinga · Cerrado · Mata Atlântica\n\n💡 Também é citado como diurético, antidepressivo e contra sangramentos. Testes em camundongos, feitos na Univasf, mostraram efeito analgésico do extrato, o que apoia em parte o uso tradicional. Não há estudos que comprovem segurança e eficácia em pessoas.",
+        "mastodon": "🌿 Jericó\n🔬 Selaginella convoluta\n🌳 Caatinga · Cerrado · Mata Atlântica\n\n💡 Também é citado como diurético, antidepressivo e contra sangramentos. Testes em camundongos, feitos na Univasf, mostraram efeito analgésico do extrato, o que apoia em parte o uso tradicional. Não há estudos que comprovem segurança e eficácia em pessoas.\n\n#BiodiversidadeBrasileira #Plantas #Caatinga",
+        "instagram": "🌿 Jericó\n🔬 Selaginella convoluta\n🌳 Caatinga · Cerrado · Mata Atlântica\n\n💡 Também é citado como diurético, antidepressivo e contra sangramentos. Testes em camundongos, feitos na Univasf, mostraram efeito analgésico do extrato, o que apoia em parte o uso tradicional. Não há estudos que comprovem segurança e eficácia em pessoas.\n\n📚 Fontes:\nBMC Complement Altern Med (Sá et al., 2012): https://pubmed.ncbi.nlm.nih.gov/23082856/\nBraz J Biol (Oliveira-Macêdo et al., 2020): https://pubmed.ncbi.nlm.nih.gov/31017233/\n📷 Carlos Santana (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Caatinga"
+      }
+    },
+    {
+      "categoria": "habitat",
+      "curto": "Bastam alguns dias a uma semana sem chuva, mesmo na estação chuvosa, para ele começar a secar.",
+      "longo": "As raízes ficam só nos primeiros 10 cm do solo, que secam rápido com o calor do sertão. Num estudo em Petrolina (PE), as plantas estavam totalmente secas 13 dias depois de uma semana de chuvas.",
+      "fontes": [
+        {
+          "titulo": "Rodriguésia (Aidar et al., 2023)",
+          "url": "https://doi.org/10.1590/2175-7860202374088"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "PDF do artigo: 'Even in rainy months, a few days to a week of drought can be sufficient to initiate vegetative desiccation'; raízes predominantemente até 10 cm; em 15/05/2014 as plantas estavam completamente secas 13 dias após uma semana chuvosa (Campo Experimental da Caatinga, Embrapa Semiárido)"
+      },
+      "id": "jerico-09",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/215056558/large.jpeg",
+          "alt": "Uma roseta de jericó vista de cima, com ramos verdes e rendados que se abrem do centro para fora, sobre chão de cascalho, folhas secas e gravetos.\n\nFoto: Lucas Kaminski (CC BY), via iNaturalist: https://www.inaturalist.org/observations/126729422"
+        },
+        "bluesky": {
+          "principal": "🌿 Jericó\n🔬 Selaginella convoluta\n🌳 Caatinga · Cerrado · Mata Atlântica\n\n💡 Bastam alguns dias a uma semana sem chuva, mesmo na estação chuvosa, para ele começar a secar.",
+          "resposta": "📚 Fonte: Rodriguésia (Aidar et al., 2023)\nhttps://doi.org/10.1590/2175-7860202374088\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/282425\n📷 Lucas Kaminski (CC BY)"
+        },
+        "x": "🌿 Jericó (Selaginella convoluta)\n\n💡 Bastam alguns dias a uma semana sem chuva, mesmo na estação chuvosa, para ele começar a secar.",
+        "threads": "🌿 Jericó\n🔬 Selaginella convoluta\n🌳 Caatinga · Cerrado · Mata Atlântica\n\n💡 As raízes ficam só nos primeiros 10 cm do solo, que secam rápido com o calor do sertão. Num estudo em Petrolina (PE), as plantas estavam totalmente secas 13 dias depois de uma semana de chuvas.",
+        "mastodon": "🌿 Jericó\n🔬 Selaginella convoluta\n🌳 Caatinga · Cerrado · Mata Atlântica\n\n💡 As raízes ficam só nos primeiros 10 cm do solo, que secam rápido com o calor do sertão. Num estudo em Petrolina (PE), as plantas estavam totalmente secas 13 dias depois de uma semana de chuvas.\n\n#BiodiversidadeBrasileira #Plantas #Caatinga",
+        "instagram": "🌿 Jericó\n🔬 Selaginella convoluta\n🌳 Caatinga · Cerrado · Mata Atlântica\n\n💡 As raízes ficam só nos primeiros 10 cm do solo, que secam rápido com o calor do sertão. Num estudo em Petrolina (PE), as plantas estavam totalmente secas 13 dias depois de uma semana de chuvas.\n\n📚 Fontes:\nRodriguésia (Aidar et al., 2023): https://doi.org/10.1590/2175-7860202374088\n📷 Lucas Kaminski (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Caatinga"
+      }
+    },
+    {
+      "categoria": "ciencia",
+      "curto": "Para sobreviver à secura, acumula açúcar nas células e mantém enzimas que neutralizam substâncias tóxicas.",
+      "longo": "Pesquisadores da Embrapa Semiárido viram que o jericó junta sacarose ao secar e mantém ativas as enzimas catalase e ascorbato peroxidase. A estratégia mistura truques das plantas com flores e dos musgos.",
+      "fontes": [
+        {
+          "titulo": "Rodriguésia (Aidar et al., 2023)",
+          "url": "https://doi.org/10.1590/2175-7860202374088"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "PDF do artigo, resumo: mecanismos indutivos (prevenção fotoquímica, acúmulo de sacarose) e constitutivos (atividade antioxidante de catalase e ascorbato peroxidase), com semelhanças à tolerância de angiospermas e briófitas"
+      },
+      "id": "jerico-10",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/345804989/large.jpeg",
+          "alt": "Vários jericós crescem juntos no chão pedregoso. A maioria tem ramos verdes e abertos, com a nervura central avermelhada, e entre eles aparecem ramos esbranquiçados e enrolados, ainda secos.\n\nFoto: Gustavo Sandres (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/196418172"
+        },
+        "bluesky": {
+          "principal": "🌿 Jericó\n🔬 Selaginella convoluta\n🌳 Caatinga · Cerrado · Mata Atlântica\n\n💡 Para sobreviver à secura, acumula açúcar nas células e mantém enzimas que neutralizam substâncias tóxicas.",
+          "resposta": "📚 Fonte: Rodriguésia (Aidar et al., 2023)\nhttps://doi.org/10.1590/2175-7860202374088\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/282425\n📷 Gustavo Sandres (CC BY-SA)"
+        },
+        "x": "🌿 Jericó (Selaginella convoluta)\n\n💡 Para sobreviver à secura, acumula açúcar nas células e mantém enzimas que neutralizam substâncias tóxicas.",
+        "threads": "🌿 Jericó\n🔬 Selaginella convoluta\n🌳 Caatinga · Cerrado · Mata Atlântica\n\n💡 Pesquisadores da Embrapa Semiárido viram que o jericó junta sacarose ao secar e mantém ativas as enzimas catalase e ascorbato peroxidase. A estratégia mistura truques das plantas com flores e dos musgos.",
+        "mastodon": "🌿 Jericó\n🔬 Selaginella convoluta\n🌳 Caatinga · Cerrado · Mata Atlântica\n\n💡 Pesquisadores da Embrapa Semiárido viram que o jericó junta sacarose ao secar e mantém ativas as enzimas catalase e ascorbato peroxidase. A estratégia mistura truques das plantas com flores e dos musgos.\n\n#BiodiversidadeBrasileira #Plantas #Caatinga",
+        "instagram": "🌿 Jericó\n🔬 Selaginella convoluta\n🌳 Caatinga · Cerrado · Mata Atlântica\n\n💡 Pesquisadores da Embrapa Semiárido viram que o jericó junta sacarose ao secar e mantém ativas as enzimas catalase e ascorbato peroxidase. A estratégia mistura truques das plantas com flores e dos musgos.\n\n📚 Fontes:\nRodriguésia (Aidar et al., 2023): https://doi.org/10.1590/2175-7860202374088\n📷 Gustavo Sandres (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Caatinga"
+      }
+    },
+    {
+      "categoria": "conservacao",
+      "curto": "Comum no sertão, é rara em São Paulo, onde entrou na lista estadual de plantas ameaçadas como Em Perigo.",
+      "longo": "A Resolução SMA 48, de 2004, listou o jericó entre as pteridófitas Em Perigo no estado de São Paulo, junto com outra selaginela. Na lista nacional, a espécie não aparece como ameaçada.",
+      "fontes": [
+        {
+          "titulo": "Resolução SMA 48/2004 (SP)",
+          "url": "https://www.infraestruturameioambiente.sp.gov.br/institutodebotanica/wp-content/uploads/sites/235/2014/02/resolu%C3%A7%C3%A3o_-sma48.pdf"
+        },
+        {
+          "titulo": "Portaria GM/MMA 1.783/2026",
+          "url": "https://dados.mma.gov.br/dataset/41a79b71-445f-4a6a-8c70-d46af991292a/resource/c724ad59-cf6d-4cf8-a513-997e927260e2/download/portaria_gm_mma_1783_2026_dou.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "PDF da SMA 48/2004 (Instituto de Botânica): Selaginella convoluta sob 'Em Perigo (EN)', Pteridófitas, Selaginellaceae, com S. mendoncae. A lista de 2016 (SMA 57) também a traria como EN segundo buscas, mas o PDF não abriu. Portaria 1.783/2026: ausente"
+      },
+      "id": "jerico-11",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/72802491/large.jpeg",
+          "alt": "Um tapete de jericó cobre o chão de uma mata, visto bem de perto e rente ao solo. Os ramos verdes e recortados se sobrepõem entre folhas secas caídas.\n\nFoto: Breno Figueiredo (CC BY), via iNaturalist: https://www.inaturalist.org/observations/45902882"
+        },
+        "bluesky": {
+          "principal": "🌿 Jericó\n🔬 Selaginella convoluta\n🌳 Caatinga · Cerrado · Mata Atlântica\n\n💡 Comum no sertão, é rara em São Paulo, onde entrou na lista estadual de plantas ameaçadas como Em Perigo.",
+          "resposta": "📚 Fonte: Resolução SMA 48/2004 (SP)\nhttps://www.infraestruturameioambiente.sp.gov.br/institutodebotanica/wp-content/uploads/sites/235/2014/02/resolu%C3%A7%C3%A3o_-sma48.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/282425\n📷 Breno Figueiredo (CC BY)"
+        },
+        "x": "🌿 Jericó (Selaginella convoluta)\n\n💡 Comum no sertão, é rara em São Paulo, onde entrou na lista estadual de plantas ameaçadas como Em Perigo.",
+        "threads": "🌿 Jericó\n🔬 Selaginella convoluta\n🌳 Caatinga · Cerrado · Mata Atlântica\n\n💡 A Resolução SMA 48, de 2004, listou o jericó entre as pteridófitas Em Perigo no estado de São Paulo, junto com outra selaginela. Na lista nacional, a espécie não aparece como ameaçada.",
+        "mastodon": "🌿 Jericó\n🔬 Selaginella convoluta\n🌳 Caatinga · Cerrado · Mata Atlântica\n\n💡 A Resolução SMA 48, de 2004, listou o jericó entre as pteridófitas Em Perigo no estado de São Paulo, junto com outra selaginela. Na lista nacional, a espécie não aparece como ameaçada.\n\n#BiodiversidadeBrasileira #Plantas #Caatinga",
+        "instagram": "🌿 Jericó\n🔬 Selaginella convoluta\n🌳 Caatinga · Cerrado · Mata Atlântica\n\n💡 A Resolução SMA 48, de 2004, listou o jericó entre as pteridófitas Em Perigo no estado de São Paulo, junto com outra selaginela. Na lista nacional, a espécie não aparece como ameaçada.\n\n📚 Fontes:\nResolução SMA 48/2004 (SP): https://www.infraestruturameioambiente.sp.gov.br/institutodebotanica/wp-content/uploads/sites/235/2014/02/resolu%C3%A7%C3%A3o_-sma48.pdf\nPortaria GM/MMA 1.783/2026: https://dados.mma.gov.br/dataset/41a79b71-445f-4a6a-8c70-d46af991292a/resource/c724ad59-cf6d-4cf8-a513-997e927260e2/download/portaria_gm_mma_1783_2026_dou.pdf\n📷 Breno Figueiredo (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Caatinga"
+      }
+    },
+    {
+      "categoria": "reproducao",
+      "curto": "Não dá flor nem semente: como toda selaginela, se reproduz por esporos de dois tipos.",
+      "longo": "Selaginella é o maior gênero de pteridófitas heterosporadas, ou seja, que produzem dois tipos de esporo. É por eles, e não por sementes, que novas plantas surgem.",
+      "fontes": [
+        {
+          "titulo": "Ann Bot (Marcon et al., 2005)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15567808/"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo no PubMed: 'Selaginella is the largest genus of heterosporous pteridophytes'. Heterosporia = dois tipos de esporo; a ausência de flores e sementes nas licófitas é conhecimento botânico geral, não está no resumo: conferir"
+      },
+      "id": "jerico-12",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/180356376/large.jpeg",
+          "alt": "Close de ramos de jericó, verdes e cobertos por folhinhas miúdas, sobrepostas como escamas. Ao fundo, desfocado, há musgo verde-claro e terra.\n\nFoto: Carlos Santana (CC BY), via iNaturalist: https://www.inaturalist.org/observations/107256370"
+        },
+        "bluesky": {
+          "principal": "🌿 Jericó\n🔬 Selaginella convoluta\n🌳 Caatinga · Cerrado · Mata Atlântica\n\n💡 Não dá flor nem semente: como toda selaginela, se reproduz por esporos de dois tipos.",
+          "resposta": "📚 Fonte: Ann Bot (Marcon et al., 2005)\nhttps://pubmed.ncbi.nlm.nih.gov/15567808/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/282425\n📷 Carlos Santana (CC BY)"
+        },
+        "x": "🌿 Jericó (Selaginella convoluta)\n\n💡 Não dá flor nem semente: como toda selaginela, se reproduz por esporos de dois tipos.",
+        "threads": "🌿 Jericó\n🔬 Selaginella convoluta\n🌳 Caatinga · Cerrado · Mata Atlântica\n\n💡 Selaginella é o maior gênero de pteridófitas heterosporadas, ou seja, que produzem dois tipos de esporo. É por eles, e não por sementes, que novas plantas surgem.",
+        "mastodon": "🌿 Jericó\n🔬 Selaginella convoluta\n🌳 Caatinga · Cerrado · Mata Atlântica\n\n💡 Selaginella é o maior gênero de pteridófitas heterosporadas, ou seja, que produzem dois tipos de esporo. É por eles, e não por sementes, que novas plantas surgem.\n\n#BiodiversidadeBrasileira #Plantas #Caatinga",
+        "instagram": "🌿 Jericó\n🔬 Selaginella convoluta\n🌳 Caatinga · Cerrado · Mata Atlântica\n\n💡 Selaginella é o maior gênero de pteridófitas heterosporadas, ou seja, que produzem dois tipos de esporo. É por eles, e não por sementes, que novas plantas surgem.\n\n📚 Fontes:\nAnn Bot (Marcon et al., 2005): https://pubmed.ncbi.nlm.nih.gov/15567808/\n📷 Carlos Santana (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Caatinga"
+      }
+    },
+    {
+      "categoria": "ciencia",
+      "curto": "No jericó, os cientistas acharam três substâncias inéditas, da família das selaginelinas.",
+      "longo": "Um estudo da UFRN analisou plantas secas, colhidas na Caatinga, e plantas reidratadas. Foram identificadas 39 substâncias, a maioria selaginelinas e flavonoides, três delas nunca descritas antes.",
+      "fontes": [
+        {
+          "titulo": "Planta Med (Reginaldo et al., 2021)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33296938/"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo no PubMed: planta tolerante à dessecação nativa do semiárido; anotação putativa de 39 metabólitos, principalmente selaginelinas e flavonoides; três selaginelinas inéditas"
+      },
+      "id": "jerico-13",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/215056558/large.jpeg",
+          "alt": "Uma roseta de jericó vista de cima, com ramos verdes e rendados que se abrem do centro para fora, sobre chão de cascalho, folhas secas e gravetos.\n\nFoto: Lucas Kaminski (CC BY), via iNaturalist: https://www.inaturalist.org/observations/126729422"
+        },
+        "bluesky": {
+          "principal": "🌿 Jericó\n🔬 Selaginella convoluta\n🌳 Caatinga · Cerrado · Mata Atlântica\n\n💡 No jericó, os cientistas acharam três substâncias inéditas, da família das selaginelinas.",
+          "resposta": "📚 Fonte: Planta Med (Reginaldo et al., 2021)\nhttps://pubmed.ncbi.nlm.nih.gov/33296938/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/282425\n📷 Lucas Kaminski (CC BY)"
+        },
+        "x": "🌿 Jericó (Selaginella convoluta)\n\n💡 No jericó, os cientistas acharam três substâncias inéditas, da família das selaginelinas.",
+        "threads": "🌿 Jericó\n🔬 Selaginella convoluta\n🌳 Caatinga · Cerrado · Mata Atlântica\n\n💡 Um estudo da UFRN analisou plantas secas, colhidas na Caatinga, e plantas reidratadas. Foram identificadas 39 substâncias, a maioria selaginelinas e flavonoides, três delas nunca descritas antes.",
+        "mastodon": "🌿 Jericó\n🔬 Selaginella convoluta\n🌳 Caatinga · Cerrado · Mata Atlântica\n\n💡 Um estudo da UFRN analisou plantas secas, colhidas na Caatinga, e plantas reidratadas. Foram identificadas 39 substâncias, a maioria selaginelinas e flavonoides, três delas nunca descritas antes.\n\n#BiodiversidadeBrasileira #Plantas #Caatinga",
+        "instagram": "🌿 Jericó\n🔬 Selaginella convoluta\n🌳 Caatinga · Cerrado · Mata Atlântica\n\n💡 Um estudo da UFRN analisou plantas secas, colhidas na Caatinga, e plantas reidratadas. Foram identificadas 39 substâncias, a maioria selaginelinas e flavonoides, três delas nunca descritas antes.\n\n📚 Fontes:\nPlanta Med (Reginaldo et al., 2021): https://pubmed.ncbi.nlm.nih.gov/33296938/\n📷 Lucas Kaminski (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Caatinga"
+      }
+    },
+    {
+      "categoria": "curiosidade",
+      "curto": "Reviver depois de secar é comum em algas, liquens e musgos, mas raro entre plantas com vasos.",
+      "longo": "A capacidade de secar por completo e voltar à vida é incomum em samambaias e plantas com flores e não existe nas gimnospermas, como pinheiros. Nas plantas vasculares, ela reapareceu algumas vezes de forma independente, e o jericó é um desses casos.",
+      "fontes": [
+        {
+          "titulo": "Rodriguésia (Aidar et al., 2023)",
+          "url": "https://doi.org/10.1590/2175-7860202374088"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "PDF do artigo, Introdução: tolerância à dessecação vegetativa predominante em algas, liquens e briófitas, incomum em samambaias e angiospermas e ausente em gimnospermas (Oliver et al. 2000); reevolução independente em plantas vasculares"
+      },
+      "id": "jerico-14",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/345804989/large.jpeg",
+          "alt": "Vários jericós crescem juntos no chão pedregoso. A maioria tem ramos verdes e abertos, com a nervura central avermelhada, e entre eles aparecem ramos esbranquiçados e enrolados, ainda secos.\n\nFoto: Gustavo Sandres (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/196418172"
+        },
+        "bluesky": {
+          "principal": "🌿 Jericó\n🔬 Selaginella convoluta\n🌳 Caatinga · Cerrado · Mata Atlântica\n\n💡 Reviver depois de secar é comum em algas, liquens e musgos, mas raro entre plantas com vasos.",
+          "resposta": "📚 Fonte: Rodriguésia (Aidar et al., 2023)\nhttps://doi.org/10.1590/2175-7860202374088\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/282425\n📷 Gustavo Sandres (CC BY-SA)"
+        },
+        "x": "🌿 Jericó (Selaginella convoluta)\n\n💡 Reviver depois de secar é comum em algas, liquens e musgos, mas raro entre plantas com vasos.",
+        "threads": "🌿 Jericó\n🔬 Selaginella convoluta\n🌳 Caatinga · Cerrado · Mata Atlântica\n\n💡 A capacidade de secar por completo e voltar à vida é incomum em samambaias e plantas com flores e não existe nas gimnospermas, como pinheiros. Nas plantas vasculares, ela reapareceu algumas vezes de forma independente, e o jericó é um desses casos.",
+        "mastodon": "🌿 Jericó\n🔬 Selaginella convoluta\n🌳 Caatinga · Cerrado · Mata Atlântica\n\n💡 A capacidade de secar por completo e voltar à vida é incomum em samambaias e plantas com flores e não existe nas gimnospermas, como pinheiros. Nas plantas vasculares, ela reapareceu algumas vezes de forma independente, e o jericó é um desses casos.\n\n#BiodiversidadeBrasileira #Plantas #Caatinga",
+        "instagram": "🌿 Jericó\n🔬 Selaginella convoluta\n🌳 Caatinga · Cerrado · Mata Atlântica\n\n💡 A capacidade de secar por completo e voltar à vida é incomum em samambaias e plantas com flores e não existe nas gimnospermas, como pinheiros. Nas plantas vasculares, ela reapareceu algumas vezes de forma independente, e o jericó é um desses casos.\n\n📚 Fontes:\nRodriguésia (Aidar et al., 2023): https://doi.org/10.1590/2175-7860202374088\n📷 Gustavo Sandres (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Caatinga"
+      }
+    },
+    {
+      "categoria": "habitat",
+      "curto": "Vive em 16 estados, da Caatinga e do Cerrado à Mata Atlântica, sempre em chão raso ou sobre pedras.",
+      "longo": "A Flora e Funga do Brasil registra o jericó como nativo e não exclusivo do Brasil, em ambientes como caatinga, carrasco, campo rupestre e vegetação sobre afloramentos rochosos, crescendo no chão ou diretamente na rocha.",
+      "fontes": [
+        {
+          "titulo": "Flora e Funga do Brasil",
+          "url": "https://floradobrasil.jbrj.gov.br/FB92067"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "dados da Flora e Funga do Brasil (FB92067) no arquivo DwC-A do IPT: não endêmica; AL, BA, CE, ES, GO, MG, MS, MT, PB, PE, PI, PR, RJ, RN, SE, SP; Caatinga, Cerrado, Mata Atlântica; rupícola e terrícola; caatinga stricto sensu, campo rupestre, carrasco, afloramentos rochosos. A ficha web tem bloqueio anti-robô"
+      },
+      "id": "jerico-15",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/72802491/large.jpeg",
+          "alt": "Um tapete de jericó cobre o chão de uma mata, visto bem de perto e rente ao solo. Os ramos verdes e recortados se sobrepõem entre folhas secas caídas.\n\nFoto: Breno Figueiredo (CC BY), via iNaturalist: https://www.inaturalist.org/observations/45902882"
+        },
+        "bluesky": {
+          "principal": "🌿 Jericó\n🔬 Selaginella convoluta\n🌳 Caatinga · Cerrado · Mata Atlântica\n\n💡 Vive em 16 estados, da Caatinga e do Cerrado à Mata Atlântica, sempre em chão raso ou sobre pedras.",
+          "resposta": "📚 Fonte: Flora e Funga do Brasil\nhttps://floradobrasil.jbrj.gov.br/FB92067\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/282425\n📷 Breno Figueiredo (CC BY)"
+        },
+        "x": "🌿 Jericó (Selaginella convoluta)\n\n💡 Vive em 16 estados, da Caatinga e do Cerrado à Mata Atlântica, sempre em chão raso ou sobre pedras.",
+        "threads": "🌿 Jericó\n🔬 Selaginella convoluta\n🌳 Caatinga · Cerrado · Mata Atlântica\n\n💡 A Flora e Funga do Brasil registra o jericó como nativo e não exclusivo do Brasil, em ambientes como caatinga, carrasco, campo rupestre e vegetação sobre afloramentos rochosos, crescendo no chão ou diretamente na rocha.",
+        "mastodon": "🌿 Jericó\n🔬 Selaginella convoluta\n🌳 Caatinga · Cerrado · Mata Atlântica\n\n💡 A Flora e Funga do Brasil registra o jericó como nativo e não exclusivo do Brasil, em ambientes como caatinga, carrasco, campo rupestre e vegetação sobre afloramentos rochosos, crescendo no chão ou diretamente na rocha.\n\n#BiodiversidadeBrasileira #Plantas #Caatinga",
+        "instagram": "🌿 Jericó\n🔬 Selaginella convoluta\n🌳 Caatinga · Cerrado · Mata Atlântica\n\n💡 A Flora e Funga do Brasil registra o jericó como nativo e não exclusivo do Brasil, em ambientes como caatinga, carrasco, campo rupestre e vegetação sobre afloramentos rochosos, crescendo no chão ou diretamente na rocha.\n\n📚 Fontes:\nFlora e Funga do Brasil: https://floradobrasil.jbrj.gov.br/FB92067\n📷 Breno Figueiredo (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Caatinga"
+      }
+    },
+    {
+      "categoria": "ciencia",
+      "curto": "Tem 24 cromossomos grandes e assimétricos, um conjunto diferente do de outras selaginelas estudadas.",
+      "longo": "Num estudo da UFPE com sete espécies de Selaginella, o jericó foi a única com 2n = 24 cromossomos. As outras tinham 18 ou 20, o que mostra quanto os cromossomos mudaram ao longo da evolução do gênero.",
+      "fontes": [
+        {
+          "titulo": "Ann Bot (Marcon et al., 2005)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15567808/"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo no PubMed: números 2n = 18, 20 e 24; 'The only species with 2n=24, S. convoluta, had relatively large and asymmetrical chromosomes'; seis sítios de DNAr 45S"
+      },
+      "id": "jerico-16",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/180356376/large.jpeg",
+          "alt": "Close de ramos de jericó, verdes e cobertos por folhinhas miúdas, sobrepostas como escamas. Ao fundo, desfocado, há musgo verde-claro e terra.\n\nFoto: Carlos Santana (CC BY), via iNaturalist: https://www.inaturalist.org/observations/107256370"
+        },
+        "bluesky": {
+          "principal": "🌿 Jericó\n🔬 Selaginella convoluta\n🌳 Caatinga · Cerrado · Mata Atlântica\n\n💡 Tem 24 cromossomos grandes e assimétricos, um conjunto diferente do de outras selaginelas estudadas.",
+          "resposta": "📚 Fonte: Ann Bot (Marcon et al., 2005)\nhttps://pubmed.ncbi.nlm.nih.gov/15567808/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/282425\n📷 Carlos Santana (CC BY)"
+        },
+        "x": "🌿 Jericó (Selaginella convoluta)\n\n💡 Tem 24 cromossomos grandes e assimétricos, um conjunto diferente do de outras selaginelas estudadas.",
+        "threads": "🌿 Jericó\n🔬 Selaginella convoluta\n🌳 Caatinga · Cerrado · Mata Atlântica\n\n💡 Num estudo da UFPE com sete espécies de Selaginella, o jericó foi a única com 2n = 24 cromossomos. As outras tinham 18 ou 20, o que mostra quanto os cromossomos mudaram ao longo da evolução do gênero.",
+        "mastodon": "🌿 Jericó\n🔬 Selaginella convoluta\n🌳 Caatinga · Cerrado · Mata Atlântica\n\n💡 Num estudo da UFPE com sete espécies de Selaginella, o jericó foi a única com 2n = 24 cromossomos. As outras tinham 18 ou 20, o que mostra quanto os cromossomos mudaram ao longo da evolução do gênero.\n\n#BiodiversidadeBrasileira #Plantas #Caatinga",
+        "instagram": "🌿 Jericó\n🔬 Selaginella convoluta\n🌳 Caatinga · Cerrado · Mata Atlântica\n\n💡 Num estudo da UFPE com sete espécies de Selaginella, o jericó foi a única com 2n = 24 cromossomos. As outras tinham 18 ou 20, o que mostra quanto os cromossomos mudaram ao longo da evolução do gênero.\n\n📚 Fontes:\nAnn Bot (Marcon et al., 2005): https://pubmed.ncbi.nlm.nih.gov/15567808/\n📷 Carlos Santana (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Caatinga"
+      }
+    },
+    {
+      "categoria": "ciencia",
+      "curto": "Entender como o jericó resiste à seca pode ajudar a criar plantações mais tolerantes à falta de água.",
+      "longo": "Plantas como as selaginelas interessam à biotecnologia porque guardam soluções contra a seca extrema. Os autores do estudo da Embrapa Semiárido apontam o jericó como modelo para pesquisas sobre resistência de cultivos ao estresse hídrico.",
+      "fontes": [
+        {
+          "titulo": "Rodriguésia (Aidar et al., 2023)",
+          "url": "https://doi.org/10.1590/2175-7860202374088"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "PDF do artigo, Introdução e objetivo: pteridófitas potencialmente importantes para a biotecnologia para melhorar a resistência de cultivos a condições de pouca água; estudo útil para comunidades de ecofisiologia e transferência de genes"
+      },
+      "id": "jerico-17",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/215056558/large.jpeg",
+          "alt": "Uma roseta de jericó vista de cima, com ramos verdes e rendados que se abrem do centro para fora, sobre chão de cascalho, folhas secas e gravetos.\n\nFoto: Lucas Kaminski (CC BY), via iNaturalist: https://www.inaturalist.org/observations/126729422"
+        },
+        "bluesky": {
+          "principal": "🌿 Jericó\n🔬 Selaginella convoluta\n🌳 Caatinga · Cerrado · Mata Atlântica\n\n💡 Entender como o jericó resiste à seca pode ajudar a criar plantações mais tolerantes à falta de água.",
+          "resposta": "📚 Fonte: Rodriguésia (Aidar et al., 2023)\nhttps://doi.org/10.1590/2175-7860202374088\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/282425\n📷 Lucas Kaminski (CC BY)"
+        },
+        "x": "🌿 Jericó (Selaginella convoluta)\n\n💡 Entender como o jericó resiste à seca pode ajudar a criar plantações mais tolerantes à falta de água.",
+        "threads": "🌿 Jericó\n🔬 Selaginella convoluta\n🌳 Caatinga · Cerrado · Mata Atlântica\n\n💡 Plantas como as selaginelas interessam à biotecnologia porque guardam soluções contra a seca extrema. Os autores do estudo da Embrapa Semiárido apontam o jericó como modelo para pesquisas sobre resistência de cultivos ao estresse hídrico.",
+        "mastodon": "🌿 Jericó\n🔬 Selaginella convoluta\n🌳 Caatinga · Cerrado · Mata Atlântica\n\n💡 Plantas como as selaginelas interessam à biotecnologia porque guardam soluções contra a seca extrema. Os autores do estudo da Embrapa Semiárido apontam o jericó como modelo para pesquisas sobre resistência de cultivos ao estresse hídrico.\n\n#BiodiversidadeBrasileira #Plantas #Caatinga",
+        "instagram": "🌿 Jericó\n🔬 Selaginella convoluta\n🌳 Caatinga · Cerrado · Mata Atlântica\n\n💡 Plantas como as selaginelas interessam à biotecnologia porque guardam soluções contra a seca extrema. Os autores do estudo da Embrapa Semiárido apontam o jericó como modelo para pesquisas sobre resistência de cultivos ao estresse hídrico.\n\n📚 Fontes:\nRodriguésia (Aidar et al., 2023): https://doi.org/10.1590/2175-7860202374088\n📷 Lucas Kaminski (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Caatinga"
+      }
+    },
+    {
+      "categoria": "habitat",
+      "curto": "Lajedos e campos rupestres são os lugares preferidos das plantas que revivem depois de secar.",
+      "longo": "Solo raso e que drena rápido sobre rochas favorece espécies tolerantes à dessecação, como o jericó. Nos trópicos, esses afloramentos rochosos são considerados centros de diversidade dessas plantas.",
+      "fontes": [
+        {
+          "titulo": "Rodriguésia (Aidar et al., 2023)",
+          "url": "https://doi.org/10.1590/2175-7860202374088"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "PDF do artigo, Introdução: espécies tolerantes à dessecação são abundantes em campos rupestres e afloramentos rochosos, centros de diversidade dessas espécies (Porembski e Barthlott 2000); substratos sem solo profundo e com drenagem fácil"
+      },
+      "id": "jerico-18",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/345804989/large.jpeg",
+          "alt": "Vários jericós crescem juntos no chão pedregoso. A maioria tem ramos verdes e abertos, com a nervura central avermelhada, e entre eles aparecem ramos esbranquiçados e enrolados, ainda secos.\n\nFoto: Gustavo Sandres (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/196418172"
+        },
+        "bluesky": {
+          "principal": "🌿 Jericó\n🔬 Selaginella convoluta\n🌳 Caatinga · Cerrado · Mata Atlântica\n\n💡 Lajedos e campos rupestres são os lugares preferidos das plantas que revivem depois de secar.",
+          "resposta": "📚 Fonte: Rodriguésia (Aidar et al., 2023)\nhttps://doi.org/10.1590/2175-7860202374088\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/282425\n📷 Gustavo Sandres (CC BY-SA)"
+        },
+        "x": "🌿 Jericó (Selaginella convoluta)\n\n💡 Lajedos e campos rupestres são os lugares preferidos das plantas que revivem depois de secar.",
+        "threads": "🌿 Jericó\n🔬 Selaginella convoluta\n🌳 Caatinga · Cerrado · Mata Atlântica\n\n💡 Solo raso e que drena rápido sobre rochas favorece espécies tolerantes à dessecação, como o jericó. Nos trópicos, esses afloramentos rochosos são considerados centros de diversidade dessas plantas.",
+        "mastodon": "🌿 Jericó\n🔬 Selaginella convoluta\n🌳 Caatinga · Cerrado · Mata Atlântica\n\n💡 Solo raso e que drena rápido sobre rochas favorece espécies tolerantes à dessecação, como o jericó. Nos trópicos, esses afloramentos rochosos são considerados centros de diversidade dessas plantas.\n\n#BiodiversidadeBrasileira #Plantas #Caatinga",
+        "instagram": "🌿 Jericó\n🔬 Selaginella convoluta\n🌳 Caatinga · Cerrado · Mata Atlântica\n\n💡 Solo raso e que drena rápido sobre rochas favorece espécies tolerantes à dessecação, como o jericó. Nos trópicos, esses afloramentos rochosos são considerados centros de diversidade dessas plantas.\n\n📚 Fontes:\nRodriguésia (Aidar et al., 2023): https://doi.org/10.1590/2175-7860202374088\n📷 Gustavo Sandres (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Caatinga"
+      }
+    }
+  ],
+  "atualizado_em": "2026-12-09",
+  "inaturalist_taxon_id": 282425,
+  "ids": {
+    "jbrj": "92067",
+    "inaturalist": 282425,
+    "wikidata": "Q17024104"
+  }
+}

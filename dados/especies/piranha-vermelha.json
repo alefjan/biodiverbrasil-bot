@@ -1,0 +1,732 @@
+{
+  "id": "piranha-vermelha",
+  "nome": "piranha-vermelha",
+  "artigo": "a",
+  "cientifico": "Pygocentrus nattereri",
+  "grupo": "peixe",
+  "emoji": "🐟",
+  "tipo": "conhecida",
+  "outros_nomes": [
+    "piranha-caju"
+  ],
+  "biomas": [
+    "Amazônia",
+    "Cerrado",
+    "Pantanal"
+  ],
+  "endemica_brasil": false,
+  "status_brasil": {
+    "sigla": "LC",
+    "fonte": {
+      "titulo": "ICMBio – Livro Vermelho (via SiBBr)",
+      "url": "https://specieslist.sibbr.gov.br/speciesListItem/list/drt1572557301581"
+    },
+    "nota": "Pouco Preocupante (LC) na avaliação nacional do ICMBio de 2014, conferida no serviço da lista do SiBBr (ws/speciesListItems/drt1572557301581: status LC, 'Pouco Preocupante', ano 2014; nome comum 'Piranha caju, Piranha vermelha') em 09/12/2026. Não consta da Portaria GM/MMA 1.667/2026 (peixes e invertebrados aquáticos ameaçados) nem das listas NT/DD 2026 do ICMBio. IUCN: LC (2020, via FishBase). Biomas: bacias do Amazonas, do Paraguai (Pantanal) e do Tocantins-Araguaia (Cerrado), segundo Mateussi et al. 2019 e FishBase; nos rios costeiros do Nordeste (ex.: Itapecuru, MA) também ocorre, mas não mapeei o bioma exato. Populações do Rio Doce (MG) são introduzidas e não entraram."
+  },
+  "fotos": [
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/450786148/large.jpeg",
+      "autor": "danpatrick",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/251883101",
+      "largura": 1536,
+      "altura": 2048,
+      "descricao": "Uma piranha-vermelha recém-pescada pende de um anzol diante de um barco verde, à beira do rio Solimões. O corpo é prateado e alto, e a cabeça, a garganta e a barriga são alaranjadas."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/550605864/large.jpg",
+      "autor": "Donald Davesne",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/305381639",
+      "largura": 1668,
+      "altura": 1989,
+      "descricao": "Um pescador segura com as duas mãos uma piranha-vermelha recém-tirada do anzol, no Pantanal de Poconé (MT). A boca entreaberta mostra os dentes pontudos, há um pouco de sangue perto das brânquias e as escamas brilham ao sol."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/579147148/large.jpg",
+      "autor": "Renato Brito",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/320327591",
+      "largura": 1536,
+      "altura": 2048,
+      "descricao": "Uma piranha de corpo alaranjado e dourado, coberto de pontinhos brilhantes, pendurada por um alicate de pesca sobre um lago cercado de mata, em Marliéria (MG), na região do Rio Doce, onde a espécie foi introduzida."
+    }
+  ],
+  "fatos": [
+    {
+      "categoria": "ciencia",
+      "curto": "Quando troca os dentes, perde todos de um lado da boca de uma vez e ganha a fileira nova inteira junta.",
+      "longo": "Nas piranhas, a dentição de cada lado cai como um bloco e é substituída ao mesmo tempo. Um estudo com tomografia mostrou que a fileira seguinte já está se formando dentro da mandíbula. Os pacus, primos herbívoros, trocam os dentes do mesmo jeito.",
+      "fontes": [
+        {
+          "titulo": "Evol Dev (Kolmann et al., 2019)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/31449734/"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo no PubMed (E-utilities): em piranhas todos os dentes de um lado caem como unidade e são repostos simultaneamente; os dois lados têm fileiras em desenvolvimento; pacus fazem o mesmo; inclui P. nattereri entre as piranhas carnívoras estudadas | validador 09/12: conferido na fonte"
+      },
+      "id": "piranha-vermelha-01",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/450786148/large.jpeg",
+          "alt": "Uma piranha-vermelha recém-pescada pende de um anzol diante de um barco verde, à beira do rio Solimões. O corpo é prateado e alto, e a cabeça, a garganta e a barriga são alaranjadas.\n\nFoto: danpatrick (CC BY), via iNaturalist: https://www.inaturalist.org/observations/251883101"
+        },
+        "bluesky": {
+          "principal": "🐟 Piranha-vermelha\n🔬 Pygocentrus nattereri\n🌳 Amazônia · Cerrado · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Quando troca os dentes, perde todos de um lado da boca de uma vez e ganha a fileira nova inteira junta.",
+          "resposta": "📚 Fonte: Evol Dev (Kolmann et al., 2019)\nhttps://pubmed.ncbi.nlm.nih.gov/31449734/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/120226\n📷 danpatrick (CC BY)"
+        },
+        "x": "🐟 Piranha-vermelha (Pygocentrus nattereri)\n\n💡 Quando troca os dentes, perde todos de um lado da boca de uma vez e ganha a fileira nova inteira junta.",
+        "threads": "🐟 Piranha-vermelha\n🔬 Pygocentrus nattereri\n🌳 Amazônia · Cerrado · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Nas piranhas, a dentição de cada lado cai como um bloco e é substituída ao mesmo tempo. Um estudo com tomografia mostrou que a fileira seguinte já está se formando dentro da mandíbula. Os pacus, primos herbívoros, trocam os dentes do mesmo jeito.",
+        "mastodon": "🐟 Piranha-vermelha\n🔬 Pygocentrus nattereri\n🌳 Amazônia · Cerrado · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Nas piranhas, a dentição de cada lado cai como um bloco e é substituída ao mesmo tempo. Um estudo com tomografia mostrou que a fileira seguinte já está se formando dentro da mandíbula. Os pacus, primos herbívoros, trocam os dentes do mesmo jeito.\n\n#BiodiversidadeBrasileira #Peixes #Amazônia",
+        "instagram": "🐟 Piranha-vermelha\n🔬 Pygocentrus nattereri\n🌳 Amazônia · Cerrado · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Nas piranhas, a dentição de cada lado cai como um bloco e é substituída ao mesmo tempo. Um estudo com tomografia mostrou que a fileira seguinte já está se formando dentro da mandíbula. Os pacus, primos herbívoros, trocam os dentes do mesmo jeito.\n\n📚 Fontes:\nEvol Dev (Kolmann et al., 2019): https://pubmed.ncbi.nlm.nih.gov/31449734/\n📷 danpatrick (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Amazônia"
+      }
+    },
+    {
+      "categoria": "comportamento",
+      "curto": "Os cardumes temidos têm mais a ver com medo do que com caça: juntas, as piranhas se protegem dos predadores.",
+      "longo": "Nas florestas alagadas da Amazônia, piranhas são caçadas por botos, jacarés, aves e peixes grandes. Em testes com piranhas selvagens, as de cardumes pequenos respiravam mais rápido, sinal de estresse, e demoravam mais para se acalmar depois do ataque de um biguá de mentira.",
+      "fontes": [
+        {
+          "titulo": "Biology Letters (Queiroz e Magurran, 2005)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/17148153/"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo no PubMed: Instituto Mamirauá; frequência opercular maior em cardumes pequenos; após ataque simulado de cormorão (biguá), recuperação mais rápida em cardumes de 8 que de 2; cardume tem função de proteção. A lista de predadores (botos, jacarés, aves, peixes) é do artigo em geral ('variety and abundance of piranha predators'); os exemplos são do agente | validador 09/12: conferido na fonte"
+      },
+      "id": "piranha-vermelha-02",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/550605864/large.jpg",
+          "alt": "Um pescador segura com as duas mãos uma piranha-vermelha recém-tirada do anzol, no Pantanal de Poconé (MT). A boca entreaberta mostra os dentes pontudos, há um pouco de sangue perto das brânquias e as escamas brilham ao sol.\n\nFoto: Donald Davesne (CC BY), via iNaturalist: https://www.inaturalist.org/observations/305381639"
+        },
+        "bluesky": {
+          "principal": "🐟 Piranha-vermelha\n🔬 Pygocentrus nattereri\n🌳 Amazônia · Cerrado · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Os cardumes temidos têm mais a ver com medo do que com caça: juntas, as piranhas se protegem dos predadores.",
+          "resposta": "📚 Fonte: Biology Letters (Queiroz e Magurran, 2005)\nhttps://pubmed.ncbi.nlm.nih.gov/17148153/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/120226\n📷 Donald Davesne (CC BY)"
+        },
+        "x": "🐟 Piranha-vermelha (Pygocentrus nattereri)\n\n💡 Os cardumes temidos têm mais a ver com medo do que com caça: juntas, as piranhas se protegem dos predadores.",
+        "threads": "🐟 Piranha-vermelha\n🔬 Pygocentrus nattereri\n🌳 Amazônia · Cerrado · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Nas florestas alagadas da Amazônia, piranhas são caçadas por botos, jacarés, aves e peixes grandes. Em testes com piranhas selvagens, as de cardumes pequenos respiravam mais rápido, sinal de estresse, e demoravam mais para se acalmar depois do ataque de um biguá de mentira.",
+        "mastodon": "🐟 Piranha-vermelha\n🔬 Pygocentrus nattereri\n🌳 Amazônia · Cerrado · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Nas florestas alagadas da Amazônia, piranhas são caçadas por botos, jacarés, aves e peixes grandes. Em testes com piranhas selvagens, as de cardumes pequenos respiravam mais rápido, sinal de estresse, e demoravam mais para se acalmar depois do ataque de um biguá de mentira.\n\n#BiodiversidadeBrasileira #Peixes #Amazônia",
+        "instagram": "🐟 Piranha-vermelha\n🔬 Pygocentrus nattereri\n🌳 Amazônia · Cerrado · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Nas florestas alagadas da Amazônia, piranhas são caçadas por botos, jacarés, aves e peixes grandes. Em testes com piranhas selvagens, as de cardumes pequenos respiravam mais rápido, sinal de estresse, e demoravam mais para se acalmar depois do ataque de um biguá de mentira.\n\n📚 Fontes:\nBiology Letters (Queiroz e Magurran, 2005): https://pubmed.ncbi.nlm.nih.gov/17148153/\n📷 Donald Davesne (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Amazônia"
+      }
+    },
+    {
+      "categoria": "comportamento",
+      "curto": "Piranhas fazem barulho: produzem pelo menos três tipos de som, cada um ligado a um comportamento.",
+      "longo": "Ao encarar outra piranha, ela emite um som com vários pulsos. Ao rodear ou brigar, solta uma batida grave e única. Ao perseguir, faz estalos rápidos com a mandíbula. Os dois primeiros saem de músculos que vibram a bexiga natatória.",
+      "fontes": [
+        {
+          "titulo": "J Exp Biol (Millot et al., 2011)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/21993790/"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo no PubMed: tipo 1 na exibição frontal (pulsos, 120 Hz), tipo 2 ao rodear e brigar (pulso único, 43 Hz), tipo 3 na perseguição (3-4 pulsos, mecanismo da mandíbula); tipos 1 e 2 pela bexiga natatória | validador: \"como um latido\" não está no resumo de Millot et al. 2011; retirado | validador 09/12: conferido na fonte"
+      },
+      "id": "piranha-vermelha-03",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/579147148/large.jpg",
+          "alt": "Uma piranha de corpo alaranjado e dourado, coberto de pontinhos brilhantes, pendurada por um alicate de pesca sobre um lago cercado de mata, em Marliéria (MG), na região do Rio Doce, onde a espécie foi introduzida.\n\nFoto: Renato Brito (CC BY), via iNaturalist: https://www.inaturalist.org/observations/320327591"
+        },
+        "bluesky": {
+          "principal": "🐟 Piranha-vermelha\n🔬 Pygocentrus nattereri\n🌳 Amazônia · Cerrado · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Piranhas fazem barulho: produzem pelo menos três tipos de som, cada um ligado a um comportamento.",
+          "resposta": "📚 Fonte: J Exp Biol (Millot et al., 2011)\nhttps://pubmed.ncbi.nlm.nih.gov/21993790/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/120226\n📷 Renato Brito (CC BY)"
+        },
+        "x": "🐟 Piranha-vermelha (Pygocentrus nattereri)\n\n💡 Piranhas fazem barulho: produzem pelo menos três tipos de som, cada um ligado a um comportamento.",
+        "threads": "🐟 Piranha-vermelha\n🔬 Pygocentrus nattereri\n🌳 Amazônia · Cerrado · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Ao encarar outra piranha, ela emite um som com vários pulsos. Ao rodear ou brigar, solta uma batida grave e única. Ao perseguir, faz estalos rápidos com a mandíbula. Os dois primeiros saem de músculos que vibram a bexiga natatória.",
+        "mastodon": "🐟 Piranha-vermelha\n🔬 Pygocentrus nattereri\n🌳 Amazônia · Cerrado · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Ao encarar outra piranha, ela emite um som com vários pulsos. Ao rodear ou brigar, solta uma batida grave e única. Ao perseguir, faz estalos rápidos com a mandíbula. Os dois primeiros saem de músculos que vibram a bexiga natatória.\n\n#BiodiversidadeBrasileira #Peixes #Amazônia",
+        "instagram": "🐟 Piranha-vermelha\n🔬 Pygocentrus nattereri\n🌳 Amazônia · Cerrado · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Ao encarar outra piranha, ela emite um som com vários pulsos. Ao rodear ou brigar, solta uma batida grave e única. Ao perseguir, faz estalos rápidos com a mandíbula. Os dois primeiros saem de músculos que vibram a bexiga natatória.\n\n📚 Fontes:\nJ Exp Biol (Millot et al., 2011): https://pubmed.ncbi.nlm.nih.gov/21993790/\n📷 Renato Brito (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Amazônia"
+      }
+    },
+    {
+      "categoria": "curiosidade",
+      "curto": "A fama de devorar pessoas é exagerada: há pouquíssimos casos documentados, e três aconteceram depois da morte da vítima.",
+      "longo": "Segundo pesquisadores da Unesp, as mordidas de piranhas em banhistas costumam ser uma só por pessoa e estão ligadas à defesa dos ovos e filhotes. Os raros registros de pessoas comidas por cardumes envolveram quem já tinha morrido por outra causa, como afogamento.",
+      "fontes": [
+        {
+          "titulo": "Wilderness Environ Med (Haddad e Sazima, 2003)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/14719860/"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo no PubMed: poucos casos documentados de pessoas atacadas e comidas, incluindo 3 após a morte por outras causas; perfil de uma mordida por vítima, ligada à defesa da prole. Fala de piranhas em geral (o surto descrito foi de Serrasalmus spilopleura), por isso o texto diz 'piranhas'"
+      },
+      "id": "piranha-vermelha-04",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/450786148/large.jpeg",
+          "alt": "Uma piranha-vermelha recém-pescada pende de um anzol diante de um barco verde, à beira do rio Solimões. O corpo é prateado e alto, e a cabeça, a garganta e a barriga são alaranjadas.\n\nFoto: danpatrick (CC BY), via iNaturalist: https://www.inaturalist.org/observations/251883101"
+        },
+        "bluesky": {
+          "principal": "🐟 Piranha-vermelha\n🔬 Pygocentrus nattereri\n🌳 Amazônia · Cerrado · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A fama de devorar pessoas é exagerada: há pouquíssimos casos documentados, e três aconteceram depois da morte da vítima.",
+          "resposta": "📚 Fonte: Wilderness Environ Med (Haddad e Sazima, 2003)\nhttps://pubmed.ncbi.nlm.nih.gov/14719860/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/120226\n📷 danpatrick (CC BY)"
+        },
+        "x": "🐟 Piranha-vermelha (Pygocentrus nattereri)\n\n💡 A fama de devorar pessoas é exagerada: há pouquíssimos casos documentados, e três aconteceram depois da morte da vítima.",
+        "threads": "🐟 Piranha-vermelha\n🔬 Pygocentrus nattereri\n🌳 Amazônia · Cerrado · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Segundo pesquisadores da Unesp, as mordidas de piranhas em banhistas costumam ser uma só por pessoa e estão ligadas à defesa dos ovos e filhotes. Os raros registros de pessoas comidas por cardumes envolveram quem já tinha morrido por outra causa, como afogamento.",
+        "mastodon": "🐟 Piranha-vermelha\n🔬 Pygocentrus nattereri\n🌳 Amazônia · Cerrado · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Segundo pesquisadores da Unesp, as mordidas de piranhas em banhistas costumam ser uma só por pessoa e estão ligadas à defesa dos ovos e filhotes. Os raros registros de pessoas comidas por cardumes envolveram quem já tinha morrido por outra causa, como afogamento.\n\n#BiodiversidadeBrasileira #Peixes #Amazônia",
+        "instagram": "🐟 Piranha-vermelha\n🔬 Pygocentrus nattereri\n🌳 Amazônia · Cerrado · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Segundo pesquisadores da Unesp, as mordidas de piranhas em banhistas costumam ser uma só por pessoa e estão ligadas à defesa dos ovos e filhotes. Os raros registros de pessoas comidas por cardumes envolveram quem já tinha morrido por outra causa, como afogamento.\n\n📚 Fontes:\nWilderness Environ Med (Haddad e Sazima, 2003): https://pubmed.ncbi.nlm.nih.gov/14719860/\n📷 danpatrick (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Amazônia"
+      }
+    },
+    {
+      "categoria": "ciencia",
+      "curto": "Um peixinho de armadura aguentou em média nove mordidas de piranhas jovens antes de ter a couraça furada.",
+      "longo": "Em testes com o cascudinho Corydoras trilineatus, que tem placas ósseas no corpo, 37% das mordidas confirmadas não causaram dano. As piranhas só tinham sucesso quando acertavam partes sem armadura, perto das brânquias e da base da cauda.",
+      "fontes": [
+        {
+          "titulo": "Integr Org Biol (Lowe et al., 2023)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/37818205/"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo no PubMed: juvenis de P. nattereri, mordida média 1,03 N e máxima 9,71 N; C. trilineatus sobreviveu a 37% das mordidas sem dano; armadura resistiu em média a 9 mordidas; predação só em áreas sem placas (abertura opercular e pedúnculo caudal)"
+      },
+      "id": "piranha-vermelha-05",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/550605864/large.jpg",
+          "alt": "Um pescador segura com as duas mãos uma piranha-vermelha recém-tirada do anzol, no Pantanal de Poconé (MT). A boca entreaberta mostra os dentes pontudos, há um pouco de sangue perto das brânquias e as escamas brilham ao sol.\n\nFoto: Donald Davesne (CC BY), via iNaturalist: https://www.inaturalist.org/observations/305381639"
+        },
+        "bluesky": {
+          "principal": "🐟 Piranha-vermelha\n🔬 Pygocentrus nattereri\n🌳 Amazônia · Cerrado · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Um peixinho de armadura aguentou em média nove mordidas de piranhas jovens antes de ter a couraça furada.",
+          "resposta": "📚 Fonte: Integr Org Biol (Lowe et al., 2023)\nhttps://pubmed.ncbi.nlm.nih.gov/37818205/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/120226\n📷 Donald Davesne (CC BY)"
+        },
+        "x": "🐟 Piranha-vermelha (Pygocentrus nattereri)\n\n💡 Um peixinho de armadura aguentou em média nove mordidas de piranhas jovens antes de ter a couraça furada.",
+        "threads": "🐟 Piranha-vermelha\n🔬 Pygocentrus nattereri\n🌳 Amazônia · Cerrado · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Em testes com o cascudinho Corydoras trilineatus, que tem placas ósseas no corpo, 37% das mordidas confirmadas não causaram dano. As piranhas só tinham sucesso quando acertavam partes sem armadura, perto das brânquias e da base da cauda.",
+        "mastodon": "🐟 Piranha-vermelha\n🔬 Pygocentrus nattereri\n🌳 Amazônia · Cerrado · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Em testes com o cascudinho Corydoras trilineatus, que tem placas ósseas no corpo, 37% das mordidas confirmadas não causaram dano. As piranhas só tinham sucesso quando acertavam partes sem armadura, perto das brânquias e da base da cauda.\n\n#BiodiversidadeBrasileira #Peixes #Amazônia",
+        "instagram": "🐟 Piranha-vermelha\n🔬 Pygocentrus nattereri\n🌳 Amazônia · Cerrado · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Em testes com o cascudinho Corydoras trilineatus, que tem placas ósseas no corpo, 37% das mordidas confirmadas não causaram dano. As piranhas só tinham sucesso quando acertavam partes sem armadura, perto das brânquias e da base da cauda.\n\n📚 Fontes:\nIntegr Org Biol (Lowe et al., 2023): https://pubmed.ncbi.nlm.nih.gov/37818205/\n📷 Donald Davesne (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Amazônia"
+      }
+    },
+    {
+      "categoria": "alimentacao",
+      "curto": "No Pantanal, come sobretudo outros peixes, mas plantas são o segundo item mais encontrado no estômago dela.",
+      "longo": "Num estudo no rio Negro (MS), peixes foram o principal alimento nas cheias e na seca. As plantas apareceram em todos os tamanhos de piranha; os autores acham que boa parte é engolida por acaso ao atacar presas entre as plantas aquáticas.",
+      "fontes": [
+        {
+          "titulo": "Acta Limnol Bras (Ferreira et al., 2014)",
+          "url": "https://scielo.br/j/alb/a/JzvVSMz8nx8Pv5hsPDppchj/?lang=en"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "artigo no SciELO: 442 P. nattereri (128 com alimento), peixe predominante nas duas estações, plantas segundo item; hipótese de ingestão acidental com macrófitas, sem descartar busca ativa"
+      },
+      "id": "piranha-vermelha-06",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/579147148/large.jpg",
+          "alt": "Uma piranha de corpo alaranjado e dourado, coberto de pontinhos brilhantes, pendurada por um alicate de pesca sobre um lago cercado de mata, em Marliéria (MG), na região do Rio Doce, onde a espécie foi introduzida.\n\nFoto: Renato Brito (CC BY), via iNaturalist: https://www.inaturalist.org/observations/320327591"
+        },
+        "bluesky": {
+          "principal": "🐟 Piranha-vermelha\n🔬 Pygocentrus nattereri\n🌳 Amazônia · Cerrado · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 No Pantanal, come sobretudo outros peixes, mas plantas são o segundo item mais encontrado no estômago dela.",
+          "resposta": "📚 Fonte: Acta Limnol Bras (Ferreira et al., 2014)\nhttps://scielo.br/j/alb/a/JzvVSMz8nx8Pv5hsPDppchj/?lang=en\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/120226\n📷 Renato Brito (CC BY)"
+        },
+        "x": "🐟 Piranha-vermelha (Pygocentrus nattereri)\n\n💡 No Pantanal, come sobretudo outros peixes, mas plantas são o segundo item mais encontrado no estômago dela.",
+        "threads": "🐟 Piranha-vermelha\n🔬 Pygocentrus nattereri\n🌳 Amazônia · Cerrado · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Num estudo no rio Negro (MS), peixes foram o principal alimento nas cheias e na seca. As plantas apareceram em todos os tamanhos de piranha; os autores acham que boa parte é engolida por acaso ao atacar presas entre as plantas aquáticas.",
+        "mastodon": "🐟 Piranha-vermelha\n🔬 Pygocentrus nattereri\n🌳 Amazônia · Cerrado · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Num estudo no rio Negro (MS), peixes foram o principal alimento nas cheias e na seca. As plantas apareceram em todos os tamanhos de piranha; os autores acham que boa parte é engolida por acaso ao atacar presas entre as plantas aquáticas.\n\n#BiodiversidadeBrasileira #Peixes #Amazônia",
+        "instagram": "🐟 Piranha-vermelha\n🔬 Pygocentrus nattereri\n🌳 Amazônia · Cerrado · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Num estudo no rio Negro (MS), peixes foram o principal alimento nas cheias e na seca. As plantas apareceram em todos os tamanhos de piranha; os autores acham que boa parte é engolida por acaso ao atacar presas entre as plantas aquáticas.\n\n📚 Fontes:\nActa Limnol Bras (Ferreira et al., 2014): https://scielo.br/j/alb/a/JzvVSMz8nx8Pv5hsPDppchj/?lang=en\n📷 Renato Brito (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Amazônia"
+      }
+    },
+    {
+      "categoria": "recorde",
+      "curto": "Pode chegar a 50 cm, sem contar a cauda, e a 3,9 kg.",
+      "longo": "A FishBase registra 50 cm de comprimento padrão, medido do focinho até o começo da nadadeira caudal, e peso máximo publicado de 3,9 kg. A maioria das piranhas pescadas é bem menor que isso.",
+      "fontes": [
+        {
+          "titulo": "FishBase",
+          "url": "https://www.fishbase.se/summary/Pygocentrus-nattereri.html"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "FishBase: 50,0 cm SL (macho/não sexado), peso máximo publicado 3,9 kg. A frase 'a maioria é bem menor' se apoia no Mafra et al. 2016, que trabalhou com piranhas de 200 a 699 g | validador 09/12: conferido na fonte"
+      },
+      "id": "piranha-vermelha-07",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/450786148/large.jpeg",
+          "alt": "Uma piranha-vermelha recém-pescada pende de um anzol diante de um barco verde, à beira do rio Solimões. O corpo é prateado e alto, e a cabeça, a garganta e a barriga são alaranjadas.\n\nFoto: danpatrick (CC BY), via iNaturalist: https://www.inaturalist.org/observations/251883101"
+        },
+        "bluesky": {
+          "principal": "🐟 Piranha-vermelha\n🔬 Pygocentrus nattereri\n🌳 Amazônia · Cerrado · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Pode chegar a 50 cm, sem contar a cauda, e a 3,9 kg.",
+          "resposta": "📚 Fonte: FishBase\nhttps://www.fishbase.se/summary/Pygocentrus-nattereri.html\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/120226\n📷 danpatrick (CC BY)"
+        },
+        "x": "🐟 Piranha-vermelha (Pygocentrus nattereri)\n\n💡 Pode chegar a 50 cm, sem contar a cauda, e a 3,9 kg.",
+        "threads": "🐟 Piranha-vermelha\n🔬 Pygocentrus nattereri\n🌳 Amazônia · Cerrado · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A FishBase registra 50 cm de comprimento padrão, medido do focinho até o começo da nadadeira caudal, e peso máximo publicado de 3,9 kg. A maioria das piranhas pescadas é bem menor que isso.",
+        "mastodon": "🐟 Piranha-vermelha\n🔬 Pygocentrus nattereri\n🌳 Amazônia · Cerrado · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A FishBase registra 50 cm de comprimento padrão, medido do focinho até o começo da nadadeira caudal, e peso máximo publicado de 3,9 kg. A maioria das piranhas pescadas é bem menor que isso.\n\n#BiodiversidadeBrasileira #Peixes #Amazônia",
+        "instagram": "🐟 Piranha-vermelha\n🔬 Pygocentrus nattereri\n🌳 Amazônia · Cerrado · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A FishBase registra 50 cm de comprimento padrão, medido do focinho até o começo da nadadeira caudal, e peso máximo publicado de 3,9 kg. A maioria das piranhas pescadas é bem menor que isso.\n\n📚 Fontes:\nFishBase: https://www.fishbase.se/summary/Pygocentrus-nattereri.html\n📷 danpatrick (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Amazônia"
+      }
+    },
+    {
+      "categoria": "reproducao",
+      "curto": "Os ovos ficam grudados em raízes dentro d'água, e os pais montam guarda até os filhotes nascerem, em 9 a 10 dias.",
+      "longo": "A piranha-vermelha desova em raízes de árvores e plantas que pendem na água. Os ovos são grandes e adesivos, e os pais os vigiam sem comê-los. Essa defesa do ninho explica parte das mordidas em banhistas na época da desova.",
+      "fontes": [
+        {
+          "titulo": "FishBase",
+          "url": "https://www.fishbase.se/summary/Pygocentrus-nattereri.html"
+        },
+        {
+          "titulo": "Wilderness Environ Med (Haddad e Sazima, 2003)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/14719860/"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "FishBase: ovos em raízes pendentes, grandes, adesivos, não atacados pelos pais, eclosão em 9-10 dias, ovos guardados; Haddad e Sazima: mordidas ligadas à defesa da prole (piranhas em geral)"
+      },
+      "id": "piranha-vermelha-08",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/550605864/large.jpg",
+          "alt": "Um pescador segura com as duas mãos uma piranha-vermelha recém-tirada do anzol, no Pantanal de Poconé (MT). A boca entreaberta mostra os dentes pontudos, há um pouco de sangue perto das brânquias e as escamas brilham ao sol.\n\nFoto: Donald Davesne (CC BY), via iNaturalist: https://www.inaturalist.org/observations/305381639"
+        },
+        "bluesky": {
+          "principal": "🐟 Piranha-vermelha\n🔬 Pygocentrus nattereri\n🌳 Amazônia · Cerrado · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Os ovos ficam grudados em raízes dentro d'água, e os pais montam guarda até os filhotes nascerem, em 9 a 10 dias.",
+          "resposta": "📚 Fonte: FishBase\nhttps://www.fishbase.se/summary/Pygocentrus-nattereri.html\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/120226\n📷 Donald Davesne (CC BY)"
+        },
+        "x": "🐟 Piranha-vermelha (Pygocentrus nattereri)\n\n💡 Os ovos ficam grudados em raízes dentro d'água, e os pais montam guarda até os filhotes nascerem, em 9 a 10 dias.",
+        "threads": "🐟 Piranha-vermelha\n🔬 Pygocentrus nattereri\n🌳 Amazônia · Cerrado · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A piranha-vermelha desova em raízes de árvores e plantas que pendem na água. Os ovos são grandes e adesivos, e os pais os vigiam sem comê-los. Essa defesa do ninho explica parte das mordidas em banhistas na época da desova.",
+        "mastodon": "🐟 Piranha-vermelha\n🔬 Pygocentrus nattereri\n🌳 Amazônia · Cerrado · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A piranha-vermelha desova em raízes de árvores e plantas que pendem na água. Os ovos são grandes e adesivos, e os pais os vigiam sem comê-los. Essa defesa do ninho explica parte das mordidas em banhistas na época da desova.\n\n#BiodiversidadeBrasileira #Peixes #Amazônia",
+        "instagram": "🐟 Piranha-vermelha\n🔬 Pygocentrus nattereri\n🌳 Amazônia · Cerrado · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A piranha-vermelha desova em raízes de árvores e plantas que pendem na água. Os ovos são grandes e adesivos, e os pais os vigiam sem comê-los. Essa defesa do ninho explica parte das mordidas em banhistas na época da desova.\n\n📚 Fontes:\nFishBase: https://www.fishbase.se/summary/Pygocentrus-nattereri.html\nWilderness Environ Med (Haddad e Sazima, 2003): https://pubmed.ncbi.nlm.nih.gov/14719860/\n📷 Donald Davesne (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Amazônia"
+      }
+    },
+    {
+      "categoria": "alimentacao",
+      "curto": "As piranhas menores comem escamas, insetos e pedaços de nadadeiras; as maiores, peixes e plantas.",
+      "longo": "No Pantanal, as escamas foram mais comuns nas piranhas de até 12 cm, e as nadadeiras de outros peixes apareceram nas de 15 a 27 cm. Com o crescimento, a dieta passa a ter mais peixes inteiros e mais plantas.",
+      "fontes": [
+        {
+          "titulo": "Acta Limnol Bras (Ferreira et al., 2014)",
+          "url": "https://scielo.br/j/alb/a/JzvVSMz8nx8Pv5hsPDppchj/?lang=en"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "artigo no SciELO: menores comem principalmente peixe, escamas e insetos; maiores, peixe e plantas; nadadeiras nas classes de 15 a 27 cm (mais na de 21 cm); escamas caem depois dos 12 cm"
+      },
+      "id": "piranha-vermelha-09",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/579147148/large.jpg",
+          "alt": "Uma piranha de corpo alaranjado e dourado, coberto de pontinhos brilhantes, pendurada por um alicate de pesca sobre um lago cercado de mata, em Marliéria (MG), na região do Rio Doce, onde a espécie foi introduzida.\n\nFoto: Renato Brito (CC BY), via iNaturalist: https://www.inaturalist.org/observations/320327591"
+        },
+        "bluesky": {
+          "principal": "🐟 Piranha-vermelha\n🔬 Pygocentrus nattereri\n🌳 Amazônia · Cerrado · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 As piranhas menores comem escamas, insetos e pedaços de nadadeiras; as maiores, peixes e plantas.",
+          "resposta": "📚 Fonte: Acta Limnol Bras (Ferreira et al., 2014)\nhttps://scielo.br/j/alb/a/JzvVSMz8nx8Pv5hsPDppchj/?lang=en\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/120226\n📷 Renato Brito (CC BY)"
+        },
+        "x": "🐟 Piranha-vermelha (Pygocentrus nattereri)\n\n💡 As piranhas menores comem escamas, insetos e pedaços de nadadeiras; as maiores, peixes e plantas.",
+        "threads": "🐟 Piranha-vermelha\n🔬 Pygocentrus nattereri\n🌳 Amazônia · Cerrado · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 No Pantanal, as escamas foram mais comuns nas piranhas de até 12 cm, e as nadadeiras de outros peixes apareceram nas de 15 a 27 cm. Com o crescimento, a dieta passa a ter mais peixes inteiros e mais plantas.",
+        "mastodon": "🐟 Piranha-vermelha\n🔬 Pygocentrus nattereri\n🌳 Amazônia · Cerrado · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 No Pantanal, as escamas foram mais comuns nas piranhas de até 12 cm, e as nadadeiras de outros peixes apareceram nas de 15 a 27 cm. Com o crescimento, a dieta passa a ter mais peixes inteiros e mais plantas.\n\n#BiodiversidadeBrasileira #Peixes #Amazônia",
+        "instagram": "🐟 Piranha-vermelha\n🔬 Pygocentrus nattereri\n🌳 Amazônia · Cerrado · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 No Pantanal, as escamas foram mais comuns nas piranhas de até 12 cm, e as nadadeiras de outros peixes apareceram nas de 15 a 27 cm. Com o crescimento, a dieta passa a ter mais peixes inteiros e mais plantas.\n\n📚 Fontes:\nActa Limnol Bras (Ferreira et al., 2014): https://scielo.br/j/alb/a/JzvVSMz8nx8Pv5hsPDppchj/?lang=en\n📷 Renato Brito (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Amazônia"
+      }
+    },
+    {
+      "categoria": "ciencia",
+      "curto": "Existem pelo menos cinco linhagens genéticas da piranha-vermelha, e algumas podem ser espécies diferentes.",
+      "longo": "Um estudo da Unesp com DNA mitocondrial encontrou grupos separados nas bacias do Amazonas, do Guaporé, do Itapecuru, do Paraná-Paraguai e do Tocantins-Araguaia. Os autores pedem novas análises do corpo dos peixes para saber se são espécies distintas.",
+      "fontes": [
+        {
+          "titulo": "Genes (Mateussi et al., 2019)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/31096658/"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo no PubMed: P. nattereri contém pelo menos cinco linhagens filogeograficamente estruturadas (Amazonas, Guaporé – localidade-tipo, Itapecuru, Paraná/Paraguai, Tocantins/Araguaia)"
+      },
+      "id": "piranha-vermelha-10",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/450786148/large.jpeg",
+          "alt": "Uma piranha-vermelha recém-pescada pende de um anzol diante de um barco verde, à beira do rio Solimões. O corpo é prateado e alto, e a cabeça, a garganta e a barriga são alaranjadas.\n\nFoto: danpatrick (CC BY), via iNaturalist: https://www.inaturalist.org/observations/251883101"
+        },
+        "bluesky": {
+          "principal": "🐟 Piranha-vermelha\n🔬 Pygocentrus nattereri\n🌳 Amazônia · Cerrado · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Existem pelo menos cinco linhagens genéticas da piranha-vermelha, e algumas podem ser espécies diferentes.",
+          "resposta": "📚 Fonte: Genes (Mateussi et al., 2019)\nhttps://pubmed.ncbi.nlm.nih.gov/31096658/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/120226\n📷 danpatrick (CC BY)"
+        },
+        "x": "🐟 Piranha-vermelha (Pygocentrus nattereri)\n\n💡 Existem pelo menos cinco linhagens genéticas da piranha-vermelha, e algumas podem ser espécies diferentes.",
+        "threads": "🐟 Piranha-vermelha\n🔬 Pygocentrus nattereri\n🌳 Amazônia · Cerrado · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Um estudo da Unesp com DNA mitocondrial encontrou grupos separados nas bacias do Amazonas, do Guaporé, do Itapecuru, do Paraná-Paraguai e do Tocantins-Araguaia. Os autores pedem novas análises do corpo dos peixes para saber se são espécies distintas.",
+        "mastodon": "🐟 Piranha-vermelha\n🔬 Pygocentrus nattereri\n🌳 Amazônia · Cerrado · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Um estudo da Unesp com DNA mitocondrial encontrou grupos separados nas bacias do Amazonas, do Guaporé, do Itapecuru, do Paraná-Paraguai e do Tocantins-Araguaia. Os autores pedem novas análises do corpo dos peixes para saber se são espécies distintas.\n\n#BiodiversidadeBrasileira #Peixes #Amazônia",
+        "instagram": "🐟 Piranha-vermelha\n🔬 Pygocentrus nattereri\n🌳 Amazônia · Cerrado · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Um estudo da Unesp com DNA mitocondrial encontrou grupos separados nas bacias do Amazonas, do Guaporé, do Itapecuru, do Paraná-Paraguai e do Tocantins-Araguaia. Os autores pedem novas análises do corpo dos peixes para saber se são espécies distintas.\n\n📚 Fontes:\nGenes (Mateussi et al., 2019): https://pubmed.ncbi.nlm.nih.gov/31096658/\n📷 danpatrick (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Amazônia"
+      }
+    },
+    {
+      "categoria": "cultura",
+      "curto": "No Pantanal de Poconé, piranhas e traíras são os peixes mais pescados para o prato das famílias ribeirinhas.",
+      "longo": "Dos 256 pescadores registrados na bacia do rio Bento Gomes (MT), 92% pescavam para comer. Muitas famílias consomem peixe três a quatro vezes por semana, e para algumas é uma das únicas fontes de proteína animal.",
+      "fontes": [
+        {
+          "titulo": "Rev Bras Biol (Oliveira e Nogueira, 2000)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/11188869/"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo no PubMed: 256 pescadores, 92% de subsistência; traíra e piranhas (S. marginatus, S. spilopleura e P. nattereri) as mais capturadas para consumo; peixe 3-4 vezes por semana"
+      },
+      "id": "piranha-vermelha-11",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/550605864/large.jpg",
+          "alt": "Um pescador segura com as duas mãos uma piranha-vermelha recém-tirada do anzol, no Pantanal de Poconé (MT). A boca entreaberta mostra os dentes pontudos, há um pouco de sangue perto das brânquias e as escamas brilham ao sol.\n\nFoto: Donald Davesne (CC BY), via iNaturalist: https://www.inaturalist.org/observations/305381639"
+        },
+        "bluesky": {
+          "principal": "🐟 Piranha-vermelha\n🔬 Pygocentrus nattereri\n🌳 Amazônia · Cerrado · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 No Pantanal de Poconé, piranhas e traíras são os peixes mais pescados para o prato das famílias ribeirinhas.",
+          "resposta": "📚 Fonte: Rev Bras Biol (Oliveira e Nogueira, 2000)\nhttps://pubmed.ncbi.nlm.nih.gov/11188869/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/120226\n📷 Donald Davesne (CC BY)"
+        },
+        "x": "🐟 Piranha-vermelha (Pygocentrus nattereri)\n\n💡 No Pantanal de Poconé, piranhas e traíras são os peixes mais pescados para o prato das famílias ribeirinhas.",
+        "threads": "🐟 Piranha-vermelha\n🔬 Pygocentrus nattereri\n🌳 Amazônia · Cerrado · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Dos 256 pescadores registrados na bacia do rio Bento Gomes (MT), 92% pescavam para comer. Muitas famílias consomem peixe três a quatro vezes por semana, e para algumas é uma das únicas fontes de proteína animal.",
+        "mastodon": "🐟 Piranha-vermelha\n🔬 Pygocentrus nattereri\n🌳 Amazônia · Cerrado · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Dos 256 pescadores registrados na bacia do rio Bento Gomes (MT), 92% pescavam para comer. Muitas famílias consomem peixe três a quatro vezes por semana, e para algumas é uma das únicas fontes de proteína animal.\n\n#BiodiversidadeBrasileira #Peixes #Amazônia",
+        "instagram": "🐟 Piranha-vermelha\n🔬 Pygocentrus nattereri\n🌳 Amazônia · Cerrado · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Dos 256 pescadores registrados na bacia do rio Bento Gomes (MT), 92% pescavam para comer. Muitas famílias consomem peixe três a quatro vezes por semana, e para algumas é uma das únicas fontes de proteína animal.\n\n📚 Fontes:\nRev Bras Biol (Oliveira e Nogueira, 2000): https://pubmed.ncbi.nlm.nih.gov/11188869/\n📷 Donald Davesne (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Amazônia"
+      }
+    },
+    {
+      "categoria": "comportamento",
+      "curto": "Caça principalmente ao amanhecer e ao entardecer, e as maiores também saem à noite.",
+      "longo": "Os adultos comem sobretudo no crepúsculo, caçando insetos, vermes e peixes. Em cardumes pequenos, as piranhas formam hierarquias entre si.",
+      "fontes": [
+        {
+          "titulo": "FishBase",
+          "url": "https://www.fishbase.se/summary/Pygocentrus-nattereri.html"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "FishBase: adultos se alimentam principalmente ao entardecer e amanhecer (insetos, vermes e peixes); indivíduos médios e grandes forrageiam de madrugada, fim da tarde e à noite; hierarquias em cardumes pequenos"
+      },
+      "id": "piranha-vermelha-12",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/579147148/large.jpg",
+          "alt": "Uma piranha de corpo alaranjado e dourado, coberto de pontinhos brilhantes, pendurada por um alicate de pesca sobre um lago cercado de mata, em Marliéria (MG), na região do Rio Doce, onde a espécie foi introduzida.\n\nFoto: Renato Brito (CC BY), via iNaturalist: https://www.inaturalist.org/observations/320327591"
+        },
+        "bluesky": {
+          "principal": "🐟 Piranha-vermelha\n🔬 Pygocentrus nattereri\n🌳 Amazônia · Cerrado · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Caça principalmente ao amanhecer e ao entardecer, e as maiores também saem à noite.",
+          "resposta": "📚 Fonte: FishBase\nhttps://www.fishbase.se/summary/Pygocentrus-nattereri.html\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/120226\n📷 Renato Brito (CC BY)"
+        },
+        "x": "🐟 Piranha-vermelha (Pygocentrus nattereri)\n\n💡 Caça principalmente ao amanhecer e ao entardecer, e as maiores também saem à noite.",
+        "threads": "🐟 Piranha-vermelha\n🔬 Pygocentrus nattereri\n🌳 Amazônia · Cerrado · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Os adultos comem sobretudo no crepúsculo, caçando insetos, vermes e peixes. Em cardumes pequenos, as piranhas formam hierarquias entre si.",
+        "mastodon": "🐟 Piranha-vermelha\n🔬 Pygocentrus nattereri\n🌳 Amazônia · Cerrado · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Os adultos comem sobretudo no crepúsculo, caçando insetos, vermes e peixes. Em cardumes pequenos, as piranhas formam hierarquias entre si.\n\n#BiodiversidadeBrasileira #Peixes #Amazônia",
+        "instagram": "🐟 Piranha-vermelha\n🔬 Pygocentrus nattereri\n🌳 Amazônia · Cerrado · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Os adultos comem sobretudo no crepúsculo, caçando insetos, vermes e peixes. Em cardumes pequenos, as piranhas formam hierarquias entre si.\n\n📚 Fontes:\nFishBase: https://www.fishbase.se/summary/Pygocentrus-nattereri.html\n📷 Renato Brito (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Amazônia"
+      }
+    },
+    {
+      "categoria": "aparencia",
+      "curto": "Os dentes triangulares se encaixam uns nos outros e formam uma única lâmina serrilhada.",
+      "longo": "As cúspides laterais de cada dente se encaixam nas dos vizinhos. Para isso funcionar, os dentes precisam nascer juntos, o que ajuda a explicar a troca em bloco. O encaixe também evita que dentes soltos caiam durante a mordida.",
+      "fontes": [
+        {
+          "titulo": "Evol Dev (Kolmann et al., 2019)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/31449734/"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo no PubMed: piranhas interdigitam as cúspides laterais formando uma lâmina serrilhada única; dentes precisam se desenvolver e nascer ao mesmo tempo; o encaixe evita perda de dentes. 'Triangulares' é descrição geral do agente"
+      },
+      "id": "piranha-vermelha-13",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/450786148/large.jpeg",
+          "alt": "Uma piranha-vermelha recém-pescada pende de um anzol diante de um barco verde, à beira do rio Solimões. O corpo é prateado e alto, e a cabeça, a garganta e a barriga são alaranjadas.\n\nFoto: danpatrick (CC BY), via iNaturalist: https://www.inaturalist.org/observations/251883101"
+        },
+        "bluesky": {
+          "principal": "🐟 Piranha-vermelha\n🔬 Pygocentrus nattereri\n🌳 Amazônia · Cerrado · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Os dentes triangulares se encaixam uns nos outros e formam uma única lâmina serrilhada.",
+          "resposta": "📚 Fonte: Evol Dev (Kolmann et al., 2019)\nhttps://pubmed.ncbi.nlm.nih.gov/31449734/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/120226\n📷 danpatrick (CC BY)"
+        },
+        "x": "🐟 Piranha-vermelha (Pygocentrus nattereri)\n\n💡 Os dentes triangulares se encaixam uns nos outros e formam uma única lâmina serrilhada.",
+        "threads": "🐟 Piranha-vermelha\n🔬 Pygocentrus nattereri\n🌳 Amazônia · Cerrado · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 As cúspides laterais de cada dente se encaixam nas dos vizinhos. Para isso funcionar, os dentes precisam nascer juntos, o que ajuda a explicar a troca em bloco. O encaixe também evita que dentes soltos caiam durante a mordida.",
+        "mastodon": "🐟 Piranha-vermelha\n🔬 Pygocentrus nattereri\n🌳 Amazônia · Cerrado · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 As cúspides laterais de cada dente se encaixam nas dos vizinhos. Para isso funcionar, os dentes precisam nascer juntos, o que ajuda a explicar a troca em bloco. O encaixe também evita que dentes soltos caiam durante a mordida.\n\n#BiodiversidadeBrasileira #Peixes #Amazônia",
+        "instagram": "🐟 Piranha-vermelha\n🔬 Pygocentrus nattereri\n🌳 Amazônia · Cerrado · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 As cúspides laterais de cada dente se encaixam nas dos vizinhos. Para isso funcionar, os dentes precisam nascer juntos, o que ajuda a explicar a troca em bloco. O encaixe também evita que dentes soltos caiam durante a mordida.\n\n📚 Fontes:\nEvol Dev (Kolmann et al., 2019): https://pubmed.ncbi.nlm.nih.gov/31449734/\n📷 danpatrick (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Amazônia"
+      }
+    },
+    {
+      "categoria": "conservacao",
+      "curto": "Fora de casa, vira problema: solta em lagos do Rio Doce (MG), ajudou a sumir com peixes nativos.",
+      "longo": "Introduzida junto com o tucunaré nos lagos do médio Rio Doce, em Minas Gerais, a piranha-vermelha contribuiu para o desaparecimento de espécies nativas e para mudanças em cadeia no plâncton. Num dos lagos, todas as pulgas-d'água (cladóceros) sumiram.",
+      "fontes": [
+        {
+          "titulo": "Braz J Biol (Pinto-Coelho et al., 2008)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/19197473/"
+        },
+        {
+          "titulo": "Braz J Biol (Fragoso-Moura et al., 2016)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/26909619/"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumos no PubMed: introdução de P. nattereri e tucunaré causou queda de espécies nativas e mudanças no fito e zooplâncton; no Lago Carioca todas as espécies de cladóceros desapareceram; Fragoso-Moura: sete nativas pequenas/médias sumiram, piranha entre as mais abundantes"
+      },
+      "id": "piranha-vermelha-14",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/550605864/large.jpg",
+          "alt": "Um pescador segura com as duas mãos uma piranha-vermelha recém-tirada do anzol, no Pantanal de Poconé (MT). A boca entreaberta mostra os dentes pontudos, há um pouco de sangue perto das brânquias e as escamas brilham ao sol.\n\nFoto: Donald Davesne (CC BY), via iNaturalist: https://www.inaturalist.org/observations/305381639"
+        },
+        "bluesky": {
+          "principal": "🐟 Piranha-vermelha\n🔬 Pygocentrus nattereri\n🌳 Amazônia · Cerrado · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Fora de casa, vira problema: solta em lagos do Rio Doce (MG), ajudou a sumir com peixes nativos.",
+          "resposta": "📚 Fonte: Braz J Biol (Pinto-Coelho et al., 2008)\nhttps://pubmed.ncbi.nlm.nih.gov/19197473/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/120226\n📷 Donald Davesne (CC BY)"
+        },
+        "x": "🐟 Piranha-vermelha (Pygocentrus nattereri)\n\n💡 Fora de casa, vira problema: solta em lagos do Rio Doce (MG), ajudou a sumir com peixes nativos.",
+        "threads": "🐟 Piranha-vermelha\n🔬 Pygocentrus nattereri\n🌳 Amazônia · Cerrado · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Introduzida junto com o tucunaré nos lagos do médio Rio Doce, em Minas Gerais, a piranha-vermelha contribuiu para o desaparecimento de espécies nativas e para mudanças em cadeia no plâncton. Num dos lagos, todas as pulgas-d'água (cladóceros) sumiram.",
+        "mastodon": "🐟 Piranha-vermelha\n🔬 Pygocentrus nattereri\n🌳 Amazônia · Cerrado · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Introduzida junto com o tucunaré nos lagos do médio Rio Doce, em Minas Gerais, a piranha-vermelha contribuiu para o desaparecimento de espécies nativas e para mudanças em cadeia no plâncton. Num dos lagos, todas as pulgas-d'água (cladóceros) sumiram.\n\n#BiodiversidadeBrasileira #Peixes #Amazônia",
+        "instagram": "🐟 Piranha-vermelha\n🔬 Pygocentrus nattereri\n🌳 Amazônia · Cerrado · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Introduzida junto com o tucunaré nos lagos do médio Rio Doce, em Minas Gerais, a piranha-vermelha contribuiu para o desaparecimento de espécies nativas e para mudanças em cadeia no plâncton. Num dos lagos, todas as pulgas-d'água (cladóceros) sumiram.\n\n📚 Fontes:\nBraz J Biol (Pinto-Coelho et al., 2008): https://pubmed.ncbi.nlm.nih.gov/19197473/\nBraz J Biol (Fragoso-Moura et al., 2016): https://pubmed.ncbi.nlm.nih.gov/26909619/\n📷 Donald Davesne (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Amazônia"
+      }
+    },
+    {
+      "categoria": "reproducao",
+      "curto": "O sucesso de cada temporada de desova depende de como as cheias inundam os campos.",
+      "longo": "Como os ovos são presos à vegetação alagada, a quantidade de filhotes que sobrevivem pode variar muito de um ano para outro, conforme o tamanho e a duração da cheia nas savanas inundáveis.",
+      "fontes": [
+        {
+          "titulo": "FishBase",
+          "url": "https://www.fishbase.se/summary/Pygocentrus-nattereri.html"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "FishBase: o sucesso reprodutivo pode variar fortemente de ano para ano conforme a inundação da savana"
+      },
+      "id": "piranha-vermelha-15",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/579147148/large.jpg",
+          "alt": "Uma piranha de corpo alaranjado e dourado, coberto de pontinhos brilhantes, pendurada por um alicate de pesca sobre um lago cercado de mata, em Marliéria (MG), na região do Rio Doce, onde a espécie foi introduzida.\n\nFoto: Renato Brito (CC BY), via iNaturalist: https://www.inaturalist.org/observations/320327591"
+        },
+        "bluesky": {
+          "principal": "🐟 Piranha-vermelha\n🔬 Pygocentrus nattereri\n🌳 Amazônia · Cerrado · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O sucesso de cada temporada de desova depende de como as cheias inundam os campos.",
+          "resposta": "📚 Fonte: FishBase\nhttps://www.fishbase.se/summary/Pygocentrus-nattereri.html\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/120226\n📷 Renato Brito (CC BY)"
+        },
+        "x": "🐟 Piranha-vermelha (Pygocentrus nattereri)\n\n💡 O sucesso de cada temporada de desova depende de como as cheias inundam os campos.",
+        "threads": "🐟 Piranha-vermelha\n🔬 Pygocentrus nattereri\n🌳 Amazônia · Cerrado · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Como os ovos são presos à vegetação alagada, a quantidade de filhotes que sobrevivem pode variar muito de um ano para outro, conforme o tamanho e a duração da cheia nas savanas inundáveis.",
+        "mastodon": "🐟 Piranha-vermelha\n🔬 Pygocentrus nattereri\n🌳 Amazônia · Cerrado · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Como os ovos são presos à vegetação alagada, a quantidade de filhotes que sobrevivem pode variar muito de um ano para outro, conforme o tamanho e a duração da cheia nas savanas inundáveis.\n\n#BiodiversidadeBrasileira #Peixes #Amazônia",
+        "instagram": "🐟 Piranha-vermelha\n🔬 Pygocentrus nattereri\n🌳 Amazônia · Cerrado · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Como os ovos são presos à vegetação alagada, a quantidade de filhotes que sobrevivem pode variar muito de um ano para outro, conforme o tamanho e a duração da cheia nas savanas inundáveis.\n\n📚 Fontes:\nFishBase: https://www.fishbase.se/summary/Pygocentrus-nattereri.html\n📷 Renato Brito (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Amazônia"
+      }
+    },
+    {
+      "categoria": "ciencia",
+      "curto": "Os músculos que ela usa para 'latir' vieram dos músculos de nadar e mudaram de ritmo na evolução.",
+      "longo": "Os músculos sônicos, que vibram a bexiga natatória, são comandados só por nervos da medula, como os de natação. Registros elétricos mostraram que eles trocaram o padrão lento e alternado do nado por contrações rápidas e simultâneas.",
+      "fontes": [
+        {
+          "titulo": "J Exp Biol (Banse et al., 2021)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33942099/"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo no PubMed: músculos sônicos inervados só por nervos espinhais, provavelmente evoluíram da musculatura hipaxial locomotora; passagem de padrão alternado e lento para síncrono e de alta frequência"
+      },
+      "id": "piranha-vermelha-16",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/450786148/large.jpeg",
+          "alt": "Uma piranha-vermelha recém-pescada pende de um anzol diante de um barco verde, à beira do rio Solimões. O corpo é prateado e alto, e a cabeça, a garganta e a barriga são alaranjadas.\n\nFoto: danpatrick (CC BY), via iNaturalist: https://www.inaturalist.org/observations/251883101"
+        },
+        "bluesky": {
+          "principal": "🐟 Piranha-vermelha\n🔬 Pygocentrus nattereri\n🌳 Amazônia · Cerrado · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Os músculos que ela usa para 'latir' vieram dos músculos de nadar e mudaram de ritmo na evolução.",
+          "resposta": "📚 Fonte: J Exp Biol (Banse et al., 2021)\nhttps://pubmed.ncbi.nlm.nih.gov/33942099/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/120226\n📷 danpatrick (CC BY)"
+        },
+        "x": "🐟 Piranha-vermelha (Pygocentrus nattereri)\n\n💡 Os músculos que ela usa para 'latir' vieram dos músculos de nadar e mudaram de ritmo na evolução.",
+        "threads": "🐟 Piranha-vermelha\n🔬 Pygocentrus nattereri\n🌳 Amazônia · Cerrado · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Os músculos sônicos, que vibram a bexiga natatória, são comandados só por nervos da medula, como os de natação. Registros elétricos mostraram que eles trocaram o padrão lento e alternado do nado por contrações rápidas e simultâneas.",
+        "mastodon": "🐟 Piranha-vermelha\n🔬 Pygocentrus nattereri\n🌳 Amazônia · Cerrado · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Os músculos sônicos, que vibram a bexiga natatória, são comandados só por nervos da medula, como os de natação. Registros elétricos mostraram que eles trocaram o padrão lento e alternado do nado por contrações rápidas e simultâneas.\n\n#BiodiversidadeBrasileira #Peixes #Amazônia",
+        "instagram": "🐟 Piranha-vermelha\n🔬 Pygocentrus nattereri\n🌳 Amazônia · Cerrado · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Os músculos sônicos, que vibram a bexiga natatória, são comandados só por nervos da medula, como os de natação. Registros elétricos mostraram que eles trocaram o padrão lento e alternado do nado por contrações rápidas e simultâneas.\n\n📚 Fontes:\nJ Exp Biol (Banse et al., 2021): https://pubmed.ncbi.nlm.nih.gov/33942099/\n📷 danpatrick (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Amazônia"
+      }
+    },
+    {
+      "categoria": "habitat",
+      "curto": "Vive nas bacias do Amazonas e do Paraguai, no Araguaia-Tocantins e em rios do Nordeste, além do Essequibo, nas Guianas.",
+      "longo": "É a piranha do gênero Pygocentrus com a maior distribuição. As outras duas espécies do gênero são restritas: uma ao Orinoco, na Venezuela, e a outra (Pygocentrus piraya) ao rio São Francisco.",
+      "fontes": [
+        {
+          "titulo": "Genes (Mateussi et al., 2019)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/31096658/"
+        },
+        {
+          "titulo": "FishBase",
+          "url": "https://www.fishbase.se/summary/Pygocentrus-nattereri.html"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Mateussi 2019: P. cariba endêmica do Orinoco, P. piraya do São Francisco, P. nattereri amplamente distribuída (Amazonas, Essequibo, Paraná inferior, Paraguai, rios costeiros do NE); FishBase acrescenta registro no rio Uruguai"
+      },
+      "id": "piranha-vermelha-17",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/550605864/large.jpg",
+          "alt": "Um pescador segura com as duas mãos uma piranha-vermelha recém-tirada do anzol, no Pantanal de Poconé (MT). A boca entreaberta mostra os dentes pontudos, há um pouco de sangue perto das brânquias e as escamas brilham ao sol.\n\nFoto: Donald Davesne (CC BY), via iNaturalist: https://www.inaturalist.org/observations/305381639"
+        },
+        "bluesky": {
+          "principal": "🐟 Piranha-vermelha\n🔬 Pygocentrus nattereri\n🌳 Amazônia · Cerrado · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Vive nas bacias do Amazonas e do Paraguai, no Araguaia-Tocantins e em rios do Nordeste, além do Essequibo, nas Guianas.",
+          "resposta": "📚 Fonte: Genes (Mateussi et al., 2019)\nhttps://pubmed.ncbi.nlm.nih.gov/31096658/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/120226\n📷 Donald Davesne (CC BY)"
+        },
+        "x": "🐟 Piranha-vermelha (Pygocentrus nattereri)\n\n💡 Vive nas bacias do Amazonas e do Paraguai, no Araguaia-Tocantins e em rios do Nordeste, além do Essequibo, nas Guianas.",
+        "threads": "🐟 Piranha-vermelha\n🔬 Pygocentrus nattereri\n🌳 Amazônia · Cerrado · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 É a piranha do gênero Pygocentrus com a maior distribuição. As outras duas espécies do gênero são restritas: uma ao Orinoco, na Venezuela, e a outra (Pygocentrus piraya) ao rio São Francisco.",
+        "mastodon": "🐟 Piranha-vermelha\n🔬 Pygocentrus nattereri\n🌳 Amazônia · Cerrado · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 É a piranha do gênero Pygocentrus com a maior distribuição. As outras duas espécies do gênero são restritas: uma ao Orinoco, na Venezuela, e a outra (Pygocentrus piraya) ao rio São Francisco.\n\n#BiodiversidadeBrasileira #Peixes #Amazônia",
+        "instagram": "🐟 Piranha-vermelha\n🔬 Pygocentrus nattereri\n🌳 Amazônia · Cerrado · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 É a piranha do gênero Pygocentrus com a maior distribuição. As outras duas espécies do gênero são restritas: uma ao Orinoco, na Venezuela, e a outra (Pygocentrus piraya) ao rio São Francisco.\n\n📚 Fontes:\nGenes (Mateussi et al., 2019): https://pubmed.ncbi.nlm.nih.gov/31096658/\nFishBase: https://www.fishbase.se/summary/Pygocentrus-nattereri.html\n📷 Donald Davesne (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Amazônia"
+      }
+    },
+    {
+      "categoria": "curiosidade",
+      "curto": "Em 2013, foram pescadas cerca de 25 toneladas de piranha-vermelha só no Pantanal de Mato Grosso do Sul.",
+      "longo": "Foram 24,8 toneladas, quase 8% de todo o pescado registrado no Pantanal sul-mato-grossense naquele ano. Mesmo assim, ela vale pouco no mercado, e pesquisadores do IFMS estudam formas de aproveitar melhor o filé.",
+      "fontes": [
+        {
+          "titulo": "Revista Agrarian (Mafra et al., 2016)",
+          "url": "https://ojs.ufgd.edu.br/agrarian/article/download/4386/3680/19856"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "PDF do artigo (IFMS Coxim), citando Catella et al. 2014: 24.820,2 kg em 2013, 7,69% do total capturado no Pantanal de MS; baixa comercialização e pouco valor; rendimento de filé 47%"
+      },
+      "id": "piranha-vermelha-18",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/579147148/large.jpg",
+          "alt": "Uma piranha de corpo alaranjado e dourado, coberto de pontinhos brilhantes, pendurada por um alicate de pesca sobre um lago cercado de mata, em Marliéria (MG), na região do Rio Doce, onde a espécie foi introduzida.\n\nFoto: Renato Brito (CC BY), via iNaturalist: https://www.inaturalist.org/observations/320327591"
+        },
+        "bluesky": {
+          "principal": "🐟 Piranha-vermelha\n🔬 Pygocentrus nattereri\n🌳 Amazônia · Cerrado · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Em 2013, foram pescadas cerca de 25 toneladas de piranha-vermelha só no Pantanal de Mato Grosso do Sul.",
+          "resposta": "📚 Fonte: Revista Agrarian (Mafra et al., 2016)\nhttps://ojs.ufgd.edu.br/agrarian/article/download/4386/3680/19856\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/120226\n📷 Renato Brito (CC BY)"
+        },
+        "x": "🐟 Piranha-vermelha (Pygocentrus nattereri)\n\n💡 Em 2013, foram pescadas cerca de 25 toneladas de piranha-vermelha só no Pantanal de Mato Grosso do Sul.",
+        "threads": "🐟 Piranha-vermelha\n🔬 Pygocentrus nattereri\n🌳 Amazônia · Cerrado · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Foram 24,8 toneladas, quase 8% de todo o pescado registrado no Pantanal sul-mato-grossense naquele ano. Mesmo assim, ela vale pouco no mercado, e pesquisadores do IFMS estudam formas de aproveitar melhor o filé.",
+        "mastodon": "🐟 Piranha-vermelha\n🔬 Pygocentrus nattereri\n🌳 Amazônia · Cerrado · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Foram 24,8 toneladas, quase 8% de todo o pescado registrado no Pantanal sul-mato-grossense naquele ano. Mesmo assim, ela vale pouco no mercado, e pesquisadores do IFMS estudam formas de aproveitar melhor o filé.\n\n#BiodiversidadeBrasileira #Peixes #Amazônia",
+        "instagram": "🐟 Piranha-vermelha\n🔬 Pygocentrus nattereri\n🌳 Amazônia · Cerrado · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Foram 24,8 toneladas, quase 8% de todo o pescado registrado no Pantanal sul-mato-grossense naquele ano. Mesmo assim, ela vale pouco no mercado, e pesquisadores do IFMS estudam formas de aproveitar melhor o filé.\n\n📚 Fontes:\nRevista Agrarian (Mafra et al., 2016): https://ojs.ufgd.edu.br/agrarian/article/download/4386/3680/19856\n📷 Renato Brito (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Amazônia"
+      }
+    },
+    {
+      "categoria": "ciencia",
+      "curto": "O genoma dela foi sequenciado em 2019 e mostrou genes que mudam de atividade no cérebro quando ela passa fome.",
+      "longo": "No cérebro de piranhas em jejum, os cientistas viram alterações em genes ligados ao apetite, ao uso de gordura e, possivelmente, à ousadia das piranhas famintas. O genoma serve de base para entender a alimentação desses peixes.",
+      "fontes": [
+        {
+          "titulo": "Genome Biol Evol (Schartl et al., 2019)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/31282935/"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo no PubMed: genoma de P. nattereri; no cérebro em jejum, genes diferencialmente expressos de metabolismo de lipídios e regulação do apetite e genes que podem controlar agressividade/ousadia"
+      },
+      "id": "piranha-vermelha-19",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/450786148/large.jpeg",
+          "alt": "Uma piranha-vermelha recém-pescada pende de um anzol diante de um barco verde, à beira do rio Solimões. O corpo é prateado e alto, e a cabeça, a garganta e a barriga são alaranjadas.\n\nFoto: danpatrick (CC BY), via iNaturalist: https://www.inaturalist.org/observations/251883101"
+        },
+        "bluesky": {
+          "principal": "🐟 Piranha-vermelha\n🔬 Pygocentrus nattereri\n🌳 Amazônia · Cerrado · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O genoma dela foi sequenciado em 2019 e mostrou genes que mudam de atividade no cérebro quando ela passa fome.",
+          "resposta": "📚 Fonte: Genome Biol Evol (Schartl et al., 2019)\nhttps://pubmed.ncbi.nlm.nih.gov/31282935/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/120226\n📷 danpatrick (CC BY)"
+        },
+        "x": "🐟 Piranha-vermelha (Pygocentrus nattereri)\n\n💡 O genoma dela foi sequenciado em 2019 e mostrou genes que mudam de atividade no cérebro quando ela passa fome.",
+        "threads": "🐟 Piranha-vermelha\n🔬 Pygocentrus nattereri\n🌳 Amazônia · Cerrado · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 No cérebro de piranhas em jejum, os cientistas viram alterações em genes ligados ao apetite, ao uso de gordura e, possivelmente, à ousadia das piranhas famintas. O genoma serve de base para entender a alimentação desses peixes.",
+        "mastodon": "🐟 Piranha-vermelha\n🔬 Pygocentrus nattereri\n🌳 Amazônia · Cerrado · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 No cérebro de piranhas em jejum, os cientistas viram alterações em genes ligados ao apetite, ao uso de gordura e, possivelmente, à ousadia das piranhas famintas. O genoma serve de base para entender a alimentação desses peixes.\n\n#BiodiversidadeBrasileira #Peixes #Amazônia",
+        "instagram": "🐟 Piranha-vermelha\n🔬 Pygocentrus nattereri\n🌳 Amazônia · Cerrado · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 No cérebro de piranhas em jejum, os cientistas viram alterações em genes ligados ao apetite, ao uso de gordura e, possivelmente, à ousadia das piranhas famintas. O genoma serve de base para entender a alimentação desses peixes.\n\n📚 Fontes:\nGenome Biol Evol (Schartl et al., 2019): https://pubmed.ncbi.nlm.nih.gov/31282935/\n📷 danpatrick (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Amazônia"
+      }
+    },
+    {
+      "categoria": "como-ajudar",
+      "curto": "Nunca solte peixes de aquário em rios ou lagos: piranhas soltas fora de casa já viraram invasoras.",
+      "longo": "A piranha-vermelha é vendida no comércio de aquários, e exemplares descendentes da linhagem do rio Amazonas já foram encontrados soltos na Ásia. No Brasil, os pesquisadores do Rio Doce defendem evitar novas introduções como parte da solução.",
+      "fontes": [
+        {
+          "titulo": "Genes (Mateussi et al., 2019)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/31096658/"
+        },
+        {
+          "titulo": "Braz J Biol (Fragoso-Moura et al., 2016)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/26909619/"
+        },
+        {
+          "titulo": "FishBase",
+          "url": "https://www.fishbase.se/summary/Pygocentrus-nattereri.html"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Mateussi 2019: introduções na Ásia descendem da linhagem do rio Amazonas; FishBase: comércio de aquários; Fragoso-Moura 2016: prevenir novas introduções junto com pesca seletiva"
+      },
+      "id": "piranha-vermelha-20",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/550605864/large.jpg",
+          "alt": "Um pescador segura com as duas mãos uma piranha-vermelha recém-tirada do anzol, no Pantanal de Poconé (MT). A boca entreaberta mostra os dentes pontudos, há um pouco de sangue perto das brânquias e as escamas brilham ao sol.\n\nFoto: Donald Davesne (CC BY), via iNaturalist: https://www.inaturalist.org/observations/305381639"
+        },
+        "bluesky": {
+          "principal": "🐟 Piranha-vermelha\n🔬 Pygocentrus nattereri\n🌳 Amazônia · Cerrado · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Nunca solte peixes de aquário em rios ou lagos: piranhas soltas fora de casa já viraram invasoras.",
+          "resposta": "📚 Fonte: Genes (Mateussi et al., 2019)\nhttps://pubmed.ncbi.nlm.nih.gov/31096658/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/120226\n📷 Donald Davesne (CC BY)"
+        },
+        "x": "🐟 Piranha-vermelha (Pygocentrus nattereri)\n\n💡 Nunca solte peixes de aquário em rios ou lagos: piranhas soltas fora de casa já viraram invasoras.",
+        "threads": "🐟 Piranha-vermelha\n🔬 Pygocentrus nattereri\n🌳 Amazônia · Cerrado · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A piranha-vermelha é vendida no comércio de aquários, e exemplares descendentes da linhagem do rio Amazonas já foram encontrados soltos na Ásia. No Brasil, os pesquisadores do Rio Doce defendem evitar novas introduções como parte da solução.",
+        "mastodon": "🐟 Piranha-vermelha\n🔬 Pygocentrus nattereri\n🌳 Amazônia · Cerrado · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A piranha-vermelha é vendida no comércio de aquários, e exemplares descendentes da linhagem do rio Amazonas já foram encontrados soltos na Ásia. No Brasil, os pesquisadores do Rio Doce defendem evitar novas introduções como parte da solução.\n\n#BiodiversidadeBrasileira #Peixes #Amazônia",
+        "instagram": "🐟 Piranha-vermelha\n🔬 Pygocentrus nattereri\n🌳 Amazônia · Cerrado · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A piranha-vermelha é vendida no comércio de aquários, e exemplares descendentes da linhagem do rio Amazonas já foram encontrados soltos na Ásia. No Brasil, os pesquisadores do Rio Doce defendem evitar novas introduções como parte da solução.\n\n📚 Fontes:\nGenes (Mateussi et al., 2019): https://pubmed.ncbi.nlm.nih.gov/31096658/\nBraz J Biol (Fragoso-Moura et al., 2016): https://pubmed.ncbi.nlm.nih.gov/26909619/\nFishBase: https://www.fishbase.se/summary/Pygocentrus-nattereri.html\n📷 Donald Davesne (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Amazônia"
+      }
+    }
+  ],
+  "atualizado_em": "2026-12-09",
+  "inaturalist_taxon_id": 120226,
+  "ids": {
+    "jbrj": "34668",
+    "inaturalist": 120226,
+    "wikidata": "Q928382"
+  },
+  "ficha": {
+    "medidas": [
+      {
+        "atributo": "comprimento",
+        "valor": 50,
+        "unidade": "cm",
+        "nota": "tipo de medida: comprimento padrão (sem a nadadeira caudal)",
+        "fontes": [
+          {
+            "titulo": "FishBase",
+            "url": "https://huggingface.co/datasets/cboettig/fishbase",
+            "licenca": "CC BY-NC 4.0 (uso não comercial; FishBase.org Team)",
+            "versao": "v24.07 (instantâneo de jul/2024, CSV do rfishbase no Hugging Face; a v25.04 só existe em parquet)"
+          }
+        ],
+        "origem": "base"
+      }
+    ],
+    "dieta": {
+      "valor": "principalmente animais",
+      "fontes": [
+        {
+          "titulo": "FishBase",
+          "url": "https://huggingface.co/datasets/cboettig/fishbase",
+          "licenca": "CC BY-NC 4.0 (uso não comercial; FishBase.org Team)",
+          "versao": "v24.07 (instantâneo de jul/2024, CSV do rfishbase no Hugging Face; a v25.04 só existe em parquet)"
+        }
+      ],
+      "origem": "base"
+    },
+    "habitat": {
+      "valor": "pelágico (coluna d’água)",
+      "fontes": [
+        {
+          "titulo": "FishBase",
+          "url": "https://huggingface.co/datasets/cboettig/fishbase",
+          "licenca": "CC BY-NC 4.0 (uso não comercial; FishBase.org Team)",
+          "versao": "v24.07 (instantâneo de jul/2024, CSV do rfishbase no Hugging Face; a v25.04 só existe em parquet)"
+        }
+      ],
+      "origem": "base"
+    },
+    "verificacao": {
+      "status": "pendente",
+      "nota": "Preenchida por script (lotes/enriquecer.mjs) a partir de fontes/base/atributos.jsonl; valores das bases citadas, ainda não conferidos.",
+      "origem": "base"
+    }
+  }
+}

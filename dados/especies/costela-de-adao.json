@@ -1,0 +1,702 @@
+{
+  "id": "costela-de-adao",
+  "nome": "costela-de-adão",
+  "artigo": "a",
+  "cientifico": "Monstera adansonii",
+  "grupo": "planta",
+  "emoji": "🌿",
+  "tipo": "conhecida",
+  "outros_nomes": [
+    "banana-de-macaco",
+    "imbé",
+    "sapata-rota"
+  ],
+  "biomas": [
+    "Amazônia",
+    "Caatinga",
+    "Cerrado",
+    "Mata Atlântica"
+  ],
+  "endemica_brasil": false,
+  "status_brasil": {
+    "sigla": "NE",
+    "fonte": {
+      "titulo": "Portaria GM/MMA 1.783/2026",
+      "url": "https://dados.mma.gov.br/dataset/41a79b71-445f-4a6a-8c70-d46af991292a/resource/c724ad59-cf6d-4cf8-a513-997e927260e2/download/portaria_gm_mma_1783_2026_dou.pdf"
+    },
+    "nota": "Não consta da Portaria GM/MMA 1.783/2026 (lista nacional da flora ameaçada vigente; busca por 'Monstera' na cópia em texto lotes/fotos-tmp/_scripts_agente_onda01_c/p1783.txt em 10/12/2026, sem resultado) nem da lista do CNCFlora em cache no SiBBr (drt1565629935045). Sem avaliação nacional encontrada, por isso NE. Mayo & Andrade (2013 [2014]) fizeram só avaliações preliminares para a Bahia: subsp. klotzschiana LC; subsp. blanchetii NT pela extensão de ocorrência e LC pela área de ocupação. Nome aceito Monstera adansonii Schott, nativa e não endêmica, liana hemiepífita de Floresta Ombrófila, Floresta Estacional Semidecidual e área antrópica, domínios Amazônia, Caatinga, Cerrado e Mata Atlântica, em 18 estados: Flora e Funga do Brasil (FB5010, cópia local do IPT do JBRJ). 'Costela-de-adão' é o nome popular da Flora e Funga (região Nordeste) e de Mayo & Andrade; atenção: o mesmo nome é usado para Monstera deliciosa, cultivada. 'Imbé-furado' (da base) ficou de fora por falta de fonte lida."
+  },
+  "fotos": [
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/21333744/large.jpg",
+      "autor": "B. Phalan",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/14354821",
+      "largura": 1536,
+      "altura": 2048,
+      "descricao": "Uma costela-de-adão sobe colada ao tronco cinzento de uma árvore. A folha maior, verde-clara, tem vários furos ovais dos dois lados da nervura central, e embaixo aparecem outras folhas verde-escuras, com menos furos, num fundo de mata com cipós pendurados."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/348165288/large.jpg",
+      "autor": "Alexandre Magno",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/197647966",
+      "largura": 1536,
+      "altura": 2048,
+      "descricao": "Vista de baixo de uma costela-de-adão grande enrolada no tronco de uma árvore, dentro da mata. Dezenas de folhas verde-escuras, recortadas e cheias de furos, formam uma copa densa em volta do tronco, alguns metros acima do chão."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/240124443/large.jpeg",
+      "autor": "Enrique Salazar",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/140290937",
+      "largura": 2048,
+      "altura": 1536,
+      "descricao": "Planta no chão da mata, com folhas verdes e brilhantes sem furos e caules grossos verde-claros. No meio delas há três espigas de frutos claras, cor de creme, com a superfície formada por pequenos gomos."
+    }
+  ],
+  "fatos": [
+    {
+      "id": "costela-de-adao-01",
+      "categoria": "papel-ecologico",
+      "curto": "Suas sementes já foram achadas nas fezes de macacos e marsupiais, que podem espalhá-las pela Mata Atlântica.",
+      "longo": "No Parque Estadual Intervales (SP), pesquisadores acharam sementes de oito aráceas, entre elas esta, nas fezes de primatas, como o macaco-prego e o muriqui, e de marsupiais. Para os autores, esses mamíferos podem ter papel importante como dispersores das aráceas.",
+      "fontes": [
+        {
+          "titulo": "Plant Ecology (Vieira & Izar, 1999)",
+          "url": "https://europepmc.org/article/AGR/IND22044479",
+          "trecho": "The seeds of eight species occurred in the faecal samples: Anthurium harrissi, Monstera adansonii, Philodendron corcovadense",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo de Vieira & Izar 1999 (Plant Ecology, doi 10.1023/A:1009859810148) lido pela API da Europe PMC: fezes de Cebus apella e Brachyteles arachnoides e de três marsupiais no Parque Estadual Intervales; 'these animals may play an important role as seed dispersers of this group'. O resumo não diz quais animais comeram esta espécie em particular"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/21333744/large.jpg",
+          "alt": "Uma costela-de-adão sobe colada ao tronco cinzento de uma árvore. A folha maior, verde-clara, tem vários furos ovais dos dois lados da nervura central, e embaixo aparecem outras folhas verde-escuras, com menos furos, num fundo de mata com cipós pendurados.\n\nFoto: B. Phalan (CC BY), via iNaturalist: https://www.inaturalist.org/observations/14354821"
+        },
+        "bluesky": {
+          "principal": "🌿 Costela-de-adão\n🔬 Monstera adansonii\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Suas sementes já foram achadas nas fezes de macacos e marsupiais, que podem espalhá-las pela Mata Atlântica.",
+          "resposta": "📚 Fonte: Plant Ecology (Vieira & Izar, 1999)\nhttps://europepmc.org/article/AGR/IND22044479\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/206267\n📷 B. Phalan (CC BY)"
+        },
+        "x": "🌿 Costela-de-adão (Monstera adansonii)\n\n💡 Suas sementes já foram achadas nas fezes de macacos e marsupiais, que podem espalhá-las pela Mata Atlântica.",
+        "threads": "🌿 Costela-de-adão\n🔬 Monstera adansonii\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 No Parque Estadual Intervales (SP), pesquisadores acharam sementes de oito aráceas, entre elas esta, nas fezes de primatas, como o macaco-prego e o muriqui, e de marsupiais. Para os autores, esses mamíferos podem ter papel importante como dispersores das aráceas.",
+        "mastodon": "🌿 Costela-de-adão\n🔬 Monstera adansonii\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 No Parque Estadual Intervales (SP), pesquisadores acharam sementes de oito aráceas, entre elas esta, nas fezes de primatas, como o macaco-prego e o muriqui, e de marsupiais. Para os autores, esses mamíferos podem ter papel importante como dispersores das aráceas.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌿 Costela-de-adão\n🔬 Monstera adansonii\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 No Parque Estadual Intervales (SP), pesquisadores acharam sementes de oito aráceas, entre elas esta, nas fezes de primatas, como o macaco-prego e o muriqui, e de marsupiais. Para os autores, esses mamíferos podem ter papel importante como dispersores das aráceas.\n\n📚 Fontes:\nPlant Ecology (Vieira & Izar, 1999): https://europepmc.org/article/AGR/IND22044479\n📷 B. Phalan (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "costela-de-adao-02",
+      "categoria": "comportamento",
+      "curto": "No gênero Monstera, a plântula cresce rumo ao escuro e, quando começa a subir, passa a buscar a luz.",
+      "longo": "Uma revisão de 2024 sobre o gênero descreve esse crescimento em direção à escuridão. Quando o caule começa a escalar, uma mudança na posição da auxina, um hormônio vegetal, faz a planta crescer em direção à luz.",
+      "fontes": [
+        {
+          "titulo": "Phytotaxa (Croat et al., 2024)",
+          "url": "https://www.missouribotanicalgarden.org/Portals/0/staff/PDFs/croat/Monstera-Revision.pdf",
+          "trecho": "When the stem begins to climb, a change in the auxin position in the cell causes the plant to grow toward the light",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Croat, Cedeño-Fonseca & Ortiz 2024, Phytotaxa 656(1), seção Ecology ('grows in the up slope direction and scototropically (toward darkness)'), sobre o gênero Monstera em geral, não só esta espécie"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/348165288/large.jpg",
+          "alt": "Vista de baixo de uma costela-de-adão grande enrolada no tronco de uma árvore, dentro da mata. Dezenas de folhas verde-escuras, recortadas e cheias de furos, formam uma copa densa em volta do tronco, alguns metros acima do chão.\n\nFoto: Alexandre Magno (CC BY), via iNaturalist: https://www.inaturalist.org/observations/197647966"
+        },
+        "bluesky": {
+          "principal": "🌿 Costela-de-adão\n🔬 Monstera adansonii\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 No gênero Monstera, a plântula cresce rumo ao escuro e, quando começa a subir, passa a buscar a luz.",
+          "resposta": "📚 Fonte: Phytotaxa (Croat et al., 2024)\nhttps://www.missouribotanicalgarden.org/Portals/0/staff/PDFs/croat/Monstera-Revision.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/206267\n📷 Alexandre Magno (CC BY)"
+        },
+        "x": "🌿 Costela-de-adão (Monstera adansonii)\n\n💡 No gênero Monstera, a plântula cresce rumo ao escuro e, quando começa a subir, passa a buscar a luz.",
+        "threads": "🌿 Costela-de-adão\n🔬 Monstera adansonii\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Uma revisão de 2024 sobre o gênero descreve esse crescimento em direção à escuridão. Quando o caule começa a escalar, uma mudança na posição da auxina, um hormônio vegetal, faz a planta crescer em direção à luz.",
+        "mastodon": "🌿 Costela-de-adão\n🔬 Monstera adansonii\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Uma revisão de 2024 sobre o gênero descreve esse crescimento em direção à escuridão. Quando o caule começa a escalar, uma mudança na posição da auxina, um hormônio vegetal, faz a planta crescer em direção à luz.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌿 Costela-de-adão\n🔬 Monstera adansonii\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Uma revisão de 2024 sobre o gênero descreve esse crescimento em direção à escuridão. Quando o caule começa a escalar, uma mudança na posição da auxina, um hormônio vegetal, faz a planta crescer em direção à luz.\n\n📚 Fontes:\nPhytotaxa (Croat et al., 2024): https://www.missouribotanicalgarden.org/Portals/0/staff/PDFs/croat/Monstera-Revision.pdf\n📷 Alexandre Magno (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "costela-de-adao-03",
+      "categoria": "habitat",
+      "curto": "Mesmo no Nordeste seco, ela aparece em refúgios de mata úmida nas serras e em matas de beira de rio.",
+      "longo": "A subespécie klotzschiana é a forma comum na Mata Atlântica e no leste da Amazônia. No Nordeste semiárido, ocorre em refúgios de floresta úmida de montanha e em matas de galeria, e também já foi registrada em matas de galeria do Centro-Oeste.",
+      "fontes": [
+        {
+          "titulo": "Feddes Repertorium (Mayo & Andrade, 2013)",
+          "url": "https://cate-araceae.myspecies.info/sites/araceae.e-monocot.org/files/Mayo%20and%20Andrade%202014%20Monstera%20of%20Bahia%20printed%20version.pdf",
+          "trecho": "It occurs in montane humid forest refuges and gallery forests throughout dry Northeast Brazil and has also been recorded in gallery forests in Central-West Brazil",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Mayo & Andrade 2013 [2014], Feddes Repertorium 124: 7–30, Introdução (PDF do site CATE Araceae, lido em texto)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/240124443/large.jpeg",
+          "alt": "Planta no chão da mata, com folhas verdes e brilhantes sem furos e caules grossos verde-claros. No meio delas há três espigas de frutos claras, cor de creme, com a superfície formada por pequenos gomos.\n\nFoto: Enrique Salazar (CC BY), via iNaturalist: https://www.inaturalist.org/observations/140290937"
+        },
+        "bluesky": {
+          "principal": "🌿 Costela-de-adão\n🔬 Monstera adansonii\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Mesmo no Nordeste seco, ela aparece em refúgios de mata úmida nas serras e em matas de beira de rio.",
+          "resposta": "📚 Fonte: Feddes Repertorium (Mayo & Andrade, 2013)\nhttps://cate-araceae.myspecies.info/sites/araceae.e-monocot.org/files/Mayo%20and%20Andrade%202014%20Monstera%20of%20Bahia%20printed%20version.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/206267\n📷 Enrique Salazar (CC BY)"
+        },
+        "x": "🌿 Costela-de-adão (Monstera adansonii)\n\n💡 Mesmo no Nordeste seco, ela aparece em refúgios de mata úmida nas serras e em matas de beira de rio.",
+        "threads": "🌿 Costela-de-adão\n🔬 Monstera adansonii\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 A subespécie klotzschiana é a forma comum na Mata Atlântica e no leste da Amazônia. No Nordeste semiárido, ocorre em refúgios de floresta úmida de montanha e em matas de galeria, e também já foi registrada em matas de galeria do Centro-Oeste.",
+        "mastodon": "🌿 Costela-de-adão\n🔬 Monstera adansonii\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 A subespécie klotzschiana é a forma comum na Mata Atlântica e no leste da Amazônia. No Nordeste semiárido, ocorre em refúgios de floresta úmida de montanha e em matas de galeria, e também já foi registrada em matas de galeria do Centro-Oeste.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌿 Costela-de-adão\n🔬 Monstera adansonii\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 A subespécie klotzschiana é a forma comum na Mata Atlântica e no leste da Amazônia. No Nordeste semiárido, ocorre em refúgios de floresta úmida de montanha e em matas de galeria, e também já foi registrada em matas de galeria do Centro-Oeste.\n\n📚 Fontes:\nFeddes Repertorium (Mayo & Andrade, 2013): https://cate-araceae.myspecies.info/sites/araceae.e-monocot.org/files/Mayo%20and%20Andrade%202014%20Monstera%20of%20Bahia%20printed%20version.pdf\n📷 Enrique Salazar (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "costela-de-adao-04",
+      "categoria": "curiosidade",
+      "curto": "No gênero Monstera, as raízes entram nos poros da casca e até em rachaduras de pedras e muros de concreto.",
+      "longo": "Assim o caule fica firme no suporte sem as raízes que abraçam o tronco, comuns nos filodendros. O lado do caule voltado para a árvore tem pouca clorofila e costuma ser verde-claro ou branco.",
+      "fontes": [
+        {
+          "titulo": "Phytotaxa (Croat et al., 2024)",
+          "url": "https://www.missouribotanicalgarden.org/Portals/0/staff/PDFs/croat/Monstera-Revision.pdf",
+          "trecho": "The roots are very effective at entering pores in the bark or even into cracks on rocks or concrete walls",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Croat et al. 2024, seção Ecology, sobre o gênero: 'without the presence of grappling roots so common to Philodendron'; 'The inner surface of the stem also has little development of chlorophyll and is typically pale green or white'"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/21333744/large.jpg",
+          "alt": "Uma costela-de-adão sobe colada ao tronco cinzento de uma árvore. A folha maior, verde-clara, tem vários furos ovais dos dois lados da nervura central, e embaixo aparecem outras folhas verde-escuras, com menos furos, num fundo de mata com cipós pendurados.\n\nFoto: B. Phalan (CC BY), via iNaturalist: https://www.inaturalist.org/observations/14354821"
+        },
+        "bluesky": {
+          "principal": "🌿 Costela-de-adão\n🔬 Monstera adansonii\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 No gênero Monstera, as raízes entram nos poros da casca e até em rachaduras de pedras e muros de concreto.",
+          "resposta": "📚 Fonte: Phytotaxa (Croat et al., 2024)\nhttps://www.missouribotanicalgarden.org/Portals/0/staff/PDFs/croat/Monstera-Revision.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/206267\n📷 B. Phalan (CC BY)"
+        },
+        "x": "🌿 Costela-de-adão (Monstera adansonii)\n\n💡 No gênero Monstera, as raízes entram nos poros da casca e até em rachaduras de pedras e muros de concreto.",
+        "threads": "🌿 Costela-de-adão\n🔬 Monstera adansonii\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Assim o caule fica firme no suporte sem as raízes que abraçam o tronco, comuns nos filodendros. O lado do caule voltado para a árvore tem pouca clorofila e costuma ser verde-claro ou branco.",
+        "mastodon": "🌿 Costela-de-adão\n🔬 Monstera adansonii\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Assim o caule fica firme no suporte sem as raízes que abraçam o tronco, comuns nos filodendros. O lado do caule voltado para a árvore tem pouca clorofila e costuma ser verde-claro ou branco.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌿 Costela-de-adão\n🔬 Monstera adansonii\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Assim o caule fica firme no suporte sem as raízes que abraçam o tronco, comuns nos filodendros. O lado do caule voltado para a árvore tem pouca clorofila e costuma ser verde-claro ou branco.\n\n📚 Fontes:\nPhytotaxa (Croat et al., 2024): https://www.missouribotanicalgarden.org/Portals/0/staff/PDFs/croat/Monstera-Revision.pdf\n📷 B. Phalan (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "costela-de-adao-05",
+      "categoria": "ciencia",
+      "curto": "Populações isoladas nos brejos do Ceará são tão diversas geneticamente quanto as da Amazônia e da Mata Atlântica.",
+      "longo": "Um estudo de 2007 analisou o DNA de 75 plantas de oito populações. As do Ceará são mais aparentadas às da Mata Atlântica que às da Amazônia e não mostraram perda de diversidade, apesar do isolamento. A população do Sul do Brasil foi a menos diversa.",
+      "fontes": [
+        {
+          "titulo": "Annals of Botany (Andrade et al., 2007)",
+          "url": "https://europepmc.org/article/MED/17823112",
+          "trecho": "The Ceará populations show no evidence of erosion of genetic diversity, although this was expected because of their isolation",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo de Andrade et al. 2007 (Annals of Botany, doi 10.1093/aob/mcm200) pela API da Europe PMC: marcadores AFLP, 75 indivíduos, 8 populações (Ceará, Mata Atlântica, Amazônia); trata a planta como var. klotzschiana"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/348165288/large.jpg",
+          "alt": "Vista de baixo de uma costela-de-adão grande enrolada no tronco de uma árvore, dentro da mata. Dezenas de folhas verde-escuras, recortadas e cheias de furos, formam uma copa densa em volta do tronco, alguns metros acima do chão.\n\nFoto: Alexandre Magno (CC BY), via iNaturalist: https://www.inaturalist.org/observations/197647966"
+        },
+        "bluesky": {
+          "principal": "🌿 Costela-de-adão\n🔬 Monstera adansonii\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Populações isoladas nos brejos do Ceará são tão diversas geneticamente quanto as da Amazônia e da Mata Atlântica.",
+          "resposta": "📚 Fonte: Annals of Botany (Andrade et al., 2007)\nhttps://europepmc.org/article/MED/17823112\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/206267\n📷 Alexandre Magno (CC BY)"
+        },
+        "x": "🌿 Costela-de-adão (Monstera adansonii)\n\n💡 Populações isoladas nos brejos do Ceará são tão diversas geneticamente quanto as da Amazônia e da Mata Atlântica.",
+        "threads": "🌿 Costela-de-adão\n🔬 Monstera adansonii\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Um estudo de 2007 analisou o DNA de 75 plantas de oito populações. As do Ceará são mais aparentadas às da Mata Atlântica que às da Amazônia e não mostraram perda de diversidade, apesar do isolamento. A população do Sul do Brasil foi a menos diversa.",
+        "mastodon": "🌿 Costela-de-adão\n🔬 Monstera adansonii\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Um estudo de 2007 analisou o DNA de 75 plantas de oito populações. As do Ceará são mais aparentadas às da Mata Atlântica que às da Amazônia e não mostraram perda de diversidade, apesar do isolamento. A população do Sul do Brasil foi a menos diversa.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌿 Costela-de-adão\n🔬 Monstera adansonii\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Um estudo de 2007 analisou o DNA de 75 plantas de oito populações. As do Ceará são mais aparentadas às da Mata Atlântica que às da Amazônia e não mostraram perda de diversidade, apesar do isolamento. A população do Sul do Brasil foi a menos diversa.\n\n📚 Fontes:\nAnnals of Botany (Andrade et al., 2007): https://europepmc.org/article/MED/17823112\n📷 Alexandre Magno (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "costela-de-adao-06",
+      "categoria": "cultura",
+      "curto": "O botânico francês Charles Plumier a ilustrou em 1693, com um nome em latim que fala de folhas grandes e furadas.",
+      "longo": "Plumier a chamou de Arum hederaceum amplis foliis perforatis. A ilustração dele é o tipo do nome Monstera adansonii, e esta é a espécie-tipo do gênero Monstera, a que serve de referência para o nome do gênero.",
+      "fontes": [
+        {
+          "titulo": "Phytotaxa (Croat et al., 2024)",
+          "url": "https://www.missouribotanicalgarden.org/Portals/0/staff/PDFs/croat/Monstera-Revision.pdf",
+          "trecho": "the French botanist Charles Plummier who illustrated Monstera adansonii Schott (1830: 1028), calling it Arum hederaceum amplis foliis perforates (Plumier 1693",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Croat et al. 2024, Introdução e tratamento do gênero ('Type:—Monstera adansonii Schott'); no tratamento da espécie, o tipo é a figura de Plumier, 1693 (lectótipo designado por Madison 1977). A tradução 'folhas grandes e furadas' de 'amplis foliis perforatis' é minha"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/240124443/large.jpeg",
+          "alt": "Planta no chão da mata, com folhas verdes e brilhantes sem furos e caules grossos verde-claros. No meio delas há três espigas de frutos claras, cor de creme, com a superfície formada por pequenos gomos.\n\nFoto: Enrique Salazar (CC BY), via iNaturalist: https://www.inaturalist.org/observations/140290937"
+        },
+        "bluesky": {
+          "principal": "🌿 Costela-de-adão\n🔬 Monstera adansonii\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 O botânico francês Charles Plumier a ilustrou em 1693, com um nome em latim que fala de folhas grandes e furadas.",
+          "resposta": "📚 Fonte: Phytotaxa (Croat et al., 2024)\nhttps://www.missouribotanicalgarden.org/Portals/0/staff/PDFs/croat/Monstera-Revision.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/206267\n📷 Enrique Salazar (CC BY)"
+        },
+        "x": "🌿 Costela-de-adão (Monstera adansonii)\n\n💡 O botânico francês Charles Plumier a ilustrou em 1693, com um nome em latim que fala de folhas grandes e furadas.",
+        "threads": "🌿 Costela-de-adão\n🔬 Monstera adansonii\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Plumier a chamou de Arum hederaceum amplis foliis perforatis. A ilustração dele é o tipo do nome Monstera adansonii, e esta é a espécie-tipo do gênero Monstera, a que serve de referência para o nome do gênero.",
+        "mastodon": "🌿 Costela-de-adão\n🔬 Monstera adansonii\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Plumier a chamou de Arum hederaceum amplis foliis perforatis. A ilustração dele é o tipo do nome Monstera adansonii, e esta é a espécie-tipo do gênero Monstera, a que serve de referência para o nome do gênero.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌿 Costela-de-adão\n🔬 Monstera adansonii\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Plumier a chamou de Arum hederaceum amplis foliis perforatis. A ilustração dele é o tipo do nome Monstera adansonii, e esta é a espécie-tipo do gênero Monstera, a que serve de referência para o nome do gênero.\n\n📚 Fontes:\nPhytotaxa (Croat et al., 2024): https://www.missouribotanicalgarden.org/Portals/0/staff/PDFs/croat/Monstera-Revision.pdf\n📷 Enrique Salazar (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "costela-de-adao-07",
+      "categoria": "aparencia",
+      "curto": "As folhas mudam com a idade: nas plantas jovens medem de 10 a 15 cm; nas adultas, até 65 cm.",
+      "longo": "Na descrição das plantas da América Central, os furos das folhas adultas podem existir ou não. Quando chegam até a borda, rasgam a folha, que fica com 2 a 5 lobos de cada lado.",
+      "fontes": [
+        {
+          "titulo": "Phytotaxa (Croat et al., 2024)",
+          "url": "https://www.missouribotanicalgarden.org/Portals/0/staff/PDFs/croat/Monstera-Revision.pdf",
+          "trecho": "margins entire or pinnatilobed (2–5 lobes per side), due to tearing of the fenestrations that extend to the margin",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Croat et al. 2024, descrição de M. adansonii (plantas da América Central, subsp. laniata): lâmina juvenil 10–15 × 5–10 cm; adulta 23–65 × 17–30 cm; 'fenestrations present or absent'"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/21333744/large.jpg",
+          "alt": "Uma costela-de-adão sobe colada ao tronco cinzento de uma árvore. A folha maior, verde-clara, tem vários furos ovais dos dois lados da nervura central, e embaixo aparecem outras folhas verde-escuras, com menos furos, num fundo de mata com cipós pendurados.\n\nFoto: B. Phalan (CC BY), via iNaturalist: https://www.inaturalist.org/observations/14354821"
+        },
+        "bluesky": {
+          "principal": "🌿 Costela-de-adão\n🔬 Monstera adansonii\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 As folhas mudam com a idade: nas plantas jovens medem de 10 a 15 cm; nas adultas, até 65 cm.",
+          "resposta": "📚 Fonte: Phytotaxa (Croat et al., 2024)\nhttps://www.missouribotanicalgarden.org/Portals/0/staff/PDFs/croat/Monstera-Revision.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/206267\n📷 B. Phalan (CC BY)"
+        },
+        "x": "🌿 Costela-de-adão (Monstera adansonii)\n\n💡 As folhas mudam com a idade: nas plantas jovens medem de 10 a 15 cm; nas adultas, até 65 cm.",
+        "threads": "🌿 Costela-de-adão\n🔬 Monstera adansonii\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Na descrição das plantas da América Central, os furos das folhas adultas podem existir ou não. Quando chegam até a borda, rasgam a folha, que fica com 2 a 5 lobos de cada lado.",
+        "mastodon": "🌿 Costela-de-adão\n🔬 Monstera adansonii\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Na descrição das plantas da América Central, os furos das folhas adultas podem existir ou não. Quando chegam até a borda, rasgam a folha, que fica com 2 a 5 lobos de cada lado.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌿 Costela-de-adão\n🔬 Monstera adansonii\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Na descrição das plantas da América Central, os furos das folhas adultas podem existir ou não. Quando chegam até a borda, rasgam a folha, que fica com 2 a 5 lobos de cada lado.\n\n📚 Fontes:\nPhytotaxa (Croat et al., 2024): https://www.missouribotanicalgarden.org/Portals/0/staff/PDFs/croat/Monstera-Revision.pdf\n📷 B. Phalan (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "costela-de-adao-08",
+      "categoria": "papel-ecologico",
+      "curto": "Na América Central, aves e um pequeno macaco já foram registrados espalhando suas sementes.",
+      "longo": "Na Costa Rica, a dispersão das sementes foi documentada pela ave Habia rubica. No Panamá, pela ave Thraupis episcopus e pelo sagui Saguinus geoffroyi.",
+      "fontes": [
+        {
+          "titulo": "Phytotaxa (Croat et al., 2024)",
+          "url": "https://www.missouribotanicalgarden.org/Portals/0/staff/PDFs/croat/Monstera-Revision.pdf",
+          "trecho": "documented seed dispersal of Monstera adansonii by birds such as Habia rubica (Vieillot 1817) in Costa Rica, and Thraupis episcopus (Linnaeus 1766) and the monkey Saguinus geoffroyi",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Croat et al. 2024, seção Frugivory and herbivory, citando Cedeño-Fonseca et al. 2020"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/348165288/large.jpg",
+          "alt": "Vista de baixo de uma costela-de-adão grande enrolada no tronco de uma árvore, dentro da mata. Dezenas de folhas verde-escuras, recortadas e cheias de furos, formam uma copa densa em volta do tronco, alguns metros acima do chão.\n\nFoto: Alexandre Magno (CC BY), via iNaturalist: https://www.inaturalist.org/observations/197647966"
+        },
+        "bluesky": {
+          "principal": "🌿 Costela-de-adão\n🔬 Monstera adansonii\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Na América Central, aves e um pequeno macaco já foram registrados espalhando suas sementes.",
+          "resposta": "📚 Fonte: Phytotaxa (Croat et al., 2024)\nhttps://www.missouribotanicalgarden.org/Portals/0/staff/PDFs/croat/Monstera-Revision.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/206267\n📷 Alexandre Magno (CC BY)"
+        },
+        "x": "🌿 Costela-de-adão (Monstera adansonii)\n\n💡 Na América Central, aves e um pequeno macaco já foram registrados espalhando suas sementes.",
+        "threads": "🌿 Costela-de-adão\n🔬 Monstera adansonii\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Na Costa Rica, a dispersão das sementes foi documentada pela ave Habia rubica. No Panamá, pela ave Thraupis episcopus e pelo sagui Saguinus geoffroyi.",
+        "mastodon": "🌿 Costela-de-adão\n🔬 Monstera adansonii\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Na Costa Rica, a dispersão das sementes foi documentada pela ave Habia rubica. No Panamá, pela ave Thraupis episcopus e pelo sagui Saguinus geoffroyi.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌿 Costela-de-adão\n🔬 Monstera adansonii\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Na Costa Rica, a dispersão das sementes foi documentada pela ave Habia rubica. No Panamá, pela ave Thraupis episcopus e pelo sagui Saguinus geoffroyi.\n\n📚 Fontes:\nPhytotaxa (Croat et al., 2024): https://www.missouribotanicalgarden.org/Portals/0/staff/PDFs/croat/Monstera-Revision.pdf\n📷 Alexandre Magno (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "costela-de-adao-09",
+      "categoria": "habitat",
+      "curto": "Sobe de 2 a 15 m pelos troncos, na sombra de matas úmidas e em plantações de cacau.",
+      "longo": "Na Bahia, a subespécie klotzschiana cresce em florestas úmidas, em geral secundárias. Na mata sombreada também forma populações no chão, que não florescem e mantêm a forma jovem.",
+      "fontes": [
+        {
+          "titulo": "Feddes Repertorium (Mayo & Andrade, 2013)",
+          "url": "https://cate-araceae.myspecies.info/sites/araceae.e-monocot.org/files/Mayo%20and%20Andrade%202014%20Monstera%20of%20Bahia%20printed%20version.pdf",
+          "trecho": "Climbing to 2–15 m on small to large tree trunks in shade of humid, usually secondary, forest and cacau plantations; forms non-flowering terrestrial populations with juvenile morphology",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Mayo & Andrade 2013, tratamento de M. adansonii subsp. klotzschiana, Habitat"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/240124443/large.jpeg",
+          "alt": "Planta no chão da mata, com folhas verdes e brilhantes sem furos e caules grossos verde-claros. No meio delas há três espigas de frutos claras, cor de creme, com a superfície formada por pequenos gomos.\n\nFoto: Enrique Salazar (CC BY), via iNaturalist: https://www.inaturalist.org/observations/140290937"
+        },
+        "bluesky": {
+          "principal": "🌿 Costela-de-adão\n🔬 Monstera adansonii\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Sobe de 2 a 15 m pelos troncos, na sombra de matas úmidas e em plantações de cacau.",
+          "resposta": "📚 Fonte: Feddes Repertorium (Mayo & Andrade, 2013)\nhttps://cate-araceae.myspecies.info/sites/araceae.e-monocot.org/files/Mayo%20and%20Andrade%202014%20Monstera%20of%20Bahia%20printed%20version.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/206267\n📷 Enrique Salazar (CC BY)"
+        },
+        "x": "🌿 Costela-de-adão (Monstera adansonii)\n\n💡 Sobe de 2 a 15 m pelos troncos, na sombra de matas úmidas e em plantações de cacau.",
+        "threads": "🌿 Costela-de-adão\n🔬 Monstera adansonii\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Na Bahia, a subespécie klotzschiana cresce em florestas úmidas, em geral secundárias. Na mata sombreada também forma populações no chão, que não florescem e mantêm a forma jovem.",
+        "mastodon": "🌿 Costela-de-adão\n🔬 Monstera adansonii\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Na Bahia, a subespécie klotzschiana cresce em florestas úmidas, em geral secundárias. Na mata sombreada também forma populações no chão, que não florescem e mantêm a forma jovem.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌿 Costela-de-adão\n🔬 Monstera adansonii\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Na Bahia, a subespécie klotzschiana cresce em florestas úmidas, em geral secundárias. Na mata sombreada também forma populações no chão, que não florescem e mantêm a forma jovem.\n\n📚 Fontes:\nFeddes Repertorium (Mayo & Andrade, 2013): https://cate-araceae.myspecies.info/sites/araceae.e-monocot.org/files/Mayo%20and%20Andrade%202014%20Monstera%20of%20Bahia%20printed%20version.pdf\n📷 Enrique Salazar (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "costela-de-adao-10",
+      "categoria": "curiosidade",
+      "curto": "Cultivada como planta de casa, é tóxica para pessoas e animais de estimação se for ingerida.",
+      "longo": "Ela tem cristais de oxalato de cálcio. Segundo a extensão da Universidade Estadual da Carolina do Norte, comer a planta pode causar inflamação da boca, da garganta, dos olhos e do trato digestivo, vômito, salivação e perda de apetite.",
+      "fontes": [
+        {
+          "titulo": "NC State Extension",
+          "url": "https://plants.ces.ncsu.edu/plants/monstera-adansonii/",
+          "trecho": "This plant is toxic to humans and pets if ingested.",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "ficha da planta no NC State Extension Plant Toolbox: 'Calcium oxalate crystals'; 'inflammation of the mouth, throat, eyes, and digestive tract, vomiting, drooling, and loss of appetite'"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/21333744/large.jpg",
+          "alt": "Uma costela-de-adão sobe colada ao tronco cinzento de uma árvore. A folha maior, verde-clara, tem vários furos ovais dos dois lados da nervura central, e embaixo aparecem outras folhas verde-escuras, com menos furos, num fundo de mata com cipós pendurados.\n\nFoto: B. Phalan (CC BY), via iNaturalist: https://www.inaturalist.org/observations/14354821"
+        },
+        "bluesky": {
+          "principal": "🌿 Costela-de-adão\n🔬 Monstera adansonii\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Cultivada como planta de casa, é tóxica para pessoas e animais de estimação se for ingerida.",
+          "resposta": "📚 Fonte: NC State Extension\nhttps://plants.ces.ncsu.edu/plants/monstera-adansonii/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/206267\n📷 B. Phalan (CC BY)"
+        },
+        "x": "🌿 Costela-de-adão (Monstera adansonii)\n\n💡 Cultivada como planta de casa, é tóxica para pessoas e animais de estimação se for ingerida.",
+        "threads": "🌿 Costela-de-adão\n🔬 Monstera adansonii\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Ela tem cristais de oxalato de cálcio. Segundo a extensão da Universidade Estadual da Carolina do Norte, comer a planta pode causar inflamação da boca, da garganta, dos olhos e do trato digestivo, vômito, salivação e perda de apetite.",
+        "mastodon": "🌿 Costela-de-adão\n🔬 Monstera adansonii\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Ela tem cristais de oxalato de cálcio. Segundo a extensão da Universidade Estadual da Carolina do Norte, comer a planta pode causar inflamação da boca, da garganta, dos olhos e do trato digestivo, vômito, salivação e perda de apetite.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌿 Costela-de-adão\n🔬 Monstera adansonii\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Ela tem cristais de oxalato de cálcio. Segundo a extensão da Universidade Estadual da Carolina do Norte, comer a planta pode causar inflamação da boca, da garganta, dos olhos e do trato digestivo, vômito, salivação e perda de apetite.\n\n📚 Fontes:\nNC State Extension: https://plants.ces.ncsu.edu/plants/monstera-adansonii/\n📷 B. Phalan (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "costela-de-adao-11",
+      "categoria": "ciencia",
+      "curto": "O número de furos nas folhas ajuda a separar suas subespécies: só pelas folhas, o acerto passou de 90%.",
+      "longo": "Num estudo de 2013 com exemplares de herbário da Bahia, a subespécie blanchetii teve mais furos nas folhas e um ângulo da base da folha maior que a klotzschiana.",
+      "fontes": [
+        {
+          "titulo": "Feddes Repertorium (Mayo & Andrade, 2013)",
+          "url": "https://cate-araceae.myspecies.info/sites/araceae.e-monocot.org/files/Mayo%20and%20Andrade%202014%20Monstera%20of%20Bahia%20printed%20version.pdf",
+          "trecho": "Discrimination on leaf characters alone was over 90% successful – subsp. blanchetii differs most significantly from subsp. klotzschiana in higher values for perforation number and leaf base angle",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Mayo & Andrade 2013, resumo (estudo morfométrico de exemplares de herbário)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/348165288/large.jpg",
+          "alt": "Vista de baixo de uma costela-de-adão grande enrolada no tronco de uma árvore, dentro da mata. Dezenas de folhas verde-escuras, recortadas e cheias de furos, formam uma copa densa em volta do tronco, alguns metros acima do chão.\n\nFoto: Alexandre Magno (CC BY), via iNaturalist: https://www.inaturalist.org/observations/197647966"
+        },
+        "bluesky": {
+          "principal": "🌿 Costela-de-adão\n🔬 Monstera adansonii\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 O número de furos nas folhas ajuda a separar suas subespécies: só pelas folhas, o acerto passou de 90%.",
+          "resposta": "📚 Fonte: Feddes Repertorium (Mayo & Andrade, 2013)\nhttps://cate-araceae.myspecies.info/sites/araceae.e-monocot.org/files/Mayo%20and%20Andrade%202014%20Monstera%20of%20Bahia%20printed%20version.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/206267\n📷 Alexandre Magno (CC BY)"
+        },
+        "x": "🌿 Costela-de-adão (Monstera adansonii)\n\n💡 O número de furos nas folhas ajuda a separar suas subespécies: só pelas folhas, o acerto passou de 90%.",
+        "threads": "🌿 Costela-de-adão\n🔬 Monstera adansonii\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Num estudo de 2013 com exemplares de herbário da Bahia, a subespécie blanchetii teve mais furos nas folhas e um ângulo da base da folha maior que a klotzschiana.",
+        "mastodon": "🌿 Costela-de-adão\n🔬 Monstera adansonii\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Num estudo de 2013 com exemplares de herbário da Bahia, a subespécie blanchetii teve mais furos nas folhas e um ângulo da base da folha maior que a klotzschiana.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌿 Costela-de-adão\n🔬 Monstera adansonii\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Num estudo de 2013 com exemplares de herbário da Bahia, a subespécie blanchetii teve mais furos nas folhas e um ângulo da base da folha maior que a klotzschiana.\n\n📚 Fontes:\nFeddes Repertorium (Mayo & Andrade, 2013): https://cate-araceae.myspecies.info/sites/araceae.e-monocot.org/files/Mayo%20and%20Andrade%202014%20Monstera%20of%20Bahia%20printed%20version.pdf\n📷 Alexandre Magno (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "costela-de-adao-12",
+      "categoria": "reproducao",
+      "curto": "No gênero Monstera, as flores têm traços de polinização por besouros e passam primeiro por uma fase feminina.",
+      "longo": "Do início da fase feminina até a fase masculina, quando o pólen é liberado, podem passar até 192 horas. Há poucas observações diretas de polinização no gênero.",
+      "fontes": [
+        {
+          "titulo": "Phytotaxa (Croat et al., 2024)",
+          "url": "https://www.missouribotanicalgarden.org/Portals/0/staff/PDFs/croat/Monstera-Revision.pdf",
+          "trecho": "most species have a syndrome that certainly suggests pollination by beetles [...] The development of the spathe from the female anthesis to the male phase can last up to 192 hours",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Croat et al. 2024, seção Floral and pollination biology, sobre o gênero ('While few observations have been made on pollination of Monstera'; 'The flowers are protogynous')"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/240124443/large.jpeg",
+          "alt": "Planta no chão da mata, com folhas verdes e brilhantes sem furos e caules grossos verde-claros. No meio delas há três espigas de frutos claras, cor de creme, com a superfície formada por pequenos gomos.\n\nFoto: Enrique Salazar (CC BY), via iNaturalist: https://www.inaturalist.org/observations/140290937"
+        },
+        "bluesky": {
+          "principal": "🌿 Costela-de-adão\n🔬 Monstera adansonii\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 No gênero Monstera, as flores têm traços de polinização por besouros e passam primeiro por uma fase feminina.",
+          "resposta": "📚 Fonte: Phytotaxa (Croat et al., 2024)\nhttps://www.missouribotanicalgarden.org/Portals/0/staff/PDFs/croat/Monstera-Revision.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/206267\n📷 Enrique Salazar (CC BY)"
+        },
+        "x": "🌿 Costela-de-adão (Monstera adansonii)\n\n💡 No gênero Monstera, as flores têm traços de polinização por besouros e passam primeiro por uma fase feminina.",
+        "threads": "🌿 Costela-de-adão\n🔬 Monstera adansonii\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Do início da fase feminina até a fase masculina, quando o pólen é liberado, podem passar até 192 horas. Há poucas observações diretas de polinização no gênero.",
+        "mastodon": "🌿 Costela-de-adão\n🔬 Monstera adansonii\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Do início da fase feminina até a fase masculina, quando o pólen é liberado, podem passar até 192 horas. Há poucas observações diretas de polinização no gênero.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌿 Costela-de-adão\n🔬 Monstera adansonii\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Do início da fase feminina até a fase masculina, quando o pólen é liberado, podem passar até 192 horas. Há poucas observações diretas de polinização no gênero.\n\n📚 Fontes:\nPhytotaxa (Croat et al., 2024): https://www.missouribotanicalgarden.org/Portals/0/staff/PDFs/croat/Monstera-Revision.pdf\n📷 Enrique Salazar (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "costela-de-adao-13",
+      "categoria": "cultura",
+      "curto": "Na Bahia ela também é chamada de banana-de-macaco, imbé e sapata-rota.",
+      "longo": "Os nomes foram registrados por pesquisadores do Jardim Botânico de Kew e da Universidade Federal do Piauí numa revisão das Monstera da Bahia, ao lado de costela-de-adão.",
+      "fontes": [
+        {
+          "titulo": "Feddes Repertorium (Mayo & Andrade, 2013)",
+          "url": "https://cate-araceae.myspecies.info/sites/araceae.e-monocot.org/files/Mayo%20and%20Andrade%202014%20Monstera%20of%20Bahia%20printed%20version.pdf",
+          "trecho": "Common Names: banana de macaco, costela de adão, sapata rota.",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Mayo & Andrade 2013: subsp. klotzschiana 'banana de macaco, costela de adão, sapata rota'; subsp. blanchetii 'banana de macaco, costela de adão, imbé'. Autores do Herbário de Kew e da UFPI"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/21333744/large.jpg",
+          "alt": "Uma costela-de-adão sobe colada ao tronco cinzento de uma árvore. A folha maior, verde-clara, tem vários furos ovais dos dois lados da nervura central, e embaixo aparecem outras folhas verde-escuras, com menos furos, num fundo de mata com cipós pendurados.\n\nFoto: B. Phalan (CC BY), via iNaturalist: https://www.inaturalist.org/observations/14354821"
+        },
+        "bluesky": {
+          "principal": "🌿 Costela-de-adão\n🔬 Monstera adansonii\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Na Bahia ela também é chamada de banana-de-macaco, imbé e sapata-rota.",
+          "resposta": "📚 Fonte: Feddes Repertorium (Mayo & Andrade, 2013)\nhttps://cate-araceae.myspecies.info/sites/araceae.e-monocot.org/files/Mayo%20and%20Andrade%202014%20Monstera%20of%20Bahia%20printed%20version.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/206267\n📷 B. Phalan (CC BY)"
+        },
+        "x": "🌿 Costela-de-adão (Monstera adansonii)\n\n💡 Na Bahia ela também é chamada de banana-de-macaco, imbé e sapata-rota.",
+        "threads": "🌿 Costela-de-adão\n🔬 Monstera adansonii\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Os nomes foram registrados por pesquisadores do Jardim Botânico de Kew e da Universidade Federal do Piauí numa revisão das Monstera da Bahia, ao lado de costela-de-adão.",
+        "mastodon": "🌿 Costela-de-adão\n🔬 Monstera adansonii\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Os nomes foram registrados por pesquisadores do Jardim Botânico de Kew e da Universidade Federal do Piauí numa revisão das Monstera da Bahia, ao lado de costela-de-adão.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌿 Costela-de-adão\n🔬 Monstera adansonii\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Os nomes foram registrados por pesquisadores do Jardim Botânico de Kew e da Universidade Federal do Piauí numa revisão das Monstera da Bahia, ao lado de costela-de-adão.\n\n📚 Fontes:\nFeddes Repertorium (Mayo & Andrade, 2013): https://cate-araceae.myspecies.info/sites/araceae.e-monocot.org/files/Mayo%20and%20Andrade%202014%20Monstera%20of%20Bahia%20printed%20version.pdf\n📷 B. Phalan (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "costela-de-adao-14",
+      "categoria": "conservacao",
+      "curto": "A diversidade das plantas dos brejos do Ceará reforça a importância de conservar essas florestas, que estão ameaçadas.",
+      "longo": "No estudo de 2007, as duas populações isoladas do Ceará eram geneticamente diferentes entre si. Para os autores, essa diferenciação e a diversidade relativamente alta reforçam a importância de conservar as florestas de brejo.",
+      "fontes": [
+        {
+          "titulo": "Annals of Botany (Andrade et al., 2007)",
+          "url": "https://europepmc.org/article/MED/17823112",
+          "trecho": "Their genetic differentiation and relatively high diversity reinforce the importance of conserving the endangered brejo forests",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo de Andrade et al. 2007 pela API da Europe PMC (Conclusions; pairwise PhiPT = 0,137 entre as duas populações do Ceará)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/348165288/large.jpg",
+          "alt": "Vista de baixo de uma costela-de-adão grande enrolada no tronco de uma árvore, dentro da mata. Dezenas de folhas verde-escuras, recortadas e cheias de furos, formam uma copa densa em volta do tronco, alguns metros acima do chão.\n\nFoto: Alexandre Magno (CC BY), via iNaturalist: https://www.inaturalist.org/observations/197647966"
+        },
+        "bluesky": {
+          "principal": "🌿 Costela-de-adão\n🔬 Monstera adansonii\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 A diversidade das plantas dos brejos do Ceará reforça a importância de conservar essas florestas, que estão ameaçadas.",
+          "resposta": "📚 Fonte: Annals of Botany (Andrade et al., 2007)\nhttps://europepmc.org/article/MED/17823112\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/206267\n📷 Alexandre Magno (CC BY)"
+        },
+        "x": "🌿 Costela-de-adão (Monstera adansonii)\n\n💡 A diversidade das plantas dos brejos do Ceará reforça a importância de conservar essas florestas, que estão ameaçadas.",
+        "threads": "🌿 Costela-de-adão\n🔬 Monstera adansonii\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 No estudo de 2007, as duas populações isoladas do Ceará eram geneticamente diferentes entre si. Para os autores, essa diferenciação e a diversidade relativamente alta reforçam a importância de conservar as florestas de brejo.",
+        "mastodon": "🌿 Costela-de-adão\n🔬 Monstera adansonii\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 No estudo de 2007, as duas populações isoladas do Ceará eram geneticamente diferentes entre si. Para os autores, essa diferenciação e a diversidade relativamente alta reforçam a importância de conservar as florestas de brejo.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌿 Costela-de-adão\n🔬 Monstera adansonii\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 No estudo de 2007, as duas populações isoladas do Ceará eram geneticamente diferentes entre si. Para os autores, essa diferenciação e a diversidade relativamente alta reforçam a importância de conservar as florestas de brejo.\n\n📚 Fontes:\nAnnals of Botany (Andrade et al., 2007): https://europepmc.org/article/MED/17823112\n📷 Alexandre Magno (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "costela-de-adao-15",
+      "categoria": "reproducao",
+      "curto": "Na Bahia, dá frutos o ano inteiro, e as flores aparecem entre dezembro e abril.",
+      "longo": "Esse é o calendário da subespécie klotzschiana. Na subespécie blanchetii, a floração vai de outubro a abril, e os frutos também aparecem o ano todo. Os frutos maduros são brancos.",
+      "fontes": [
+        {
+          "titulo": "Feddes Repertorium (Mayo & Andrade, 2013)",
+          "url": "https://cate-araceae.myspecies.info/sites/araceae.e-monocot.org/files/Mayo%20and%20Andrade%202014%20Monstera%20of%20Bahia%20printed%20version.pdf",
+          "trecho": "Phenology: flowering from December to April, fruiting throughout the year.",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Mayo & Andrade 2013, Phenology das duas subespécies ('flowering from October to April, fruiting throughout the year' na blanchetii); frutos: 'white when mature' e 'mature berries white'"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/240124443/large.jpeg",
+          "alt": "Planta no chão da mata, com folhas verdes e brilhantes sem furos e caules grossos verde-claros. No meio delas há três espigas de frutos claras, cor de creme, com a superfície formada por pequenos gomos.\n\nFoto: Enrique Salazar (CC BY), via iNaturalist: https://www.inaturalist.org/observations/140290937"
+        },
+        "bluesky": {
+          "principal": "🌿 Costela-de-adão\n🔬 Monstera adansonii\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Na Bahia, dá frutos o ano inteiro, e as flores aparecem entre dezembro e abril.",
+          "resposta": "📚 Fonte: Feddes Repertorium (Mayo & Andrade, 2013)\nhttps://cate-araceae.myspecies.info/sites/araceae.e-monocot.org/files/Mayo%20and%20Andrade%202014%20Monstera%20of%20Bahia%20printed%20version.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/206267\n📷 Enrique Salazar (CC BY)"
+        },
+        "x": "🌿 Costela-de-adão (Monstera adansonii)\n\n💡 Na Bahia, dá frutos o ano inteiro, e as flores aparecem entre dezembro e abril.",
+        "threads": "🌿 Costela-de-adão\n🔬 Monstera adansonii\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Esse é o calendário da subespécie klotzschiana. Na subespécie blanchetii, a floração vai de outubro a abril, e os frutos também aparecem o ano todo. Os frutos maduros são brancos.",
+        "mastodon": "🌿 Costela-de-adão\n🔬 Monstera adansonii\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Esse é o calendário da subespécie klotzschiana. Na subespécie blanchetii, a floração vai de outubro a abril, e os frutos também aparecem o ano todo. Os frutos maduros são brancos.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌿 Costela-de-adão\n🔬 Monstera adansonii\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Esse é o calendário da subespécie klotzschiana. Na subespécie blanchetii, a floração vai de outubro a abril, e os frutos também aparecem o ano todo. Os frutos maduros são brancos.\n\n📚 Fontes:\nFeddes Repertorium (Mayo & Andrade, 2013): https://cate-araceae.myspecies.info/sites/araceae.e-monocot.org/files/Mayo%20and%20Andrade%202014%20Monstera%20of%20Bahia%20printed%20version.pdf\n📷 Enrique Salazar (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "costela-de-adao-16",
+      "categoria": "aparencia",
+      "curto": "Na floração, uma planta pode ter de 4 a 8 inflorescências ao mesmo tempo, com espata branca por dentro.",
+      "longo": "Na descrição das plantas da América Central, a espata, folha modificada que envolve as flores, mede de 13 a 20 cm e é branca por dentro na floração. O espádice, onde ficam as flores, é amarelo-creme.",
+      "fontes": [
+        {
+          "titulo": "Phytotaxa (Croat et al., 2024)",
+          "url": "https://www.missouribotanicalgarden.org/Portals/0/staff/PDFs/croat/Monstera-Revision.pdf",
+          "trecho": "INFLORESCENCES on ascending and pendent stems, 4–8 simultaneously at the flowering season",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Croat et al. 2024, descrição de M. adansonii: 'white internally at anthesis, 13–20 × 5–14 cm'; 'spadix ... cream-yellowish at anthesis'"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/21333744/large.jpg",
+          "alt": "Uma costela-de-adão sobe colada ao tronco cinzento de uma árvore. A folha maior, verde-clara, tem vários furos ovais dos dois lados da nervura central, e embaixo aparecem outras folhas verde-escuras, com menos furos, num fundo de mata com cipós pendurados.\n\nFoto: B. Phalan (CC BY), via iNaturalist: https://www.inaturalist.org/observations/14354821"
+        },
+        "bluesky": {
+          "principal": "🌿 Costela-de-adão\n🔬 Monstera adansonii\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Na floração, uma planta pode ter de 4 a 8 inflorescências ao mesmo tempo, com espata branca por dentro.",
+          "resposta": "📚 Fonte: Phytotaxa (Croat et al., 2024)\nhttps://www.missouribotanicalgarden.org/Portals/0/staff/PDFs/croat/Monstera-Revision.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/206267\n📷 B. Phalan (CC BY)"
+        },
+        "x": "🌿 Costela-de-adão (Monstera adansonii)\n\n💡 Na floração, uma planta pode ter de 4 a 8 inflorescências ao mesmo tempo, com espata branca por dentro.",
+        "threads": "🌿 Costela-de-adão\n🔬 Monstera adansonii\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Na descrição das plantas da América Central, a espata, folha modificada que envolve as flores, mede de 13 a 20 cm e é branca por dentro na floração. O espádice, onde ficam as flores, é amarelo-creme.",
+        "mastodon": "🌿 Costela-de-adão\n🔬 Monstera adansonii\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Na descrição das plantas da América Central, a espata, folha modificada que envolve as flores, mede de 13 a 20 cm e é branca por dentro na floração. O espádice, onde ficam as flores, é amarelo-creme.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌿 Costela-de-adão\n🔬 Monstera adansonii\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Na descrição das plantas da América Central, a espata, folha modificada que envolve as flores, mede de 13 a 20 cm e é branca por dentro na floração. O espádice, onde ficam as flores, é amarelo-creme.\n\n📚 Fontes:\nPhytotaxa (Croat et al., 2024): https://www.missouribotanicalgarden.org/Portals/0/staff/PDFs/croat/Monstera-Revision.pdf\n📷 B. Phalan (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "costela-de-adao-17",
+      "categoria": "ciencia",
+      "curto": "Varia tanto de forma que um botânico sugeriu que isso vem de cruzamentos entre suas variedades e outras espécies.",
+      "longo": "Na revisão do gênero de 1977, Madison reconheceu três variedades e levantou essa hipótese. Num estudo de 2013, elas passaram a ser tratadas como subespécies.",
+      "fontes": [
+        {
+          "titulo": "Feddes Repertorium (Mayo & Andrade, 2013)",
+          "url": "https://cate-araceae.myspecies.info/sites/araceae.e-monocot.org/files/Mayo%20and%20Andrade%202014%20Monstera%20of%20Bahia%20printed%20version.pdf",
+          "trecho": "conjectured that this had resulted from hybridization between the three varieties and introgression with other species of Section Monstera",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Mayo & Andrade 2013, Introdução: 'Madison recognized and discussed the great morphological variability of M. adansonii'; 'we treat these taxa as subspecies in the present study'"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/348165288/large.jpg",
+          "alt": "Vista de baixo de uma costela-de-adão grande enrolada no tronco de uma árvore, dentro da mata. Dezenas de folhas verde-escuras, recortadas e cheias de furos, formam uma copa densa em volta do tronco, alguns metros acima do chão.\n\nFoto: Alexandre Magno (CC BY), via iNaturalist: https://www.inaturalist.org/observations/197647966"
+        },
+        "bluesky": {
+          "principal": "🌿 Costela-de-adão\n🔬 Monstera adansonii\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Varia tanto de forma que um botânico sugeriu que isso vem de cruzamentos entre suas variedades e outras espécies.",
+          "resposta": "📚 Fonte: Feddes Repertorium (Mayo & Andrade, 2013)\nhttps://cate-araceae.myspecies.info/sites/araceae.e-monocot.org/files/Mayo%20and%20Andrade%202014%20Monstera%20of%20Bahia%20printed%20version.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/206267\n📷 Alexandre Magno (CC BY)"
+        },
+        "x": "🌿 Costela-de-adão (Monstera adansonii)\n\n💡 Varia tanto de forma que um botânico sugeriu que isso vem de cruzamentos entre suas variedades e outras espécies.",
+        "threads": "🌿 Costela-de-adão\n🔬 Monstera adansonii\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Na revisão do gênero de 1977, Madison reconheceu três variedades e levantou essa hipótese. Num estudo de 2013, elas passaram a ser tratadas como subespécies.",
+        "mastodon": "🌿 Costela-de-adão\n🔬 Monstera adansonii\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Na revisão do gênero de 1977, Madison reconheceu três variedades e levantou essa hipótese. Num estudo de 2013, elas passaram a ser tratadas como subespécies.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌿 Costela-de-adão\n🔬 Monstera adansonii\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Na revisão do gênero de 1977, Madison reconheceu três variedades e levantou essa hipótese. Num estudo de 2013, elas passaram a ser tratadas como subespécies.\n\n📚 Fontes:\nFeddes Repertorium (Mayo & Andrade, 2013): https://cate-araceae.myspecies.info/sites/araceae.e-monocot.org/files/Mayo%20and%20Andrade%202014%20Monstera%20of%20Bahia%20printed%20version.pdf\n📷 Alexandre Magno (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "costela-de-adao-18",
+      "categoria": "cultura",
+      "curto": "É uma planta de interior popular, conhecida em inglês como Swiss cheese plant e five hole plant.",
+      "longo": "Em vaso, com tutor ou estaca de musgo, pode chegar a cerca de 1 a 2,4 m de altura. Ao ar livre, pode crescer de 3 a 4 m.",
+      "fontes": [
+        {
+          "titulo": "NC State Extension",
+          "url": "https://plants.ces.ncsu.edu/plants/monstera-adansonii/",
+          "trecho": "The Swiss Cheese Plant is a very popular indoor plant, and is primarily used as a tropical ornamental.",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "NC State Extension Plant Toolbox: nomes 'Five Hole Plant', 'Swiss Cheese Plant'; 'an Indoors plant can reach up to 3 to 8 feet tall'; 'It can grow 10 to 13 feet when grown outdoors' (conversão para metros feita por mim)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/240124443/large.jpeg",
+          "alt": "Planta no chão da mata, com folhas verdes e brilhantes sem furos e caules grossos verde-claros. No meio delas há três espigas de frutos claras, cor de creme, com a superfície formada por pequenos gomos.\n\nFoto: Enrique Salazar (CC BY), via iNaturalist: https://www.inaturalist.org/observations/140290937"
+        },
+        "bluesky": {
+          "principal": "🌿 Costela-de-adão\n🔬 Monstera adansonii\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 É uma planta de interior popular, conhecida em inglês como Swiss cheese plant e five hole plant.",
+          "resposta": "📚 Fonte: NC State Extension\nhttps://plants.ces.ncsu.edu/plants/monstera-adansonii/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/206267\n📷 Enrique Salazar (CC BY)"
+        },
+        "x": "🌿 Costela-de-adão (Monstera adansonii)\n\n💡 É uma planta de interior popular, conhecida em inglês como Swiss cheese plant e five hole plant.",
+        "threads": "🌿 Costela-de-adão\n🔬 Monstera adansonii\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Em vaso, com tutor ou estaca de musgo, pode chegar a cerca de 1 a 2,4 m de altura. Ao ar livre, pode crescer de 3 a 4 m.",
+        "mastodon": "🌿 Costela-de-adão\n🔬 Monstera adansonii\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Em vaso, com tutor ou estaca de musgo, pode chegar a cerca de 1 a 2,4 m de altura. Ao ar livre, pode crescer de 3 a 4 m.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌿 Costela-de-adão\n🔬 Monstera adansonii\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Em vaso, com tutor ou estaca de musgo, pode chegar a cerca de 1 a 2,4 m de altura. Ao ar livre, pode crescer de 3 a 4 m.\n\n📚 Fontes:\nNC State Extension: https://plants.ces.ncsu.edu/plants/monstera-adansonii/\n📷 Enrique Salazar (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "costela-de-adao-19",
+      "categoria": "conservacao",
+      "curto": "Uma de suas subespécies, a blanchetii, ficou como quase ameaçada na Bahia numa avaliação preliminar.",
+      "longo": "A avaliação, de 2013, usou 27 exemplares de 19 localidades. Pela extensão de ocorrência, a subespécie ficou como quase ameaçada; pela área ocupada, como pouco preocupante. No Brasil, foi registrada na Bahia, no Espírito Santo e em Pernambuco.",
+      "fontes": [
+        {
+          "titulo": "Feddes Repertorium (Mayo & Andrade, 2013)",
+          "url": "https://cate-araceae.myspecies.info/sites/araceae.e-monocot.org/files/Mayo%20and%20Andrade%202014%20Monstera%20of%20Bahia%20printed%20version.pdf",
+          "trecho": "Extent of Occurrence: Near Threatened (NT); Area of Occupancy: Least Concern (LC). Based on 27 specimens from 19 localities.",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Mayo & Andrade 2013, tratamento de M. adansonii subsp. blanchetii ('Brazil: Bahia, Espírito Santo and Pernambuco states. Altitude: 0–100 m'). Não há avaliação nacional da espécie"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/21333744/large.jpg",
+          "alt": "Uma costela-de-adão sobe colada ao tronco cinzento de uma árvore. A folha maior, verde-clara, tem vários furos ovais dos dois lados da nervura central, e embaixo aparecem outras folhas verde-escuras, com menos furos, num fundo de mata com cipós pendurados.\n\nFoto: B. Phalan (CC BY), via iNaturalist: https://www.inaturalist.org/observations/14354821"
+        },
+        "bluesky": {
+          "principal": "🌿 Costela-de-adão\n🔬 Monstera adansonii\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Uma de suas subespécies, a blanchetii, ficou como quase ameaçada na Bahia numa avaliação preliminar.",
+          "resposta": "📚 Fonte: Feddes Repertorium (Mayo & Andrade, 2013)\nhttps://cate-araceae.myspecies.info/sites/araceae.e-monocot.org/files/Mayo%20and%20Andrade%202014%20Monstera%20of%20Bahia%20printed%20version.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/206267\n📷 B. Phalan (CC BY)"
+        },
+        "x": "🌿 Costela-de-adão (Monstera adansonii)\n\n💡 Uma de suas subespécies, a blanchetii, ficou como quase ameaçada na Bahia numa avaliação preliminar.",
+        "threads": "🌿 Costela-de-adão\n🔬 Monstera adansonii\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 A avaliação, de 2013, usou 27 exemplares de 19 localidades. Pela extensão de ocorrência, a subespécie ficou como quase ameaçada; pela área ocupada, como pouco preocupante. No Brasil, foi registrada na Bahia, no Espírito Santo e em Pernambuco.",
+        "mastodon": "🌿 Costela-de-adão\n🔬 Monstera adansonii\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 A avaliação, de 2013, usou 27 exemplares de 19 localidades. Pela extensão de ocorrência, a subespécie ficou como quase ameaçada; pela área ocupada, como pouco preocupante. No Brasil, foi registrada na Bahia, no Espírito Santo e em Pernambuco.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌿 Costela-de-adão\n🔬 Monstera adansonii\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 A avaliação, de 2013, usou 27 exemplares de 19 localidades. Pela extensão de ocorrência, a subespécie ficou como quase ameaçada; pela área ocupada, como pouco preocupante. No Brasil, foi registrada na Bahia, no Espírito Santo e em Pernambuco.\n\n📚 Fontes:\nFeddes Repertorium (Mayo & Andrade, 2013): https://cate-araceae.myspecies.info/sites/araceae.e-monocot.org/files/Mayo%20and%20Andrade%202014%20Monstera%20of%20Bahia%20printed%20version.pdf\n📷 B. Phalan (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "costela-de-adao-20",
+      "categoria": "habitat",
+      "curto": "É nativa de quatro biomas brasileiros, da Amazônia à Caatinga, e tem registros em 18 estados.",
+      "longo": "Segundo a Flora e Funga do Brasil, é uma trepadeira hemiepífita de florestas ombrófilas, florestas estacionais semideciduais e áreas alteradas pelo ser humano, nos domínios Amazônia, Caatinga, Cerrado e Mata Atlântica.",
+      "fontes": [
+        {
+          "titulo": "Flora e Funga do Brasil",
+          "url": "http://reflora.jbrj.gov.br/reflora/listaBrasil/FichaPublicaTaxonUC/FichaPublicaTaxonUC.do?id=FB5010",
+          "trecho": "\"habitat\":[\"Hemiepífita\"],\"vegetationType\":[\"Área Antrópica\",\"Floresta Estacional Semidecidual\",\"Floresta Ombrófila (= Floresta Pluvial)\"]",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "dados da Flora e Funga do Brasil (FB5010) na cópia local do DwC-A do IPT do JBRJ (fontes/jbrj-cache/flora: speciesprofile e distribution): nativa, não endêmica, 18 UFs (AC, AL, AM, AP, BA, CE, ES, MG, MT, PA, PB, PE, PR, RJ, RR, SC, SE, SP)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/348165288/large.jpg",
+          "alt": "Vista de baixo de uma costela-de-adão grande enrolada no tronco de uma árvore, dentro da mata. Dezenas de folhas verde-escuras, recortadas e cheias de furos, formam uma copa densa em volta do tronco, alguns metros acima do chão.\n\nFoto: Alexandre Magno (CC BY), via iNaturalist: https://www.inaturalist.org/observations/197647966"
+        },
+        "bluesky": {
+          "principal": "🌿 Costela-de-adão\n🔬 Monstera adansonii\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 É nativa de quatro biomas brasileiros, da Amazônia à Caatinga, e tem registros em 18 estados.",
+          "resposta": "📚 Fonte: Flora e Funga do Brasil\nhttp://reflora.jbrj.gov.br/reflora/listaBrasil/FichaPublicaTaxonUC/FichaPublicaTaxonUC.do?id=FB5010\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/206267\n📷 Alexandre Magno (CC BY)"
+        },
+        "x": "🌿 Costela-de-adão (Monstera adansonii)\n\n💡 É nativa de quatro biomas brasileiros, da Amazônia à Caatinga, e tem registros em 18 estados.",
+        "threads": "🌿 Costela-de-adão\n🔬 Monstera adansonii\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Segundo a Flora e Funga do Brasil, é uma trepadeira hemiepífita de florestas ombrófilas, florestas estacionais semideciduais e áreas alteradas pelo ser humano, nos domínios Amazônia, Caatinga, Cerrado e Mata Atlântica.",
+        "mastodon": "🌿 Costela-de-adão\n🔬 Monstera adansonii\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Segundo a Flora e Funga do Brasil, é uma trepadeira hemiepífita de florestas ombrófilas, florestas estacionais semideciduais e áreas alteradas pelo ser humano, nos domínios Amazônia, Caatinga, Cerrado e Mata Atlântica.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌿 Costela-de-adão\n🔬 Monstera adansonii\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Segundo a Flora e Funga do Brasil, é uma trepadeira hemiepífita de florestas ombrófilas, florestas estacionais semideciduais e áreas alteradas pelo ser humano, nos domínios Amazônia, Caatinga, Cerrado e Mata Atlântica.\n\n📚 Fontes:\nFlora e Funga do Brasil: http://reflora.jbrj.gov.br/reflora/listaBrasil/FichaPublicaTaxonUC/FichaPublicaTaxonUC.do?id=FB5010\n📷 Alexandre Magno (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    }
+  ],
+  "atualizado_em": "2026-12-10",
+  "inaturalist_taxon_id": 206267
+}

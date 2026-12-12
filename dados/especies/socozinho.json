@@ -1,0 +1,597 @@
+{
+  "id": "socozinho",
+  "nome": "socozinho",
+  "artigo": "o",
+  "cientifico": "Butorides striata",
+  "grupo": "ave",
+  "emoji": "🐦",
+  "tipo": "conhecida",
+  "outros_nomes": [
+    "socó-estudante",
+    "soco-í",
+    "socó-mirim",
+    "maria-mole",
+    "ana-velha",
+    "socó-tripa"
+  ],
+  "biomas": [
+    "Amazônia",
+    "Caatinga",
+    "Cerrado",
+    "Mata Atlântica",
+    "Pampa",
+    "Pantanal",
+    "Marinho-costeiro"
+  ],
+  "endemica_brasil": false,
+  "status_brasil": {
+    "sigla": "LC",
+    "fonte": {
+      "titulo": "ICMBio – Livro Vermelho (via SiBBr)",
+      "url": "https://specieslist.sibbr.gov.br/speciesListItem/list/drt1572557301581"
+    },
+    "nota": "Pouco Preocupante (LC) na avaliação nacional do ICMBio de 2014, conferida em 10/12/2026 na cópia local da lista do SiBBr (fontes/sibbr-cache/drt1572557301581.json: 'Butorides striata (Linnaeus, 1758)', nome 'socozinho', status LC, ano 2014). Não consta da Portaria MMA 1.704/2026 (busca por 'Butorides' no texto extraído do Anexo I). Biomas: o WikiAves diz que ocorre em todo o Brasil, em qualquer lugar com água, no interior e nos manguezais, e Almeida et al. (2012) dizem que é comum em todo o território brasileiro; não achei lista oficial por bioma, então os 7 vêm dessas frases gerais. Espécie de distribuição quase mundial (Américas, África, Ásia, Austrália, ilhas do Pacífico), por isso não é endêmica. Outros nomes vêm do WikiAves (fonte colaborativa); deixei de fora 'socó-criminoso' e 'socó-mijão'."
+  },
+  "inaturalist_taxon_id": 62528,
+  "fotos": [
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/498320908/large.jpg",
+      "autor": "filipeprates",
+      "licenca": "cc0",
+      "link": "https://www.inaturalist.org/observations/277525194",
+      "largura": 1153,
+      "altura": 2048,
+      "descricao": "Um socozinho jovem, de pescoço listrado de marrom e branco, aparece de frente entre folhas enormes e redondas de uma planta aquática, com as bordas viradas para cima."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/94367878/large.jpeg",
+      "autor": "Helio Lourencini",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/59077844",
+      "largura": 2048,
+      "altura": 1536,
+      "descricao": "Um socozinho adulto, de costas cinza-azuladas e pescoço castanho, anda agachado na beira lamacenta de um corpo d'água, com o bico longo apontado para a água."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/497071422/large.jpg",
+      "autor": "Diogo Luiz",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/276818253",
+      "largura": 2000,
+      "altura": 1333,
+      "descricao": "Um socozinho adulto se inclina para a frente num galho seco, com o bico apontado para baixo. Tem o alto da cabeça escuro, olho amarelo, asas cinza-esverdeadas e pernas alaranjadas."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/597314557/large.jpg",
+      "autor": "Luciano Silveira",
+      "licenca": "cc-by-sa",
+      "link": "https://www.inaturalist.org/observations/329512936",
+      "largura": 2048,
+      "altura": 1365,
+      "descricao": "Um socozinho pousado num galho baixo sobre a água agitada pela chuva, parcialmente coberto por ramos desfocados. Tem o alto da cabeça escuro, olho alaranjado e pescoço castanho."
+    }
+  ],
+  "fatos": [
+    {
+      "id": "socozinho-01",
+      "categoria": "comportamento",
+      "curto": "Pesca com isca: usa objetos e até bichos vivos para atrair peixes até o alcance do bico.",
+      "longo": "A pesca com isca do socozinho já foi descrita em vários estudos. Mas nem todo indivíduo faz isso, segundo observações do zoólogo Ivan Sazima.",
+      "fontes": [
+        {
+          "titulo": "Biota Neotropica (Sazima, 2008)",
+          "url": "https://www.scielo.br/j/bn/a/WdLbyWBcZfCm7F5mZQqXVxx/?lang=en"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Sazima 2008: \"the Green Heron is known for bait-fishing\" (cita Sisson 1974, Higuchi 1986, Sazima 2007) e \"known to manipulate inanimate and living objects to lure fish\"; nem todos os indivíduos usam isca (obs. pessoais) | validador: conferido na fonte"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/498320908/large.jpg",
+          "alt": "Um socozinho jovem, de pescoço listrado de marrom e branco, aparece de frente entre folhas enormes e redondas de uma planta aquática, com as bordas viradas para cima.\n\nFoto: filipeprates (CC0), via iNaturalist: https://www.inaturalist.org/observations/277525194"
+        },
+        "bluesky": {
+          "principal": "🐦 Socozinho\n🔬 Butorides striata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Pesca com isca: usa objetos e até bichos vivos para atrair peixes até o alcance do bico.",
+          "resposta": "📚 Fonte: Biota Neotropica (Sazima, 2008)\nhttps://www.scielo.br/j/bn/a/WdLbyWBcZfCm7F5mZQqXVxx/?lang=en\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/62528\n📷 filipeprates (CC0)"
+        },
+        "x": "🐦 Socozinho (Butorides striata)\n\n💡 Pesca com isca: usa objetos e até bichos vivos para atrair peixes até o alcance do bico.",
+        "threads": "🐦 Socozinho\n🔬 Butorides striata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 A pesca com isca do socozinho já foi descrita em vários estudos. Mas nem todo indivíduo faz isso, segundo observações do zoólogo Ivan Sazima.",
+        "mastodon": "🐦 Socozinho\n🔬 Butorides striata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 A pesca com isca do socozinho já foi descrita em vários estudos. Mas nem todo indivíduo faz isso, segundo observações do zoólogo Ivan Sazima.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Socozinho\n🔬 Butorides striata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 A pesca com isca do socozinho já foi descrita em vários estudos. Mas nem todo indivíduo faz isso, segundo observações do zoólogo Ivan Sazima.\n\n📚 Fontes:\nBiota Neotropica (Sazima, 2008): https://www.scielo.br/j/bn/a/WdLbyWBcZfCm7F5mZQqXVxx/?lang=en\n📷 filipeprates (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "socozinho-02",
+      "categoria": "comportamento",
+      "curto": "Filhotes brincam de jogar na água pedacinhos de madeira e frutinhas e pegá-los de volta, como quem treina a pesca.",
+      "longo": "Num parque de Campinas (SP), um jovem recém-saído do ninho repetiu a brincadeira por 70 a 90 segundos com um pedaço de madeira, um fruto e um inseto. Sazima sugere que isso ajuda a aperfeiçoar a pesca com isca.",
+      "fontes": [
+        {
+          "titulo": "Biota Neotropica (Sazima, 2008)",
+          "url": "https://www.scielo.br/j/bn/a/WdLbyWBcZfCm7F5mZQqXVxx/?lang=en"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Sazima 2008: só juvenis brincaram; madeira (90 s), fruto (70 s) e inseto (80 s); Parque Ecológico Prof. Hermógenes F. Leitão Filho, Campinas; a brincadeira pode aperfeiçoar o comportamento de pesca com isca | validador: conferido na fonte"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/94367878/large.jpeg",
+          "alt": "Um socozinho adulto, de costas cinza-azuladas e pescoço castanho, anda agachado na beira lamacenta de um corpo d'água, com o bico longo apontado para a água.\n\nFoto: Helio Lourencini (CC BY), via iNaturalist: https://www.inaturalist.org/observations/59077844"
+        },
+        "bluesky": {
+          "principal": "🐦 Socozinho\n🔬 Butorides striata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Filhotes brincam de jogar na água pedacinhos de madeira e frutinhas e pegá-los de volta, como quem treina a pesca.",
+          "resposta": "📚 Fonte: Biota Neotropica (Sazima, 2008)\nhttps://www.scielo.br/j/bn/a/WdLbyWBcZfCm7F5mZQqXVxx/?lang=en\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/62528\n📷 Helio Lourencini (CC BY)"
+        },
+        "x": "🐦 Socozinho (Butorides striata)\n\n💡 Filhotes brincam de jogar na água pedacinhos de madeira e frutinhas e pegá-los de volta, como quem treina a pesca.",
+        "threads": "🐦 Socozinho\n🔬 Butorides striata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Num parque de Campinas (SP), um jovem recém-saído do ninho repetiu a brincadeira por 70 a 90 segundos com um pedaço de madeira, um fruto e um inseto. Sazima sugere que isso ajuda a aperfeiçoar a pesca com isca.",
+        "mastodon": "🐦 Socozinho\n🔬 Butorides striata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Num parque de Campinas (SP), um jovem recém-saído do ninho repetiu a brincadeira por 70 a 90 segundos com um pedaço de madeira, um fruto e um inseto. Sazima sugere que isso ajuda a aperfeiçoar a pesca com isca.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Socozinho\n🔬 Butorides striata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Num parque de Campinas (SP), um jovem recém-saído do ninho repetiu a brincadeira por 70 a 90 segundos com um pedaço de madeira, um fruto e um inseto. Sazima sugere que isso ajuda a aperfeiçoar a pesca com isca.\n\n📚 Fontes:\nBiota Neotropica (Sazima, 2008): https://www.scielo.br/j/bn/a/WdLbyWBcZfCm7F5mZQqXVxx/?lang=en\n📷 Helio Lourencini (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "socozinho-03",
+      "categoria": "reproducao",
+      "curto": "Costuma fazer ninho sozinho, mas em Mato Grosso uma lagoa de 1,6 hectare tinha 115 ninhos ao mesmo tempo.",
+      "longo": "Em Porto Esperidião (MT), todos os ninhos foram feitos em só 13 arbustos de uma mesma espécie, cobertos de cipós. Uma planta chegou a ter 27 ninhos. Colônias assim são exceção na espécie.",
+      "fontes": [
+        {
+          "titulo": "Papéis Avulsos de Zoologia (Almeida et al., 2012)",
+          "url": "https://revistas.usp.br/paz/article/view/34007"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "PDF do artigo: lagoa sazonal de 1,6 ha; 115 ninhos ativos em 13 indivíduos de Laetia americana, média 8,85 e máximo 27 por planta; copas cobertas de lianas; espécie geralmente solitária, colônias raras (300 a 500 casais)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/497071422/large.jpg",
+          "alt": "Um socozinho adulto se inclina para a frente num galho seco, com o bico apontado para baixo. Tem o alto da cabeça escuro, olho amarelo, asas cinza-esverdeadas e pernas alaranjadas.\n\nFoto: Diogo Luiz (CC BY), via iNaturalist: https://www.inaturalist.org/observations/276818253"
+        },
+        "bluesky": {
+          "principal": "🐦 Socozinho\n🔬 Butorides striata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Costuma fazer ninho sozinho, mas em Mato Grosso uma lagoa de 1,6 hectare tinha 115 ninhos ao mesmo tempo.",
+          "resposta": "📚 Fonte: Papéis Avulsos de Zoologia (Almeida et al., 2012)\nhttps://revistas.usp.br/paz/article/view/34007\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/62528\n📷 Diogo Luiz (CC BY)"
+        },
+        "x": "🐦 Socozinho (Butorides striata)\n\n💡 Costuma fazer ninho sozinho, mas em Mato Grosso uma lagoa de 1,6 hectare tinha 115 ninhos ao mesmo tempo.",
+        "threads": "🐦 Socozinho\n🔬 Butorides striata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Em Porto Esperidião (MT), todos os ninhos foram feitos em só 13 arbustos de uma mesma espécie, cobertos de cipós. Uma planta chegou a ter 27 ninhos. Colônias assim são exceção na espécie.",
+        "mastodon": "🐦 Socozinho\n🔬 Butorides striata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Em Porto Esperidião (MT), todos os ninhos foram feitos em só 13 arbustos de uma mesma espécie, cobertos de cipós. Uma planta chegou a ter 27 ninhos. Colônias assim são exceção na espécie.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Socozinho\n🔬 Butorides striata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Em Porto Esperidião (MT), todos os ninhos foram feitos em só 13 arbustos de uma mesma espécie, cobertos de cipós. Uma planta chegou a ter 27 ninhos. Colônias assim são exceção na espécie.\n\n📚 Fontes:\nPapéis Avulsos de Zoologia (Almeida et al., 2012): https://revistas.usp.br/paz/article/view/34007\n📷 Diogo Luiz (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "socozinho-04",
+      "categoria": "reproducao",
+      "curto": "Os pais só começam a chocar depois do último ovo, e por isso os filhotes de um ninho nascem todos juntos.",
+      "longo": "A incubação dura cerca de 25 dias. No estudo de Mato Grosso, a eclosão foi simultânea em todos os 17 ninhos que chegaram a essa fase, e em três ninhos que perderam um ovo a fêmea pôs outro, refazendo a ninhada.",
+      "fontes": [
+        {
+          "titulo": "Papéis Avulsos de Zoologia (Almeida et al., 2012)",
+          "url": "https://revistas.usp.br/paz/article/view/34007"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "PDF do artigo, Incubação: 24,88 ± 1,07 dias; eclosão simultânea em 17 ninhos, indicando incubação a partir do último ovo; reposição de ovo em 3 ninhos predados. O artigo diz que 'outro ovo foi posto', sem dizer quem; 'a fêmea' é dedução óbvia"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/597314557/large.jpg",
+          "alt": "Um socozinho pousado num galho baixo sobre a água agitada pela chuva, parcialmente coberto por ramos desfocados. Tem o alto da cabeça escuro, olho alaranjado e pescoço castanho.\n\nFoto: Luciano Silveira (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/329512936"
+        },
+        "bluesky": {
+          "principal": "🐦 Socozinho\n🔬 Butorides striata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Os pais só começam a chocar depois do último ovo, e por isso os filhotes de um ninho nascem todos juntos.",
+          "resposta": "📚 Fonte: Papéis Avulsos de Zoologia (Almeida et al., 2012)\nhttps://revistas.usp.br/paz/article/view/34007\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/62528\n📷 Luciano Silveira (CC BY-SA)"
+        },
+        "x": "🐦 Socozinho (Butorides striata)\n\n💡 Os pais só começam a chocar depois do último ovo, e por isso os filhotes de um ninho nascem todos juntos.",
+        "threads": "🐦 Socozinho\n🔬 Butorides striata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 A incubação dura cerca de 25 dias. No estudo de Mato Grosso, a eclosão foi simultânea em todos os 17 ninhos que chegaram a essa fase, e em três ninhos que perderam um ovo a fêmea pôs outro, refazendo a ninhada.",
+        "mastodon": "🐦 Socozinho\n🔬 Butorides striata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 A incubação dura cerca de 25 dias. No estudo de Mato Grosso, a eclosão foi simultânea em todos os 17 ninhos que chegaram a essa fase, e em três ninhos que perderam um ovo a fêmea pôs outro, refazendo a ninhada.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Socozinho\n🔬 Butorides striata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 A incubação dura cerca de 25 dias. No estudo de Mato Grosso, a eclosão foi simultânea em todos os 17 ninhos que chegaram a essa fase, e em três ninhos que perderam um ovo a fêmea pôs outro, refazendo a ninhada.\n\n📚 Fontes:\nPapéis Avulsos de Zoologia (Almeida et al., 2012): https://revistas.usp.br/paz/article/view/34007\n📷 Luciano Silveira (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "socozinho-05",
+      "categoria": "conservacao",
+      "curto": "Num estudo em Mato Grosso, 84% dos ninhos foram atacados por predadores, e só cerca de 16% vingaram.",
+      "longo": "A maioria das perdas aconteceu ainda na fase de ovos. Sucesso baixo assim é comum em aves tropicais, que costumam ficar abaixo de 30%, enquanto em regiões temperadas o sucesso pode chegar a 50% a 80%.",
+      "fontes": [
+        {
+          "titulo": "Papéis Avulsos de Zoologia (Almeida et al., 2012)",
+          "url": "https://revistas.usp.br/paz/article/view/34007"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "PDF do artigo: 84,34% dos 115 ninhos predados (76,29% na fase de ovos); sucesso 15,65% (simples) e 16,43% (Mayfield); comparação com Ricklefs (1969): tropicais < 30%, temperadas 50-80%"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/498320908/large.jpg",
+          "alt": "Um socozinho jovem, de pescoço listrado de marrom e branco, aparece de frente entre folhas enormes e redondas de uma planta aquática, com as bordas viradas para cima.\n\nFoto: filipeprates (CC0), via iNaturalist: https://www.inaturalist.org/observations/277525194"
+        },
+        "bluesky": {
+          "principal": "🐦 Socozinho\n🔬 Butorides striata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Num estudo em Mato Grosso, 84% dos ninhos foram atacados por predadores, e só cerca de 16% vingaram.",
+          "resposta": "📚 Fonte: Papéis Avulsos de Zoologia (Almeida et al., 2012)\nhttps://revistas.usp.br/paz/article/view/34007\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/62528\n📷 filipeprates (CC0)"
+        },
+        "x": "🐦 Socozinho (Butorides striata)\n\n💡 Num estudo em Mato Grosso, 84% dos ninhos foram atacados por predadores, e só cerca de 16% vingaram.",
+        "threads": "🐦 Socozinho\n🔬 Butorides striata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 A maioria das perdas aconteceu ainda na fase de ovos. Sucesso baixo assim é comum em aves tropicais, que costumam ficar abaixo de 30%, enquanto em regiões temperadas o sucesso pode chegar a 50% a 80%.",
+        "mastodon": "🐦 Socozinho\n🔬 Butorides striata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 A maioria das perdas aconteceu ainda na fase de ovos. Sucesso baixo assim é comum em aves tropicais, que costumam ficar abaixo de 30%, enquanto em regiões temperadas o sucesso pode chegar a 50% a 80%.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Socozinho\n🔬 Butorides striata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 A maioria das perdas aconteceu ainda na fase de ovos. Sucesso baixo assim é comum em aves tropicais, que costumam ficar abaixo de 30%, enquanto em regiões temperadas o sucesso pode chegar a 50% a 80%.\n\n📚 Fontes:\nPapéis Avulsos de Zoologia (Almeida et al., 2012): https://revistas.usp.br/paz/article/view/34007\n📷 filipeprates (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "socozinho-06",
+      "categoria": "reproducao",
+      "curto": "Seis dias depois de sair do ovo, os filhotes já andam pelos galhos em volta do ninho.",
+      "longo": "Eles nascem de olhos abertos, com penugem cinza, e deixam o ninho com cerca de 21 dias. Antes disso, já exploram a árvore onde nasceram.",
+      "fontes": [
+        {
+          "titulo": "Papéis Avulsos de Zoologia (Almeida et al., 2012)",
+          "url": "https://revistas.usp.br/paz/article/view/34007"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "PDF do artigo, Ninhegos: olhos abertos, pele clara, penugem natal cinza; caminhavam pelos galhos 6 dias após a eclosão; período de ninhego 20,83 dias (20-23)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/94367878/large.jpeg",
+          "alt": "Um socozinho adulto, de costas cinza-azuladas e pescoço castanho, anda agachado na beira lamacenta de um corpo d'água, com o bico longo apontado para a água.\n\nFoto: Helio Lourencini (CC BY), via iNaturalist: https://www.inaturalist.org/observations/59077844"
+        },
+        "bluesky": {
+          "principal": "🐦 Socozinho\n🔬 Butorides striata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Seis dias depois de sair do ovo, os filhotes já andam pelos galhos em volta do ninho.",
+          "resposta": "📚 Fonte: Papéis Avulsos de Zoologia (Almeida et al., 2012)\nhttps://revistas.usp.br/paz/article/view/34007\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/62528\n📷 Helio Lourencini (CC BY)"
+        },
+        "x": "🐦 Socozinho (Butorides striata)\n\n💡 Seis dias depois de sair do ovo, os filhotes já andam pelos galhos em volta do ninho.",
+        "threads": "🐦 Socozinho\n🔬 Butorides striata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Eles nascem de olhos abertos, com penugem cinza, e deixam o ninho com cerca de 21 dias. Antes disso, já exploram a árvore onde nasceram.",
+        "mastodon": "🐦 Socozinho\n🔬 Butorides striata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Eles nascem de olhos abertos, com penugem cinza, e deixam o ninho com cerca de 21 dias. Antes disso, já exploram a árvore onde nasceram.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Socozinho\n🔬 Butorides striata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Eles nascem de olhos abertos, com penugem cinza, e deixam o ninho com cerca de 21 dias. Antes disso, já exploram a árvore onde nasceram.\n\n📚 Fontes:\nPapéis Avulsos de Zoologia (Almeida et al., 2012): https://revistas.usp.br/paz/article/view/34007\n📷 Helio Lourencini (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "socozinho-07",
+      "categoria": "recorde",
+      "curto": "Vive em quase todo o planeta: das Américas à África, Ásia, Austrália e ilhas do Pacífico.",
+      "longo": "É uma garça pequena e cosmopolita, com dezenas de subespécies espalhadas pelos continentes e ilhas.",
+      "fontes": [
+        {
+          "titulo": "Papéis Avulsos de Zoologia (Almeida et al., 2012)",
+          "url": "https://revistas.usp.br/paz/article/view/34007"
+        },
+        {
+          "titulo": "Rev. Latinoam. Herpetol. (Mello et al., 2024)",
+          "url": "https://doi.org/10.22201/fc.25942158e.2024.1.775"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Almeida et al. 2012, Introdução: Américas, África, Ásia, Austrália, ilhas do oeste do Pacífico; comum em todo o Brasil, inclusive lagos urbanos; Mello et al. 2024: espécie cosmopolita com 28 subespécies (o WikiAves lista 20, por isso 'dezenas')"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/497071422/large.jpg",
+          "alt": "Um socozinho adulto se inclina para a frente num galho seco, com o bico apontado para baixo. Tem o alto da cabeça escuro, olho amarelo, asas cinza-esverdeadas e pernas alaranjadas.\n\nFoto: Diogo Luiz (CC BY), via iNaturalist: https://www.inaturalist.org/observations/276818253"
+        },
+        "bluesky": {
+          "principal": "🐦 Socozinho\n🔬 Butorides striata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Vive em quase todo o planeta: das Américas à África, Ásia, Austrália e ilhas do Pacífico.",
+          "resposta": "📚 Fonte: Papéis Avulsos de Zoologia (Almeida et al., 2012)\nhttps://revistas.usp.br/paz/article/view/34007\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/62528\n📷 Diogo Luiz (CC BY)"
+        },
+        "x": "🐦 Socozinho (Butorides striata)\n\n💡 Vive em quase todo o planeta: das Américas à África, Ásia, Austrália e ilhas do Pacífico.",
+        "threads": "🐦 Socozinho\n🔬 Butorides striata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 É uma garça pequena e cosmopolita, com dezenas de subespécies espalhadas pelos continentes e ilhas.",
+        "mastodon": "🐦 Socozinho\n🔬 Butorides striata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 É uma garça pequena e cosmopolita, com dezenas de subespécies espalhadas pelos continentes e ilhas.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Socozinho\n🔬 Butorides striata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 É uma garça pequena e cosmopolita, com dezenas de subespécies espalhadas pelos continentes e ilhas.\n\n📚 Fontes:\nPapéis Avulsos de Zoologia (Almeida et al., 2012): https://revistas.usp.br/paz/article/view/34007\nRev. Latinoam. Herpetol. (Mello et al., 2024): https://doi.org/10.22201/fc.25942158e.2024.1.775\n📷 Diogo Luiz (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "socozinho-08",
+      "categoria": "alimentacao",
+      "curto": "Come sobretudo peixes, mas também sapos, insetos, aranhas, sanguessugas, caranguejos, minhocas e até camundongos.",
+      "longo": "Em 2023, no Pantanal de Mato Grosso, um socozinho foi fotografado com uma rã-arlequim (Lysapsus limellum) no bico, o primeiro registro conhecido de uma ave predando essa pequena rã aquática.",
+      "fontes": [
+        {
+          "titulo": "Rev. Latinoam. Herpetol. (Mello et al., 2024)",
+          "url": "https://doi.org/10.22201/fc.25942158e.2024.1.775"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Mello et al. 2024 (PDF): dieta principalmente de peixes, mais anfíbios, insetos, aranhas, sanguessugas, crustáceos, moluscos, minhocas, poliquetas, aves, pequenos répteis e camundongos (cita del Hoyo et al. 1992); predação de L. limellum na ESEC Taiamã em 12/01/2023, primeiro registro dessa ave (antes só invertebrados)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/597314557/large.jpg",
+          "alt": "Um socozinho pousado num galho baixo sobre a água agitada pela chuva, parcialmente coberto por ramos desfocados. Tem o alto da cabeça escuro, olho alaranjado e pescoço castanho.\n\nFoto: Luciano Silveira (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/329512936"
+        },
+        "bluesky": {
+          "principal": "🐦 Socozinho\n🔬 Butorides striata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Come sobretudo peixes, mas também sapos, insetos, aranhas, sanguessugas, caranguejos, minhocas e até camundongos.",
+          "resposta": "📚 Fonte: Rev. Latinoam. Herpetol. (Mello et al., 2024)\nhttps://doi.org/10.22201/fc.25942158e.2024.1.775\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/62528\n📷 Luciano Silveira (CC BY-SA)"
+        },
+        "x": "🐦 Socozinho (Butorides striata)\n\n💡 Come sobretudo peixes, mas também sapos, insetos, aranhas, sanguessugas, caranguejos, minhocas e até camundongos.",
+        "threads": "🐦 Socozinho\n🔬 Butorides striata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Em 2023, no Pantanal de Mato Grosso, um socozinho foi fotografado com uma rã-arlequim (Lysapsus limellum) no bico, o primeiro registro conhecido de uma ave predando essa pequena rã aquática.",
+        "mastodon": "🐦 Socozinho\n🔬 Butorides striata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Em 2023, no Pantanal de Mato Grosso, um socozinho foi fotografado com uma rã-arlequim (Lysapsus limellum) no bico, o primeiro registro conhecido de uma ave predando essa pequena rã aquática.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Socozinho\n🔬 Butorides striata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Em 2023, no Pantanal de Mato Grosso, um socozinho foi fotografado com uma rã-arlequim (Lysapsus limellum) no bico, o primeiro registro conhecido de uma ave predando essa pequena rã aquática.\n\n📚 Fontes:\nRev. Latinoam. Herpetol. (Mello et al., 2024): https://doi.org/10.22201/fc.25942158e.2024.1.775\n📷 Luciano Silveira (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "socozinho-09",
+      "categoria": "comportamento",
+      "curto": "Caça com paciência: fica imóvel por muito tempo num galho sobre a água, esperando a presa chegar perto.",
+      "longo": "Anda de forma furtiva e cuidadosa, com o corpo agachado, e voa devagar, com o pescoço encolhido. Quando agitado, eriça um pequeno topete azulado.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/socozinho"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves (página da espécie): fica imóvel por longos períodos sobre ou perto da água; andar furtivo e agachado; voo lento com o pescoço encolhido; topete azulado eriçado quando agitado. Fonte colaborativa: conferir em outra fonte"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/498320908/large.jpg",
+          "alt": "Um socozinho jovem, de pescoço listrado de marrom e branco, aparece de frente entre folhas enormes e redondas de uma planta aquática, com as bordas viradas para cima.\n\nFoto: filipeprates (CC0), via iNaturalist: https://www.inaturalist.org/observations/277525194"
+        },
+        "bluesky": {
+          "principal": "🐦 Socozinho\n🔬 Butorides striata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Caça com paciência: fica imóvel por muito tempo num galho sobre a água, esperando a presa chegar perto.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/socozinho\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/62528\n📷 filipeprates (CC0)"
+        },
+        "x": "🐦 Socozinho (Butorides striata)\n\n💡 Caça com paciência: fica imóvel por muito tempo num galho sobre a água, esperando a presa chegar perto.",
+        "threads": "🐦 Socozinho\n🔬 Butorides striata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Anda de forma furtiva e cuidadosa, com o corpo agachado, e voa devagar, com o pescoço encolhido. Quando agitado, eriça um pequeno topete azulado.",
+        "mastodon": "🐦 Socozinho\n🔬 Butorides striata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Anda de forma furtiva e cuidadosa, com o corpo agachado, e voa devagar, com o pescoço encolhido. Quando agitado, eriça um pequeno topete azulado.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Socozinho\n🔬 Butorides striata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Anda de forma furtiva e cuidadosa, com o corpo agachado, e voa devagar, com o pescoço encolhido. Quando agitado, eriça um pequeno topete azulado.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/socozinho\n📷 filipeprates (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "socozinho-10",
+      "categoria": "aparencia",
+      "curto": "Na época de reprodução, a íris e as pernas do socozinho ficam avermelhadas.",
+      "longo": "O socozinho não tem plumagem nupcial especial, e machos e fêmeas são parecidos. Mede cerca de 36 cm e tem pernas curtas e amarelas.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/socozinho"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves: sem plumagem nupcial, íris e pernas ficam vermelhas na reprodução; sem dimorfismo sexual; ~36 cm; pernas curtas e amarelas"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/94367878/large.jpeg",
+          "alt": "Um socozinho adulto, de costas cinza-azuladas e pescoço castanho, anda agachado na beira lamacenta de um corpo d'água, com o bico longo apontado para a água.\n\nFoto: Helio Lourencini (CC BY), via iNaturalist: https://www.inaturalist.org/observations/59077844"
+        },
+        "bluesky": {
+          "principal": "🐦 Socozinho\n🔬 Butorides striata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Na época de reprodução, a íris e as pernas do socozinho ficam avermelhadas.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/socozinho\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/62528\n📷 Helio Lourencini (CC BY)"
+        },
+        "x": "🐦 Socozinho (Butorides striata)\n\n💡 Na época de reprodução, a íris e as pernas do socozinho ficam avermelhadas.",
+        "threads": "🐦 Socozinho\n🔬 Butorides striata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 O socozinho não tem plumagem nupcial especial, e machos e fêmeas são parecidos. Mede cerca de 36 cm e tem pernas curtas e amarelas.",
+        "mastodon": "🐦 Socozinho\n🔬 Butorides striata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 O socozinho não tem plumagem nupcial especial, e machos e fêmeas são parecidos. Mede cerca de 36 cm e tem pernas curtas e amarelas.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Socozinho\n🔬 Butorides striata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 O socozinho não tem plumagem nupcial especial, e machos e fêmeas são parecidos. Mede cerca de 36 cm e tem pernas curtas e amarelas.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/socozinho\n📷 Helio Lourencini (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "socozinho-11",
+      "categoria": "cultura",
+      "curto": "Tem muitos apelidos pelo Brasil: socó-estudante, socó-mirim, maria-mole, ana-velha e socó-tripa, entre outros.",
+      "longo": "O nome científico também descreve a ave: Butorides quer dizer 'parecido com o abetouro', outra ave da família das garças, e striata vem do latim e significa 'listrada' ou 'estriada'.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/socozinho"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves: nomes socó-estudante, soco-í, socó-mirim, ana-velha, maria-mole, socó-criminoso, socó-mijão, socó-tripa; etimologia Butor (abetouro) + -ides (semelhante) e striatus (listrado, estriado)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/497071422/large.jpg",
+          "alt": "Um socozinho adulto se inclina para a frente num galho seco, com o bico apontado para baixo. Tem o alto da cabeça escuro, olho amarelo, asas cinza-esverdeadas e pernas alaranjadas.\n\nFoto: Diogo Luiz (CC BY), via iNaturalist: https://www.inaturalist.org/observations/276818253"
+        },
+        "bluesky": {
+          "principal": "🐦 Socozinho\n🔬 Butorides striata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Tem muitos apelidos pelo Brasil: socó-estudante, socó-mirim, maria-mole, ana-velha e socó-tripa, entre outros.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/socozinho\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/62528\n📷 Diogo Luiz (CC BY)"
+        },
+        "x": "🐦 Socozinho (Butorides striata)\n\n💡 Tem muitos apelidos pelo Brasil: socó-estudante, socó-mirim, maria-mole, ana-velha e socó-tripa, entre outros.",
+        "threads": "🐦 Socozinho\n🔬 Butorides striata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 O nome científico também descreve a ave: Butorides quer dizer 'parecido com o abetouro', outra ave da família das garças, e striata vem do latim e significa 'listrada' ou 'estriada'.",
+        "mastodon": "🐦 Socozinho\n🔬 Butorides striata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 O nome científico também descreve a ave: Butorides quer dizer 'parecido com o abetouro', outra ave da família das garças, e striata vem do latim e significa 'listrada' ou 'estriada'.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Socozinho\n🔬 Butorides striata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 O nome científico também descreve a ave: Butorides quer dizer 'parecido com o abetouro', outra ave da família das garças, e striata vem do latim e significa 'listrada' ou 'estriada'.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/socozinho\n📷 Diogo Luiz (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "socozinho-12",
+      "categoria": "aparencia",
+      "curto": "Os ovos são azulados, foscos e de cor uniforme, com cerca de 3,7 cm de comprimento.",
+      "longo": "Em Mato Grosso, a ninhada teve em média 2,5 ovos, e a mais comum foi de três. O ninho é uma plataforma simples e pouco arrumada de gravetos secos de 20 a 30 cm.",
+      "fontes": [
+        {
+          "titulo": "Papéis Avulsos de Zoologia (Almeida et al., 2012)",
+          "url": "https://revistas.usp.br/paz/article/view/34007"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "PDF do artigo: ovos azulados, opacos, uniformes, ovoides; 36,72 × 28,45 mm em média (n = 147); ninhada média 2,46 (3 ovos em 60%); plataforma de gravetos secos de 20-30 cm"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/597314557/large.jpg",
+          "alt": "Um socozinho pousado num galho baixo sobre a água agitada pela chuva, parcialmente coberto por ramos desfocados. Tem o alto da cabeça escuro, olho alaranjado e pescoço castanho.\n\nFoto: Luciano Silveira (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/329512936"
+        },
+        "bluesky": {
+          "principal": "🐦 Socozinho\n🔬 Butorides striata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Os ovos são azulados, foscos e de cor uniforme, com cerca de 3,7 cm de comprimento.",
+          "resposta": "📚 Fonte: Papéis Avulsos de Zoologia (Almeida et al., 2012)\nhttps://revistas.usp.br/paz/article/view/34007\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/62528\n📷 Luciano Silveira (CC BY-SA)"
+        },
+        "x": "🐦 Socozinho (Butorides striata)\n\n💡 Os ovos são azulados, foscos e de cor uniforme, com cerca de 3,7 cm de comprimento.",
+        "threads": "🐦 Socozinho\n🔬 Butorides striata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Em Mato Grosso, a ninhada teve em média 2,5 ovos, e a mais comum foi de três. O ninho é uma plataforma simples e pouco arrumada de gravetos secos de 20 a 30 cm.",
+        "mastodon": "🐦 Socozinho\n🔬 Butorides striata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Em Mato Grosso, a ninhada teve em média 2,5 ovos, e a mais comum foi de três. O ninho é uma plataforma simples e pouco arrumada de gravetos secos de 20 a 30 cm.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Socozinho\n🔬 Butorides striata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Em Mato Grosso, a ninhada teve em média 2,5 ovos, e a mais comum foi de três. O ninho é uma plataforma simples e pouco arrumada de gravetos secos de 20 a 30 cm.\n\n📚 Fontes:\nPapéis Avulsos de Zoologia (Almeida et al., 2012): https://revistas.usp.br/paz/article/view/34007\n📷 Luciano Silveira (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "socozinho-13",
+      "categoria": "habitat",
+      "curto": "Aparece em quase qualquer lugar com água: rios, lagos, manguezais, brejos e até lagos de parques urbanos.",
+      "longo": "Prefere vegetação densa nas margens, mas também usa áreas abertas, como pântanos, pastos e arrozais. Em Campinas (SP), uma família foi acompanhada do ninho à saída dos filhotes num lago de parque público.",
+      "fontes": [
+        {
+          "titulo": "Papéis Avulsos de Zoologia (Almeida et al., 2012)",
+          "url": "https://revistas.usp.br/paz/article/view/34007"
+        },
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/socozinho"
+        },
+        {
+          "titulo": "Biota Neotropica (Sazima, 2008)",
+          "url": "https://www.scielo.br/j/bn/a/WdLbyWBcZfCm7F5mZQqXVxx/?lang=en"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Almeida et al. 2012: locais úmidos com vegetação densa nas margens de rios, lagos e estuários, às vezes áreas abertas (pântanos, pastagens, arrozais), lagos urbanos; WikiAves: qualquer lugar com água, inclusive manguezais; Sazima 2008: herons acompanhados de ninhego a juvenil num parque com lago em Campinas"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/498320908/large.jpg",
+          "alt": "Um socozinho jovem, de pescoço listrado de marrom e branco, aparece de frente entre folhas enormes e redondas de uma planta aquática, com as bordas viradas para cima.\n\nFoto: filipeprates (CC0), via iNaturalist: https://www.inaturalist.org/observations/277525194"
+        },
+        "bluesky": {
+          "principal": "🐦 Socozinho\n🔬 Butorides striata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Aparece em quase qualquer lugar com água: rios, lagos, manguezais, brejos e até lagos de parques urbanos.",
+          "resposta": "📚 Fonte: Papéis Avulsos de Zoologia (Almeida et al., 2012)\nhttps://revistas.usp.br/paz/article/view/34007\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/62528\n📷 filipeprates (CC0)"
+        },
+        "x": "🐦 Socozinho (Butorides striata)\n\n💡 Aparece em quase qualquer lugar com água: rios, lagos, manguezais, brejos e até lagos de parques urbanos.",
+        "threads": "🐦 Socozinho\n🔬 Butorides striata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Prefere vegetação densa nas margens, mas também usa áreas abertas, como pântanos, pastos e arrozais. Em Campinas (SP), uma família foi acompanhada do ninho à saída dos filhotes num lago de parque público.",
+        "mastodon": "🐦 Socozinho\n🔬 Butorides striata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Prefere vegetação densa nas margens, mas também usa áreas abertas, como pântanos, pastos e arrozais. Em Campinas (SP), uma família foi acompanhada do ninho à saída dos filhotes num lago de parque público.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Socozinho\n🔬 Butorides striata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Prefere vegetação densa nas margens, mas também usa áreas abertas, como pântanos, pastos e arrozais. Em Campinas (SP), uma família foi acompanhada do ninho à saída dos filhotes num lago de parque público.\n\n📚 Fontes:\nPapéis Avulsos de Zoologia (Almeida et al., 2012): https://revistas.usp.br/paz/article/view/34007\nWikiAves: https://www.wikiaves.com.br/wiki/socozinho\nBiota Neotropica (Sazima, 2008): https://www.scielo.br/j/bn/a/WdLbyWBcZfCm7F5mZQqXVxx/?lang=en\n📷 filipeprates (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "socozinho-14",
+      "categoria": "conservacao",
+      "curto": "Está avaliado como Pouco Preocupante no Brasil e é comum em todo o país, inclusive em lagos de cidades.",
+      "longo": "Mesmo uma área pequena pode ser importante: em Mato Grosso, uma lagoa temporária num fragmento de cerrado de 12,9 hectares, cercado por estrada e fazendas, abrigou uma colônia inteira.",
+      "fontes": [
+        {
+          "titulo": "ICMBio – Livro Vermelho (via SiBBr)",
+          "url": "https://specieslist.sibbr.gov.br/speciesListItem/list/drt1572557301581"
+        },
+        {
+          "titulo": "Papéis Avulsos de Zoologia (Almeida et al., 2012)",
+          "url": "https://revistas.usp.br/paz/article/view/34007"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "SiBBr (cópia local): LC, ICMBio 2014; Almeida et al. 2012: comum em todo o território brasileiro, inclusive lagos urbanos; fragmento de cerrado de 12,9 ha no perímetro urbano, cercado por estrada de terra, BR-174 e duas propriedades rurais; lagoa sazonal com 115 ninhos"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/94367878/large.jpeg",
+          "alt": "Um socozinho adulto, de costas cinza-azuladas e pescoço castanho, anda agachado na beira lamacenta de um corpo d'água, com o bico longo apontado para a água.\n\nFoto: Helio Lourencini (CC BY), via iNaturalist: https://www.inaturalist.org/observations/59077844"
+        },
+        "bluesky": {
+          "principal": "🐦 Socozinho\n🔬 Butorides striata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Está avaliado como Pouco Preocupante no Brasil e é comum em todo o país, inclusive em lagos de cidades.",
+          "resposta": "📚 Fonte: ICMBio – Livro Vermelho (via SiBBr)\nhttps://specieslist.sibbr.gov.br/speciesListItem/list/drt1572557301581\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/62528\n📷 Helio Lourencini (CC BY)"
+        },
+        "x": "🐦 Socozinho (Butorides striata)\n\n💡 Está avaliado como Pouco Preocupante no Brasil e é comum em todo o país, inclusive em lagos de cidades.",
+        "threads": "🐦 Socozinho\n🔬 Butorides striata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Mesmo uma área pequena pode ser importante: em Mato Grosso, uma lagoa temporária num fragmento de cerrado de 12,9 hectares, cercado por estrada e fazendas, abrigou uma colônia inteira.",
+        "mastodon": "🐦 Socozinho\n🔬 Butorides striata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Mesmo uma área pequena pode ser importante: em Mato Grosso, uma lagoa temporária num fragmento de cerrado de 12,9 hectares, cercado por estrada e fazendas, abrigou uma colônia inteira.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Socozinho\n🔬 Butorides striata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Mesmo uma área pequena pode ser importante: em Mato Grosso, uma lagoa temporária num fragmento de cerrado de 12,9 hectares, cercado por estrada e fazendas, abrigou uma colônia inteira.\n\n📚 Fontes:\nICMBio – Livro Vermelho (via SiBBr): https://specieslist.sibbr.gov.br/speciesListItem/list/drt1572557301581\nPapéis Avulsos de Zoologia (Almeida et al., 2012): https://revistas.usp.br/paz/article/view/34007\n📷 Helio Lourencini (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "socozinho-15",
+      "categoria": "reproducao",
+      "curto": "Em Mato Grosso, a colônia estudada ficou ativa de janeiro a abril, enquanto a lagoa temporária estava cheia.",
+      "longo": "A lagoa ficou alagada de dezembro a junho. O primeiro ninho apareceu no início de janeiro, e o último ficou ativo até o fim de abril. Os ninhos ficavam, em média, a menos de 1 m acima da água.",
+      "fontes": [
+        {
+          "titulo": "Papéis Avulsos de Zoologia (Almeida et al., 2012)",
+          "url": "https://revistas.usp.br/paz/article/view/34007"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "PDF do artigo: lagoa alagada de dez/2009 a jun/2010; primeiro ninho 04/01/2010, último ativo até fim de abril; altura média do ninho em relação à água 0,85 m (Porto Esperidião, MT)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/497071422/large.jpg",
+          "alt": "Um socozinho adulto se inclina para a frente num galho seco, com o bico apontado para baixo. Tem o alto da cabeça escuro, olho amarelo, asas cinza-esverdeadas e pernas alaranjadas.\n\nFoto: Diogo Luiz (CC BY), via iNaturalist: https://www.inaturalist.org/observations/276818253"
+        },
+        "bluesky": {
+          "principal": "🐦 Socozinho\n🔬 Butorides striata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Em Mato Grosso, a colônia estudada ficou ativa de janeiro a abril, enquanto a lagoa temporária estava cheia.",
+          "resposta": "📚 Fonte: Papéis Avulsos de Zoologia (Almeida et al., 2012)\nhttps://revistas.usp.br/paz/article/view/34007\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/62528\n📷 Diogo Luiz (CC BY)"
+        },
+        "x": "🐦 Socozinho (Butorides striata)\n\n💡 Em Mato Grosso, a colônia estudada ficou ativa de janeiro a abril, enquanto a lagoa temporária estava cheia.",
+        "threads": "🐦 Socozinho\n🔬 Butorides striata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 A lagoa ficou alagada de dezembro a junho. O primeiro ninho apareceu no início de janeiro, e o último ficou ativo até o fim de abril. Os ninhos ficavam, em média, a menos de 1 m acima da água.",
+        "mastodon": "🐦 Socozinho\n🔬 Butorides striata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 A lagoa ficou alagada de dezembro a junho. O primeiro ninho apareceu no início de janeiro, e o último ficou ativo até o fim de abril. Os ninhos ficavam, em média, a menos de 1 m acima da água.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Socozinho\n🔬 Butorides striata\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 A lagoa ficou alagada de dezembro a junho. O primeiro ninho apareceu no início de janeiro, e o último ficou ativo até o fim de abril. Os ninhos ficavam, em média, a menos de 1 m acima da água.\n\n📚 Fontes:\nPapéis Avulsos de Zoologia (Almeida et al., 2012): https://revistas.usp.br/paz/article/view/34007\n📷 Diogo Luiz (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    }
+  ],
+  "atualizado_em": "2026-12-10",
+  "ids": {
+    "jbrj": "229563",
+    "inaturalist": 62528,
+    "wikidata": "Q270722"
+  },
+  "ficha": {
+    "medidas": [
+      {
+        "atributo": "peso",
+        "valor": 201.5,
+        "unidade": "g",
+        "nota": "casado pelo cientifico (BirdLife v5 2020) (nome na fonte: Butorides striata)",
+        "fontes": [
+          {
+            "titulo": "AVONET",
+            "url": "https://doi.org/10.6084/m9.figshare.16586228.v7",
+            "licenca": "CC BY 4.0 (declarada pelos autores; o registro do figshare não preenche o campo de licença)",
+            "versao": "figshare v7 (05/12/2022)"
+          }
+        ],
+        "origem": "base"
+      }
+    ],
+    "dieta": {
+      "valor": "vertebrados, peixes e carniça",
+      "fontes": [
+        {
+          "titulo": "EltonTraits 1.0",
+          "url": "https://doi.org/10.6084/m9.figshare.c.3306933.v1",
+          "licenca": "CC0 1.0 (registro do figshare)",
+          "versao": "1.0 (2014; figshare 2016)"
+        }
+      ],
+      "origem": "base"
+    },
+    "habitat": {
+      "valor": "área úmida",
+      "fontes": [
+        {
+          "titulo": "AVONET",
+          "url": "https://doi.org/10.6084/m9.figshare.16586228.v7",
+          "licenca": "CC BY 4.0 (declarada pelos autores; o registro do figshare não preenche o campo de licença)",
+          "versao": "figshare v7 (05/12/2022)"
+        }
+      ],
+      "nota": "casado pelo cientifico (BirdLife v5 2020) (nome na fonte: Butorides striata)",
+      "origem": "base"
+    },
+    "verificacao": {
+      "status": "pendente",
+      "nota": "Preenchida por script (lotes/enriquecer.mjs) a partir de fontes/base/atributos.jsonl; valores das bases citadas, ainda não conferidos.",
+      "origem": "base"
+    }
+  }
+}

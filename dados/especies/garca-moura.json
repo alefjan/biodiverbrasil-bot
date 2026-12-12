@@ -1,0 +1,766 @@
+{
+  "id": "garca-moura",
+  "nome": "garça-moura",
+  "artigo": "a",
+  "cientifico": "Ardea cocoi",
+  "grupo": "ave",
+  "emoji": "🐦",
+  "tipo": "conhecida",
+  "outros_nomes": [
+    "baguari",
+    "mauari",
+    "garça-parda",
+    "socó-grande",
+    "garça-morena",
+    "joão-grande",
+    "garça-de-pescoço-branco (nome antigo)"
+  ],
+  "biomas": [
+    "Amazônia",
+    "Caatinga",
+    "Cerrado",
+    "Mata Atlântica",
+    "Pampa",
+    "Pantanal",
+    "Marinho-costeiro"
+  ],
+  "endemica_brasil": false,
+  "status_brasil": {
+    "sigla": "LC",
+    "fonte": {
+      "titulo": "ICMBio – Livro Vermelho (via SiBBr)",
+      "url": "https://specieslist.sibbr.gov.br/speciesListItem/list/drt1572557301581"
+    },
+    "nota": "Pouco Preocupante (LC) na avaliação nacional do ICMBio de 2014, registrada no Livro Vermelho da Fauna Brasileira Ameaçada de Extinção (2018), conferida no cache local da lista do SiBBr (fontes/sibbr-cache/drt1572557301581.json: 'Ardea cocoi Linnaeus, 1766', 'garça-moura', LC, 2014) em 10/12/2026. Não consta do Anexo I da Portaria MMA 1.704/2026 (lista nacional da fauna ameaçada vigente; busca por 'Ardea' no texto extraído do PDF). Há ficha SALVE (doi 10.37002/salve.ficha.28490.2), mas o servidor do SALVE devolveu 403 e ela não foi lida. Na IUCN também é LC (WikiAves; ficha do MMA do Chile). Biomas: o WikiAves diz que ocorre em todo o Brasil, em lagos, rios, riachos, estuários, manguezais, brejos e áreas alagadas; a lista de biomas segue essa distribuição ampla, sem ficha nacional por bioma aberta."
+  },
+  "fotos": [
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/611522976/large.jpg",
+      "autor": "Donald Davesne",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/336511868",
+      "largura": 2048,
+      "altura": 1536,
+      "descricao": "Close da cabeça e do pescoço de uma garça-moura de perfil, com o boné preto, uma pena longa e preta caindo da nuca e o olho amarelo. O bico é comprido, alaranjado e escuro na base, e o pescoço branco tem pintas pretas na frente. Ao fundo, folhagem verde desfocada."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/576547626/large.jpg",
+      "autor": "Josh Noseworthy",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/318979056",
+      "largura": 2048,
+      "altura": 1536,
+      "descricao": "Uma garça-moura de pé na água rasa de um rio, de perfil, com o pescoço branco esticado e o bico alaranjado. O dorso é cinza e o alto da cabeça é preto. Atrás dela há aguapés e capim verde na margem."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/179706932/large.jpg",
+      "autor": "Paulo Mascaretti",
+      "licenca": "cc0",
+      "link": "https://www.inaturalist.org/observations/106911307",
+      "largura": 1440,
+      "altura": 1798,
+      "descricao": "Uma garça-moura anda na água escura com um peixe atravessado no bico aberto. Dá para ver o dorso cinza, a mancha preta na dobra da asa, o pescoço branco com riscos pretos e as pernas longas refletidas na água."
+    }
+  ],
+  "fatos": [
+    {
+      "categoria": "alimentacao",
+      "curto": "No Chile, uma garça-moura foi filmada engolindo inteira uma rã-grande-chilena com pelo menos 20 cm de corpo.",
+      "longo": "Antes do bote, a garça mexia a cabeça de um lado para o outro com o corpo parado. A rã inflou o corpo para se defender, mas a ave a levou para a terra, deu vários golpes de bico e a engoliu inteira. Foi o primeiro registro de predação de um adulto dessa rã.",
+      "fontes": [
+        {
+          "titulo": "Gayana (Durán et al., 2021)",
+          "url": "https://www.scielo.cl/pdf/gayana/v85n2/0717-6538-gayana-85-02-153.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "PDF do artigo (Gayana 85(2):153-157) lido: laguna Amalia, Lebu, 9/02/2021, gravado em vídeo; rã com comprimento rostro-cloacal de pelo menos 20 cm; movimentos laterais da cabeça antes da captura; rã inflou o corpo; picotazos em terra e engolida inteira; 'primer registro de depredación de un adulto' | validador: conferido na fonte"
+      },
+      "id": "garca-moura-01",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/611522976/large.jpg",
+          "alt": "Close da cabeça e do pescoço de uma garça-moura de perfil, com o boné preto, uma pena longa e preta caindo da nuca e o olho amarelo. O bico é comprido, alaranjado e escuro na base, e o pescoço branco tem pintas pretas na frente. Ao fundo, folhagem verde desfocada.\n\nFoto: Donald Davesne (CC BY), via iNaturalist: https://www.inaturalist.org/observations/336511868"
+        },
+        "bluesky": {
+          "principal": "🐦 Garça-moura\n🔬 Ardea cocoi\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 No Chile, uma garça-moura foi filmada engolindo inteira uma rã-grande-chilena com pelo menos 20 cm de corpo.",
+          "resposta": "📚 Fonte: Gayana (Durán et al., 2021)\nhttps://www.scielo.cl/pdf/gayana/v85n2/0717-6538-gayana-85-02-153.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/4952\n📷 Donald Davesne (CC BY)"
+        },
+        "x": "🐦 Garça-moura (Ardea cocoi)\n\n💡 No Chile, uma garça-moura foi filmada engolindo inteira uma rã-grande-chilena com pelo menos 20 cm de corpo.",
+        "threads": "🐦 Garça-moura\n🔬 Ardea cocoi\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Antes do bote, a garça mexia a cabeça de um lado para o outro com o corpo parado. A rã inflou o corpo para se defender, mas a ave a levou para a terra, deu vários golpes de bico e a engoliu inteira. Foi o primeiro registro de predação de um adulto dessa rã.",
+        "mastodon": "🐦 Garça-moura\n🔬 Ardea cocoi\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Antes do bote, a garça mexia a cabeça de um lado para o outro com o corpo parado. A rã inflou o corpo para se defender, mas a ave a levou para a terra, deu vários golpes de bico e a engoliu inteira. Foi o primeiro registro de predação de um adulto dessa rã.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Garça-moura\n🔬 Ardea cocoi\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Antes do bote, a garça mexia a cabeça de um lado para o outro com o corpo parado. A rã inflou o corpo para se defender, mas a ave a levou para a terra, deu vários golpes de bico e a engoliu inteira. Foi o primeiro registro de predação de um adulto dessa rã.\n\n📚 Fontes:\nGayana (Durán et al., 2021): https://www.scielo.cl/pdf/gayana/v85n2/0717-6538-gayana-85-02-153.pdf\n📷 Donald Davesne (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "categoria": "recorde",
+      "curto": "É a maior garça do Brasil: pode passar de 1,2 m de comprimento e abrir as asas por cerca de 1,8 m.",
+      "longo": "O WikiAves dá de 95 a 127 cm de comprimento, cerca de 2 kg e 1,80 m de envergadura. Mesmo sendo tão grande, é a garça mais fácil de ver no país, porque costuma caçar em lugares abertos.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/garca-moura"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves: 95 a 127 cm, 1.900 a 2.100 g, envergadura 1,80 m, 'a maior garça do Brasil'; 'a garça mais comum e mais facilmente vista' por se alimentar em locais abertos. Estado de Minas (2025) também a chama de maior garça do Brasil"
+      },
+      "id": "garca-moura-02",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/576547626/large.jpg",
+          "alt": "Uma garça-moura de pé na água rasa de um rio, de perfil, com o pescoço branco esticado e o bico alaranjado. O dorso é cinza e o alto da cabeça é preto. Atrás dela há aguapés e capim verde na margem.\n\nFoto: Josh Noseworthy (CC BY), via iNaturalist: https://www.inaturalist.org/observations/318979056"
+        },
+        "bluesky": {
+          "principal": "🐦 Garça-moura\n🔬 Ardea cocoi\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 É a maior garça do Brasil: pode passar de 1,2 m de comprimento e abrir as asas por cerca de 1,8 m.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/garca-moura\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/4952\n📷 Josh Noseworthy (CC BY)"
+        },
+        "x": "🐦 Garça-moura (Ardea cocoi)\n\n💡 É a maior garça do Brasil: pode passar de 1,2 m de comprimento e abrir as asas por cerca de 1,8 m.",
+        "threads": "🐦 Garça-moura\n🔬 Ardea cocoi\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 O WikiAves dá de 95 a 127 cm de comprimento, cerca de 2 kg e 1,80 m de envergadura. Mesmo sendo tão grande, é a garça mais fácil de ver no país, porque costuma caçar em lugares abertos.",
+        "mastodon": "🐦 Garça-moura\n🔬 Ardea cocoi\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 O WikiAves dá de 95 a 127 cm de comprimento, cerca de 2 kg e 1,80 m de envergadura. Mesmo sendo tão grande, é a garça mais fácil de ver no país, porque costuma caçar em lugares abertos.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Garça-moura\n🔬 Ardea cocoi\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 O WikiAves dá de 95 a 127 cm de comprimento, cerca de 2 kg e 1,80 m de envergadura. Mesmo sendo tão grande, é a garça mais fácil de ver no país, porque costuma caçar em lugares abertos.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/garca-moura\n📷 Josh Noseworthy (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "categoria": "comportamento",
+      "curto": "Já foi vista roubando comida de um gaivotão, um comportamento chamado cleptoparasitismo e raro nessa garça.",
+      "longo": "O caso foi registrado na ria de San Clemente del Tuyú, na Argentina, e publicado em 2022. O autor conta que a garça tomou o alimento que a gaivota tinha conseguido e diz que isso é muito pouco frequente, ou muito pouco observado, na espécie.",
+      "fontes": [
+        {
+          "titulo": "Nuestras Aves (Mouchard, 2022)",
+          "url": "https://nuestrasaves.avesargentinas.org.ar/home/article/view/27"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo da nota em Nuestras Aves 67 (2022): cleptoparasitismo de Ardea cocoi sobre Larus dominicanus em San Clemente del Tuyú, 'muy poco frecuente o muy poco observado'. Nome 'gaivotão' para Larus dominicanus conferido no guia de aves aquáticas e costeiras do ICMBio (Floripa)"
+      },
+      "id": "garca-moura-03",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/179706932/large.jpg",
+          "alt": "Uma garça-moura anda na água escura com um peixe atravessado no bico aberto. Dá para ver o dorso cinza, a mancha preta na dobra da asa, o pescoço branco com riscos pretos e as pernas longas refletidas na água.\n\nFoto: Paulo Mascaretti (CC0), via iNaturalist: https://www.inaturalist.org/observations/106911307"
+        },
+        "bluesky": {
+          "principal": "🐦 Garça-moura\n🔬 Ardea cocoi\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Já foi vista roubando comida de um gaivotão, um comportamento chamado cleptoparasitismo e raro nessa garça.",
+          "resposta": "📚 Fonte: Nuestras Aves (Mouchard, 2022)\nhttps://nuestrasaves.avesargentinas.org.ar/home/article/view/27\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/4952\n📷 Paulo Mascaretti (CC0)"
+        },
+        "x": "🐦 Garça-moura (Ardea cocoi)\n\n💡 Já foi vista roubando comida de um gaivotão, um comportamento chamado cleptoparasitismo e raro nessa garça.",
+        "threads": "🐦 Garça-moura\n🔬 Ardea cocoi\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 O caso foi registrado na ria de San Clemente del Tuyú, na Argentina, e publicado em 2022. O autor conta que a garça tomou o alimento que a gaivota tinha conseguido e diz que isso é muito pouco frequente, ou muito pouco observado, na espécie.",
+        "mastodon": "🐦 Garça-moura\n🔬 Ardea cocoi\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 O caso foi registrado na ria de San Clemente del Tuyú, na Argentina, e publicado em 2022. O autor conta que a garça tomou o alimento que a gaivota tinha conseguido e diz que isso é muito pouco frequente, ou muito pouco observado, na espécie.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Garça-moura\n🔬 Ardea cocoi\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 O caso foi registrado na ria de San Clemente del Tuyú, na Argentina, e publicado em 2022. O autor conta que a garça tomou o alimento que a gaivota tinha conseguido e diz que isso é muito pouco frequente, ou muito pouco observado, na espécie.\n\n📚 Fontes:\nNuestras Aves (Mouchard, 2022): https://nuestrasaves.avesargentinas.org.ar/home/article/view/27\n📷 Paulo Mascaretti (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "categoria": "cultura",
+      "curto": "O nome científico cocoi vem do tupi: era um nome indígena para esta mesma garça.",
+      "longo": "Ardea é 'garça' em latim. No Brasil ela tem muitos nomes regionais: baguari no Pantanal, mauari na Amazônia, garça-parda no Rio Grande do Sul, além de socó-grande, garça-morena e joão-grande.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/garca-moura"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves, etimologia: ardea (latim, garça) + cocoi (tupi, nome indígena desta garça); nomes regionais baguari (Pantanal), mauari (Amazônia), garça-parda (RS), socó-grande, garça-morena, joão-grande; antigo garça-de-pescoço-branco"
+      },
+      "id": "garca-moura-04",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/611522976/large.jpg",
+          "alt": "Close da cabeça e do pescoço de uma garça-moura de perfil, com o boné preto, uma pena longa e preta caindo da nuca e o olho amarelo. O bico é comprido, alaranjado e escuro na base, e o pescoço branco tem pintas pretas na frente. Ao fundo, folhagem verde desfocada.\n\nFoto: Donald Davesne (CC BY), via iNaturalist: https://www.inaturalist.org/observations/336511868"
+        },
+        "bluesky": {
+          "principal": "🐦 Garça-moura\n🔬 Ardea cocoi\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 O nome científico cocoi vem do tupi: era um nome indígena para esta mesma garça.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/garca-moura\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/4952\n📷 Donald Davesne (CC BY)"
+        },
+        "x": "🐦 Garça-moura (Ardea cocoi)\n\n💡 O nome científico cocoi vem do tupi: era um nome indígena para esta mesma garça.",
+        "threads": "🐦 Garça-moura\n🔬 Ardea cocoi\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Ardea é 'garça' em latim. No Brasil ela tem muitos nomes regionais: baguari no Pantanal, mauari na Amazônia, garça-parda no Rio Grande do Sul, além de socó-grande, garça-morena e joão-grande.",
+        "mastodon": "🐦 Garça-moura\n🔬 Ardea cocoi\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Ardea é 'garça' em latim. No Brasil ela tem muitos nomes regionais: baguari no Pantanal, mauari na Amazônia, garça-parda no Rio Grande do Sul, além de socó-grande, garça-morena e joão-grande.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Garça-moura\n🔬 Ardea cocoi\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Ardea é 'garça' em latim. No Brasil ela tem muitos nomes regionais: baguari no Pantanal, mauari na Amazônia, garça-parda no Rio Grande do Sul, além de socó-grande, garça-morena e joão-grande.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/garca-moura\n📷 Donald Davesne (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "categoria": "reproducao",
+      "curto": "Seus ninhais podem reunir de 400 a 600 casais, com ninhos no alto de árvores de 25 a 30 metros.",
+      "longo": "Os ninhos ficam na parte alta e externa das copas, às vezes em arbustos, juncais ou cactos, e as colônias podem ser divididas com outras espécies. O ninho redondo, de junco e gravetos secos, leva cerca de 7 dias para ficar pronto.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/garca-moura"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves, Reprodução: colônias de 400 a 600 casais, às vezes com outras espécies; ninhos na parte superior e externa de árvores de 25 a 30 m, às vezes em arbustos, juncos ou cactos; ninho circular de juncos e gravetos secos construído em cerca de 7 dias"
+      },
+      "id": "garca-moura-05",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/576547626/large.jpg",
+          "alt": "Uma garça-moura de pé na água rasa de um rio, de perfil, com o pescoço branco esticado e o bico alaranjado. O dorso é cinza e o alto da cabeça é preto. Atrás dela há aguapés e capim verde na margem.\n\nFoto: Josh Noseworthy (CC BY), via iNaturalist: https://www.inaturalist.org/observations/318979056"
+        },
+        "bluesky": {
+          "principal": "🐦 Garça-moura\n🔬 Ardea cocoi\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Seus ninhais podem reunir de 400 a 600 casais, com ninhos no alto de árvores de 25 a 30 metros.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/garca-moura\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/4952\n📷 Josh Noseworthy (CC BY)"
+        },
+        "x": "🐦 Garça-moura (Ardea cocoi)\n\n💡 Seus ninhais podem reunir de 400 a 600 casais, com ninhos no alto de árvores de 25 a 30 metros.",
+        "threads": "🐦 Garça-moura\n🔬 Ardea cocoi\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Os ninhos ficam na parte alta e externa das copas, às vezes em arbustos, juncais ou cactos, e as colônias podem ser divididas com outras espécies. O ninho redondo, de junco e gravetos secos, leva cerca de 7 dias para ficar pronto.",
+        "mastodon": "🐦 Garça-moura\n🔬 Ardea cocoi\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Os ninhos ficam na parte alta e externa das copas, às vezes em arbustos, juncais ou cactos, e as colônias podem ser divididas com outras espécies. O ninho redondo, de junco e gravetos secos, leva cerca de 7 dias para ficar pronto.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Garça-moura\n🔬 Ardea cocoi\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Os ninhos ficam na parte alta e externa das copas, às vezes em arbustos, juncais ou cactos, e as colônias podem ser divididas com outras espécies. O ninho redondo, de junco e gravetos secos, leva cerca de 7 dias para ficar pronto.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/garca-moura\n📷 Josh Noseworthy (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "categoria": "aparencia",
+      "curto": "Em voo, duas manchas brancas na frente das asas lembram um par de faróis acesos.",
+      "longo": "Com a ave pousada, a dobra da asa aparece como uma mancha preta no ombro. O resto do desenho também chama atenção: corpo cinza, pescoço branco riscado de preto na frente, boné preto com penacho e barriga preta.",
+      "fontes": [
+        {
+          "titulo": "MMA do Chile – ficha da espécie",
+          "url": "https://clasificacionespecies.mma.gob.cl/wp-content/uploads/2019/10/Ardea_cocoi_12RCE_FIN.pdf"
+        },
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/garca-moura"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "ficha do MMA do Chile (texto extraído do PDF): 'coberteras marginales blancas, que parecen dos faros blancos cuando vuela'; parche negro na muñeca que em repouso parece mancha no ombro; corpo cinza com mancha ventral preta. WikiAves: boné preto com penacho, pescoço branco com estrias pretas na frente, barriga preta"
+      },
+      "id": "garca-moura-06",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/179706932/large.jpg",
+          "alt": "Uma garça-moura anda na água escura com um peixe atravessado no bico aberto. Dá para ver o dorso cinza, a mancha preta na dobra da asa, o pescoço branco com riscos pretos e as pernas longas refletidas na água.\n\nFoto: Paulo Mascaretti (CC0), via iNaturalist: https://www.inaturalist.org/observations/106911307"
+        },
+        "bluesky": {
+          "principal": "🐦 Garça-moura\n🔬 Ardea cocoi\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Em voo, duas manchas brancas na frente das asas lembram um par de faróis acesos.",
+          "resposta": "📚 Fonte: MMA do Chile – ficha da espécie\nhttps://clasificacionespecies.mma.gob.cl/wp-content/uploads/2019/10/Ardea_cocoi_12RCE_FIN.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/4952\n📷 Paulo Mascaretti (CC0)"
+        },
+        "x": "🐦 Garça-moura (Ardea cocoi)\n\n💡 Em voo, duas manchas brancas na frente das asas lembram um par de faróis acesos.",
+        "threads": "🐦 Garça-moura\n🔬 Ardea cocoi\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Com a ave pousada, a dobra da asa aparece como uma mancha preta no ombro. O resto do desenho também chama atenção: corpo cinza, pescoço branco riscado de preto na frente, boné preto com penacho e barriga preta.",
+        "mastodon": "🐦 Garça-moura\n🔬 Ardea cocoi\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Com a ave pousada, a dobra da asa aparece como uma mancha preta no ombro. O resto do desenho também chama atenção: corpo cinza, pescoço branco riscado de preto na frente, boné preto com penacho e barriga preta.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Garça-moura\n🔬 Ardea cocoi\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Com a ave pousada, a dobra da asa aparece como uma mancha preta no ombro. O resto do desenho também chama atenção: corpo cinza, pescoço branco riscado de preto na frente, boné preto com penacho e barriga preta.\n\n📚 Fontes:\nMMA do Chile – ficha da espécie: https://clasificacionespecies.mma.gob.cl/wp-content/uploads/2019/10/Ardea_cocoi_12RCE_FIN.pdf\nWikiAves: https://www.wikiaves.com.br/wiki/garca-moura\n📷 Paulo Mascaretti (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "categoria": "alimentacao",
+      "curto": "Consegue pegar presas em águas mais fundas, que as outras garças não alcançam.",
+      "longo": "Ela espera parada na vegetação da margem e caça peixes, sapos, rãs, pererecas, caranguejos, moluscos e pequenos répteis. Costuma caçar sozinha e defender o seu espaço.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/garca-moura"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves, Alimentação: pousa na vegetação ribeirinha; peixes, sapos, rãs, pererecas, caranguejos, moluscos e pequenos répteis; alcança presas mais fundas que outras garças não alcançam; solitária e territorial. Estado de Minas (2025) repete a informação"
+      },
+      "id": "garca-moura-07",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/611522976/large.jpg",
+          "alt": "Close da cabeça e do pescoço de uma garça-moura de perfil, com o boné preto, uma pena longa e preta caindo da nuca e o olho amarelo. O bico é comprido, alaranjado e escuro na base, e o pescoço branco tem pintas pretas na frente. Ao fundo, folhagem verde desfocada.\n\nFoto: Donald Davesne (CC BY), via iNaturalist: https://www.inaturalist.org/observations/336511868"
+        },
+        "bluesky": {
+          "principal": "🐦 Garça-moura\n🔬 Ardea cocoi\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Consegue pegar presas em águas mais fundas, que as outras garças não alcançam.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/garca-moura\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/4952\n📷 Donald Davesne (CC BY)"
+        },
+        "x": "🐦 Garça-moura (Ardea cocoi)\n\n💡 Consegue pegar presas em águas mais fundas, que as outras garças não alcançam.",
+        "threads": "🐦 Garça-moura\n🔬 Ardea cocoi\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Ela espera parada na vegetação da margem e caça peixes, sapos, rãs, pererecas, caranguejos, moluscos e pequenos répteis. Costuma caçar sozinha e defender o seu espaço.",
+        "mastodon": "🐦 Garça-moura\n🔬 Ardea cocoi\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Ela espera parada na vegetação da margem e caça peixes, sapos, rãs, pererecas, caranguejos, moluscos e pequenos répteis. Costuma caçar sozinha e defender o seu espaço.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Garça-moura\n🔬 Ardea cocoi\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Ela espera parada na vegetação da margem e caça peixes, sapos, rãs, pererecas, caranguejos, moluscos e pequenos répteis. Costuma caçar sozinha e defender o seu espaço.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/garca-moura\n📷 Donald Davesne (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "categoria": "habitat",
+      "curto": "No Pantanal, ela segue o ritmo das águas: quando as lagoas secam, os peixes se concentram e as garças aproveitam.",
+      "longo": "Aves ligadas à água, como a garça-moura, enfrentam ao longo do ano grande mudança de habitat e de comida na planície pantaneira, o que explica seus deslocamentos. Na vazante, peixes e outros animais aquáticos se acumulam nas lagoas quase secas.",
+      "fontes": [
+        {
+          "titulo": "Embrapa Pantanal",
+          "url": "https://www.alice.cnptia.embrapa.br/bitstream/doc/784607/1/Livro033.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Embrapa Pantanal, 'Aves migratórias e nômades ocorrentes no Pantanal' (PDF, texto extraído), seção Garças e coró-coró: garça-moura (Ardea cocoi) dependente dos ambientes aquáticos; sazonalidade de habitat e alimento explica deslocamentos; garças beneficiadas na baixa das águas, quando peixes se acumulam nas lagoas quase secas"
+      },
+      "id": "garca-moura-08",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/576547626/large.jpg",
+          "alt": "Uma garça-moura de pé na água rasa de um rio, de perfil, com o pescoço branco esticado e o bico alaranjado. O dorso é cinza e o alto da cabeça é preto. Atrás dela há aguapés e capim verde na margem.\n\nFoto: Josh Noseworthy (CC BY), via iNaturalist: https://www.inaturalist.org/observations/318979056"
+        },
+        "bluesky": {
+          "principal": "🐦 Garça-moura\n🔬 Ardea cocoi\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 No Pantanal, ela segue o ritmo das águas: quando as lagoas secam, os peixes se concentram e as garças aproveitam.",
+          "resposta": "📚 Fonte: Embrapa Pantanal\nhttps://www.alice.cnptia.embrapa.br/bitstream/doc/784607/1/Livro033.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/4952\n📷 Josh Noseworthy (CC BY)"
+        },
+        "x": "🐦 Garça-moura (Ardea cocoi)\n\n💡 No Pantanal, ela segue o ritmo das águas: quando as lagoas secam, os peixes se concentram e as garças aproveitam.",
+        "threads": "🐦 Garça-moura\n🔬 Ardea cocoi\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Aves ligadas à água, como a garça-moura, enfrentam ao longo do ano grande mudança de habitat e de comida na planície pantaneira, o que explica seus deslocamentos. Na vazante, peixes e outros animais aquáticos se acumulam nas lagoas quase secas.",
+        "mastodon": "🐦 Garça-moura\n🔬 Ardea cocoi\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Aves ligadas à água, como a garça-moura, enfrentam ao longo do ano grande mudança de habitat e de comida na planície pantaneira, o que explica seus deslocamentos. Na vazante, peixes e outros animais aquáticos se acumulam nas lagoas quase secas.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Garça-moura\n🔬 Ardea cocoi\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Aves ligadas à água, como a garça-moura, enfrentam ao longo do ano grande mudança de habitat e de comida na planície pantaneira, o que explica seus deslocamentos. Na vazante, peixes e outros animais aquáticos se acumulam nas lagoas quase secas.\n\n📚 Fontes:\nEmbrapa Pantanal: https://www.alice.cnptia.embrapa.br/bitstream/doc/784607/1/Livro033.pdf\n📷 Josh Noseworthy (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "categoria": "curiosidade",
+      "curto": "A voz é um coaxo alto e rouco: o chamado principal soa como um grave \"rraahb\".",
+      "longo": "O resto do repertório vocal ainda é pouco documentado. No Chile, a ficha oficial da espécie descreve o som como um grasnido áspero, algo como \"guaaaaaaak\".",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/garca-moura"
+        },
+        {
+          "titulo": "MMA do Chile – ficha da espécie",
+          "url": "https://clasificacionespecies.mma.gob.cl/wp-content/uploads/2019/10/Ardea_cocoi_12RCE_FIN.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves, Vocalização: coaxos altos e ásperos, chamado principal 'rraahb, rraabb', resto do repertório pouco documentado. Ficha MMA Chile: 'graznido áspero... guaaaaaaak' (Jaramillo 2005). Há gravação CC BY no iNaturalist (fontes/base/sons.jsonl: inat-sound 587292)"
+      },
+      "id": "garca-moura-09",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/179706932/large.jpg",
+          "alt": "Uma garça-moura anda na água escura com um peixe atravessado no bico aberto. Dá para ver o dorso cinza, a mancha preta na dobra da asa, o pescoço branco com riscos pretos e as pernas longas refletidas na água.\n\nFoto: Paulo Mascaretti (CC0), via iNaturalist: https://www.inaturalist.org/observations/106911307"
+        },
+        "bluesky": {
+          "principal": "🐦 Garça-moura\n🔬 Ardea cocoi\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 A voz é um coaxo alto e rouco: o chamado principal soa como um grave \"rraahb\".",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/garca-moura\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/4952\n📷 Paulo Mascaretti (CC0)"
+        },
+        "x": "🐦 Garça-moura (Ardea cocoi)\n\n💡 A voz é um coaxo alto e rouco: o chamado principal soa como um grave \"rraahb\".",
+        "threads": "🐦 Garça-moura\n🔬 Ardea cocoi\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 O resto do repertório vocal ainda é pouco documentado. No Chile, a ficha oficial da espécie descreve o som como um grasnido áspero, algo como \"guaaaaaaak\".",
+        "mastodon": "🐦 Garça-moura\n🔬 Ardea cocoi\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 O resto do repertório vocal ainda é pouco documentado. No Chile, a ficha oficial da espécie descreve o som como um grasnido áspero, algo como \"guaaaaaaak\".\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Garça-moura\n🔬 Ardea cocoi\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 O resto do repertório vocal ainda é pouco documentado. No Chile, a ficha oficial da espécie descreve o som como um grasnido áspero, algo como \"guaaaaaaak\".\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/garca-moura\nMMA do Chile – ficha da espécie: https://clasificacionespecies.mma.gob.cl/wp-content/uploads/2019/10/Ardea_cocoi_12RCE_FIN.pdf\n📷 Paulo Mascaretti (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "categoria": "conservacao",
+      "curto": "Não está ameaçada no Brasil, e a população mundial é estimada entre 100 mil e 1 milhão de aves.",
+      "longo": "A avaliação nacional do ICMBio a classificou como Pouco Preocupante, e a IUCN também. Mesmo assim, ela depende de áreas úmidas: no Chile, por exemplo, esses ambientes sofrem com a conversão para lavouras e cidades e com a poluição.",
+      "fontes": [
+        {
+          "titulo": "ICMBio – Livro Vermelho (via SiBBr)",
+          "url": "https://specieslist.sibbr.gov.br/speciesListItem/list/drt1572557301581"
+        },
+        {
+          "titulo": "MMA do Chile – ficha da espécie",
+          "url": "https://clasificacionespecies.mma.gob.cl/wp-content/uploads/2019/10/Ardea_cocoi_12RCE_FIN.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "SiBBr (cache local da lista do Livro Vermelho): garça-moura LC, 2014. Ficha MMA Chile: Wetlands International (2015) estima 100.000 a 1.000.000 de indivíduos, tendência estável; IUCN LC; humedais chilenos sob forte pressão por conversão agrícola, recreativa e imobiliária e contaminação"
+      },
+      "id": "garca-moura-10",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/611522976/large.jpg",
+          "alt": "Close da cabeça e do pescoço de uma garça-moura de perfil, com o boné preto, uma pena longa e preta caindo da nuca e o olho amarelo. O bico é comprido, alaranjado e escuro na base, e o pescoço branco tem pintas pretas na frente. Ao fundo, folhagem verde desfocada.\n\nFoto: Donald Davesne (CC BY), via iNaturalist: https://www.inaturalist.org/observations/336511868"
+        },
+        "bluesky": {
+          "principal": "🐦 Garça-moura\n🔬 Ardea cocoi\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Não está ameaçada no Brasil, e a população mundial é estimada entre 100 mil e 1 milhão de aves.",
+          "resposta": "📚 Fonte: ICMBio – Livro Vermelho (via SiBBr)\nhttps://specieslist.sibbr.gov.br/speciesListItem/list/drt1572557301581\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/4952\n📷 Donald Davesne (CC BY)"
+        },
+        "x": "🐦 Garça-moura (Ardea cocoi)\n\n💡 Não está ameaçada no Brasil, e a população mundial é estimada entre 100 mil e 1 milhão de aves.",
+        "threads": "🐦 Garça-moura\n🔬 Ardea cocoi\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 A avaliação nacional do ICMBio a classificou como Pouco Preocupante, e a IUCN também. Mesmo assim, ela depende de áreas úmidas: no Chile, por exemplo, esses ambientes sofrem com a conversão para lavouras e cidades e com a poluição.",
+        "mastodon": "🐦 Garça-moura\n🔬 Ardea cocoi\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 A avaliação nacional do ICMBio a classificou como Pouco Preocupante, e a IUCN também. Mesmo assim, ela depende de áreas úmidas: no Chile, por exemplo, esses ambientes sofrem com a conversão para lavouras e cidades e com a poluição.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Garça-moura\n🔬 Ardea cocoi\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 A avaliação nacional do ICMBio a classificou como Pouco Preocupante, e a IUCN também. Mesmo assim, ela depende de áreas úmidas: no Chile, por exemplo, esses ambientes sofrem com a conversão para lavouras e cidades e com a poluição.\n\n📚 Fontes:\nICMBio – Livro Vermelho (via SiBBr): https://specieslist.sibbr.gov.br/speciesListItem/list/drt1572557301581\nMMA do Chile – ficha da espécie: https://clasificacionespecies.mma.gob.cl/wp-content/uploads/2019/10/Ardea_cocoi_12RCE_FIN.pdf\n📷 Donald Davesne (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "categoria": "comportamento",
+      "curto": "Vive e caça sozinha, mas na seca pode se juntar a grandes bandos de várias espécies quando há fartura de presas.",
+      "longo": "Fora da época de reprodução é solitária e territorial. Mesmo quando se reúne nos ninhais, a maioria voa sozinha até os locais de caça, num voo reto, com batidas de asa lentas e ritmadas.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/garca-moura"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves, Alimentação e Hábitos: solitária e territorial, mas na seca às vezes em grandes grupos mistos quando há abundância de presas; reúne-se em ninhais, mas a maioria se desloca isolada; voo solitário e reto, batidas lentas e ritmadas"
+      },
+      "id": "garca-moura-11",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/576547626/large.jpg",
+          "alt": "Uma garça-moura de pé na água rasa de um rio, de perfil, com o pescoço branco esticado e o bico alaranjado. O dorso é cinza e o alto da cabeça é preto. Atrás dela há aguapés e capim verde na margem.\n\nFoto: Josh Noseworthy (CC BY), via iNaturalist: https://www.inaturalist.org/observations/318979056"
+        },
+        "bluesky": {
+          "principal": "🐦 Garça-moura\n🔬 Ardea cocoi\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Vive e caça sozinha, mas na seca pode se juntar a grandes bandos de várias espécies quando há fartura de presas.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/garca-moura\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/4952\n📷 Josh Noseworthy (CC BY)"
+        },
+        "x": "🐦 Garça-moura (Ardea cocoi)\n\n💡 Vive e caça sozinha, mas na seca pode se juntar a grandes bandos de várias espécies quando há fartura de presas.",
+        "threads": "🐦 Garça-moura\n🔬 Ardea cocoi\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Fora da época de reprodução é solitária e territorial. Mesmo quando se reúne nos ninhais, a maioria voa sozinha até os locais de caça, num voo reto, com batidas de asa lentas e ritmadas.",
+        "mastodon": "🐦 Garça-moura\n🔬 Ardea cocoi\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Fora da época de reprodução é solitária e territorial. Mesmo quando se reúne nos ninhais, a maioria voa sozinha até os locais de caça, num voo reto, com batidas de asa lentas e ritmadas.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Garça-moura\n🔬 Ardea cocoi\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Fora da época de reprodução é solitária e territorial. Mesmo quando se reúne nos ninhais, a maioria voa sozinha até os locais de caça, num voo reto, com batidas de asa lentas e ritmadas.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/garca-moura\n📷 Josh Noseworthy (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "categoria": "alimentacao",
+      "curto": "Num estudo no rio Paraná, os peixes dominaram o cardápio, seguidos de mamíferos e anfíbios, entre 17 tipos de presa.",
+      "longo": "Pesquisadores analisaram 29 garças-mouras de uma ilha do vale de inundação do rio Paraná, na Argentina. As presas mais frequentes mediam de 15 a 20 cm, e a vegetação aquática foi o ambiente mais escolhido para caçar.",
+      "fontes": [
+        {
+          "titulo": "Avian Biology Research (Ducommun e Beltzer, 2010)",
+          "url": "https://doi.org/10.3184/175815510X12823123204658"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo do artigo (lido pela API do OpenAlex; o site da editora deu 403): 29 garças da ilha Carabajal (Santa Fe); 17 entidades taxonômicas, principalmente peixes, seguidos de mamíferos e anfíbios; maior porcentagem de presas entre 151 e 200 mm; vegetação aquática selecionada com mais frequência"
+      },
+      "id": "garca-moura-12",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/179706932/large.jpg",
+          "alt": "Uma garça-moura anda na água escura com um peixe atravessado no bico aberto. Dá para ver o dorso cinza, a mancha preta na dobra da asa, o pescoço branco com riscos pretos e as pernas longas refletidas na água.\n\nFoto: Paulo Mascaretti (CC0), via iNaturalist: https://www.inaturalist.org/observations/106911307"
+        },
+        "bluesky": {
+          "principal": "🐦 Garça-moura\n🔬 Ardea cocoi\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Num estudo no rio Paraná, os peixes dominaram o cardápio, seguidos de mamíferos e anfíbios, entre 17 tipos de presa.",
+          "resposta": "📚 Fonte: Avian Biology Research (Ducommun e Beltzer, 2010)\nhttps://doi.org/10.3184/175815510X12823123204658\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/4952\n📷 Paulo Mascaretti (CC0)"
+        },
+        "x": "🐦 Garça-moura (Ardea cocoi)\n\n💡 Num estudo no rio Paraná, os peixes dominaram o cardápio, seguidos de mamíferos e anfíbios, entre 17 tipos de presa.",
+        "threads": "🐦 Garça-moura\n🔬 Ardea cocoi\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Pesquisadores analisaram 29 garças-mouras de uma ilha do vale de inundação do rio Paraná, na Argentina. As presas mais frequentes mediam de 15 a 20 cm, e a vegetação aquática foi o ambiente mais escolhido para caçar.",
+        "mastodon": "🐦 Garça-moura\n🔬 Ardea cocoi\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Pesquisadores analisaram 29 garças-mouras de uma ilha do vale de inundação do rio Paraná, na Argentina. As presas mais frequentes mediam de 15 a 20 cm, e a vegetação aquática foi o ambiente mais escolhido para caçar.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Garça-moura\n🔬 Ardea cocoi\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Pesquisadores analisaram 29 garças-mouras de uma ilha do vale de inundação do rio Paraná, na Argentina. As presas mais frequentes mediam de 15 a 20 cm, e a vegetação aquática foi o ambiente mais escolhido para caçar.\n\n📚 Fontes:\nAvian Biology Research (Ducommun e Beltzer, 2010): https://doi.org/10.3184/175815510X12823123204658\n📷 Paulo Mascaretti (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "categoria": "reproducao",
+      "curto": "Os ovos são azul-claros, e pai e mãe se revezam para chocá-los por cerca de 25 a 29 dias.",
+      "longo": "A fêmea põe de 2 a 5 ovos, e em geral nascem 3 ou 4 filhotes, cobertos de penugem branco-acinzentada. Numa colônia do Chile, a incubação durou 27 dias em média, e os ninhos vizinhos ficavam a cerca de 9,5 m um do outro.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/garca-moura"
+        },
+        {
+          "titulo": "MMA do Chile – ficha da espécie",
+          "url": "https://clasificacionespecies.mma.gob.cl/wp-content/uploads/2019/10/Ardea_cocoi_12RCE_FIN.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves: 2 a 5 ovos azul-pálidos, geralmente 3 ou 4 filhotes, incubação de 25 a 29 dias pelo casal, filhotes com penugem branco-acinzentada. Ficha MMA Chile (González-Acuña et al. 2008): incubação de 27 dias (26-29), distância média entre vizinhos de 9,5 m"
+      },
+      "id": "garca-moura-13",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/611522976/large.jpg",
+          "alt": "Close da cabeça e do pescoço de uma garça-moura de perfil, com o boné preto, uma pena longa e preta caindo da nuca e o olho amarelo. O bico é comprido, alaranjado e escuro na base, e o pescoço branco tem pintas pretas na frente. Ao fundo, folhagem verde desfocada.\n\nFoto: Donald Davesne (CC BY), via iNaturalist: https://www.inaturalist.org/observations/336511868"
+        },
+        "bluesky": {
+          "principal": "🐦 Garça-moura\n🔬 Ardea cocoi\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Os ovos são azul-claros, e pai e mãe se revezam para chocá-los por cerca de 25 a 29 dias.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/garca-moura\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/4952\n📷 Donald Davesne (CC BY)"
+        },
+        "x": "🐦 Garça-moura (Ardea cocoi)\n\n💡 Os ovos são azul-claros, e pai e mãe se revezam para chocá-los por cerca de 25 a 29 dias.",
+        "threads": "🐦 Garça-moura\n🔬 Ardea cocoi\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 A fêmea põe de 2 a 5 ovos, e em geral nascem 3 ou 4 filhotes, cobertos de penugem branco-acinzentada. Numa colônia do Chile, a incubação durou 27 dias em média, e os ninhos vizinhos ficavam a cerca de 9,5 m um do outro.",
+        "mastodon": "🐦 Garça-moura\n🔬 Ardea cocoi\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 A fêmea põe de 2 a 5 ovos, e em geral nascem 3 ou 4 filhotes, cobertos de penugem branco-acinzentada. Numa colônia do Chile, a incubação durou 27 dias em média, e os ninhos vizinhos ficavam a cerca de 9,5 m um do outro.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Garça-moura\n🔬 Ardea cocoi\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 A fêmea põe de 2 a 5 ovos, e em geral nascem 3 ou 4 filhotes, cobertos de penugem branco-acinzentada. Numa colônia do Chile, a incubação durou 27 dias em média, e os ninhos vizinhos ficavam a cerca de 9,5 m um do outro.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/garca-moura\nMMA do Chile – ficha da espécie: https://clasificacionespecies.mma.gob.cl/wp-content/uploads/2019/10/Ardea_cocoi_12RCE_FIN.pdf\n📷 Donald Davesne (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "categoria": "habitat",
+      "curto": "Na Estação Ecológica do Taim (RS), usou tanto áreas alagadas quanto secas, e quase nunca ficou em poleiros.",
+      "longo": "Em 624 registros, 58,5% foram em chão seco, 39,6% em áreas alagadas e só 1,9% em poleiros. Nas áreas alagadas, preferiu trechos com plantas flutuantes e muita água à vista, e apareceu menos nos dias mais quentes.",
+      "fontes": [
+        {
+          "titulo": "Brazilian Journal of Biology (Pinto et al., 2013)",
+          "url": "https://doi.org/10.1590/S1519-69842013000400015"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "artigo na SciELO: 624 de 2.001 registros eram de A. cocoi; 365 (58,5%) em substrato seco, 247 (39,6%) alagado, 12 (1,9%) em poleiro; PCA ligou a espécie a vegetação flutuante e grande superfície de água visível; abundância negativamente correlacionada com a temperatura média do ar (r = -0,43)"
+      },
+      "id": "garca-moura-14",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/576547626/large.jpg",
+          "alt": "Uma garça-moura de pé na água rasa de um rio, de perfil, com o pescoço branco esticado e o bico alaranjado. O dorso é cinza e o alto da cabeça é preto. Atrás dela há aguapés e capim verde na margem.\n\nFoto: Josh Noseworthy (CC BY), via iNaturalist: https://www.inaturalist.org/observations/318979056"
+        },
+        "bluesky": {
+          "principal": "🐦 Garça-moura\n🔬 Ardea cocoi\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Na Estação Ecológica do Taim (RS), usou tanto áreas alagadas quanto secas, e quase nunca ficou em poleiros.",
+          "resposta": "📚 Fonte: Brazilian Journal of Biology (Pinto et al., 2013)\nhttps://doi.org/10.1590/S1519-69842013000400015\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/4952\n📷 Josh Noseworthy (CC BY)"
+        },
+        "x": "🐦 Garça-moura (Ardea cocoi)\n\n💡 Na Estação Ecológica do Taim (RS), usou tanto áreas alagadas quanto secas, e quase nunca ficou em poleiros.",
+        "threads": "🐦 Garça-moura\n🔬 Ardea cocoi\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Em 624 registros, 58,5% foram em chão seco, 39,6% em áreas alagadas e só 1,9% em poleiros. Nas áreas alagadas, preferiu trechos com plantas flutuantes e muita água à vista, e apareceu menos nos dias mais quentes.",
+        "mastodon": "🐦 Garça-moura\n🔬 Ardea cocoi\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Em 624 registros, 58,5% foram em chão seco, 39,6% em áreas alagadas e só 1,9% em poleiros. Nas áreas alagadas, preferiu trechos com plantas flutuantes e muita água à vista, e apareceu menos nos dias mais quentes.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Garça-moura\n🔬 Ardea cocoi\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Em 624 registros, 58,5% foram em chão seco, 39,6% em áreas alagadas e só 1,9% em poleiros. Nas áreas alagadas, preferiu trechos com plantas flutuantes e muita água à vista, e apareceu menos nos dias mais quentes.\n\n📚 Fontes:\nBrazilian Journal of Biology (Pinto et al., 2013): https://doi.org/10.1590/S1519-69842013000400015\n📷 Josh Noseworthy (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "categoria": "ciencia",
+      "curto": "Foi a primeira ave do Brasil registrada com infecção natural pelo verme Ascocotyle (Phagicola) longa.",
+      "longo": "O registro, de pesquisadores do Instituto Oswaldo Cruz em 2002, acrescentou a garça-moura à lista de hospedeiros desse parasita. Outro estudo mostrou como o verme Clinostomum se prende ao esôfago da garça, com uma ventosa e um colar em volta da boca.",
+      "fontes": [
+        {
+          "titulo": "Revista Brasileira de Zoologia (Barros et al., 2002)",
+          "url": "https://doi.org/10.1590/S0101-81752002000100013"
+        },
+        {
+          "titulo": "Parasite (2003)",
+          "url": "https://doi.org/10.1051/parasite/2003102185"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "SciELO (Barros, Arruda, Gomes e Pinto, Instituto Oswaldo Cruz, 2002): primeira infecção natural de Ascocotyle (Phagicola) longa num hospedeiro aviário no Brasil, Ardea cocoi, novo registro de hospedeiro. Resumo do artigo da Parasite (via OpenAlex): Clinostomum se fixa à mucosa do esôfago pelo acetábulo, ventosa oral e colar oral"
+      },
+      "id": "garca-moura-15",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/179706932/large.jpg",
+          "alt": "Uma garça-moura anda na água escura com um peixe atravessado no bico aberto. Dá para ver o dorso cinza, a mancha preta na dobra da asa, o pescoço branco com riscos pretos e as pernas longas refletidas na água.\n\nFoto: Paulo Mascaretti (CC0), via iNaturalist: https://www.inaturalist.org/observations/106911307"
+        },
+        "bluesky": {
+          "principal": "🐦 Garça-moura\n🔬 Ardea cocoi\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Foi a primeira ave do Brasil registrada com infecção natural pelo verme Ascocotyle (Phagicola) longa.",
+          "resposta": "📚 Fonte: Revista Brasileira de Zoologia (Barros et al., 2002)\nhttps://doi.org/10.1590/S0101-81752002000100013\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/4952\n📷 Paulo Mascaretti (CC0)"
+        },
+        "x": "🐦 Garça-moura (Ardea cocoi)\n\n💡 Foi a primeira ave do Brasil registrada com infecção natural pelo verme Ascocotyle (Phagicola) longa.",
+        "threads": "🐦 Garça-moura\n🔬 Ardea cocoi\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 O registro, de pesquisadores do Instituto Oswaldo Cruz em 2002, acrescentou a garça-moura à lista de hospedeiros desse parasita. Outro estudo mostrou como o verme Clinostomum se prende ao esôfago da garça, com uma ventosa e um colar em volta da boca.",
+        "mastodon": "🐦 Garça-moura\n🔬 Ardea cocoi\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 O registro, de pesquisadores do Instituto Oswaldo Cruz em 2002, acrescentou a garça-moura à lista de hospedeiros desse parasita. Outro estudo mostrou como o verme Clinostomum se prende ao esôfago da garça, com uma ventosa e um colar em volta da boca.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Garça-moura\n🔬 Ardea cocoi\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 O registro, de pesquisadores do Instituto Oswaldo Cruz em 2002, acrescentou a garça-moura à lista de hospedeiros desse parasita. Outro estudo mostrou como o verme Clinostomum se prende ao esôfago da garça, com uma ventosa e um colar em volta da boca.\n\n📚 Fontes:\nRevista Brasileira de Zoologia (Barros et al., 2002): https://doi.org/10.1590/S0101-81752002000100013\nParasite (2003): https://doi.org/10.1051/parasite/2003102185\n📷 Paulo Mascaretti (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "categoria": "aparencia",
+      "curto": "Na época de reprodução ganha um tufo de penas brancas na base do pescoço, e o azul em volta dos olhos fica mais forte.",
+      "longo": "O bico também fica mais amarelo nessa fase. Os jovens têm as mesmas cores dos adultos, só que com menos contraste, sem a listra preta no pescoço e sem os lados pretos da barriga.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/garca-moura"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves: plumagem reprodutiva com pequeno tufo de penas brancas na base do pescoço, azul mais intenso ao redor dos olhos e bico mais amarelo; jovens com menos contraste, sem a listra preta do pescoço e sem os lados pretos da barriga"
+      },
+      "id": "garca-moura-16",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/611522976/large.jpg",
+          "alt": "Close da cabeça e do pescoço de uma garça-moura de perfil, com o boné preto, uma pena longa e preta caindo da nuca e o olho amarelo. O bico é comprido, alaranjado e escuro na base, e o pescoço branco tem pintas pretas na frente. Ao fundo, folhagem verde desfocada.\n\nFoto: Donald Davesne (CC BY), via iNaturalist: https://www.inaturalist.org/observations/336511868"
+        },
+        "bluesky": {
+          "principal": "🐦 Garça-moura\n🔬 Ardea cocoi\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Na época de reprodução ganha um tufo de penas brancas na base do pescoço, e o azul em volta dos olhos fica mais forte.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/garca-moura\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/4952\n📷 Donald Davesne (CC BY)"
+        },
+        "x": "🐦 Garça-moura (Ardea cocoi)\n\n💡 Na época de reprodução ganha um tufo de penas brancas na base do pescoço, e o azul em volta dos olhos fica mais forte.",
+        "threads": "🐦 Garça-moura\n🔬 Ardea cocoi\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 O bico também fica mais amarelo nessa fase. Os jovens têm as mesmas cores dos adultos, só que com menos contraste, sem a listra preta no pescoço e sem os lados pretos da barriga.",
+        "mastodon": "🐦 Garça-moura\n🔬 Ardea cocoi\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 O bico também fica mais amarelo nessa fase. Os jovens têm as mesmas cores dos adultos, só que com menos contraste, sem a listra preta no pescoço e sem os lados pretos da barriga.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Garça-moura\n🔬 Ardea cocoi\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 O bico também fica mais amarelo nessa fase. Os jovens têm as mesmas cores dos adultos, só que com menos contraste, sem a listra preta no pescoço e sem os lados pretos da barriga.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/garca-moura\n📷 Donald Davesne (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "categoria": "alimentacao",
+      "curto": "Na Argentina, os filhotes comem peixes como traíra, muçum e tamboatá.",
+      "longo": "A ficha oficial da espécie no Chile reúne esse dado de um estudo sobre a reprodução das aves argentinas. Ali também se lê que, no geral, a garça come peixes pequenos, anfíbios e larvas de insetos aquáticos.",
+      "fontes": [
+        {
+          "titulo": "MMA do Chile – ficha da espécie",
+          "url": "https://clasificacionespecies.mma.gob.cl/wp-content/uploads/2019/10/Ardea_cocoi_12RCE_FIN.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "ficha MMA Chile cita de la Peña (2005): na Argentina os pollos consomem cascarudos (Callichthys sp., Hoplosternum sp., tamboatás), dientudos (Hoplias malabaricus, traíra) e anguilas (Synbranchus marmoratus, muçum); dieta geral de peixes pequenos, batráquios e larvas de insetos aquáticos (Goodall et al. 1951). Nomes em português pela correspondência dos gêneros"
+      },
+      "id": "garca-moura-17",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/576547626/large.jpg",
+          "alt": "Uma garça-moura de pé na água rasa de um rio, de perfil, com o pescoço branco esticado e o bico alaranjado. O dorso é cinza e o alto da cabeça é preto. Atrás dela há aguapés e capim verde na margem.\n\nFoto: Josh Noseworthy (CC BY), via iNaturalist: https://www.inaturalist.org/observations/318979056"
+        },
+        "bluesky": {
+          "principal": "🐦 Garça-moura\n🔬 Ardea cocoi\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Na Argentina, os filhotes comem peixes como traíra, muçum e tamboatá.",
+          "resposta": "📚 Fonte: MMA do Chile – ficha da espécie\nhttps://clasificacionespecies.mma.gob.cl/wp-content/uploads/2019/10/Ardea_cocoi_12RCE_FIN.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/4952\n📷 Josh Noseworthy (CC BY)"
+        },
+        "x": "🐦 Garça-moura (Ardea cocoi)\n\n💡 Na Argentina, os filhotes comem peixes como traíra, muçum e tamboatá.",
+        "threads": "🐦 Garça-moura\n🔬 Ardea cocoi\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 A ficha oficial da espécie no Chile reúne esse dado de um estudo sobre a reprodução das aves argentinas. Ali também se lê que, no geral, a garça come peixes pequenos, anfíbios e larvas de insetos aquáticos.",
+        "mastodon": "🐦 Garça-moura\n🔬 Ardea cocoi\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 A ficha oficial da espécie no Chile reúne esse dado de um estudo sobre a reprodução das aves argentinas. Ali também se lê que, no geral, a garça come peixes pequenos, anfíbios e larvas de insetos aquáticos.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Garça-moura\n🔬 Ardea cocoi\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 A ficha oficial da espécie no Chile reúne esse dado de um estudo sobre a reprodução das aves argentinas. Ali também se lê que, no geral, a garça come peixes pequenos, anfíbios e larvas de insetos aquáticos.\n\n📚 Fontes:\nMMA do Chile – ficha da espécie: https://clasificacionespecies.mma.gob.cl/wp-content/uploads/2019/10/Ardea_cocoi_12RCE_FIN.pdf\n📷 Josh Noseworthy (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "categoria": "comportamento",
+      "curto": "É bem arisca: costuma fugir ao menor sinal de perigo e gosta de pousar em pontos altos, como árvores e postes.",
+      "longo": "A ficha do Ministério do Meio Ambiente do Chile a descreve como geralmente solitária e de voo pausado. Lá, ela forma colônias pequenas em árvores, como a do lago Santa Elena, com cerca de 35 casais.",
+      "fontes": [
+        {
+          "titulo": "MMA do Chile – ficha da espécie",
+          "url": "https://clasificacionespecies.mma.gob.cl/wp-content/uploads/2019/10/Ardea_cocoi_12RCE_FIN.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "ficha MMA Chile, Aspectos Conductuales: 'generalmente solitaria. Extremadamente tímida, huye al menor indicio de peligro'; voo pausado; pousa em pontos altos como árvores ou postes; colônia do lago Santa Elena com cerca de 35 casais (González-Acuña et al. 2008)"
+      },
+      "id": "garca-moura-18",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/179706932/large.jpg",
+          "alt": "Uma garça-moura anda na água escura com um peixe atravessado no bico aberto. Dá para ver o dorso cinza, a mancha preta na dobra da asa, o pescoço branco com riscos pretos e as pernas longas refletidas na água.\n\nFoto: Paulo Mascaretti (CC0), via iNaturalist: https://www.inaturalist.org/observations/106911307"
+        },
+        "bluesky": {
+          "principal": "🐦 Garça-moura\n🔬 Ardea cocoi\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 É bem arisca: costuma fugir ao menor sinal de perigo e gosta de pousar em pontos altos, como árvores e postes.",
+          "resposta": "📚 Fonte: MMA do Chile – ficha da espécie\nhttps://clasificacionespecies.mma.gob.cl/wp-content/uploads/2019/10/Ardea_cocoi_12RCE_FIN.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/4952\n📷 Paulo Mascaretti (CC0)"
+        },
+        "x": "🐦 Garça-moura (Ardea cocoi)\n\n💡 É bem arisca: costuma fugir ao menor sinal de perigo e gosta de pousar em pontos altos, como árvores e postes.",
+        "threads": "🐦 Garça-moura\n🔬 Ardea cocoi\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 A ficha do Ministério do Meio Ambiente do Chile a descreve como geralmente solitária e de voo pausado. Lá, ela forma colônias pequenas em árvores, como a do lago Santa Elena, com cerca de 35 casais.",
+        "mastodon": "🐦 Garça-moura\n🔬 Ardea cocoi\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 A ficha do Ministério do Meio Ambiente do Chile a descreve como geralmente solitária e de voo pausado. Lá, ela forma colônias pequenas em árvores, como a do lago Santa Elena, com cerca de 35 casais.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Garça-moura\n🔬 Ardea cocoi\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 A ficha do Ministério do Meio Ambiente do Chile a descreve como geralmente solitária e de voo pausado. Lá, ela forma colônias pequenas em árvores, como a do lago Santa Elena, com cerca de 35 casais.\n\n📚 Fontes:\nMMA do Chile – ficha da espécie: https://clasificacionespecies.mma.gob.cl/wp-content/uploads/2019/10/Ardea_cocoi_12RCE_FIN.pdf\n📷 Paulo Mascaretti (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "categoria": "habitat",
+      "curto": "Ocorre em todo o Brasil e do Panamá ao sul do Chile e da Argentina, com registros até nas ilhas Malvinas.",
+      "longo": "Vive na beira de lagos, rios, riachos, estuários, manguezais, brejos e outras áreas alagadas. No Chile vai de Antofagasta a Magalhães, mas só é frequente no centro-sul do país.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/garca-moura"
+        },
+        {
+          "titulo": "MMA do Chile – ficha da espécie",
+          "url": "https://clasificacionespecies.mma.gob.cl/wp-content/uploads/2019/10/Ardea_cocoi_12RCE_FIN.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves: todo o Brasil, do Panamá ao Chile e à Argentina, incluindo Malvinas; habitat em margens de lagos, rios, riachos, estuários, manguezais, brejos e áreas alagadas. Ficha MMA Chile: de Antofagasta a Magallanes, acidental nos extremos e frequente só no centro-sul; acidental nas Malvinas"
+      },
+      "id": "garca-moura-19",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/611522976/large.jpg",
+          "alt": "Close da cabeça e do pescoço de uma garça-moura de perfil, com o boné preto, uma pena longa e preta caindo da nuca e o olho amarelo. O bico é comprido, alaranjado e escuro na base, e o pescoço branco tem pintas pretas na frente. Ao fundo, folhagem verde desfocada.\n\nFoto: Donald Davesne (CC BY), via iNaturalist: https://www.inaturalist.org/observations/336511868"
+        },
+        "bluesky": {
+          "principal": "🐦 Garça-moura\n🔬 Ardea cocoi\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Ocorre em todo o Brasil e do Panamá ao sul do Chile e da Argentina, com registros até nas ilhas Malvinas.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/garca-moura\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/4952\n📷 Donald Davesne (CC BY)"
+        },
+        "x": "🐦 Garça-moura (Ardea cocoi)\n\n💡 Ocorre em todo o Brasil e do Panamá ao sul do Chile e da Argentina, com registros até nas ilhas Malvinas.",
+        "threads": "🐦 Garça-moura\n🔬 Ardea cocoi\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Vive na beira de lagos, rios, riachos, estuários, manguezais, brejos e outras áreas alagadas. No Chile vai de Antofagasta a Magalhães, mas só é frequente no centro-sul do país.",
+        "mastodon": "🐦 Garça-moura\n🔬 Ardea cocoi\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Vive na beira de lagos, rios, riachos, estuários, manguezais, brejos e outras áreas alagadas. No Chile vai de Antofagasta a Magalhães, mas só é frequente no centro-sul do país.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Garça-moura\n🔬 Ardea cocoi\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Vive na beira de lagos, rios, riachos, estuários, manguezais, brejos e outras áreas alagadas. No Chile vai de Antofagasta a Magalhães, mas só é frequente no centro-sul do país.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/garca-moura\nMMA do Chile – ficha da espécie: https://clasificacionespecies.mma.gob.cl/wp-content/uploads/2019/10/Ardea_cocoi_12RCE_FIN.pdf\n📷 Donald Davesne (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "categoria": "como-ajudar",
+      "curto": "Achou uma garça ferida? Chame os bombeiros ou procure o Cetas do Ibama mais próximo: o atendimento é gratuito.",
+      "longo": "Em 2025, em Montes Claros (MG), uma garça-moura caída sob um poste, provavelmente após um choque na rede elétrica, foi recolhida pelos bombeiros e levada ao Cetas do Ibama para tratamento. Antes de levar um animal, ligue para o Cetas e peça orientação.",
+      "fontes": [
+        {
+          "titulo": "gov.br – Entrega de animal silvestre no Cetas",
+          "url": "https://www.gov.br/pt-br/servicos/realizar-a-entrega-de-animal-silvestre-no-centro-de-triagem-de-animais-silvestres-cetas"
+        },
+        {
+          "titulo": "Estado de Minas",
+          "url": "https://www.em.com.br/gerais/2025/05/7135261-garca-moura-e-capturada-em-area-urbana-de-montes-claros.html"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "gov.br: qualquer pessoa que encontre animal silvestre ferido pode entregá-lo ao Cetas; primeiro passo é contatar o Cetas e confirmar orientações de transporte; serviço gratuito; Corpo de Bombeiros entre os órgãos que entregam animais. Estado de Minas (03/05/2025): garça-moura caída sob poste em Montes Claros, possível choque na rede elétrica, recolhida pelos bombeiros e levada ao Cetas do Ibama"
+      },
+      "id": "garca-moura-20",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/576547626/large.jpg",
+          "alt": "Uma garça-moura de pé na água rasa de um rio, de perfil, com o pescoço branco esticado e o bico alaranjado. O dorso é cinza e o alto da cabeça é preto. Atrás dela há aguapés e capim verde na margem.\n\nFoto: Josh Noseworthy (CC BY), via iNaturalist: https://www.inaturalist.org/observations/318979056"
+        },
+        "bluesky": {
+          "principal": "🐦 Garça-moura\n🔬 Ardea cocoi\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Achou uma garça ferida? Chame os bombeiros ou procure o Cetas do Ibama mais próximo: o atendimento é gratuito.",
+          "resposta": "📚 Fonte: gov.br – Entrega de animal silvestre no Cetas\nhttps://www.gov.br/pt-br/servicos/realizar-a-entrega-de-animal-silvestre-no-centro-de-triagem-de-animais-silvestres-cetas\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/4952\n📷 Josh Noseworthy (CC BY)"
+        },
+        "x": "🐦 Garça-moura (Ardea cocoi)\n\n💡 Achou uma garça ferida? Chame os bombeiros ou procure o Cetas do Ibama mais próximo: o atendimento é gratuito.",
+        "threads": "🐦 Garça-moura\n🔬 Ardea cocoi\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Em 2025, em Montes Claros (MG), uma garça-moura caída sob um poste, provavelmente após um choque na rede elétrica, foi recolhida pelos bombeiros e levada ao Cetas do Ibama para tratamento. Antes de levar um animal, ligue para o Cetas e peça orientação.",
+        "mastodon": "🐦 Garça-moura\n🔬 Ardea cocoi\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Em 2025, em Montes Claros (MG), uma garça-moura caída sob um poste, provavelmente após um choque na rede elétrica, foi recolhida pelos bombeiros e levada ao Cetas do Ibama para tratamento. Antes de levar um animal, ligue para o Cetas e peça orientação.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Garça-moura\n🔬 Ardea cocoi\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal · Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Em 2025, em Montes Claros (MG), uma garça-moura caída sob um poste, provavelmente após um choque na rede elétrica, foi recolhida pelos bombeiros e levada ao Cetas do Ibama para tratamento. Antes de levar um animal, ligue para o Cetas e peça orientação.\n\n📚 Fontes:\ngov.br – Entrega de animal silvestre no Cetas: https://www.gov.br/pt-br/servicos/realizar-a-entrega-de-animal-silvestre-no-centro-de-triagem-de-animais-silvestres-cetas\nEstado de Minas: https://www.em.com.br/gerais/2025/05/7135261-garca-moura-e-capturada-em-area-urbana-de-montes-claros.html\n📷 Josh Noseworthy (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    }
+  ],
+  "atualizado_em": "2026-12-10",
+  "inaturalist_taxon_id": 4952,
+  "ids": {
+    "jbrj": "229550",
+    "inaturalist": 4952,
+    "wikidata": "Q911449"
+  },
+  "ficha": {
+    "medidas": [
+      {
+        "atributo": "peso",
+        "valor": 1.75,
+        "unidade": "kg",
+        "nota": "casado pelo cientifico (BirdLife v5 2020) (nome na fonte: Ardea cocoi)",
+        "fontes": [
+          {
+            "titulo": "AVONET",
+            "url": "https://doi.org/10.6084/m9.figshare.16586228.v7",
+            "licenca": "CC BY 4.0 (declarada pelos autores; o registro do figshare não preenche o campo de licença)",
+            "versao": "figshare v7 (05/12/2022)"
+          }
+        ],
+        "origem": "base"
+      },
+      {
+        "atributo": "longevidade",
+        "valor": 24.4,
+        "unidade": "anos",
+        "nota": "origem do registro: cativeiro; qualidade dos dados aceitável; amostra muito pequena",
+        "fontes": [
+          {
+            "titulo": "AnAge",
+            "url": "https://genomics.senescence.info/species/dataset.zip",
+            "licenca": "CC BY 3.0 (termos do HAGR: livre para qualquer fim, citando o HAGR)",
+            "versao": "Build 15 (03/07/2023)"
+          }
+        ],
+        "origem": "base"
+      }
+    ],
+    "dieta": {
+      "valor": "vertebrados, peixes e carniça",
+      "fontes": [
+        {
+          "titulo": "EltonTraits 1.0",
+          "url": "https://doi.org/10.6084/m9.figshare.c.3306933.v1",
+          "licenca": "CC0 1.0 (registro do figshare)",
+          "versao": "1.0 (2014; figshare 2016)"
+        }
+      ],
+      "origem": "base"
+    },
+    "habitat": {
+      "valor": "área úmida",
+      "fontes": [
+        {
+          "titulo": "AVONET",
+          "url": "https://doi.org/10.6084/m9.figshare.16586228.v7",
+          "licenca": "CC BY 4.0 (declarada pelos autores; o registro do figshare não preenche o campo de licença)",
+          "versao": "figshare v7 (05/12/2022)"
+        }
+      ],
+      "nota": "casado pelo cientifico (BirdLife v5 2020) (nome na fonte: Ardea cocoi)",
+      "origem": "base"
+    },
+    "verificacao": {
+      "status": "pendente",
+      "nota": "Preenchida por script (lotes/enriquecer.mjs) a partir de fontes/base/atributos.jsonl; valores das bases citadas, ainda não conferidos.",
+      "origem": "base"
+    }
+  }
+}

@@ -1,0 +1,735 @@
+{
+  "id": "chupim",
+  "nome": "chupim",
+  "artigo": "o",
+  "cientifico": "Molothrus bonariensis",
+  "grupo": "ave",
+  "emoji": "🐦",
+  "tipo": "conhecida",
+  "outros_nomes": [
+    "vira-bosta",
+    "maria-preta",
+    "chopim",
+    "azulego",
+    "gaudério",
+    "engana-tico",
+    "papa-arroz-escuro",
+    "azulão-de-chiqueiro"
+  ],
+  "biomas": [
+    "Amazônia",
+    "Caatinga",
+    "Cerrado",
+    "Mata Atlântica",
+    "Pampa",
+    "Pantanal"
+  ],
+  "endemica_brasil": false,
+  "status_brasil": {
+    "sigla": "LC",
+    "fonte": {
+      "titulo": "ICMBio – Livro Vermelho (via SiBBr)",
+      "url": "https://specieslist.sibbr.gov.br/speciesListItem/list/drt1572557301581"
+    },
+    "nota": "Pouco Preocupante (LC) na avaliação nacional do ICMBio de 2014, registrada no Livro Vermelho da Fauna Brasileira Ameaçada de Extinção (2018), conferida em 10/12/2026 na cópia local da lista do SiBBr (fontes/sibbr-cache/drt1572557301581.json: 'Molothrus bonariensis (Gmelin, 1789)', nome 'chupim', status LC, ano 2014). Não consta do Anexo I da Portaria MMA 1.704/2026 (busca no texto extraído do PDF). IUCN: LC (WikiAves). Biomas: o WikiAves diz que ocorre em todo o Brasil, em áreas abertas (campos, pastos, parques, fazendas); entrou em todos os biomas terrestres sem fonte textual por bioma. Não é endêmica: ocorre em toda a América do Sul fora dos Andes e se espalhou pelo Caribe até a Flórida."
+  },
+  "fotos": [
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/574489775/large.jpg",
+      "autor": "Luciano Silveira",
+      "licenca": "cc-by-sa",
+      "link": "https://www.inaturalist.org/observations/317908028",
+      "largura": 2048,
+      "altura": 1365,
+      "descricao": "Close de um chupim macho de perfil, pousado num arame. A plumagem é preta com um brilho azul-violeta forte, o bico é curto e pontudo, e o fundo verde e marrom está desfocado."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/101203538/large.jpeg",
+      "autor": "Helio Lourencini",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/63094537",
+      "largura": 2048,
+      "altura": 1536,
+      "descricao": "Um filhote de chupim, todo preto, abre o bico de boca rosada pedindo comida a um tico-tico, menor, de nuca ferrugem e cabeça listrada. Os dois estão no meio da grama verde."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/255732476/large.jpg",
+      "autor": "Thomaz de Carvalho Callado",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/148495985",
+      "largura": 2048,
+      "altura": 1365,
+      "descricao": "Um filhote de chupim marrom e rajado, com o bico aberto mostrando o interior laranja, pede comida a uma ave branca de asas pretas pousada ao lado, num galho entre folhas verdes e amareladas."
+    }
+  ],
+  "fatos": [
+    {
+      "categoria": "reproducao",
+      "curto": "Nunca faz ninho: a fêmea bota os ovos no ninho de outras aves, que chocam e criam os filhotes dela.",
+      "longo": "É o que se chama de parasitismo de ninhada. A fêmea segue possíveis pais adotivos para achar os ninhos e costuma pôr um ovo em cada um. O tico-tico é um dos hospedeiros mais frequentes no Brasil.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/chupim"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves, Reprodução: não constrói ninho, um ovo em cada ninho de hospedeiro, segue os futuros pais adotivos; tico-tico muito parasitado | validador: conferido na fonte"
+      },
+      "id": "chupim-01",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/574489775/large.jpg",
+          "alt": "Close de um chupim macho de perfil, pousado num arame. A plumagem é preta com um brilho azul-violeta forte, o bico é curto e pontudo, e o fundo verde e marrom está desfocado.\n\nFoto: Luciano Silveira (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/317908028"
+        },
+        "bluesky": {
+          "principal": "🐦 Chupim\n🔬 Molothrus bonariensis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Nunca faz ninho: a fêmea bota os ovos no ninho de outras aves, que chocam e criam os filhotes dela.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/chupim\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/10371\n📷 Luciano Silveira (CC BY-SA)"
+        },
+        "x": "🐦 Chupim (Molothrus bonariensis)\n\n💡 Nunca faz ninho: a fêmea bota os ovos no ninho de outras aves, que chocam e criam os filhotes dela.",
+        "threads": "🐦 Chupim\n🔬 Molothrus bonariensis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 É o que se chama de parasitismo de ninhada. A fêmea segue possíveis pais adotivos para achar os ninhos e costuma pôr um ovo em cada um. O tico-tico é um dos hospedeiros mais frequentes no Brasil.",
+        "mastodon": "🐦 Chupim\n🔬 Molothrus bonariensis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 É o que se chama de parasitismo de ninhada. A fêmea segue possíveis pais adotivos para achar os ninhos e costuma pôr um ovo em cada um. O tico-tico é um dos hospedeiros mais frequentes no Brasil.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Chupim\n🔬 Molothrus bonariensis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 É o que se chama de parasitismo de ninhada. A fêmea segue possíveis pais adotivos para achar os ninhos e costuma pôr um ovo em cada um. O tico-tico é um dos hospedeiros mais frequentes no Brasil.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/chupim\n📷 Luciano Silveira (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "categoria": "recorde",
+      "curto": "Já foi registrado pondo ovos nos ninhos de mais de 200 espécies de aves diferentes.",
+      "longo": "Muitas das espécies usadas conseguem criar o filhote do chupim até ele voar. No Brasil, a lista inclui o tico-tico, o joão-de-barro, a corruíra, o sabiá-do-campo e várias saíras e papa-moscas.",
+      "fontes": [
+        {
+          "titulo": "Wilson Journal of Ornithology (2015)",
+          "url": "https://doi.org/10.1676/15-007"
+        },
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/chupim"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo lido no OpenAlex: parasita generalista com mais de 200 espécies parasitadas, muitas capazes de criar o filhote; WikiAves lista hospedeiros de Furnariidae, Troglodytidae, Turdidae, Thraupidae, Tyrannidae etc. | validador: conferido na fonte"
+      },
+      "id": "chupim-02",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/101203538/large.jpeg",
+          "alt": "Um filhote de chupim, todo preto, abre o bico de boca rosada pedindo comida a um tico-tico, menor, de nuca ferrugem e cabeça listrada. Os dois estão no meio da grama verde.\n\nFoto: Helio Lourencini (CC BY), via iNaturalist: https://www.inaturalist.org/observations/63094537"
+        },
+        "bluesky": {
+          "principal": "🐦 Chupim\n🔬 Molothrus bonariensis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Já foi registrado pondo ovos nos ninhos de mais de 200 espécies de aves diferentes.",
+          "resposta": "📚 Fonte: Wilson Journal of Ornithology (2015)\nhttps://doi.org/10.1676/15-007\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/10371\n📷 Helio Lourencini (CC BY)"
+        },
+        "x": "🐦 Chupim (Molothrus bonariensis)\n\n💡 Já foi registrado pondo ovos nos ninhos de mais de 200 espécies de aves diferentes.",
+        "threads": "🐦 Chupim\n🔬 Molothrus bonariensis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Muitas das espécies usadas conseguem criar o filhote do chupim até ele voar. No Brasil, a lista inclui o tico-tico, o joão-de-barro, a corruíra, o sabiá-do-campo e várias saíras e papa-moscas.",
+        "mastodon": "🐦 Chupim\n🔬 Molothrus bonariensis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Muitas das espécies usadas conseguem criar o filhote do chupim até ele voar. No Brasil, a lista inclui o tico-tico, o joão-de-barro, a corruíra, o sabiá-do-campo e várias saíras e papa-moscas.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Chupim\n🔬 Molothrus bonariensis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Muitas das espécies usadas conseguem criar o filhote do chupim até ele voar. No Brasil, a lista inclui o tico-tico, o joão-de-barro, a corruíra, o sabiá-do-campo e várias saíras e papa-moscas.\n\n📚 Fontes:\nWilson Journal of Ornithology (2015): https://doi.org/10.1676/15-007\nWikiAves: https://www.wikiaves.com.br/wiki/chupim\n📷 Helio Lourencini (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "categoria": "comportamento",
+      "curto": "As fêmeas furam ovos dos donos do ninho com o bico, mesmo quando não deixam ali nenhum ovo delas.",
+      "longo": "Num estudo com o sabiá-poca na Argentina, havia ovos furados em 71% dos ninhos parasitados e em 42% dos não parasitados. Esses furos foram o principal motivo de perda de ovos do hospedeiro.",
+      "fontes": [
+        {
+          "titulo": "The Auk (2006)",
+          "url": "https://doi.org/10.1093/auk/123.1.23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo lido no OpenAlex (Turdus amaurochalinus): ovos furados em 71% dos ninhos parasitados e 42% dos não parasitados; furos foram o principal determinante do sucesso do hospedeiro"
+      },
+      "id": "chupim-03",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/255732476/large.jpg",
+          "alt": "Um filhote de chupim marrom e rajado, com o bico aberto mostrando o interior laranja, pede comida a uma ave branca de asas pretas pousada ao lado, num galho entre folhas verdes e amareladas.\n\nFoto: Thomaz de Carvalho Callado (CC BY), via iNaturalist: https://www.inaturalist.org/observations/148495985"
+        },
+        "bluesky": {
+          "principal": "🐦 Chupim\n🔬 Molothrus bonariensis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 As fêmeas furam ovos dos donos do ninho com o bico, mesmo quando não deixam ali nenhum ovo delas.",
+          "resposta": "📚 Fonte: The Auk (2006)\nhttps://doi.org/10.1093/auk/123.1.23\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/10371\n📷 Thomaz de Carvalho Callado (CC BY)"
+        },
+        "x": "🐦 Chupim (Molothrus bonariensis)\n\n💡 As fêmeas furam ovos dos donos do ninho com o bico, mesmo quando não deixam ali nenhum ovo delas.",
+        "threads": "🐦 Chupim\n🔬 Molothrus bonariensis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Num estudo com o sabiá-poca na Argentina, havia ovos furados em 71% dos ninhos parasitados e em 42% dos não parasitados. Esses furos foram o principal motivo de perda de ovos do hospedeiro.",
+        "mastodon": "🐦 Chupim\n🔬 Molothrus bonariensis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Num estudo com o sabiá-poca na Argentina, havia ovos furados em 71% dos ninhos parasitados e em 42% dos não parasitados. Esses furos foram o principal motivo de perda de ovos do hospedeiro.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Chupim\n🔬 Molothrus bonariensis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Num estudo com o sabiá-poca na Argentina, havia ovos furados em 71% dos ninhos parasitados e em 42% dos não parasitados. Esses furos foram o principal motivo de perda de ovos do hospedeiro.\n\n📚 Fontes:\nThe Auk (2006): https://doi.org/10.1093/auk/123.1.23\n📷 Thomaz de Carvalho Callado (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "categoria": "cultura",
+      "curto": "No português do Brasil, 'chupim' também virou apelido de quem vive à custa dos outros, sobretudo do marido sustentado pela mulher.",
+      "longo": "O sentido figurado vem do hábito da ave de deixar os filhotes para outras espécies criarem. O dicionário dá a origem da palavra no tupi xopí. O chupim também dá nome a uma canção de Renato Teixeira.",
+      "fontes": [
+        {
+          "titulo": "Dicio",
+          "url": "https://www.dicio.com.br/chupim/"
+        },
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/chupim"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Dicio: sentido figurado de marido sustentado pela mulher e de quem vive à custa alheia; etimologia do tupi xopí; WikiAves: nome de música de Renato Teixeira"
+      },
+      "id": "chupim-04",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/574489775/large.jpg",
+          "alt": "Close de um chupim macho de perfil, pousado num arame. A plumagem é preta com um brilho azul-violeta forte, o bico é curto e pontudo, e o fundo verde e marrom está desfocado.\n\nFoto: Luciano Silveira (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/317908028"
+        },
+        "bluesky": {
+          "principal": "🐦 Chupim\n🔬 Molothrus bonariensis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 No português do Brasil, 'chupim' também virou apelido de quem vive à custa dos outros, sobretudo do marido sustentado pela mulher.",
+          "resposta": "📚 Fonte: Dicio\nhttps://www.dicio.com.br/chupim/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/10371\n📷 Luciano Silveira (CC BY-SA)"
+        },
+        "x": "🐦 Chupim (Molothrus bonariensis)\n\n💡 No português do Brasil, 'chupim' também virou apelido de quem vive à custa dos outros, sobretudo do marido sustentado pela mulher.",
+        "threads": "🐦 Chupim\n🔬 Molothrus bonariensis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O sentido figurado vem do hábito da ave de deixar os filhotes para outras espécies criarem. O dicionário dá a origem da palavra no tupi xopí. O chupim também dá nome a uma canção de Renato Teixeira.",
+        "mastodon": "🐦 Chupim\n🔬 Molothrus bonariensis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O sentido figurado vem do hábito da ave de deixar os filhotes para outras espécies criarem. O dicionário dá a origem da palavra no tupi xopí. O chupim também dá nome a uma canção de Renato Teixeira.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Chupim\n🔬 Molothrus bonariensis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O sentido figurado vem do hábito da ave de deixar os filhotes para outras espécies criarem. O dicionário dá a origem da palavra no tupi xopí. O chupim também dá nome a uma canção de Renato Teixeira.\n\n📚 Fontes:\nDicio: https://www.dicio.com.br/chupim/\nWikiAves: https://www.wikiaves.com.br/wiki/chupim\n📷 Luciano Silveira (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "categoria": "reproducao",
+      "curto": "O ovo dele choca em menos tempo do que o esperado para o seu tamanho, e o filhote nasce antes dos irmãos adotivos.",
+      "longo": "Em laboratório, a incubação durou em média 11,7 dias, quase 29% menos do que o previsto pelo peso do ovo. A explicação mais aceita é que o ovo tem menos energia guardada, cerca de 24% abaixo do esperado.",
+      "fontes": [
+        {
+          "titulo": "The Auk (Kattan, 1995)",
+          "url": "https://doi.org/10.2307/4088721"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo lido no OpenAlex: incubação média de 11,7 dias, 28,8% menor que a esperada pela massa do ovo; energia do ovo 23,8% menor; filhotes de chupim costumam eclodir antes dos do hospedeiro"
+      },
+      "id": "chupim-05",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/101203538/large.jpeg",
+          "alt": "Um filhote de chupim, todo preto, abre o bico de boca rosada pedindo comida a um tico-tico, menor, de nuca ferrugem e cabeça listrada. Os dois estão no meio da grama verde.\n\nFoto: Helio Lourencini (CC BY), via iNaturalist: https://www.inaturalist.org/observations/63094537"
+        },
+        "bluesky": {
+          "principal": "🐦 Chupim\n🔬 Molothrus bonariensis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O ovo dele choca em menos tempo do que o esperado para o seu tamanho, e o filhote nasce antes dos irmãos adotivos.",
+          "resposta": "📚 Fonte: The Auk (Kattan, 1995)\nhttps://doi.org/10.2307/4088721\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/10371\n📷 Helio Lourencini (CC BY)"
+        },
+        "x": "🐦 Chupim (Molothrus bonariensis)\n\n💡 O ovo dele choca em menos tempo do que o esperado para o seu tamanho, e o filhote nasce antes dos irmãos adotivos.",
+        "threads": "🐦 Chupim\n🔬 Molothrus bonariensis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Em laboratório, a incubação durou em média 11,7 dias, quase 29% menos do que o previsto pelo peso do ovo. A explicação mais aceita é que o ovo tem menos energia guardada, cerca de 24% abaixo do esperado.",
+        "mastodon": "🐦 Chupim\n🔬 Molothrus bonariensis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Em laboratório, a incubação durou em média 11,7 dias, quase 29% menos do que o previsto pelo peso do ovo. A explicação mais aceita é que o ovo tem menos energia guardada, cerca de 24% abaixo do esperado.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Chupim\n🔬 Molothrus bonariensis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Em laboratório, a incubação durou em média 11,7 dias, quase 29% menos do que o previsto pelo peso do ovo. A explicação mais aceita é que o ovo tem menos energia guardada, cerca de 24% abaixo do esperado.\n\n📚 Fontes:\nThe Auk (Kattan, 1995): https://doi.org/10.2307/4088721\n📷 Helio Lourencini (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "categoria": "alimentacao",
+      "curto": "Anda atrás do gado para pegar insetos espantados e já foi visto comendo carrapatos em capivaras.",
+      "longo": "Também revira esterco atrás de sementes parcialmente digeridas, o que explica o nome vira-bosta. Segue arados para pegar minhocas e aprende a usar comedouros com quirera e sementes.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/chupim"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves, Alimentação e Hábitos: segue o gado, come carrapatos de capivaras, revira esterco (origem de vira-bosta), segue arados, usa comedouros | validador: conferido na fonte"
+      },
+      "id": "chupim-06",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/255732476/large.jpg",
+          "alt": "Um filhote de chupim marrom e rajado, com o bico aberto mostrando o interior laranja, pede comida a uma ave branca de asas pretas pousada ao lado, num galho entre folhas verdes e amareladas.\n\nFoto: Thomaz de Carvalho Callado (CC BY), via iNaturalist: https://www.inaturalist.org/observations/148495985"
+        },
+        "bluesky": {
+          "principal": "🐦 Chupim\n🔬 Molothrus bonariensis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Anda atrás do gado para pegar insetos espantados e já foi visto comendo carrapatos em capivaras.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/chupim\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/10371\n📷 Thomaz de Carvalho Callado (CC BY)"
+        },
+        "x": "🐦 Chupim (Molothrus bonariensis)\n\n💡 Anda atrás do gado para pegar insetos espantados e já foi visto comendo carrapatos em capivaras.",
+        "threads": "🐦 Chupim\n🔬 Molothrus bonariensis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Também revira esterco atrás de sementes parcialmente digeridas, o que explica o nome vira-bosta. Segue arados para pegar minhocas e aprende a usar comedouros com quirera e sementes.",
+        "mastodon": "🐦 Chupim\n🔬 Molothrus bonariensis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Também revira esterco atrás de sementes parcialmente digeridas, o que explica o nome vira-bosta. Segue arados para pegar minhocas e aprende a usar comedouros com quirera e sementes.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Chupim\n🔬 Molothrus bonariensis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Também revira esterco atrás de sementes parcialmente digeridas, o que explica o nome vira-bosta. Segue arados para pegar minhocas e aprende a usar comedouros com quirera e sementes.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/chupim\n📷 Thomaz de Carvalho Callado (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "categoria": "comportamento",
+      "curto": "As fêmeas botam no escuro, antes de o dia clarear, em ninhos que localizaram nos dias anteriores.",
+      "longo": "Por isso a fêmea precisa lembrar onde estão os ninhos que achou. Aves marcadas mostraram que voltam sempre ao mesmo dormitório coletivo e, muitas vezes, ao mesmo lugar dentro dele.",
+      "fontes": [
+        {
+          "titulo": "Ibis (2018)",
+          "url": "https://doi.org/10.1111/ibi.12587"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo lido no OpenAlex: fêmeas põem em relativa escuridão antes do amanhecer, com base na prospecção dos dias anteriores; fêmeas de chupim mostraram fidelidade ao dormitório e à posição nele"
+      },
+      "id": "chupim-07",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/574489775/large.jpg",
+          "alt": "Close de um chupim macho de perfil, pousado num arame. A plumagem é preta com um brilho azul-violeta forte, o bico é curto e pontudo, e o fundo verde e marrom está desfocado.\n\nFoto: Luciano Silveira (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/317908028"
+        },
+        "bluesky": {
+          "principal": "🐦 Chupim\n🔬 Molothrus bonariensis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 As fêmeas botam no escuro, antes de o dia clarear, em ninhos que localizaram nos dias anteriores.",
+          "resposta": "📚 Fonte: Ibis (2018)\nhttps://doi.org/10.1111/ibi.12587\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/10371\n📷 Luciano Silveira (CC BY-SA)"
+        },
+        "x": "🐦 Chupim (Molothrus bonariensis)\n\n💡 As fêmeas botam no escuro, antes de o dia clarear, em ninhos que localizaram nos dias anteriores.",
+        "threads": "🐦 Chupim\n🔬 Molothrus bonariensis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Por isso a fêmea precisa lembrar onde estão os ninhos que achou. Aves marcadas mostraram que voltam sempre ao mesmo dormitório coletivo e, muitas vezes, ao mesmo lugar dentro dele.",
+        "mastodon": "🐦 Chupim\n🔬 Molothrus bonariensis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Por isso a fêmea precisa lembrar onde estão os ninhos que achou. Aves marcadas mostraram que voltam sempre ao mesmo dormitório coletivo e, muitas vezes, ao mesmo lugar dentro dele.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Chupim\n🔬 Molothrus bonariensis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Por isso a fêmea precisa lembrar onde estão os ninhos que achou. Aves marcadas mostraram que voltam sempre ao mesmo dormitório coletivo e, muitas vezes, ao mesmo lugar dentro dele.\n\n📚 Fontes:\nIbis (2018): https://doi.org/10.1111/ibi.12587\n📷 Luciano Silveira (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "categoria": "curiosidade",
+      "curto": "Com o sabiá-laranjeira, o truque costuma falhar: filhotes de chupim criados com um filhote de sabiá muitas vezes morreram de fome.",
+      "longo": "Num estudo na Argentina, quase metade dos ninhos de sabiá-laranjeira recebeu ovos de chupim. Mas o sabiá choca rápido e tem filhotes bem maiores, e em 68,7% das ninhadas montadas com um filhote de cada espécie o chupim morreu de fome.",
+      "fontes": [
+        {
+          "titulo": "The Condor (1998)",
+          "url": "https://doi.org/10.2307/1369749"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo lido no OpenAlex (Turdus rufiventris, Pampa argentino): 34 de 70 ninhos parasitados (48,6%); em 68,7% das ninhadas experimentais com 1 filhote de cada, o chupim morreu de fome"
+      },
+      "id": "chupim-08",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/101203538/large.jpeg",
+          "alt": "Um filhote de chupim, todo preto, abre o bico de boca rosada pedindo comida a um tico-tico, menor, de nuca ferrugem e cabeça listrada. Os dois estão no meio da grama verde.\n\nFoto: Helio Lourencini (CC BY), via iNaturalist: https://www.inaturalist.org/observations/63094537"
+        },
+        "bluesky": {
+          "principal": "🐦 Chupim\n🔬 Molothrus bonariensis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Com o sabiá-laranjeira, o truque costuma falhar: filhotes de chupim criados com um filhote de sabiá muitas vezes morreram de fome.",
+          "resposta": "📚 Fonte: The Condor (1998)\nhttps://doi.org/10.2307/1369749\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/10371\n📷 Helio Lourencini (CC BY)"
+        },
+        "x": "🐦 Chupim (Molothrus bonariensis)\n\n💡 Com o sabiá-laranjeira, o truque costuma falhar: filhotes de chupim criados com um filhote de sabiá muitas vezes morreram de fome.",
+        "threads": "🐦 Chupim\n🔬 Molothrus bonariensis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Num estudo na Argentina, quase metade dos ninhos de sabiá-laranjeira recebeu ovos de chupim. Mas o sabiá choca rápido e tem filhotes bem maiores, e em 68,7% das ninhadas montadas com um filhote de cada espécie o chupim morreu de fome.",
+        "mastodon": "🐦 Chupim\n🔬 Molothrus bonariensis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Num estudo na Argentina, quase metade dos ninhos de sabiá-laranjeira recebeu ovos de chupim. Mas o sabiá choca rápido e tem filhotes bem maiores, e em 68,7% das ninhadas montadas com um filhote de cada espécie o chupim morreu de fome.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Chupim\n🔬 Molothrus bonariensis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Num estudo na Argentina, quase metade dos ninhos de sabiá-laranjeira recebeu ovos de chupim. Mas o sabiá choca rápido e tem filhotes bem maiores, e em 68,7% das ninhadas montadas com um filhote de cada espécie o chupim morreu de fome.\n\n📚 Fontes:\nThe Condor (1998): https://doi.org/10.2307/1369749\n📷 Helio Lourencini (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "categoria": "aparencia",
+      "curto": "O macho é preto com brilho azulado, e a fêmea é marrom-escura, tão diferente que parece outra espécie.",
+      "longo": "Dependendo da luz, o macho parece só preto. A ave mede cerca de 17 a 21,5 cm e pesa de 45 a 64 g. O pássaro-preto, parecido, é maior e tem o bico mais longo e fino.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/chupim"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves, Características: 17-21,5 cm, 44,9-63,7 g; macho negro-azulado, fêmea marrom-escura; diferenças do pássaro-preto | validador: conferido na fonte"
+      },
+      "id": "chupim-09",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/255732476/large.jpg",
+          "alt": "Um filhote de chupim marrom e rajado, com o bico aberto mostrando o interior laranja, pede comida a uma ave branca de asas pretas pousada ao lado, num galho entre folhas verdes e amareladas.\n\nFoto: Thomaz de Carvalho Callado (CC BY), via iNaturalist: https://www.inaturalist.org/observations/148495985"
+        },
+        "bluesky": {
+          "principal": "🐦 Chupim\n🔬 Molothrus bonariensis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O macho é preto com brilho azulado, e a fêmea é marrom-escura, tão diferente que parece outra espécie.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/chupim\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/10371\n📷 Thomaz de Carvalho Callado (CC BY)"
+        },
+        "x": "🐦 Chupim (Molothrus bonariensis)\n\n💡 O macho é preto com brilho azulado, e a fêmea é marrom-escura, tão diferente que parece outra espécie.",
+        "threads": "🐦 Chupim\n🔬 Molothrus bonariensis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Dependendo da luz, o macho parece só preto. A ave mede cerca de 17 a 21,5 cm e pesa de 45 a 64 g. O pássaro-preto, parecido, é maior e tem o bico mais longo e fino.",
+        "mastodon": "🐦 Chupim\n🔬 Molothrus bonariensis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Dependendo da luz, o macho parece só preto. A ave mede cerca de 17 a 21,5 cm e pesa de 45 a 64 g. O pássaro-preto, parecido, é maior e tem o bico mais longo e fino.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Chupim\n🔬 Molothrus bonariensis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Dependendo da luz, o macho parece só preto. A ave mede cerca de 17 a 21,5 cm e pesa de 45 a 64 g. O pássaro-preto, parecido, é maior e tem o bico mais longo e fino.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/chupim\n📷 Thomaz de Carvalho Callado (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "categoria": "ciencia",
+      "curto": "Testes de DNA mostraram que cada fêmea costuma voltar sempre à mesma área e à mesma espécie de hospedeiro.",
+      "longo": "Pesquisadores reconstruíram grupos de irmãos a partir de 359 ovos e filhotes e identificaram 17 fêmeas. Elas usaram quase sempre a mesma área e o mesmo hospedeiro durante a estação, e algumas puseram mais de um ovo no mesmo ninho.",
+      "fontes": [
+        {
+          "titulo": "Ecology and Evolution (2016)",
+          "url": "https://doi.org/10.1002/ece3.2234"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo lido no OpenAlex: 359 ovos e filhotes, 17 fêmeas inferidas, fiéis a uma área e a um hospedeiro, parasitismo repetido do mesmo ninho, poucas usando mais de um hospedeiro"
+      },
+      "id": "chupim-10",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/574489775/large.jpg",
+          "alt": "Close de um chupim macho de perfil, pousado num arame. A plumagem é preta com um brilho azul-violeta forte, o bico é curto e pontudo, e o fundo verde e marrom está desfocado.\n\nFoto: Luciano Silveira (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/317908028"
+        },
+        "bluesky": {
+          "principal": "🐦 Chupim\n🔬 Molothrus bonariensis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Testes de DNA mostraram que cada fêmea costuma voltar sempre à mesma área e à mesma espécie de hospedeiro.",
+          "resposta": "📚 Fonte: Ecology and Evolution (2016)\nhttps://doi.org/10.1002/ece3.2234\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/10371\n📷 Luciano Silveira (CC BY-SA)"
+        },
+        "x": "🐦 Chupim (Molothrus bonariensis)\n\n💡 Testes de DNA mostraram que cada fêmea costuma voltar sempre à mesma área e à mesma espécie de hospedeiro.",
+        "threads": "🐦 Chupim\n🔬 Molothrus bonariensis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Pesquisadores reconstruíram grupos de irmãos a partir de 359 ovos e filhotes e identificaram 17 fêmeas. Elas usaram quase sempre a mesma área e o mesmo hospedeiro durante a estação, e algumas puseram mais de um ovo no mesmo ninho.",
+        "mastodon": "🐦 Chupim\n🔬 Molothrus bonariensis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Pesquisadores reconstruíram grupos de irmãos a partir de 359 ovos e filhotes e identificaram 17 fêmeas. Elas usaram quase sempre a mesma área e o mesmo hospedeiro durante a estação, e algumas puseram mais de um ovo no mesmo ninho.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Chupim\n🔬 Molothrus bonariensis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Pesquisadores reconstruíram grupos de irmãos a partir de 359 ovos e filhotes e identificaram 17 fêmeas. Elas usaram quase sempre a mesma área e o mesmo hospedeiro durante a estação, e algumas puseram mais de um ovo no mesmo ninho.\n\n📚 Fontes:\nEcology and Evolution (2016): https://doi.org/10.1002/ece3.2234\n📷 Luciano Silveira (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "categoria": "curiosidade",
+      "curto": "Saiu da América do Sul pelas ilhas do Caribe e chegou à Flórida em 1985.",
+      "longo": "A espécie provavelmente chegou a Porto Rico antes de 1955, à República Dominicana em 1972, a Cuba em 1982 e às Bahamas em 1984. Lá ela é considerada invasora.",
+      "fontes": [
+        {
+          "titulo": "Journal of Caribbean Ornithology (2019)",
+          "url": "https://doi.org/10.55431/jco.2019.32.86-90"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo lido no OpenAlex: Porto Rico antes de 1955, República Dominicana 1972, Cuba 1982, Bahamas 1984, Florida Keys 1985; palavras-chave 'invasive birds'"
+      },
+      "id": "chupim-11",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/101203538/large.jpeg",
+          "alt": "Um filhote de chupim, todo preto, abre o bico de boca rosada pedindo comida a um tico-tico, menor, de nuca ferrugem e cabeça listrada. Os dois estão no meio da grama verde.\n\nFoto: Helio Lourencini (CC BY), via iNaturalist: https://www.inaturalist.org/observations/63094537"
+        },
+        "bluesky": {
+          "principal": "🐦 Chupim\n🔬 Molothrus bonariensis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Saiu da América do Sul pelas ilhas do Caribe e chegou à Flórida em 1985.",
+          "resposta": "📚 Fonte: Journal of Caribbean Ornithology (2019)\nhttps://doi.org/10.55431/jco.2019.32.86-90\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/10371\n📷 Helio Lourencini (CC BY)"
+        },
+        "x": "🐦 Chupim (Molothrus bonariensis)\n\n💡 Saiu da América do Sul pelas ilhas do Caribe e chegou à Flórida em 1985.",
+        "threads": "🐦 Chupim\n🔬 Molothrus bonariensis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A espécie provavelmente chegou a Porto Rico antes de 1955, à República Dominicana em 1972, a Cuba em 1982 e às Bahamas em 1984. Lá ela é considerada invasora.",
+        "mastodon": "🐦 Chupim\n🔬 Molothrus bonariensis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A espécie provavelmente chegou a Porto Rico antes de 1955, à República Dominicana em 1972, a Cuba em 1982 e às Bahamas em 1984. Lá ela é considerada invasora.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Chupim\n🔬 Molothrus bonariensis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A espécie provavelmente chegou a Porto Rico antes de 1955, à República Dominicana em 1972, a Cuba em 1982 e às Bahamas em 1984. Lá ela é considerada invasora.\n\n📚 Fontes:\nJournal of Caribbean Ornithology (2019): https://doi.org/10.55431/jco.2019.32.86-90\n📷 Helio Lourencini (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "categoria": "papel-ecologico",
+      "curto": "Em Porto Rico, aves que nunca tinham convivido com parasitas tiveram até 100% dos ninhos com ovos de chupim.",
+      "longo": "Nos manguezais da ilha, 42% das espécies de aves terrestres foram parasitadas. Os ninhos com ovos de chupim produziram 67% menos filhotes próprios do que os ninhos livres do parasita.",
+      "fontes": [
+        {
+          "titulo": "The Condor (1985)",
+          "url": "https://doi.org/10.2307/1366878"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo lido no OpenAlex: 42% das espécies de manguezal parasitadas; corrupião e Icterus dominicensis 100%; ninhos parasitados voaram 67% menos filhotes próprios"
+      },
+      "id": "chupim-12",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/255732476/large.jpg",
+          "alt": "Um filhote de chupim marrom e rajado, com o bico aberto mostrando o interior laranja, pede comida a uma ave branca de asas pretas pousada ao lado, num galho entre folhas verdes e amareladas.\n\nFoto: Thomaz de Carvalho Callado (CC BY), via iNaturalist: https://www.inaturalist.org/observations/148495985"
+        },
+        "bluesky": {
+          "principal": "🐦 Chupim\n🔬 Molothrus bonariensis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Em Porto Rico, aves que nunca tinham convivido com parasitas tiveram até 100% dos ninhos com ovos de chupim.",
+          "resposta": "📚 Fonte: The Condor (1985)\nhttps://doi.org/10.2307/1366878\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/10371\n📷 Thomaz de Carvalho Callado (CC BY)"
+        },
+        "x": "🐦 Chupim (Molothrus bonariensis)\n\n💡 Em Porto Rico, aves que nunca tinham convivido com parasitas tiveram até 100% dos ninhos com ovos de chupim.",
+        "threads": "🐦 Chupim\n🔬 Molothrus bonariensis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Nos manguezais da ilha, 42% das espécies de aves terrestres foram parasitadas. Os ninhos com ovos de chupim produziram 67% menos filhotes próprios do que os ninhos livres do parasita.",
+        "mastodon": "🐦 Chupim\n🔬 Molothrus bonariensis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Nos manguezais da ilha, 42% das espécies de aves terrestres foram parasitadas. Os ninhos com ovos de chupim produziram 67% menos filhotes próprios do que os ninhos livres do parasita.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Chupim\n🔬 Molothrus bonariensis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Nos manguezais da ilha, 42% das espécies de aves terrestres foram parasitadas. Os ninhos com ovos de chupim produziram 67% menos filhotes próprios do que os ninhos livres do parasita.\n\n📚 Fontes:\nThe Condor (1985): https://doi.org/10.2307/1366878\n📷 Thomaz de Carvalho Callado (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "categoria": "comportamento",
+      "curto": "Entre junho e setembro forma bandos e passa a noite em dormitórios coletivos.",
+      "longo": "Fora da época de reprodução, a espécie fica muito gregária e se alimenta em gramados e campos abertos. Na Serra Gaúcha, ela some de meados de fevereiro a meados de setembro.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/chupim"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves, Hábitos: muito gregário de junho a setembro, dormitórios noturnos coletivos; migra da Serra Gaúcha de meados de fevereiro a meados de setembro | validador: conferido na fonte"
+      },
+      "id": "chupim-13",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/574489775/large.jpg",
+          "alt": "Close de um chupim macho de perfil, pousado num arame. A plumagem é preta com um brilho azul-violeta forte, o bico é curto e pontudo, e o fundo verde e marrom está desfocado.\n\nFoto: Luciano Silveira (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/317908028"
+        },
+        "bluesky": {
+          "principal": "🐦 Chupim\n🔬 Molothrus bonariensis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Entre junho e setembro forma bandos e passa a noite em dormitórios coletivos.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/chupim\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/10371\n📷 Luciano Silveira (CC BY-SA)"
+        },
+        "x": "🐦 Chupim (Molothrus bonariensis)\n\n💡 Entre junho e setembro forma bandos e passa a noite em dormitórios coletivos.",
+        "threads": "🐦 Chupim\n🔬 Molothrus bonariensis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Fora da época de reprodução, a espécie fica muito gregária e se alimenta em gramados e campos abertos. Na Serra Gaúcha, ela some de meados de fevereiro a meados de setembro.",
+        "mastodon": "🐦 Chupim\n🔬 Molothrus bonariensis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Fora da época de reprodução, a espécie fica muito gregária e se alimenta em gramados e campos abertos. Na Serra Gaúcha, ela some de meados de fevereiro a meados de setembro.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Chupim\n🔬 Molothrus bonariensis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Fora da época de reprodução, a espécie fica muito gregária e se alimenta em gramados e campos abertos. Na Serra Gaúcha, ela some de meados de fevereiro a meados de setembro.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/chupim\n📷 Luciano Silveira (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "categoria": "conservacao",
+      "curto": "No Pampa, também parasita aves ameaçadas, como o cardeal-amarelo e a noivinha-de-rabo-preto.",
+      "longo": "Num estudo na Argentina, 24 de 32 ninhos de noivinha-de-rabo-preto e 4 de 17 de cardeal-amarelo tinham ovos de chupim. O autor diz que a perda de habitat e a captura ilegal pesam mais, mas que o efeito do parasitismo em populações pequenas precisa ser estudado.",
+      "fontes": [
+        {
+          "titulo": "Wilson Journal of Ornithology (2015)",
+          "url": "https://doi.org/10.1676/15-007"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo lido no OpenAlex: Xolmis dominicanus 24/32 ninhos, Gubernatrix cristata 4/17, Sturnella defilippii 3/169; perda de habitat e captura ilegal podem ser ameaças maiores | validador: conferido na fonte"
+      },
+      "id": "chupim-14",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/101203538/large.jpeg",
+          "alt": "Um filhote de chupim, todo preto, abre o bico de boca rosada pedindo comida a um tico-tico, menor, de nuca ferrugem e cabeça listrada. Os dois estão no meio da grama verde.\n\nFoto: Helio Lourencini (CC BY), via iNaturalist: https://www.inaturalist.org/observations/63094537"
+        },
+        "bluesky": {
+          "principal": "🐦 Chupim\n🔬 Molothrus bonariensis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 No Pampa, também parasita aves ameaçadas, como o cardeal-amarelo e a noivinha-de-rabo-preto.",
+          "resposta": "📚 Fonte: Wilson Journal of Ornithology (2015)\nhttps://doi.org/10.1676/15-007\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/10371\n📷 Helio Lourencini (CC BY)"
+        },
+        "x": "🐦 Chupim (Molothrus bonariensis)\n\n💡 No Pampa, também parasita aves ameaçadas, como o cardeal-amarelo e a noivinha-de-rabo-preto.",
+        "threads": "🐦 Chupim\n🔬 Molothrus bonariensis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Num estudo na Argentina, 24 de 32 ninhos de noivinha-de-rabo-preto e 4 de 17 de cardeal-amarelo tinham ovos de chupim. O autor diz que a perda de habitat e a captura ilegal pesam mais, mas que o efeito do parasitismo em populações pequenas precisa ser estudado.",
+        "mastodon": "🐦 Chupim\n🔬 Molothrus bonariensis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Num estudo na Argentina, 24 de 32 ninhos de noivinha-de-rabo-preto e 4 de 17 de cardeal-amarelo tinham ovos de chupim. O autor diz que a perda de habitat e a captura ilegal pesam mais, mas que o efeito do parasitismo em populações pequenas precisa ser estudado.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Chupim\n🔬 Molothrus bonariensis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Num estudo na Argentina, 24 de 32 ninhos de noivinha-de-rabo-preto e 4 de 17 de cardeal-amarelo tinham ovos de chupim. O autor diz que a perda de habitat e a captura ilegal pesam mais, mas que o efeito do parasitismo em populações pequenas precisa ser estudado.\n\n📚 Fontes:\nWilson Journal of Ornithology (2015): https://doi.org/10.1676/15-007\n📷 Helio Lourencini (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "categoria": "reproducao",
+      "curto": "Depois de sair do ninho, o filhote ainda é alimentado pelos pais adotivos por cerca de 15 dias.",
+      "longo": "Para pedir comida, ele abaixa o corpo, treme as asas e solta um chamado característico. Já houve ninhos com muitos ovos de chupim de uma vez: 35 num ninho de sabiá-do-campo e 14 num de joão-de-barro.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/chupim"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves, Reprodução: pais adotivos alimentam o jovem por cerca de 15 dias após sair do ninho; postura de pedido; 35 ovos em ninho de sabiá-do-campo e 14 em ninho de joão-de-barro | validador: conferido na fonte"
+      },
+      "id": "chupim-15",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/255732476/large.jpg",
+          "alt": "Um filhote de chupim marrom e rajado, com o bico aberto mostrando o interior laranja, pede comida a uma ave branca de asas pretas pousada ao lado, num galho entre folhas verdes e amareladas.\n\nFoto: Thomaz de Carvalho Callado (CC BY), via iNaturalist: https://www.inaturalist.org/observations/148495985"
+        },
+        "bluesky": {
+          "principal": "🐦 Chupim\n🔬 Molothrus bonariensis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Depois de sair do ninho, o filhote ainda é alimentado pelos pais adotivos por cerca de 15 dias.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/chupim\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/10371\n📷 Thomaz de Carvalho Callado (CC BY)"
+        },
+        "x": "🐦 Chupim (Molothrus bonariensis)\n\n💡 Depois de sair do ninho, o filhote ainda é alimentado pelos pais adotivos por cerca de 15 dias.",
+        "threads": "🐦 Chupim\n🔬 Molothrus bonariensis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Para pedir comida, ele abaixa o corpo, treme as asas e solta um chamado característico. Já houve ninhos com muitos ovos de chupim de uma vez: 35 num ninho de sabiá-do-campo e 14 num de joão-de-barro.",
+        "mastodon": "🐦 Chupim\n🔬 Molothrus bonariensis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Para pedir comida, ele abaixa o corpo, treme as asas e solta um chamado característico. Já houve ninhos com muitos ovos de chupim de uma vez: 35 num ninho de sabiá-do-campo e 14 num de joão-de-barro.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Chupim\n🔬 Molothrus bonariensis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Para pedir comida, ele abaixa o corpo, treme as asas e solta um chamado característico. Já houve ninhos com muitos ovos de chupim de uma vez: 35 num ninho de sabiá-do-campo e 14 num de joão-de-barro.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/chupim\n📷 Thomaz de Carvalho Callado (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "categoria": "ciencia",
+      "curto": "Uma ideia testada é que, ao furar um ovo, a fêmea confere se o ninho ainda dá tempo para o filhote dela nascer.",
+      "longo": "Num estudo com o sargento, na Argentina, os furos vinham antes ou logo antes do parasitismo, e a postura dependia da fase da incubação dos ovos do hospedeiro. Outros estudos, com sabiás, apontam outra função: reduzir a disputa por comida entre os filhotes.",
+      "fontes": [
+        {
+          "titulo": "Proceedings of the Royal Society B (1999)",
+          "url": "https://doi.org/10.1098/rspb.1999.0859"
+        },
+        {
+          "titulo": "Journal of Field Ornithology (2009)",
+          "url": "https://doi.org/10.1111/j.1557-9263.2009.00239.x"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumos lidos no OpenAlex: Massoni & Reboreda 1999 (Agelaius thilius) apoiam avaliação do desenvolvimento do embrião; estudo de 2009 com Turdus amaurochalinus apoia a hipótese de redução da competição"
+      },
+      "id": "chupim-16",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/574489775/large.jpg",
+          "alt": "Close de um chupim macho de perfil, pousado num arame. A plumagem é preta com um brilho azul-violeta forte, o bico é curto e pontudo, e o fundo verde e marrom está desfocado.\n\nFoto: Luciano Silveira (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/317908028"
+        },
+        "bluesky": {
+          "principal": "🐦 Chupim\n🔬 Molothrus bonariensis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Uma ideia testada é que, ao furar um ovo, a fêmea confere se o ninho ainda dá tempo para o filhote dela nascer.",
+          "resposta": "📚 Fonte: Proceedings of the Royal Society B (1999)\nhttps://doi.org/10.1098/rspb.1999.0859\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/10371\n📷 Luciano Silveira (CC BY-SA)"
+        },
+        "x": "🐦 Chupim (Molothrus bonariensis)\n\n💡 Uma ideia testada é que, ao furar um ovo, a fêmea confere se o ninho ainda dá tempo para o filhote dela nascer.",
+        "threads": "🐦 Chupim\n🔬 Molothrus bonariensis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Num estudo com o sargento, na Argentina, os furos vinham antes ou logo antes do parasitismo, e a postura dependia da fase da incubação dos ovos do hospedeiro. Outros estudos, com sabiás, apontam outra função: reduzir a disputa por comida entre os filhotes.",
+        "mastodon": "🐦 Chupim\n🔬 Molothrus bonariensis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Num estudo com o sargento, na Argentina, os furos vinham antes ou logo antes do parasitismo, e a postura dependia da fase da incubação dos ovos do hospedeiro. Outros estudos, com sabiás, apontam outra função: reduzir a disputa por comida entre os filhotes.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Chupim\n🔬 Molothrus bonariensis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Num estudo com o sargento, na Argentina, os furos vinham antes ou logo antes do parasitismo, e a postura dependia da fase da incubação dos ovos do hospedeiro. Outros estudos, com sabiás, apontam outra função: reduzir a disputa por comida entre os filhotes.\n\n📚 Fontes:\nProceedings of the Royal Society B (1999): https://doi.org/10.1098/rspb.1999.0859\nJournal of Field Ornithology (2009): https://doi.org/10.1111/j.1557-9263.2009.00239.x\n📷 Luciano Silveira (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "categoria": "cultura",
+      "curto": "Tem muitos nomes pelo Brasil: vira-bosta, maria-preta, gaudério, engana-tico e azulão-de-chiqueiro são alguns.",
+      "longo": "Há nomes regionais como cupido, no Maranhão, veludo, em Alagoas, papa-arroz-escuro, na Paraíba, e rola-bosta, no Espírito Santo. Maria-vadia é usado no nordeste de Goiás.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/chupim"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves, nomes populares regionais com as respectivas regiões | validador: conferido na fonte"
+      },
+      "id": "chupim-17",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/101203538/large.jpeg",
+          "alt": "Um filhote de chupim, todo preto, abre o bico de boca rosada pedindo comida a um tico-tico, menor, de nuca ferrugem e cabeça listrada. Os dois estão no meio da grama verde.\n\nFoto: Helio Lourencini (CC BY), via iNaturalist: https://www.inaturalist.org/observations/63094537"
+        },
+        "bluesky": {
+          "principal": "🐦 Chupim\n🔬 Molothrus bonariensis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Tem muitos nomes pelo Brasil: vira-bosta, maria-preta, gaudério, engana-tico e azulão-de-chiqueiro são alguns.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/chupim\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/10371\n📷 Helio Lourencini (CC BY)"
+        },
+        "x": "🐦 Chupim (Molothrus bonariensis)\n\n💡 Tem muitos nomes pelo Brasil: vira-bosta, maria-preta, gaudério, engana-tico e azulão-de-chiqueiro são alguns.",
+        "threads": "🐦 Chupim\n🔬 Molothrus bonariensis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Há nomes regionais como cupido, no Maranhão, veludo, em Alagoas, papa-arroz-escuro, na Paraíba, e rola-bosta, no Espírito Santo. Maria-vadia é usado no nordeste de Goiás.",
+        "mastodon": "🐦 Chupim\n🔬 Molothrus bonariensis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Há nomes regionais como cupido, no Maranhão, veludo, em Alagoas, papa-arroz-escuro, na Paraíba, e rola-bosta, no Espírito Santo. Maria-vadia é usado no nordeste de Goiás.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Chupim\n🔬 Molothrus bonariensis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Há nomes regionais como cupido, no Maranhão, veludo, em Alagoas, papa-arroz-escuro, na Paraíba, e rola-bosta, no Espírito Santo. Maria-vadia é usado no nordeste de Goiás.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/chupim\n📷 Helio Lourencini (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "categoria": "alimentacao",
+      "curto": "Come de tudo um pouco: sobretudo insetos e sementes, e às vezes frutas e flores.",
+      "longo": "É uma ave onívora que se adapta bem a ambientes alterados. Recolhe migalhas em lugares públicos e também aparece em lavouras, como os arrozais do Sul.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/chupim"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves, Alimentação e Hábitos: onívoro, principalmente insetos e sementes, eventualmente frutos e flores; migalhas em locais públicos; arrozais do Sul | validador: conferido na fonte"
+      },
+      "id": "chupim-18",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/255732476/large.jpg",
+          "alt": "Um filhote de chupim marrom e rajado, com o bico aberto mostrando o interior laranja, pede comida a uma ave branca de asas pretas pousada ao lado, num galho entre folhas verdes e amareladas.\n\nFoto: Thomaz de Carvalho Callado (CC BY), via iNaturalist: https://www.inaturalist.org/observations/148495985"
+        },
+        "bluesky": {
+          "principal": "🐦 Chupim\n🔬 Molothrus bonariensis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Come de tudo um pouco: sobretudo insetos e sementes, e às vezes frutas e flores.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/chupim\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/10371\n📷 Thomaz de Carvalho Callado (CC BY)"
+        },
+        "x": "🐦 Chupim (Molothrus bonariensis)\n\n💡 Come de tudo um pouco: sobretudo insetos e sementes, e às vezes frutas e flores.",
+        "threads": "🐦 Chupim\n🔬 Molothrus bonariensis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 É uma ave onívora que se adapta bem a ambientes alterados. Recolhe migalhas em lugares públicos e também aparece em lavouras, como os arrozais do Sul.",
+        "mastodon": "🐦 Chupim\n🔬 Molothrus bonariensis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 É uma ave onívora que se adapta bem a ambientes alterados. Recolhe migalhas em lugares públicos e também aparece em lavouras, como os arrozais do Sul.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Chupim\n🔬 Molothrus bonariensis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 É uma ave onívora que se adapta bem a ambientes alterados. Recolhe migalhas em lugares públicos e também aparece em lavouras, como os arrozais do Sul.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/chupim\n📷 Thomaz de Carvalho Callado (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "categoria": "comportamento",
+      "curto": "Na corte, o macho arrepia as penas, abre as asas e sacode a plumagem enquanto canta em voos curtos.",
+      "longo": "Entre machos, a disputa é com o bico apontado para cima e o corpo avançando contra o rival, com as penas brilhando ao sol.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/chupim"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves, Hábitos: corte com voos curtos cantando, penas arrepiadas, asas semiabertas, sacudir rápido da plumagem; enfrentamento com bico para cima | validador: conferido na fonte"
+      },
+      "id": "chupim-19",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/574489775/large.jpg",
+          "alt": "Close de um chupim macho de perfil, pousado num arame. A plumagem é preta com um brilho azul-violeta forte, o bico é curto e pontudo, e o fundo verde e marrom está desfocado.\n\nFoto: Luciano Silveira (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/317908028"
+        },
+        "bluesky": {
+          "principal": "🐦 Chupim\n🔬 Molothrus bonariensis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Na corte, o macho arrepia as penas, abre as asas e sacode a plumagem enquanto canta em voos curtos.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/chupim\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/10371\n📷 Luciano Silveira (CC BY-SA)"
+        },
+        "x": "🐦 Chupim (Molothrus bonariensis)\n\n💡 Na corte, o macho arrepia as penas, abre as asas e sacode a plumagem enquanto canta em voos curtos.",
+        "threads": "🐦 Chupim\n🔬 Molothrus bonariensis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Entre machos, a disputa é com o bico apontado para cima e o corpo avançando contra o rival, com as penas brilhando ao sol.",
+        "mastodon": "🐦 Chupim\n🔬 Molothrus bonariensis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Entre machos, a disputa é com o bico apontado para cima e o corpo avançando contra o rival, com as penas brilhando ao sol.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Chupim\n🔬 Molothrus bonariensis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Entre machos, a disputa é com o bico apontado para cima e o corpo avançando contra o rival, com as penas brilhando ao sol.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/chupim\n📷 Luciano Silveira (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "categoria": "habitat",
+      "curto": "Vive em paisagens abertas de todo o Brasil, como campos, pastos, parques, jardins e fazendas.",
+      "longo": "A espécie ocorre em toda a América do Sul, menos nos Andes, e tem sete subespécies reconhecidas. Na Caatinga faz pequenos deslocamentos atrás de áreas verdes com água.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/chupim"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves, Hábitat, Distribuição e Subespécies: paisagens abertas; todo o Brasil e América do Sul exceto Andes; sete subespécies; deslocamentos na caatinga | validador: conferido na fonte"
+      },
+      "id": "chupim-20",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/101203538/large.jpeg",
+          "alt": "Um filhote de chupim, todo preto, abre o bico de boca rosada pedindo comida a um tico-tico, menor, de nuca ferrugem e cabeça listrada. Os dois estão no meio da grama verde.\n\nFoto: Helio Lourencini (CC BY), via iNaturalist: https://www.inaturalist.org/observations/63094537"
+        },
+        "bluesky": {
+          "principal": "🐦 Chupim\n🔬 Molothrus bonariensis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Vive em paisagens abertas de todo o Brasil, como campos, pastos, parques, jardins e fazendas.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/chupim\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/10371\n📷 Helio Lourencini (CC BY)"
+        },
+        "x": "🐦 Chupim (Molothrus bonariensis)\n\n💡 Vive em paisagens abertas de todo o Brasil, como campos, pastos, parques, jardins e fazendas.",
+        "threads": "🐦 Chupim\n🔬 Molothrus bonariensis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A espécie ocorre em toda a América do Sul, menos nos Andes, e tem sete subespécies reconhecidas. Na Caatinga faz pequenos deslocamentos atrás de áreas verdes com água.",
+        "mastodon": "🐦 Chupim\n🔬 Molothrus bonariensis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A espécie ocorre em toda a América do Sul, menos nos Andes, e tem sete subespécies reconhecidas. Na Caatinga faz pequenos deslocamentos atrás de áreas verdes com água.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Chupim\n🔬 Molothrus bonariensis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A espécie ocorre em toda a América do Sul, menos nos Andes, e tem sete subespécies reconhecidas. Na Caatinga faz pequenos deslocamentos atrás de áreas verdes com água.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/chupim\n📷 Helio Lourencini (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    }
+  ],
+  "atualizado_em": "2026-12-10",
+  "inaturalist_taxon_id": 10371,
+  "ids": {
+    "jbrj": "227482",
+    "inaturalist": 10371,
+    "wikidata": "Q1586890"
+  },
+  "ficha": {
+    "medidas": [
+      {
+        "atributo": "peso",
+        "valor": 41.49,
+        "unidade": "g",
+        "nota": "casado pelo cientifico (BirdLife v5 2020) (nome na fonte: Molothrus bonariensis)",
+        "fontes": [
+          {
+            "titulo": "AVONET",
+            "url": "https://doi.org/10.6084/m9.figshare.16586228.v7",
+            "licenca": "CC BY 4.0 (declarada pelos autores; o registro do figshare não preenche o campo de licença)",
+            "versao": "figshare v7 (05/12/2022)"
+          }
+        ],
+        "origem": "base"
+      }
+    ],
+    "dieta": {
+      "valor": "invertebrados",
+      "fontes": [
+        {
+          "titulo": "EltonTraits 1.0",
+          "url": "https://doi.org/10.6084/m9.figshare.c.3306933.v1",
+          "licenca": "CC0 1.0 (registro do figshare)",
+          "versao": "1.0 (2014; figshare 2016)"
+        }
+      ],
+      "origem": "base"
+    },
+    "habitat": {
+      "valor": "bosque",
+      "fontes": [
+        {
+          "titulo": "AVONET",
+          "url": "https://doi.org/10.6084/m9.figshare.16586228.v7",
+          "licenca": "CC BY 4.0 (declarada pelos autores; o registro do figshare não preenche o campo de licença)",
+          "versao": "figshare v7 (05/12/2022)"
+        }
+      ],
+      "nota": "casado pelo cientifico (BirdLife v5 2020) (nome na fonte: Molothrus bonariensis)",
+      "origem": "base"
+    },
+    "verificacao": {
+      "status": "pendente",
+      "nota": "Preenchida por script (lotes/enriquecer.mjs) a partir de fontes/base/atributos.jsonl; valores das bases citadas, ainda não conferidos.",
+      "origem": "base"
+    }
+  }
+}

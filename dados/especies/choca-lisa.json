@@ -1,0 +1,634 @@
+{
+  "id": "choca-lisa",
+  "nome": "choca-lisa",
+  "artigo": "a",
+  "cientifico": "Thamnophilus aethiops",
+  "grupo": "ave",
+  "emoji": "🐦",
+  "tipo": "surpresa",
+  "outros_nomes": [
+    "xorró",
+    "choca-lisa-do-nordeste (população de Pernambuco e Alagoas, T. a. distans)"
+  ],
+  "biomas": [
+    "Amazônia",
+    "Mata Atlântica"
+  ],
+  "endemica_brasil": false,
+  "status_brasil": {
+    "sigla": "LC",
+    "fonte": {
+      "titulo": "ICMBio – Livro Vermelho (via SiBBr)",
+      "url": "https://specieslist.sibbr.gov.br/speciesListItem/list/drt1572557301581"
+    },
+    "nota": "A espécie como um todo está Pouco Preocupante (LC) na avaliação nacional do ICMBio de 2014 (Livro Vermelho 2018), conferida no cache local da lista do SiBBr (fontes/sibbr-cache/drt1572557301581.json, item 'Thamnophilus aethiops Sclater, 1858', LC, 2014) em 10/12/2026. A pista 'EN' da base vem da subespécie do Nordeste, Thamnophilus aethiops distans, que está Em Perigo (EN) no Anexo I da Portaria MMA 1.704/2026 (conferido no texto extraído do PDF, lotes/fotos-tmp/_scripts_agente_onda01_c/p1704.txt) e no mesmo cache do SiBBr (EN, 2014, critério B2ab(ii,iii)). Decidir se o cabeçalho deve mostrar LC (espécie) ou EN (população do Nordeste). Não é endêmica do Brasil: ocorre também na Venezuela, Colômbia, Equador, Peru e Bolívia (WikiAves)."
+  },
+  "fotos": [
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/240597810/large.jpg",
+      "autor": "NINA WENÓLI",
+      "licenca": "cc0",
+      "link": "https://www.inaturalist.org/observations/140548831",
+      "largura": 1024,
+      "altura": 1024,
+      "descricao": "Um macho de choca-lisa, todo cinza-escuro quase preto, pousado num galho fino no meio do emaranhado da mata. Em volta há cipós, galhos claros e folhas verdes, com o fundo desfocado."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/598626479/large.jpg",
+      "autor": "Miguel",
+      "licenca": "cc-by-sa",
+      "link": "https://www.inaturalist.org/observations/330158219",
+      "largura": 2048,
+      "altura": 1792,
+      "descricao": "Uma fêmea de choca-lisa, castanho-avermelhada, pousada de perfil num tronco inclinado de casca clara. As penas do alto da cabeça estão eriçadas, formando um topete ruivo, e o fundo é de folhagem verde desfocada."
+    }
+  ],
+  "fatos": [
+    {
+      "id": "choca-lisa-01",
+      "categoria": "ciencia",
+      "curto": "Por trás de um só nome pode haver várias espécies: o DNA revelou 10 linhagens isoladas da choca-lisa.",
+      "longo": "Um estudo analisou o DNA de 89 chocas-lisas da Amazônia, dos Andes e da Mata Atlântica. Encontrou dez linhagens geneticamente isoladas ou quase isoladas, e várias não batem com as subespécies descritas até hoje. É o que os cientistas chamam de especiação críptica.",
+      "fontes": [
+        {
+          "titulo": "Molecular Phylogenetics and Evolution (Thom & Aleixo, 2015)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/25291073/"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo no PubMed (PMID 25291073): 89 indivíduos, dez linhagens reciprocamente monofiléticas, isoladas ou quase isoladas, várias em conflito com a taxonomia atual; título fala em especiação críptica | validador: conferido na fonte"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/240597810/large.jpg",
+          "alt": "Um macho de choca-lisa, todo cinza-escuro quase preto, pousado num galho fino no meio do emaranhado da mata. Em volta há cipós, galhos claros e folhas verdes, com o fundo desfocado.\n\nFoto: NINA WENÓLI (CC0), via iNaturalist: https://www.inaturalist.org/observations/140548831"
+        },
+        "bluesky": {
+          "principal": "🐦 Choca-lisa\n🔬 Thamnophilus aethiops\n🌳 Amazônia · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Por trás de um só nome pode haver várias espécies: o DNA revelou 10 linhagens isoladas da choca-lisa.",
+          "resposta": "📚 Fonte: Molecular Phylogenetics and Evolution (Thom & Aleixo, 2015)\nhttps://pubmed.ncbi.nlm.nih.gov/25291073/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/15761\n📷 NINA WENÓLI (CC0)"
+        },
+        "x": "🐦 Choca-lisa (Thamnophilus aethiops)\n\n💡 Por trás de um só nome pode haver várias espécies: o DNA revelou 10 linhagens isoladas da choca-lisa.",
+        "threads": "🐦 Choca-lisa\n🔬 Thamnophilus aethiops\n🌳 Amazônia · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Um estudo analisou o DNA de 89 chocas-lisas da Amazônia, dos Andes e da Mata Atlântica. Encontrou dez linhagens geneticamente isoladas ou quase isoladas, e várias não batem com as subespécies descritas até hoje. É o que os cientistas chamam de especiação críptica.",
+        "mastodon": "🐦 Choca-lisa\n🔬 Thamnophilus aethiops\n🌳 Amazônia · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Um estudo analisou o DNA de 89 chocas-lisas da Amazônia, dos Andes e da Mata Atlântica. Encontrou dez linhagens geneticamente isoladas ou quase isoladas, e várias não batem com as subespécies descritas até hoje. É o que os cientistas chamam de especiação críptica.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Choca-lisa\n🔬 Thamnophilus aethiops\n🌳 Amazônia · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Um estudo analisou o DNA de 89 chocas-lisas da Amazônia, dos Andes e da Mata Atlântica. Encontrou dez linhagens geneticamente isoladas ou quase isoladas, e várias não batem com as subespécies descritas até hoje. É o que os cientistas chamam de especiação críptica.\n\n📚 Fontes:\nMolecular Phylogenetics and Evolution (Thom & Aleixo, 2015): https://pubmed.ncbi.nlm.nih.gov/25291073/\n📷 NINA WENÓLI (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "choca-lisa-02",
+      "categoria": "habitat",
+      "curto": "Vive em dois mundos separados: a Amazônia e um pedacinho da Mata Atlântica em Pernambuco e Alagoas.",
+      "longo": "A maior parte da distribuição fica na Amazônia, do Brasil à Bolívia e à Colômbia. Muito longe dali, uma população isolada, a subespécie distans, vive só nas matas do litoral de Pernambuco e Alagoas.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/choca-lisa"
+        },
+        {
+          "titulo": "Birds of the World",
+          "url": "https://birdsoftheworld.org/bow/species/whsant2/cur/introduction"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves: duas regiões separadas, Amazônia e litoral do Nordeste (PE e AL, distans); BOW (introdução aberta): distans geograficamente disjunta no litoral nordeste"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/598626479/large.jpg",
+          "alt": "Uma fêmea de choca-lisa, castanho-avermelhada, pousada de perfil num tronco inclinado de casca clara. As penas do alto da cabeça estão eriçadas, formando um topete ruivo, e o fundo é de folhagem verde desfocada.\n\nFoto: Miguel (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/330158219"
+        },
+        "bluesky": {
+          "principal": "🐦 Choca-lisa\n🔬 Thamnophilus aethiops\n🌳 Amazônia · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Vive em dois mundos separados: a Amazônia e um pedacinho da Mata Atlântica em Pernambuco e Alagoas.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/choca-lisa\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/15761\n📷 Miguel (CC BY-SA)"
+        },
+        "x": "🐦 Choca-lisa (Thamnophilus aethiops)\n\n💡 Vive em dois mundos separados: a Amazônia e um pedacinho da Mata Atlântica em Pernambuco e Alagoas.",
+        "threads": "🐦 Choca-lisa\n🔬 Thamnophilus aethiops\n🌳 Amazônia · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 A maior parte da distribuição fica na Amazônia, do Brasil à Bolívia e à Colômbia. Muito longe dali, uma população isolada, a subespécie distans, vive só nas matas do litoral de Pernambuco e Alagoas.",
+        "mastodon": "🐦 Choca-lisa\n🔬 Thamnophilus aethiops\n🌳 Amazônia · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 A maior parte da distribuição fica na Amazônia, do Brasil à Bolívia e à Colômbia. Muito longe dali, uma população isolada, a subespécie distans, vive só nas matas do litoral de Pernambuco e Alagoas.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Choca-lisa\n🔬 Thamnophilus aethiops\n🌳 Amazônia · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 A maior parte da distribuição fica na Amazônia, do Brasil à Bolívia e à Colômbia. Muito longe dali, uma população isolada, a subespécie distans, vive só nas matas do litoral de Pernambuco e Alagoas.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/choca-lisa\nBirds of the World: https://birdsoftheworld.org/bow/species/whsant2/cur/introduction\n📷 Miguel (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "choca-lisa-03",
+      "categoria": "conservacao",
+      "curto": "A população do Nordeste está Em Perigo e só é conhecida em 25 fragmentos de mata.",
+      "longo": "A subespécie distans está Em Perigo na lista nacional de fauna ameaçada. Ela vive no sub-bosque de matas maduras ou em regeneração avançada e só foi registrada em 25 fragmentos florestais de Alagoas, Pernambuco e Paraíba.",
+      "fontes": [
+        {
+          "titulo": "Biota Neotropica (Prado et al., 2022)",
+          "url": "https://doi.org/10.1590/1676-0611-BN-2022-1361"
+        },
+        {
+          "titulo": "Portaria MMA 1.704/2026",
+          "url": "https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/saiba-mais/documentos-e-downloads/10-portaria-mma-no-1-704-de-16-de-junho-de-2026.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "texto do artigo no SciELO: conhecida de só 25 fragmentos em AL, PE e PB; sub-bosque de matas maduras ou secundárias avançadas. Portaria 1.704/2026: Thamnophilus aethiops distans EN (texto extraído do PDF)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/240597810/large.jpg",
+          "alt": "Um macho de choca-lisa, todo cinza-escuro quase preto, pousado num galho fino no meio do emaranhado da mata. Em volta há cipós, galhos claros e folhas verdes, com o fundo desfocado.\n\nFoto: NINA WENÓLI (CC0), via iNaturalist: https://www.inaturalist.org/observations/140548831"
+        },
+        "bluesky": {
+          "principal": "🐦 Choca-lisa\n🔬 Thamnophilus aethiops\n🌳 Amazônia · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 A população do Nordeste está Em Perigo e só é conhecida em 25 fragmentos de mata.",
+          "resposta": "📚 Fonte: Biota Neotropica (Prado et al., 2022)\nhttps://doi.org/10.1590/1676-0611-BN-2022-1361\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/15761\n📷 NINA WENÓLI (CC0)"
+        },
+        "x": "🐦 Choca-lisa (Thamnophilus aethiops)\n\n💡 A população do Nordeste está Em Perigo e só é conhecida em 25 fragmentos de mata.",
+        "threads": "🐦 Choca-lisa\n🔬 Thamnophilus aethiops\n🌳 Amazônia · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 A subespécie distans está Em Perigo na lista nacional de fauna ameaçada. Ela vive no sub-bosque de matas maduras ou em regeneração avançada e só foi registrada em 25 fragmentos florestais de Alagoas, Pernambuco e Paraíba.",
+        "mastodon": "🐦 Choca-lisa\n🔬 Thamnophilus aethiops\n🌳 Amazônia · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 A subespécie distans está Em Perigo na lista nacional de fauna ameaçada. Ela vive no sub-bosque de matas maduras ou em regeneração avançada e só foi registrada em 25 fragmentos florestais de Alagoas, Pernambuco e Paraíba.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Choca-lisa\n🔬 Thamnophilus aethiops\n🌳 Amazônia · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 A subespécie distans está Em Perigo na lista nacional de fauna ameaçada. Ela vive no sub-bosque de matas maduras ou em regeneração avançada e só foi registrada em 25 fragmentos florestais de Alagoas, Pernambuco e Paraíba.\n\n📚 Fontes:\nBiota Neotropica (Prado et al., 2022): https://doi.org/10.1590/1676-0611-BN-2022-1361\nPortaria MMA 1.704/2026: https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/saiba-mais/documentos-e-downloads/10-portaria-mma-no-1-704-de-16-de-junho-de-2026.pdf\n📷 NINA WENÓLI (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "choca-lisa-04",
+      "categoria": "curiosidade",
+      "curto": "O nome científico quer dizer algo como \"ave de cara enegrecida que gosta de arbustos\".",
+      "longo": "Thamnophilus junta as palavras gregas para arbusto e para quem gosta. Aethiops vem de termos que significam queimado ou enegrecido e rosto. É um bom retrato de uma ave escura que vive no meio da vegetação fechada.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/choca-lisa"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves, etimologia: thamnos = arbusto, philos = que gosta, aithos = queimado/enegrecido, öps = rosto"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/598626479/large.jpg",
+          "alt": "Uma fêmea de choca-lisa, castanho-avermelhada, pousada de perfil num tronco inclinado de casca clara. As penas do alto da cabeça estão eriçadas, formando um topete ruivo, e o fundo é de folhagem verde desfocada.\n\nFoto: Miguel (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/330158219"
+        },
+        "bluesky": {
+          "principal": "🐦 Choca-lisa\n🔬 Thamnophilus aethiops\n🌳 Amazônia · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 O nome científico quer dizer algo como \"ave de cara enegrecida que gosta de arbustos\".",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/choca-lisa\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/15761\n📷 Miguel (CC BY-SA)"
+        },
+        "x": "🐦 Choca-lisa (Thamnophilus aethiops)\n\n💡 O nome científico quer dizer algo como \"ave de cara enegrecida que gosta de arbustos\".",
+        "threads": "🐦 Choca-lisa\n🔬 Thamnophilus aethiops\n🌳 Amazônia · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Thamnophilus junta as palavras gregas para arbusto e para quem gosta. Aethiops vem de termos que significam queimado ou enegrecido e rosto. É um bom retrato de uma ave escura que vive no meio da vegetação fechada.",
+        "mastodon": "🐦 Choca-lisa\n🔬 Thamnophilus aethiops\n🌳 Amazônia · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Thamnophilus junta as palavras gregas para arbusto e para quem gosta. Aethiops vem de termos que significam queimado ou enegrecido e rosto. É um bom retrato de uma ave escura que vive no meio da vegetação fechada.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Choca-lisa\n🔬 Thamnophilus aethiops\n🌳 Amazônia · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Thamnophilus junta as palavras gregas para arbusto e para quem gosta. Aethiops vem de termos que significam queimado ou enegrecido e rosto. É um bom retrato de uma ave escura que vive no meio da vegetação fechada.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/choca-lisa\n📷 Miguel (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "choca-lisa-05",
+      "categoria": "aparencia",
+      "curto": "Macho e fêmea nem parecem a mesma ave: ele é cinza-escuro ou preto, ela é castanho-avermelhada.",
+      "longo": "O macho é cinza-escuro a quase preto, com o alto da cabeça negro e a íris avermelhada; algumas formas têm pontinhos brancos no ombro. A fêmea não tem essas pintas e é toda castanho-avermelhada, um pouco mais clara por baixo.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/choca-lisa"
+        },
+        {
+          "titulo": "Birds of the World",
+          "url": "https://birdsoftheworld.org/bow/species/whsant2/cur/introduction"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves: macho cinza-escuro, alto da cabeça negro, íris vermelha ou castanho-avermelhada, pintas alares conforme a subespécie; fêmea castanho-avermelhada. BOW: macho fuliginoso a preto com 'pinpricks' brancos no ombro, fêmea castanho-ruiva"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/240597810/large.jpg",
+          "alt": "Um macho de choca-lisa, todo cinza-escuro quase preto, pousado num galho fino no meio do emaranhado da mata. Em volta há cipós, galhos claros e folhas verdes, com o fundo desfocado.\n\nFoto: NINA WENÓLI (CC0), via iNaturalist: https://www.inaturalist.org/observations/140548831"
+        },
+        "bluesky": {
+          "principal": "🐦 Choca-lisa\n🔬 Thamnophilus aethiops\n🌳 Amazônia · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Macho e fêmea nem parecem a mesma ave: ele é cinza-escuro ou preto, ela é castanho-avermelhada.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/choca-lisa\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/15761\n📷 NINA WENÓLI (CC0)"
+        },
+        "x": "🐦 Choca-lisa (Thamnophilus aethiops)\n\n💡 Macho e fêmea nem parecem a mesma ave: ele é cinza-escuro ou preto, ela é castanho-avermelhada.",
+        "threads": "🐦 Choca-lisa\n🔬 Thamnophilus aethiops\n🌳 Amazônia · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 O macho é cinza-escuro a quase preto, com o alto da cabeça negro e a íris avermelhada; algumas formas têm pontinhos brancos no ombro. A fêmea não tem essas pintas e é toda castanho-avermelhada, um pouco mais clara por baixo.",
+        "mastodon": "🐦 Choca-lisa\n🔬 Thamnophilus aethiops\n🌳 Amazônia · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 O macho é cinza-escuro a quase preto, com o alto da cabeça negro e a íris avermelhada; algumas formas têm pontinhos brancos no ombro. A fêmea não tem essas pintas e é toda castanho-avermelhada, um pouco mais clara por baixo.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Choca-lisa\n🔬 Thamnophilus aethiops\n🌳 Amazônia · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 O macho é cinza-escuro a quase preto, com o alto da cabeça negro e a íris avermelhada; algumas formas têm pontinhos brancos no ombro. A fêmea não tem essas pintas e é toda castanho-avermelhada, um pouco mais clara por baixo.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/choca-lisa\nBirds of the World: https://birdsoftheworld.org/bow/species/whsant2/cur/introduction\n📷 NINA WENÓLI (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "choca-lisa-06",
+      "categoria": "ciencia",
+      "curto": "A espécie parece ter nascido nos Andes e descido para a Amazônia depois que os grandes rios se formaram.",
+      "longo": "O mesmo estudo de DNA indica origem nas terras altas dos Andes e expansão posterior para as baixadas amazônicas. As principais separações entre linhagens coincidem com a formação dos rios, entre o fim do Mioceno e o início do Pleistoceno, o que reforça o papel dos rios na diversidade da Amazônia.",
+      "fontes": [
+        {
+          "titulo": "Molecular Phylogenetics and Evolution (Thom & Aleixo, 2015)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/25291073/"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo no PubMed: origem andina, colonização das terras baixas após a formação da drenagem moderna; divisões principais do Mioceno Superior ao Pleistoceno Inferior; rios como motores da diversificação | validador: conferido na fonte"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/598626479/large.jpg",
+          "alt": "Uma fêmea de choca-lisa, castanho-avermelhada, pousada de perfil num tronco inclinado de casca clara. As penas do alto da cabeça estão eriçadas, formando um topete ruivo, e o fundo é de folhagem verde desfocada.\n\nFoto: Miguel (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/330158219"
+        },
+        "bluesky": {
+          "principal": "🐦 Choca-lisa\n🔬 Thamnophilus aethiops\n🌳 Amazônia · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 A espécie parece ter nascido nos Andes e descido para a Amazônia depois que os grandes rios se formaram.",
+          "resposta": "📚 Fonte: Molecular Phylogenetics and Evolution (Thom & Aleixo, 2015)\nhttps://pubmed.ncbi.nlm.nih.gov/25291073/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/15761\n📷 Miguel (CC BY-SA)"
+        },
+        "x": "🐦 Choca-lisa (Thamnophilus aethiops)\n\n💡 A espécie parece ter nascido nos Andes e descido para a Amazônia depois que os grandes rios se formaram.",
+        "threads": "🐦 Choca-lisa\n🔬 Thamnophilus aethiops\n🌳 Amazônia · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 O mesmo estudo de DNA indica origem nas terras altas dos Andes e expansão posterior para as baixadas amazônicas. As principais separações entre linhagens coincidem com a formação dos rios, entre o fim do Mioceno e o início do Pleistoceno, o que reforça o papel dos rios na diversidade da Amazônia.",
+        "mastodon": "🐦 Choca-lisa\n🔬 Thamnophilus aethiops\n🌳 Amazônia · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 O mesmo estudo de DNA indica origem nas terras altas dos Andes e expansão posterior para as baixadas amazônicas. As principais separações entre linhagens coincidem com a formação dos rios, entre o fim do Mioceno e o início do Pleistoceno, o que reforça o papel dos rios na diversidade da Amazônia.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Choca-lisa\n🔬 Thamnophilus aethiops\n🌳 Amazônia · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 O mesmo estudo de DNA indica origem nas terras altas dos Andes e expansão posterior para as baixadas amazônicas. As principais separações entre linhagens coincidem com a formação dos rios, entre o fim do Mioceno e o início do Pleistoceno, o que reforça o papel dos rios na diversidade da Amazônia.\n\n📚 Fontes:\nMolecular Phylogenetics and Evolution (Thom & Aleixo, 2015): https://pubmed.ncbi.nlm.nih.gov/25291073/\n📷 Miguel (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "choca-lisa-07",
+      "categoria": "reproducao",
+      "curto": "O ninho é uma cestinha a meio metro do chão, forrada por fora com musgo e fios de fungos.",
+      "longo": "Num ninho descrito no sudoeste da Amazônia, a cesta ficava presa numa forquilha a cerca de 0,5 m do solo. Era feita de gravetos finos e algumas folhas secas, com musgos e rizomorfas, cordões escuros de fungos, na parede externa.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/choca-lisa"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves, Reprodução, citando Lima, Guimarães & Guilherme 2019 (Bull. B.O.C. 139: 338–345): cesto baixo em forquilha a ~0,5 m, gravetos finos, folhas secas, musgos e fungos rizomórficos na parede externa. O texto do artigo não abriu (BioOne vazio)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/240597810/large.jpg",
+          "alt": "Um macho de choca-lisa, todo cinza-escuro quase preto, pousado num galho fino no meio do emaranhado da mata. Em volta há cipós, galhos claros e folhas verdes, com o fundo desfocado.\n\nFoto: NINA WENÓLI (CC0), via iNaturalist: https://www.inaturalist.org/observations/140548831"
+        },
+        "bluesky": {
+          "principal": "🐦 Choca-lisa\n🔬 Thamnophilus aethiops\n🌳 Amazônia · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 O ninho é uma cestinha a meio metro do chão, forrada por fora com musgo e fios de fungos.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/choca-lisa\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/15761\n📷 NINA WENÓLI (CC0)"
+        },
+        "x": "🐦 Choca-lisa (Thamnophilus aethiops)\n\n💡 O ninho é uma cestinha a meio metro do chão, forrada por fora com musgo e fios de fungos.",
+        "threads": "🐦 Choca-lisa\n🔬 Thamnophilus aethiops\n🌳 Amazônia · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Num ninho descrito no sudoeste da Amazônia, a cesta ficava presa numa forquilha a cerca de 0,5 m do solo. Era feita de gravetos finos e algumas folhas secas, com musgos e rizomorfas, cordões escuros de fungos, na parede externa.",
+        "mastodon": "🐦 Choca-lisa\n🔬 Thamnophilus aethiops\n🌳 Amazônia · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Num ninho descrito no sudoeste da Amazônia, a cesta ficava presa numa forquilha a cerca de 0,5 m do solo. Era feita de gravetos finos e algumas folhas secas, com musgos e rizomorfas, cordões escuros de fungos, na parede externa.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Choca-lisa\n🔬 Thamnophilus aethiops\n🌳 Amazônia · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Num ninho descrito no sudoeste da Amazônia, a cesta ficava presa numa forquilha a cerca de 0,5 m do solo. Era feita de gravetos finos e algumas folhas secas, com musgos e rizomorfas, cordões escuros de fungos, na parede externa.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/choca-lisa\n📷 NINA WENÓLI (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "choca-lisa-08",
+      "categoria": "comportamento",
+      "curto": "Pode seguir formigas de correição para pegar os insetos que fogem delas.",
+      "longo": "A choca-lisa procura comida perto do chão e pode acompanhar as colunas de formigas de correição, aproveitando os invertebrados que fogem. Às vezes também se junta a bandos mistos de várias espécies de aves.",
+      "fontes": [
+        {
+          "titulo": "Biota Neotropica (Prado et al., 2022)",
+          "url": "https://doi.org/10.1590/1676-0611-BN-2022-1361"
+        },
+        {
+          "titulo": "Birds of the World",
+          "url": "https://birdsoftheworld.org/bow/species/whsant2/cur/introduction"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "artigo no SciELO: forrageia perto do chão, pode seguir formigas de correição para capturar invertebrados e às vezes participa de bandos mistos; BOW: em parte da distribuição segue bandos mistos"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/598626479/large.jpg",
+          "alt": "Uma fêmea de choca-lisa, castanho-avermelhada, pousada de perfil num tronco inclinado de casca clara. As penas do alto da cabeça estão eriçadas, formando um topete ruivo, e o fundo é de folhagem verde desfocada.\n\nFoto: Miguel (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/330158219"
+        },
+        "bluesky": {
+          "principal": "🐦 Choca-lisa\n🔬 Thamnophilus aethiops\n🌳 Amazônia · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Pode seguir formigas de correição para pegar os insetos que fogem delas.",
+          "resposta": "📚 Fonte: Biota Neotropica (Prado et al., 2022)\nhttps://doi.org/10.1590/1676-0611-BN-2022-1361\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/15761\n📷 Miguel (CC BY-SA)"
+        },
+        "x": "🐦 Choca-lisa (Thamnophilus aethiops)\n\n💡 Pode seguir formigas de correição para pegar os insetos que fogem delas.",
+        "threads": "🐦 Choca-lisa\n🔬 Thamnophilus aethiops\n🌳 Amazônia · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 A choca-lisa procura comida perto do chão e pode acompanhar as colunas de formigas de correição, aproveitando os invertebrados que fogem. Às vezes também se junta a bandos mistos de várias espécies de aves.",
+        "mastodon": "🐦 Choca-lisa\n🔬 Thamnophilus aethiops\n🌳 Amazônia · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 A choca-lisa procura comida perto do chão e pode acompanhar as colunas de formigas de correição, aproveitando os invertebrados que fogem. Às vezes também se junta a bandos mistos de várias espécies de aves.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Choca-lisa\n🔬 Thamnophilus aethiops\n🌳 Amazônia · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 A choca-lisa procura comida perto do chão e pode acompanhar as colunas de formigas de correição, aproveitando os invertebrados que fogem. Às vezes também se junta a bandos mistos de várias espécies de aves.\n\n📚 Fontes:\nBiota Neotropica (Prado et al., 2022): https://doi.org/10.1590/1676-0611-BN-2022-1361\nBirds of the World: https://birdsoftheworld.org/bow/species/whsant2/cur/introduction\n📷 Miguel (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "choca-lisa-09",
+      "categoria": "ciencia",
+      "curto": "Num fragmento de mata em Alagoas, contaram cerca de 1 choca-lisa a cada 5 hectares.",
+      "longo": "Na RPPN Mata do Cedro, em Rio Largo (AL), com 978 hectares, a densidade estimada foi de 0,21 indivíduo por hectare. Multiplicando pela área ocupada pela subespécie, os autores estimaram cerca de 5.124 aves.",
+      "fontes": [
+        {
+          "titulo": "Biota Neotropica (Prado et al., 2022)",
+          "url": "https://doi.org/10.1590/1676-0611-BN-2022-1361"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "texto no SciELO e resumo na BV FAPESP: 0,21 ind/ha na RPPN Mata do Cedro (978 ha, Rio Largo, AL); população global de 5.124 indivíduos (0,21 × AOO de ~244 km²). '1 a cada 5 ha' é arredondamento de 0,21/ha"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/240597810/large.jpg",
+          "alt": "Um macho de choca-lisa, todo cinza-escuro quase preto, pousado num galho fino no meio do emaranhado da mata. Em volta há cipós, galhos claros e folhas verdes, com o fundo desfocado.\n\nFoto: NINA WENÓLI (CC0), via iNaturalist: https://www.inaturalist.org/observations/140548831"
+        },
+        "bluesky": {
+          "principal": "🐦 Choca-lisa\n🔬 Thamnophilus aethiops\n🌳 Amazônia · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Num fragmento de mata em Alagoas, contaram cerca de 1 choca-lisa a cada 5 hectares.",
+          "resposta": "📚 Fonte: Biota Neotropica (Prado et al., 2022)\nhttps://doi.org/10.1590/1676-0611-BN-2022-1361\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/15761\n📷 NINA WENÓLI (CC0)"
+        },
+        "x": "🐦 Choca-lisa (Thamnophilus aethiops)\n\n💡 Num fragmento de mata em Alagoas, contaram cerca de 1 choca-lisa a cada 5 hectares.",
+        "threads": "🐦 Choca-lisa\n🔬 Thamnophilus aethiops\n🌳 Amazônia · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Na RPPN Mata do Cedro, em Rio Largo (AL), com 978 hectares, a densidade estimada foi de 0,21 indivíduo por hectare. Multiplicando pela área ocupada pela subespécie, os autores estimaram cerca de 5.124 aves.",
+        "mastodon": "🐦 Choca-lisa\n🔬 Thamnophilus aethiops\n🌳 Amazônia · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Na RPPN Mata do Cedro, em Rio Largo (AL), com 978 hectares, a densidade estimada foi de 0,21 indivíduo por hectare. Multiplicando pela área ocupada pela subespécie, os autores estimaram cerca de 5.124 aves.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Choca-lisa\n🔬 Thamnophilus aethiops\n🌳 Amazônia · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Na RPPN Mata do Cedro, em Rio Largo (AL), com 978 hectares, a densidade estimada foi de 0,21 indivíduo por hectare. Multiplicando pela área ocupada pela subespécie, os autores estimaram cerca de 5.124 aves.\n\n📚 Fontes:\nBiota Neotropica (Prado et al., 2022): https://doi.org/10.1590/1676-0611-BN-2022-1361\n📷 NINA WENÓLI (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "choca-lisa-10",
+      "categoria": "conservacao",
+      "curto": "No Nordeste, a mata em que ela vive foi reduzida a cerca de 12%, toda em pedaços pequenos.",
+      "longo": "O Centro de Endemismo Pernambuco, faixa de Mata Atlântica ao norte do rio São Francisco, guarda só cerca de 12% da cobertura florestal original, em fragmentos pequenos. É por isso que a população nordestina da choca-lisa é tão vulnerável.",
+      "fontes": [
+        {
+          "titulo": "Biota Neotropica (Prado et al., 2022)",
+          "url": "https://doi.org/10.1590/1676-0611-BN-2022-1361"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "artigo no SciELO, citando Ribeiro et al. 2009: só cerca de 12% das áreas florestadas restantes, todas em fragmentos pequenos"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/598626479/large.jpg",
+          "alt": "Uma fêmea de choca-lisa, castanho-avermelhada, pousada de perfil num tronco inclinado de casca clara. As penas do alto da cabeça estão eriçadas, formando um topete ruivo, e o fundo é de folhagem verde desfocada.\n\nFoto: Miguel (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/330158219"
+        },
+        "bluesky": {
+          "principal": "🐦 Choca-lisa\n🔬 Thamnophilus aethiops\n🌳 Amazônia · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 No Nordeste, a mata em que ela vive foi reduzida a cerca de 12%, toda em pedaços pequenos.",
+          "resposta": "📚 Fonte: Biota Neotropica (Prado et al., 2022)\nhttps://doi.org/10.1590/1676-0611-BN-2022-1361\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/15761\n📷 Miguel (CC BY-SA)"
+        },
+        "x": "🐦 Choca-lisa (Thamnophilus aethiops)\n\n💡 No Nordeste, a mata em que ela vive foi reduzida a cerca de 12%, toda em pedaços pequenos.",
+        "threads": "🐦 Choca-lisa\n🔬 Thamnophilus aethiops\n🌳 Amazônia · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 O Centro de Endemismo Pernambuco, faixa de Mata Atlântica ao norte do rio São Francisco, guarda só cerca de 12% da cobertura florestal original, em fragmentos pequenos. É por isso que a população nordestina da choca-lisa é tão vulnerável.",
+        "mastodon": "🐦 Choca-lisa\n🔬 Thamnophilus aethiops\n🌳 Amazônia · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 O Centro de Endemismo Pernambuco, faixa de Mata Atlântica ao norte do rio São Francisco, guarda só cerca de 12% da cobertura florestal original, em fragmentos pequenos. É por isso que a população nordestina da choca-lisa é tão vulnerável.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Choca-lisa\n🔬 Thamnophilus aethiops\n🌳 Amazônia · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 O Centro de Endemismo Pernambuco, faixa de Mata Atlântica ao norte do rio São Francisco, guarda só cerca de 12% da cobertura florestal original, em fragmentos pequenos. É por isso que a população nordestina da choca-lisa é tão vulnerável.\n\n📚 Fontes:\nBiota Neotropica (Prado et al., 2022): https://doi.org/10.1590/1676-0611-BN-2022-1361\n📷 Miguel (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "choca-lisa-11",
+      "categoria": "alimentacao",
+      "curto": "Caça lagartas, outros insetos e aranhas no meio da vegetação mais fechada da mata.",
+      "longo": "Ela anda em casal, entre 1 e 5 metros de altura, em clareiras abertas por árvores caídas, bordas de mata e outros pontos onde a vegetação é densa. Ali procura insetos, como lagartas, e outros artrópodes, como aranhas.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/choca-lisa"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves, Alimentação e Hábitos: insetos (inclusive lagartas) e outros artrópodes como aranhas; casais, 1 a 5 m de altura, vegetação densa de clareiras e bordas"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/240597810/large.jpg",
+          "alt": "Um macho de choca-lisa, todo cinza-escuro quase preto, pousado num galho fino no meio do emaranhado da mata. Em volta há cipós, galhos claros e folhas verdes, com o fundo desfocado.\n\nFoto: NINA WENÓLI (CC0), via iNaturalist: https://www.inaturalist.org/observations/140548831"
+        },
+        "bluesky": {
+          "principal": "🐦 Choca-lisa\n🔬 Thamnophilus aethiops\n🌳 Amazônia · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Caça lagartas, outros insetos e aranhas no meio da vegetação mais fechada da mata.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/choca-lisa\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/15761\n📷 NINA WENÓLI (CC0)"
+        },
+        "x": "🐦 Choca-lisa (Thamnophilus aethiops)\n\n💡 Caça lagartas, outros insetos e aranhas no meio da vegetação mais fechada da mata.",
+        "threads": "🐦 Choca-lisa\n🔬 Thamnophilus aethiops\n🌳 Amazônia · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Ela anda em casal, entre 1 e 5 metros de altura, em clareiras abertas por árvores caídas, bordas de mata e outros pontos onde a vegetação é densa. Ali procura insetos, como lagartas, e outros artrópodes, como aranhas.",
+        "mastodon": "🐦 Choca-lisa\n🔬 Thamnophilus aethiops\n🌳 Amazônia · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Ela anda em casal, entre 1 e 5 metros de altura, em clareiras abertas por árvores caídas, bordas de mata e outros pontos onde a vegetação é densa. Ali procura insetos, como lagartas, e outros artrópodes, como aranhas.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Choca-lisa\n🔬 Thamnophilus aethiops\n🌳 Amazônia · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Ela anda em casal, entre 1 e 5 metros de altura, em clareiras abertas por árvores caídas, bordas de mata e outros pontos onde a vegetação é densa. Ali procura insetos, como lagartas, e outros artrópodes, como aranhas.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/choca-lisa\n📷 NINA WENÓLI (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "choca-lisa-12",
+      "categoria": "reproducao",
+      "curto": "Põe dois ovos brancos com pintas marrons, e o casal se reveza para chocar.",
+      "longo": "A fêmea põe dois ovos brancos, com manchas marrons concentradas na ponta mais larga. Macho e fêmea dividem a incubação.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/choca-lisa"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves, Reprodução: dois ovos brancos com manchas marrons no polo maior; ambos os membros do casal incubam"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/598626479/large.jpg",
+          "alt": "Uma fêmea de choca-lisa, castanho-avermelhada, pousada de perfil num tronco inclinado de casca clara. As penas do alto da cabeça estão eriçadas, formando um topete ruivo, e o fundo é de folhagem verde desfocada.\n\nFoto: Miguel (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/330158219"
+        },
+        "bluesky": {
+          "principal": "🐦 Choca-lisa\n🔬 Thamnophilus aethiops\n🌳 Amazônia · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Põe dois ovos brancos com pintas marrons, e o casal se reveza para chocar.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/choca-lisa\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/15761\n📷 Miguel (CC BY-SA)"
+        },
+        "x": "🐦 Choca-lisa (Thamnophilus aethiops)\n\n💡 Põe dois ovos brancos com pintas marrons, e o casal se reveza para chocar.",
+        "threads": "🐦 Choca-lisa\n🔬 Thamnophilus aethiops\n🌳 Amazônia · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 A fêmea põe dois ovos brancos, com manchas marrons concentradas na ponta mais larga. Macho e fêmea dividem a incubação.",
+        "mastodon": "🐦 Choca-lisa\n🔬 Thamnophilus aethiops\n🌳 Amazônia · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 A fêmea põe dois ovos brancos, com manchas marrons concentradas na ponta mais larga. Macho e fêmea dividem a incubação.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Choca-lisa\n🔬 Thamnophilus aethiops\n🌳 Amazônia · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 A fêmea põe dois ovos brancos, com manchas marrons concentradas na ponta mais larga. Macho e fêmea dividem a incubação.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/choca-lisa\n📷 Miguel (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "choca-lisa-13",
+      "categoria": "habitat",
+      "curto": "Na Amazônia gosta de emaranhados em clareiras e beiras de igarapé, e em alguns lugares de bambuzais.",
+      "longo": "Prefere a vegetação densa e emaranhada em clareiras de luz ou ao longo de riachos, em matas de baixada. Em algumas regiões aparece associada a moitas de bambu do gênero Guadua.",
+      "fontes": [
+        {
+          "titulo": "Birds of the World",
+          "url": "https://birdsoftheworld.org/bow/species/whsant2/cur/introduction"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "BOW, introdução aberta: vegetação densa e emaranhada em clareiras ou ao longo de riachos em mata de baixada; localmente associada a Guadua. 'Taquara' como nome popular de Guadua não foi conferido na fonte | validador: tirei \"a taquara\", nome popular não conferido"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/240597810/large.jpg",
+          "alt": "Um macho de choca-lisa, todo cinza-escuro quase preto, pousado num galho fino no meio do emaranhado da mata. Em volta há cipós, galhos claros e folhas verdes, com o fundo desfocado.\n\nFoto: NINA WENÓLI (CC0), via iNaturalist: https://www.inaturalist.org/observations/140548831"
+        },
+        "bluesky": {
+          "principal": "🐦 Choca-lisa\n🔬 Thamnophilus aethiops\n🌳 Amazônia · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Na Amazônia gosta de emaranhados em clareiras e beiras de igarapé, e em alguns lugares de bambuzais.",
+          "resposta": "📚 Fonte: Birds of the World\nhttps://birdsoftheworld.org/bow/species/whsant2/cur/introduction\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/15761\n📷 NINA WENÓLI (CC0)"
+        },
+        "x": "🐦 Choca-lisa (Thamnophilus aethiops)\n\n💡 Na Amazônia gosta de emaranhados em clareiras e beiras de igarapé, e em alguns lugares de bambuzais.",
+        "threads": "🐦 Choca-lisa\n🔬 Thamnophilus aethiops\n🌳 Amazônia · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Prefere a vegetação densa e emaranhada em clareiras de luz ou ao longo de riachos, em matas de baixada. Em algumas regiões aparece associada a moitas de bambu do gênero Guadua.",
+        "mastodon": "🐦 Choca-lisa\n🔬 Thamnophilus aethiops\n🌳 Amazônia · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Prefere a vegetação densa e emaranhada em clareiras de luz ou ao longo de riachos, em matas de baixada. Em algumas regiões aparece associada a moitas de bambu do gênero Guadua.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Choca-lisa\n🔬 Thamnophilus aethiops\n🌳 Amazônia · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Prefere a vegetação densa e emaranhada em clareiras de luz ou ao longo de riachos, em matas de baixada. Em algumas regiões aparece associada a moitas de bambu do gênero Guadua.\n\n📚 Fontes:\nBirds of the World: https://birdsoftheworld.org/bow/species/whsant2/cur/introduction\n📷 NINA WENÓLI (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "choca-lisa-14",
+      "categoria": "aparencia",
+      "curto": "Mede uns 16 cm e pesa cerca de 23 g, e o macho é fácil de confundir com a choca-de-olho-vermelho.",
+      "longo": "Onde a subespécie local não tem pintas brancas nas asas, o macho fica muito parecido com o da choca-de-olho-vermelho, outra ave escura do sub-bosque amazônico. Por isso a identificação no campo pede atenção.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/choca-lisa"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves: cerca de 16 cm e 23 g; macho facilmente confundido com Thamnophilus schistaceus, sobretudo onde a subespécie não tem pintas alares"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/598626479/large.jpg",
+          "alt": "Uma fêmea de choca-lisa, castanho-avermelhada, pousada de perfil num tronco inclinado de casca clara. As penas do alto da cabeça estão eriçadas, formando um topete ruivo, e o fundo é de folhagem verde desfocada.\n\nFoto: Miguel (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/330158219"
+        },
+        "bluesky": {
+          "principal": "🐦 Choca-lisa\n🔬 Thamnophilus aethiops\n🌳 Amazônia · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Mede uns 16 cm e pesa cerca de 23 g, e o macho é fácil de confundir com a choca-de-olho-vermelho.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/choca-lisa\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/15761\n📷 Miguel (CC BY-SA)"
+        },
+        "x": "🐦 Choca-lisa (Thamnophilus aethiops)\n\n💡 Mede uns 16 cm e pesa cerca de 23 g, e o macho é fácil de confundir com a choca-de-olho-vermelho.",
+        "threads": "🐦 Choca-lisa\n🔬 Thamnophilus aethiops\n🌳 Amazônia · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Onde a subespécie local não tem pintas brancas nas asas, o macho fica muito parecido com o da choca-de-olho-vermelho, outra ave escura do sub-bosque amazônico. Por isso a identificação no campo pede atenção.",
+        "mastodon": "🐦 Choca-lisa\n🔬 Thamnophilus aethiops\n🌳 Amazônia · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Onde a subespécie local não tem pintas brancas nas asas, o macho fica muito parecido com o da choca-de-olho-vermelho, outra ave escura do sub-bosque amazônico. Por isso a identificação no campo pede atenção.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Choca-lisa\n🔬 Thamnophilus aethiops\n🌳 Amazônia · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Onde a subespécie local não tem pintas brancas nas asas, o macho fica muito parecido com o da choca-de-olho-vermelho, outra ave escura do sub-bosque amazônico. Por isso a identificação no campo pede atenção.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/choca-lisa\n📷 Miguel (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "choca-lisa-15",
+      "categoria": "habitat",
+      "curto": "Rios como o Madeira, o Tapajós e o Xingu separam formas diferentes da choca-lisa na Amazônia.",
+      "longo": "São reconhecidas dez subespécies. No Brasil, cada grande interflúvio tem a sua: uma entre o Purus e o Madeira, outra entre o Madeira e o Tapajós, outra entre o Tapajós e o Xingu, e assim por diante. A do Nordeste, distans, é a única fora da Amazônia.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/choca-lisa"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves, Subespécies: dez subespécies; injunctus (Purus–Madeira), punctuliger (Madeira–Tapajós), atriceps (Tapajós–Xingu), incertus (margem direita do Tocantins ao MA), distans (PE e AL)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/240597810/large.jpg",
+          "alt": "Um macho de choca-lisa, todo cinza-escuro quase preto, pousado num galho fino no meio do emaranhado da mata. Em volta há cipós, galhos claros e folhas verdes, com o fundo desfocado.\n\nFoto: NINA WENÓLI (CC0), via iNaturalist: https://www.inaturalist.org/observations/140548831"
+        },
+        "bluesky": {
+          "principal": "🐦 Choca-lisa\n🔬 Thamnophilus aethiops\n🌳 Amazônia · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Rios como o Madeira, o Tapajós e o Xingu separam formas diferentes da choca-lisa na Amazônia.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/choca-lisa\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/15761\n📷 NINA WENÓLI (CC0)"
+        },
+        "x": "🐦 Choca-lisa (Thamnophilus aethiops)\n\n💡 Rios como o Madeira, o Tapajós e o Xingu separam formas diferentes da choca-lisa na Amazônia.",
+        "threads": "🐦 Choca-lisa\n🔬 Thamnophilus aethiops\n🌳 Amazônia · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 São reconhecidas dez subespécies. No Brasil, cada grande interflúvio tem a sua: uma entre o Purus e o Madeira, outra entre o Madeira e o Tapajós, outra entre o Tapajós e o Xingu, e assim por diante. A do Nordeste, distans, é a única fora da Amazônia.",
+        "mastodon": "🐦 Choca-lisa\n🔬 Thamnophilus aethiops\n🌳 Amazônia · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 São reconhecidas dez subespécies. No Brasil, cada grande interflúvio tem a sua: uma entre o Purus e o Madeira, outra entre o Madeira e o Tapajós, outra entre o Tapajós e o Xingu, e assim por diante. A do Nordeste, distans, é a única fora da Amazônia.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Choca-lisa\n🔬 Thamnophilus aethiops\n🌳 Amazônia · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 São reconhecidas dez subespécies. No Brasil, cada grande interflúvio tem a sua: uma entre o Purus e o Madeira, outra entre o Madeira e o Tapajós, outra entre o Tapajós e o Xingu, e assim por diante. A do Nordeste, distans, é a única fora da Amazônia.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/choca-lisa\n📷 NINA WENÓLI (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "choca-lisa-16",
+      "categoria": "conservacao",
+      "curto": "Mesmo com cerca de 5 mil aves estimadas, os cientistas defendem manter a população do Nordeste como Em Perigo.",
+      "longo": "Pelo tamanho estimado da população, a subespécie distans caberia em Vulnerável. Mas a área que ela ocupa é muito pequena, menos de 500 km², e por isso os autores concluem que a classificação Em Perigo deve prevalecer.",
+      "fontes": [
+        {
+          "titulo": "Biota Neotropica (Prado et al., 2022)",
+          "url": "https://doi.org/10.1590/1676-0611-BN-2022-1361"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "artigo no SciELO e resumo na BV FAPESP: critério C daria VU; EN pelo critério B2ab(ii,iii), AOO < 500 km²; 'its current EN status based on its limited AOO must prevail'"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/598626479/large.jpg",
+          "alt": "Uma fêmea de choca-lisa, castanho-avermelhada, pousada de perfil num tronco inclinado de casca clara. As penas do alto da cabeça estão eriçadas, formando um topete ruivo, e o fundo é de folhagem verde desfocada.\n\nFoto: Miguel (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/330158219"
+        },
+        "bluesky": {
+          "principal": "🐦 Choca-lisa\n🔬 Thamnophilus aethiops\n🌳 Amazônia · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Mesmo com cerca de 5 mil aves estimadas, os cientistas defendem manter a população do Nordeste como Em Perigo.",
+          "resposta": "📚 Fonte: Biota Neotropica (Prado et al., 2022)\nhttps://doi.org/10.1590/1676-0611-BN-2022-1361\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/15761\n📷 Miguel (CC BY-SA)"
+        },
+        "x": "🐦 Choca-lisa (Thamnophilus aethiops)\n\n💡 Mesmo com cerca de 5 mil aves estimadas, os cientistas defendem manter a população do Nordeste como Em Perigo.",
+        "threads": "🐦 Choca-lisa\n🔬 Thamnophilus aethiops\n🌳 Amazônia · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Pelo tamanho estimado da população, a subespécie distans caberia em Vulnerável. Mas a área que ela ocupa é muito pequena, menos de 500 km², e por isso os autores concluem que a classificação Em Perigo deve prevalecer.",
+        "mastodon": "🐦 Choca-lisa\n🔬 Thamnophilus aethiops\n🌳 Amazônia · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Pelo tamanho estimado da população, a subespécie distans caberia em Vulnerável. Mas a área que ela ocupa é muito pequena, menos de 500 km², e por isso os autores concluem que a classificação Em Perigo deve prevalecer.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Choca-lisa\n🔬 Thamnophilus aethiops\n🌳 Amazônia · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Pelo tamanho estimado da população, a subespécie distans caberia em Vulnerável. Mas a área que ela ocupa é muito pequena, menos de 500 km², e por isso os autores concluem que a classificação Em Perigo deve prevalecer.\n\n📚 Fontes:\nBiota Neotropica (Prado et al., 2022): https://doi.org/10.1590/1676-0611-BN-2022-1361\n📷 Miguel (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "choca-lisa-17",
+      "categoria": "como-ajudar",
+      "curto": "Ouviu ou viu uma choca-lisa? Registre no WikiAves ou no iNaturalist: os dados ajudam a mapear a espécie.",
+      "longo": "Fotos e gravações de qualquer pessoa entram nos mapas de ocorrência usados por pesquisadores. Para a população do Nordeste, conhecida em poucos fragmentos de mata, cada registro novo conta.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/choca-lisa"
+        },
+        {
+          "titulo": "iNaturalist",
+          "url": "https://www.inaturalist.org/taxa/15761"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "página da espécie no WikiAves tem mapa de registros e sons; táxon 15761 no iNaturalist; 'conhecida em 25 fragmentos' vem de Prado et al. 2022. Mesmo modelo do anu-branco"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/240597810/large.jpg",
+          "alt": "Um macho de choca-lisa, todo cinza-escuro quase preto, pousado num galho fino no meio do emaranhado da mata. Em volta há cipós, galhos claros e folhas verdes, com o fundo desfocado.\n\nFoto: NINA WENÓLI (CC0), via iNaturalist: https://www.inaturalist.org/observations/140548831"
+        },
+        "bluesky": {
+          "principal": "🐦 Choca-lisa\n🔬 Thamnophilus aethiops\n🌳 Amazônia · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Ouviu ou viu uma choca-lisa? Registre no WikiAves ou no iNaturalist: os dados ajudam a mapear a espécie.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/choca-lisa\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/15761\n📷 NINA WENÓLI (CC0)"
+        },
+        "x": "🐦 Choca-lisa (Thamnophilus aethiops)\n\n💡 Ouviu ou viu uma choca-lisa? Registre no WikiAves ou no iNaturalist: os dados ajudam a mapear a espécie.",
+        "threads": "🐦 Choca-lisa\n🔬 Thamnophilus aethiops\n🌳 Amazônia · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Fotos e gravações de qualquer pessoa entram nos mapas de ocorrência usados por pesquisadores. Para a população do Nordeste, conhecida em poucos fragmentos de mata, cada registro novo conta.",
+        "mastodon": "🐦 Choca-lisa\n🔬 Thamnophilus aethiops\n🌳 Amazônia · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Fotos e gravações de qualquer pessoa entram nos mapas de ocorrência usados por pesquisadores. Para a população do Nordeste, conhecida em poucos fragmentos de mata, cada registro novo conta.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Choca-lisa\n🔬 Thamnophilus aethiops\n🌳 Amazônia · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Fotos e gravações de qualquer pessoa entram nos mapas de ocorrência usados por pesquisadores. Para a população do Nordeste, conhecida em poucos fragmentos de mata, cada registro novo conta.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/choca-lisa\niNaturalist: https://www.inaturalist.org/taxa/15761\n📷 NINA WENÓLI (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    }
+  ],
+  "atualizado_em": "2026-12-10",
+  "inaturalist_taxon_id": 15761,
+  "ids": {
+    "jbrj": "228460",
+    "inaturalist": 15761,
+    "wikidata": "Q372834"
+  },
+  "ficha": {
+    "medidas": [
+      {
+        "atributo": "peso",
+        "valor": 25.7,
+        "unidade": "g",
+        "nota": "casado pelo cientifico (BirdLife v5 2020) (nome na fonte: Thamnophilus aethiops)",
+        "fontes": [
+          {
+            "titulo": "AVONET",
+            "url": "https://doi.org/10.6084/m9.figshare.16586228.v7",
+            "licenca": "CC BY 4.0 (declarada pelos autores; o registro do figshare não preenche o campo de licença)",
+            "versao": "figshare v7 (05/12/2022)"
+          }
+        ],
+        "origem": "base"
+      }
+    ],
+    "dieta": {
+      "valor": "invertebrados",
+      "fontes": [
+        {
+          "titulo": "EltonTraits 1.0",
+          "url": "https://doi.org/10.6084/m9.figshare.c.3306933.v1",
+          "licenca": "CC0 1.0 (registro do figshare)",
+          "versao": "1.0 (2014; figshare 2016)"
+        }
+      ],
+      "origem": "base"
+    },
+    "habitat": {
+      "valor": "floresta",
+      "fontes": [
+        {
+          "titulo": "AVONET",
+          "url": "https://doi.org/10.6084/m9.figshare.16586228.v7",
+          "licenca": "CC BY 4.0 (declarada pelos autores; o registro do figshare não preenche o campo de licença)",
+          "versao": "figshare v7 (05/12/2022)"
+        }
+      ],
+      "nota": "casado pelo cientifico (BirdLife v5 2020) (nome na fonte: Thamnophilus aethiops)",
+      "origem": "base"
+    },
+    "verificacao": {
+      "status": "pendente",
+      "nota": "Preenchida por script (lotes/enriquecer.mjs) a partir de fontes/base/atributos.jsonl; valores das bases citadas, ainda não conferidos.",
+      "origem": "base"
+    }
+  }
+}

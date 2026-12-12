@@ -1,0 +1,675 @@
+{
+  "id": "dormideira",
+  "nome": "dormideira",
+  "artigo": "a",
+  "cientifico": "Mimosa pudica",
+  "grupo": "planta",
+  "emoji": "🌸",
+  "tipo": "conhecida",
+  "outros_nomes": [],
+  "biomas": [
+    "Amazônia",
+    "Cerrado",
+    "Mata Atlântica"
+  ],
+  "endemica_brasil": false,
+  "status_brasil": {
+    "sigla": "NE",
+    "fonte": {
+      "titulo": "Portaria GM/MMA 1.783/2026",
+      "url": "https://dados.mma.gov.br/dataset/41a79b71-445f-4a6a-8c70-d46af991292a/resource/c724ad59-cf6d-4cf8-a513-997e927260e2/download/portaria_gm_mma_1783_2026_dou.pdf"
+    },
+    "nota": "Não consta da Portaria GM/MMA 1.783/2026 (lista nacional da flora ameaçada vigente, que revogou a 148/2022); sem avaliação nacional LC encontrada (a ficha do CNCFlora e a da Flora e Funga do Brasil exigem JavaScript/Anubis), por isso NE. Nativa do Brasil e não endêmica pelo recorte local da Flora e Funga do Brasil (fontes/base/jbrj.jsonl, FB83449: 25 UFs, subarbusto terrícola; vegetação: floresta ciliar, ombrófila, ombrófila mista, restinga, savana amazônica, área antrópica). A ficha não traz domínios: biomas estimados pela vegetação e pelos estados (Amazônia, Mata Atlântica e Cerrado); pode ocorrer também na Caatinga e no Pantanal: conferir. O GISD diz que é nativa da América do Sul e virou erva daninha pantropical."
+  },
+  "fotos": [
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/715767597/large.jpg",
+      "autor": "zebedeugalinha",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/390678546",
+      "largura": 2048,
+      "altura": 1536,
+      "descricao": "Vista de cima de uma dormideira rasteira entre capim seco e terra. Os ramos finos têm folhas verdes divididas em muitos folíolos pequenos, um pompom de flor esbranquiçado e alguns botões redondos."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/484566583/large.jpg",
+      "autor": "Zoltán Stekkelpak",
+      "licenca": "cc0",
+      "link": "https://www.inaturalist.org/observations/269509851",
+      "largura": 2048,
+      "altura": 1542,
+      "descricao": "Um tapete denso de dormideira com folhas verdes abertas, cheias de folíolos miúdos, e dois pompons de flor cor-de-rosa no meio. Os caules são avermelhados e há botões arroxeados espalhados."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/187926822/large.jpeg",
+      "autor": "Kahio Tiberio Mazon",
+      "licenca": "cc0",
+      "link": "https://www.inaturalist.org/observations/111329391",
+      "largura": 2048,
+      "altura": 1676,
+      "descricao": "Ramo de dormideira com uma folha aberta em quatro partes, como dedos, e dois pompons de flor cor-de-rosa logo acima. Ao redor há capim e outras folhas no chão escuro."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/240547418/large.jpg",
+      "autor": "NINA WENÓLI",
+      "licenca": "cc0",
+      "link": "https://www.inaturalist.org/observations/140520469",
+      "largura": 768,
+      "altura": 1024,
+      "descricao": "Uma dormideira jovem, vista de cima, num chão de terra com pedrinhas e folhas secas. As folhas verde-claras estão abertas, com os folíolos estreitos enfileirados como pentes."
+    }
+  ],
+  "fatos": [
+    {
+      "id": "dormideira-01",
+      "categoria": "curiosidade",
+      "curto": "Mexa nas raízes com o dedo e ela solta um cheiro forte de enxofre; encostar vidro ou metal não provoca nada.",
+      "longo": "Pesquisadores da Universidade de Albany viram que as raízes liberam uma mistura de compostos de enxofre quando são tocadas por um dedo ou arrancadas da terra. Toques com madeira, vidro ou metal não causam o cheiro. Entre os compostos está o tioformaldeído, nunca antes registrado saindo de uma planta.",
+      "fontes": [
+        {
+          "titulo": "University at Albany",
+          "url": "https://www.albany.edu/news/66493.php"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Notícia da Universidade de Albany sobre Musah et al. (Plant Physiology): dedo humano e arrancar as raízes geram a emissão mais forte; madeira, vidro, metal e solo batendo não; tioformaldeído 'never before reported as a secretion from a plant'; função ainda incerta (talvez afastar herbívoros do solo). | validador: conferido na fonte"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/715767597/large.jpg",
+          "alt": "Vista de cima de uma dormideira rasteira entre capim seco e terra. Os ramos finos têm folhas verdes divididas em muitos folíolos pequenos, um pompom de flor esbranquiçado e alguns botões redondos.\n\nFoto: zebedeugalinha (CC BY), via iNaturalist: https://www.inaturalist.org/observations/390678546"
+        },
+        "bluesky": {
+          "principal": "🌸 Dormideira\n🔬 Mimosa pudica\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 Mexa nas raízes com o dedo e ela solta um cheiro forte de enxofre; encostar vidro ou metal não provoca nada.",
+          "resposta": "📚 Fonte: University at Albany\nhttps://www.albany.edu/news/66493.php\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/51921\n📷 zebedeugalinha (CC BY)"
+        },
+        "x": "🌸 Dormideira (Mimosa pudica)\n\n💡 Mexa nas raízes com o dedo e ela solta um cheiro forte de enxofre; encostar vidro ou metal não provoca nada.",
+        "threads": "🌸 Dormideira\n🔬 Mimosa pudica\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 Pesquisadores da Universidade de Albany viram que as raízes liberam uma mistura de compostos de enxofre quando são tocadas por um dedo ou arrancadas da terra. Toques com madeira, vidro ou metal não causam o cheiro. Entre os compostos está o tioformaldeído, nunca antes registrado saindo de uma planta.",
+        "mastodon": "🌸 Dormideira\n🔬 Mimosa pudica\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 Pesquisadores da Universidade de Albany viram que as raízes liberam uma mistura de compostos de enxofre quando são tocadas por um dedo ou arrancadas da terra. Toques com madeira, vidro ou metal não causam o cheiro. Entre os compostos está o tioformaldeído, nunca antes registrado saindo de uma planta.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌸 Dormideira\n🔬 Mimosa pudica\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 Pesquisadores da Universidade de Albany viram que as raízes liberam uma mistura de compostos de enxofre quando são tocadas por um dedo ou arrancadas da terra. Toques com madeira, vidro ou metal não causam o cheiro. Entre os compostos está o tioformaldeído, nunca antes registrado saindo de uma planta.\n\n📚 Fontes:\nUniversity at Albany: https://www.albany.edu/news/66493.php\n📷 zebedeugalinha (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "dormideira-02",
+      "categoria": "comportamento",
+      "curto": "Num experimento, dormideiras deixaram de fechar as folhas após quedas repetidas e sem perigo, e mantiveram isso por 28 dias.",
+      "longo": "A bióloga Monica Gagliano deixou vasos de dormideira caírem de uns 15 cm sobre espuma, várias vezes seguidas. Aos poucos as plantas pararam de fechar as folhas. Sacudidas, voltaram a fechar na hora, sinal de que não estavam só cansadas. Semanas depois, ainda não reagiam às quedas.",
+      "fontes": [
+        {
+          "titulo": "National Geographic",
+          "url": "https://www.nationalgeographic.com/science/article/can-a-plant-remember-this-one-seems-to-heres-the-evidence"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "National Geographic (2015): quedas de 'roughly six inches' sobre espuma, plantas pararam de fechar, teste do chacoalhão para descartar cansaço, ainda sem reagir após 28 dias. A própria matéria registra o ceticismo de parte dos biólogos sobre chamar isso de aprendizado."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/484566583/large.jpg",
+          "alt": "Um tapete denso de dormideira com folhas verdes abertas, cheias de folíolos miúdos, e dois pompons de flor cor-de-rosa no meio. Os caules são avermelhados e há botões arroxeados espalhados.\n\nFoto: Zoltán Stekkelpak (CC0), via iNaturalist: https://www.inaturalist.org/observations/269509851"
+        },
+        "bluesky": {
+          "principal": "🌸 Dormideira\n🔬 Mimosa pudica\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 Num experimento, dormideiras deixaram de fechar as folhas após quedas repetidas e sem perigo, e mantiveram isso por 28 dias.",
+          "resposta": "📚 Fonte: National Geographic\nhttps://www.nationalgeographic.com/science/article/can-a-plant-remember-this-one-seems-to-heres-the-evidence\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/51921\n📷 Zoltán Stekkelpak (CC0)"
+        },
+        "x": "🌸 Dormideira (Mimosa pudica)\n\n💡 Num experimento, dormideiras deixaram de fechar as folhas após quedas repetidas e sem perigo, e mantiveram isso por 28 dias.",
+        "threads": "🌸 Dormideira\n🔬 Mimosa pudica\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 A bióloga Monica Gagliano deixou vasos de dormideira caírem de uns 15 cm sobre espuma, várias vezes seguidas. Aos poucos as plantas pararam de fechar as folhas. Sacudidas, voltaram a fechar na hora, sinal de que não estavam só cansadas. Semanas depois, ainda não reagiam às quedas.",
+        "mastodon": "🌸 Dormideira\n🔬 Mimosa pudica\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 A bióloga Monica Gagliano deixou vasos de dormideira caírem de uns 15 cm sobre espuma, várias vezes seguidas. Aos poucos as plantas pararam de fechar as folhas. Sacudidas, voltaram a fechar na hora, sinal de que não estavam só cansadas. Semanas depois, ainda não reagiam às quedas.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌸 Dormideira\n🔬 Mimosa pudica\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 A bióloga Monica Gagliano deixou vasos de dormideira caírem de uns 15 cm sobre espuma, várias vezes seguidas. Aos poucos as plantas pararam de fechar as folhas. Sacudidas, voltaram a fechar na hora, sinal de que não estavam só cansadas. Semanas depois, ainda não reagiam às quedas.\n\n📚 Fontes:\nNational Geographic: https://www.nationalgeographic.com/science/article/can-a-plant-remember-this-one-seems-to-heres-the-evidence\n📷 Zoltán Stekkelpak (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "dormideira-03",
+      "categoria": "ciencia",
+      "curto": "Em 1729, um astrônomo guardou uma dormideira no escuro e viu que ela seguia abrindo e fechando as folhas no ritmo do dia.",
+      "longo": "O francês Jean-Jacques de Mairan percebeu que o movimento diário das folhas continuava mesmo longe da luz. Foi o primeiro experimento da cronobiologia, o estudo dos relógios biológicos. Só bem depois ficou claro que a planta tem um relógio interno.",
+      "fontes": [
+        {
+          "titulo": "Jardim Botânico da Univ. de Cambridge",
+          "url": "https://www.botanic.cam.ac.uk/learning/trails/plant-rhythms/sensitive-plant/"
+        },
+        {
+          "titulo": "Revista Pesquisa FAPESP",
+          "url": "https://revistapesquisa.fapesp.br/en/time-related-gears/"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Cambridge University Botanic Garden: de Mairan, 1729, planta no armário, 'first-ever experiment in the field of chronobiology'; Pesquisa FAPESP: 1729, Mimosa pudica no escuro mantendo o ritmo; Pfeffer concluiu ~150 anos depois que era um relógio biológico."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/187926822/large.jpeg",
+          "alt": "Ramo de dormideira com uma folha aberta em quatro partes, como dedos, e dois pompons de flor cor-de-rosa logo acima. Ao redor há capim e outras folhas no chão escuro.\n\nFoto: Kahio Tiberio Mazon (CC0), via iNaturalist: https://www.inaturalist.org/observations/111329391"
+        },
+        "bluesky": {
+          "principal": "🌸 Dormideira\n🔬 Mimosa pudica\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 Em 1729, um astrônomo guardou uma dormideira no escuro e viu que ela seguia abrindo e fechando as folhas no ritmo do dia.",
+          "resposta": "📚 Fonte: Jardim Botânico da Univ. de Cambridge\nhttps://www.botanic.cam.ac.uk/learning/trails/plant-rhythms/sensitive-plant/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/51921\n📷 Kahio Tiberio Mazon (CC0)"
+        },
+        "x": "🌸 Dormideira (Mimosa pudica)\n\n💡 Em 1729, um astrônomo guardou uma dormideira no escuro e viu que ela seguia abrindo e fechando as folhas no ritmo do dia.",
+        "threads": "🌸 Dormideira\n🔬 Mimosa pudica\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 O francês Jean-Jacques de Mairan percebeu que o movimento diário das folhas continuava mesmo longe da luz. Foi o primeiro experimento da cronobiologia, o estudo dos relógios biológicos. Só bem depois ficou claro que a planta tem um relógio interno.",
+        "mastodon": "🌸 Dormideira\n🔬 Mimosa pudica\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 O francês Jean-Jacques de Mairan percebeu que o movimento diário das folhas continuava mesmo longe da luz. Foi o primeiro experimento da cronobiologia, o estudo dos relógios biológicos. Só bem depois ficou claro que a planta tem um relógio interno.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌸 Dormideira\n🔬 Mimosa pudica\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 O francês Jean-Jacques de Mairan percebeu que o movimento diário das folhas continuava mesmo longe da luz. Foi o primeiro experimento da cronobiologia, o estudo dos relógios biológicos. Só bem depois ficou claro que a planta tem um relógio interno.\n\n📚 Fontes:\nJardim Botânico da Univ. de Cambridge: https://www.botanic.cam.ac.uk/learning/trails/plant-rhythms/sensitive-plant/\nRevista Pesquisa FAPESP: https://revistapesquisa.fapesp.br/en/time-related-gears/\n📷 Kahio Tiberio Mazon (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "dormideira-04",
+      "categoria": "papel-ecologico",
+      "curto": "As raízes liberam dissulfeto de carbono, um gás que atrapalha a chegada de certos fungos em volta delas.",
+      "longo": "Segundo a base de espécies invasoras da IUCN, esse composto inibe de forma seletiva a colonização da região das raízes por fungos micorrízicos e por fungos que causam doenças. É uma das armas químicas escondidas da planta embaixo da terra.",
+      "fontes": [
+        {
+          "titulo": "Global Invasive Species Database (IUCN)",
+          "url": "https://www.iucngisd.org/gisd/pdf.php?sc=1002"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Ficha GISD de Mimosa pudica (PDF), Habitat Description: 'roots produce carbon disulfide, which selectively inhibits colonization of the rhizosphere by mycorrhizal and pathogenic fungi' (Feng et al. 1998, via Francis). | validador: conferido na fonte"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/240547418/large.jpg",
+          "alt": "Uma dormideira jovem, vista de cima, num chão de terra com pedrinhas e folhas secas. As folhas verde-claras estão abertas, com os folíolos estreitos enfileirados como pentes.\n\nFoto: NINA WENÓLI (CC0), via iNaturalist: https://www.inaturalist.org/observations/140520469"
+        },
+        "bluesky": {
+          "principal": "🌸 Dormideira\n🔬 Mimosa pudica\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 As raízes liberam dissulfeto de carbono, um gás que atrapalha a chegada de certos fungos em volta delas.",
+          "resposta": "📚 Fonte: Global Invasive Species Database (IUCN)\nhttps://www.iucngisd.org/gisd/pdf.php?sc=1002\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/51921\n📷 NINA WENÓLI (CC0)"
+        },
+        "x": "🌸 Dormideira (Mimosa pudica)\n\n💡 As raízes liberam dissulfeto de carbono, um gás que atrapalha a chegada de certos fungos em volta delas.",
+        "threads": "🌸 Dormideira\n🔬 Mimosa pudica\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 Segundo a base de espécies invasoras da IUCN, esse composto inibe de forma seletiva a colonização da região das raízes por fungos micorrízicos e por fungos que causam doenças. É uma das armas químicas escondidas da planta embaixo da terra.",
+        "mastodon": "🌸 Dormideira\n🔬 Mimosa pudica\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 Segundo a base de espécies invasoras da IUCN, esse composto inibe de forma seletiva a colonização da região das raízes por fungos micorrízicos e por fungos que causam doenças. É uma das armas químicas escondidas da planta embaixo da terra.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌸 Dormideira\n🔬 Mimosa pudica\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 Segundo a base de espécies invasoras da IUCN, esse composto inibe de forma seletiva a colonização da região das raízes por fungos micorrízicos e por fungos que causam doenças. É uma das armas químicas escondidas da planta embaixo da terra.\n\n📚 Fontes:\nGlobal Invasive Species Database (IUCN): https://www.iucngisd.org/gisd/pdf.php?sc=1002\n📷 NINA WENÓLI (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "dormideira-05",
+      "categoria": "ciencia",
+      "curto": "Anestésicos usados em gente também funcionam nela: anestesiada, a dormideira fica paralisada e para de se mexer.",
+      "longo": "O fisiologista Claude Bernard já tinha visto isso em 1878. Um estudo de 2017 na Annals of Botany voltou ao tema com várias plantas: na dormideira, a lidocaína aplicada nas raízes a deixou paralisada cerca de cinco horas depois.",
+      "fontes": [
+        {
+          "titulo": "Scientific American",
+          "url": "https://www.scientificamerican.com/blog/artful-amoeba/plants-like-people-succumb-to-anesthesia-video/"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Scientific American (blog Artful Amoeba) sobre Yokawa et al. 2017 (Annals of Botany): Claude Bernard 1878; lidocaína nas raízes paralisou a planta 'about five hours after'. O PMC (artigo completo) bloqueou o acesso automático."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/715767597/large.jpg",
+          "alt": "Vista de cima de uma dormideira rasteira entre capim seco e terra. Os ramos finos têm folhas verdes divididas em muitos folíolos pequenos, um pompom de flor esbranquiçado e alguns botões redondos.\n\nFoto: zebedeugalinha (CC BY), via iNaturalist: https://www.inaturalist.org/observations/390678546"
+        },
+        "bluesky": {
+          "principal": "🌸 Dormideira\n🔬 Mimosa pudica\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 Anestésicos usados em gente também funcionam nela: anestesiada, a dormideira fica paralisada e para de se mexer.",
+          "resposta": "📚 Fonte: Scientific American\nhttps://www.scientificamerican.com/blog/artful-amoeba/plants-like-people-succumb-to-anesthesia-video/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/51921\n📷 zebedeugalinha (CC BY)"
+        },
+        "x": "🌸 Dormideira (Mimosa pudica)\n\n💡 Anestésicos usados em gente também funcionam nela: anestesiada, a dormideira fica paralisada e para de se mexer.",
+        "threads": "🌸 Dormideira\n🔬 Mimosa pudica\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 O fisiologista Claude Bernard já tinha visto isso em 1878. Um estudo de 2017 na Annals of Botany voltou ao tema com várias plantas: na dormideira, a lidocaína aplicada nas raízes a deixou paralisada cerca de cinco horas depois.",
+        "mastodon": "🌸 Dormideira\n🔬 Mimosa pudica\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 O fisiologista Claude Bernard já tinha visto isso em 1878. Um estudo de 2017 na Annals of Botany voltou ao tema com várias plantas: na dormideira, a lidocaína aplicada nas raízes a deixou paralisada cerca de cinco horas depois.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌸 Dormideira\n🔬 Mimosa pudica\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 O fisiologista Claude Bernard já tinha visto isso em 1878. Um estudo de 2017 na Annals of Botany voltou ao tema com várias plantas: na dormideira, a lidocaína aplicada nas raízes a deixou paralisada cerca de cinco horas depois.\n\n📚 Fontes:\nScientific American: https://www.scientificamerican.com/blog/artful-amoeba/plants-like-people-succumb-to-anesthesia-video/\n📷 zebedeugalinha (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "dormideira-06",
+      "categoria": "curiosidade",
+      "curto": "Onde ela é erva daninha, o herbicida pode falhar: se a planta for tocada antes, as folhas fecham e o produto não pega.",
+      "longo": "Um guia de controle citado pela IUCN recomenda molhar bem todas as folhas e borrifar à frente de quem caminha, porque a planta perturbada fecha os folíolos e o herbicida perde o efeito. A defesa contra o toque acaba protegendo também contra o veneno.",
+      "fontes": [
+        {
+          "titulo": "Global Invasive Species Database (IUCN)",
+          "url": "https://www.iucngisd.org/gisd/pdf.php?sc=1002"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Ficha GISD, Management Info/Chemical: 'If plants are disturbed before spraying, the leaves will fold up and the herbicide will be ineffective' (Land Protection 2006). | validador: conferido na fonte"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/484566583/large.jpg",
+          "alt": "Um tapete denso de dormideira com folhas verdes abertas, cheias de folíolos miúdos, e dois pompons de flor cor-de-rosa no meio. Os caules são avermelhados e há botões arroxeados espalhados.\n\nFoto: Zoltán Stekkelpak (CC0), via iNaturalist: https://www.inaturalist.org/observations/269509851"
+        },
+        "bluesky": {
+          "principal": "🌸 Dormideira\n🔬 Mimosa pudica\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 Onde ela é erva daninha, o herbicida pode falhar: se a planta for tocada antes, as folhas fecham e o produto não pega.",
+          "resposta": "📚 Fonte: Global Invasive Species Database (IUCN)\nhttps://www.iucngisd.org/gisd/pdf.php?sc=1002\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/51921\n📷 Zoltán Stekkelpak (CC0)"
+        },
+        "x": "🌸 Dormideira (Mimosa pudica)\n\n💡 Onde ela é erva daninha, o herbicida pode falhar: se a planta for tocada antes, as folhas fecham e o produto não pega.",
+        "threads": "🌸 Dormideira\n🔬 Mimosa pudica\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 Um guia de controle citado pela IUCN recomenda molhar bem todas as folhas e borrifar à frente de quem caminha, porque a planta perturbada fecha os folíolos e o herbicida perde o efeito. A defesa contra o toque acaba protegendo também contra o veneno.",
+        "mastodon": "🌸 Dormideira\n🔬 Mimosa pudica\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 Um guia de controle citado pela IUCN recomenda molhar bem todas as folhas e borrifar à frente de quem caminha, porque a planta perturbada fecha os folíolos e o herbicida perde o efeito. A defesa contra o toque acaba protegendo também contra o veneno.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌸 Dormideira\n🔬 Mimosa pudica\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 Um guia de controle citado pela IUCN recomenda molhar bem todas as folhas e borrifar à frente de quem caminha, porque a planta perturbada fecha os folíolos e o herbicida perde o efeito. A defesa contra o toque acaba protegendo também contra o veneno.\n\n📚 Fontes:\nGlobal Invasive Species Database (IUCN): https://www.iucngisd.org/gisd/pdf.php?sc=1002\n📷 Zoltán Stekkelpak (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "dormideira-07",
+      "categoria": "aparencia",
+      "curto": "Quem dobra as folhas são pequenos inchaços na base delas, os pulvinos, que funcionam como músculos movidos a água.",
+      "longo": "Um toque faz íons como o potássio mudarem de lado dentro do pulvino, e a água vai atrás: um lado murcha e o outro incha, e os folíolos se fecham em segundos. Um estudo de 2023 mostrou que fibras nas paredes das células orientam esse inchaço, como um fole.",
+      "fontes": [
+        {
+          "titulo": "Science News",
+          "url": "https://www.sciencenews.org/article/plant-muscles-fold-mimosa-leaf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Science News sobre Sleboda et al. 2023 (Current Biology): pulvinos 'musclelike', íons como potássio, água acompanha, fibrilas como espartilho, comparação com fole de concertina, dobra em segundos."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/187926822/large.jpeg",
+          "alt": "Ramo de dormideira com uma folha aberta em quatro partes, como dedos, e dois pompons de flor cor-de-rosa logo acima. Ao redor há capim e outras folhas no chão escuro.\n\nFoto: Kahio Tiberio Mazon (CC0), via iNaturalist: https://www.inaturalist.org/observations/111329391"
+        },
+        "bluesky": {
+          "principal": "🌸 Dormideira\n🔬 Mimosa pudica\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 Quem dobra as folhas são pequenos inchaços na base delas, os pulvinos, que funcionam como músculos movidos a água.",
+          "resposta": "📚 Fonte: Science News\nhttps://www.sciencenews.org/article/plant-muscles-fold-mimosa-leaf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/51921\n📷 Kahio Tiberio Mazon (CC0)"
+        },
+        "x": "🌸 Dormideira (Mimosa pudica)\n\n💡 Quem dobra as folhas são pequenos inchaços na base delas, os pulvinos, que funcionam como músculos movidos a água.",
+        "threads": "🌸 Dormideira\n🔬 Mimosa pudica\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 Um toque faz íons como o potássio mudarem de lado dentro do pulvino, e a água vai atrás: um lado murcha e o outro incha, e os folíolos se fecham em segundos. Um estudo de 2023 mostrou que fibras nas paredes das células orientam esse inchaço, como um fole.",
+        "mastodon": "🌸 Dormideira\n🔬 Mimosa pudica\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 Um toque faz íons como o potássio mudarem de lado dentro do pulvino, e a água vai atrás: um lado murcha e o outro incha, e os folíolos se fecham em segundos. Um estudo de 2023 mostrou que fibras nas paredes das células orientam esse inchaço, como um fole.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌸 Dormideira\n🔬 Mimosa pudica\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 Um toque faz íons como o potássio mudarem de lado dentro do pulvino, e a água vai atrás: um lado murcha e o outro incha, e os folíolos se fecham em segundos. Um estudo de 2023 mostrou que fibras nas paredes das células orientam esse inchaço, como um fole.\n\n📚 Fontes:\nScience News: https://www.sciencenews.org/article/plant-muscles-fold-mimosa-leaf\n📷 Kahio Tiberio Mazon (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "dormideira-08",
+      "categoria": "reproducao",
+      "curto": "Nas Filipinas, uma única planta pode produzir cerca de 675 sementes por ano e florir o ano todo.",
+      "longo": "Essa produção de sementes ajuda a explicar por que ela se espalha tão bem em áreas abertas. As sementes são pequenas, de uns 2 mm, e cada vagem tem de 2 a 4 delas.",
+      "fontes": [
+        {
+          "titulo": "Global Invasive Species Database (IUCN)",
+          "url": "https://www.iucngisd.org/gisd/pdf.php?sc=1002"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Ficha GISD, Reproduction: nas Filipinas floresce o ano todo e 'may produce as many as 675 seeds per plant per year' (Holm et al. 1977); Species Description: vagens com 2-4 sementes, sementes de ~2 mm. | validador: conferido na fonte"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/240547418/large.jpg",
+          "alt": "Uma dormideira jovem, vista de cima, num chão de terra com pedrinhas e folhas secas. As folhas verde-claras estão abertas, com os folíolos estreitos enfileirados como pentes.\n\nFoto: NINA WENÓLI (CC0), via iNaturalist: https://www.inaturalist.org/observations/140520469"
+        },
+        "bluesky": {
+          "principal": "🌸 Dormideira\n🔬 Mimosa pudica\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 Nas Filipinas, uma única planta pode produzir cerca de 675 sementes por ano e florir o ano todo.",
+          "resposta": "📚 Fonte: Global Invasive Species Database (IUCN)\nhttps://www.iucngisd.org/gisd/pdf.php?sc=1002\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/51921\n📷 NINA WENÓLI (CC0)"
+        },
+        "x": "🌸 Dormideira (Mimosa pudica)\n\n💡 Nas Filipinas, uma única planta pode produzir cerca de 675 sementes por ano e florir o ano todo.",
+        "threads": "🌸 Dormideira\n🔬 Mimosa pudica\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 Essa produção de sementes ajuda a explicar por que ela se espalha tão bem em áreas abertas. As sementes são pequenas, de uns 2 mm, e cada vagem tem de 2 a 4 delas.",
+        "mastodon": "🌸 Dormideira\n🔬 Mimosa pudica\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 Essa produção de sementes ajuda a explicar por que ela se espalha tão bem em áreas abertas. As sementes são pequenas, de uns 2 mm, e cada vagem tem de 2 a 4 delas.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌸 Dormideira\n🔬 Mimosa pudica\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 Essa produção de sementes ajuda a explicar por que ela se espalha tão bem em áreas abertas. As sementes são pequenas, de uns 2 mm, e cada vagem tem de 2 a 4 delas.\n\n📚 Fontes:\nGlobal Invasive Species Database (IUCN): https://www.iucngisd.org/gisd/pdf.php?sc=1002\n📷 NINA WENÓLI (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "dormideira-09",
+      "categoria": "conservacao",
+      "curto": "Nativa da América do Sul, ela foi levada como planta ornamental e virou invasora em dezenas de países da Ásia, África e Oceania.",
+      "longo": "A base de invasoras da IUCN lista a dormideira como espécie exótica em mais de 50 países e territórios, da Austrália à Índia. Ela forma tapetes densos que impedem outras plantas de se reproduzir, e análises de risco recomendaram barrar sua entrada na Austrália e na Flórida.",
+      "fontes": [
+        {
+          "titulo": "Global Invasive Species Database (IUCN)",
+          "url": "https://www.iucngisd.org/gisd/pdf.php?sc=1002"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Ficha GISD: introduzida como ornamental, 'pan-tropical weed'; lista 'Alien range' com 51 países/territórios (contados no PDF); 'forms a dense ground cover, preventing reproduction of other species'; avaliações de risco PIER (Austrália, nota 18) e Gordon et al. 2008 (Flórida, nota 17) recomendam rejeição. | validador: conferido na fonte"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/715767597/large.jpg",
+          "alt": "Vista de cima de uma dormideira rasteira entre capim seco e terra. Os ramos finos têm folhas verdes divididas em muitos folíolos pequenos, um pompom de flor esbranquiçado e alguns botões redondos.\n\nFoto: zebedeugalinha (CC BY), via iNaturalist: https://www.inaturalist.org/observations/390678546"
+        },
+        "bluesky": {
+          "principal": "🌸 Dormideira\n🔬 Mimosa pudica\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 Nativa da América do Sul, ela foi levada como planta ornamental e virou invasora em dezenas de países da Ásia, África e Oceania.",
+          "resposta": "📚 Fonte: Global Invasive Species Database (IUCN)\nhttps://www.iucngisd.org/gisd/pdf.php?sc=1002\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/51921\n📷 zebedeugalinha (CC BY)"
+        },
+        "x": "🌸 Dormideira (Mimosa pudica)\n\n💡 Nativa da América do Sul, ela foi levada como planta ornamental e virou invasora em dezenas de países da Ásia, África e Oceania.",
+        "threads": "🌸 Dormideira\n🔬 Mimosa pudica\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 A base de invasoras da IUCN lista a dormideira como espécie exótica em mais de 50 países e territórios, da Austrália à Índia. Ela forma tapetes densos que impedem outras plantas de se reproduzir, e análises de risco recomendaram barrar sua entrada na Austrália e na Flórida.",
+        "mastodon": "🌸 Dormideira\n🔬 Mimosa pudica\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 A base de invasoras da IUCN lista a dormideira como espécie exótica em mais de 50 países e territórios, da Austrália à Índia. Ela forma tapetes densos que impedem outras plantas de se reproduzir, e análises de risco recomendaram barrar sua entrada na Austrália e na Flórida.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌸 Dormideira\n🔬 Mimosa pudica\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 A base de invasoras da IUCN lista a dormideira como espécie exótica em mais de 50 países e territórios, da Austrália à Índia. Ela forma tapetes densos que impedem outras plantas de se reproduzir, e análises de risco recomendaram barrar sua entrada na Austrália e na Flórida.\n\n📚 Fontes:\nGlobal Invasive Species Database (IUCN): https://www.iucngisd.org/gisd/pdf.php?sc=1002\n📷 zebedeugalinha (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "dormideira-10",
+      "categoria": "comportamento",
+      "curto": "Não é só o toque: as folhas também se fecham à noite, com chuva forte e com calor excessivo.",
+      "longo": "Quando é tocada, a planta dobra os folíolos e abaixa os ramos das folhas. Entre as explicações propostas para o movimento estão a defesa contra insetos que comem folhas e a redução da perda de água e de nutrientes.",
+      "fontes": [
+        {
+          "titulo": "Global Invasive Species Database (IUCN)",
+          "url": "https://www.iucngisd.org/gisd/pdf.php?sc=1002"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Ficha GISD, Notes: folhas também caem à noite, com chuva ou calor excessivo; resposta 'may be a defense against herbivorous insects, leaching loss of nutrients, or desiccation' (Francis, sem data). | validador: conferido na fonte"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/484566583/large.jpg",
+          "alt": "Um tapete denso de dormideira com folhas verdes abertas, cheias de folíolos miúdos, e dois pompons de flor cor-de-rosa no meio. Os caules são avermelhados e há botões arroxeados espalhados.\n\nFoto: Zoltán Stekkelpak (CC0), via iNaturalist: https://www.inaturalist.org/observations/269509851"
+        },
+        "bluesky": {
+          "principal": "🌸 Dormideira\n🔬 Mimosa pudica\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 Não é só o toque: as folhas também se fecham à noite, com chuva forte e com calor excessivo.",
+          "resposta": "📚 Fonte: Global Invasive Species Database (IUCN)\nhttps://www.iucngisd.org/gisd/pdf.php?sc=1002\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/51921\n📷 Zoltán Stekkelpak (CC0)"
+        },
+        "x": "🌸 Dormideira (Mimosa pudica)\n\n💡 Não é só o toque: as folhas também se fecham à noite, com chuva forte e com calor excessivo.",
+        "threads": "🌸 Dormideira\n🔬 Mimosa pudica\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 Quando é tocada, a planta dobra os folíolos e abaixa os ramos das folhas. Entre as explicações propostas para o movimento estão a defesa contra insetos que comem folhas e a redução da perda de água e de nutrientes.",
+        "mastodon": "🌸 Dormideira\n🔬 Mimosa pudica\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 Quando é tocada, a planta dobra os folíolos e abaixa os ramos das folhas. Entre as explicações propostas para o movimento estão a defesa contra insetos que comem folhas e a redução da perda de água e de nutrientes.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌸 Dormideira\n🔬 Mimosa pudica\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 Quando é tocada, a planta dobra os folíolos e abaixa os ramos das folhas. Entre as explicações propostas para o movimento estão a defesa contra insetos que comem folhas e a redução da perda de água e de nutrientes.\n\n📚 Fontes:\nGlobal Invasive Species Database (IUCN): https://www.iucngisd.org/gisd/pdf.php?sc=1002\n📷 Zoltán Stekkelpak (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "dormideira-11",
+      "categoria": "papel-ecologico",
+      "curto": "Como o feijão, ela é uma leguminosa com nódulos nas raízes que capturam nitrogênio do ar e ajudam a fertilizar o solo.",
+      "longo": "Os nódulos abrigam bactérias que transformam o nitrogênio do ar em forma que a planta consegue usar. Isso ajuda a dormideira a crescer em solos pobres, e ela chega a ser usada para melhorar o solo.",
+      "fontes": [
+        {
+          "titulo": "Global Invasive Species Database (IUCN)",
+          "url": "https://www.iucngisd.org/gisd/pdf.php?sc=1002"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Ficha GISD: família Fabaceae; 'root nodules have been shown to fix nitrogen' (Pokhriyal et al. 1990); Uses: 'also used for soil improvement' (GRIN 2006); 'primarily found on soils with low nutrient concentrations'. | validador: conferido na fonte"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/187926822/large.jpeg",
+          "alt": "Ramo de dormideira com uma folha aberta em quatro partes, como dedos, e dois pompons de flor cor-de-rosa logo acima. Ao redor há capim e outras folhas no chão escuro.\n\nFoto: Kahio Tiberio Mazon (CC0), via iNaturalist: https://www.inaturalist.org/observations/111329391"
+        },
+        "bluesky": {
+          "principal": "🌸 Dormideira\n🔬 Mimosa pudica\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 Como o feijão, ela é uma leguminosa com nódulos nas raízes que capturam nitrogênio do ar e ajudam a fertilizar o solo.",
+          "resposta": "📚 Fonte: Global Invasive Species Database (IUCN)\nhttps://www.iucngisd.org/gisd/pdf.php?sc=1002\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/51921\n📷 Kahio Tiberio Mazon (CC0)"
+        },
+        "x": "🌸 Dormideira (Mimosa pudica)\n\n💡 Como o feijão, ela é uma leguminosa com nódulos nas raízes que capturam nitrogênio do ar e ajudam a fertilizar o solo.",
+        "threads": "🌸 Dormideira\n🔬 Mimosa pudica\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 Os nódulos abrigam bactérias que transformam o nitrogênio do ar em forma que a planta consegue usar. Isso ajuda a dormideira a crescer em solos pobres, e ela chega a ser usada para melhorar o solo.",
+        "mastodon": "🌸 Dormideira\n🔬 Mimosa pudica\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 Os nódulos abrigam bactérias que transformam o nitrogênio do ar em forma que a planta consegue usar. Isso ajuda a dormideira a crescer em solos pobres, e ela chega a ser usada para melhorar o solo.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌸 Dormideira\n🔬 Mimosa pudica\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 Os nódulos abrigam bactérias que transformam o nitrogênio do ar em forma que a planta consegue usar. Isso ajuda a dormideira a crescer em solos pobres, e ela chega a ser usada para melhorar o solo.\n\n📚 Fontes:\nGlobal Invasive Species Database (IUCN): https://www.iucngisd.org/gisd/pdf.php?sc=1002\n📷 Kahio Tiberio Mazon (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "dormideira-12",
+      "categoria": "reproducao",
+      "curto": "As vagens têm cerdas nas bordas que grudam no pelo dos animais e na roupa, e assim as sementes viajam.",
+      "longo": "As vagens são achatadas, com cerca de 2 cm, cheias de cerdas e com estrangulamentos entre as sementes. Presas ao pelo de mamíferos ou à roupa de quem passa, levam as sementes para longe da planta-mãe.",
+      "fontes": [
+        {
+          "titulo": "Global Invasive Species Database (IUCN)",
+          "url": "https://www.iucngisd.org/gisd/pdf.php?sc=1002"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Ficha GISD: 'Seeds are transported by means of the bristles on the edges of their pods that cling to clothing or to the fur of mammals' (Francis); vagens 'flat, prickly-bristly, indented between the few (2-4) seeds, to nearly 2cm long'. | validador: conferido na fonte"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/240547418/large.jpg",
+          "alt": "Uma dormideira jovem, vista de cima, num chão de terra com pedrinhas e folhas secas. As folhas verde-claras estão abertas, com os folíolos estreitos enfileirados como pentes.\n\nFoto: NINA WENÓLI (CC0), via iNaturalist: https://www.inaturalist.org/observations/140520469"
+        },
+        "bluesky": {
+          "principal": "🌸 Dormideira\n🔬 Mimosa pudica\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 As vagens têm cerdas nas bordas que grudam no pelo dos animais e na roupa, e assim as sementes viajam.",
+          "resposta": "📚 Fonte: Global Invasive Species Database (IUCN)\nhttps://www.iucngisd.org/gisd/pdf.php?sc=1002\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/51921\n📷 NINA WENÓLI (CC0)"
+        },
+        "x": "🌸 Dormideira (Mimosa pudica)\n\n💡 As vagens têm cerdas nas bordas que grudam no pelo dos animais e na roupa, e assim as sementes viajam.",
+        "threads": "🌸 Dormideira\n🔬 Mimosa pudica\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 As vagens são achatadas, com cerca de 2 cm, cheias de cerdas e com estrangulamentos entre as sementes. Presas ao pelo de mamíferos ou à roupa de quem passa, levam as sementes para longe da planta-mãe.",
+        "mastodon": "🌸 Dormideira\n🔬 Mimosa pudica\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 As vagens são achatadas, com cerca de 2 cm, cheias de cerdas e com estrangulamentos entre as sementes. Presas ao pelo de mamíferos ou à roupa de quem passa, levam as sementes para longe da planta-mãe.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌸 Dormideira\n🔬 Mimosa pudica\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 As vagens são achatadas, com cerca de 2 cm, cheias de cerdas e com estrangulamentos entre as sementes. Presas ao pelo de mamíferos ou à roupa de quem passa, levam as sementes para longe da planta-mãe.\n\n📚 Fontes:\nGlobal Invasive Species Database (IUCN): https://www.iucngisd.org/gisd/pdf.php?sc=1002\n📷 NINA WENÓLI (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "dormideira-13",
+      "categoria": "aparencia",
+      "curto": "As flores são pompons cor-de-rosa de cerca de 1 cm, que nascem na axila das folhas.",
+      "longo": "Cada pompom é uma cabeça globosa formada por muitas flores pequenas, presa num pedúnculo de até 2,5 cm. As folhas têm de 12 a 25 pares de folíolos estreitos, muitas vezes avermelhados.",
+      "fontes": [
+        {
+          "titulo": "Global Invasive Species Database (IUCN)",
+          "url": "https://www.iucngisd.org/gisd/pdf.php?sc=1002"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Ficha GISD, Species Description: 'flowers pink, in globose heads, nearly 1cm in diameter, axillary, peduncle up to 2.5cm long'; 'leaflets 12-25 pairs'; 'pinnae 4, often reddish'. | validador: conferido na fonte"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/715767597/large.jpg",
+          "alt": "Vista de cima de uma dormideira rasteira entre capim seco e terra. Os ramos finos têm folhas verdes divididas em muitos folíolos pequenos, um pompom de flor esbranquiçado e alguns botões redondos.\n\nFoto: zebedeugalinha (CC BY), via iNaturalist: https://www.inaturalist.org/observations/390678546"
+        },
+        "bluesky": {
+          "principal": "🌸 Dormideira\n🔬 Mimosa pudica\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 As flores são pompons cor-de-rosa de cerca de 1 cm, que nascem na axila das folhas.",
+          "resposta": "📚 Fonte: Global Invasive Species Database (IUCN)\nhttps://www.iucngisd.org/gisd/pdf.php?sc=1002\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/51921\n📷 zebedeugalinha (CC BY)"
+        },
+        "x": "🌸 Dormideira (Mimosa pudica)\n\n💡 As flores são pompons cor-de-rosa de cerca de 1 cm, que nascem na axila das folhas.",
+        "threads": "🌸 Dormideira\n🔬 Mimosa pudica\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 Cada pompom é uma cabeça globosa formada por muitas flores pequenas, presa num pedúnculo de até 2,5 cm. As folhas têm de 12 a 25 pares de folíolos estreitos, muitas vezes avermelhados.",
+        "mastodon": "🌸 Dormideira\n🔬 Mimosa pudica\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 Cada pompom é uma cabeça globosa formada por muitas flores pequenas, presa num pedúnculo de até 2,5 cm. As folhas têm de 12 a 25 pares de folíolos estreitos, muitas vezes avermelhados.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌸 Dormideira\n🔬 Mimosa pudica\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 Cada pompom é uma cabeça globosa formada por muitas flores pequenas, presa num pedúnculo de até 2,5 cm. As folhas têm de 12 a 25 pares de folíolos estreitos, muitas vezes avermelhados.\n\n📚 Fontes:\nGlobal Invasive Species Database (IUCN): https://www.iucngisd.org/gisd/pdf.php?sc=1002\n📷 zebedeugalinha (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "dormideira-14",
+      "categoria": "habitat",
+      "curto": "Gosta de sol e de chão mexido: aparece em pastos, beiras de estrada e terrenos baldios, mas não cresce à sombra da mata.",
+      "longo": "A dormideira não tolera sombra e não compete com vegetação alta. Cresce em solos bem drenados e pobres, até em barrancos erodidos, e precisa de solo perturbado para se estabelecer. Vai do nível do mar até cerca de 1.300 m de altitude.",
+      "fontes": [
+        {
+          "titulo": "Global Invasive Species Database (IUCN)",
+          "url": "https://www.iucngisd.org/gisd/pdf.php?sc=1002"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Ficha GISD, Habitat Description: lavouras, pastos, beiras de estrada, áreas de obra; 'shade intolerant and does not compete with tall vegetation or grow under forest canopies'; 'requires disturbed soils'; até 1.300 m."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/484566583/large.jpg",
+          "alt": "Um tapete denso de dormideira com folhas verdes abertas, cheias de folíolos miúdos, e dois pompons de flor cor-de-rosa no meio. Os caules são avermelhados e há botões arroxeados espalhados.\n\nFoto: Zoltán Stekkelpak (CC0), via iNaturalist: https://www.inaturalist.org/observations/269509851"
+        },
+        "bluesky": {
+          "principal": "🌸 Dormideira\n🔬 Mimosa pudica\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 Gosta de sol e de chão mexido: aparece em pastos, beiras de estrada e terrenos baldios, mas não cresce à sombra da mata.",
+          "resposta": "📚 Fonte: Global Invasive Species Database (IUCN)\nhttps://www.iucngisd.org/gisd/pdf.php?sc=1002\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/51921\n📷 Zoltán Stekkelpak (CC0)"
+        },
+        "x": "🌸 Dormideira (Mimosa pudica)\n\n💡 Gosta de sol e de chão mexido: aparece em pastos, beiras de estrada e terrenos baldios, mas não cresce à sombra da mata.",
+        "threads": "🌸 Dormideira\n🔬 Mimosa pudica\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 A dormideira não tolera sombra e não compete com vegetação alta. Cresce em solos bem drenados e pobres, até em barrancos erodidos, e precisa de solo perturbado para se estabelecer. Vai do nível do mar até cerca de 1.300 m de altitude.",
+        "mastodon": "🌸 Dormideira\n🔬 Mimosa pudica\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 A dormideira não tolera sombra e não compete com vegetação alta. Cresce em solos bem drenados e pobres, até em barrancos erodidos, e precisa de solo perturbado para se estabelecer. Vai do nível do mar até cerca de 1.300 m de altitude.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌸 Dormideira\n🔬 Mimosa pudica\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 A dormideira não tolera sombra e não compete com vegetação alta. Cresce em solos bem drenados e pobres, até em barrancos erodidos, e precisa de solo perturbado para se estabelecer. Vai do nível do mar até cerca de 1.300 m de altitude.\n\n📚 Fontes:\nGlobal Invasive Species Database (IUCN): https://www.iucngisd.org/gisd/pdf.php?sc=1002\n📷 Zoltán Stekkelpak (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "dormideira-15",
+      "categoria": "reproducao",
+      "curto": "Suas flores são polinizadas por abelhas e também pelo vento.",
+      "longo": "Estudos citados pela base de invasoras da IUCN registraram os dois tipos de polinização na dormideira. As sementes que resultam são levíssimas: em Porto Rico, pesaram em média 0,0065 g cada.",
+      "fontes": [
+        {
+          "titulo": "Global Invasive Species Database (IUCN)",
+          "url": "https://www.iucngisd.org/gisd/pdf.php?sc=1002"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Ficha GISD, Reproduction: 'both wind (Chieng and Huang, 1998) and bee-pollinated (Payawal et al., 1991)'; 'Air-dry seeds from Puerto Rico weighed an average of 0.0065 g/seed'. | validador: conferido na fonte"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/187926822/large.jpeg",
+          "alt": "Ramo de dormideira com uma folha aberta em quatro partes, como dedos, e dois pompons de flor cor-de-rosa logo acima. Ao redor há capim e outras folhas no chão escuro.\n\nFoto: Kahio Tiberio Mazon (CC0), via iNaturalist: https://www.inaturalist.org/observations/111329391"
+        },
+        "bluesky": {
+          "principal": "🌸 Dormideira\n🔬 Mimosa pudica\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 Suas flores são polinizadas por abelhas e também pelo vento.",
+          "resposta": "📚 Fonte: Global Invasive Species Database (IUCN)\nhttps://www.iucngisd.org/gisd/pdf.php?sc=1002\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/51921\n📷 Kahio Tiberio Mazon (CC0)"
+        },
+        "x": "🌸 Dormideira (Mimosa pudica)\n\n💡 Suas flores são polinizadas por abelhas e também pelo vento.",
+        "threads": "🌸 Dormideira\n🔬 Mimosa pudica\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 Estudos citados pela base de invasoras da IUCN registraram os dois tipos de polinização na dormideira. As sementes que resultam são levíssimas: em Porto Rico, pesaram em média 0,0065 g cada.",
+        "mastodon": "🌸 Dormideira\n🔬 Mimosa pudica\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 Estudos citados pela base de invasoras da IUCN registraram os dois tipos de polinização na dormideira. As sementes que resultam são levíssimas: em Porto Rico, pesaram em média 0,0065 g cada.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌸 Dormideira\n🔬 Mimosa pudica\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 Estudos citados pela base de invasoras da IUCN registraram os dois tipos de polinização na dormideira. As sementes que resultam são levíssimas: em Porto Rico, pesaram em média 0,0065 g cada.\n\n📚 Fontes:\nGlobal Invasive Species Database (IUCN): https://www.iucngisd.org/gisd/pdf.php?sc=1002\n📷 Kahio Tiberio Mazon (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "dormideira-16",
+      "categoria": "cultura",
+      "curto": "Pelo mundo, muitos dos nomes dela falam de vergonha ou sono: em inglês ela é 'shame plant' e 'touch-me-not'.",
+      "longo": "A base da IUCN lista dezenas de nomes em línguas da Índia, do Pacífico e da Europa. Muitos lembram o sono ou a timidez, como 'sleeping grass' (capim-que-dorme), 'dormidera' e 'shamebush'.",
+      "fontes": [
+        {
+          "titulo": "Global Invasive Species Database (IUCN)",
+          "url": "https://www.iucngisd.org/gisd/pdf.php?sc=1002"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Ficha GISD, Common name: touch-me-not, shameplant, sleeping grass, dormidera, Sinnpflanze, sensitive plant, shamebush, mais nomes em tâmil, híndi, sânscrito, samoano etc. | validador: conferido na fonte"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/240547418/large.jpg",
+          "alt": "Uma dormideira jovem, vista de cima, num chão de terra com pedrinhas e folhas secas. As folhas verde-claras estão abertas, com os folíolos estreitos enfileirados como pentes.\n\nFoto: NINA WENÓLI (CC0), via iNaturalist: https://www.inaturalist.org/observations/140520469"
+        },
+        "bluesky": {
+          "principal": "🌸 Dormideira\n🔬 Mimosa pudica\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 Pelo mundo, muitos dos nomes dela falam de vergonha ou sono: em inglês ela é 'shame plant' e 'touch-me-not'.",
+          "resposta": "📚 Fonte: Global Invasive Species Database (IUCN)\nhttps://www.iucngisd.org/gisd/pdf.php?sc=1002\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/51921\n📷 NINA WENÓLI (CC0)"
+        },
+        "x": "🌸 Dormideira (Mimosa pudica)\n\n💡 Pelo mundo, muitos dos nomes dela falam de vergonha ou sono: em inglês ela é 'shame plant' e 'touch-me-not'.",
+        "threads": "🌸 Dormideira\n🔬 Mimosa pudica\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 A base da IUCN lista dezenas de nomes em línguas da Índia, do Pacífico e da Europa. Muitos lembram o sono ou a timidez, como 'sleeping grass' (capim-que-dorme), 'dormidera' e 'shamebush'.",
+        "mastodon": "🌸 Dormideira\n🔬 Mimosa pudica\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 A base da IUCN lista dezenas de nomes em línguas da Índia, do Pacífico e da Europa. Muitos lembram o sono ou a timidez, como 'sleeping grass' (capim-que-dorme), 'dormidera' e 'shamebush'.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌸 Dormideira\n🔬 Mimosa pudica\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 A base da IUCN lista dezenas de nomes em línguas da Índia, do Pacífico e da Europa. Muitos lembram o sono ou a timidez, como 'sleeping grass' (capim-que-dorme), 'dormidera' e 'shamebush'.\n\n📚 Fontes:\nGlobal Invasive Species Database (IUCN): https://www.iucngisd.org/gisd/pdf.php?sc=1002\n📷 NINA WENÓLI (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "dormideira-17",
+      "categoria": "aparencia",
+      "curto": "Costuma ter só 15 a 45 cm de altura, com caules avermelhados e espinhosos que se esparramam pelo chão.",
+      "longo": "É uma planta rasteira ou meio deitada, que raramente passa de 1 metro. Os caules cilíndricos têm espinhos, o que torna doloroso arrancá-la com a mão.",
+      "fontes": [
+        {
+          "titulo": "Global Invasive Species Database (IUCN)",
+          "url": "https://www.iucngisd.org/gisd/pdf.php?sc=1002"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Ficha GISD: 'more or less prostrate creeper; with cylindric stems reddish-brown, prickly'; 'may reach up to 1 metre in height, although it usually grows 15-45cm high'; espinhos causam ferimentos dolorosos na capina manual."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/715767597/large.jpg",
+          "alt": "Vista de cima de uma dormideira rasteira entre capim seco e terra. Os ramos finos têm folhas verdes divididas em muitos folíolos pequenos, um pompom de flor esbranquiçado e alguns botões redondos.\n\nFoto: zebedeugalinha (CC BY), via iNaturalist: https://www.inaturalist.org/observations/390678546"
+        },
+        "bluesky": {
+          "principal": "🌸 Dormideira\n🔬 Mimosa pudica\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 Costuma ter só 15 a 45 cm de altura, com caules avermelhados e espinhosos que se esparramam pelo chão.",
+          "resposta": "📚 Fonte: Global Invasive Species Database (IUCN)\nhttps://www.iucngisd.org/gisd/pdf.php?sc=1002\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/51921\n📷 zebedeugalinha (CC BY)"
+        },
+        "x": "🌸 Dormideira (Mimosa pudica)\n\n💡 Costuma ter só 15 a 45 cm de altura, com caules avermelhados e espinhosos que se esparramam pelo chão.",
+        "threads": "🌸 Dormideira\n🔬 Mimosa pudica\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 É uma planta rasteira ou meio deitada, que raramente passa de 1 metro. Os caules cilíndricos têm espinhos, o que torna doloroso arrancá-la com a mão.",
+        "mastodon": "🌸 Dormideira\n🔬 Mimosa pudica\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 É uma planta rasteira ou meio deitada, que raramente passa de 1 metro. Os caules cilíndricos têm espinhos, o que torna doloroso arrancá-la com a mão.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌸 Dormideira\n🔬 Mimosa pudica\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 É uma planta rasteira ou meio deitada, que raramente passa de 1 metro. Os caules cilíndricos têm espinhos, o que torna doloroso arrancá-la com a mão.\n\n📚 Fontes:\nGlobal Invasive Species Database (IUCN): https://www.iucngisd.org/gisd/pdf.php?sc=1002\n📷 zebedeugalinha (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "dormideira-18",
+      "categoria": "cultura",
+      "curto": "No Sul e no Sudeste da Ásia, onde chegou de fora, ela entrou para a medicina tradicional.",
+      "longo": "A planta contém mimosina, uma substância presente nas sementes e em outras partes. Extratos foram testados em laboratório para vários efeitos, mas uso tradicional não é garantia de segurança: a raiz, por exemplo, é descrita como fortemente emética, isto é, provoca vômito.",
+      "fontes": [
+        {
+          "titulo": "Global Invasive Species Database (IUCN)",
+          "url": "https://www.iucngisd.org/gisd/pdf.php?sc=1002"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Ficha GISD, Uses: 'used as a part of traditional medicine in SE and S Asia'; sementes e outras partes 'contain mimosine'; 'Root extracts are reported to be a strong emetic' (Guzmán 1975). | validador: conferido na fonte"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/484566583/large.jpg",
+          "alt": "Um tapete denso de dormideira com folhas verdes abertas, cheias de folíolos miúdos, e dois pompons de flor cor-de-rosa no meio. Os caules são avermelhados e há botões arroxeados espalhados.\n\nFoto: Zoltán Stekkelpak (CC0), via iNaturalist: https://www.inaturalist.org/observations/269509851"
+        },
+        "bluesky": {
+          "principal": "🌸 Dormideira\n🔬 Mimosa pudica\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 No Sul e no Sudeste da Ásia, onde chegou de fora, ela entrou para a medicina tradicional.",
+          "resposta": "📚 Fonte: Global Invasive Species Database (IUCN)\nhttps://www.iucngisd.org/gisd/pdf.php?sc=1002\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/51921\n📷 Zoltán Stekkelpak (CC0)"
+        },
+        "x": "🌸 Dormideira (Mimosa pudica)\n\n💡 No Sul e no Sudeste da Ásia, onde chegou de fora, ela entrou para a medicina tradicional.",
+        "threads": "🌸 Dormideira\n🔬 Mimosa pudica\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 A planta contém mimosina, uma substância presente nas sementes e em outras partes. Extratos foram testados em laboratório para vários efeitos, mas uso tradicional não é garantia de segurança: a raiz, por exemplo, é descrita como fortemente emética, isto é, provoca vômito.",
+        "mastodon": "🌸 Dormideira\n🔬 Mimosa pudica\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 A planta contém mimosina, uma substância presente nas sementes e em outras partes. Extratos foram testados em laboratório para vários efeitos, mas uso tradicional não é garantia de segurança: a raiz, por exemplo, é descrita como fortemente emética, isto é, provoca vômito.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌸 Dormideira\n🔬 Mimosa pudica\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 A planta contém mimosina, uma substância presente nas sementes e em outras partes. Extratos foram testados em laboratório para vários efeitos, mas uso tradicional não é garantia de segurança: a raiz, por exemplo, é descrita como fortemente emética, isto é, provoca vômito.\n\n📚 Fontes:\nGlobal Invasive Species Database (IUCN): https://www.iucngisd.org/gisd/pdf.php?sc=1002\n📷 Zoltán Stekkelpak (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "dormideira-19",
+      "categoria": "habitat",
+      "curto": "Queimadas repetidas em pastos podem favorecer a dormideira, e moitas secas dela viram combustível para o fogo.",
+      "longo": "A base de invasoras da IUCN registra que o fogo frequente pode ajudar a planta a se espalhar em pastagens. Já os emaranhados secos aumentam o risco de incêndio. O pastoreio de ovelhas é citado como uma forma de controle.",
+      "fontes": [
+        {
+          "titulo": "Global Invasive Species Database (IUCN)",
+          "url": "https://www.iucngisd.org/gisd/pdf.php?sc=1002"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Ficha GISD: 'Repeated burning may encourage its spread in pastures' (Siregar et al. 1990; Magda et al. 2006); 'Thickets of M. pudica may be a fire hazard when dry' (PIER 2005); ovelhas controlam (Simonnet 1990; Magda et al. 2006)."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/187926822/large.jpeg",
+          "alt": "Ramo de dormideira com uma folha aberta em quatro partes, como dedos, e dois pompons de flor cor-de-rosa logo acima. Ao redor há capim e outras folhas no chão escuro.\n\nFoto: Kahio Tiberio Mazon (CC0), via iNaturalist: https://www.inaturalist.org/observations/111329391"
+        },
+        "bluesky": {
+          "principal": "🌸 Dormideira\n🔬 Mimosa pudica\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 Queimadas repetidas em pastos podem favorecer a dormideira, e moitas secas dela viram combustível para o fogo.",
+          "resposta": "📚 Fonte: Global Invasive Species Database (IUCN)\nhttps://www.iucngisd.org/gisd/pdf.php?sc=1002\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/51921\n📷 Kahio Tiberio Mazon (CC0)"
+        },
+        "x": "🌸 Dormideira (Mimosa pudica)\n\n💡 Queimadas repetidas em pastos podem favorecer a dormideira, e moitas secas dela viram combustível para o fogo.",
+        "threads": "🌸 Dormideira\n🔬 Mimosa pudica\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 A base de invasoras da IUCN registra que o fogo frequente pode ajudar a planta a se espalhar em pastagens. Já os emaranhados secos aumentam o risco de incêndio. O pastoreio de ovelhas é citado como uma forma de controle.",
+        "mastodon": "🌸 Dormideira\n🔬 Mimosa pudica\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 A base de invasoras da IUCN registra que o fogo frequente pode ajudar a planta a se espalhar em pastagens. Já os emaranhados secos aumentam o risco de incêndio. O pastoreio de ovelhas é citado como uma forma de controle.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌸 Dormideira\n🔬 Mimosa pudica\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 A base de invasoras da IUCN registra que o fogo frequente pode ajudar a planta a se espalhar em pastagens. Já os emaranhados secos aumentam o risco de incêndio. O pastoreio de ovelhas é citado como uma forma de controle.\n\n📚 Fontes:\nGlobal Invasive Species Database (IUCN): https://www.iucngisd.org/gisd/pdf.php?sc=1002\n📷 Kahio Tiberio Mazon (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "dormideira-20",
+      "categoria": "curiosidade",
+      "curto": "Em Porto Rico, cada planta vive de 1 a 2 anos: cresce devagar nos primeiros meses e depois dispara.",
+      "longo": "As mudas crescem pouco por 2 ou 3 meses e então aceleram, chegando a se estender por 0,5 a 2 m no fim do primeiro ano. Quem sobrevive ao segundo ano cresce bem mais devagar.",
+      "fontes": [
+        {
+          "titulo": "Global Invasive Species Database (IUCN)",
+          "url": "https://www.iucngisd.org/gisd/pdf.php?sc=1002"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Ficha GISD, Lifecycle Stages: 'In Puerto Rico, M. pudica plants live 1 to 2 years. Seedlings grow slowly for 2 or 3 months and then accelerate, reaching 0.5 to 2m of extension at the end of the first year' (Bui 2001, via Francis). | validador: conferido na fonte"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/240547418/large.jpg",
+          "alt": "Uma dormideira jovem, vista de cima, num chão de terra com pedrinhas e folhas secas. As folhas verde-claras estão abertas, com os folíolos estreitos enfileirados como pentes.\n\nFoto: NINA WENÓLI (CC0), via iNaturalist: https://www.inaturalist.org/observations/140520469"
+        },
+        "bluesky": {
+          "principal": "🌸 Dormideira\n🔬 Mimosa pudica\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 Em Porto Rico, cada planta vive de 1 a 2 anos: cresce devagar nos primeiros meses e depois dispara.",
+          "resposta": "📚 Fonte: Global Invasive Species Database (IUCN)\nhttps://www.iucngisd.org/gisd/pdf.php?sc=1002\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/51921\n📷 NINA WENÓLI (CC0)"
+        },
+        "x": "🌸 Dormideira (Mimosa pudica)\n\n💡 Em Porto Rico, cada planta vive de 1 a 2 anos: cresce devagar nos primeiros meses e depois dispara.",
+        "threads": "🌸 Dormideira\n🔬 Mimosa pudica\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 As mudas crescem pouco por 2 ou 3 meses e então aceleram, chegando a se estender por 0,5 a 2 m no fim do primeiro ano. Quem sobrevive ao segundo ano cresce bem mais devagar.",
+        "mastodon": "🌸 Dormideira\n🔬 Mimosa pudica\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 As mudas crescem pouco por 2 ou 3 meses e então aceleram, chegando a se estender por 0,5 a 2 m no fim do primeiro ano. Quem sobrevive ao segundo ano cresce bem mais devagar.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌸 Dormideira\n🔬 Mimosa pudica\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 As mudas crescem pouco por 2 ou 3 meses e então aceleram, chegando a se estender por 0,5 a 2 m no fim do primeiro ano. Quem sobrevive ao segundo ano cresce bem mais devagar.\n\n📚 Fontes:\nGlobal Invasive Species Database (IUCN): https://www.iucngisd.org/gisd/pdf.php?sc=1002\n📷 NINA WENÓLI (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    }
+  ],
+  "atualizado_em": "2026-12-10",
+  "inaturalist_taxon_id": 51921,
+  "ids": {
+    "jbrj": "83449",
+    "inaturalist": 51921,
+    "wikidata": "Q148532"
+  }
+}

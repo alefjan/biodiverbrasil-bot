@@ -1,0 +1,562 @@
+{
+  "id": "sabere",
+  "nome": "saberê",
+  "artigo": "o",
+  "cientifico": "Stegastes fuscus",
+  "grupo": "peixe",
+  "emoji": "🐟",
+  "tipo": "conhecida",
+  "outros_nomes": [
+    "donzela-marrom",
+    "castanheta",
+    "donzela-preta",
+    "donzela-café"
+  ],
+  "biomas": [
+    "Marinho-costeiro"
+  ],
+  "endemica_brasil": true,
+  "status_brasil": {
+    "sigla": "LC",
+    "fonte": {
+      "titulo": "ICMBio – Livro Vermelho (via SiBBr)",
+      "url": "https://specieslist.sibbr.gov.br/speciesListItem/list/drt1572557301581"
+    },
+    "nota": "Pouco Preocupante (LC) na avaliação nacional do ICMBio de 2013, registrada no Livro Vermelho (2018), conferida na cópia local da lista do SiBBr (drt1572557301581: 'Stegastes fuscus (Cuvier, 1830)', Brazilian Dusky Damselfish, LC, 2013). Não consta do Anexo I da Portaria GM/MMA 1.667/2026 (peixes e invertebrados aquáticos; no texto extraído, lotes/fotos-tmp/_p1667.txt, só aparecem S. rocasensis, S. sanctipauli e S. trindadensis, todos VU), conferido em 10/12/2026. Endêmica do Brasil (Atlântico Sul Ocidental, costa do Maranhão a Santa Catarina segundo Quadros et al. 2019; o TCC da UNIRIO dá do Rio Grande do Norte a Santa Catarina). Nome: 'saberê' é o nome do Sudeste no Catálogo Taxonômico da Fauna (JBRJ, cópia local); no Nordeste, 'donzela-marrom' e 'donzela-café'. Cuidado: a base mistura a linha de S. trindadensi[s] (VU, endêmica de Trindade) com esta espécie."
+  },
+  "fotos": [
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/716419214/large.jpg",
+      "autor": "Donald Davesne",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/391013425",
+      "largura": 2048,
+      "altura": 1536,
+      "descricao": "Um saberê adulto nadando junto a um coral de pólipos arredondados, visto de lado. O corpo alto e achatado é marrom-alaranjado, com escamas bem marcadas, e o olho tem um contorno amarelo."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/508307258/large.jpg",
+      "autor": "agujaceratops",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/282907309",
+      "largura": 882,
+      "altura": 715,
+      "descricao": "Um saberê marrom-esverdeado, de corpo achatado, nadando sobre o fundo rochoso coberto de algas, entre ouriços-do-mar pretos de espinhos longos."
+    }
+  ],
+  "fatos": [
+    {
+      "id": "sabere-01",
+      "categoria": "comportamento",
+      "curto": "Cultiva um 'jardim' de algas no recife e expulsa outros peixes herbívoros que tentam comer nele.",
+      "longo": "Ao defender o território com agressividade, o saberê afasta os outros herbívoros das algas que crescem ali. É o herbívoro territorial mais abundante dos recifes rasos do Brasil.",
+      "fontes": [
+        {
+          "titulo": "Journal of Fish Biology (Lessa et al., 2026)",
+          "url": "https://orbi.uliege.be/bitstream/2268/348775/1/Stegastes_2026.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Introdução do artigo (J. Fish Biol., DOI 10.1111/jfb.70651, texto extraído do PDF do ORBi): 'most abundant territorial herbivore on shallow reefs along the Brazilian coast' (Chaves et al. 2021); defende o território e exclui outros herbívoros, promovendo algas diversas, criptofauna e produtividade primária (Ferreira et al. 1998) | validador: conferido na fonte (texto do PDF do ORBi); longo reescrito para não repetir o fato 12 (algas e pequena fauna)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/716419214/large.jpg",
+          "alt": "Um saberê adulto nadando junto a um coral de pólipos arredondados, visto de lado. O corpo alto e achatado é marrom-alaranjado, com escamas bem marcadas, e o olho tem um contorno amarelo.\n\nFoto: Donald Davesne (CC BY), via iNaturalist: https://www.inaturalist.org/observations/391013425"
+        },
+        "bluesky": {
+          "principal": "🐟 Saberê\n🔬 Stegastes fuscus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Cultiva um 'jardim' de algas no recife e expulsa outros peixes herbívoros que tentam comer nele.",
+          "resposta": "📚 Fonte: Journal of Fish Biology (Lessa et al., 2026)\nhttps://orbi.uliege.be/bitstream/2268/348775/1/Stegastes_2026.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/49924\n📷 Donald Davesne (CC BY)"
+        },
+        "x": "🐟 Saberê (Stegastes fuscus)\n\n💡 Cultiva um 'jardim' de algas no recife e expulsa outros peixes herbívoros que tentam comer nele.",
+        "threads": "🐟 Saberê\n🔬 Stegastes fuscus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Ao defender o território com agressividade, o saberê afasta os outros herbívoros das algas que crescem ali. É o herbívoro territorial mais abundante dos recifes rasos do Brasil.",
+        "mastodon": "🐟 Saberê\n🔬 Stegastes fuscus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Ao defender o território com agressividade, o saberê afasta os outros herbívoros das algas que crescem ali. É o herbívoro territorial mais abundante dos recifes rasos do Brasil.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Saberê\n🔬 Stegastes fuscus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Ao defender o território com agressividade, o saberê afasta os outros herbívoros das algas que crescem ali. É o herbívoro territorial mais abundante dos recifes rasos do Brasil.\n\n📚 Fontes:\nJournal of Fish Biology (Lessa et al., 2026): https://orbi.uliege.be/bitstream/2268/348775/1/Stegastes_2026.pdf\n📷 Donald Davesne (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "sabere-02",
+      "categoria": "curiosidade",
+      "curto": "Como outras donzelas, produz sons fechando a boca de repente, o que faz os dentes de cima e de baixo se chocarem.",
+      "longo": "Um ligamento ligado à mandíbula funciona como uma corda esticada que fecha a boca de golpe. O resultado são estalos curtos, em pulsos, que machos e fêmeas usam ao defender território.",
+      "fontes": [
+        {
+          "titulo": "Journal of Fish Biology (Lessa et al., 2026)",
+          "url": "https://orbi.uliege.be/bitstream/2268/348775/1/Stegastes_2026.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Introdução (Lessa et al. 2026): em donzelas (Pomacentridae), sons produzidos pelo fechamento rápido da boca, com o ligamento cranio-mandibular agindo como corda tensionada; colisão dos dentes produz sons curtos e pulsados; ambos os sexos emitem sons em defesa do território. O mecanismo é descrito para a família, não medido no saberê"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/508307258/large.jpg",
+          "alt": "Um saberê marrom-esverdeado, de corpo achatado, nadando sobre o fundo rochoso coberto de algas, entre ouriços-do-mar pretos de espinhos longos.\n\nFoto: agujaceratops (CC BY), via iNaturalist: https://www.inaturalist.org/observations/282907309"
+        },
+        "bluesky": {
+          "principal": "🐟 Saberê\n🔬 Stegastes fuscus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Como outras donzelas, produz sons fechando a boca de repente, o que faz os dentes de cima e de baixo se chocarem.",
+          "resposta": "📚 Fonte: Journal of Fish Biology (Lessa et al., 2026)\nhttps://orbi.uliege.be/bitstream/2268/348775/1/Stegastes_2026.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/49924\n📷 agujaceratops (CC BY)"
+        },
+        "x": "🐟 Saberê (Stegastes fuscus)\n\n💡 Como outras donzelas, produz sons fechando a boca de repente, o que faz os dentes de cima e de baixo se chocarem.",
+        "threads": "🐟 Saberê\n🔬 Stegastes fuscus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Um ligamento ligado à mandíbula funciona como uma corda esticada que fecha a boca de golpe. O resultado são estalos curtos, em pulsos, que machos e fêmeas usam ao defender território.",
+        "mastodon": "🐟 Saberê\n🔬 Stegastes fuscus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Um ligamento ligado à mandíbula funciona como uma corda esticada que fecha a boca de golpe. O resultado são estalos curtos, em pulsos, que machos e fêmeas usam ao defender território.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Saberê\n🔬 Stegastes fuscus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Um ligamento ligado à mandíbula funciona como uma corda esticada que fecha a boca de golpe. O resultado são estalos curtos, em pulsos, que machos e fêmeas usam ao defender território.\n\n📚 Fontes:\nJournal of Fish Biology (Lessa et al., 2026): https://orbi.uliege.be/bitstream/2268/348775/1/Stegastes_2026.pdf\n📷 agujaceratops (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "sabere-03",
+      "categoria": "ciencia",
+      "curto": "Os sons de corte são mais longos que os de briga: em média 4 pulsos contra menos de 2, segundo gravações em Arraial do Cabo.",
+      "longo": "Mergulhadores filmaram e gravaram donzelas em 2025. Na corte, os sons duraram cerca de 218 milissegundos; nas perseguições, cerca de 71. A frequência foi parecida, de 280 a 560 Hz: o que muda o recado é o ritmo.",
+      "fontes": [
+        {
+          "titulo": "Journal of Fish Biology (Lessa et al., 2026)",
+          "url": "https://orbi.uliege.be/bitstream/2268/348775/1/Stegastes_2026.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Resultados (Lessa et al. 2026): 'Arraial do Cabo Marine Reserve' (3 costões), jan/fev/dez de 2025, 3-5 m; corte 4,0 pulsos e 218,4 ± 131,2 ms; agonístico 1,8 pulsos e 70,6 ± 73,1 ms; frequência de pico 280-560 Hz, média ~391 Hz em ambos"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/716419214/large.jpg",
+          "alt": "Um saberê adulto nadando junto a um coral de pólipos arredondados, visto de lado. O corpo alto e achatado é marrom-alaranjado, com escamas bem marcadas, e o olho tem um contorno amarelo.\n\nFoto: Donald Davesne (CC BY), via iNaturalist: https://www.inaturalist.org/observations/391013425"
+        },
+        "bluesky": {
+          "principal": "🐟 Saberê\n🔬 Stegastes fuscus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Os sons de corte são mais longos que os de briga: em média 4 pulsos contra menos de 2, segundo gravações em Arraial do Cabo.",
+          "resposta": "📚 Fonte: Journal of Fish Biology (Lessa et al., 2026)\nhttps://orbi.uliege.be/bitstream/2268/348775/1/Stegastes_2026.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/49924\n📷 Donald Davesne (CC BY)"
+        },
+        "x": "🐟 Saberê (Stegastes fuscus)\n\n💡 Os sons de corte são mais longos que os de briga: em média 4 pulsos contra menos de 2, segundo gravações em Arraial do Cabo.",
+        "threads": "🐟 Saberê\n🔬 Stegastes fuscus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Mergulhadores filmaram e gravaram donzelas em 2025. Na corte, os sons duraram cerca de 218 milissegundos; nas perseguições, cerca de 71. A frequência foi parecida, de 280 a 560 Hz: o que muda o recado é o ritmo.",
+        "mastodon": "🐟 Saberê\n🔬 Stegastes fuscus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Mergulhadores filmaram e gravaram donzelas em 2025. Na corte, os sons duraram cerca de 218 milissegundos; nas perseguições, cerca de 71. A frequência foi parecida, de 280 a 560 Hz: o que muda o recado é o ritmo.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Saberê\n🔬 Stegastes fuscus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Mergulhadores filmaram e gravaram donzelas em 2025. Na corte, os sons duraram cerca de 218 milissegundos; nas perseguições, cerca de 71. A frequência foi parecida, de 280 a 560 Hz: o que muda o recado é o ritmo.\n\n📚 Fontes:\nJournal of Fish Biology (Lessa et al., 2026): https://orbi.uliege.be/bitstream/2268/348775/1/Stegastes_2026.pdf\n📷 Donald Davesne (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "sabere-04",
+      "categoria": "reproducao",
+      "curto": "Quem cuida dos ovos é o pai: ele guarda e abana a desova, colada numa pedra limpa dentro do território.",
+      "longo": "Num estudo no litoral norte de São Paulo, os machos mantiveram o mesmo tempo de defesa do território antes e depois da postura, enquanto as fêmeas passaram mais tempo se alimentando. Em outra donzela da região, a Chromis multilineata, o cuidado do pai é bem mais curto.",
+      "fontes": [
+        {
+          "titulo": "Lat. Am. J. Aquat. Res. (Bessa & Sabino, 2012)",
+          "url": "https://www.redalyc.org/pdf/1750/175024097013.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Bessa & Sabino 2012 (Lat. Am. J. Aquat. Res. 40(1): 134-141), resumo e texto do PDF da Redalyc: machos cortejam, fecundam e guardam os ovos; S. fuscus guarda e abana os ovos, ao contrário de C. multilineata; desovas conspícuas em rocha limpa defendida; tempo de territorialidade igual antes e depois dos ovos; fêmeas forrageiam mais; cuidado paterno mais longo que em C. multilineata"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/508307258/large.jpg",
+          "alt": "Um saberê marrom-esverdeado, de corpo achatado, nadando sobre o fundo rochoso coberto de algas, entre ouriços-do-mar pretos de espinhos longos.\n\nFoto: agujaceratops (CC BY), via iNaturalist: https://www.inaturalist.org/observations/282907309"
+        },
+        "bluesky": {
+          "principal": "🐟 Saberê\n🔬 Stegastes fuscus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Quem cuida dos ovos é o pai: ele guarda e abana a desova, colada numa pedra limpa dentro do território.",
+          "resposta": "📚 Fonte: Lat. Am. J. Aquat. Res. (Bessa & Sabino, 2012)\nhttps://www.redalyc.org/pdf/1750/175024097013.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/49924\n📷 agujaceratops (CC BY)"
+        },
+        "x": "🐟 Saberê (Stegastes fuscus)\n\n💡 Quem cuida dos ovos é o pai: ele guarda e abana a desova, colada numa pedra limpa dentro do território.",
+        "threads": "🐟 Saberê\n🔬 Stegastes fuscus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Num estudo no litoral norte de São Paulo, os machos mantiveram o mesmo tempo de defesa do território antes e depois da postura, enquanto as fêmeas passaram mais tempo se alimentando. Em outra donzela da região, a Chromis multilineata, o cuidado do pai é bem mais curto.",
+        "mastodon": "🐟 Saberê\n🔬 Stegastes fuscus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Num estudo no litoral norte de São Paulo, os machos mantiveram o mesmo tempo de defesa do território antes e depois da postura, enquanto as fêmeas passaram mais tempo se alimentando. Em outra donzela da região, a Chromis multilineata, o cuidado do pai é bem mais curto.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Saberê\n🔬 Stegastes fuscus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Num estudo no litoral norte de São Paulo, os machos mantiveram o mesmo tempo de defesa do território antes e depois da postura, enquanto as fêmeas passaram mais tempo se alimentando. Em outra donzela da região, a Chromis multilineata, o cuidado do pai é bem mais curto.\n\n📚 Fontes:\nLat. Am. J. Aquat. Res. (Bessa & Sabino, 2012): https://www.redalyc.org/pdf/1750/175024097013.pdf\n📷 agujaceratops (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "sabere-05",
+      "categoria": "habitat",
+      "curto": "Só existe no Brasil: vive em recifes e costões rasos do litoral, do Nordeste até Santa Catarina.",
+      "longo": "Fica em águas com menos de 8 m de profundidade, tanto em costões de pedra quanto em recifes formados por seres vivos. É abundante na maior parte dos ambientes recifais da costa.",
+      "fontes": [
+        {
+          "titulo": "Marine Biology (Quadros et al., 2019)",
+          "url": "https://blumsteinlab.eeb.ucla.edu/wp-content/uploads/sites/104/2019/04/Quadros_etal_2019_MarineBiol.pdf"
+        },
+        {
+          "titulo": "UNIRIO (Lupinacci, 2019)",
+          "url": "https://www.unirio.br/ccbs/ibio/cursos/cienciasambientais/monografias-do-curso-de-ciencias-ambientais/MonografiaVictorFinal.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Quadros et al. 2019 (Mar. Biol. 166:65), texto do PDF: damselfish endêmico do Atlântico Sul Ocidental, do Maranhão a Santa Catarina (Sampaio & Nottingham 2008), águas rasas (< 8 m), recifes rochosos e biogênicos, abundante. TCC UNIRIO 2019: endêmica da Província Brasileira, do RN a SC (Ferreira et al. 2004). Por causa da divergência no limite norte, o curto diz só 'do Nordeste'"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/716419214/large.jpg",
+          "alt": "Um saberê adulto nadando junto a um coral de pólipos arredondados, visto de lado. O corpo alto e achatado é marrom-alaranjado, com escamas bem marcadas, e o olho tem um contorno amarelo.\n\nFoto: Donald Davesne (CC BY), via iNaturalist: https://www.inaturalist.org/observations/391013425"
+        },
+        "bluesky": {
+          "principal": "🐟 Saberê\n🔬 Stegastes fuscus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Só existe no Brasil: vive em recifes e costões rasos do litoral, do Nordeste até Santa Catarina.",
+          "resposta": "📚 Fonte: Marine Biology (Quadros et al., 2019)\nhttps://blumsteinlab.eeb.ucla.edu/wp-content/uploads/sites/104/2019/04/Quadros_etal_2019_MarineBiol.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/49924\n📷 Donald Davesne (CC BY)"
+        },
+        "x": "🐟 Saberê (Stegastes fuscus)\n\n💡 Só existe no Brasil: vive em recifes e costões rasos do litoral, do Nordeste até Santa Catarina.",
+        "threads": "🐟 Saberê\n🔬 Stegastes fuscus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Fica em águas com menos de 8 m de profundidade, tanto em costões de pedra quanto em recifes formados por seres vivos. É abundante na maior parte dos ambientes recifais da costa.",
+        "mastodon": "🐟 Saberê\n🔬 Stegastes fuscus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Fica em águas com menos de 8 m de profundidade, tanto em costões de pedra quanto em recifes formados por seres vivos. É abundante na maior parte dos ambientes recifais da costa.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Saberê\n🔬 Stegastes fuscus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Fica em águas com menos de 8 m de profundidade, tanto em costões de pedra quanto em recifes formados por seres vivos. É abundante na maior parte dos ambientes recifais da costa.\n\n📚 Fontes:\nMarine Biology (Quadros et al., 2019): https://blumsteinlab.eeb.ucla.edu/wp-content/uploads/sites/104/2019/04/Quadros_etal_2019_MarineBiol.pdf\nUNIRIO (Lupinacci, 2019): https://www.unirio.br/ccbs/ibio/cursos/cienciasambientais/monografias-do-curso-de-ciencias-ambientais/MonografiaVictorFinal.pdf\n📷 Donald Davesne (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "sabere-06",
+      "categoria": "comportamento",
+      "curto": "Não ataca qualquer um: em Arraial do Cabo, perseguia sobretudo peixes que disputam comida e espaço com ele.",
+      "longo": "Sargentinhos, peixes-cirurgião e o peixe-borboleta-listrado foram os mais atacados; espécies de outros nichos, como baiacus e budiões, eram toleradas. Reconhecer quem é ameaça de verdade economiza energia, concluiu o estudo.",
+      "fontes": [
+        {
+          "titulo": "UNIRIO (Lupinacci, 2019)",
+          "url": "https://www.unirio.br/ccbs/ibio/cursos/cienciasambientais/monografias-do-curso-de-ciencias-ambientais/MonografiaVictorFinal.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "TCC de Victor Lupinacci (UNIRIO, 2019), resumo: Praia do Forno, Arraial do Cabo, 25 indivíduos; agonísticas: Abudefduf saxatilis, Acanthurus bahianus, A. chirurgus, Chaetodon striatus, Diplodus argenteus; toleradas: Haemulon aurolineatum, H. steindachneri, Halichoeres poeyi, Sphoeroides spengleri e o próprio S. fuscus; competição por alimento ou hábitat; seletividade = baixo custo energético. Os nomes populares (sargentinho, cirurgião, peixe-borboleta, baiacu, budião) são meus: conferir | validador: nomes conferidos na cópia local do Catálogo Taxonômico da Fauna do Brasil (fontes/base/jbrj.jsonl): sargentinho (Abudefduf saxatilis), peixe-cirurgião (Acanthurus), peixe-borboleta-listrado (Chaetodon striatus), budião (Halichoeres poeyi); Sphoeroides spengleri não está na cópia, e baiacu é o nome geral do grupo. O TCC não foi reaberto"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/508307258/large.jpg",
+          "alt": "Um saberê marrom-esverdeado, de corpo achatado, nadando sobre o fundo rochoso coberto de algas, entre ouriços-do-mar pretos de espinhos longos.\n\nFoto: agujaceratops (CC BY), via iNaturalist: https://www.inaturalist.org/observations/282907309"
+        },
+        "bluesky": {
+          "principal": "🐟 Saberê\n🔬 Stegastes fuscus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Não ataca qualquer um: em Arraial do Cabo, perseguia sobretudo peixes que disputam comida e espaço com ele.",
+          "resposta": "📚 Fonte: UNIRIO (Lupinacci, 2019)\nhttps://www.unirio.br/ccbs/ibio/cursos/cienciasambientais/monografias-do-curso-de-ciencias-ambientais/MonografiaVictorFinal.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/49924\n📷 agujaceratops (CC BY)"
+        },
+        "x": "🐟 Saberê (Stegastes fuscus)\n\n💡 Não ataca qualquer um: em Arraial do Cabo, perseguia sobretudo peixes que disputam comida e espaço com ele.",
+        "threads": "🐟 Saberê\n🔬 Stegastes fuscus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Sargentinhos, peixes-cirurgião e o peixe-borboleta-listrado foram os mais atacados; espécies de outros nichos, como baiacus e budiões, eram toleradas. Reconhecer quem é ameaça de verdade economiza energia, concluiu o estudo.",
+        "mastodon": "🐟 Saberê\n🔬 Stegastes fuscus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Sargentinhos, peixes-cirurgião e o peixe-borboleta-listrado foram os mais atacados; espécies de outros nichos, como baiacus e budiões, eram toleradas. Reconhecer quem é ameaça de verdade economiza energia, concluiu o estudo.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Saberê\n🔬 Stegastes fuscus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Sargentinhos, peixes-cirurgião e o peixe-borboleta-listrado foram os mais atacados; espécies de outros nichos, como baiacus e budiões, eram toleradas. Reconhecer quem é ameaça de verdade economiza energia, concluiu o estudo.\n\n📚 Fontes:\nUNIRIO (Lupinacci, 2019): https://www.unirio.br/ccbs/ibio/cursos/cienciasambientais/monografias-do-curso-de-ciencias-ambientais/MonografiaVictorFinal.pdf\n📷 agujaceratops (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "sabere-07",
+      "categoria": "reproducao",
+      "curto": "Na corte, dá saltos bruscos, treme o corpo e nada lado a lado com o parceiro, às vezes mudando de cor.",
+      "longo": "Gravações em Arraial do Cabo mostraram quatro comportamentos ligados à corte: saltos de sinalização, tremores do corpo, nado lado a lado e grupos de três ou mais peixes nadando em círculos, muitas vezes com mudanças passageiras de cor.",
+      "fontes": [
+        {
+          "titulo": "Journal of Fish Biology (Lessa et al., 2026)",
+          "url": "https://orbi.uliege.be/bitstream/2268/348775/1/Stegastes_2026.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Resultados (Lessa et al. 2026): contexto reprodutivo com signal jumps, body quivering, side-by-side swimming e grouping (três ou mais indivíduos, movimentos sincronizados ou circulares, mudança transitória de cor)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/716419214/large.jpg",
+          "alt": "Um saberê adulto nadando junto a um coral de pólipos arredondados, visto de lado. O corpo alto e achatado é marrom-alaranjado, com escamas bem marcadas, e o olho tem um contorno amarelo.\n\nFoto: Donald Davesne (CC BY), via iNaturalist: https://www.inaturalist.org/observations/391013425"
+        },
+        "bluesky": {
+          "principal": "🐟 Saberê\n🔬 Stegastes fuscus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Na corte, dá saltos bruscos, treme o corpo e nada lado a lado com o parceiro, às vezes mudando de cor.",
+          "resposta": "📚 Fonte: Journal of Fish Biology (Lessa et al., 2026)\nhttps://orbi.uliege.be/bitstream/2268/348775/1/Stegastes_2026.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/49924\n📷 Donald Davesne (CC BY)"
+        },
+        "x": "🐟 Saberê (Stegastes fuscus)\n\n💡 Na corte, dá saltos bruscos, treme o corpo e nada lado a lado com o parceiro, às vezes mudando de cor.",
+        "threads": "🐟 Saberê\n🔬 Stegastes fuscus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Gravações em Arraial do Cabo mostraram quatro comportamentos ligados à corte: saltos de sinalização, tremores do corpo, nado lado a lado e grupos de três ou mais peixes nadando em círculos, muitas vezes com mudanças passageiras de cor.",
+        "mastodon": "🐟 Saberê\n🔬 Stegastes fuscus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Gravações em Arraial do Cabo mostraram quatro comportamentos ligados à corte: saltos de sinalização, tremores do corpo, nado lado a lado e grupos de três ou mais peixes nadando em círculos, muitas vezes com mudanças passageiras de cor.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Saberê\n🔬 Stegastes fuscus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Gravações em Arraial do Cabo mostraram quatro comportamentos ligados à corte: saltos de sinalização, tremores do corpo, nado lado a lado e grupos de três ou mais peixes nadando em círculos, muitas vezes com mudanças passageiras de cor.\n\n📚 Fontes:\nJournal of Fish Biology (Lessa et al., 2026): https://orbi.uliege.be/bitstream/2268/348775/1/Stegastes_2026.pdf\n📷 Donald Davesne (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "sabere-08",
+      "categoria": "habitat",
+      "curto": "Cada saberê defende um pedaço de recife de cerca de 1,7 m², em média, onde come, se esconde e faz o ninho.",
+      "longo": "Num recife da Baía de Todos os Santos, em Salvador (BA), os territórios de 90 peixes variaram de 0,25 a 3,9 m². O território oferece espaço para o ninho, abrigo contra predadores e alimento.",
+      "fontes": [
+        {
+          "titulo": "Marine Biology (Quadros et al., 2019)",
+          "url": "https://blumsteinlab.eeb.ucla.edu/wp-content/uploads/sites/104/2019/04/Quadros_etal_2019_MarineBiol.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Quadros et al. 2019: praia de Boa Viagem, Baía de Todos os Santos, Salvador; territórios 1,71 ± 0,83 m² (0,25-3,89; N = 90); território dá espaço para ninhos, abrigo contra predadores e alimento"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/508307258/large.jpg",
+          "alt": "Um saberê marrom-esverdeado, de corpo achatado, nadando sobre o fundo rochoso coberto de algas, entre ouriços-do-mar pretos de espinhos longos.\n\nFoto: agujaceratops (CC BY), via iNaturalist: https://www.inaturalist.org/observations/282907309"
+        },
+        "bluesky": {
+          "principal": "🐟 Saberê\n🔬 Stegastes fuscus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Cada saberê defende um pedaço de recife de cerca de 1,7 m², em média, onde come, se esconde e faz o ninho.",
+          "resposta": "📚 Fonte: Marine Biology (Quadros et al., 2019)\nhttps://blumsteinlab.eeb.ucla.edu/wp-content/uploads/sites/104/2019/04/Quadros_etal_2019_MarineBiol.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/49924\n📷 agujaceratops (CC BY)"
+        },
+        "x": "🐟 Saberê (Stegastes fuscus)\n\n💡 Cada saberê defende um pedaço de recife de cerca de 1,7 m², em média, onde come, se esconde e faz o ninho.",
+        "threads": "🐟 Saberê\n🔬 Stegastes fuscus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Num recife da Baía de Todos os Santos, em Salvador (BA), os territórios de 90 peixes variaram de 0,25 a 3,9 m². O território oferece espaço para o ninho, abrigo contra predadores e alimento.",
+        "mastodon": "🐟 Saberê\n🔬 Stegastes fuscus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Num recife da Baía de Todos os Santos, em Salvador (BA), os territórios de 90 peixes variaram de 0,25 a 3,9 m². O território oferece espaço para o ninho, abrigo contra predadores e alimento.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Saberê\n🔬 Stegastes fuscus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Num recife da Baía de Todos os Santos, em Salvador (BA), os territórios de 90 peixes variaram de 0,25 a 3,9 m². O território oferece espaço para o ninho, abrigo contra predadores e alimento.\n\n📚 Fontes:\nMarine Biology (Quadros et al., 2019): https://blumsteinlab.eeb.ucla.edu/wp-content/uploads/sites/104/2019/04/Quadros_etal_2019_MarineBiol.pdf\n📷 agujaceratops (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "sabere-09",
+      "categoria": "comportamento",
+      "curto": "Diante de uma garoupa de mentira, fugiu quando ela chegou a uns 35 cm, e deixou chegar mais perto onde o recife tem mais frestas.",
+      "longo": "Pesquisadores em Salvador aproximaram de 90 peixes uma réplica de garoupa de 30 cm. Em territórios mais irregulares, cheios de reentrâncias, os saberês toleraram o modelo mais perto, talvez porque ali há mais esconderijos.",
+      "fontes": [
+        {
+          "titulo": "Marine Biology (Quadros et al., 2019)",
+          "url": "https://blumsteinlab.eeb.ucla.edu/wp-content/uploads/sites/104/2019/04/Quadros_etal_2019_MarineBiol.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Quadros et al. 2019: modelo de garoupa (Epinephelus) de 30 cm a ~0,7 m/s; distância de fuga média 35,5 ± 13,03 cm (19-80; N = 90); toleraram aproximação maior com o aumento da rugosidade (p = 0,04); mais refúgios em ambientes complexos"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/716419214/large.jpg",
+          "alt": "Um saberê adulto nadando junto a um coral de pólipos arredondados, visto de lado. O corpo alto e achatado é marrom-alaranjado, com escamas bem marcadas, e o olho tem um contorno amarelo.\n\nFoto: Donald Davesne (CC BY), via iNaturalist: https://www.inaturalist.org/observations/391013425"
+        },
+        "bluesky": {
+          "principal": "🐟 Saberê\n🔬 Stegastes fuscus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Diante de uma garoupa de mentira, fugiu quando ela chegou a uns 35 cm, e deixou chegar mais perto onde o recife tem mais frestas.",
+          "resposta": "📚 Fonte: Marine Biology (Quadros et al., 2019)\nhttps://blumsteinlab.eeb.ucla.edu/wp-content/uploads/sites/104/2019/04/Quadros_etal_2019_MarineBiol.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/49924\n📷 Donald Davesne (CC BY)"
+        },
+        "x": "🐟 Saberê (Stegastes fuscus)\n\n💡 Diante de uma garoupa de mentira, fugiu quando ela chegou a uns 35 cm, e deixou chegar mais perto onde o recife tem mais frestas.",
+        "threads": "🐟 Saberê\n🔬 Stegastes fuscus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Pesquisadores em Salvador aproximaram de 90 peixes uma réplica de garoupa de 30 cm. Em territórios mais irregulares, cheios de reentrâncias, os saberês toleraram o modelo mais perto, talvez porque ali há mais esconderijos.",
+        "mastodon": "🐟 Saberê\n🔬 Stegastes fuscus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Pesquisadores em Salvador aproximaram de 90 peixes uma réplica de garoupa de 30 cm. Em territórios mais irregulares, cheios de reentrâncias, os saberês toleraram o modelo mais perto, talvez porque ali há mais esconderijos.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Saberê\n🔬 Stegastes fuscus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Pesquisadores em Salvador aproximaram de 90 peixes uma réplica de garoupa de 30 cm. Em territórios mais irregulares, cheios de reentrâncias, os saberês toleraram o modelo mais perto, talvez porque ali há mais esconderijos.\n\n📚 Fontes:\nMarine Biology (Quadros et al., 2019): https://blumsteinlab.eeb.ucla.edu/wp-content/uploads/sites/104/2019/04/Quadros_etal_2019_MarineBiol.pdf\n📷 Donald Davesne (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "sabere-10",
+      "categoria": "conservacao",
+      "curto": "Em laboratório, peixes mantidos a 34 °C ficaram menos agressivos que a 28 °C, um sinal de como o aquecimento do mar pode afetá-los.",
+      "longo": "Os peixes foram testados diante de um espelho, que imita um rival. Os mais agressivos estavam a 28 °C em ambiente complexo. Para os autores, mudanças de comportamento ajudam a medir o impacto das mudanças climáticas nos recifes.",
+      "fontes": [
+        {
+          "titulo": "PLOS ONE (Silva-Pinto et al., 2020)",
+          "url": "https://doi.org/10.1371/journal.pone.0235389"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Resumo de da Silva-Pinto et al. 2020 (PLOS ONE 15: e0235389), lido pela API da Europe PMC (PMC7326182): temperaturas de 28 e 34 °C e complexidade alta/baixa, teste do espelho; peixes a 28 °C em alta complexidade mais agressivos que a 34 °C e em baixa complexidade; espécie-chave pela jardinagem e territorialidade"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/508307258/large.jpg",
+          "alt": "Um saberê marrom-esverdeado, de corpo achatado, nadando sobre o fundo rochoso coberto de algas, entre ouriços-do-mar pretos de espinhos longos.\n\nFoto: agujaceratops (CC BY), via iNaturalist: https://www.inaturalist.org/observations/282907309"
+        },
+        "bluesky": {
+          "principal": "🐟 Saberê\n🔬 Stegastes fuscus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Em laboratório, peixes mantidos a 34 °C ficaram menos agressivos que a 28 °C, um sinal de como o aquecimento do mar pode afetá-los.",
+          "resposta": "📚 Fonte: PLOS ONE (Silva-Pinto et al., 2020)\nhttps://doi.org/10.1371/journal.pone.0235389\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/49924\n📷 agujaceratops (CC BY)"
+        },
+        "x": "🐟 Saberê (Stegastes fuscus)\n\n💡 Em laboratório, peixes mantidos a 34 °C ficaram menos agressivos que a 28 °C, um sinal de como o aquecimento do mar pode afetá-los.",
+        "threads": "🐟 Saberê\n🔬 Stegastes fuscus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Os peixes foram testados diante de um espelho, que imita um rival. Os mais agressivos estavam a 28 °C em ambiente complexo. Para os autores, mudanças de comportamento ajudam a medir o impacto das mudanças climáticas nos recifes.",
+        "mastodon": "🐟 Saberê\n🔬 Stegastes fuscus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Os peixes foram testados diante de um espelho, que imita um rival. Os mais agressivos estavam a 28 °C em ambiente complexo. Para os autores, mudanças de comportamento ajudam a medir o impacto das mudanças climáticas nos recifes.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Saberê\n🔬 Stegastes fuscus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Os peixes foram testados diante de um espelho, que imita um rival. Os mais agressivos estavam a 28 °C em ambiente complexo. Para os autores, mudanças de comportamento ajudam a medir o impacto das mudanças climáticas nos recifes.\n\n📚 Fontes:\nPLOS ONE (Silva-Pinto et al., 2020): https://doi.org/10.1371/journal.pone.0235389\n📷 agujaceratops (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "sabere-11",
+      "categoria": "aparencia",
+      "curto": "Mede no máximo uns 15 cm, e a cor muda com a idade: os jovens, de até 7 cm, têm outro padrão de cores.",
+      "longo": "Em estudos de campo, os pesquisadores usam o tamanho para separar jovens e adultos, porque a mudança de tamanho acompanha a mudança na coloração.",
+      "fontes": [
+        {
+          "titulo": "Marine Biology (Quadros et al., 2019)",
+          "url": "https://blumsteinlab.eeb.ucla.edu/wp-content/uploads/sites/104/2019/04/Quadros_etal_2019_MarineBiol.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Quadros et al. 2019: no máximo 15 cm; variam de cor conforme a idade (Menegatti et al. 2003); até 7 cm = juvenis, > 7 cm = adultos, o que se correlaciona com diferenças no padrão de cor"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/716419214/large.jpg",
+          "alt": "Um saberê adulto nadando junto a um coral de pólipos arredondados, visto de lado. O corpo alto e achatado é marrom-alaranjado, com escamas bem marcadas, e o olho tem um contorno amarelo.\n\nFoto: Donald Davesne (CC BY), via iNaturalist: https://www.inaturalist.org/observations/391013425"
+        },
+        "bluesky": {
+          "principal": "🐟 Saberê\n🔬 Stegastes fuscus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Mede no máximo uns 15 cm, e a cor muda com a idade: os jovens, de até 7 cm, têm outro padrão de cores.",
+          "resposta": "📚 Fonte: Marine Biology (Quadros et al., 2019)\nhttps://blumsteinlab.eeb.ucla.edu/wp-content/uploads/sites/104/2019/04/Quadros_etal_2019_MarineBiol.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/49924\n📷 Donald Davesne (CC BY)"
+        },
+        "x": "🐟 Saberê (Stegastes fuscus)\n\n💡 Mede no máximo uns 15 cm, e a cor muda com a idade: os jovens, de até 7 cm, têm outro padrão de cores.",
+        "threads": "🐟 Saberê\n🔬 Stegastes fuscus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Em estudos de campo, os pesquisadores usam o tamanho para separar jovens e adultos, porque a mudança de tamanho acompanha a mudança na coloração.",
+        "mastodon": "🐟 Saberê\n🔬 Stegastes fuscus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Em estudos de campo, os pesquisadores usam o tamanho para separar jovens e adultos, porque a mudança de tamanho acompanha a mudança na coloração.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Saberê\n🔬 Stegastes fuscus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Em estudos de campo, os pesquisadores usam o tamanho para separar jovens e adultos, porque a mudança de tamanho acompanha a mudança na coloração.\n\n📚 Fontes:\nMarine Biology (Quadros et al., 2019): https://blumsteinlab.eeb.ucla.edu/wp-content/uploads/sites/104/2019/04/Quadros_etal_2019_MarineBiol.pdf\n📷 Donald Davesne (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "sabere-12",
+      "categoria": "papel-ecologico",
+      "curto": "É considerado espécie-chave: os territórios dele mudam as algas do fundo e dão abrigo e comida a pequenos invertebrados.",
+      "longo": "Ao manter e defender bancos de algas, o saberê influencia a estrutura do fundo e a diversidade de vida nos recifes e costões. Um papel tão grande para um peixe tão pequeno é o que faz dele uma espécie-chave.",
+      "fontes": [
+        {
+          "titulo": "Marine Biology (Quadros et al., 2019)",
+          "url": "https://blumsteinlab.eeb.ucla.edu/wp-content/uploads/sites/104/2019/04/Quadros_etal_2019_MarineBiol.pdf"
+        },
+        {
+          "titulo": "UNIRIO (Lupinacci, 2019)",
+          "url": "https://www.unirio.br/ccbs/ibio/cursos/cienciasambientais/monografias-do-curso-de-ciencias-ambientais/MonografiaVictorFinal.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Quadros et al. 2019: territórios influenciam diversidade e biomassa de algas e dão esconderijo e alimento a mesoinvertebrados (Ferreira et al. 1998). TCC UNIRIO: 'a espécie chave S. fuscus'; bancos de algas mantidos por comportamento de jardinagem, papel de espécie-chave na estrutura bentônica"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/508307258/large.jpg",
+          "alt": "Um saberê marrom-esverdeado, de corpo achatado, nadando sobre o fundo rochoso coberto de algas, entre ouriços-do-mar pretos de espinhos longos.\n\nFoto: agujaceratops (CC BY), via iNaturalist: https://www.inaturalist.org/observations/282907309"
+        },
+        "bluesky": {
+          "principal": "🐟 Saberê\n🔬 Stegastes fuscus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 É considerado espécie-chave: os territórios dele mudam as algas do fundo e dão abrigo e comida a pequenos invertebrados.",
+          "resposta": "📚 Fonte: Marine Biology (Quadros et al., 2019)\nhttps://blumsteinlab.eeb.ucla.edu/wp-content/uploads/sites/104/2019/04/Quadros_etal_2019_MarineBiol.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/49924\n📷 agujaceratops (CC BY)"
+        },
+        "x": "🐟 Saberê (Stegastes fuscus)\n\n💡 É considerado espécie-chave: os territórios dele mudam as algas do fundo e dão abrigo e comida a pequenos invertebrados.",
+        "threads": "🐟 Saberê\n🔬 Stegastes fuscus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Ao manter e defender bancos de algas, o saberê influencia a estrutura do fundo e a diversidade de vida nos recifes e costões. Um papel tão grande para um peixe tão pequeno é o que faz dele uma espécie-chave.",
+        "mastodon": "🐟 Saberê\n🔬 Stegastes fuscus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Ao manter e defender bancos de algas, o saberê influencia a estrutura do fundo e a diversidade de vida nos recifes e costões. Um papel tão grande para um peixe tão pequeno é o que faz dele uma espécie-chave.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Saberê\n🔬 Stegastes fuscus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Ao manter e defender bancos de algas, o saberê influencia a estrutura do fundo e a diversidade de vida nos recifes e costões. Um papel tão grande para um peixe tão pequeno é o que faz dele uma espécie-chave.\n\n📚 Fontes:\nMarine Biology (Quadros et al., 2019): https://blumsteinlab.eeb.ucla.edu/wp-content/uploads/sites/104/2019/04/Quadros_etal_2019_MarineBiol.pdf\nUNIRIO (Lupinacci, 2019): https://www.unirio.br/ccbs/ibio/cursos/cienciasambientais/monografias-do-curso-de-ciencias-ambientais/MonografiaVictorFinal.pdf\n📷 agujaceratops (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "sabere-13",
+      "categoria": "alimentacao",
+      "curto": "Herbívoro e ativo de dia, passa o tempo patrulhando o território e beliscando algas numa área bem pequena.",
+      "longo": "Por depender das algas do próprio território, ele expulsa intrusos que entram ali. Nas observações de campo, cada peixe se envolveu em média em cerca de 3 interações agressivas a cada 5 minutos.",
+      "fontes": [
+        {
+          "titulo": "Marine Biology (Quadros et al., 2019)",
+          "url": "https://blumsteinlab.eeb.ucla.edu/wp-content/uploads/sites/104/2019/04/Quadros_etal_2019_MarineBiol.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Quadros et al. 2019: herbívoros diurnos extremamente territoriais, que patrulham e expulsam intrusos; forrageiam em áreas restritas (Ferreira et al. 1998); média de 3,2 ± 3,1 interações agonísticas em 5 min (0-13; 286 interações em 90 peixes)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/716419214/large.jpg",
+          "alt": "Um saberê adulto nadando junto a um coral de pólipos arredondados, visto de lado. O corpo alto e achatado é marrom-alaranjado, com escamas bem marcadas, e o olho tem um contorno amarelo.\n\nFoto: Donald Davesne (CC BY), via iNaturalist: https://www.inaturalist.org/observations/391013425"
+        },
+        "bluesky": {
+          "principal": "🐟 Saberê\n🔬 Stegastes fuscus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Herbívoro e ativo de dia, passa o tempo patrulhando o território e beliscando algas numa área bem pequena.",
+          "resposta": "📚 Fonte: Marine Biology (Quadros et al., 2019)\nhttps://blumsteinlab.eeb.ucla.edu/wp-content/uploads/sites/104/2019/04/Quadros_etal_2019_MarineBiol.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/49924\n📷 Donald Davesne (CC BY)"
+        },
+        "x": "🐟 Saberê (Stegastes fuscus)\n\n💡 Herbívoro e ativo de dia, passa o tempo patrulhando o território e beliscando algas numa área bem pequena.",
+        "threads": "🐟 Saberê\n🔬 Stegastes fuscus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Por depender das algas do próprio território, ele expulsa intrusos que entram ali. Nas observações de campo, cada peixe se envolveu em média em cerca de 3 interações agressivas a cada 5 minutos.",
+        "mastodon": "🐟 Saberê\n🔬 Stegastes fuscus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Por depender das algas do próprio território, ele expulsa intrusos que entram ali. Nas observações de campo, cada peixe se envolveu em média em cerca de 3 interações agressivas a cada 5 minutos.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Saberê\n🔬 Stegastes fuscus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Por depender das algas do próprio território, ele expulsa intrusos que entram ali. Nas observações de campo, cada peixe se envolveu em média em cerca de 3 interações agressivas a cada 5 minutos.\n\n📚 Fontes:\nMarine Biology (Quadros et al., 2019): https://blumsteinlab.eeb.ucla.edu/wp-content/uploads/sites/104/2019/04/Quadros_etal_2019_MarineBiol.pdf\n📷 Donald Davesne (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "sabere-14",
+      "categoria": "conservacao",
+      "curto": "Donzelas brasileiras, a família do saberê, são vendidas para aquários: no Ceará, 6.800 foram comercializadas em cinco anos.",
+      "longo": "O número se refere a peixes da família das donzelas negociados entre janeiro de 1995 e novembro de 2000 só no Ceará. No Brasil são conhecidas 14 espécies dessa família.",
+      "fontes": [
+        {
+          "titulo": "Lat. Am. J. Aquat. Res. (Bessa & Sabino, 2012)",
+          "url": "https://www.redalyc.org/pdf/1750/175024097013.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Bessa & Sabino 2012, Introdução: no Brasil 4 gêneros e 14 espécies de Pomacentridae (Moura & Menezes 2003); exploradas para aquarismo, 6.800 indivíduos comercializados no Ceará de jan/1995 a nov/2000 (Monteiro-Neto et al. 2003). O dado é da família, não só do saberê"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/508307258/large.jpg",
+          "alt": "Um saberê marrom-esverdeado, de corpo achatado, nadando sobre o fundo rochoso coberto de algas, entre ouriços-do-mar pretos de espinhos longos.\n\nFoto: agujaceratops (CC BY), via iNaturalist: https://www.inaturalist.org/observations/282907309"
+        },
+        "bluesky": {
+          "principal": "🐟 Saberê\n🔬 Stegastes fuscus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Donzelas brasileiras, a família do saberê, são vendidas para aquários: no Ceará, 6.800 foram comercializadas em cinco anos.",
+          "resposta": "📚 Fonte: Lat. Am. J. Aquat. Res. (Bessa & Sabino, 2012)\nhttps://www.redalyc.org/pdf/1750/175024097013.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/49924\n📷 agujaceratops (CC BY)"
+        },
+        "x": "🐟 Saberê (Stegastes fuscus)\n\n💡 Donzelas brasileiras, a família do saberê, são vendidas para aquários: no Ceará, 6.800 foram comercializadas em cinco anos.",
+        "threads": "🐟 Saberê\n🔬 Stegastes fuscus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 O número se refere a peixes da família das donzelas negociados entre janeiro de 1995 e novembro de 2000 só no Ceará. No Brasil são conhecidas 14 espécies dessa família.",
+        "mastodon": "🐟 Saberê\n🔬 Stegastes fuscus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 O número se refere a peixes da família das donzelas negociados entre janeiro de 1995 e novembro de 2000 só no Ceará. No Brasil são conhecidas 14 espécies dessa família.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Saberê\n🔬 Stegastes fuscus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 O número se refere a peixes da família das donzelas negociados entre janeiro de 1995 e novembro de 2000 só no Ceará. No Brasil são conhecidas 14 espécies dessa família.\n\n📚 Fontes:\nLat. Am. J. Aquat. Res. (Bessa & Sabino, 2012): https://www.redalyc.org/pdf/1750/175024097013.pdf\n📷 agujaceratops (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "sabere-15",
+      "categoria": "comportamento",
+      "curto": "Costuma tolerar os vizinhos da própria espécie, talvez porque reconhece quem já enfrentou muitas vezes.",
+      "longo": "No estudo em Arraial do Cabo, outros saberês estavam entre os peixes menos atacados. Para o autor, os donos de território provavelmente reconhecem os intrusos com quem já interagiram repetidas vezes, e assim gastam menos energia.",
+      "fontes": [
+        {
+          "titulo": "UNIRIO (Lupinacci, 2019)",
+          "url": "https://www.unirio.br/ccbs/ibio/cursos/cienciasambientais/monografias-do-curso-de-ciencias-ambientais/MonografiaVictorFinal.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "TCC UNIRIO 2019, resumo: S. fuscus entre as espécies com maior tolerância; nas relações intraespecíficas, tolerância explicada por territorialistas possivelmente reconhecerem intrusos com interações repetidas; baixo custo energético"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/716419214/large.jpg",
+          "alt": "Um saberê adulto nadando junto a um coral de pólipos arredondados, visto de lado. O corpo alto e achatado é marrom-alaranjado, com escamas bem marcadas, e o olho tem um contorno amarelo.\n\nFoto: Donald Davesne (CC BY), via iNaturalist: https://www.inaturalist.org/observations/391013425"
+        },
+        "bluesky": {
+          "principal": "🐟 Saberê\n🔬 Stegastes fuscus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Costuma tolerar os vizinhos da própria espécie, talvez porque reconhece quem já enfrentou muitas vezes.",
+          "resposta": "📚 Fonte: UNIRIO (Lupinacci, 2019)\nhttps://www.unirio.br/ccbs/ibio/cursos/cienciasambientais/monografias-do-curso-de-ciencias-ambientais/MonografiaVictorFinal.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/49924\n📷 Donald Davesne (CC BY)"
+        },
+        "x": "🐟 Saberê (Stegastes fuscus)\n\n💡 Costuma tolerar os vizinhos da própria espécie, talvez porque reconhece quem já enfrentou muitas vezes.",
+        "threads": "🐟 Saberê\n🔬 Stegastes fuscus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 No estudo em Arraial do Cabo, outros saberês estavam entre os peixes menos atacados. Para o autor, os donos de território provavelmente reconhecem os intrusos com quem já interagiram repetidas vezes, e assim gastam menos energia.",
+        "mastodon": "🐟 Saberê\n🔬 Stegastes fuscus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 No estudo em Arraial do Cabo, outros saberês estavam entre os peixes menos atacados. Para o autor, os donos de território provavelmente reconhecem os intrusos com quem já interagiram repetidas vezes, e assim gastam menos energia.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Saberê\n🔬 Stegastes fuscus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 No estudo em Arraial do Cabo, outros saberês estavam entre os peixes menos atacados. Para o autor, os donos de território provavelmente reconhecem os intrusos com quem já interagiram repetidas vezes, e assim gastam menos energia.\n\n📚 Fontes:\nUNIRIO (Lupinacci, 2019): https://www.unirio.br/ccbs/ibio/cursos/cienciasambientais/monografias-do-curso-de-ciencias-ambientais/MonografiaVictorFinal.pdf\n📷 Donald Davesne (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    }
+  ],
+  "atualizado_em": "2026-12-10",
+  "inaturalist_taxon_id": 49924,
+  "ids": {
+    "jbrj": "26712",
+    "inaturalist": 49924,
+    "wikidata": "Q2196282"
+  },
+  "ficha": {
+    "medidas": [
+      {
+        "atributo": "comprimento",
+        "valor": 12.6,
+        "unidade": "cm",
+        "nota": "tipo de medida: comprimento total",
+        "fontes": [
+          {
+            "titulo": "FishBase",
+            "url": "https://huggingface.co/datasets/cboettig/fishbase",
+            "licenca": "CC BY-NC 4.0 (uso não comercial; FishBase.org Team)",
+            "versao": "v24.07 (instantâneo de jul/2024, CSV do rfishbase no Hugging Face; a v25.04 só existe em parquet)"
+          }
+        ],
+        "origem": "base"
+      }
+    ],
+    "dieta": {
+      "valor": "plantas/detritos e animais",
+      "fontes": [
+        {
+          "titulo": "FishBase",
+          "url": "https://huggingface.co/datasets/cboettig/fishbase",
+          "licenca": "CC BY-NC 4.0 (uso não comercial; FishBase.org Team)",
+          "versao": "v24.07 (instantâneo de jul/2024, CSV do rfishbase no Hugging Face; a v25.04 só existe em parquet)"
+        }
+      ],
+      "origem": "base"
+    },
+    "habitat": {
+      "valor": "associado a recifes",
+      "fontes": [
+        {
+          "titulo": "FishBase",
+          "url": "https://huggingface.co/datasets/cboettig/fishbase",
+          "licenca": "CC BY-NC 4.0 (uso não comercial; FishBase.org Team)",
+          "versao": "v24.07 (instantâneo de jul/2024, CSV do rfishbase no Hugging Face; a v25.04 só existe em parquet)"
+        }
+      ],
+      "origem": "base"
+    },
+    "verificacao": {
+      "status": "pendente",
+      "nota": "Preenchida por script (lotes/enriquecer.mjs) a partir de fontes/base/atributos.jsonl; valores das bases citadas, ainda não conferidos.",
+      "origem": "base"
+    }
+  }
+}

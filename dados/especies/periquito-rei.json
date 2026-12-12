@@ -1,0 +1,718 @@
+{
+  "id": "periquito-rei",
+  "nome": "periquito-rei",
+  "artigo": "o",
+  "cientifico": "Eupsittula aurea",
+  "grupo": "ave",
+  "emoji": "🦜",
+  "tipo": "conhecida",
+  "outros_nomes": [
+    "periquito-cabeça-de-coco",
+    "periquito-estrela",
+    "jandaia-coquinho",
+    "jandaia-estrela",
+    "aratinga-estrela",
+    "coquinho-de-ouro",
+    "maracanã-de-testa-amarela",
+    "tiriva"
+  ],
+  "biomas": [
+    "Cerrado",
+    "Pantanal",
+    "Amazônia"
+  ],
+  "endemica_brasil": false,
+  "status_brasil": {
+    "sigla": "LC",
+    "fonte": {
+      "titulo": "ICMBio – Livro Vermelho (via SiBBr)",
+      "url": "https://specieslist.sibbr.gov.br/speciesListItem/list/drt1572557301581"
+    },
+    "nota": "Pouco Preocupante (LC) na avaliação nacional do ICMBio de 2014 (Livro Vermelho da Fauna Brasileira Ameaçada de Extinção, 2018), conferida na cópia local da lista drt1572557301581 do SiBBr (item 'Eupsittula aurea (Gmelin, 1788)', periquito-rei, LC, 2014) em 10/12/2026. Não consta do Anexo I da Portaria MMA 1.704/2026 (busquei 'Eupsittula' no texto da portaria). Existe ficha SALVE de 2025 (doi 10.37002/salve.ficha.29821.2), mas o SALVE devolveu 403 e não consegui lê-la. Biomas: Cerrado (WikiAves; Biotemas 2016), Pantanal (Oliveira et al. 2012) e Amazônia (WikiAves: Faro, no Pará, e Amapá, ao norte do rio Amazonas, além da margem sul do rio). A base indica UFs do Nordeste e do Sudeste, mas não achei fonte lida que diga Caatinga ou Mata Atlântica, então deixei de fora. Não é endêmica (vai das Guianas ao norte da Argentina, segundo o WikiAves). Outros nomes vêm do WikiAves."
+  },
+  "fotos": [
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/527249620/large.jpg",
+      "autor": "Luciano Silveira",
+      "licenca": "cc-by-sa",
+      "link": "https://www.inaturalist.org/observations/292982183",
+      "largura": 2048,
+      "altura": 1366,
+      "descricao": "Dois periquitos-reis pousados lado a lado entre galhos secos e sem folhas, contra um céu azul. Têm o corpo verde, o peito verde-amarelado, a testa laranja e um anel laranja em volta dos olhos."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/588536994/large.jpg",
+      "autor": "Donald Davesne",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/325095601",
+      "largura": 2048,
+      "altura": 1536,
+      "descricao": "Um periquito-rei pousado num galho fino, de perfil, com a cabeça virada para a esquerda. A plumagem é verde, com a testa laranja, o alto da cabeça azulado, o anel laranja em volta do olho e penas azuis na asa; o fundo é de mata verde desfocada."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/344278941/large.jpg",
+      "autor": "Pedro Van Kan",
+      "licenca": "cc-by-sa",
+      "link": "https://www.inaturalist.org/observations/195662529",
+      "largura": 750,
+      "altura": 409,
+      "descricao": "Um periquito-rei pousado num galho entre folhas verdes, segurando com um dos pés um pequeno fruto verde junto ao peito. Tem a testa laranja, o anel laranja em volta do olho e o peito amarelado."
+    }
+  ],
+  "fatos": [
+    {
+      "id": "periquito-rei-01",
+      "categoria": "reproducao",
+      "curto": "Faz o ninho dentro de cupinzeiros habitados, e os próprios cupins tapam as galerias que ficam expostas.",
+      "longo": "Nos cupinzeiros das árvores do cerrado, ele cava um túnel vertical na parte de baixo e abre a câmara dos ovos no terço de cima. A parte que não foi escavada continua ocupada pelos cupins, que selam as galerias abertas.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/periquito-rei",
+          "trecho": "abre uma câmara de postura em seu terço superior. A parte não escavada continua ocupada pelos cupins, que selam as galerias expostas.",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves, seção Reprodução: cupinzeiros em árvores do cerrado, túnel vertical na parte inferior, câmara no terço superior, cupins selam as galerias"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/527249620/large.jpg",
+          "alt": "Dois periquitos-reis pousados lado a lado entre galhos secos e sem folhas, contra um céu azul. Têm o corpo verde, o peito verde-amarelado, a testa laranja e um anel laranja em volta dos olhos.\n\nFoto: Luciano Silveira (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/292982183"
+        },
+        "bluesky": {
+          "principal": "🦜 Periquito-rei\n🔬 Eupsittula aurea\n🌳 Cerrado · Pantanal · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Faz o ninho dentro de cupinzeiros habitados, e os próprios cupins tapam as galerias que ficam expostas.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/periquito-rei\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/367559\n📷 Luciano Silveira (CC BY-SA)"
+        },
+        "x": "🦜 Periquito-rei (Eupsittula aurea)\n\n💡 Faz o ninho dentro de cupinzeiros habitados, e os próprios cupins tapam as galerias que ficam expostas.",
+        "threads": "🦜 Periquito-rei\n🔬 Eupsittula aurea\n🌳 Cerrado · Pantanal · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Nos cupinzeiros das árvores do cerrado, ele cava um túnel vertical na parte de baixo e abre a câmara dos ovos no terço de cima. A parte que não foi escavada continua ocupada pelos cupins, que selam as galerias abertas.",
+        "mastodon": "🦜 Periquito-rei\n🔬 Eupsittula aurea\n🌳 Cerrado · Pantanal · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Nos cupinzeiros das árvores do cerrado, ele cava um túnel vertical na parte de baixo e abre a câmara dos ovos no terço de cima. A parte que não foi escavada continua ocupada pelos cupins, que selam as galerias abertas.\n\n#BiodiversidadeBrasileira #Aves #Cerrado",
+        "instagram": "🦜 Periquito-rei\n🔬 Eupsittula aurea\n🌳 Cerrado · Pantanal · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Nos cupinzeiros das árvores do cerrado, ele cava um túnel vertical na parte de baixo e abre a câmara dos ovos no terço de cima. A parte que não foi escavada continua ocupada pelos cupins, que selam as galerias abertas.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/periquito-rei\n📷 Luciano Silveira (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Cerrado"
+      }
+    },
+    {
+      "id": "periquito-rei-02",
+      "categoria": "curiosidade",
+      "curto": "Já foi visto fazendo ninho num cupinzeiro construído na parede de rocha de um cânion, na Serra do Cipó (MG).",
+      "longo": "Uma revisão sobre aves e cupins no Brasil reuniu 146 registros de cupinzeiros usados como ninho: 84 em árvores, 50 no chão e só um em rocha. Esse único caso foi o do periquito-rei na Serra do Cipó.",
+      "fontes": [
+        {
+          "titulo": "Biota Neotropica (Vasconcelos et al., 2015)",
+          "url": "https://doi.org/10.1590/1676-06032014003514",
+          "trecho": "In the only record of rupicolous mound, Rodrigues & Costa (2006) described the Peach-fronted Parakeet ( Eupsittula aurea ) nesting on a termitaria built on rocky walls of a canyon",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "texto completo no SciELO: 'from 146 records, 84 (57.5%) are arboreal, 50 (34.3%) are epigean and only one (0.7%) is rupicolous'; o caso rupícola é o de Rodrigues & Costa (2006) na Serra do Cipó/MG"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/588536994/large.jpg",
+          "alt": "Um periquito-rei pousado num galho fino, de perfil, com a cabeça virada para a esquerda. A plumagem é verde, com a testa laranja, o alto da cabeça azulado, o anel laranja em volta do olho e penas azuis na asa; o fundo é de mata verde desfocada.\n\nFoto: Donald Davesne (CC BY), via iNaturalist: https://www.inaturalist.org/observations/325095601"
+        },
+        "bluesky": {
+          "principal": "🦜 Periquito-rei\n🔬 Eupsittula aurea\n🌳 Cerrado · Pantanal · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Já foi visto fazendo ninho num cupinzeiro construído na parede de rocha de um cânion, na Serra do Cipó (MG).",
+          "resposta": "📚 Fonte: Biota Neotropica (Vasconcelos et al., 2015)\nhttps://doi.org/10.1590/1676-06032014003514\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/367559\n📷 Donald Davesne (CC BY)"
+        },
+        "x": "🦜 Periquito-rei (Eupsittula aurea)\n\n💡 Já foi visto fazendo ninho num cupinzeiro construído na parede de rocha de um cânion, na Serra do Cipó (MG).",
+        "threads": "🦜 Periquito-rei\n🔬 Eupsittula aurea\n🌳 Cerrado · Pantanal · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Uma revisão sobre aves e cupins no Brasil reuniu 146 registros de cupinzeiros usados como ninho: 84 em árvores, 50 no chão e só um em rocha. Esse único caso foi o do periquito-rei na Serra do Cipó.",
+        "mastodon": "🦜 Periquito-rei\n🔬 Eupsittula aurea\n🌳 Cerrado · Pantanal · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Uma revisão sobre aves e cupins no Brasil reuniu 146 registros de cupinzeiros usados como ninho: 84 em árvores, 50 no chão e só um em rocha. Esse único caso foi o do periquito-rei na Serra do Cipó.\n\n#BiodiversidadeBrasileira #Aves #Cerrado",
+        "instagram": "🦜 Periquito-rei\n🔬 Eupsittula aurea\n🌳 Cerrado · Pantanal · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Uma revisão sobre aves e cupins no Brasil reuniu 146 registros de cupinzeiros usados como ninho: 84 em árvores, 50 no chão e só um em rocha. Esse único caso foi o do periquito-rei na Serra do Cipó.\n\n📚 Fontes:\nBiota Neotropica (Vasconcelos et al., 2015): https://doi.org/10.1590/1676-06032014003514\n📷 Donald Davesne (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Cerrado"
+      }
+    },
+    {
+      "id": "periquito-rei-03",
+      "categoria": "papel-ecologico",
+      "curto": "No Pantanal, sementes de lixeira que passaram pelo intestino do periquito-rei germinaram tanto quanto as intactas.",
+      "longo": "Num teste com fezes coletadas no Pantanal do Negro (MS), 27% das sementes de lixeira (Curatella americana) engolidas pelos periquitos germinaram, a mesma taxa das sementes intactas. Por isso, os autores concluíram que, nessa planta, ele não pode ser considerado predador de sementes.",
+      "fontes": [
+        {
+          "titulo": "Revista Brasileira de Biociências (Oliveira et al., 2012)",
+          "url": "https://seer.ufrgs.br/rbrasbioci/article/download/115563/62843/476145",
+          "trecho": "Aratinga aurea cannot be considered a predator of seeds in the plants under observation, because germination rates were similar for control seeds, seeds passing through the digestive system",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "PDF do artigo (usa o nome antigo Aratinga aurea): coleta em nov/2010 no Pantanal do Negro (MS); Tabela 1: controle 27% e sistema digestório 27% de germinação; conclusão de que não é predador nessas plantas"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/344278941/large.jpg",
+          "alt": "Um periquito-rei pousado num galho entre folhas verdes, segurando com um dos pés um pequeno fruto verde junto ao peito. Tem a testa laranja, o anel laranja em volta do olho e o peito amarelado.\n\nFoto: Pedro Van Kan (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/195662529"
+        },
+        "bluesky": {
+          "principal": "🦜 Periquito-rei\n🔬 Eupsittula aurea\n🌳 Cerrado · Pantanal · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 No Pantanal, sementes de lixeira que passaram pelo intestino do periquito-rei germinaram tanto quanto as intactas.",
+          "resposta": "📚 Fonte: Revista Brasileira de Biociências (Oliveira et al., 2012)\nhttps://seer.ufrgs.br/rbrasbioci/article/download/115563/62843/476145\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/367559\n📷 Pedro Van Kan (CC BY-SA)"
+        },
+        "x": "🦜 Periquito-rei (Eupsittula aurea)\n\n💡 No Pantanal, sementes de lixeira que passaram pelo intestino do periquito-rei germinaram tanto quanto as intactas.",
+        "threads": "🦜 Periquito-rei\n🔬 Eupsittula aurea\n🌳 Cerrado · Pantanal · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Num teste com fezes coletadas no Pantanal do Negro (MS), 27% das sementes de lixeira (Curatella americana) engolidas pelos periquitos germinaram, a mesma taxa das sementes intactas. Por isso, os autores concluíram que, nessa planta, ele não pode ser considerado predador de sementes.",
+        "mastodon": "🦜 Periquito-rei\n🔬 Eupsittula aurea\n🌳 Cerrado · Pantanal · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Num teste com fezes coletadas no Pantanal do Negro (MS), 27% das sementes de lixeira (Curatella americana) engolidas pelos periquitos germinaram, a mesma taxa das sementes intactas. Por isso, os autores concluíram que, nessa planta, ele não pode ser considerado predador de sementes.\n\n#BiodiversidadeBrasileira #Aves #Cerrado",
+        "instagram": "🦜 Periquito-rei\n🔬 Eupsittula aurea\n🌳 Cerrado · Pantanal · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Num teste com fezes coletadas no Pantanal do Negro (MS), 27% das sementes de lixeira (Curatella americana) engolidas pelos periquitos germinaram, a mesma taxa das sementes intactas. Por isso, os autores concluíram que, nessa planta, ele não pode ser considerado predador de sementes.\n\n📚 Fontes:\nRevista Brasileira de Biociências (Oliveira et al., 2012): https://seer.ufrgs.br/rbrasbioci/article/download/115563/62843/476145\n📷 Pedro Van Kan (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Cerrado"
+      }
+    },
+    {
+      "id": "periquito-rei-04",
+      "categoria": "comportamento",
+      "curto": "Ao subir pelos galhos, usa o bico como um terceiro pé e segura a comida com as patas para levá-la à boca.",
+      "longo": "Trepando pelos ramos, ele se apoia no bico como se fosse mais um pé. Na hora de comer, segura o alimento com as patas e o leva até a boca.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/periquito-rei",
+          "trecho": "Trepando na ramaria, utiliza o bico como um terceiro pé e usa as patas para segurar a comida , levando-a à boca.",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves, início da seção Alimentação"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/527249620/large.jpg",
+          "alt": "Dois periquitos-reis pousados lado a lado entre galhos secos e sem folhas, contra um céu azul. Têm o corpo verde, o peito verde-amarelado, a testa laranja e um anel laranja em volta dos olhos.\n\nFoto: Luciano Silveira (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/292982183"
+        },
+        "bluesky": {
+          "principal": "🦜 Periquito-rei\n🔬 Eupsittula aurea\n🌳 Cerrado · Pantanal · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Ao subir pelos galhos, usa o bico como um terceiro pé e segura a comida com as patas para levá-la à boca.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/periquito-rei\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/367559\n📷 Luciano Silveira (CC BY-SA)"
+        },
+        "x": "🦜 Periquito-rei (Eupsittula aurea)\n\n💡 Ao subir pelos galhos, usa o bico como um terceiro pé e segura a comida com as patas para levá-la à boca.",
+        "threads": "🦜 Periquito-rei\n🔬 Eupsittula aurea\n🌳 Cerrado · Pantanal · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Trepando pelos ramos, ele se apoia no bico como se fosse mais um pé. Na hora de comer, segura o alimento com as patas e o leva até a boca.",
+        "mastodon": "🦜 Periquito-rei\n🔬 Eupsittula aurea\n🌳 Cerrado · Pantanal · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Trepando pelos ramos, ele se apoia no bico como se fosse mais um pé. Na hora de comer, segura o alimento com as patas e o leva até a boca.\n\n#BiodiversidadeBrasileira #Aves #Cerrado",
+        "instagram": "🦜 Periquito-rei\n🔬 Eupsittula aurea\n🌳 Cerrado · Pantanal · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Trepando pelos ramos, ele se apoia no bico como se fosse mais um pé. Na hora de comer, segura o alimento com as patas e o leva até a boca.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/periquito-rei\n📷 Luciano Silveira (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Cerrado"
+      }
+    },
+    {
+      "id": "periquito-rei-05",
+      "categoria": "curiosidade",
+      "curto": "No Centro-Oeste, o periquito-rei já foi registrado tentando fazer ninho dentro de um sistema de refrigeração.",
+      "longo": "Um artigo de 2016 chamou o aparelho de \"falso mega-termiteiro arbóreo\". O ninho não deu certo, e o autor sugere que a escolha do local pode ser um reflexo das alterações ambientais no Cerrado.",
+      "fontes": [
+        {
+          "titulo": "Biotemas (Souza, 2016)",
+          "url": "https://doi.org/10.5007/2175-7925.2016v29n4p69",
+          "trecho": "Este artigo descreve um sistema de refrigeração como um local incomum para a nidificação do periquito-rei Eupsittula aurea, na região Centro-Oeste do Brasil.",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "página do artigo na Biotemas (UFSC): título 'um falso mega-termiteiro arbóreo como local incomum para nidificação' e resumo ('Embora a nidificação não tenha sido efetiva, a escolha do local pode ser um reflexo das alterações ambientais que ocorrem no Cerrado')"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/588536994/large.jpg",
+          "alt": "Um periquito-rei pousado num galho fino, de perfil, com a cabeça virada para a esquerda. A plumagem é verde, com a testa laranja, o alto da cabeça azulado, o anel laranja em volta do olho e penas azuis na asa; o fundo é de mata verde desfocada.\n\nFoto: Donald Davesne (CC BY), via iNaturalist: https://www.inaturalist.org/observations/325095601"
+        },
+        "bluesky": {
+          "principal": "🦜 Periquito-rei\n🔬 Eupsittula aurea\n🌳 Cerrado · Pantanal · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 No Centro-Oeste, o periquito-rei já foi registrado tentando fazer ninho dentro de um sistema de refrigeração.",
+          "resposta": "📚 Fonte: Biotemas (Souza, 2016)\nhttps://doi.org/10.5007/2175-7925.2016v29n4p69\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/367559\n📷 Donald Davesne (CC BY)"
+        },
+        "x": "🦜 Periquito-rei (Eupsittula aurea)\n\n💡 No Centro-Oeste, o periquito-rei já foi registrado tentando fazer ninho dentro de um sistema de refrigeração.",
+        "threads": "🦜 Periquito-rei\n🔬 Eupsittula aurea\n🌳 Cerrado · Pantanal · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Um artigo de 2016 chamou o aparelho de \"falso mega-termiteiro arbóreo\". O ninho não deu certo, e o autor sugere que a escolha do local pode ser um reflexo das alterações ambientais no Cerrado.",
+        "mastodon": "🦜 Periquito-rei\n🔬 Eupsittula aurea\n🌳 Cerrado · Pantanal · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Um artigo de 2016 chamou o aparelho de \"falso mega-termiteiro arbóreo\". O ninho não deu certo, e o autor sugere que a escolha do local pode ser um reflexo das alterações ambientais no Cerrado.\n\n#BiodiversidadeBrasileira #Aves #Cerrado",
+        "instagram": "🦜 Periquito-rei\n🔬 Eupsittula aurea\n🌳 Cerrado · Pantanal · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Um artigo de 2016 chamou o aparelho de \"falso mega-termiteiro arbóreo\". O ninho não deu certo, e o autor sugere que a escolha do local pode ser um reflexo das alterações ambientais no Cerrado.\n\n📚 Fontes:\nBiotemas (Souza, 2016): https://doi.org/10.5007/2175-7925.2016v29n4p69\n📷 Donald Davesne (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Cerrado"
+      }
+    },
+    {
+      "id": "periquito-rei-06",
+      "categoria": "alimentacao",
+      "curto": "Além de frutos e sementes, o periquito-rei já foi registrado comendo cupins alados.",
+      "longo": "Uma revisão sobre aves e cupins no Brasil lista o periquito-rei entre as aves que comem cupins alados, com base numa nota de Sazima publicada em 1989. Entre as aves estudadas, os alados foram a fase dos cupins mais consumida.",
+      "fontes": [
+        {
+          "titulo": "Biota Neotropica (Vasconcelos et al., 2015)",
+          "url": "https://doi.org/10.1590/1676-06032014003514",
+          "trecho": "SAZIMA, I. 1989. Peach-fronted Parakeet feeding on winged termites. Wilson Bull. 101(4):656-657.",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Tabela 1 da revisão: Eupsittula aurea, Isoptera, 'alate', Sazima (1989); resumo: 'Alates were the most consumed caste'. Não consegui abrir a nota original de 1989 (SORA redireciona)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/344278941/large.jpg",
+          "alt": "Um periquito-rei pousado num galho entre folhas verdes, segurando com um dos pés um pequeno fruto verde junto ao peito. Tem a testa laranja, o anel laranja em volta do olho e o peito amarelado.\n\nFoto: Pedro Van Kan (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/195662529"
+        },
+        "bluesky": {
+          "principal": "🦜 Periquito-rei\n🔬 Eupsittula aurea\n🌳 Cerrado · Pantanal · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Além de frutos e sementes, o periquito-rei já foi registrado comendo cupins alados.",
+          "resposta": "📚 Fonte: Biota Neotropica (Vasconcelos et al., 2015)\nhttps://doi.org/10.1590/1676-06032014003514\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/367559\n📷 Pedro Van Kan (CC BY-SA)"
+        },
+        "x": "🦜 Periquito-rei (Eupsittula aurea)\n\n💡 Além de frutos e sementes, o periquito-rei já foi registrado comendo cupins alados.",
+        "threads": "🦜 Periquito-rei\n🔬 Eupsittula aurea\n🌳 Cerrado · Pantanal · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Uma revisão sobre aves e cupins no Brasil lista o periquito-rei entre as aves que comem cupins alados, com base numa nota de Sazima publicada em 1989. Entre as aves estudadas, os alados foram a fase dos cupins mais consumida.",
+        "mastodon": "🦜 Periquito-rei\n🔬 Eupsittula aurea\n🌳 Cerrado · Pantanal · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Uma revisão sobre aves e cupins no Brasil lista o periquito-rei entre as aves que comem cupins alados, com base numa nota de Sazima publicada em 1989. Entre as aves estudadas, os alados foram a fase dos cupins mais consumida.\n\n#BiodiversidadeBrasileira #Aves #Cerrado",
+        "instagram": "🦜 Periquito-rei\n🔬 Eupsittula aurea\n🌳 Cerrado · Pantanal · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Uma revisão sobre aves e cupins no Brasil lista o periquito-rei entre as aves que comem cupins alados, com base numa nota de Sazima publicada em 1989. Entre as aves estudadas, os alados foram a fase dos cupins mais consumida.\n\n📚 Fontes:\nBiota Neotropica (Vasconcelos et al., 2015): https://doi.org/10.1590/1676-06032014003514\n📷 Pedro Van Kan (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Cerrado"
+      }
+    },
+    {
+      "id": "periquito-rei-07",
+      "categoria": "aparencia",
+      "curto": "Macho e fêmea são iguais, mas a idade aparece nos olhos: a região ao redor deles é laranja no adulto e cinza no jovem.",
+      "longo": "Mede cerca de 25 a 29 cm e pesa cerca de 86 g. Tem a cabeça verde com uma faixa cor de pêssego na frente, a face azulada e o ventre verde-amarelado.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/periquito-rei",
+          "trecho": "Tem a região ao redor dos olhos laranja nos adultos e cinzenta nos juvenis. ESPÉCIE SEM DIMORFISMO SEXUAL",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves, seção Características: 25-29 cm, cerca de 86 g, faixa cor de pêssego, face azulada, ventre verde-amarelado, sem dimorfismo sexual"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/527249620/large.jpg",
+          "alt": "Dois periquitos-reis pousados lado a lado entre galhos secos e sem folhas, contra um céu azul. Têm o corpo verde, o peito verde-amarelado, a testa laranja e um anel laranja em volta dos olhos.\n\nFoto: Luciano Silveira (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/292982183"
+        },
+        "bluesky": {
+          "principal": "🦜 Periquito-rei\n🔬 Eupsittula aurea\n🌳 Cerrado · Pantanal · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Macho e fêmea são iguais, mas a idade aparece nos olhos: a região ao redor deles é laranja no adulto e cinza no jovem.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/periquito-rei\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/367559\n📷 Luciano Silveira (CC BY-SA)"
+        },
+        "x": "🦜 Periquito-rei (Eupsittula aurea)\n\n💡 Macho e fêmea são iguais, mas a idade aparece nos olhos: a região ao redor deles é laranja no adulto e cinza no jovem.",
+        "threads": "🦜 Periquito-rei\n🔬 Eupsittula aurea\n🌳 Cerrado · Pantanal · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Mede cerca de 25 a 29 cm e pesa cerca de 86 g. Tem a cabeça verde com uma faixa cor de pêssego na frente, a face azulada e o ventre verde-amarelado.",
+        "mastodon": "🦜 Periquito-rei\n🔬 Eupsittula aurea\n🌳 Cerrado · Pantanal · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Mede cerca de 25 a 29 cm e pesa cerca de 86 g. Tem a cabeça verde com uma faixa cor de pêssego na frente, a face azulada e o ventre verde-amarelado.\n\n#BiodiversidadeBrasileira #Aves #Cerrado",
+        "instagram": "🦜 Periquito-rei\n🔬 Eupsittula aurea\n🌳 Cerrado · Pantanal · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Mede cerca de 25 a 29 cm e pesa cerca de 86 g. Tem a cabeça verde com uma faixa cor de pêssego na frente, a face azulada e o ventre verde-amarelado.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/periquito-rei\n📷 Luciano Silveira (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Cerrado"
+      }
+    },
+    {
+      "id": "periquito-rei-08",
+      "categoria": "papel-ecologico",
+      "curto": "Os buracos que ele cava em cupinzeiros podem virar, mais tarde, abrigo de outras espécies.",
+      "longo": "Segundo Sick (1997), citado numa revisão de 2015, periquitos e pica-paus cavam buracos em cupinzeiros que depois são usados por outras espécies. O periquito-rei e o pica-pau-do-campo são os mais citados.",
+      "fontes": [
+        {
+          "titulo": "Biota Neotropica (Vasconcelos et al., 2015)",
+          "url": "https://doi.org/10.1590/1676-06032014003514",
+          "trecho": "diggers of holes in termitaria which are later used by other species were parakeets (Psittacidae) and woodpeckers (Picidae), especially the Peach-fronted Parakeet and the Campo Flicker",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "texto completo no SciELO, parágrafo sobre Sick (1997) e espécies que usam buracos cavados por outras aves (Colaptes campestris = pica-pau-do-campo)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/588536994/large.jpg",
+          "alt": "Um periquito-rei pousado num galho fino, de perfil, com a cabeça virada para a esquerda. A plumagem é verde, com a testa laranja, o alto da cabeça azulado, o anel laranja em volta do olho e penas azuis na asa; o fundo é de mata verde desfocada.\n\nFoto: Donald Davesne (CC BY), via iNaturalist: https://www.inaturalist.org/observations/325095601"
+        },
+        "bluesky": {
+          "principal": "🦜 Periquito-rei\n🔬 Eupsittula aurea\n🌳 Cerrado · Pantanal · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Os buracos que ele cava em cupinzeiros podem virar, mais tarde, abrigo de outras espécies.",
+          "resposta": "📚 Fonte: Biota Neotropica (Vasconcelos et al., 2015)\nhttps://doi.org/10.1590/1676-06032014003514\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/367559\n📷 Donald Davesne (CC BY)"
+        },
+        "x": "🦜 Periquito-rei (Eupsittula aurea)\n\n💡 Os buracos que ele cava em cupinzeiros podem virar, mais tarde, abrigo de outras espécies.",
+        "threads": "🦜 Periquito-rei\n🔬 Eupsittula aurea\n🌳 Cerrado · Pantanal · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Segundo Sick (1997), citado numa revisão de 2015, periquitos e pica-paus cavam buracos em cupinzeiros que depois são usados por outras espécies. O periquito-rei e o pica-pau-do-campo são os mais citados.",
+        "mastodon": "🦜 Periquito-rei\n🔬 Eupsittula aurea\n🌳 Cerrado · Pantanal · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Segundo Sick (1997), citado numa revisão de 2015, periquitos e pica-paus cavam buracos em cupinzeiros que depois são usados por outras espécies. O periquito-rei e o pica-pau-do-campo são os mais citados.\n\n#BiodiversidadeBrasileira #Aves #Cerrado",
+        "instagram": "🦜 Periquito-rei\n🔬 Eupsittula aurea\n🌳 Cerrado · Pantanal · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Segundo Sick (1997), citado numa revisão de 2015, periquitos e pica-paus cavam buracos em cupinzeiros que depois são usados por outras espécies. O periquito-rei e o pica-pau-do-campo são os mais citados.\n\n📚 Fontes:\nBiota Neotropica (Vasconcelos et al., 2015): https://doi.org/10.1590/1676-06032014003514\n📷 Donald Davesne (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Cerrado"
+      }
+    },
+    {
+      "id": "periquito-rei-09",
+      "categoria": "alimentacao",
+      "curto": "Costuma preferir as sementes à polpa das frutas, mas abre exceção para a polpa do caju.",
+      "longo": "Também come a amêndoa da castanha dos maturis, como é chamado o caju ainda verde. E procura mangueiras, jabuticabeiras, goiabeiras, laranjeiras e mamoeiros.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/periquito-rei",
+          "trecho": "Normalmente, aprecia as sementes e não a polpa das frutas, porém gosta de comer polpa de caju. Também se alimenta da amêndoa da castanha dos maturis",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves, seção Alimentação: maturi = quando o caju ainda está verde; lista de árvores frutíferas procuradas"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/344278941/large.jpg",
+          "alt": "Um periquito-rei pousado num galho entre folhas verdes, segurando com um dos pés um pequeno fruto verde junto ao peito. Tem a testa laranja, o anel laranja em volta do olho e o peito amarelado.\n\nFoto: Pedro Van Kan (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/195662529"
+        },
+        "bluesky": {
+          "principal": "🦜 Periquito-rei\n🔬 Eupsittula aurea\n🌳 Cerrado · Pantanal · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Costuma preferir as sementes à polpa das frutas, mas abre exceção para a polpa do caju.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/periquito-rei\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/367559\n📷 Pedro Van Kan (CC BY-SA)"
+        },
+        "x": "🦜 Periquito-rei (Eupsittula aurea)\n\n💡 Costuma preferir as sementes à polpa das frutas, mas abre exceção para a polpa do caju.",
+        "threads": "🦜 Periquito-rei\n🔬 Eupsittula aurea\n🌳 Cerrado · Pantanal · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Também come a amêndoa da castanha dos maturis, como é chamado o caju ainda verde. E procura mangueiras, jabuticabeiras, goiabeiras, laranjeiras e mamoeiros.",
+        "mastodon": "🦜 Periquito-rei\n🔬 Eupsittula aurea\n🌳 Cerrado · Pantanal · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Também come a amêndoa da castanha dos maturis, como é chamado o caju ainda verde. E procura mangueiras, jabuticabeiras, goiabeiras, laranjeiras e mamoeiros.\n\n#BiodiversidadeBrasileira #Aves #Cerrado",
+        "instagram": "🦜 Periquito-rei\n🔬 Eupsittula aurea\n🌳 Cerrado · Pantanal · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Também come a amêndoa da castanha dos maturis, como é chamado o caju ainda verde. E procura mangueiras, jabuticabeiras, goiabeiras, laranjeiras e mamoeiros.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/periquito-rei\n📷 Pedro Van Kan (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Cerrado"
+      }
+    },
+    {
+      "id": "periquito-rei-10",
+      "categoria": "cultura",
+      "curto": "Também é chamado de periquito-cabeça-de-coco, jandaia-coquinho, coquinho-de-ouro e, no Amapá, maracanã-de-testa-amarela.",
+      "longo": "Outros nomes registrados são periquito-estrela, jandaia-estrela, aratinga-estrela, ararinha e cabecinha de coco. No sul de Minas Gerais, há registros do nome tiriva.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/periquito-rei",
+          "trecho": "Conhecido também como periquito-cabeça-de-coco (Minas Gerais), periquito-estrela, ararinha e cabecinha de coco (Goiás), jandaia-estrela, jandaia-coquinho, aratinga-estrela, coquinho-de-ouro",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves, parágrafo de abertura: lista de nomes, 'maracanã-de-testa-amarela (Amapá)' e 'Há registros do Sul de Minas onde é chamado também de tiriva'"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/527249620/large.jpg",
+          "alt": "Dois periquitos-reis pousados lado a lado entre galhos secos e sem folhas, contra um céu azul. Têm o corpo verde, o peito verde-amarelado, a testa laranja e um anel laranja em volta dos olhos.\n\nFoto: Luciano Silveira (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/292982183"
+        },
+        "bluesky": {
+          "principal": "🦜 Periquito-rei\n🔬 Eupsittula aurea\n🌳 Cerrado · Pantanal · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Também é chamado de periquito-cabeça-de-coco, jandaia-coquinho, coquinho-de-ouro e, no Amapá, maracanã-de-testa-amarela.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/periquito-rei\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/367559\n📷 Luciano Silveira (CC BY-SA)"
+        },
+        "x": "🦜 Periquito-rei (Eupsittula aurea)\n\n💡 Também é chamado de periquito-cabeça-de-coco, jandaia-coquinho, coquinho-de-ouro e, no Amapá, maracanã-de-testa-amarela.",
+        "threads": "🦜 Periquito-rei\n🔬 Eupsittula aurea\n🌳 Cerrado · Pantanal · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Outros nomes registrados são periquito-estrela, jandaia-estrela, aratinga-estrela, ararinha e cabecinha de coco. No sul de Minas Gerais, há registros do nome tiriva.",
+        "mastodon": "🦜 Periquito-rei\n🔬 Eupsittula aurea\n🌳 Cerrado · Pantanal · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Outros nomes registrados são periquito-estrela, jandaia-estrela, aratinga-estrela, ararinha e cabecinha de coco. No sul de Minas Gerais, há registros do nome tiriva.\n\n#BiodiversidadeBrasileira #Aves #Cerrado",
+        "instagram": "🦜 Periquito-rei\n🔬 Eupsittula aurea\n🌳 Cerrado · Pantanal · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Outros nomes registrados são periquito-estrela, jandaia-estrela, aratinga-estrela, ararinha e cabecinha de coco. No sul de Minas Gerais, há registros do nome tiriva.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/periquito-rei\n📷 Luciano Silveira (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Cerrado"
+      }
+    },
+    {
+      "id": "periquito-rei-11",
+      "categoria": "aparencia",
+      "curto": "Existem periquitos-reis lutinos: sem melanina, eles ficam com as penas geralmente amarelas e os olhos vermelhos.",
+      "longo": "O lutinismo é a ausência total de melanina, com os pigmentos amarelos ou avermelhados mantidos. O WikiAves mostra registros de periquitos-reis com essa plumagem.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/periquito-rei",
+          "trecho": "Lutinismo é a ausência total da melanina, mas com a presença de pigmentos amarelos e/ou avermelhados. Aves lutinas apresentam penas geralmente amarelas e olhos vermelhos.",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves, seção 'Indivíduos com plumagem lutina', com fotos de E. aurea"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/588536994/large.jpg",
+          "alt": "Um periquito-rei pousado num galho fino, de perfil, com a cabeça virada para a esquerda. A plumagem é verde, com a testa laranja, o alto da cabeça azulado, o anel laranja em volta do olho e penas azuis na asa; o fundo é de mata verde desfocada.\n\nFoto: Donald Davesne (CC BY), via iNaturalist: https://www.inaturalist.org/observations/325095601"
+        },
+        "bluesky": {
+          "principal": "🦜 Periquito-rei\n🔬 Eupsittula aurea\n🌳 Cerrado · Pantanal · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Existem periquitos-reis lutinos: sem melanina, eles ficam com as penas geralmente amarelas e os olhos vermelhos.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/periquito-rei\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/367559\n📷 Donald Davesne (CC BY)"
+        },
+        "x": "🦜 Periquito-rei (Eupsittula aurea)\n\n💡 Existem periquitos-reis lutinos: sem melanina, eles ficam com as penas geralmente amarelas e os olhos vermelhos.",
+        "threads": "🦜 Periquito-rei\n🔬 Eupsittula aurea\n🌳 Cerrado · Pantanal · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 O lutinismo é a ausência total de melanina, com os pigmentos amarelos ou avermelhados mantidos. O WikiAves mostra registros de periquitos-reis com essa plumagem.",
+        "mastodon": "🦜 Periquito-rei\n🔬 Eupsittula aurea\n🌳 Cerrado · Pantanal · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 O lutinismo é a ausência total de melanina, com os pigmentos amarelos ou avermelhados mantidos. O WikiAves mostra registros de periquitos-reis com essa plumagem.\n\n#BiodiversidadeBrasileira #Aves #Cerrado",
+        "instagram": "🦜 Periquito-rei\n🔬 Eupsittula aurea\n🌳 Cerrado · Pantanal · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 O lutinismo é a ausência total de melanina, com os pigmentos amarelos ou avermelhados mantidos. O WikiAves mostra registros de periquitos-reis com essa plumagem.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/periquito-rei\n📷 Donald Davesne (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Cerrado"
+      }
+    },
+    {
+      "id": "periquito-rei-12",
+      "categoria": "conservacao",
+      "curto": "É comum e abundante no Brasil, mas já desapareceu de grandes extensões da Argentina.",
+      "longo": "Em outras áreas, a população aumentou, possivelmente por causa dos cultivos. Na avaliação nacional do ICMBio de 2014, a espécie foi classificada como Pouco Preocupante.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/periquito-rei",
+          "trecho": "Embora seja comum e muito abundante, já desapareceu de grandes extensões da Argentina. Não obstante, em outras áreas a população aumentou, possivelmente devido ao cultivo.",
+          "acessado_em": "2026-12-10"
+        },
+        {
+          "titulo": "ICMBio – Livro Vermelho (via SiBBr)",
+          "url": "https://specieslist.sibbr.gov.br/speciesListItem/list/drt1572557301581",
+          "trecho": "Eupsittula aurea (Gmelin, 1788) | periquito-rei | status: LC | statusSource: Pouco Preocupante | year: 2014",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves, parágrafo de abertura; status nacional na cópia local da lista drt1572557301581 do SiBBr (o site dá 403)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/344278941/large.jpg",
+          "alt": "Um periquito-rei pousado num galho entre folhas verdes, segurando com um dos pés um pequeno fruto verde junto ao peito. Tem a testa laranja, o anel laranja em volta do olho e o peito amarelado.\n\nFoto: Pedro Van Kan (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/195662529"
+        },
+        "bluesky": {
+          "principal": "🦜 Periquito-rei\n🔬 Eupsittula aurea\n🌳 Cerrado · Pantanal · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 É comum e abundante no Brasil, mas já desapareceu de grandes extensões da Argentina.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/periquito-rei\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/367559\n📷 Pedro Van Kan (CC BY-SA)"
+        },
+        "x": "🦜 Periquito-rei (Eupsittula aurea)\n\n💡 É comum e abundante no Brasil, mas já desapareceu de grandes extensões da Argentina.",
+        "threads": "🦜 Periquito-rei\n🔬 Eupsittula aurea\n🌳 Cerrado · Pantanal · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Em outras áreas, a população aumentou, possivelmente por causa dos cultivos. Na avaliação nacional do ICMBio de 2014, a espécie foi classificada como Pouco Preocupante.",
+        "mastodon": "🦜 Periquito-rei\n🔬 Eupsittula aurea\n🌳 Cerrado · Pantanal · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Em outras áreas, a população aumentou, possivelmente por causa dos cultivos. Na avaliação nacional do ICMBio de 2014, a espécie foi classificada como Pouco Preocupante.\n\n#BiodiversidadeBrasileira #Aves #Cerrado",
+        "instagram": "🦜 Periquito-rei\n🔬 Eupsittula aurea\n🌳 Cerrado · Pantanal · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Em outras áreas, a população aumentou, possivelmente por causa dos cultivos. Na avaliação nacional do ICMBio de 2014, a espécie foi classificada como Pouco Preocupante.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/periquito-rei\nICMBio – Livro Vermelho (via SiBBr): https://specieslist.sibbr.gov.br/speciesListItem/list/drt1572557301581\n📷 Pedro Van Kan (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Cerrado"
+      }
+    },
+    {
+      "id": "periquito-rei-13",
+      "categoria": "reproducao",
+      "curto": "No cerrado de Minas Gerais, é comum vê-lo fazendo ninho nos cupinzeiros de árvore do cupim Constrictotermes cyphergaster.",
+      "longo": "Pesquisadores o registraram nesses cupinzeiros em Sete Lagoas, Paraopeba e Inhaúma, entre abril e julho. Num ninho achado em julho de 2007, em Inhaúma, havia um único ovo branco e arredondado.",
+      "fontes": [
+        {
+          "titulo": "Biota Neotropica (Vasconcelos et al., 2015)",
+          "url": "https://doi.org/10.1590/1676-06032014003514",
+          "trecho": "the Peach-fronted Parakeet is also commonly observed nesting in arboreal termite nests of Constrictotermes cyphergaster , in Sete Lagoas, Paraopeba and Inhaúmas",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "texto completo no SciELO: registros entre abril e julho (obs. pessoal de M. F. Vasconcelos); legenda da Figura 8: ninho de julho de 2007 em Inhaúma/MG com 'a single white and rounded egg'"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/527249620/large.jpg",
+          "alt": "Dois periquitos-reis pousados lado a lado entre galhos secos e sem folhas, contra um céu azul. Têm o corpo verde, o peito verde-amarelado, a testa laranja e um anel laranja em volta dos olhos.\n\nFoto: Luciano Silveira (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/292982183"
+        },
+        "bluesky": {
+          "principal": "🦜 Periquito-rei\n🔬 Eupsittula aurea\n🌳 Cerrado · Pantanal · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 No cerrado de Minas Gerais, é comum vê-lo fazendo ninho nos cupinzeiros de árvore do cupim Constrictotermes cyphergaster.",
+          "resposta": "📚 Fonte: Biota Neotropica (Vasconcelos et al., 2015)\nhttps://doi.org/10.1590/1676-06032014003514\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/367559\n📷 Luciano Silveira (CC BY-SA)"
+        },
+        "x": "🦜 Periquito-rei (Eupsittula aurea)\n\n💡 No cerrado de Minas Gerais, é comum vê-lo fazendo ninho nos cupinzeiros de árvore do cupim Constrictotermes cyphergaster.",
+        "threads": "🦜 Periquito-rei\n🔬 Eupsittula aurea\n🌳 Cerrado · Pantanal · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Pesquisadores o registraram nesses cupinzeiros em Sete Lagoas, Paraopeba e Inhaúma, entre abril e julho. Num ninho achado em julho de 2007, em Inhaúma, havia um único ovo branco e arredondado.",
+        "mastodon": "🦜 Periquito-rei\n🔬 Eupsittula aurea\n🌳 Cerrado · Pantanal · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Pesquisadores o registraram nesses cupinzeiros em Sete Lagoas, Paraopeba e Inhaúma, entre abril e julho. Num ninho achado em julho de 2007, em Inhaúma, havia um único ovo branco e arredondado.\n\n#BiodiversidadeBrasileira #Aves #Cerrado",
+        "instagram": "🦜 Periquito-rei\n🔬 Eupsittula aurea\n🌳 Cerrado · Pantanal · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Pesquisadores o registraram nesses cupinzeiros em Sete Lagoas, Paraopeba e Inhaúma, entre abril e julho. Num ninho achado em julho de 2007, em Inhaúma, havia um único ovo branco e arredondado.\n\n📚 Fontes:\nBiota Neotropica (Vasconcelos et al., 2015): https://doi.org/10.1590/1676-06032014003514\n📷 Luciano Silveira (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Cerrado"
+      }
+    },
+    {
+      "id": "periquito-rei-14",
+      "categoria": "comportamento",
+      "curto": "Voa rápido e às vezes intercala as séries de batidas de asa com um trecho de voo de asas fechadas.",
+      "longo": "Entre uma série de batidas rápidas e outra, ele pode fechar as asas por um momento. É comum vê-lo voando em bandos.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/periquito-rei",
+          "trecho": "Desloca-se velozmente, às vezes intercala, entre séries de rápidas batidas, um voo de asas fechadas. É comum vê-lo em bandos.",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves, seção Hábitos"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/588536994/large.jpg",
+          "alt": "Um periquito-rei pousado num galho fino, de perfil, com a cabeça virada para a esquerda. A plumagem é verde, com a testa laranja, o alto da cabeça azulado, o anel laranja em volta do olho e penas azuis na asa; o fundo é de mata verde desfocada.\n\nFoto: Donald Davesne (CC BY), via iNaturalist: https://www.inaturalist.org/observations/325095601"
+        },
+        "bluesky": {
+          "principal": "🦜 Periquito-rei\n🔬 Eupsittula aurea\n🌳 Cerrado · Pantanal · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Voa rápido e às vezes intercala as séries de batidas de asa com um trecho de voo de asas fechadas.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/periquito-rei\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/367559\n📷 Donald Davesne (CC BY)"
+        },
+        "x": "🦜 Periquito-rei (Eupsittula aurea)\n\n💡 Voa rápido e às vezes intercala as séries de batidas de asa com um trecho de voo de asas fechadas.",
+        "threads": "🦜 Periquito-rei\n🔬 Eupsittula aurea\n🌳 Cerrado · Pantanal · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Entre uma série de batidas rápidas e outra, ele pode fechar as asas por um momento. É comum vê-lo voando em bandos.",
+        "mastodon": "🦜 Periquito-rei\n🔬 Eupsittula aurea\n🌳 Cerrado · Pantanal · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Entre uma série de batidas rápidas e outra, ele pode fechar as asas por um momento. É comum vê-lo voando em bandos.\n\n#BiodiversidadeBrasileira #Aves #Cerrado",
+        "instagram": "🦜 Periquito-rei\n🔬 Eupsittula aurea\n🌳 Cerrado · Pantanal · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Entre uma série de batidas rápidas e outra, ele pode fechar as asas por um momento. É comum vê-lo voando em bandos.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/periquito-rei\n📷 Donald Davesne (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Cerrado"
+      }
+    },
+    {
+      "id": "periquito-rei-15",
+      "categoria": "alimentacao",
+      "curto": "Aprecia muito os mulungus e já foi registrado comendo até casca de castanheira-da-praia.",
+      "longo": "Também come os frutos do tapiá (Alchornea glandulosa) e os botões florais de várias espécies de guanxuma (Sida). No WikiAves há fotos dele comendo flores de mulungu (Erythrina).",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/periquito-rei",
+          "trecho": "Aprecia muito os mulungus ( Erythrina sp), os frutos do tapiá ou tanheiro ( Alchornea glandulosa ) e também os botões florais de várias espécies de guanxuma",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves, seção Alimentação: 'Foi observado se alimentando de casca de castanheira da praia ( Terminalia catappa L.)'; legenda de foto 'se alimentando das flores da (Erythrina sp.)'"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/344278941/large.jpg",
+          "alt": "Um periquito-rei pousado num galho entre folhas verdes, segurando com um dos pés um pequeno fruto verde junto ao peito. Tem a testa laranja, o anel laranja em volta do olho e o peito amarelado.\n\nFoto: Pedro Van Kan (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/195662529"
+        },
+        "bluesky": {
+          "principal": "🦜 Periquito-rei\n🔬 Eupsittula aurea\n🌳 Cerrado · Pantanal · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Aprecia muito os mulungus e já foi registrado comendo até casca de castanheira-da-praia.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/periquito-rei\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/367559\n📷 Pedro Van Kan (CC BY-SA)"
+        },
+        "x": "🦜 Periquito-rei (Eupsittula aurea)\n\n💡 Aprecia muito os mulungus e já foi registrado comendo até casca de castanheira-da-praia.",
+        "threads": "🦜 Periquito-rei\n🔬 Eupsittula aurea\n🌳 Cerrado · Pantanal · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Também come os frutos do tapiá (Alchornea glandulosa) e os botões florais de várias espécies de guanxuma (Sida). No WikiAves há fotos dele comendo flores de mulungu (Erythrina).",
+        "mastodon": "🦜 Periquito-rei\n🔬 Eupsittula aurea\n🌳 Cerrado · Pantanal · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Também come os frutos do tapiá (Alchornea glandulosa) e os botões florais de várias espécies de guanxuma (Sida). No WikiAves há fotos dele comendo flores de mulungu (Erythrina).\n\n#BiodiversidadeBrasileira #Aves #Cerrado",
+        "instagram": "🦜 Periquito-rei\n🔬 Eupsittula aurea\n🌳 Cerrado · Pantanal · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Também come os frutos do tapiá (Alchornea glandulosa) e os botões florais de várias espécies de guanxuma (Sida). No WikiAves há fotos dele comendo flores de mulungu (Erythrina).\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/periquito-rei\n📷 Pedro Van Kan (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Cerrado"
+      }
+    },
+    {
+      "id": "periquito-rei-16",
+      "categoria": "habitat",
+      "curto": "Em praças de Uberlândia (MG), ele e outros três psitacídeos comeram partes de 33 espécies de plantas, a maioria exóticas.",
+      "longo": "Em 480 horas de observação em 2011, foram registrados 278 eventos de alimentação de quatro espécies, com frutos, flores, néctar e folhas no cardápio. Para os autores, isso mostra a importância das praças urbanas para esses psitacídeos.",
+      "fontes": [
+        {
+          "titulo": "Biotemas (Marques et al., 2018)",
+          "url": "https://periodicos.ufsc.br/index.php/biotemas/article/view/2175-7925.2018v31n2p33",
+          "trecho": "A dieta dos psitacídeos foi bastante diversificada, com a exploração de uma ampla gama de espécies vegetais, principalmente as exóticas.",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo na página da Biotemas: 10 praças de Uberlândia, maio a dezembro de 2011, 480 h, 278 eventos, 4 espécies (E. aurea, P. leucophthalmus, B. chiriri, D. nobilis), 33 espécies vegetais; 'importância das praças urbanas na alimentação, permanência e conservação'"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/527249620/large.jpg",
+          "alt": "Dois periquitos-reis pousados lado a lado entre galhos secos e sem folhas, contra um céu azul. Têm o corpo verde, o peito verde-amarelado, a testa laranja e um anel laranja em volta dos olhos.\n\nFoto: Luciano Silveira (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/292982183"
+        },
+        "bluesky": {
+          "principal": "🦜 Periquito-rei\n🔬 Eupsittula aurea\n🌳 Cerrado · Pantanal · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Em praças de Uberlândia (MG), ele e outros três psitacídeos comeram partes de 33 espécies de plantas, a maioria exóticas.",
+          "resposta": "📚 Fonte: Biotemas (Marques et al., 2018)\nhttps://periodicos.ufsc.br/index.php/biotemas/article/view/2175-7925.2018v31n2p33\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/367559\n📷 Luciano Silveira (CC BY-SA)"
+        },
+        "x": "🦜 Periquito-rei (Eupsittula aurea)\n\n💡 Em praças de Uberlândia (MG), ele e outros três psitacídeos comeram partes de 33 espécies de plantas, a maioria exóticas.",
+        "threads": "🦜 Periquito-rei\n🔬 Eupsittula aurea\n🌳 Cerrado · Pantanal · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Em 480 horas de observação em 2011, foram registrados 278 eventos de alimentação de quatro espécies, com frutos, flores, néctar e folhas no cardápio. Para os autores, isso mostra a importância das praças urbanas para esses psitacídeos.",
+        "mastodon": "🦜 Periquito-rei\n🔬 Eupsittula aurea\n🌳 Cerrado · Pantanal · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Em 480 horas de observação em 2011, foram registrados 278 eventos de alimentação de quatro espécies, com frutos, flores, néctar e folhas no cardápio. Para os autores, isso mostra a importância das praças urbanas para esses psitacídeos.\n\n#BiodiversidadeBrasileira #Aves #Cerrado",
+        "instagram": "🦜 Periquito-rei\n🔬 Eupsittula aurea\n🌳 Cerrado · Pantanal · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Em 480 horas de observação em 2011, foram registrados 278 eventos de alimentação de quatro espécies, com frutos, flores, néctar e folhas no cardápio. Para os autores, isso mostra a importância das praças urbanas para esses psitacídeos.\n\n📚 Fontes:\nBiotemas (Marques et al., 2018): https://periodicos.ufsc.br/index.php/biotemas/article/view/2175-7925.2018v31n2p33\n📷 Luciano Silveira (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Cerrado"
+      }
+    },
+    {
+      "id": "periquito-rei-17",
+      "categoria": "comportamento",
+      "curto": "Vive em casal, e o par permanece unido por toda a vida.",
+      "longo": "É comum vê-lo em bandos, e a espécie está se adaptando às áreas urbanas que têm um pouco de arborização.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/periquito-rei",
+          "trecho": "Vive em casal, que permanece unido por toda a vida.",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves, seção Hábitos ('Está se adaptando ás áreas urbanas com um pouco de arborização')"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/588536994/large.jpg",
+          "alt": "Um periquito-rei pousado num galho fino, de perfil, com a cabeça virada para a esquerda. A plumagem é verde, com a testa laranja, o alto da cabeça azulado, o anel laranja em volta do olho e penas azuis na asa; o fundo é de mata verde desfocada.\n\nFoto: Donald Davesne (CC BY), via iNaturalist: https://www.inaturalist.org/observations/325095601"
+        },
+        "bluesky": {
+          "principal": "🦜 Periquito-rei\n🔬 Eupsittula aurea\n🌳 Cerrado · Pantanal · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Vive em casal, e o par permanece unido por toda a vida.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/periquito-rei\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/367559\n📷 Donald Davesne (CC BY)"
+        },
+        "x": "🦜 Periquito-rei (Eupsittula aurea)\n\n💡 Vive em casal, e o par permanece unido por toda a vida.",
+        "threads": "🦜 Periquito-rei\n🔬 Eupsittula aurea\n🌳 Cerrado · Pantanal · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 É comum vê-lo em bandos, e a espécie está se adaptando às áreas urbanas que têm um pouco de arborização.",
+        "mastodon": "🦜 Periquito-rei\n🔬 Eupsittula aurea\n🌳 Cerrado · Pantanal · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 É comum vê-lo em bandos, e a espécie está se adaptando às áreas urbanas que têm um pouco de arborização.\n\n#BiodiversidadeBrasileira #Aves #Cerrado",
+        "instagram": "🦜 Periquito-rei\n🔬 Eupsittula aurea\n🌳 Cerrado · Pantanal · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 É comum vê-lo em bandos, e a espécie está se adaptando às áreas urbanas que têm um pouco de arborização.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/periquito-rei\n📷 Donald Davesne (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Cerrado"
+      }
+    },
+    {
+      "id": "periquito-rei-18",
+      "categoria": "cultura",
+      "curto": "O nome científico Eupsittula aurea pode ser traduzido como \"periquito bom dourado\".",
+      "longo": "Eu vem do grego e quer dizer bom; psitta, do latim, quer dizer periquito ou papagaio; e aurea significa da cor do ouro.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/periquito-rei",
+          "trecho": "do grego eu = bom; e do latim psitta = periquito, papagaio; e do grego aurea = da cor do ouro, dourado. ⇒ Periquito bom dourado",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves, seção Nome Científico (a página atribui aurea ao grego; não repeti a língua no texto)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/344278941/large.jpg",
+          "alt": "Um periquito-rei pousado num galho entre folhas verdes, segurando com um dos pés um pequeno fruto verde junto ao peito. Tem a testa laranja, o anel laranja em volta do olho e o peito amarelado.\n\nFoto: Pedro Van Kan (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/195662529"
+        },
+        "bluesky": {
+          "principal": "🦜 Periquito-rei\n🔬 Eupsittula aurea\n🌳 Cerrado · Pantanal · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 O nome científico Eupsittula aurea pode ser traduzido como \"periquito bom dourado\".",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/periquito-rei\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/367559\n📷 Pedro Van Kan (CC BY-SA)"
+        },
+        "x": "🦜 Periquito-rei (Eupsittula aurea)\n\n💡 O nome científico Eupsittula aurea pode ser traduzido como \"periquito bom dourado\".",
+        "threads": "🦜 Periquito-rei\n🔬 Eupsittula aurea\n🌳 Cerrado · Pantanal · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Eu vem do grego e quer dizer bom; psitta, do latim, quer dizer periquito ou papagaio; e aurea significa da cor do ouro.",
+        "mastodon": "🦜 Periquito-rei\n🔬 Eupsittula aurea\n🌳 Cerrado · Pantanal · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Eu vem do grego e quer dizer bom; psitta, do latim, quer dizer periquito ou papagaio; e aurea significa da cor do ouro.\n\n#BiodiversidadeBrasileira #Aves #Cerrado",
+        "instagram": "🦜 Periquito-rei\n🔬 Eupsittula aurea\n🌳 Cerrado · Pantanal · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Eu vem do grego e quer dizer bom; psitta, do latim, quer dizer periquito ou papagaio; e aurea significa da cor do ouro.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/periquito-rei\n📷 Pedro Van Kan (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Cerrado"
+      }
+    },
+    {
+      "id": "periquito-rei-19",
+      "categoria": "habitat",
+      "curto": "Vive sobretudo no cerrado, mas aparece também em buritizais, plantações e até em manguezais, até 600 m de altitude.",
+      "longo": "Ocorre principalmente da margem sul do rio Amazonas até o Paraná; ao norte do rio, só em algumas regiões, como Faro (PA) e o Amapá. Fora do Brasil, vai das Guianas ao leste da Bolívia, extremo leste do Peru e norte da Argentina.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/periquito-rei",
+          "trecho": "Presente em grande variedade de hábitats , especialmente no cerrado , mata secundária, campos de cultura, buritizais e até em manguezais , até 600 metros.",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves, seções Hábitos e Distribuição Geográfica"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/527249620/large.jpg",
+          "alt": "Dois periquitos-reis pousados lado a lado entre galhos secos e sem folhas, contra um céu azul. Têm o corpo verde, o peito verde-amarelado, a testa laranja e um anel laranja em volta dos olhos.\n\nFoto: Luciano Silveira (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/292982183"
+        },
+        "bluesky": {
+          "principal": "🦜 Periquito-rei\n🔬 Eupsittula aurea\n🌳 Cerrado · Pantanal · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Vive sobretudo no cerrado, mas aparece também em buritizais, plantações e até em manguezais, até 600 m de altitude.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/periquito-rei\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/367559\n📷 Luciano Silveira (CC BY-SA)"
+        },
+        "x": "🦜 Periquito-rei (Eupsittula aurea)\n\n💡 Vive sobretudo no cerrado, mas aparece também em buritizais, plantações e até em manguezais, até 600 m de altitude.",
+        "threads": "🦜 Periquito-rei\n🔬 Eupsittula aurea\n🌳 Cerrado · Pantanal · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Ocorre principalmente da margem sul do rio Amazonas até o Paraná; ao norte do rio, só em algumas regiões, como Faro (PA) e o Amapá. Fora do Brasil, vai das Guianas ao leste da Bolívia, extremo leste do Peru e norte da Argentina.",
+        "mastodon": "🦜 Periquito-rei\n🔬 Eupsittula aurea\n🌳 Cerrado · Pantanal · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Ocorre principalmente da margem sul do rio Amazonas até o Paraná; ao norte do rio, só em algumas regiões, como Faro (PA) e o Amapá. Fora do Brasil, vai das Guianas ao leste da Bolívia, extremo leste do Peru e norte da Argentina.\n\n#BiodiversidadeBrasileira #Aves #Cerrado",
+        "instagram": "🦜 Periquito-rei\n🔬 Eupsittula aurea\n🌳 Cerrado · Pantanal · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Ocorre principalmente da margem sul do rio Amazonas até o Paraná; ao norte do rio, só em algumas regiões, como Faro (PA) e o Amapá. Fora do Brasil, vai das Guianas ao leste da Bolívia, extremo leste do Peru e norte da Argentina.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/periquito-rei\n📷 Luciano Silveira (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Cerrado"
+      }
+    },
+    {
+      "id": "periquito-rei-20",
+      "categoria": "como-ajudar",
+      "curto": "Evite curtir posts com animais silvestres em casa e denuncie o tráfico, anonimamente, na Linha Verde do Ibama: 0800 061 8080.",
+      "longo": "O periquito-rei é frequente em cativeiro e amplamente comercializado. Na campanha \"Se não é livre, eu não curto\", o Ibama pede que as pessoas evitem interagir com postagens que exploram animais silvestres em casa e denunciem práticas ilegais.",
+      "fontes": [
+        {
+          "titulo": "Ibama",
+          "url": "https://www.gov.br/ibama/pt-br/assuntos/noticias/2025/ibama-lanca-campanha-201cse-nao-e-livre-eu-nao-curto201d-contra-o-trafico-de-animais-silvestres-nas-redes-sociais",
+          "trecho": "Evite interações com postagens que exploram animais silvestres em ambientes domésticos e denuncie práticas ilegais.",
+          "acessado_em": "2026-12-10"
+        },
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/periquito-rei",
+          "trecho": "É frequente em cativeiro e amplamente comercializado.",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "notícia do Ibama de 22/05/2025 (campanha com o WWF-Brasil): 'Denuncie anonimamente pela Linha Verde do Ibama: 0800 061 8080'; WikiAves, parágrafo de abertura"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/588536994/large.jpg",
+          "alt": "Um periquito-rei pousado num galho fino, de perfil, com a cabeça virada para a esquerda. A plumagem é verde, com a testa laranja, o alto da cabeça azulado, o anel laranja em volta do olho e penas azuis na asa; o fundo é de mata verde desfocada.\n\nFoto: Donald Davesne (CC BY), via iNaturalist: https://www.inaturalist.org/observations/325095601"
+        },
+        "bluesky": {
+          "principal": "🦜 Periquito-rei\n🔬 Eupsittula aurea\n🌳 Cerrado · Pantanal · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Evite curtir posts com animais silvestres em casa e denuncie o tráfico, anonimamente, na Linha Verde do Ibama: 0800 061 8080.",
+          "resposta": "📚 Fonte: Ibama\nhttps://www.gov.br/ibama/pt-br/assuntos/noticias/2025/ibama-lanca-campanha-201cse-nao-e-livre-eu-nao-curto201d-contra-o-trafico-de-animais-silvestres-nas-redes-sociais\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/367559\n📷 Donald Davesne (CC BY)"
+        },
+        "x": "🦜 Periquito-rei (Eupsittula aurea)\n\n💡 Evite curtir posts com animais silvestres em casa e denuncie o tráfico, anonimamente, na Linha Verde do Ibama: 0800 061 8080.",
+        "threads": "🦜 Periquito-rei\n🔬 Eupsittula aurea\n🌳 Cerrado · Pantanal · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 O periquito-rei é frequente em cativeiro e amplamente comercializado. Na campanha \"Se não é livre, eu não curto\", o Ibama pede que as pessoas evitem interagir com postagens que exploram animais silvestres em casa e denunciem práticas ilegais.",
+        "mastodon": "🦜 Periquito-rei\n🔬 Eupsittula aurea\n🌳 Cerrado · Pantanal · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 O periquito-rei é frequente em cativeiro e amplamente comercializado. Na campanha \"Se não é livre, eu não curto\", o Ibama pede que as pessoas evitem interagir com postagens que exploram animais silvestres em casa e denunciem práticas ilegais.\n\n#BiodiversidadeBrasileira #Aves #Cerrado",
+        "instagram": "🦜 Periquito-rei\n🔬 Eupsittula aurea\n🌳 Cerrado · Pantanal · Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 O periquito-rei é frequente em cativeiro e amplamente comercializado. Na campanha \"Se não é livre, eu não curto\", o Ibama pede que as pessoas evitem interagir com postagens que exploram animais silvestres em casa e denunciem práticas ilegais.\n\n📚 Fontes:\nIbama: https://www.gov.br/ibama/pt-br/assuntos/noticias/2025/ibama-lanca-campanha-201cse-nao-e-livre-eu-nao-curto201d-contra-o-trafico-de-animais-silvestres-nas-redes-sociais\nWikiAves: https://www.wikiaves.com.br/wiki/periquito-rei\n📷 Donald Davesne (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Cerrado"
+      }
+    }
+  ],
+  "atualizado_em": "2026-12-10",
+  "inaturalist_taxon_id": 367559
+}

@@ -6,7 +6,7 @@
 //
 // Também grava dados/agregados/*.json (cache derivado, fora do git; o sorteio do bot vai ler daqui).
 // Método (nota, ajuste por amostra pequena, maturidade das métricas): DADOS.md.
-import { mkdir, writeFile } from 'node:fs/promises';
+import { mkdir, readFile, writeFile } from 'node:fs/promises';
 import { carregarEspecies } from './lib.mjs';
 import { lerTudo } from './historico.mjs';
 import { carregarRedes } from './cotas.mjs';
@@ -148,7 +148,8 @@ const publicadosIds = new Set(okTodas.flatMap((p) => p.fatos));
 const especiesPublicadas = new Set(okTodas.map((p) => p.especie));
 const porStatus = {};
 for (const f of fatos) porStatus[f.verificacao?.status ?? 'sem'] = (porStatus[f.verificacao?.status ?? 'sem'] || 0) + 1;
-const liberados = fatos.filter((f) => ['verificado', 'humano'].includes(f.verificacao?.status));
+const statusPermitidos = JSON.parse(await readFile(new URL('../dados/config.json', import.meta.url), 'utf8')).statusPermitidos;
+const liberados = fatos.filter((f) => statusPermitidos.includes(f.verificacao?.status));
 const ineditosLiberados = liberados.filter((f) => !publicadosIds.has(f.id));
 const ritmo = redesCfg.bluesky?.postsPorDia ?? 7;
 s.push('\n## 2. A base de conteúdo');

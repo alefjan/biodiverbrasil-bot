@@ -1,0 +1,687 @@
+{
+  "id": "maria-do-nordeste",
+  "nome": "maria-do-nordeste",
+  "artigo": "a",
+  "cientifico": "Hemitriccus mirandae",
+  "grupo": "ave",
+  "emoji": "🐦",
+  "tipo": "surpresa",
+  "outros_nomes": [],
+  "biomas": [
+    "Mata Atlântica",
+    "Caatinga"
+  ],
+  "endemica_brasil": true,
+  "status_brasil": {
+    "sigla": "EN",
+    "fonte": {
+      "titulo": "Portaria MMA 1.704/2026",
+      "url": "https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/saiba-mais/documentos-e-downloads/10-portaria-mma-no-1-704-de-16-de-junho-de-2026.pdf"
+    },
+    "nota": "Em Perigo (EN) no Anexo I da Portaria MMA 1.704/2026 (lista nacional da fauna ameaçada vigente, que substituiu os anexos da 444/2014 alterados pela 148/2022), item 177 (Aves, Rhynchocyclidae), conferido no texto do PDF em 10/12/2026. No Livro Vermelho do ICMBio (2018, vol. III) estava como Vulnerável (VU) B2ab(iii). Endêmica do Brasil (Livro Vermelho; WikiAves). Biomas: vive nas matas úmidas e semidecíduas das serras do Nordeste (brejos de altitude, enclaves de Mata Atlântica dentro da região da Caatinga) e nos carrascais vizinhos (WikiAves); está no PAN Aves da Caatinga e no PAN Aves da Mata Atlântica (Livro Vermelho). Nome científico aceito: Hemitriccus mirandae (Livro Vermelho; Birds of the World)."
+  },
+  "fotos": [
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/343569819/large.jpeg",
+      "autor": "Laura Gaudette",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/195315315",
+      "largura": 2048,
+      "altura": 1736,
+      "descricao": "Um passarinho pequeno de cabeça acinzentada, peito claro e asas com bordas creme, pousado de lado num galho fino. O fundo é de mata verde desfocada."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/171367522/large.jpg",
+      "autor": "Thomaz de Carvalho Callado",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/102504999",
+      "largura": 2048,
+      "altura": 1365,
+      "descricao": "Uma ave pequena de peito pardo-claro e cabeça acinzentada, com olho escuro de anel avermelhado, pousada de frente num galho. Olha para cima, com a cauda escura pendurada."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/764196178/large.jpg",
+      "autor": "avocat",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/415054116",
+      "largura": 2048,
+      "altura": 1802,
+      "descricao": "Um passarinho de dorso pardo-oliva e barriga amarelada, pousado num galho coberto de musgo dentro da mata. A cabeça está virada para o alto."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/769378812/large.jpg",
+      "autor": "Romilson Silva Lopes Junior",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/417659870",
+      "largura": 1921,
+      "altura": 1290,
+      "descricao": "Uma ave pequena de dorso verde-oliva, rosto amarelado e asas escuras com bordas claras, pousada num galho grosso. O fundo é escuro e desfocado."
+    }
+  ],
+  "fatos": [
+    {
+      "id": "maria-do-nordeste-01",
+      "categoria": "ciencia",
+      "curto": "Um algoritmo de inteligência artificial separou pelo canto as aves do Ceará das de Pernambuco e Alagoas, com 92% de acerto.",
+      "longo": "Num trabalho da UNESP de 2026, o canto do grupo do norte (Ceará) teve em média 4 notas, e o do grupo do sul, quase 5. Como os valores se sobrepõem, o autor recomenda manter as duas populações como uma só espécie até que estudos genéticos tragam mais respostas.",
+      "fontes": [
+        {
+          "titulo": "UNESP (Silva, 2026)",
+          "url": "https://repositorio.unesp.br/bitstreams/1c2476a3-93d9-4375-a0ba-6c74b0c33036/download"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "TCC de Renan Teixeira da Silva (UNESP Botucatu, 2026), texto do PDF: SVM com 91,67% de acurácia entre as populações norte e sul de H. mirandae; média de 4,05 notas (norte) e 4,85 (sul), com sobreposição; conclusão sugere manter as populações sob a nomenclatura atual"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/343569819/large.jpeg",
+          "alt": "Um passarinho pequeno de cabeça acinzentada, peito claro e asas com bordas creme, pousado de lado num galho fino. O fundo é de mata verde desfocada.\n\nFoto: Laura Gaudette (CC BY), via iNaturalist: https://www.inaturalist.org/observations/195315315"
+        },
+        "bluesky": {
+          "principal": "🐦 Maria-do-nordeste\n🔬 Hemitriccus mirandae\n🌳 Mata Atlântica · Caatinga\n🛡️ Em perigo no Brasil\n\n💡 Um algoritmo de inteligência artificial separou pelo canto as aves do Ceará das de Pernambuco e Alagoas, com 92% de acerto.",
+          "resposta": "📚 Fonte: UNESP (Silva, 2026)\nhttps://repositorio.unesp.br/bitstreams/1c2476a3-93d9-4375-a0ba-6c74b0c33036/download\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/16283\n📷 Laura Gaudette (CC BY)"
+        },
+        "x": "🐦 Maria-do-nordeste (Hemitriccus mirandae)\n\n💡 Um algoritmo de inteligência artificial separou pelo canto as aves do Ceará das de Pernambuco e Alagoas, com 92% de acerto.",
+        "threads": "🐦 Maria-do-nordeste\n🔬 Hemitriccus mirandae\n🌳 Mata Atlântica · Caatinga\n🛡️ Em perigo no Brasil\n\n💡 Num trabalho da UNESP de 2026, o canto do grupo do norte (Ceará) teve em média 4 notas, e o do grupo do sul, quase 5. Como os valores se sobrepõem, o autor recomenda manter as duas populações como uma só espécie até que estudos genéticos tragam mais respostas.",
+        "mastodon": "🐦 Maria-do-nordeste\n🔬 Hemitriccus mirandae\n🌳 Mata Atlântica · Caatinga\n🛡️ Em perigo no Brasil\n\n💡 Num trabalho da UNESP de 2026, o canto do grupo do norte (Ceará) teve em média 4 notas, e o do grupo do sul, quase 5. Como os valores se sobrepõem, o autor recomenda manter as duas populações como uma só espécie até que estudos genéticos tragam mais respostas.\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica",
+        "instagram": "🐦 Maria-do-nordeste\n🔬 Hemitriccus mirandae\n🌳 Mata Atlântica · Caatinga\n🛡️ Em perigo no Brasil\n\n💡 Num trabalho da UNESP de 2026, o canto do grupo do norte (Ceará) teve em média 4 notas, e o do grupo do sul, quase 5. Como os valores se sobrepõem, o autor recomenda manter as duas populações como uma só espécie até que estudos genéticos tragam mais respostas.\n\n📚 Fontes:\nUNESP (Silva, 2026): https://repositorio.unesp.br/bitstreams/1c2476a3-93d9-4375-a0ba-6c74b0c33036/download\n📷 Laura Gaudette (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica"
+      }
+    },
+    {
+      "id": "maria-do-nordeste-02",
+      "categoria": "habitat",
+      "curto": "Só vive no alto de serras isoladas do Nordeste, nos chamados brejos de altitude, onde a mata é mais úmida.",
+      "longo": "Os registros vão de cerca de 550 m de altitude, em Areia (PB), a 1.100 m, em Brejo da Madre de Deus (PE). Ela vive no sub-bosque de matas úmidas e semidecíduas densas e bem conservadas dessas serras.",
+      "fontes": [
+        {
+          "titulo": "ICMBio – Livro Vermelho (2018)",
+          "url": "https://www.gov.br/icmbio/pt-br/centrais-de-conteudo/publicacoes/publicacoes-diversas/livro_vermelho_2018_vol3.pdf"
+        },
+        {
+          "titulo": "Jornal do Brasil (2017)",
+          "url": "https://www.jb.com.br/ciencia-e-tecnologia/noticias/2017/04/17/amp/ave-nativa-brasileira-maria-do-nordeste-corre-risco-de-extincao.html"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Livro Vermelho vol. III (Aves), verbete Hemitriccus mirandae, 'História natural': altitude mínima 550 m (Areia, PB) e máxima 1.100 m (Brejo da Madre de Deus, PE), sub-bosque de florestas úmidas e semidecíduas; JB 2017 cita os brejos de altitude"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/171367522/large.jpg",
+          "alt": "Uma ave pequena de peito pardo-claro e cabeça acinzentada, com olho escuro de anel avermelhado, pousada de frente num galho. Olha para cima, com a cauda escura pendurada.\n\nFoto: Thomaz de Carvalho Callado (CC BY), via iNaturalist: https://www.inaturalist.org/observations/102504999"
+        },
+        "bluesky": {
+          "principal": "🐦 Maria-do-nordeste\n🔬 Hemitriccus mirandae\n🌳 Mata Atlântica · Caatinga\n🛡️ Em perigo no Brasil\n\n💡 Só vive no alto de serras isoladas do Nordeste, nos chamados brejos de altitude, onde a mata é mais úmida.",
+          "resposta": "📚 Fonte: ICMBio – Livro Vermelho (2018)\nhttps://www.gov.br/icmbio/pt-br/centrais-de-conteudo/publicacoes/publicacoes-diversas/livro_vermelho_2018_vol3.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/16283\n📷 Thomaz de Carvalho Callado (CC BY)"
+        },
+        "x": "🐦 Maria-do-nordeste (Hemitriccus mirandae)\n\n💡 Só vive no alto de serras isoladas do Nordeste, nos chamados brejos de altitude, onde a mata é mais úmida.",
+        "threads": "🐦 Maria-do-nordeste\n🔬 Hemitriccus mirandae\n🌳 Mata Atlântica · Caatinga\n🛡️ Em perigo no Brasil\n\n💡 Os registros vão de cerca de 550 m de altitude, em Areia (PB), a 1.100 m, em Brejo da Madre de Deus (PE). Ela vive no sub-bosque de matas úmidas e semidecíduas densas e bem conservadas dessas serras.",
+        "mastodon": "🐦 Maria-do-nordeste\n🔬 Hemitriccus mirandae\n🌳 Mata Atlântica · Caatinga\n🛡️ Em perigo no Brasil\n\n💡 Os registros vão de cerca de 550 m de altitude, em Areia (PB), a 1.100 m, em Brejo da Madre de Deus (PE). Ela vive no sub-bosque de matas úmidas e semidecíduas densas e bem conservadas dessas serras.\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica",
+        "instagram": "🐦 Maria-do-nordeste\n🔬 Hemitriccus mirandae\n🌳 Mata Atlântica · Caatinga\n🛡️ Em perigo no Brasil\n\n💡 Os registros vão de cerca de 550 m de altitude, em Areia (PB), a 1.100 m, em Brejo da Madre de Deus (PE). Ela vive no sub-bosque de matas úmidas e semidecíduas densas e bem conservadas dessas serras.\n\n📚 Fontes:\nICMBio – Livro Vermelho (2018): https://www.gov.br/icmbio/pt-br/centrais-de-conteudo/publicacoes/publicacoes-diversas/livro_vermelho_2018_vol3.pdf\nJornal do Brasil (2017): https://www.jb.com.br/ciencia-e-tecnologia/noticias/2017/04/17/amp/ave-nativa-brasileira-maria-do-nordeste-corre-risco-de-extincao.html\n📷 Thomaz de Carvalho Callado (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica"
+      }
+    },
+    {
+      "id": "maria-do-nordeste-03",
+      "categoria": "conservacao",
+      "curto": "Da mata original da Serra de Baturité (CE), um dos lares da espécie, resta só cerca de 1%.",
+      "longo": "A floresta foi derrubada sobretudo para plantar café. Em Alagoas e Pernambuco restam só 2% das matas que a ave ocupava, e na Paraíba cerca de 6%, depois de desmatamento para cana-de-açúcar, extração de madeira e fogo.",
+      "fontes": [
+        {
+          "titulo": "ICMBio – Livro Vermelho (2018)",
+          "url": "https://www.gov.br/icmbio/pt-br/centrais-de-conteudo/publicacoes/publicacoes-diversas/livro_vermelho_2018_vol3.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Livro Vermelho vol. III, verbete H. mirandae, 'Ameaças': 1% da mata original da Serra de Baturité, desmatamento para café; AL e PE 2%, PB cerca de 6%, cana-de-açúcar, retirada seletiva de madeira e fogo"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/764196178/large.jpg",
+          "alt": "Um passarinho de dorso pardo-oliva e barriga amarelada, pousado num galho coberto de musgo dentro da mata. A cabeça está virada para o alto.\n\nFoto: avocat (CC BY), via iNaturalist: https://www.inaturalist.org/observations/415054116"
+        },
+        "bluesky": {
+          "principal": "🐦 Maria-do-nordeste\n🔬 Hemitriccus mirandae\n🌳 Mata Atlântica · Caatinga\n🛡️ Em perigo no Brasil\n\n💡 Da mata original da Serra de Baturité (CE), um dos lares da espécie, resta só cerca de 1%.",
+          "resposta": "📚 Fonte: ICMBio – Livro Vermelho (2018)\nhttps://www.gov.br/icmbio/pt-br/centrais-de-conteudo/publicacoes/publicacoes-diversas/livro_vermelho_2018_vol3.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/16283\n📷 avocat (CC BY)"
+        },
+        "x": "🐦 Maria-do-nordeste (Hemitriccus mirandae)\n\n💡 Da mata original da Serra de Baturité (CE), um dos lares da espécie, resta só cerca de 1%.",
+        "threads": "🐦 Maria-do-nordeste\n🔬 Hemitriccus mirandae\n🌳 Mata Atlântica · Caatinga\n🛡️ Em perigo no Brasil\n\n💡 A floresta foi derrubada sobretudo para plantar café. Em Alagoas e Pernambuco restam só 2% das matas que a ave ocupava, e na Paraíba cerca de 6%, depois de desmatamento para cana-de-açúcar, extração de madeira e fogo.",
+        "mastodon": "🐦 Maria-do-nordeste\n🔬 Hemitriccus mirandae\n🌳 Mata Atlântica · Caatinga\n🛡️ Em perigo no Brasil\n\n💡 A floresta foi derrubada sobretudo para plantar café. Em Alagoas e Pernambuco restam só 2% das matas que a ave ocupava, e na Paraíba cerca de 6%, depois de desmatamento para cana-de-açúcar, extração de madeira e fogo.\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica",
+        "instagram": "🐦 Maria-do-nordeste\n🔬 Hemitriccus mirandae\n🌳 Mata Atlântica · Caatinga\n🛡️ Em perigo no Brasil\n\n💡 A floresta foi derrubada sobretudo para plantar café. Em Alagoas e Pernambuco restam só 2% das matas que a ave ocupava, e na Paraíba cerca de 6%, depois de desmatamento para cana-de-açúcar, extração de madeira e fogo.\n\n📚 Fontes:\nICMBio – Livro Vermelho (2018): https://www.gov.br/icmbio/pt-br/centrais-de-conteudo/publicacoes/publicacoes-diversas/livro_vermelho_2018_vol3.pdf\n📷 avocat (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica"
+      }
+    },
+    {
+      "id": "maria-do-nordeste-04",
+      "categoria": "reproducao",
+      "curto": "Quase nada se sabe sobre como ela se reproduz: os cientistas ainda pedem estudos sobre seus ninhos.",
+      "longo": "O Livro Vermelho do ICMBio informa que não há dados sobre a biologia reprodutiva da maria-do-nordeste e lista essas pesquisas entre as necessárias. Entender como e onde ela faz ninho ajudaria a proteger o que resta do seu habitat.",
+      "fontes": [
+        {
+          "titulo": "ICMBio – Livro Vermelho (2018)",
+          "url": "https://www.gov.br/icmbio/pt-br/centrais-de-conteudo/publicacoes/publicacoes-diversas/livro_vermelho_2018_vol3.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Livro Vermelho vol. III, verbete H. mirandae: 'Não há informações sobre a biologia reprodutiva da espécie'; em 'Pesquisas necessárias': biologia reprodutiva e exigências de habitat"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/769378812/large.jpg",
+          "alt": "Uma ave pequena de dorso verde-oliva, rosto amarelado e asas escuras com bordas claras, pousada num galho grosso. O fundo é escuro e desfocado.\n\nFoto: Romilson Silva Lopes Junior (CC BY), via iNaturalist: https://www.inaturalist.org/observations/417659870"
+        },
+        "bluesky": {
+          "principal": "🐦 Maria-do-nordeste\n🔬 Hemitriccus mirandae\n🌳 Mata Atlântica · Caatinga\n🛡️ Em perigo no Brasil\n\n💡 Quase nada se sabe sobre como ela se reproduz: os cientistas ainda pedem estudos sobre seus ninhos.",
+          "resposta": "📚 Fonte: ICMBio – Livro Vermelho (2018)\nhttps://www.gov.br/icmbio/pt-br/centrais-de-conteudo/publicacoes/publicacoes-diversas/livro_vermelho_2018_vol3.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/16283\n📷 Romilson Silva Lopes Junior (CC BY)"
+        },
+        "x": "🐦 Maria-do-nordeste (Hemitriccus mirandae)\n\n💡 Quase nada se sabe sobre como ela se reproduz: os cientistas ainda pedem estudos sobre seus ninhos.",
+        "threads": "🐦 Maria-do-nordeste\n🔬 Hemitriccus mirandae\n🌳 Mata Atlântica · Caatinga\n🛡️ Em perigo no Brasil\n\n💡 O Livro Vermelho do ICMBio informa que não há dados sobre a biologia reprodutiva da maria-do-nordeste e lista essas pesquisas entre as necessárias. Entender como e onde ela faz ninho ajudaria a proteger o que resta do seu habitat.",
+        "mastodon": "🐦 Maria-do-nordeste\n🔬 Hemitriccus mirandae\n🌳 Mata Atlântica · Caatinga\n🛡️ Em perigo no Brasil\n\n💡 O Livro Vermelho do ICMBio informa que não há dados sobre a biologia reprodutiva da maria-do-nordeste e lista essas pesquisas entre as necessárias. Entender como e onde ela faz ninho ajudaria a proteger o que resta do seu habitat.\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica",
+        "instagram": "🐦 Maria-do-nordeste\n🔬 Hemitriccus mirandae\n🌳 Mata Atlântica · Caatinga\n🛡️ Em perigo no Brasil\n\n💡 O Livro Vermelho do ICMBio informa que não há dados sobre a biologia reprodutiva da maria-do-nordeste e lista essas pesquisas entre as necessárias. Entender como e onde ela faz ninho ajudaria a proteger o que resta do seu habitat.\n\n📚 Fontes:\nICMBio – Livro Vermelho (2018): https://www.gov.br/icmbio/pt-br/centrais-de-conteudo/publicacoes/publicacoes-diversas/livro_vermelho_2018_vol3.pdf\n📷 Romilson Silva Lopes Junior (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica"
+      }
+    },
+    {
+      "id": "maria-do-nordeste-05",
+      "categoria": "alimentacao",
+      "curto": "Caça insetos em emaranhados de cipós, entre 2 e 5 metros do chão, quase sempre sozinha.",
+      "longo": "A maria-do-nordeste é insetívora e costuma forragear sem companhia, no andar de baixo e no meio da mata. Come insetos adultos e larvas, que procura entre lianas e folhagem densa.",
+      "fontes": [
+        {
+          "titulo": "ICMBio – Livro Vermelho (2018)",
+          "url": "https://www.gov.br/icmbio/pt-br/centrais-de-conteudo/publicacoes/publicacoes-diversas/livro_vermelho_2018_vol3.pdf"
+        },
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/maria-do-nordeste"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Livro Vermelho vol. III: 'Geralmente solitário. Alimenta-se de insetos, caçando-os em lianas entre 2 e 5 m de altura'; WikiAves: insetos adultos e larvas"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/343569819/large.jpeg",
+          "alt": "Um passarinho pequeno de cabeça acinzentada, peito claro e asas com bordas creme, pousado de lado num galho fino. O fundo é de mata verde desfocada.\n\nFoto: Laura Gaudette (CC BY), via iNaturalist: https://www.inaturalist.org/observations/195315315"
+        },
+        "bluesky": {
+          "principal": "🐦 Maria-do-nordeste\n🔬 Hemitriccus mirandae\n🌳 Mata Atlântica · Caatinga\n🛡️ Em perigo no Brasil\n\n💡 Caça insetos em emaranhados de cipós, entre 2 e 5 metros do chão, quase sempre sozinha.",
+          "resposta": "📚 Fonte: ICMBio – Livro Vermelho (2018)\nhttps://www.gov.br/icmbio/pt-br/centrais-de-conteudo/publicacoes/publicacoes-diversas/livro_vermelho_2018_vol3.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/16283\n📷 Laura Gaudette (CC BY)"
+        },
+        "x": "🐦 Maria-do-nordeste (Hemitriccus mirandae)\n\n💡 Caça insetos em emaranhados de cipós, entre 2 e 5 metros do chão, quase sempre sozinha.",
+        "threads": "🐦 Maria-do-nordeste\n🔬 Hemitriccus mirandae\n🌳 Mata Atlântica · Caatinga\n🛡️ Em perigo no Brasil\n\n💡 A maria-do-nordeste é insetívora e costuma forragear sem companhia, no andar de baixo e no meio da mata. Come insetos adultos e larvas, que procura entre lianas e folhagem densa.",
+        "mastodon": "🐦 Maria-do-nordeste\n🔬 Hemitriccus mirandae\n🌳 Mata Atlântica · Caatinga\n🛡️ Em perigo no Brasil\n\n💡 A maria-do-nordeste é insetívora e costuma forragear sem companhia, no andar de baixo e no meio da mata. Come insetos adultos e larvas, que procura entre lianas e folhagem densa.\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica",
+        "instagram": "🐦 Maria-do-nordeste\n🔬 Hemitriccus mirandae\n🌳 Mata Atlântica · Caatinga\n🛡️ Em perigo no Brasil\n\n💡 A maria-do-nordeste é insetívora e costuma forragear sem companhia, no andar de baixo e no meio da mata. Come insetos adultos e larvas, que procura entre lianas e folhagem densa.\n\n📚 Fontes:\nICMBio – Livro Vermelho (2018): https://www.gov.br/icmbio/pt-br/centrais-de-conteudo/publicacoes/publicacoes-diversas/livro_vermelho_2018_vol3.pdf\nWikiAves: https://www.wikiaves.com.br/wiki/maria-do-nordeste\n📷 Laura Gaudette (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica"
+      }
+    },
+    {
+      "id": "maria-do-nordeste-06",
+      "categoria": "cultura",
+      "curto": "O nome científico homenageia Alípio de Miranda Ribeiro, zoólogo do Museu Nacional, no Rio de Janeiro.",
+      "longo": "A ave foi descrita em 1925 pela naturalista Emilie Snethlage, que a batizou de Todirostrum mirandae em homenagem a Miranda Ribeiro, então chefe da zoologia do Museu Nacional. Depois, a espécie passou para o gênero Hemitriccus.",
+      "fontes": [
+        {
+          "titulo": "Birds of the World",
+          "url": "https://birdsoftheworld.org/bow/species/bbttyr2/cur/introduction"
+        },
+        {
+          "titulo": "ICMBio – Livro Vermelho (2018)",
+          "url": "https://www.gov.br/icmbio/pt-br/centrais-de-conteudo/publicacoes/publicacoes-diversas/livro_vermelho_2018_vol3.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Birds of the World (introdução aberta): nome dado por Snethlage em homenagem a Alípio de Miranda Ribeiro, chefe de zoologia do Museu Nacional; Livro Vermelho: sinônimos Todirostrum mirandae Snethlage, 1925 e Idioptilon mirandae"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/171367522/large.jpg",
+          "alt": "Uma ave pequena de peito pardo-claro e cabeça acinzentada, com olho escuro de anel avermelhado, pousada de frente num galho. Olha para cima, com a cauda escura pendurada.\n\nFoto: Thomaz de Carvalho Callado (CC BY), via iNaturalist: https://www.inaturalist.org/observations/102504999"
+        },
+        "bluesky": {
+          "principal": "🐦 Maria-do-nordeste\n🔬 Hemitriccus mirandae\n🌳 Mata Atlântica · Caatinga\n🛡️ Em perigo no Brasil\n\n💡 O nome científico homenageia Alípio de Miranda Ribeiro, zoólogo do Museu Nacional, no Rio de Janeiro.",
+          "resposta": "📚 Fonte: Birds of the World\nhttps://birdsoftheworld.org/bow/species/bbttyr2/cur/introduction\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/16283\n📷 Thomaz de Carvalho Callado (CC BY)"
+        },
+        "x": "🐦 Maria-do-nordeste (Hemitriccus mirandae)\n\n💡 O nome científico homenageia Alípio de Miranda Ribeiro, zoólogo do Museu Nacional, no Rio de Janeiro.",
+        "threads": "🐦 Maria-do-nordeste\n🔬 Hemitriccus mirandae\n🌳 Mata Atlântica · Caatinga\n🛡️ Em perigo no Brasil\n\n💡 A ave foi descrita em 1925 pela naturalista Emilie Snethlage, que a batizou de Todirostrum mirandae em homenagem a Miranda Ribeiro, então chefe da zoologia do Museu Nacional. Depois, a espécie passou para o gênero Hemitriccus.",
+        "mastodon": "🐦 Maria-do-nordeste\n🔬 Hemitriccus mirandae\n🌳 Mata Atlântica · Caatinga\n🛡️ Em perigo no Brasil\n\n💡 A ave foi descrita em 1925 pela naturalista Emilie Snethlage, que a batizou de Todirostrum mirandae em homenagem a Miranda Ribeiro, então chefe da zoologia do Museu Nacional. Depois, a espécie passou para o gênero Hemitriccus.\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica",
+        "instagram": "🐦 Maria-do-nordeste\n🔬 Hemitriccus mirandae\n🌳 Mata Atlântica · Caatinga\n🛡️ Em perigo no Brasil\n\n💡 A ave foi descrita em 1925 pela naturalista Emilie Snethlage, que a batizou de Todirostrum mirandae em homenagem a Miranda Ribeiro, então chefe da zoologia do Museu Nacional. Depois, a espécie passou para o gênero Hemitriccus.\n\n📚 Fontes:\nBirds of the World: https://birdsoftheworld.org/bow/species/bbttyr2/cur/introduction\nICMBio – Livro Vermelho (2018): https://www.gov.br/icmbio/pt-br/centrais-de-conteudo/publicacoes/publicacoes-diversas/livro_vermelho_2018_vol3.pdf\n📷 Thomaz de Carvalho Callado (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica"
+      }
+    },
+    {
+      "id": "maria-do-nordeste-07",
+      "categoria": "habitat",
+      "curto": "Vive em dois blocos separados: as serras do Ceará, de um lado, e as de Paraíba, Pernambuco e Alagoas, do outro.",
+      "longo": "No Ceará, aparece nas serras de Baturité e da Ibiapaba. No outro bloco, há registros em Areia (PB), Jaqueira, Garanhuns e Lagoa do Ouro (PE), Pedra Talhada e Murici (AL). A distribuição original talvez tenha sido bem maior.",
+      "fontes": [
+        {
+          "titulo": "ICMBio – Livro Vermelho (2018)",
+          "url": "https://www.gov.br/icmbio/pt-br/centrais-de-conteudo/publicacoes/publicacoes-diversas/livro_vermelho_2018_vol3.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Livro Vermelho vol. III, 'Distribuição geográfica': dois blocos disjuntos, Ceará (Baturité e Ibiapaba) e PB-PE-AL (Areia; Jaqueiras, Garanhuns, Lagoa do Ouro; Pedra Talhada e Murici); 'possivelmente possuiu uma área de distribuição original muito maior'"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/764196178/large.jpg",
+          "alt": "Um passarinho de dorso pardo-oliva e barriga amarelada, pousado num galho coberto de musgo dentro da mata. A cabeça está virada para o alto.\n\nFoto: avocat (CC BY), via iNaturalist: https://www.inaturalist.org/observations/415054116"
+        },
+        "bluesky": {
+          "principal": "🐦 Maria-do-nordeste\n🔬 Hemitriccus mirandae\n🌳 Mata Atlântica · Caatinga\n🛡️ Em perigo no Brasil\n\n💡 Vive em dois blocos separados: as serras do Ceará, de um lado, e as de Paraíba, Pernambuco e Alagoas, do outro.",
+          "resposta": "📚 Fonte: ICMBio – Livro Vermelho (2018)\nhttps://www.gov.br/icmbio/pt-br/centrais-de-conteudo/publicacoes/publicacoes-diversas/livro_vermelho_2018_vol3.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/16283\n📷 avocat (CC BY)"
+        },
+        "x": "🐦 Maria-do-nordeste (Hemitriccus mirandae)\n\n💡 Vive em dois blocos separados: as serras do Ceará, de um lado, e as de Paraíba, Pernambuco e Alagoas, do outro.",
+        "threads": "🐦 Maria-do-nordeste\n🔬 Hemitriccus mirandae\n🌳 Mata Atlântica · Caatinga\n🛡️ Em perigo no Brasil\n\n💡 No Ceará, aparece nas serras de Baturité e da Ibiapaba. No outro bloco, há registros em Areia (PB), Jaqueira, Garanhuns e Lagoa do Ouro (PE), Pedra Talhada e Murici (AL). A distribuição original talvez tenha sido bem maior.",
+        "mastodon": "🐦 Maria-do-nordeste\n🔬 Hemitriccus mirandae\n🌳 Mata Atlântica · Caatinga\n🛡️ Em perigo no Brasil\n\n💡 No Ceará, aparece nas serras de Baturité e da Ibiapaba. No outro bloco, há registros em Areia (PB), Jaqueira, Garanhuns e Lagoa do Ouro (PE), Pedra Talhada e Murici (AL). A distribuição original talvez tenha sido bem maior.\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica",
+        "instagram": "🐦 Maria-do-nordeste\n🔬 Hemitriccus mirandae\n🌳 Mata Atlântica · Caatinga\n🛡️ Em perigo no Brasil\n\n💡 No Ceará, aparece nas serras de Baturité e da Ibiapaba. No outro bloco, há registros em Areia (PB), Jaqueira, Garanhuns e Lagoa do Ouro (PE), Pedra Talhada e Murici (AL). A distribuição original talvez tenha sido bem maior.\n\n📚 Fontes:\nICMBio – Livro Vermelho (2018): https://www.gov.br/icmbio/pt-br/centrais-de-conteudo/publicacoes/publicacoes-diversas/livro_vermelho_2018_vol3.pdf\n📷 avocat (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica"
+      }
+    },
+    {
+      "id": "maria-do-nordeste-08",
+      "categoria": "aparencia",
+      "curto": "Mede só uns 9 a 10 cm e tem plumagem em tons de canela e creme, mais uniforme que a dos parentes.",
+      "longo": "É um passarinho pequeno, de cor parda e amarelada. A plumagem cor de canela, sem grandes contrastes, ajuda a diferenciá-la de outras espécies do gênero Hemitriccus.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/maria-do-nordeste"
+        },
+        {
+          "titulo": "Jornal do Brasil (2017)",
+          "url": "https://www.jb.com.br/ciencia-e-tecnologia/noticias/2017/04/17/amp/ave-nativa-brasileira-maria-do-nordeste-corre-risco-de-extincao.html"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves: 9 cm, plumagem uniforme em tons de canela em relação aos congêneres; JB 2017: 'ave pequenina, amarela e parda'. A Wikipédia em inglês dá cerca de 10 cm (citando Birds of the World, fechado), por isso '9 a 10 cm'"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/769378812/large.jpg",
+          "alt": "Uma ave pequena de dorso verde-oliva, rosto amarelado e asas escuras com bordas claras, pousada num galho grosso. O fundo é escuro e desfocado.\n\nFoto: Romilson Silva Lopes Junior (CC BY), via iNaturalist: https://www.inaturalist.org/observations/417659870"
+        },
+        "bluesky": {
+          "principal": "🐦 Maria-do-nordeste\n🔬 Hemitriccus mirandae\n🌳 Mata Atlântica · Caatinga\n🛡️ Em perigo no Brasil\n\n💡 Mede só uns 9 a 10 cm e tem plumagem em tons de canela e creme, mais uniforme que a dos parentes.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/maria-do-nordeste\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/16283\n📷 Romilson Silva Lopes Junior (CC BY)"
+        },
+        "x": "🐦 Maria-do-nordeste (Hemitriccus mirandae)\n\n💡 Mede só uns 9 a 10 cm e tem plumagem em tons de canela e creme, mais uniforme que a dos parentes.",
+        "threads": "🐦 Maria-do-nordeste\n🔬 Hemitriccus mirandae\n🌳 Mata Atlântica · Caatinga\n🛡️ Em perigo no Brasil\n\n💡 É um passarinho pequeno, de cor parda e amarelada. A plumagem cor de canela, sem grandes contrastes, ajuda a diferenciá-la de outras espécies do gênero Hemitriccus.",
+        "mastodon": "🐦 Maria-do-nordeste\n🔬 Hemitriccus mirandae\n🌳 Mata Atlântica · Caatinga\n🛡️ Em perigo no Brasil\n\n💡 É um passarinho pequeno, de cor parda e amarelada. A plumagem cor de canela, sem grandes contrastes, ajuda a diferenciá-la de outras espécies do gênero Hemitriccus.\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica",
+        "instagram": "🐦 Maria-do-nordeste\n🔬 Hemitriccus mirandae\n🌳 Mata Atlântica · Caatinga\n🛡️ Em perigo no Brasil\n\n💡 É um passarinho pequeno, de cor parda e amarelada. A plumagem cor de canela, sem grandes contrastes, ajuda a diferenciá-la de outras espécies do gênero Hemitriccus.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/maria-do-nordeste\nJornal do Brasil (2017): https://www.jb.com.br/ciencia-e-tecnologia/noticias/2017/04/17/amp/ave-nativa-brasileira-maria-do-nordeste-corre-risco-de-extincao.html\n📷 Romilson Silva Lopes Junior (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica"
+      }
+    },
+    {
+      "id": "maria-do-nordeste-09",
+      "categoria": "conservacao",
+      "curto": "Em 2026 a lista nacional subiu a espécie de Vulnerável para Em Perigo de extinção.",
+      "longo": "Na avaliação publicada no Livro Vermelho de 2018 ela era Vulnerável, com população muito fragmentada. Na lista oficial de 2026 (Portaria MMA 1.704) aparece como Em Perigo, um degrau mais perto da extinção.",
+      "fontes": [
+        {
+          "titulo": "Portaria MMA 1.704/2026",
+          "url": "https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/saiba-mais/documentos-e-downloads/10-portaria-mma-no-1-704-de-16-de-junho-de-2026.pdf"
+        },
+        {
+          "titulo": "ICMBio – Livro Vermelho (2018)",
+          "url": "https://www.gov.br/icmbio/pt-br/centrais-de-conteudo/publicacoes/publicacoes-diversas/livro_vermelho_2018_vol3.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Portaria 1.704/2026, Anexo I, item 177: Hemitriccus mirandae EN (texto do PDF); Livro Vermelho 2018: VU B2ab(iii), população severamente fragmentada"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/343569819/large.jpeg",
+          "alt": "Um passarinho pequeno de cabeça acinzentada, peito claro e asas com bordas creme, pousado de lado num galho fino. O fundo é de mata verde desfocada.\n\nFoto: Laura Gaudette (CC BY), via iNaturalist: https://www.inaturalist.org/observations/195315315"
+        },
+        "bluesky": {
+          "principal": "🐦 Maria-do-nordeste\n🔬 Hemitriccus mirandae\n🌳 Mata Atlântica · Caatinga\n🛡️ Em perigo no Brasil\n\n💡 Em 2026 a lista nacional subiu a espécie de Vulnerável para Em Perigo de extinção.",
+          "resposta": "📚 Fonte: Portaria MMA 1.704/2026\nhttps://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/saiba-mais/documentos-e-downloads/10-portaria-mma-no-1-704-de-16-de-junho-de-2026.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/16283\n📷 Laura Gaudette (CC BY)"
+        },
+        "x": "🐦 Maria-do-nordeste (Hemitriccus mirandae)\n\n💡 Em 2026 a lista nacional subiu a espécie de Vulnerável para Em Perigo de extinção.",
+        "threads": "🐦 Maria-do-nordeste\n🔬 Hemitriccus mirandae\n🌳 Mata Atlântica · Caatinga\n🛡️ Em perigo no Brasil\n\n💡 Na avaliação publicada no Livro Vermelho de 2018 ela era Vulnerável, com população muito fragmentada. Na lista oficial de 2026 (Portaria MMA 1.704) aparece como Em Perigo, um degrau mais perto da extinção.",
+        "mastodon": "🐦 Maria-do-nordeste\n🔬 Hemitriccus mirandae\n🌳 Mata Atlântica · Caatinga\n🛡️ Em perigo no Brasil\n\n💡 Na avaliação publicada no Livro Vermelho de 2018 ela era Vulnerável, com população muito fragmentada. Na lista oficial de 2026 (Portaria MMA 1.704) aparece como Em Perigo, um degrau mais perto da extinção.\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica",
+        "instagram": "🐦 Maria-do-nordeste\n🔬 Hemitriccus mirandae\n🌳 Mata Atlântica · Caatinga\n🛡️ Em perigo no Brasil\n\n💡 Na avaliação publicada no Livro Vermelho de 2018 ela era Vulnerável, com população muito fragmentada. Na lista oficial de 2026 (Portaria MMA 1.704) aparece como Em Perigo, um degrau mais perto da extinção.\n\n📚 Fontes:\nPortaria MMA 1.704/2026: https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/saiba-mais/documentos-e-downloads/10-portaria-mma-no-1-704-de-16-de-junho-de-2026.pdf\nICMBio – Livro Vermelho (2018): https://www.gov.br/icmbio/pt-br/centrais-de-conteudo/publicacoes/publicacoes-diversas/livro_vermelho_2018_vol3.pdf\n📷 Laura Gaudette (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica"
+      }
+    },
+    {
+      "id": "maria-do-nordeste-10",
+      "categoria": "curiosidade",
+      "curto": "Toda a área efetivamente ocupada pela espécie no planeta foi estimada em apenas cerca de 600 km².",
+      "longo": "O ICMBio calculou essa área de ocupação somando quadrículas de 4 km² onde há registros da ave. Por ser tão pequena e espalhada em pedaços de mata, cada fragmento de floresta conta para a espécie.",
+      "fontes": [
+        {
+          "titulo": "ICMBio – Livro Vermelho (2018)",
+          "url": "https://www.gov.br/icmbio/pt-br/centrais-de-conteudo/publicacoes/publicacoes-diversas/livro_vermelho_2018_vol3.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Livro Vermelho vol. III: AOO calculada em 600 km² com grid de 4 km²; espécie endêmica do Nordeste do Brasil (logo, é a área total)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/171367522/large.jpg",
+          "alt": "Uma ave pequena de peito pardo-claro e cabeça acinzentada, com olho escuro de anel avermelhado, pousada de frente num galho. Olha para cima, com a cauda escura pendurada.\n\nFoto: Thomaz de Carvalho Callado (CC BY), via iNaturalist: https://www.inaturalist.org/observations/102504999"
+        },
+        "bluesky": {
+          "principal": "🐦 Maria-do-nordeste\n🔬 Hemitriccus mirandae\n🌳 Mata Atlântica · Caatinga\n🛡️ Em perigo no Brasil\n\n💡 Toda a área efetivamente ocupada pela espécie no planeta foi estimada em apenas cerca de 600 km².",
+          "resposta": "📚 Fonte: ICMBio – Livro Vermelho (2018)\nhttps://www.gov.br/icmbio/pt-br/centrais-de-conteudo/publicacoes/publicacoes-diversas/livro_vermelho_2018_vol3.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/16283\n📷 Thomaz de Carvalho Callado (CC BY)"
+        },
+        "x": "🐦 Maria-do-nordeste (Hemitriccus mirandae)\n\n💡 Toda a área efetivamente ocupada pela espécie no planeta foi estimada em apenas cerca de 600 km².",
+        "threads": "🐦 Maria-do-nordeste\n🔬 Hemitriccus mirandae\n🌳 Mata Atlântica · Caatinga\n🛡️ Em perigo no Brasil\n\n💡 O ICMBio calculou essa área de ocupação somando quadrículas de 4 km² onde há registros da ave. Por ser tão pequena e espalhada em pedaços de mata, cada fragmento de floresta conta para a espécie.",
+        "mastodon": "🐦 Maria-do-nordeste\n🔬 Hemitriccus mirandae\n🌳 Mata Atlântica · Caatinga\n🛡️ Em perigo no Brasil\n\n💡 O ICMBio calculou essa área de ocupação somando quadrículas de 4 km² onde há registros da ave. Por ser tão pequena e espalhada em pedaços de mata, cada fragmento de floresta conta para a espécie.\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica",
+        "instagram": "🐦 Maria-do-nordeste\n🔬 Hemitriccus mirandae\n🌳 Mata Atlântica · Caatinga\n🛡️ Em perigo no Brasil\n\n💡 O ICMBio calculou essa área de ocupação somando quadrículas de 4 km² onde há registros da ave. Por ser tão pequena e espalhada em pedaços de mata, cada fragmento de floresta conta para a espécie.\n\n📚 Fontes:\nICMBio – Livro Vermelho (2018): https://www.gov.br/icmbio/pt-br/centrais-de-conteudo/publicacoes/publicacoes-diversas/livro_vermelho_2018_vol3.pdf\n📷 Thomaz de Carvalho Callado (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica"
+      }
+    },
+    {
+      "id": "maria-do-nordeste-11",
+      "categoria": "comportamento",
+      "curto": "Voa pouco e não migra, por isso as populações isoladas em cada serra quase não trocam genes.",
+      "longo": "É residente o ano todo e tem pequeno potencial de voo. Com as matas separadas por áreas abertas, os grupos ficam presos em cada fragmento, o que favorece extinções locais e isolamento genético.",
+      "fontes": [
+        {
+          "titulo": "ICMBio – Livro Vermelho (2018)",
+          "url": "https://www.gov.br/icmbio/pt-br/centrais-de-conteudo/publicacoes/publicacoes-diversas/livro_vermelho_2018_vol3.pdf"
+        },
+        {
+          "titulo": "Jornal do Brasil (2017)",
+          "url": "https://www.jb.com.br/ciencia-e-tecnologia/noticias/2017/04/17/amp/ave-nativa-brasileira-maria-do-nordeste-corre-risco-de-extincao.html"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Livro Vermelho vol. III: 'É residente'; ameaças geram 'isolamento genético devido à impossibilidade de deslocamento entre fragmentos, uma vez que a espécie possui pequeno potencial de voo e natureza sedentária'; JB: espécie não migra, pouca troca genética"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/764196178/large.jpg",
+          "alt": "Um passarinho de dorso pardo-oliva e barriga amarelada, pousado num galho coberto de musgo dentro da mata. A cabeça está virada para o alto.\n\nFoto: avocat (CC BY), via iNaturalist: https://www.inaturalist.org/observations/415054116"
+        },
+        "bluesky": {
+          "principal": "🐦 Maria-do-nordeste\n🔬 Hemitriccus mirandae\n🌳 Mata Atlântica · Caatinga\n🛡️ Em perigo no Brasil\n\n💡 Voa pouco e não migra, por isso as populações isoladas em cada serra quase não trocam genes.",
+          "resposta": "📚 Fonte: ICMBio – Livro Vermelho (2018)\nhttps://www.gov.br/icmbio/pt-br/centrais-de-conteudo/publicacoes/publicacoes-diversas/livro_vermelho_2018_vol3.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/16283\n📷 avocat (CC BY)"
+        },
+        "x": "🐦 Maria-do-nordeste (Hemitriccus mirandae)\n\n💡 Voa pouco e não migra, por isso as populações isoladas em cada serra quase não trocam genes.",
+        "threads": "🐦 Maria-do-nordeste\n🔬 Hemitriccus mirandae\n🌳 Mata Atlântica · Caatinga\n🛡️ Em perigo no Brasil\n\n💡 É residente o ano todo e tem pequeno potencial de voo. Com as matas separadas por áreas abertas, os grupos ficam presos em cada fragmento, o que favorece extinções locais e isolamento genético.",
+        "mastodon": "🐦 Maria-do-nordeste\n🔬 Hemitriccus mirandae\n🌳 Mata Atlântica · Caatinga\n🛡️ Em perigo no Brasil\n\n💡 É residente o ano todo e tem pequeno potencial de voo. Com as matas separadas por áreas abertas, os grupos ficam presos em cada fragmento, o que favorece extinções locais e isolamento genético.\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica",
+        "instagram": "🐦 Maria-do-nordeste\n🔬 Hemitriccus mirandae\n🌳 Mata Atlântica · Caatinga\n🛡️ Em perigo no Brasil\n\n💡 É residente o ano todo e tem pequeno potencial de voo. Com as matas separadas por áreas abertas, os grupos ficam presos em cada fragmento, o que favorece extinções locais e isolamento genético.\n\n📚 Fontes:\nICMBio – Livro Vermelho (2018): https://www.gov.br/icmbio/pt-br/centrais-de-conteudo/publicacoes/publicacoes-diversas/livro_vermelho_2018_vol3.pdf\nJornal do Brasil (2017): https://www.jb.com.br/ciencia-e-tecnologia/noticias/2017/04/17/amp/ave-nativa-brasileira-maria-do-nordeste-corre-risco-de-extincao.html\n📷 avocat (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica"
+      }
+    },
+    {
+      "id": "maria-do-nordeste-12",
+      "categoria": "habitat",
+      "curto": "Na Serra de Baturité (CE) é comum, mas não foi achada nas serras vizinhas de Aratanha e Maranguape.",
+      "longo": "Em duas áreas de mata úmida de Baturité, pesquisadores registraram 25 e 50 indivíduos a cada 100 horas de observação. Já em levantamentos de 2000 a 2007 nas serras de Aratanha e Maranguape, também no Ceará, ela não apareceu.",
+      "fontes": [
+        {
+          "titulo": "ICMBio – Livro Vermelho (2018)",
+          "url": "https://www.gov.br/icmbio/pt-br/centrais-de-conteudo/publicacoes/publicacoes-diversas/livro_vermelho_2018_vol3.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Livro Vermelho vol. III, 'População': comum nas matas úmidas de Baturité (25 e 50 indivíduos/100 h em duas localidades), não encontrada em Aratanha e Maranguape em levantamentos de 2000 a 2007"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/769378812/large.jpg",
+          "alt": "Uma ave pequena de dorso verde-oliva, rosto amarelado e asas escuras com bordas claras, pousada num galho grosso. O fundo é escuro e desfocado.\n\nFoto: Romilson Silva Lopes Junior (CC BY), via iNaturalist: https://www.inaturalist.org/observations/417659870"
+        },
+        "bluesky": {
+          "principal": "🐦 Maria-do-nordeste\n🔬 Hemitriccus mirandae\n🌳 Mata Atlântica · Caatinga\n🛡️ Em perigo no Brasil\n\n💡 Na Serra de Baturité (CE) é comum, mas não foi achada nas serras vizinhas de Aratanha e Maranguape.",
+          "resposta": "📚 Fonte: ICMBio – Livro Vermelho (2018)\nhttps://www.gov.br/icmbio/pt-br/centrais-de-conteudo/publicacoes/publicacoes-diversas/livro_vermelho_2018_vol3.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/16283\n📷 Romilson Silva Lopes Junior (CC BY)"
+        },
+        "x": "🐦 Maria-do-nordeste (Hemitriccus mirandae)\n\n💡 Na Serra de Baturité (CE) é comum, mas não foi achada nas serras vizinhas de Aratanha e Maranguape.",
+        "threads": "🐦 Maria-do-nordeste\n🔬 Hemitriccus mirandae\n🌳 Mata Atlântica · Caatinga\n🛡️ Em perigo no Brasil\n\n💡 Em duas áreas de mata úmida de Baturité, pesquisadores registraram 25 e 50 indivíduos a cada 100 horas de observação. Já em levantamentos de 2000 a 2007 nas serras de Aratanha e Maranguape, também no Ceará, ela não apareceu.",
+        "mastodon": "🐦 Maria-do-nordeste\n🔬 Hemitriccus mirandae\n🌳 Mata Atlântica · Caatinga\n🛡️ Em perigo no Brasil\n\n💡 Em duas áreas de mata úmida de Baturité, pesquisadores registraram 25 e 50 indivíduos a cada 100 horas de observação. Já em levantamentos de 2000 a 2007 nas serras de Aratanha e Maranguape, também no Ceará, ela não apareceu.\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica",
+        "instagram": "🐦 Maria-do-nordeste\n🔬 Hemitriccus mirandae\n🌳 Mata Atlântica · Caatinga\n🛡️ Em perigo no Brasil\n\n💡 Em duas áreas de mata úmida de Baturité, pesquisadores registraram 25 e 50 indivíduos a cada 100 horas de observação. Já em levantamentos de 2000 a 2007 nas serras de Aratanha e Maranguape, também no Ceará, ela não apareceu.\n\n📚 Fontes:\nICMBio – Livro Vermelho (2018): https://www.gov.br/icmbio/pt-br/centrais-de-conteudo/publicacoes/publicacoes-diversas/livro_vermelho_2018_vol3.pdf\n📷 Romilson Silva Lopes Junior (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica"
+      }
+    },
+    {
+      "id": "maria-do-nordeste-13",
+      "categoria": "conservacao",
+      "curto": "Uma busca no Ceará achou a ave em 11 de 18 municípios visitados, mas não em Uruburetama, onde não é vista desde 2007.",
+      "longo": "O projeto 'Por onde anda a maria-do-nordeste no estado do Ceará?', da Associação Caatinga com UFC e UERJ, começou em 2016 para mapear a espécie, estimar a população e reavaliar seu risco de extinção.",
+      "fontes": [
+        {
+          "titulo": "Jornal do Brasil (2017)",
+          "url": "https://www.jb.com.br/ciencia-e-tecnologia/noticias/2017/04/17/amp/ave-nativa-brasileira-maria-do-nordeste-corre-risco-de-extincao.html"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Reportagem do JB de 17/04/2017: projeto iniciado em setembro do ano anterior, ave encontrada em 11 dos 18 municípios visitados, não detectada em Uruburetama (últimos registros de 2007); Associação Caatinga, UFC, UERJ e Fundação Grupo Boticário"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/343569819/large.jpeg",
+          "alt": "Um passarinho pequeno de cabeça acinzentada, peito claro e asas com bordas creme, pousado de lado num galho fino. O fundo é de mata verde desfocada.\n\nFoto: Laura Gaudette (CC BY), via iNaturalist: https://www.inaturalist.org/observations/195315315"
+        },
+        "bluesky": {
+          "principal": "🐦 Maria-do-nordeste\n🔬 Hemitriccus mirandae\n🌳 Mata Atlântica · Caatinga\n🛡️ Em perigo no Brasil\n\n💡 Uma busca no Ceará achou a ave em 11 de 18 municípios visitados, mas não em Uruburetama, onde não é vista desde 2007.",
+          "resposta": "📚 Fonte: Jornal do Brasil (2017)\nhttps://www.jb.com.br/ciencia-e-tecnologia/noticias/2017/04/17/amp/ave-nativa-brasileira-maria-do-nordeste-corre-risco-de-extincao.html\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/16283\n📷 Laura Gaudette (CC BY)"
+        },
+        "x": "🐦 Maria-do-nordeste (Hemitriccus mirandae)\n\n💡 Uma busca no Ceará achou a ave em 11 de 18 municípios visitados, mas não em Uruburetama, onde não é vista desde 2007.",
+        "threads": "🐦 Maria-do-nordeste\n🔬 Hemitriccus mirandae\n🌳 Mata Atlântica · Caatinga\n🛡️ Em perigo no Brasil\n\n💡 O projeto 'Por onde anda a maria-do-nordeste no estado do Ceará?', da Associação Caatinga com UFC e UERJ, começou em 2016 para mapear a espécie, estimar a população e reavaliar seu risco de extinção.",
+        "mastodon": "🐦 Maria-do-nordeste\n🔬 Hemitriccus mirandae\n🌳 Mata Atlântica · Caatinga\n🛡️ Em perigo no Brasil\n\n💡 O projeto 'Por onde anda a maria-do-nordeste no estado do Ceará?', da Associação Caatinga com UFC e UERJ, começou em 2016 para mapear a espécie, estimar a população e reavaliar seu risco de extinção.\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica",
+        "instagram": "🐦 Maria-do-nordeste\n🔬 Hemitriccus mirandae\n🌳 Mata Atlântica · Caatinga\n🛡️ Em perigo no Brasil\n\n💡 O projeto 'Por onde anda a maria-do-nordeste no estado do Ceará?', da Associação Caatinga com UFC e UERJ, começou em 2016 para mapear a espécie, estimar a população e reavaliar seu risco de extinção.\n\n📚 Fontes:\nJornal do Brasil (2017): https://www.jb.com.br/ciencia-e-tecnologia/noticias/2017/04/17/amp/ave-nativa-brasileira-maria-do-nordeste-corre-risco-de-extincao.html\n📷 Laura Gaudette (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica"
+      }
+    },
+    {
+      "id": "maria-do-nordeste-14",
+      "categoria": "conservacao",
+      "curto": "Além do desmatamento antigo, o que sobrou da mata nas serras ainda sofre com fogo e construção de casas de veraneio.",
+      "longo": "As serras úmidas do Nordeste atraem turismo e moradias de fim de semana. A especulação imobiliária e a retirada seletiva de árvores valiosas também degradam os fragmentos onde a espécie resiste.",
+      "fontes": [
+        {
+          "titulo": "ICMBio – Livro Vermelho (2018)",
+          "url": "https://www.gov.br/icmbio/pt-br/centrais-de-conteudo/publicacoes/publicacoes-diversas/livro_vermelho_2018_vol3.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Livro Vermelho vol. III, 'Ameaças': remanescentes ameaçados pelo fogo e pela construção de casas de veraneio; aproveitamento imobiliário em zonas turísticas e extrativismo seletivo de essências arbóreas"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/171367522/large.jpg",
+          "alt": "Uma ave pequena de peito pardo-claro e cabeça acinzentada, com olho escuro de anel avermelhado, pousada de frente num galho. Olha para cima, com a cauda escura pendurada.\n\nFoto: Thomaz de Carvalho Callado (CC BY), via iNaturalist: https://www.inaturalist.org/observations/102504999"
+        },
+        "bluesky": {
+          "principal": "🐦 Maria-do-nordeste\n🔬 Hemitriccus mirandae\n🌳 Mata Atlântica · Caatinga\n🛡️ Em perigo no Brasil\n\n💡 Além do desmatamento antigo, o que sobrou da mata nas serras ainda sofre com fogo e construção de casas de veraneio.",
+          "resposta": "📚 Fonte: ICMBio – Livro Vermelho (2018)\nhttps://www.gov.br/icmbio/pt-br/centrais-de-conteudo/publicacoes/publicacoes-diversas/livro_vermelho_2018_vol3.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/16283\n📷 Thomaz de Carvalho Callado (CC BY)"
+        },
+        "x": "🐦 Maria-do-nordeste (Hemitriccus mirandae)\n\n💡 Além do desmatamento antigo, o que sobrou da mata nas serras ainda sofre com fogo e construção de casas de veraneio.",
+        "threads": "🐦 Maria-do-nordeste\n🔬 Hemitriccus mirandae\n🌳 Mata Atlântica · Caatinga\n🛡️ Em perigo no Brasil\n\n💡 As serras úmidas do Nordeste atraem turismo e moradias de fim de semana. A especulação imobiliária e a retirada seletiva de árvores valiosas também degradam os fragmentos onde a espécie resiste.",
+        "mastodon": "🐦 Maria-do-nordeste\n🔬 Hemitriccus mirandae\n🌳 Mata Atlântica · Caatinga\n🛡️ Em perigo no Brasil\n\n💡 As serras úmidas do Nordeste atraem turismo e moradias de fim de semana. A especulação imobiliária e a retirada seletiva de árvores valiosas também degradam os fragmentos onde a espécie resiste.\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica",
+        "instagram": "🐦 Maria-do-nordeste\n🔬 Hemitriccus mirandae\n🌳 Mata Atlântica · Caatinga\n🛡️ Em perigo no Brasil\n\n💡 As serras úmidas do Nordeste atraem turismo e moradias de fim de semana. A especulação imobiliária e a retirada seletiva de árvores valiosas também degradam os fragmentos onde a espécie resiste.\n\n📚 Fontes:\nICMBio – Livro Vermelho (2018): https://www.gov.br/icmbio/pt-br/centrais-de-conteudo/publicacoes/publicacoes-diversas/livro_vermelho_2018_vol3.pdf\n📷 Thomaz de Carvalho Callado (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica"
+      }
+    },
+    {
+      "id": "maria-do-nordeste-15",
+      "categoria": "ciencia",
+      "curto": "Uma parente do Sul, a maria-catarinense, já foi descrita como subespécie da maria-do-nordeste.",
+      "longo": "Em 1953, a ave de Santa Catarina e do Paraná recebeu o nome Idioptilon mirandae kaempferi. Hoje as duas são espécies separadas, Hemitriccus mirandae e Hemitriccus kaempferi, e ambas estão ameaçadas.",
+      "fontes": [
+        {
+          "titulo": "ICMBio – Livro Vermelho (2018)",
+          "url": "https://www.gov.br/icmbio/pt-br/centrais-de-conteudo/publicacoes/publicacoes-diversas/livro_vermelho_2018_vol3.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Livro Vermelho vol. III, verbete Hemitriccus kaempferi (maria-catarinense, VU): 'Outros nomes aplicados ao táxon: Idioptilon mirandae kaempferi Zimmer, 1953'; endêmica do sudeste do PR e litoral de SC"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/764196178/large.jpg",
+          "alt": "Um passarinho de dorso pardo-oliva e barriga amarelada, pousado num galho coberto de musgo dentro da mata. A cabeça está virada para o alto.\n\nFoto: avocat (CC BY), via iNaturalist: https://www.inaturalist.org/observations/415054116"
+        },
+        "bluesky": {
+          "principal": "🐦 Maria-do-nordeste\n🔬 Hemitriccus mirandae\n🌳 Mata Atlântica · Caatinga\n🛡️ Em perigo no Brasil\n\n💡 Uma parente do Sul, a maria-catarinense, já foi descrita como subespécie da maria-do-nordeste.",
+          "resposta": "📚 Fonte: ICMBio – Livro Vermelho (2018)\nhttps://www.gov.br/icmbio/pt-br/centrais-de-conteudo/publicacoes/publicacoes-diversas/livro_vermelho_2018_vol3.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/16283\n📷 avocat (CC BY)"
+        },
+        "x": "🐦 Maria-do-nordeste (Hemitriccus mirandae)\n\n💡 Uma parente do Sul, a maria-catarinense, já foi descrita como subespécie da maria-do-nordeste.",
+        "threads": "🐦 Maria-do-nordeste\n🔬 Hemitriccus mirandae\n🌳 Mata Atlântica · Caatinga\n🛡️ Em perigo no Brasil\n\n💡 Em 1953, a ave de Santa Catarina e do Paraná recebeu o nome Idioptilon mirandae kaempferi. Hoje as duas são espécies separadas, Hemitriccus mirandae e Hemitriccus kaempferi, e ambas estão ameaçadas.",
+        "mastodon": "🐦 Maria-do-nordeste\n🔬 Hemitriccus mirandae\n🌳 Mata Atlântica · Caatinga\n🛡️ Em perigo no Brasil\n\n💡 Em 1953, a ave de Santa Catarina e do Paraná recebeu o nome Idioptilon mirandae kaempferi. Hoje as duas são espécies separadas, Hemitriccus mirandae e Hemitriccus kaempferi, e ambas estão ameaçadas.\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica",
+        "instagram": "🐦 Maria-do-nordeste\n🔬 Hemitriccus mirandae\n🌳 Mata Atlântica · Caatinga\n🛡️ Em perigo no Brasil\n\n💡 Em 1953, a ave de Santa Catarina e do Paraná recebeu o nome Idioptilon mirandae kaempferi. Hoje as duas são espécies separadas, Hemitriccus mirandae e Hemitriccus kaempferi, e ambas estão ameaçadas.\n\n📚 Fontes:\nICMBio – Livro Vermelho (2018): https://www.gov.br/icmbio/pt-br/centrais-de-conteudo/publicacoes/publicacoes-diversas/livro_vermelho_2018_vol3.pdf\n📷 avocat (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica"
+      }
+    },
+    {
+      "id": "maria-do-nordeste-16",
+      "categoria": "conservacao",
+      "curto": "Pesquisadores no Ceará juntaram escolas e moradores para replantar mudas nativas nas áreas degradadas das serras.",
+      "longo": "O trabalho de educação ambiental fez parte do projeto que procura a maria-do-nordeste no Ceará, com apoio da Fundação Grupo Boticário. Recuperar a mata é a forma de devolver habitat a uma ave que depende de floresta.",
+      "fontes": [
+        {
+          "titulo": "Jornal do Brasil (2017)",
+          "url": "https://www.jb.com.br/ciencia-e-tecnologia/noticias/2017/04/17/amp/ave-nativa-brasileira-maria-do-nordeste-corre-risco-de-extincao.html"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "JB 2017: trabalho com escolas e associações de moradores, incluindo replantio de mudas nativas para recuperar áreas degradadas; apoio da Fundação Grupo Boticário"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/769378812/large.jpg",
+          "alt": "Uma ave pequena de dorso verde-oliva, rosto amarelado e asas escuras com bordas claras, pousada num galho grosso. O fundo é escuro e desfocado.\n\nFoto: Romilson Silva Lopes Junior (CC BY), via iNaturalist: https://www.inaturalist.org/observations/417659870"
+        },
+        "bluesky": {
+          "principal": "🐦 Maria-do-nordeste\n🔬 Hemitriccus mirandae\n🌳 Mata Atlântica · Caatinga\n🛡️ Em perigo no Brasil\n\n💡 Pesquisadores no Ceará juntaram escolas e moradores para replantar mudas nativas nas áreas degradadas das serras.",
+          "resposta": "📚 Fonte: Jornal do Brasil (2017)\nhttps://www.jb.com.br/ciencia-e-tecnologia/noticias/2017/04/17/amp/ave-nativa-brasileira-maria-do-nordeste-corre-risco-de-extincao.html\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/16283\n📷 Romilson Silva Lopes Junior (CC BY)"
+        },
+        "x": "🐦 Maria-do-nordeste (Hemitriccus mirandae)\n\n💡 Pesquisadores no Ceará juntaram escolas e moradores para replantar mudas nativas nas áreas degradadas das serras.",
+        "threads": "🐦 Maria-do-nordeste\n🔬 Hemitriccus mirandae\n🌳 Mata Atlântica · Caatinga\n🛡️ Em perigo no Brasil\n\n💡 O trabalho de educação ambiental fez parte do projeto que procura a maria-do-nordeste no Ceará, com apoio da Fundação Grupo Boticário. Recuperar a mata é a forma de devolver habitat a uma ave que depende de floresta.",
+        "mastodon": "🐦 Maria-do-nordeste\n🔬 Hemitriccus mirandae\n🌳 Mata Atlântica · Caatinga\n🛡️ Em perigo no Brasil\n\n💡 O trabalho de educação ambiental fez parte do projeto que procura a maria-do-nordeste no Ceará, com apoio da Fundação Grupo Boticário. Recuperar a mata é a forma de devolver habitat a uma ave que depende de floresta.\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica",
+        "instagram": "🐦 Maria-do-nordeste\n🔬 Hemitriccus mirandae\n🌳 Mata Atlântica · Caatinga\n🛡️ Em perigo no Brasil\n\n💡 O trabalho de educação ambiental fez parte do projeto que procura a maria-do-nordeste no Ceará, com apoio da Fundação Grupo Boticário. Recuperar a mata é a forma de devolver habitat a uma ave que depende de floresta.\n\n📚 Fontes:\nJornal do Brasil (2017): https://www.jb.com.br/ciencia-e-tecnologia/noticias/2017/04/17/amp/ave-nativa-brasileira-maria-do-nordeste-corre-risco-de-extincao.html\n📷 Romilson Silva Lopes Junior (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica"
+      }
+    },
+    {
+      "id": "maria-do-nordeste-17",
+      "categoria": "habitat",
+      "curto": "Está protegida em parques e reservas como o Parque Nacional de Ubajara (CE) e a Reserva Biológica de Pedra Talhada (AL/PE).",
+      "longo": "Também há registros na APA da Serra de Baturité, no Parque Estadual Mata do Pau Ferro e na Reserva Biológica Guaribas (PB), na Reserva Biológica de Serra Negra e na RPPN Frei Caneca (PE).",
+      "fontes": [
+        {
+          "titulo": "ICMBio – Livro Vermelho (2018)",
+          "url": "https://www.gov.br/icmbio/pt-br/centrais-de-conteudo/publicacoes/publicacoes-diversas/livro_vermelho_2018_vol3.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Livro Vermelho vol. III, 'Presença em unidades de conservação': PARNA de Ubajara, APA Serra do Baturité, APA da Serra de Ibiapaba, PE Mata do Pau Ferro, REBIO Guaribas, REBIO de Serra Negra, PM Vasconcelos Sobrinho, RPPN Frei Caneca, REBIO de Pedra Talhada"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/343569819/large.jpeg",
+          "alt": "Um passarinho pequeno de cabeça acinzentada, peito claro e asas com bordas creme, pousado de lado num galho fino. O fundo é de mata verde desfocada.\n\nFoto: Laura Gaudette (CC BY), via iNaturalist: https://www.inaturalist.org/observations/195315315"
+        },
+        "bluesky": {
+          "principal": "🐦 Maria-do-nordeste\n🔬 Hemitriccus mirandae\n🌳 Mata Atlântica · Caatinga\n🛡️ Em perigo no Brasil\n\n💡 Está protegida em parques e reservas como o Parque Nacional de Ubajara (CE) e a Reserva Biológica de Pedra Talhada (AL/PE).",
+          "resposta": "📚 Fonte: ICMBio – Livro Vermelho (2018)\nhttps://www.gov.br/icmbio/pt-br/centrais-de-conteudo/publicacoes/publicacoes-diversas/livro_vermelho_2018_vol3.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/16283\n📷 Laura Gaudette (CC BY)"
+        },
+        "x": "🐦 Maria-do-nordeste (Hemitriccus mirandae)\n\n💡 Está protegida em parques e reservas como o Parque Nacional de Ubajara (CE) e a Reserva Biológica de Pedra Talhada (AL/PE).",
+        "threads": "🐦 Maria-do-nordeste\n🔬 Hemitriccus mirandae\n🌳 Mata Atlântica · Caatinga\n🛡️ Em perigo no Brasil\n\n💡 Também há registros na APA da Serra de Baturité, no Parque Estadual Mata do Pau Ferro e na Reserva Biológica Guaribas (PB), na Reserva Biológica de Serra Negra e na RPPN Frei Caneca (PE).",
+        "mastodon": "🐦 Maria-do-nordeste\n🔬 Hemitriccus mirandae\n🌳 Mata Atlântica · Caatinga\n🛡️ Em perigo no Brasil\n\n💡 Também há registros na APA da Serra de Baturité, no Parque Estadual Mata do Pau Ferro e na Reserva Biológica Guaribas (PB), na Reserva Biológica de Serra Negra e na RPPN Frei Caneca (PE).\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica",
+        "instagram": "🐦 Maria-do-nordeste\n🔬 Hemitriccus mirandae\n🌳 Mata Atlântica · Caatinga\n🛡️ Em perigo no Brasil\n\n💡 Também há registros na APA da Serra de Baturité, no Parque Estadual Mata do Pau Ferro e na Reserva Biológica Guaribas (PB), na Reserva Biológica de Serra Negra e na RPPN Frei Caneca (PE).\n\n📚 Fontes:\nICMBio – Livro Vermelho (2018): https://www.gov.br/icmbio/pt-br/centrais-de-conteudo/publicacoes/publicacoes-diversas/livro_vermelho_2018_vol3.pdf\n📷 Laura Gaudette (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica"
+      }
+    },
+    {
+      "id": "maria-do-nordeste-18",
+      "categoria": "habitat",
+      "curto": "Prefere mata fechada e bem conservada, mas às vezes aparece em capoeiras, bordas e palmeirais.",
+      "longo": "O habitat típico são emaranhados altos e densos de cipós na mata das serras. Registros em matas menos preservadas sugerem que ela tolera alguma vegetação secundária, e pode haver populações ainda não descobertas.",
+      "fontes": [
+        {
+          "titulo": "ICMBio – Livro Vermelho (2018)",
+          "url": "https://www.gov.br/icmbio/pt-br/centrais-de-conteudo/publicacoes/publicacoes-diversas/livro_vermelho_2018_vol3.pdf"
+        },
+        {
+          "titulo": "Birds of the World",
+          "url": "https://birdsoftheworld.org/bow/species/bbttyr2/cur/introduction"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Livro Vermelho vol. III: pode ocorrer em matas menos preservadas, bordas, capoeiras e adensamentos de palmeiras; é possível que ocorra em outras áreas. Birds of the World (introdução): emaranhados densos e altos de cipós, parece tolerar vegetação secundária"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/171367522/large.jpg",
+          "alt": "Uma ave pequena de peito pardo-claro e cabeça acinzentada, com olho escuro de anel avermelhado, pousada de frente num galho. Olha para cima, com a cauda escura pendurada.\n\nFoto: Thomaz de Carvalho Callado (CC BY), via iNaturalist: https://www.inaturalist.org/observations/102504999"
+        },
+        "bluesky": {
+          "principal": "🐦 Maria-do-nordeste\n🔬 Hemitriccus mirandae\n🌳 Mata Atlântica · Caatinga\n🛡️ Em perigo no Brasil\n\n💡 Prefere mata fechada e bem conservada, mas às vezes aparece em capoeiras, bordas e palmeirais.",
+          "resposta": "📚 Fonte: ICMBio – Livro Vermelho (2018)\nhttps://www.gov.br/icmbio/pt-br/centrais-de-conteudo/publicacoes/publicacoes-diversas/livro_vermelho_2018_vol3.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/16283\n📷 Thomaz de Carvalho Callado (CC BY)"
+        },
+        "x": "🐦 Maria-do-nordeste (Hemitriccus mirandae)\n\n💡 Prefere mata fechada e bem conservada, mas às vezes aparece em capoeiras, bordas e palmeirais.",
+        "threads": "🐦 Maria-do-nordeste\n🔬 Hemitriccus mirandae\n🌳 Mata Atlântica · Caatinga\n🛡️ Em perigo no Brasil\n\n💡 O habitat típico são emaranhados altos e densos de cipós na mata das serras. Registros em matas menos preservadas sugerem que ela tolera alguma vegetação secundária, e pode haver populações ainda não descobertas.",
+        "mastodon": "🐦 Maria-do-nordeste\n🔬 Hemitriccus mirandae\n🌳 Mata Atlântica · Caatinga\n🛡️ Em perigo no Brasil\n\n💡 O habitat típico são emaranhados altos e densos de cipós na mata das serras. Registros em matas menos preservadas sugerem que ela tolera alguma vegetação secundária, e pode haver populações ainda não descobertas.\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica",
+        "instagram": "🐦 Maria-do-nordeste\n🔬 Hemitriccus mirandae\n🌳 Mata Atlântica · Caatinga\n🛡️ Em perigo no Brasil\n\n💡 O habitat típico são emaranhados altos e densos de cipós na mata das serras. Registros em matas menos preservadas sugerem que ela tolera alguma vegetação secundária, e pode haver populações ainda não descobertas.\n\n📚 Fontes:\nICMBio – Livro Vermelho (2018): https://www.gov.br/icmbio/pt-br/centrais-de-conteudo/publicacoes/publicacoes-diversas/livro_vermelho_2018_vol3.pdf\nBirds of the World: https://birdsoftheworld.org/bow/species/bbttyr2/cur/introduction\n📷 Thomaz de Carvalho Callado (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica"
+      }
+    }
+  ],
+  "atualizado_em": "2026-12-10",
+  "inaturalist_taxon_id": 16283,
+  "ids": {
+    "jbrj": "227947",
+    "inaturalist": 16283,
+    "wikidata": "Q1262880"
+  },
+  "ficha": {
+    "medidas": [
+      {
+        "atributo": "peso",
+        "valor": 10,
+        "unidade": "g",
+        "nota": "inferida de espécie parecida; casado pelo cientifico (BirdLife v5 2020) (nome na fonte: Hemitriccus mirandae)",
+        "fontes": [
+          {
+            "titulo": "AVONET",
+            "url": "https://doi.org/10.6084/m9.figshare.16586228.v7",
+            "licenca": "CC BY 4.0 (declarada pelos autores; o registro do figshare não preenche o campo de licença)",
+            "versao": "figshare v7 (05/12/2022)"
+          }
+        ],
+        "origem": "base"
+      }
+    ],
+    "dieta": {
+      "valor": "invertebrados",
+      "fontes": [
+        {
+          "titulo": "EltonTraits 1.0",
+          "url": "https://doi.org/10.6084/m9.figshare.c.3306933.v1",
+          "licenca": "CC0 1.0 (registro do figshare)",
+          "versao": "1.0 (2014; figshare 2016)"
+        }
+      ],
+      "origem": "base"
+    },
+    "habitat": {
+      "valor": "floresta",
+      "fontes": [
+        {
+          "titulo": "AVONET",
+          "url": "https://doi.org/10.6084/m9.figshare.16586228.v7",
+          "licenca": "CC BY 4.0 (declarada pelos autores; o registro do figshare não preenche o campo de licença)",
+          "versao": "figshare v7 (05/12/2022)"
+        }
+      ],
+      "nota": "casado pelo cientifico (BirdLife v5 2020) (nome na fonte: Hemitriccus mirandae)",
+      "origem": "base"
+    },
+    "verificacao": {
+      "status": "pendente",
+      "nota": "Preenchida por script (lotes/enriquecer.mjs) a partir de fontes/base/atributos.jsonl; valores das bases citadas, ainda não conferidos.",
+      "origem": "base"
+    }
+  }
+}

@@ -17,6 +17,13 @@ export const STATUS = {
   VU: 'Vulnerável', NT: 'Quase ameaçada', LC: 'Pouco preocupante', DD: 'Dados insuficientes', NE: 'Não avaliada',
 };
 export const VERIFICACAO = ['pendente', 'agente', 'verificado', 'humano'];
+// Emojis aceitos (GUIA-BASE, seção 1; lista ampliada em 10/12/2026). Fora dela, só aviso.
+export const EMOJIS = new Set((
+  '🐆 🐺 🐒 🦜 🐦 🦅 🐊 🐢 🐍 🐸 🐟 🐋 🦋 🐝 🐜 🦀 🍄 🌳 🌲 🌸 🌵 🌴 🍇 ' +
+  '🦎 🦈 🦉 🦐 🦌 🦝 🦦 🦫 🦔 🦥 🦨 🦇 🐀 🐁 🐿️ 🐬 🦭 🐙 🦑 🐌 🐞 🦗 🦟 🕷️ 🪸 🪼 🐠 🐡 🦆 🦢 🦩 🐓 🦚 🕊️ 🐾 ' +
+  '🌿 🌱 🌾 🌺 🌼 🌻 🪷 🌹 🍃 🍂 🌰 🥥 🍍 🥭 🍌 🫐 🍒 🎋 🪴'
+).split(' '));
+const AAAA_MM_DD = /^\d{4}-\d{2}-\d{2}$/;
 
 export const LIMITES = { bluesky: 300, x: 280, threads: 500, mastodon: 500, instagram: 2200, alt: 2000 };
 
@@ -105,6 +112,40 @@ export function montarPosts(e, fato, indice) {
 
 // ---------- validação ----------
 
+// Campos opcionais para jogos e fichas (GUIA-BASE, seção 1.1). O bot não publica nada deles.
+export const ATIVIDADES = ['diurna', 'noturna', 'crepuscular', 'catemeral'];
+const temFonte = (x) => x?.fontes?.length && x.fontes.every((f) => f.url && f.titulo);
+function validarCamposDeJogo(e, erros) {
+  for (const [i, n] of (e.nomes_indigenas || []).entries()) {
+    const r = `nomes_indigenas[${i + 1}]`;
+    if (!n.nome) erros.push(`${r}: falta "nome"`);
+    if (!n.lingua && !n.povo) erros.push(`${r}: diga a "lingua" ou o "povo"`);
+    if (!temFonte(n)) erros.push(`${r}: precisa de fontes com titulo e url`);
+    if (!VERIFICACAO.includes(n.verificacao?.status)) erros.push(`${r}: verificacao.status inválido`);
+  }
+  if (e.ficha) {
+    for (const [i, m] of (e.ficha.medidas || []).entries()) {
+      const r = `ficha.medidas[${i + 1}]`;
+      if (!m.atributo || !m.unidade) erros.push(`${r}: falta "atributo" ou "unidade"`);
+      if (m.min === undefined && m.max === undefined && m.valor === undefined) erros.push(`${r}: falta "min", "max" ou "valor"`);
+      if (!temFonte(m)) erros.push(`${r}: precisa de fontes com titulo e url`);
+    }
+    for (const c of ['dieta', 'atividade', 'vida_social', 'habitat', 'reproducao']) {
+      if (e.ficha[c] && !temFonte(e.ficha[c])) erros.push(`ficha.${c}: precisa de fontes com titulo e url`);
+    }
+    if (e.ficha.atividade && !ATIVIDADES.includes(e.ficha.atividade.valor)) erros.push(`ficha.atividade inválida: ${e.ficha.atividade.valor}`);
+    if (e.ficha.verificacao && !VERIFICACAO.includes(e.ficha.verificacao.status)) erros.push('ficha.verificacao.status inválido');
+  }
+  const idsFatos = new Set((e.fatos || []).map((f) => f.id));
+  for (const [i, h] of (e.rpg?.habilidades || []).entries()) {
+    const r = `rpg.habilidades[${i + 1}]`;
+    if (!h.nome || !h.descricao) erros.push(`${r}: falta "nome" ou "descricao"`);
+    const base = h.baseada_em || [];
+    if (!base.length) erros.push(`${r}: diga em que fato ou dado da ficha ela se baseia ("baseada_em")`);
+    for (const b of base) if (!idsFatos.has(b) && !b.startsWith('ficha.')) erros.push(`${r}: "${b}" não é um fato desta espécie nem um campo "ficha.*"`);
+  }
+}
+
 export function validarEspecie(e) {
   const erros = [];
   const avisos = [];
@@ -117,17 +158,31 @@ export function validarEspecie(e) {
   if (!STATUS[e.status_brasil.sigla]) erros.push(`status_brasil.sigla inválida: ${e.status_brasil.sigla}`);
   if (e.status_brasil.sigla !== 'NE' && !e.status_brasil.fonte?.url) erros.push('status_brasil sem fonte');
   if (!e.inaturalist_taxon_id) avisos.push('sem inaturalist_taxon_id');
+  if (!EMOJIS.has(e.emoji)) avisos.push(`emoji fora da lista do guia: ${e.emoji}`);
+  if (e.ids !== undefined) {
+    if (typeof e.ids !== 'object' || Array.isArray(e.ids)) erros.push('ids deve ser um objeto { jbrj, gbif, inaturalist, wikidata }');
+    else for (const k of Object.keys(e.ids)) if (!['jbrj', 'gbif', 'inaturalist', 'wikidata'].includes(k)) erros.push(`ids.${k}: chave desconhecida`);
+  }
   if (!e.fotos?.length) avisos.push('sem fotos');
   for (const [i, f] of (e.fotos || []).entries()) {
     if (!LICENCAS[f.licenca]) erros.push(`foto ${i + 1}: licença não permitida (${f.licenca})`);
     if (!f.descricao) erros.push(`foto ${i + 1}: falta a descrição`);
     if (f.descricao && tamanho(textoAlternativo(f)) > LIMITES.alt) erros.push(`foto ${i + 1}: texto alternativo longo demais`);
   }
+  validarCamposDeJogo(e, erros);
   if (e.fatos.length < 15) avisos.push(`só ${e.fatos.length} fatos (meta: 15 a 30)`);
   const ids = new Set();
   const curtos = new Set();
+  let semTrecho = 0;
   for (const [i, f] of e.fatos.entries()) {
     const r = `fato ${f.id || i + 1}`;
+    // Prova da fonte (R2, 10/12/2026): trecho curto no idioma original + data de acesso.
+    for (const [j, x] of (f.fontes || []).entries()) {
+      if (x.trecho !== undefined && (typeof x.trecho !== 'string' || !x.trecho.trim())) erros.push(`${r}: fonte ${j + 1} com "trecho" vazio`);
+      if (typeof x.trecho === 'string' && x.trecho.split(/\s+/).length > 40) erros.push(`${r}: fonte ${j + 1} com "trecho" longo demais (máx. ~25 palavras)`);
+      if (x.acessado_em !== undefined && !AAAA_MM_DD.test(x.acessado_em)) erros.push(`${r}: fonte ${j + 1} com "acessado_em" fora do formato AAAA-MM-DD`);
+    }
+    if (!(f.fontes || []).some((x) => x.trecho)) semTrecho++;
     if (!f.id?.startsWith(`${e.id}-`)) erros.push(`${r}: id deve começar com "${e.id}-"`);
     if (ids.has(f.id)) erros.push(`${r}: id repetido`);
     ids.add(f.id);
@@ -145,6 +200,7 @@ export function validarEspecie(e) {
     if (tamanho(p.threads) > LIMITES.threads) erros.push(`${r}: post do Threads com ${tamanho(p.threads)} caracteres (máx. ${LIMITES.threads}); encurte o "longo"`);
     if (tamanho(p.mastodon) > LIMITES.mastodon) erros.push(`${r}: post do Mastodon com ${tamanho(p.mastodon)} caracteres (máx. ${LIMITES.mastodon}); encurte o "longo"`);
   }
+  if (semTrecho) avisos.push(`${semTrecho} fato(s) sem "trecho" de prova nas fontes`);
   return { erros, avisos };
 }
 

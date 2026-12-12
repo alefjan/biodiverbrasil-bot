@@ -1,0 +1,665 @@
+{
+  "id": "periquito-rico",
+  "nome": "periquito-rico",
+  "artigo": "o",
+  "cientifico": "Brotogeris tirica",
+  "grupo": "ave",
+  "emoji": "🦜",
+  "tipo": "conhecida",
+  "outros_nomes": [
+    "periquito-verde",
+    "periquito",
+    "periquito-verdadeiro",
+    "maritaca (cidade de São Paulo)"
+  ],
+  "biomas": [
+    "Mata Atlântica"
+  ],
+  "endemica_brasil": true,
+  "status_brasil": {
+    "sigla": "LC",
+    "fonte": {
+      "titulo": "ICMBio – Livro Vermelho (via SiBBr)",
+      "url": "https://specieslist.sibbr.gov.br/speciesListItem/list/drt1572557301581"
+    },
+    "nota": "Pouco Preocupante (LC) na avaliação nacional do ICMBio de 2014, conferida na cópia local da lista drt1572557301581 do SiBBr (item 446307, 'Brotogeris tirica (Gmelin, 1788)', periquito-verde, LC, Pouco Preocupante, 2014) em 10/12/2026. Não consta do Anexo I da Portaria MMA 1.704/2026 (busca por 'Brotogeris' no texto extraído da portaria, cópia em lotes/fotos-tmp/_ag_onda02_erva4/p1704.txt). Nome: a lista da base trazia 'periquito-verde', nome genérico que serve a vários periquitos verdes; usei 'periquito-rico', o nome do WikiAves, da Prefeitura de São Paulo e do resumo em português de Sazima (2008), e deixei 'periquito-verde' em outros nomes. Bioma: só Mata Atlântica (WikiAves: 'ave típica da Mata Atlântica', de PE e AL e da BA ao RS; Sazima 2008: 'endêmico da mata Atlântica'). Endêmica do Brasil: a distribuição do WikiAves é toda brasileira e a Wikipédia em inglês diz 'endemic to Brazil' (só ponto de partida). Outros nomes do WikiAves."
+  },
+  "fotos": [
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/474728666/large.jpeg",
+      "autor": "Cajá-manga",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/264280252",
+      "largura": 2048,
+      "altura": 1611,
+      "descricao": "Um periquito verde, com a cauda longa e verde-azulada, come pousado num cacho de palmeira carregado de frutos alaranjados. Galhos finos do cacho passam na frente do corpo dele, e o fundo é de folhas verdes desfocadas."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/388265803/large.jpeg",
+      "autor": "Bruno Henrique Aranda",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/219362698",
+      "largura": 2048,
+      "altura": 1365,
+      "descricao": "Dois periquitos verdes agarrados a um grande cacho de coquinhos verdes e alaranjados de palmeira. O da direita está de lado, com o bico claro sujo de fibras laranja do fruto; o da esquerda mostra as costas e a cauda longa."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/465337678/large.jpg",
+      "autor": "Zac Peterson",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/259250034",
+      "largura": 2048,
+      "altura": 1399,
+      "descricao": "Dois periquitos verdes pousados juntos num galho de árvore com poucas folhas, encostados um no outro. Um deles está com o bico claro encostado na cabeça do outro; o céu ao fundo é branco."
+    }
+  ],
+  "fatos": [
+    {
+      "id": "periquito-rico-01",
+      "categoria": "papel-ecologico",
+      "curto": "É o primeiro periquito pequeno com registro comprovado de espalhar frutos de palmeira: leva o coquinho do jerivá no bico.",
+      "longo": "Em Ubatuba (SP), os periquitos levaram o fruto para longe da palmeira-mãe em cerca de 40% dos registros. Comiam a maior parte da polpa e largavam o resto sem danificar o embrião da semente, por isso agem como dispersores.",
+      "fontes": [
+        {
+          "titulo": "Biota Neotropica (Sazima, 2008)",
+          "url": "https://www.scielo.br/j/bn/a/5c7ZKhYkbTNx7WJGYjqD3yw/?lang=en",
+          "trecho": "this is the first substantiated record of a small Neotropical psittacid that acts as a stomatochorous dispersal agent of palm fruits the size of A. romanzoffiana drupes",
+          "acessado_em": "2026-12-10"
+        },
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/periquito-rico",
+          "trecho": "Serve como dispersora da palmeira jerivá ( S. romanzoffiana ), ao levar seus frutos para comer empoleirado em ontras árvores (Sazima, 2008).",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "texto completo no SciELO: resumo (fruto levado em cerca de 40% dos registros, mesocarpo ingerido, embrião não danificado, 'primary dispersal agents') e discussão (primeiro registro comprovado de psitacídeo pequeno neotropical dispersando frutos de palmeira desse tamanho); nome jerivá no WikiAves"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/474728666/large.jpeg",
+          "alt": "Um periquito verde, com a cauda longa e verde-azulada, come pousado num cacho de palmeira carregado de frutos alaranjados. Galhos finos do cacho passam na frente do corpo dele, e o fundo é de folhas verdes desfocadas.\n\nFoto: Cajá-manga (CC BY), via iNaturalist: https://www.inaturalist.org/observations/264280252"
+        },
+        "bluesky": {
+          "principal": "🦜 Periquito-rico\n🔬 Brotogeris tirica\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 É o primeiro periquito pequeno com registro comprovado de espalhar frutos de palmeira: leva o coquinho do jerivá no bico.",
+          "resposta": "📚 Fonte: Biota Neotropica (Sazima, 2008)\nhttps://www.scielo.br/j/bn/a/5c7ZKhYkbTNx7WJGYjqD3yw/?lang=en\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/19214\n📷 Cajá-manga (CC BY)"
+        },
+        "x": "🦜 Periquito-rico (Brotogeris tirica)\n\n💡 É o primeiro periquito pequeno com registro comprovado de espalhar frutos de palmeira: leva o coquinho do jerivá no bico.",
+        "threads": "🦜 Periquito-rico\n🔬 Brotogeris tirica\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Em Ubatuba (SP), os periquitos levaram o fruto para longe da palmeira-mãe em cerca de 40% dos registros. Comiam a maior parte da polpa e largavam o resto sem danificar o embrião da semente, por isso agem como dispersores.",
+        "mastodon": "🦜 Periquito-rico\n🔬 Brotogeris tirica\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Em Ubatuba (SP), os periquitos levaram o fruto para longe da palmeira-mãe em cerca de 40% dos registros. Comiam a maior parte da polpa e largavam o resto sem danificar o embrião da semente, por isso agem como dispersores.\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica",
+        "instagram": "🦜 Periquito-rico\n🔬 Brotogeris tirica\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Em Ubatuba (SP), os periquitos levaram o fruto para longe da palmeira-mãe em cerca de 40% dos registros. Comiam a maior parte da polpa e largavam o resto sem danificar o embrião da semente, por isso agem como dispersores.\n\n📚 Fontes:\nBiota Neotropica (Sazima, 2008): https://www.scielo.br/j/bn/a/5c7ZKhYkbTNx7WJGYjqD3yw/?lang=en\nWikiAves: https://www.wikiaves.com.br/wiki/periquito-rico\n📷 Cajá-manga (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica"
+      }
+    },
+    {
+      "id": "periquito-rico-02",
+      "categoria": "curiosidade",
+      "curto": "Num estudo em Ubatuba (SP), todos os periquitos que usaram o pé para segurar ou pegar o fruto usaram o esquerdo.",
+      "longo": "Foram 26 registros, todos com o pé esquerdo. O autor lembra que a tendência a ser 'canhoto' é citada para várias espécies de papagaios e periquitos, mas que o assunto ainda é controverso.",
+      "fontes": [
+        {
+          "titulo": "Biota Neotropica (Sazima, 2008)",
+          "url": "https://www.scielo.br/j/bn/a/5c7ZKhYkbTNx7WJGYjqD3yw/?lang=en",
+          "trecho": "In all feeding records in which the parakeets used the foot to hold the fruit while feeding on it or to put it in the bill to be carried away (N = 26) the birds used the left one.",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "SciELO, Resultados (N = 26, pé esquerdo) e Discussão ('left-handedness' em vários psitacídeos, 'still a controversial issue')"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/388265803/large.jpeg",
+          "alt": "Dois periquitos verdes agarrados a um grande cacho de coquinhos verdes e alaranjados de palmeira. O da direita está de lado, com o bico claro sujo de fibras laranja do fruto; o da esquerda mostra as costas e a cauda longa.\n\nFoto: Bruno Henrique Aranda (CC BY), via iNaturalist: https://www.inaturalist.org/observations/219362698"
+        },
+        "bluesky": {
+          "principal": "🦜 Periquito-rico\n🔬 Brotogeris tirica\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Num estudo em Ubatuba (SP), todos os periquitos que usaram o pé para segurar ou pegar o fruto usaram o esquerdo.",
+          "resposta": "📚 Fonte: Biota Neotropica (Sazima, 2008)\nhttps://www.scielo.br/j/bn/a/5c7ZKhYkbTNx7WJGYjqD3yw/?lang=en\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/19214\n📷 Bruno Henrique Aranda (CC BY)"
+        },
+        "x": "🦜 Periquito-rico (Brotogeris tirica)\n\n💡 Num estudo em Ubatuba (SP), todos os periquitos que usaram o pé para segurar ou pegar o fruto usaram o esquerdo.",
+        "threads": "🦜 Periquito-rico\n🔬 Brotogeris tirica\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Foram 26 registros, todos com o pé esquerdo. O autor lembra que a tendência a ser 'canhoto' é citada para várias espécies de papagaios e periquitos, mas que o assunto ainda é controverso.",
+        "mastodon": "🦜 Periquito-rico\n🔬 Brotogeris tirica\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Foram 26 registros, todos com o pé esquerdo. O autor lembra que a tendência a ser 'canhoto' é citada para várias espécies de papagaios e periquitos, mas que o assunto ainda é controverso.\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica",
+        "instagram": "🦜 Periquito-rico\n🔬 Brotogeris tirica\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Foram 26 registros, todos com o pé esquerdo. O autor lembra que a tendência a ser 'canhoto' é citada para várias espécies de papagaios e periquitos, mas que o assunto ainda é controverso.\n\n📚 Fontes:\nBiota Neotropica (Sazima, 2008): https://www.scielo.br/j/bn/a/5c7ZKhYkbTNx7WJGYjqD3yw/?lang=en\n📷 Bruno Henrique Aranda (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica"
+      }
+    },
+    {
+      "id": "periquito-rico-03",
+      "categoria": "comportamento",
+      "curto": "Diante do perigo, a melhor defesa dele é ficar imóvel e calado, de olho na ameaça, até parecer ter sumido no ambiente.",
+      "longo": "Às vezes fica pendurado de cabeça para baixo num galho e, quando a ameaça passa, sai gritando. Os movimentos lentos ao andar, subir e comer também ajudam a escondê-lo.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/periquito-rico",
+          "trecho": "A melhor defesa que tem é ficar imóvel e calado, imobiliza-se, fixando os olhos no perigo que supõe existir, confunde-se com o meio ambiente de tal maneira que parece “ter desaparecido”.",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves, seção Hábitos: imobilidade, pendurado de ponta-cabeça, sai em gritos depois, movimentos lentos 'servindo também para se ocultarem'"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/465337678/large.jpg",
+          "alt": "Dois periquitos verdes pousados juntos num galho de árvore com poucas folhas, encostados um no outro. Um deles está com o bico claro encostado na cabeça do outro; o céu ao fundo é branco.\n\nFoto: Zac Peterson (CC BY), via iNaturalist: https://www.inaturalist.org/observations/259250034"
+        },
+        "bluesky": {
+          "principal": "🦜 Periquito-rico\n🔬 Brotogeris tirica\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Diante do perigo, a melhor defesa dele é ficar imóvel e calado, de olho na ameaça, até parecer ter sumido no ambiente.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/periquito-rico\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/19214\n📷 Zac Peterson (CC BY)"
+        },
+        "x": "🦜 Periquito-rico (Brotogeris tirica)\n\n💡 Diante do perigo, a melhor defesa dele é ficar imóvel e calado, de olho na ameaça, até parecer ter sumido no ambiente.",
+        "threads": "🦜 Periquito-rico\n🔬 Brotogeris tirica\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Às vezes fica pendurado de cabeça para baixo num galho e, quando a ameaça passa, sai gritando. Os movimentos lentos ao andar, subir e comer também ajudam a escondê-lo.",
+        "mastodon": "🦜 Periquito-rico\n🔬 Brotogeris tirica\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Às vezes fica pendurado de cabeça para baixo num galho e, quando a ameaça passa, sai gritando. Os movimentos lentos ao andar, subir e comer também ajudam a escondê-lo.\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica",
+        "instagram": "🦜 Periquito-rico\n🔬 Brotogeris tirica\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Às vezes fica pendurado de cabeça para baixo num galho e, quando a ameaça passa, sai gritando. Os movimentos lentos ao andar, subir e comer também ajudam a escondê-lo.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/periquito-rico\n📷 Zac Peterson (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica"
+      }
+    },
+    {
+      "id": "periquito-rico-04",
+      "categoria": "cultura",
+      "curto": "O nome científico junta o grego para 'com voz humana' ao tupi tirica, 'tilintar', nome indígena deste periquito.",
+      "longo": "Brotogeris vem do grego brotogërus, 'com voz humana'. Tirica, ou tiriba, é uma palavra tupi para tilintar, usada como nome indígena da ave. Juntos, os nomes querem dizer algo como 'periquito que faz um som humano de tilintar'.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/periquito-rico",
+          "trecho": "do (grego) brotogërus = com voz humana; e do (tupi) tirica, tiriba = tilintar, nome indígena para este periquito.",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves, seção Nome Científico"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/474728666/large.jpeg",
+          "alt": "Um periquito verde, com a cauda longa e verde-azulada, come pousado num cacho de palmeira carregado de frutos alaranjados. Galhos finos do cacho passam na frente do corpo dele, e o fundo é de folhas verdes desfocadas.\n\nFoto: Cajá-manga (CC BY), via iNaturalist: https://www.inaturalist.org/observations/264280252"
+        },
+        "bluesky": {
+          "principal": "🦜 Periquito-rico\n🔬 Brotogeris tirica\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 O nome científico junta o grego para 'com voz humana' ao tupi tirica, 'tilintar', nome indígena deste periquito.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/periquito-rico\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/19214\n📷 Cajá-manga (CC BY)"
+        },
+        "x": "🦜 Periquito-rico (Brotogeris tirica)\n\n💡 O nome científico junta o grego para 'com voz humana' ao tupi tirica, 'tilintar', nome indígena deste periquito.",
+        "threads": "🦜 Periquito-rico\n🔬 Brotogeris tirica\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Brotogeris vem do grego brotogërus, 'com voz humana'. Tirica, ou tiriba, é uma palavra tupi para tilintar, usada como nome indígena da ave. Juntos, os nomes querem dizer algo como 'periquito que faz um som humano de tilintar'.",
+        "mastodon": "🦜 Periquito-rico\n🔬 Brotogeris tirica\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Brotogeris vem do grego brotogërus, 'com voz humana'. Tirica, ou tiriba, é uma palavra tupi para tilintar, usada como nome indígena da ave. Juntos, os nomes querem dizer algo como 'periquito que faz um som humano de tilintar'.\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica",
+        "instagram": "🦜 Periquito-rico\n🔬 Brotogeris tirica\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Brotogeris vem do grego brotogërus, 'com voz humana'. Tirica, ou tiriba, é uma palavra tupi para tilintar, usada como nome indígena da ave. Juntos, os nomes querem dizer algo como 'periquito que faz um som humano de tilintar'.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/periquito-rico\n📷 Cajá-manga (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica"
+      }
+    },
+    {
+      "id": "periquito-rico-05",
+      "categoria": "reproducao",
+      "curto": "Vive em casais que, ao que se sabe, ficam juntos a vida toda e arrumam as penas um do outro.",
+      "longo": "No namoro, os parceiros alisam a plumagem um do outro e às vezes se acariciam enquanto um deles fica de ponta-cabeça num galho.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/periquito-rico",
+          "trecho": "Vive em casais, ao que se sabe permanecem unidos por toda a vida. Os consortes são assíduos em seus galanteios, arrumando mutuamente a plumagem",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves, seção Reprodução"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/388265803/large.jpeg",
+          "alt": "Dois periquitos verdes agarrados a um grande cacho de coquinhos verdes e alaranjados de palmeira. O da direita está de lado, com o bico claro sujo de fibras laranja do fruto; o da esquerda mostra as costas e a cauda longa.\n\nFoto: Bruno Henrique Aranda (CC BY), via iNaturalist: https://www.inaturalist.org/observations/219362698"
+        },
+        "bluesky": {
+          "principal": "🦜 Periquito-rico\n🔬 Brotogeris tirica\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Vive em casais que, ao que se sabe, ficam juntos a vida toda e arrumam as penas um do outro.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/periquito-rico\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/19214\n📷 Bruno Henrique Aranda (CC BY)"
+        },
+        "x": "🦜 Periquito-rico (Brotogeris tirica)\n\n💡 Vive em casais que, ao que se sabe, ficam juntos a vida toda e arrumam as penas um do outro.",
+        "threads": "🦜 Periquito-rico\n🔬 Brotogeris tirica\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 No namoro, os parceiros alisam a plumagem um do outro e às vezes se acariciam enquanto um deles fica de ponta-cabeça num galho.",
+        "mastodon": "🦜 Periquito-rico\n🔬 Brotogeris tirica\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 No namoro, os parceiros alisam a plumagem um do outro e às vezes se acariciam enquanto um deles fica de ponta-cabeça num galho.\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica",
+        "instagram": "🦜 Periquito-rico\n🔬 Brotogeris tirica\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 No namoro, os parceiros alisam a plumagem um do outro e às vezes se acariciam enquanto um deles fica de ponta-cabeça num galho.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/periquito-rico\n📷 Bruno Henrique Aranda (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica"
+      }
+    },
+    {
+      "id": "periquito-rico-06",
+      "categoria": "comportamento",
+      "curto": "Quem leva um coquinho de jerivá para longe some no verde da mata: os pesquisadores achavam a ave pela cor laranja do fruto.",
+      "longo": "Em Ubatuba (SP), os periquitos foram encontrados comendo os frutos no sub-bosque a distâncias de 10 a 40 metros da palmeira de onde os tiraram. Enquanto comiam, ficavam em silêncio.",
+      "fontes": [
+        {
+          "titulo": "Biota Neotropica (Sazima, 2008)",
+          "url": "https://www.scielo.br/j/bn/a/5c7ZKhYkbTNx7WJGYjqD3yw/?lang=en",
+          "trecho": "were found by spotting the orange colour of the palm fruits, since the parakeets green plumage blended with the understorey vegetation they perched on",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "SciELO, Resultados: distâncias de 10,3 a 40,1 m (N = 9), aves em silêncio ao comer, localizadas pela cor laranja dos frutos"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/465337678/large.jpg",
+          "alt": "Dois periquitos verdes pousados juntos num galho de árvore com poucas folhas, encostados um no outro. Um deles está com o bico claro encostado na cabeça do outro; o céu ao fundo é branco.\n\nFoto: Zac Peterson (CC BY), via iNaturalist: https://www.inaturalist.org/observations/259250034"
+        },
+        "bluesky": {
+          "principal": "🦜 Periquito-rico\n🔬 Brotogeris tirica\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Quem leva um coquinho de jerivá para longe some no verde da mata: os pesquisadores achavam a ave pela cor laranja do fruto.",
+          "resposta": "📚 Fonte: Biota Neotropica (Sazima, 2008)\nhttps://www.scielo.br/j/bn/a/5c7ZKhYkbTNx7WJGYjqD3yw/?lang=en\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/19214\n📷 Zac Peterson (CC BY)"
+        },
+        "x": "🦜 Periquito-rico (Brotogeris tirica)\n\n💡 Quem leva um coquinho de jerivá para longe some no verde da mata: os pesquisadores achavam a ave pela cor laranja do fruto.",
+        "threads": "🦜 Periquito-rico\n🔬 Brotogeris tirica\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Em Ubatuba (SP), os periquitos foram encontrados comendo os frutos no sub-bosque a distâncias de 10 a 40 metros da palmeira de onde os tiraram. Enquanto comiam, ficavam em silêncio.",
+        "mastodon": "🦜 Periquito-rico\n🔬 Brotogeris tirica\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Em Ubatuba (SP), os periquitos foram encontrados comendo os frutos no sub-bosque a distâncias de 10 a 40 metros da palmeira de onde os tiraram. Enquanto comiam, ficavam em silêncio.\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica",
+        "instagram": "🦜 Periquito-rico\n🔬 Brotogeris tirica\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Em Ubatuba (SP), os periquitos foram encontrados comendo os frutos no sub-bosque a distâncias de 10 a 40 metros da palmeira de onde os tiraram. Enquanto comiam, ficavam em silêncio.\n\n📚 Fontes:\nBiota Neotropica (Sazima, 2008): https://www.scielo.br/j/bn/a/5c7ZKhYkbTNx7WJGYjqD3yw/?lang=en\n📷 Zac Peterson (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica"
+      }
+    },
+    {
+      "id": "periquito-rico-07",
+      "categoria": "alimentacao",
+      "curto": "Apesar de espalhar sementes de jerivá, costuma quebrar as sementes antes de comer, e por isso também é tido como predador de sementes.",
+      "longo": "Uma dissertação de mestrado da Unesp (Ortiz, 2011) classificou a espécie como predadora de sementes por esse hábito. Papagaios e periquitos em geral comem o embrião dos frutos e raramente dispersam sementes.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/periquito-rico",
+          "trecho": "Ortiz (2011) considera esta espécie predadora de sementes, uma vez que apresenta o comportamento de quebrar as sementes antes de consumi-las.",
+          "acessado_em": "2026-12-10"
+        },
+        {
+          "titulo": "Biota Neotropica (Sazima, 2008)",
+          "url": "https://www.scielo.br/j/bn/a/5c7ZKhYkbTNx7WJGYjqD3yw/?lang=en",
+          "trecho": "parrots and their kin are primarily seed-predators, as they feed on the embryo of the fruits they forage on (Collar 1997,Sick 1997) and thus rarely act as primary fruit dispersers",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves, Alimentação (Ortiz 2011, dissertação de mestrado da Unesp de Botucatu, conforme as referências da página); Sazima 2008, Introdução, sobre psitacídeos em geral"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/474728666/large.jpeg",
+          "alt": "Um periquito verde, com a cauda longa e verde-azulada, come pousado num cacho de palmeira carregado de frutos alaranjados. Galhos finos do cacho passam na frente do corpo dele, e o fundo é de folhas verdes desfocadas.\n\nFoto: Cajá-manga (CC BY), via iNaturalist: https://www.inaturalist.org/observations/264280252"
+        },
+        "bluesky": {
+          "principal": "🦜 Periquito-rico\n🔬 Brotogeris tirica\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Apesar de espalhar sementes de jerivá, costuma quebrar as sementes antes de comer, e por isso também é tido como predador de sementes.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/periquito-rico\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/19214\n📷 Cajá-manga (CC BY)"
+        },
+        "x": "🦜 Periquito-rico (Brotogeris tirica)\n\n💡 Apesar de espalhar sementes de jerivá, costuma quebrar as sementes antes de comer, e por isso também é tido como predador de sementes.",
+        "threads": "🦜 Periquito-rico\n🔬 Brotogeris tirica\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Uma dissertação de mestrado da Unesp (Ortiz, 2011) classificou a espécie como predadora de sementes por esse hábito. Papagaios e periquitos em geral comem o embrião dos frutos e raramente dispersam sementes.",
+        "mastodon": "🦜 Periquito-rico\n🔬 Brotogeris tirica\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Uma dissertação de mestrado da Unesp (Ortiz, 2011) classificou a espécie como predadora de sementes por esse hábito. Papagaios e periquitos em geral comem o embrião dos frutos e raramente dispersam sementes.\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica",
+        "instagram": "🦜 Periquito-rico\n🔬 Brotogeris tirica\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Uma dissertação de mestrado da Unesp (Ortiz, 2011) classificou a espécie como predadora de sementes por esse hábito. Papagaios e periquitos em geral comem o embrião dos frutos e raramente dispersam sementes.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/periquito-rico\nBiota Neotropica (Sazima, 2008): https://www.scielo.br/j/bn/a/5c7ZKhYkbTNx7WJGYjqD3yw/?lang=en\n📷 Cajá-manga (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica"
+      }
+    },
+    {
+      "id": "periquito-rico-08",
+      "categoria": "aparencia",
+      "curto": "Mede cerca de 21 cm e é quase todo verde, mas as penas externas das asas são azul-violeta.",
+      "longo": "O peito e a barriga são verde-amarelados, a nuca é verde levemente azulada e a cauda, longa, tem penas verde-azuladas. Os jovens se parecem com os adultos, mas têm a cauda curta e o bico mais escuro.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/periquito-rico",
+          "trecho": "Mede 21 cm. A coloração básica da plumagem é verde. [...] as penas exteriores são de um azul-violeta.",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves, seção Características: 21 cm, verde, partes inferiores verde-amareladas, nuca verde levemente azulada, penas exteriores das asas azul-violeta, cauda longa verde-azulada, imaturos com cauda curta e bico mais escuro"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/388265803/large.jpeg",
+          "alt": "Dois periquitos verdes agarrados a um grande cacho de coquinhos verdes e alaranjados de palmeira. O da direita está de lado, com o bico claro sujo de fibras laranja do fruto; o da esquerda mostra as costas e a cauda longa.\n\nFoto: Bruno Henrique Aranda (CC BY), via iNaturalist: https://www.inaturalist.org/observations/219362698"
+        },
+        "bluesky": {
+          "principal": "🦜 Periquito-rico\n🔬 Brotogeris tirica\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Mede cerca de 21 cm e é quase todo verde, mas as penas externas das asas são azul-violeta.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/periquito-rico\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/19214\n📷 Bruno Henrique Aranda (CC BY)"
+        },
+        "x": "🦜 Periquito-rico (Brotogeris tirica)\n\n💡 Mede cerca de 21 cm e é quase todo verde, mas as penas externas das asas são azul-violeta.",
+        "threads": "🦜 Periquito-rico\n🔬 Brotogeris tirica\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 O peito e a barriga são verde-amarelados, a nuca é verde levemente azulada e a cauda, longa, tem penas verde-azuladas. Os jovens se parecem com os adultos, mas têm a cauda curta e o bico mais escuro.",
+        "mastodon": "🦜 Periquito-rico\n🔬 Brotogeris tirica\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 O peito e a barriga são verde-amarelados, a nuca é verde levemente azulada e a cauda, longa, tem penas verde-azuladas. Os jovens se parecem com os adultos, mas têm a cauda curta e o bico mais escuro.\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica",
+        "instagram": "🦜 Periquito-rico\n🔬 Brotogeris tirica\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 O peito e a barriga são verde-amarelados, a nuca é verde levemente azulada e a cauda, longa, tem penas verde-azuladas. Os jovens se parecem com os adultos, mas têm a cauda curta e o bico mais escuro.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/periquito-rico\n📷 Bruno Henrique Aranda (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica"
+      }
+    },
+    {
+      "id": "periquito-rico-09",
+      "categoria": "habitat",
+      "curto": "Na cidade de São Paulo, aparece na maioria dos parques, bairros arborizados e áreas verdes.",
+      "longo": "É uma ave típica da Mata Atlântica, encontrada em Pernambuco e Alagoas e da Bahia ao Rio Grande do Sul. Além das florestas, vive em áreas abertas, parques e jardins.",
+      "fontes": [
+        {
+          "titulo": "Prefeitura de São Paulo – SVMA",
+          "url": "https://prefeitura.sp.gov.br/meio_ambiente/w/servicos/fauna/especies_da_cidade/11313",
+          "trecho": "Encontrado em na maioria dos parques, bairros arborizados e áreas verdes da cidade.",
+          "acessado_em": "2026-12-10"
+        },
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/periquito-rico",
+          "trecho": "É uma ave típica da Mata Atlântica. Ocorrem no Brasil Oriental, em Pernambuco e Alagoas e da Bahia Ao Rio Grande do Sul.",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "ficha 'Periquito-rico' da Secretaria do Verde e do Meio Ambiente de SP (item 3) e WikiAves (Distribuição Geográfica; Hábitos: florestas, áreas abertas, parques e jardins)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/465337678/large.jpg",
+          "alt": "Dois periquitos verdes pousados juntos num galho de árvore com poucas folhas, encostados um no outro. Um deles está com o bico claro encostado na cabeça do outro; o céu ao fundo é branco.\n\nFoto: Zac Peterson (CC BY), via iNaturalist: https://www.inaturalist.org/observations/259250034"
+        },
+        "bluesky": {
+          "principal": "🦜 Periquito-rico\n🔬 Brotogeris tirica\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Na cidade de São Paulo, aparece na maioria dos parques, bairros arborizados e áreas verdes.",
+          "resposta": "📚 Fonte: Prefeitura de São Paulo – SVMA\nhttps://prefeitura.sp.gov.br/meio_ambiente/w/servicos/fauna/especies_da_cidade/11313\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/19214\n📷 Zac Peterson (CC BY)"
+        },
+        "x": "🦜 Periquito-rico (Brotogeris tirica)\n\n💡 Na cidade de São Paulo, aparece na maioria dos parques, bairros arborizados e áreas verdes.",
+        "threads": "🦜 Periquito-rico\n🔬 Brotogeris tirica\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 É uma ave típica da Mata Atlântica, encontrada em Pernambuco e Alagoas e da Bahia ao Rio Grande do Sul. Além das florestas, vive em áreas abertas, parques e jardins.",
+        "mastodon": "🦜 Periquito-rico\n🔬 Brotogeris tirica\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 É uma ave típica da Mata Atlântica, encontrada em Pernambuco e Alagoas e da Bahia ao Rio Grande do Sul. Além das florestas, vive em áreas abertas, parques e jardins.\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica",
+        "instagram": "🦜 Periquito-rico\n🔬 Brotogeris tirica\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 É uma ave típica da Mata Atlântica, encontrada em Pernambuco e Alagoas e da Bahia ao Rio Grande do Sul. Além das florestas, vive em áreas abertas, parques e jardins.\n\n📚 Fontes:\nPrefeitura de São Paulo – SVMA: https://prefeitura.sp.gov.br/meio_ambiente/w/servicos/fauna/especies_da_cidade/11313\nWikiAves: https://www.wikiaves.com.br/wiki/periquito-rico\n📷 Zac Peterson (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica"
+      }
+    },
+    {
+      "id": "periquito-rico-10",
+      "categoria": "alimentacao",
+      "curto": "De junho a agosto, perfura os frutos da paineira para tirar as sementes.",
+      "longo": "Na cidade de São Paulo, nessa época e até setembro, também é visto tomando o néctar das flores vermelhas do suinã (Erythrina speciosa).",
+      "fontes": [
+        {
+          "titulo": "Prefeitura de São Paulo – SVMA",
+          "url": "https://prefeitura.sp.gov.br/meio_ambiente/w/servicos/fauna/especies_da_cidade/11313",
+          "trecho": "Nos meses de junho a agosto se alimentam das sementes do fruto da paineira. Também nessa época no ano, até setembro, podem ser observados coletando o néctar das flores vermelhas da Erithrina speciosa.",
+          "acessado_em": "2026-12-10"
+        },
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/periquito-rico",
+          "trecho": "do fruto da paineira, ( Chorizia speciosa ) que perfuram e roubam as sementes nos meses de junho a agosto.",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "ficha da SVMA-SP (Alimentação) e WikiAves (Alimentação; suinã = Erythrina)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/474728666/large.jpeg",
+          "alt": "Um periquito verde, com a cauda longa e verde-azulada, come pousado num cacho de palmeira carregado de frutos alaranjados. Galhos finos do cacho passam na frente do corpo dele, e o fundo é de folhas verdes desfocadas.\n\nFoto: Cajá-manga (CC BY), via iNaturalist: https://www.inaturalist.org/observations/264280252"
+        },
+        "bluesky": {
+          "principal": "🦜 Periquito-rico\n🔬 Brotogeris tirica\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 De junho a agosto, perfura os frutos da paineira para tirar as sementes.",
+          "resposta": "📚 Fonte: Prefeitura de São Paulo – SVMA\nhttps://prefeitura.sp.gov.br/meio_ambiente/w/servicos/fauna/especies_da_cidade/11313\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/19214\n📷 Cajá-manga (CC BY)"
+        },
+        "x": "🦜 Periquito-rico (Brotogeris tirica)\n\n💡 De junho a agosto, perfura os frutos da paineira para tirar as sementes.",
+        "threads": "🦜 Periquito-rico\n🔬 Brotogeris tirica\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Na cidade de São Paulo, nessa época e até setembro, também é visto tomando o néctar das flores vermelhas do suinã (Erythrina speciosa).",
+        "mastodon": "🦜 Periquito-rico\n🔬 Brotogeris tirica\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Na cidade de São Paulo, nessa época e até setembro, também é visto tomando o néctar das flores vermelhas do suinã (Erythrina speciosa).\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica",
+        "instagram": "🦜 Periquito-rico\n🔬 Brotogeris tirica\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Na cidade de São Paulo, nessa época e até setembro, também é visto tomando o néctar das flores vermelhas do suinã (Erythrina speciosa).\n\n📚 Fontes:\nPrefeitura de São Paulo – SVMA: https://prefeitura.sp.gov.br/meio_ambiente/w/servicos/fauna/especies_da_cidade/11313\nWikiAves: https://www.wikiaves.com.br/wiki/periquito-rico\n📷 Cajá-manga (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica"
+      }
+    },
+    {
+      "id": "periquito-rico-11",
+      "categoria": "comportamento",
+      "curto": "Imita com perfeição o canto de outros pássaros, e os machos costumam ser os mais falantes.",
+      "longo": "Os bandos acordam cedo e fazem muito barulho. Segundo o WikiAves, os machos em geral vocalizam mais e têm mais capacidade de imitar sons.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/periquito-rico",
+          "trecho": "Imitam com perfeição a vocalização de outros pássaros.",
+          "acessado_em": "2026-12-10"
+        },
+        {
+          "titulo": "Prefeitura de São Paulo – SVMA",
+          "url": "https://prefeitura.sp.gov.br/meio_ambiente/w/servicos/fauna/especies_da_cidade/11313",
+          "trecho": "Imitam com perfeição a vocalização de outros pássaros.",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves, Hábitos ('costuma acordar bem cedo fazendo muito barulho'; 'Os machos geralmente são mais faladores e com mais capacidade de imitar qualquer tipo de som') e ficha da SVMA-SP (Curiosidades)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/388265803/large.jpeg",
+          "alt": "Dois periquitos verdes agarrados a um grande cacho de coquinhos verdes e alaranjados de palmeira. O da direita está de lado, com o bico claro sujo de fibras laranja do fruto; o da esquerda mostra as costas e a cauda longa.\n\nFoto: Bruno Henrique Aranda (CC BY), via iNaturalist: https://www.inaturalist.org/observations/219362698"
+        },
+        "bluesky": {
+          "principal": "🦜 Periquito-rico\n🔬 Brotogeris tirica\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Imita com perfeição o canto de outros pássaros, e os machos costumam ser os mais falantes.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/periquito-rico\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/19214\n📷 Bruno Henrique Aranda (CC BY)"
+        },
+        "x": "🦜 Periquito-rico (Brotogeris tirica)\n\n💡 Imita com perfeição o canto de outros pássaros, e os machos costumam ser os mais falantes.",
+        "threads": "🦜 Periquito-rico\n🔬 Brotogeris tirica\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Os bandos acordam cedo e fazem muito barulho. Segundo o WikiAves, os machos em geral vocalizam mais e têm mais capacidade de imitar sons.",
+        "mastodon": "🦜 Periquito-rico\n🔬 Brotogeris tirica\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Os bandos acordam cedo e fazem muito barulho. Segundo o WikiAves, os machos em geral vocalizam mais e têm mais capacidade de imitar sons.\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica",
+        "instagram": "🦜 Periquito-rico\n🔬 Brotogeris tirica\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Os bandos acordam cedo e fazem muito barulho. Segundo o WikiAves, os machos em geral vocalizam mais e têm mais capacidade de imitar sons.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/periquito-rico\nPrefeitura de São Paulo – SVMA: https://prefeitura.sp.gov.br/meio_ambiente/w/servicos/fauna/especies_da_cidade/11313\n📷 Bruno Henrique Aranda (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica"
+      }
+    },
+    {
+      "id": "periquito-rico-12",
+      "categoria": "reproducao",
+      "curto": "Faz o ninho em ocos de árvores ou nas bainhas das folhas de palmeiras, junto ao tronco.",
+      "longo": "Põe 4 ovos brancos, que levam cerca de 26 dias para chocar, e os filhotes deixam o ninho cinco semanas após nascer. Se algo assusta o casal no ninho, os dois saem um depois do outro, sem fazer nenhum som.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/periquito-rico",
+          "trecho": "Constroem ninhos em cavidades de árvores ou nas bainhas foliares de palmeiras, junto ao tronco.",
+          "acessado_em": "2026-12-10"
+        },
+        {
+          "titulo": "Prefeitura de São Paulo – SVMA",
+          "url": "https://prefeitura.sp.gov.br/meio_ambiente/w/servicos/fauna/especies_da_cidade/11313",
+          "trecho": "Colocam 4 ovos brancos e a incubação dura cerca de 26 dias. Deixam o ninho cinco semanas após o nascimento os filhotes.",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves, Reprodução ('se assustados, saem um depois do outro, sem emitir o menor som'; 4 ovos, 26 dias, cinco semanas) e ficha da SVMA-SP (Reprodução)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/465337678/large.jpg",
+          "alt": "Dois periquitos verdes pousados juntos num galho de árvore com poucas folhas, encostados um no outro. Um deles está com o bico claro encostado na cabeça do outro; o céu ao fundo é branco.\n\nFoto: Zac Peterson (CC BY), via iNaturalist: https://www.inaturalist.org/observations/259250034"
+        },
+        "bluesky": {
+          "principal": "🦜 Periquito-rico\n🔬 Brotogeris tirica\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Faz o ninho em ocos de árvores ou nas bainhas das folhas de palmeiras, junto ao tronco.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/periquito-rico\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/19214\n📷 Zac Peterson (CC BY)"
+        },
+        "x": "🦜 Periquito-rico (Brotogeris tirica)\n\n💡 Faz o ninho em ocos de árvores ou nas bainhas das folhas de palmeiras, junto ao tronco.",
+        "threads": "🦜 Periquito-rico\n🔬 Brotogeris tirica\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Põe 4 ovos brancos, que levam cerca de 26 dias para chocar, e os filhotes deixam o ninho cinco semanas após nascer. Se algo assusta o casal no ninho, os dois saem um depois do outro, sem fazer nenhum som.",
+        "mastodon": "🦜 Periquito-rico\n🔬 Brotogeris tirica\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Põe 4 ovos brancos, que levam cerca de 26 dias para chocar, e os filhotes deixam o ninho cinco semanas após nascer. Se algo assusta o casal no ninho, os dois saem um depois do outro, sem fazer nenhum som.\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica",
+        "instagram": "🦜 Periquito-rico\n🔬 Brotogeris tirica\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Põe 4 ovos brancos, que levam cerca de 26 dias para chocar, e os filhotes deixam o ninho cinco semanas após nascer. Se algo assusta o casal no ninho, os dois saem um depois do outro, sem fazer nenhum som.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/periquito-rico\nPrefeitura de São Paulo – SVMA: https://prefeitura.sp.gov.br/meio_ambiente/w/servicos/fauna/especies_da_cidade/11313\n📷 Zac Peterson (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica"
+      }
+    },
+    {
+      "id": "periquito-rico-13",
+      "categoria": "aparencia",
+      "curto": "Macho e fêmea são parecidos, mas o macho costuma ser mais robusto, sobretudo no bico, e ter a cabeça mais quadrada.",
+      "longo": "Essas diferenças aparecem melhor quando um casal adulto está lado a lado.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/periquito-rico",
+          "trecho": "o macho costuma ser mais robusto, principalmente no bico, e com a cabeça mais quadrada, diferenças mais notadas em um casal adulto que esteja lado a lado.",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves, seção Hábitos"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/474728666/large.jpeg",
+          "alt": "Um periquito verde, com a cauda longa e verde-azulada, come pousado num cacho de palmeira carregado de frutos alaranjados. Galhos finos do cacho passam na frente do corpo dele, e o fundo é de folhas verdes desfocadas.\n\nFoto: Cajá-manga (CC BY), via iNaturalist: https://www.inaturalist.org/observations/264280252"
+        },
+        "bluesky": {
+          "principal": "🦜 Periquito-rico\n🔬 Brotogeris tirica\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Macho e fêmea são parecidos, mas o macho costuma ser mais robusto, sobretudo no bico, e ter a cabeça mais quadrada.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/periquito-rico\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/19214\n📷 Cajá-manga (CC BY)"
+        },
+        "x": "🦜 Periquito-rico (Brotogeris tirica)\n\n💡 Macho e fêmea são parecidos, mas o macho costuma ser mais robusto, sobretudo no bico, e ter a cabeça mais quadrada.",
+        "threads": "🦜 Periquito-rico\n🔬 Brotogeris tirica\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Essas diferenças aparecem melhor quando um casal adulto está lado a lado.",
+        "mastodon": "🦜 Periquito-rico\n🔬 Brotogeris tirica\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Essas diferenças aparecem melhor quando um casal adulto está lado a lado.\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica",
+        "instagram": "🦜 Periquito-rico\n🔬 Brotogeris tirica\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Essas diferenças aparecem melhor quando um casal adulto está lado a lado.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/periquito-rico\n📷 Cajá-manga (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica"
+      }
+    },
+    {
+      "id": "periquito-rico-14",
+      "categoria": "comportamento",
+      "curto": "Quando dois chegam perto demais na hora de escolher frutos, brigam: gritam alto e avançam um no outro de bico aberto.",
+      "longo": "Em Ubatuba (SP), foram vistas três dessas disputas numa palmeira jerivá. Nenhuma ave se machucou, e uma das duas sempre se afastava.",
+      "fontes": [
+        {
+          "titulo": "Biota Neotropica (Sazima, 2008)",
+          "url": "https://www.scielo.br/j/bn/a/5c7ZKhYkbTNx7WJGYjqD3yw/?lang=en",
+          "trecho": "During the aggressive bouts the birds vocalised loudly and lunged at each other with open bills ( Figure 3 ). No actual harm was observed",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "SciELO, Resultados: três encontros agonísticos em 13/07, só quando duas aves chegavam muito perto ao escolher frutos; uma sempre se afastava"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/388265803/large.jpeg",
+          "alt": "Dois periquitos verdes agarrados a um grande cacho de coquinhos verdes e alaranjados de palmeira. O da direita está de lado, com o bico claro sujo de fibras laranja do fruto; o da esquerda mostra as costas e a cauda longa.\n\nFoto: Bruno Henrique Aranda (CC BY), via iNaturalist: https://www.inaturalist.org/observations/219362698"
+        },
+        "bluesky": {
+          "principal": "🦜 Periquito-rico\n🔬 Brotogeris tirica\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Quando dois chegam perto demais na hora de escolher frutos, brigam: gritam alto e avançam um no outro de bico aberto.",
+          "resposta": "📚 Fonte: Biota Neotropica (Sazima, 2008)\nhttps://www.scielo.br/j/bn/a/5c7ZKhYkbTNx7WJGYjqD3yw/?lang=en\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/19214\n📷 Bruno Henrique Aranda (CC BY)"
+        },
+        "x": "🦜 Periquito-rico (Brotogeris tirica)\n\n💡 Quando dois chegam perto demais na hora de escolher frutos, brigam: gritam alto e avançam um no outro de bico aberto.",
+        "threads": "🦜 Periquito-rico\n🔬 Brotogeris tirica\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Em Ubatuba (SP), foram vistas três dessas disputas numa palmeira jerivá. Nenhuma ave se machucou, e uma das duas sempre se afastava.",
+        "mastodon": "🦜 Periquito-rico\n🔬 Brotogeris tirica\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Em Ubatuba (SP), foram vistas três dessas disputas numa palmeira jerivá. Nenhuma ave se machucou, e uma das duas sempre se afastava.\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica",
+        "instagram": "🦜 Periquito-rico\n🔬 Brotogeris tirica\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Em Ubatuba (SP), foram vistas três dessas disputas numa palmeira jerivá. Nenhuma ave se machucou, e uma das duas sempre se afastava.\n\n📚 Fontes:\nBiota Neotropica (Sazima, 2008): https://www.scielo.br/j/bn/a/5c7ZKhYkbTNx7WJGYjqD3yw/?lang=en\n📷 Bruno Henrique Aranda (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica"
+      }
+    },
+    {
+      "id": "periquito-rico-15",
+      "categoria": "alimentacao",
+      "curto": "No Jardim Botânico do Rio de Janeiro, foi visto comendo flores e sementes da castanheira-do-pará.",
+      "longo": "Num estudo de um ano no arboreto, feito numa monografia de graduação, a planta mais consumida por ele e pela tiriba-de-testa-vermelha foi o dendezeiro, palmeira da África Ocidental. Ele também comeu frutos de mangueira e de uma figueira nativa.",
+      "fontes": [
+        {
+          "titulo": "Monografia (Nunan, 2015)",
+          "url": "https://projetofauna.wordpress.com/wp-content/uploads/2017/02/monografia-guilherme-nunan.pdf",
+          "trecho": "Duas espécies vegetais tiveram mais de um item consumido por B. tirica: Bertholletia excelsa (flores e sementes).",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "PDF da monografia (Univ. Veiga de Almeida, 2015), seções 4.1, 4.2 e 5.1: 74 registros de set/2014 a set/2015; B. tirica comeu frutos de Bertholletia excelsa, Elaeis guineensis, Ficus clusiifolia (nativa), Mangifera indica e Ceiba pentandra; 'A espécie vegetal mais consumida pelas duas espécies de psitacídeos foi o Elaeis guineenses' (nativo da África ocidental). A frase da monografia diz 'Duas espécies', mas só cita uma."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/465337678/large.jpg",
+          "alt": "Dois periquitos verdes pousados juntos num galho de árvore com poucas folhas, encostados um no outro. Um deles está com o bico claro encostado na cabeça do outro; o céu ao fundo é branco.\n\nFoto: Zac Peterson (CC BY), via iNaturalist: https://www.inaturalist.org/observations/259250034"
+        },
+        "bluesky": {
+          "principal": "🦜 Periquito-rico\n🔬 Brotogeris tirica\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 No Jardim Botânico do Rio de Janeiro, foi visto comendo flores e sementes da castanheira-do-pará.",
+          "resposta": "📚 Fonte: Monografia (Nunan, 2015)\nhttps://projetofauna.wordpress.com/wp-content/uploads/2017/02/monografia-guilherme-nunan.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/19214\n📷 Zac Peterson (CC BY)"
+        },
+        "x": "🦜 Periquito-rico (Brotogeris tirica)\n\n💡 No Jardim Botânico do Rio de Janeiro, foi visto comendo flores e sementes da castanheira-do-pará.",
+        "threads": "🦜 Periquito-rico\n🔬 Brotogeris tirica\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Num estudo de um ano no arboreto, feito numa monografia de graduação, a planta mais consumida por ele e pela tiriba-de-testa-vermelha foi o dendezeiro, palmeira da África Ocidental. Ele também comeu frutos de mangueira e de uma figueira nativa.",
+        "mastodon": "🦜 Periquito-rico\n🔬 Brotogeris tirica\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Num estudo de um ano no arboreto, feito numa monografia de graduação, a planta mais consumida por ele e pela tiriba-de-testa-vermelha foi o dendezeiro, palmeira da África Ocidental. Ele também comeu frutos de mangueira e de uma figueira nativa.\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica",
+        "instagram": "🦜 Periquito-rico\n🔬 Brotogeris tirica\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Num estudo de um ano no arboreto, feito numa monografia de graduação, a planta mais consumida por ele e pela tiriba-de-testa-vermelha foi o dendezeiro, palmeira da África Ocidental. Ele também comeu frutos de mangueira e de uma figueira nativa.\n\n📚 Fontes:\nMonografia (Nunan, 2015): https://projetofauna.wordpress.com/wp-content/uploads/2017/02/monografia-guilherme-nunan.pdf\n📷 Zac Peterson (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica"
+      }
+    },
+    {
+      "id": "periquito-rico-16",
+      "categoria": "conservacao",
+      "curto": "Não está ameaçado no Brasil, mas o comércio internacional dele é controlado: consta do Anexo II da CITES.",
+      "longo": "A avaliação nacional do ICMBio de 2014 o classificou como Pouco Preocupante. O Anexo II da CITES reúne espécies que não estão necessariamente ameaçadas, mas podem se extinguir se o comércio não for controlado.",
+      "fontes": [
+        {
+          "titulo": "SiBBr – Lista CITES Anexo II",
+          "url": "https://specieslist.sibbr.gov.br/speciesListItem/list/drt1627667750870",
+          "trecho": "O Apêndice II lista as espécies que não estão necessariamente ameaçadas de extinção, mas podem se extinguir, a menos que seu comércio seja estritamente controlado.",
+          "acessado_em": "2026-12-10"
+        },
+        {
+          "titulo": "ICMBio – Livro Vermelho (via SiBBr)",
+          "url": "https://specieslist.sibbr.gov.br/speciesListItem/list/drt1572557301581",
+          "trecho": "Brotogeris tirica (Gmelin, 1788) | periquito-verde | status: LC | statusSource: Pouco Preocupante | year: 2014",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "cópias locais do SiBBr (o site dá 403): drt1627667750870 'Lista CITES de Animais - Appéndix II' (em vigor desde 22/06/2021) contém Brotogeris tirica; descrição da lista em fontes/sibbr-cache/_listas.json; drt1572557301581 dá LC, 2014"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/474728666/large.jpeg",
+          "alt": "Um periquito verde, com a cauda longa e verde-azulada, come pousado num cacho de palmeira carregado de frutos alaranjados. Galhos finos do cacho passam na frente do corpo dele, e o fundo é de folhas verdes desfocadas.\n\nFoto: Cajá-manga (CC BY), via iNaturalist: https://www.inaturalist.org/observations/264280252"
+        },
+        "bluesky": {
+          "principal": "🦜 Periquito-rico\n🔬 Brotogeris tirica\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Não está ameaçado no Brasil, mas o comércio internacional dele é controlado: consta do Anexo II da CITES.",
+          "resposta": "📚 Fonte: SiBBr – Lista CITES Anexo II\nhttps://specieslist.sibbr.gov.br/speciesListItem/list/drt1627667750870\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/19214\n📷 Cajá-manga (CC BY)"
+        },
+        "x": "🦜 Periquito-rico (Brotogeris tirica)\n\n💡 Não está ameaçado no Brasil, mas o comércio internacional dele é controlado: consta do Anexo II da CITES.",
+        "threads": "🦜 Periquito-rico\n🔬 Brotogeris tirica\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 A avaliação nacional do ICMBio de 2014 o classificou como Pouco Preocupante. O Anexo II da CITES reúne espécies que não estão necessariamente ameaçadas, mas podem se extinguir se o comércio não for controlado.",
+        "mastodon": "🦜 Periquito-rico\n🔬 Brotogeris tirica\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 A avaliação nacional do ICMBio de 2014 o classificou como Pouco Preocupante. O Anexo II da CITES reúne espécies que não estão necessariamente ameaçadas, mas podem se extinguir se o comércio não for controlado.\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica",
+        "instagram": "🦜 Periquito-rico\n🔬 Brotogeris tirica\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 A avaliação nacional do ICMBio de 2014 o classificou como Pouco Preocupante. O Anexo II da CITES reúne espécies que não estão necessariamente ameaçadas, mas podem se extinguir se o comércio não for controlado.\n\n📚 Fontes:\nSiBBr – Lista CITES Anexo II: https://specieslist.sibbr.gov.br/speciesListItem/list/drt1627667750870\nICMBio – Livro Vermelho (via SiBBr): https://specieslist.sibbr.gov.br/speciesListItem/list/drt1572557301581\n📷 Cajá-manga (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica"
+      }
+    },
+    {
+      "id": "periquito-rico-17",
+      "categoria": "papel-ecologico",
+      "curto": "Serve de presa para outras aves: o falcão-peregrino e o tucano-de-bico-preto estão entre seus predadores.",
+      "longo": "O WikiAves lista essas duas aves como predadores do periquito-rico.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/periquito-rico",
+          "trecho": "Predadores falcão-peregrino ( Falco peregrinus ) tucano-de-bico-preto ( Ramphastos vitellinus )",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves, seção Predadores (sem referência específica na página)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/388265803/large.jpeg",
+          "alt": "Dois periquitos verdes agarrados a um grande cacho de coquinhos verdes e alaranjados de palmeira. O da direita está de lado, com o bico claro sujo de fibras laranja do fruto; o da esquerda mostra as costas e a cauda longa.\n\nFoto: Bruno Henrique Aranda (CC BY), via iNaturalist: https://www.inaturalist.org/observations/219362698"
+        },
+        "bluesky": {
+          "principal": "🦜 Periquito-rico\n🔬 Brotogeris tirica\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Serve de presa para outras aves: o falcão-peregrino e o tucano-de-bico-preto estão entre seus predadores.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/periquito-rico\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/19214\n📷 Bruno Henrique Aranda (CC BY)"
+        },
+        "x": "🦜 Periquito-rico (Brotogeris tirica)\n\n💡 Serve de presa para outras aves: o falcão-peregrino e o tucano-de-bico-preto estão entre seus predadores.",
+        "threads": "🦜 Periquito-rico\n🔬 Brotogeris tirica\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 O WikiAves lista essas duas aves como predadores do periquito-rico.",
+        "mastodon": "🦜 Periquito-rico\n🔬 Brotogeris tirica\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 O WikiAves lista essas duas aves como predadores do periquito-rico.\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica",
+        "instagram": "🦜 Periquito-rico\n🔬 Brotogeris tirica\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 O WikiAves lista essas duas aves como predadores do periquito-rico.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/periquito-rico\n📷 Bruno Henrique Aranda (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica"
+      }
+    }
+  ],
+  "nomes_indigenas": [
+    {
+      "nome": "tirica",
+      "lingua": "tupi",
+      "significado": "tilintar",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/periquito-rico",
+          "trecho": "do (tupi) tirica, tiriba = tilintar, nome indígena para este periquito.",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves, seção Nome Científico; a página dá também a grafia tiriba"
+      }
+    }
+  ],
+  "atualizado_em": "2026-12-10",
+  "inaturalist_taxon_id": 19214
+}

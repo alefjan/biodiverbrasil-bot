@@ -1,0 +1,765 @@
+{
+  "id": "sai-azul",
+  "nome": "saí-azul",
+  "artigo": "o",
+  "cientifico": "Dacnis cayana",
+  "grupo": "ave",
+  "emoji": "🐦",
+  "tipo": "conhecida",
+  "outros_nomes": [
+    "saí-bico-fino",
+    "saíra-de-bico-fino",
+    "azulego",
+    "saí-bicudo"
+  ],
+  "biomas": [
+    "Amazônia",
+    "Cerrado",
+    "Mata Atlântica"
+  ],
+  "endemica_brasil": false,
+  "status_brasil": {
+    "sigla": "LC",
+    "fonte": {
+      "titulo": "ICMBio – Livro Vermelho (via SiBBr)",
+      "url": "https://specieslist.sibbr.gov.br/speciesListItem/list/drt1572557301581"
+    },
+    "nota": "Pouco Preocupante (LC) na avaliação nacional do ICMBio (ano 2014 no cache local da lista do SiBBr drt1572557301581, conferido em 10/12/2026). Não consta da Portaria MMA 1.704/2026 (conferido no texto extraído do PDF: nenhum Dacnis). Na IUCN também é LC (WikiAves, ((o))eco). Biomas: o WikiAves diz que ocorre em todas as regiões do Brasil, e o ((o))eco põe uma subespécie na Amazônia e no Centro-Oeste e outra do Nordeste ao Sul; os estudos de frugivoria citados são em Cerrado. Marquei só Amazônia, Cerrado e Mata Atlântica, que as fontes lidas sustentam; Caatinga e Pantanal são prováveis, mas não achei fonte por bioma. Não ocorre no Uruguai (WikiAves), por isso deixei o Pampa de fora."
+  },
+  "fotos": [
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/693679771/large.jpg",
+      "autor": "Rodrigo Paiva Lázaro",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/379236978",
+      "largura": 1637,
+      "altura": 2048,
+      "descricao": "Um saí-azul macho pousado num galho com musgo, de perfil para a direita. O corpo é azul-turquesa, com garganta, costas e cauda pretas, olho escuro de borda avermelhada e pernas rosadas; o fundo é de folhas verdes desfocadas."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/410338205/large.jpeg",
+      "autor": "Lucas Lopes",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/230857366",
+      "largura": 948,
+      "altura": 575,
+      "descricao": "Um casal de saís-azuis pousado em folhas largas contra o céu azul. À esquerda, a fêmea é verde-limão com a cabeça azulada; à direita, o macho é azul-turquesa com garganta e asas pretas."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/20748985/large.jpeg",
+      "autor": "Douglas",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/14024125",
+      "largura": 2048,
+      "altura": 1362,
+      "descricao": "Um saí-azul macho pousado na borda de um comedouro suspenso por fios, com pedaços de fruta. Ao fundo há folhas de bananeira e vegetação desfocada."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/768481030/large.jpg",
+      "autor": "Donald Davesne",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/417210117",
+      "largura": 2048,
+      "altura": 1365,
+      "descricao": "Um saí-azul macho num galho inclinado de casca clara, olhando para a direita. A plumagem é azul-turquesa com máscara, garganta, asas e cauda pretas, e o fundo tem manchas de luz entre as folhas."
+    }
+  ],
+  "fatos": [
+    {
+      "id": "sai-azul-01",
+      "categoria": "aparencia",
+      "curto": "O macho reflete luz ultravioleta, uma cor que nossos olhos não veem e que a fêmea não tem.",
+      "longo": "A plumagem azul do macho tem um segundo pico de reflexão na faixa do ultravioleta, ausente na fêmea. As aves enxergam o UV, e esse tipo de sinal tem papel na escolha de parceiros.",
+      "fontes": [
+        {
+          "titulo": "UWI – Guia dos animais de Trinidad e Tobago",
+          "url": "https://sta.uwi.edu/fst/lifesciences/sites/default/files/lifesciences/documents/ogatt/Dacnis_cayana%20-%20Blue%20Dacnis%20or%20Turquoise%20Honeycreeper.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "guia da Universidade das Índias Ocidentais (Ajodha, 2012), seção Communication: machos têm pico secundário de reflectância no UV que as fêmeas não têm; percepção de UV importante na escolha de parceiros (cita Rajchard 2009) | validador: conferido na fonte"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/693679771/large.jpg",
+          "alt": "Um saí-azul macho pousado num galho com musgo, de perfil para a direita. O corpo é azul-turquesa, com garganta, costas e cauda pretas, olho escuro de borda avermelhada e pernas rosadas; o fundo é de folhas verdes desfocadas.\n\nFoto: Rodrigo Paiva Lázaro (CC BY), via iNaturalist: https://www.inaturalist.org/observations/379236978"
+        },
+        "bluesky": {
+          "principal": "🐦 Saí-azul\n🔬 Dacnis cayana\n🌳 Amazônia · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 O macho reflete luz ultravioleta, uma cor que nossos olhos não veem e que a fêmea não tem.",
+          "resposta": "📚 Fonte: UWI – Guia dos animais de Trinidad e Tobago\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/10506\n📷 Rodrigo Paiva Lázaro (CC BY)"
+        },
+        "x": "🐦 Saí-azul (Dacnis cayana)\n\n💡 O macho reflete luz ultravioleta, uma cor que nossos olhos não veem e que a fêmea não tem.",
+        "threads": "🐦 Saí-azul\n🔬 Dacnis cayana\n🌳 Amazônia · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 A plumagem azul do macho tem um segundo pico de reflexão na faixa do ultravioleta, ausente na fêmea. As aves enxergam o UV, e esse tipo de sinal tem papel na escolha de parceiros.",
+        "mastodon": "🐦 Saí-azul\n🔬 Dacnis cayana\n🌳 Amazônia · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 A plumagem azul do macho tem um segundo pico de reflexão na faixa do ultravioleta, ausente na fêmea. As aves enxergam o UV, e esse tipo de sinal tem papel na escolha de parceiros.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Saí-azul\n🔬 Dacnis cayana\n🌳 Amazônia · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 A plumagem azul do macho tem um segundo pico de reflexão na faixa do ultravioleta, ausente na fêmea. As aves enxergam o UV, e esse tipo de sinal tem papel na escolha de parceiros.\n\n📚 Fontes:\nUWI – Guia dos animais de Trinidad e Tobago: https://sta.uwi.edu/fst/lifesciences/sites/default/files/lifesciences/documents/ogatt/Dacnis_cayana%20-%20Blue%20Dacnis%20or%20Turquoise%20Honeycreeper.pdf\n📷 Rodrigo Paiva Lázaro (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "sai-azul-02",
+      "categoria": "comportamento",
+      "curto": "Já foi flagrado roubando material do ninho de outra ave, o primeiro caso registrado na família das saíras.",
+      "longo": "No sudeste do Brasil, um saí-azul tirou material do ninho de um caneleiro-de-chapéu-preto sem ser notado. Pegar material pronto poupa esforço de busca, mas tem riscos, como o ataque dos donos do ninho e o contato com parasitas.",
+      "fontes": [
+        {
+          "titulo": "Heringeriana (Rotenberg et al., 2023)",
+          "url": "https://revistas.jardimbotanicodf.org/index.php/heringeriana/article/view/918029"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo lido pela API do DOAJ (o site do DOAJ deu 403): 'O ladrão mascarado', primeiro caso registrado de cleptoparasitismo de ninho em Thraupidae; saí-azul roubou material de nidificação de Pachyramphus validus sem ser notado; vantagens e riscos (defesa dos donos, patógenos)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/410338205/large.jpeg",
+          "alt": "Um casal de saís-azuis pousado em folhas largas contra o céu azul. À esquerda, a fêmea é verde-limão com a cabeça azulada; à direita, o macho é azul-turquesa com garganta e asas pretas.\n\nFoto: Lucas Lopes (CC BY), via iNaturalist: https://www.inaturalist.org/observations/230857366"
+        },
+        "bluesky": {
+          "principal": "🐦 Saí-azul\n🔬 Dacnis cayana\n🌳 Amazônia · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Já foi flagrado roubando material do ninho de outra ave, o primeiro caso registrado na família das saíras.",
+          "resposta": "📚 Fonte: Heringeriana (Rotenberg et al., 2023)\nhttps://revistas.jardimbotanicodf.org/index.php/heringeriana/article/view/918029\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/10506\n📷 Lucas Lopes (CC BY)"
+        },
+        "x": "🐦 Saí-azul (Dacnis cayana)\n\n💡 Já foi flagrado roubando material do ninho de outra ave, o primeiro caso registrado na família das saíras.",
+        "threads": "🐦 Saí-azul\n🔬 Dacnis cayana\n🌳 Amazônia · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 No sudeste do Brasil, um saí-azul tirou material do ninho de um caneleiro-de-chapéu-preto sem ser notado. Pegar material pronto poupa esforço de busca, mas tem riscos, como o ataque dos donos do ninho e o contato com parasitas.",
+        "mastodon": "🐦 Saí-azul\n🔬 Dacnis cayana\n🌳 Amazônia · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 No sudeste do Brasil, um saí-azul tirou material do ninho de um caneleiro-de-chapéu-preto sem ser notado. Pegar material pronto poupa esforço de busca, mas tem riscos, como o ataque dos donos do ninho e o contato com parasitas.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Saí-azul\n🔬 Dacnis cayana\n🌳 Amazônia · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 No sudeste do Brasil, um saí-azul tirou material do ninho de um caneleiro-de-chapéu-preto sem ser notado. Pegar material pronto poupa esforço de busca, mas tem riscos, como o ataque dos donos do ninho e o contato com parasitas.\n\n📚 Fontes:\nHeringeriana (Rotenberg et al., 2023): https://revistas.jardimbotanicodf.org/index.php/heringeriana/article/view/918029\n📷 Lucas Lopes (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "sai-azul-03",
+      "categoria": "papel-ecologico",
+      "curto": "Num estudo de frugivoria, foi o 2º melhor dispersor de sementes da planta Siparuna guianensis entre as aves observadas.",
+      "longo": "O saí-azul fez quase 19% das visitas às plantas e engoliu inteiros 15 dos 24 frutos que comeu, sem destruir as sementes. Mesmo sendo onívoro, os autores o consideraram um dispersor de alto potencial.",
+      "fontes": [
+        {
+          "titulo": "Brazilian Journal of Biology (Gonçalves et al., 2015)",
+          "url": "https://www.scielo.br/j/bjb/a/77gpwjkS6GWx8tkMjjZVNQM/?lang=en"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "SciELO: 18,90% das visitas (n=24), 15 frutos engolidos e 9 bicados, potencial de dispersão 0,1213, o 2º maior depois de Antilophia galeata (0,4788); 'in spite of being omnivorous, also have a high dispersal potential'"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/20748985/large.jpeg",
+          "alt": "Um saí-azul macho pousado na borda de um comedouro suspenso por fios, com pedaços de fruta. Ao fundo há folhas de bananeira e vegetação desfocada.\n\nFoto: Douglas (CC BY), via iNaturalist: https://www.inaturalist.org/observations/14024125"
+        },
+        "bluesky": {
+          "principal": "🐦 Saí-azul\n🔬 Dacnis cayana\n🌳 Amazônia · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Num estudo de frugivoria, foi o 2º melhor dispersor de sementes da planta Siparuna guianensis entre as aves observadas.",
+          "resposta": "📚 Fonte: Brazilian Journal of Biology (Gonçalves et al., 2015)\nhttps://www.scielo.br/j/bjb/a/77gpwjkS6GWx8tkMjjZVNQM/?lang=en\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/10506\n📷 Douglas (CC BY)"
+        },
+        "x": "🐦 Saí-azul (Dacnis cayana)\n\n💡 Num estudo de frugivoria, foi o 2º melhor dispersor de sementes da planta Siparuna guianensis entre as aves observadas.",
+        "threads": "🐦 Saí-azul\n🔬 Dacnis cayana\n🌳 Amazônia · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 O saí-azul fez quase 19% das visitas às plantas e engoliu inteiros 15 dos 24 frutos que comeu, sem destruir as sementes. Mesmo sendo onívoro, os autores o consideraram um dispersor de alto potencial.",
+        "mastodon": "🐦 Saí-azul\n🔬 Dacnis cayana\n🌳 Amazônia · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 O saí-azul fez quase 19% das visitas às plantas e engoliu inteiros 15 dos 24 frutos que comeu, sem destruir as sementes. Mesmo sendo onívoro, os autores o consideraram um dispersor de alto potencial.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Saí-azul\n🔬 Dacnis cayana\n🌳 Amazônia · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 O saí-azul fez quase 19% das visitas às plantas e engoliu inteiros 15 dos 24 frutos que comeu, sem destruir as sementes. Mesmo sendo onívoro, os autores o consideraram um dispersor de alto potencial.\n\n📚 Fontes:\nBrazilian Journal of Biology (Gonçalves et al., 2015): https://www.scielo.br/j/bjb/a/77gpwjkS6GWx8tkMjjZVNQM/?lang=en\n📷 Douglas (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "sai-azul-04",
+      "categoria": "aparencia",
+      "curto": "Macho e fêmea parecem de espécies diferentes: ele é azul e preto, ela é verde com a cabeça azulada.",
+      "longo": "Essa diferença entre os sexos se chama dimorfismo sexual. Os dois têm olhos vermelhos e pernas rosadas, detalhe que ajuda a separar o saí-azul do parecido saí-de-pernas-pretas.",
+      "fontes": [
+        {
+          "titulo": "Prefeitura de São Paulo – SVMA",
+          "url": "https://prefeitura.sp.gov.br/web/meio_ambiente/w/servicos/fauna/especies_da_cidade/11291"
+        },
+        {
+          "titulo": "((o))eco",
+          "url": "https://oeco.org.br/blogs/fauna-e-flora/28071-fiquem-com-o-sai-azul/"
+        },
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/sai-azul"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "SVMA: macho azul e negro, fêmea verde com a cabeça azulada; ((o))eco: os dois sexos com olhos vermelhos e pernas avermelhadas; WikiAves: pernas rosadas, diferente de D. nigripes, de pernas pretas"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/768481030/large.jpg",
+          "alt": "Um saí-azul macho num galho inclinado de casca clara, olhando para a direita. A plumagem é azul-turquesa com máscara, garganta, asas e cauda pretas, e o fundo tem manchas de luz entre as folhas.\n\nFoto: Donald Davesne (CC BY), via iNaturalist: https://www.inaturalist.org/observations/417210117"
+        },
+        "bluesky": {
+          "principal": "🐦 Saí-azul\n🔬 Dacnis cayana\n🌳 Amazônia · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Macho e fêmea parecem de espécies diferentes: ele é azul e preto, ela é verde com a cabeça azulada.",
+          "resposta": "📚 Fonte: Prefeitura de São Paulo – SVMA\nhttps://prefeitura.sp.gov.br/web/meio_ambiente/w/servicos/fauna/especies_da_cidade/11291\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/10506\n📷 Donald Davesne (CC BY)"
+        },
+        "x": "🐦 Saí-azul (Dacnis cayana)\n\n💡 Macho e fêmea parecem de espécies diferentes: ele é azul e preto, ela é verde com a cabeça azulada.",
+        "threads": "🐦 Saí-azul\n🔬 Dacnis cayana\n🌳 Amazônia · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Essa diferença entre os sexos se chama dimorfismo sexual. Os dois têm olhos vermelhos e pernas rosadas, detalhe que ajuda a separar o saí-azul do parecido saí-de-pernas-pretas.",
+        "mastodon": "🐦 Saí-azul\n🔬 Dacnis cayana\n🌳 Amazônia · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Essa diferença entre os sexos se chama dimorfismo sexual. Os dois têm olhos vermelhos e pernas rosadas, detalhe que ajuda a separar o saí-azul do parecido saí-de-pernas-pretas.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Saí-azul\n🔬 Dacnis cayana\n🌳 Amazônia · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Essa diferença entre os sexos se chama dimorfismo sexual. Os dois têm olhos vermelhos e pernas rosadas, detalhe que ajuda a separar o saí-azul do parecido saí-de-pernas-pretas.\n\n📚 Fontes:\nPrefeitura de São Paulo – SVMA: https://prefeitura.sp.gov.br/web/meio_ambiente/w/servicos/fauna/especies_da_cidade/11291\n((o))eco: https://oeco.org.br/blogs/fauna-e-flora/28071-fiquem-com-o-sai-azul/\nWikiAves: https://www.wikiaves.com.br/wiki/sai-azul\n📷 Donald Davesne (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "sai-azul-05",
+      "categoria": "comportamento",
+      "curto": "Pendura-se de cabeça para baixo para caçar insetos escondidos em folhas secas enroladas.",
+      "longo": "Ele explora galhos e folhas com acrobacias, examina os dois lados das folhas e às vezes se estica para olhar a face de baixo da folha de cima. Também enfia o bico na base das folhas de bromélias.",
+      "fontes": [
+        {
+          "titulo": "UWI – Guia dos animais de Trinidad e Tobago",
+          "url": "https://sta.uwi.edu/fst/lifesciences/sites/default/files/lifesciences/documents/ogatt/Dacnis_cayana%20-%20Blue%20Dacnis%20or%20Turquoise%20Honeycreeper.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "guia UWI (Ajodha, 2012): 'hang upside down in search of insects that are hidden in dead curled up leaves' (Skutch 2010); examina os dois lados das folhas; sonda bases de folhas de bromélias | validador: conferido na fonte"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/693679771/large.jpg",
+          "alt": "Um saí-azul macho pousado num galho com musgo, de perfil para a direita. O corpo é azul-turquesa, com garganta, costas e cauda pretas, olho escuro de borda avermelhada e pernas rosadas; o fundo é de folhas verdes desfocadas.\n\nFoto: Rodrigo Paiva Lázaro (CC BY), via iNaturalist: https://www.inaturalist.org/observations/379236978"
+        },
+        "bluesky": {
+          "principal": "🐦 Saí-azul\n🔬 Dacnis cayana\n🌳 Amazônia · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Pendura-se de cabeça para baixo para caçar insetos escondidos em folhas secas enroladas.",
+          "resposta": "📚 Fonte: UWI – Guia dos animais de Trinidad e Tobago\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/10506\n📷 Rodrigo Paiva Lázaro (CC BY)"
+        },
+        "x": "🐦 Saí-azul (Dacnis cayana)\n\n💡 Pendura-se de cabeça para baixo para caçar insetos escondidos em folhas secas enroladas.",
+        "threads": "🐦 Saí-azul\n🔬 Dacnis cayana\n🌳 Amazônia · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Ele explora galhos e folhas com acrobacias, examina os dois lados das folhas e às vezes se estica para olhar a face de baixo da folha de cima. Também enfia o bico na base das folhas de bromélias.",
+        "mastodon": "🐦 Saí-azul\n🔬 Dacnis cayana\n🌳 Amazônia · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Ele explora galhos e folhas com acrobacias, examina os dois lados das folhas e às vezes se estica para olhar a face de baixo da folha de cima. Também enfia o bico na base das folhas de bromélias.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Saí-azul\n🔬 Dacnis cayana\n🌳 Amazônia · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Ele explora galhos e folhas com acrobacias, examina os dois lados das folhas e às vezes se estica para olhar a face de baixo da folha de cima. Também enfia o bico na base das folhas de bromélias.\n\n📚 Fontes:\nUWI – Guia dos animais de Trinidad e Tobago: https://sta.uwi.edu/fst/lifesciences/sites/default/files/lifesciences/documents/ogatt/Dacnis_cayana%20-%20Blue%20Dacnis%20or%20Turquoise%20Honeycreeper.pdf\n📷 Rodrigo Paiva Lázaro (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "sai-azul-06",
+      "categoria": "curiosidade",
+      "curto": "O nome científico cayana quer dizer \"de Caiena\", a cidade da Guiana Francesa.",
+      "longo": "Já Dacnis vem do grego daknis, nome de uma ave do Egito. No Brasil, o saí-azul também é chamado de saí-bico-fino, saíra-de-bico-fino, azulego e saí-bicudo.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/sai-azul"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves, etimologia: daknis (ave do Egito) e cayana = de Caiena (Guiana Francesa); outros nomes listados"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/410338205/large.jpeg",
+          "alt": "Um casal de saís-azuis pousado em folhas largas contra o céu azul. À esquerda, a fêmea é verde-limão com a cabeça azulada; à direita, o macho é azul-turquesa com garganta e asas pretas.\n\nFoto: Lucas Lopes (CC BY), via iNaturalist: https://www.inaturalist.org/observations/230857366"
+        },
+        "bluesky": {
+          "principal": "🐦 Saí-azul\n🔬 Dacnis cayana\n🌳 Amazônia · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 O nome científico cayana quer dizer \"de Caiena\", a cidade da Guiana Francesa.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/sai-azul\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/10506\n📷 Lucas Lopes (CC BY)"
+        },
+        "x": "🐦 Saí-azul (Dacnis cayana)\n\n💡 O nome científico cayana quer dizer \"de Caiena\", a cidade da Guiana Francesa.",
+        "threads": "🐦 Saí-azul\n🔬 Dacnis cayana\n🌳 Amazônia · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Já Dacnis vem do grego daknis, nome de uma ave do Egito. No Brasil, o saí-azul também é chamado de saí-bico-fino, saíra-de-bico-fino, azulego e saí-bicudo.",
+        "mastodon": "🐦 Saí-azul\n🔬 Dacnis cayana\n🌳 Amazônia · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Já Dacnis vem do grego daknis, nome de uma ave do Egito. No Brasil, o saí-azul também é chamado de saí-bico-fino, saíra-de-bico-fino, azulego e saí-bicudo.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Saí-azul\n🔬 Dacnis cayana\n🌳 Amazônia · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Já Dacnis vem do grego daknis, nome de uma ave do Egito. No Brasil, o saí-azul também é chamado de saí-bico-fino, saíra-de-bico-fino, azulego e saí-bicudo.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/sai-azul\n📷 Lucas Lopes (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "sai-azul-07",
+      "categoria": "reproducao",
+      "curto": "A fêmea faz um ninho em forma de taça funda, a 5 a 7 metros do chão, enquanto o macho vigia.",
+      "longo": "O ninho é de fibras finas e fica entre as folhas da ponta de um galho. A fêmea choca 2 ou 3 ovos esbranquiçados com pintas cinza e às vezes recebe comida do macho.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/sai-azul"
+        },
+        {
+          "titulo": "Prefeitura de São Paulo – SVMA",
+          "url": "https://prefeitura.sp.gov.br/web/meio_ambiente/w/servicos/fauna/especies_da_cidade/11291"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves: taça funda de fibras finas, 5 a 7 m do solo, entre as folhas externas; fêmea constrói, macho guarda; 2 ou 3 ovos esbranquiçados ou branco-esverdeados com manchas cinza-claras; SVMA: macho alimenta a fêmea"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/20748985/large.jpeg",
+          "alt": "Um saí-azul macho pousado na borda de um comedouro suspenso por fios, com pedaços de fruta. Ao fundo há folhas de bananeira e vegetação desfocada.\n\nFoto: Douglas (CC BY), via iNaturalist: https://www.inaturalist.org/observations/14024125"
+        },
+        "bluesky": {
+          "principal": "🐦 Saí-azul\n🔬 Dacnis cayana\n🌳 Amazônia · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 A fêmea faz um ninho em forma de taça funda, a 5 a 7 metros do chão, enquanto o macho vigia.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/sai-azul\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/10506\n📷 Douglas (CC BY)"
+        },
+        "x": "🐦 Saí-azul (Dacnis cayana)\n\n💡 A fêmea faz um ninho em forma de taça funda, a 5 a 7 metros do chão, enquanto o macho vigia.",
+        "threads": "🐦 Saí-azul\n🔬 Dacnis cayana\n🌳 Amazônia · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 O ninho é de fibras finas e fica entre as folhas da ponta de um galho. A fêmea choca 2 ou 3 ovos esbranquiçados com pintas cinza e às vezes recebe comida do macho.",
+        "mastodon": "🐦 Saí-azul\n🔬 Dacnis cayana\n🌳 Amazônia · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 O ninho é de fibras finas e fica entre as folhas da ponta de um galho. A fêmea choca 2 ou 3 ovos esbranquiçados com pintas cinza e às vezes recebe comida do macho.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Saí-azul\n🔬 Dacnis cayana\n🌳 Amazônia · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 O ninho é de fibras finas e fica entre as folhas da ponta de um galho. A fêmea choca 2 ou 3 ovos esbranquiçados com pintas cinza e às vezes recebe comida do macho.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/sai-azul\nPrefeitura de São Paulo – SVMA: https://prefeitura.sp.gov.br/web/meio_ambiente/w/servicos/fauna/especies_da_cidade/11291\n📷 Douglas (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "sai-azul-08",
+      "categoria": "alimentacao",
+      "curto": "Folhas roídas servem de pista: ele usa o estrago nas folhas para encontrar insetos.",
+      "longo": "Um guia da Universidade das Índias Ocidentais conta que o saí-azul usa folhas danificadas como sinal para procurar presas. Ele percorre a folhagem depressa, examinando folha por folha.",
+      "fontes": [
+        {
+          "titulo": "UWI – Guia dos animais de Trinidad e Tobago",
+          "url": "https://sta.uwi.edu/fst/lifesciences/sites/default/files/lifesciences/documents/ogatt/Dacnis_cayana%20-%20Blue%20Dacnis%20or%20Turquoise%20Honeycreeper.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "guia UWI: 'Blue dacnis tends to use leaf damage as a cue for foraging'; busca rápida na folhagem | validador: conferido na fonte"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/768481030/large.jpg",
+          "alt": "Um saí-azul macho num galho inclinado de casca clara, olhando para a direita. A plumagem é azul-turquesa com máscara, garganta, asas e cauda pretas, e o fundo tem manchas de luz entre as folhas.\n\nFoto: Donald Davesne (CC BY), via iNaturalist: https://www.inaturalist.org/observations/417210117"
+        },
+        "bluesky": {
+          "principal": "🐦 Saí-azul\n🔬 Dacnis cayana\n🌳 Amazônia · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Folhas roídas servem de pista: ele usa o estrago nas folhas para encontrar insetos.",
+          "resposta": "📚 Fonte: UWI – Guia dos animais de Trinidad e Tobago\nhttps://sta.uwi.edu/fst/lifesciences/sites/default/files/lifesciences/documents/ogatt/Dacnis_cayana%20-%20Blue%20Dacnis%20or%20Turquoise%20Honeycreeper.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/10506\n📷 Donald Davesne (CC BY)"
+        },
+        "x": "🐦 Saí-azul (Dacnis cayana)\n\n💡 Folhas roídas servem de pista: ele usa o estrago nas folhas para encontrar insetos.",
+        "threads": "🐦 Saí-azul\n🔬 Dacnis cayana\n🌳 Amazônia · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Um guia da Universidade das Índias Ocidentais conta que o saí-azul usa folhas danificadas como sinal para procurar presas. Ele percorre a folhagem depressa, examinando folha por folha.",
+        "mastodon": "🐦 Saí-azul\n🔬 Dacnis cayana\n🌳 Amazônia · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Um guia da Universidade das Índias Ocidentais conta que o saí-azul usa folhas danificadas como sinal para procurar presas. Ele percorre a folhagem depressa, examinando folha por folha.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Saí-azul\n🔬 Dacnis cayana\n🌳 Amazônia · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Um guia da Universidade das Índias Ocidentais conta que o saí-azul usa folhas danificadas como sinal para procurar presas. Ele percorre a folhagem depressa, examinando folha por folha.\n\n📚 Fontes:\nUWI – Guia dos animais de Trinidad e Tobago: https://sta.uwi.edu/fst/lifesciences/sites/default/files/lifesciences/documents/ogatt/Dacnis_cayana%20-%20Blue%20Dacnis%20or%20Turquoise%20Honeycreeper.pdf\n📷 Donald Davesne (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "sai-azul-09",
+      "categoria": "conservacao",
+      "curto": "Não está ameaçado: é comum e muito espalhado, mas a população mundial vem diminuindo devagar.",
+      "longo": "A IUCN o classifica como Pouco Preocupante, e a avaliação nacional do ICMBio também. O declínio da população não é rápido o bastante para mudar a categoria, mas depende das matas e bordas de mata onde ele vive.",
+      "fontes": [
+        {
+          "titulo": "((o))eco",
+          "url": "https://oeco.org.br/blogs/fauna-e-flora/28071-fiquem-com-o-sai-azul/"
+        },
+        {
+          "titulo": "ICMBio – Livro Vermelho (via SiBBr)",
+          "url": "https://specieslist.sibbr.gov.br/speciesListItem/list/drt1572557301581"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "((o))eco (Rafael Ferreira, 06/03/2014): IUCN Pouco Preocupante, abundante e bem distribuído, população em declínio não alarmante; cache SiBBr: LC nacional (2014). O trecho 'depende das matas e bordas' resume o habitat descrito no WikiAves"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/693679771/large.jpg",
+          "alt": "Um saí-azul macho pousado num galho com musgo, de perfil para a direita. O corpo é azul-turquesa, com garganta, costas e cauda pretas, olho escuro de borda avermelhada e pernas rosadas; o fundo é de folhas verdes desfocadas.\n\nFoto: Rodrigo Paiva Lázaro (CC BY), via iNaturalist: https://www.inaturalist.org/observations/379236978"
+        },
+        "bluesky": {
+          "principal": "🐦 Saí-azul\n🔬 Dacnis cayana\n🌳 Amazônia · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Não está ameaçado: é comum e muito espalhado, mas a população mundial vem diminuindo devagar.",
+          "resposta": "📚 Fonte: ((o))eco\nhttps://oeco.org.br/blogs/fauna-e-flora/28071-fiquem-com-o-sai-azul/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/10506\n📷 Rodrigo Paiva Lázaro (CC BY)"
+        },
+        "x": "🐦 Saí-azul (Dacnis cayana)\n\n💡 Não está ameaçado: é comum e muito espalhado, mas a população mundial vem diminuindo devagar.",
+        "threads": "🐦 Saí-azul\n🔬 Dacnis cayana\n🌳 Amazônia · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 A IUCN o classifica como Pouco Preocupante, e a avaliação nacional do ICMBio também. O declínio da população não é rápido o bastante para mudar a categoria, mas depende das matas e bordas de mata onde ele vive.",
+        "mastodon": "🐦 Saí-azul\n🔬 Dacnis cayana\n🌳 Amazônia · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 A IUCN o classifica como Pouco Preocupante, e a avaliação nacional do ICMBio também. O declínio da população não é rápido o bastante para mudar a categoria, mas depende das matas e bordas de mata onde ele vive.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Saí-azul\n🔬 Dacnis cayana\n🌳 Amazônia · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 A IUCN o classifica como Pouco Preocupante, e a avaliação nacional do ICMBio também. O declínio da população não é rápido o bastante para mudar a categoria, mas depende das matas e bordas de mata onde ele vive.\n\n📚 Fontes:\n((o))eco: https://oeco.org.br/blogs/fauna-e-flora/28071-fiquem-com-o-sai-azul/\nICMBio – Livro Vermelho (via SiBBr): https://specieslist.sibbr.gov.br/speciesListItem/list/drt1572557301581\n📷 Rodrigo Paiva Lázaro (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "sai-azul-10",
+      "categoria": "comportamento",
+      "curto": "Costuma andar em bandos mistos, ao lado de saíras e saís-beija-flor de outras espécies.",
+      "longo": "Vive em casais ou pequenos grupos que se juntam a bandos de várias espécies, como as dos gêneros Tangara e Cyanerpes. Andar em bando misto ajuda a perceber predadores, porque muitos olhos vigiam ao mesmo tempo.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/sai-azul"
+        },
+        {
+          "titulo": "UWI – Guia dos animais de Trinidad e Tobago",
+          "url": "https://sta.uwi.edu/fst/lifesciences/sites/default/files/lifesciences/documents/ogatt/Dacnis_cayana%20-%20Blue%20Dacnis%20or%20Turquoise%20Honeycreeper.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves e ((o))eco: casais ou pequenos grupos, bandos mistos com Cyanerpes e Tangara; guia UWI: bando misto dá proteção contra predadores e há chamados de alarme"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/410338205/large.jpeg",
+          "alt": "Um casal de saís-azuis pousado em folhas largas contra o céu azul. À esquerda, a fêmea é verde-limão com a cabeça azulada; à direita, o macho é azul-turquesa com garganta e asas pretas.\n\nFoto: Lucas Lopes (CC BY), via iNaturalist: https://www.inaturalist.org/observations/230857366"
+        },
+        "bluesky": {
+          "principal": "🐦 Saí-azul\n🔬 Dacnis cayana\n🌳 Amazônia · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Costuma andar em bandos mistos, ao lado de saíras e saís-beija-flor de outras espécies.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/sai-azul\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/10506\n📷 Lucas Lopes (CC BY)"
+        },
+        "x": "🐦 Saí-azul (Dacnis cayana)\n\n💡 Costuma andar em bandos mistos, ao lado de saíras e saís-beija-flor de outras espécies.",
+        "threads": "🐦 Saí-azul\n🔬 Dacnis cayana\n🌳 Amazônia · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Vive em casais ou pequenos grupos que se juntam a bandos de várias espécies, como as dos gêneros Tangara e Cyanerpes. Andar em bando misto ajuda a perceber predadores, porque muitos olhos vigiam ao mesmo tempo.",
+        "mastodon": "🐦 Saí-azul\n🔬 Dacnis cayana\n🌳 Amazônia · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Vive em casais ou pequenos grupos que se juntam a bandos de várias espécies, como as dos gêneros Tangara e Cyanerpes. Andar em bando misto ajuda a perceber predadores, porque muitos olhos vigiam ao mesmo tempo.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Saí-azul\n🔬 Dacnis cayana\n🌳 Amazônia · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Vive em casais ou pequenos grupos que se juntam a bandos de várias espécies, como as dos gêneros Tangara e Cyanerpes. Andar em bando misto ajuda a perceber predadores, porque muitos olhos vigiam ao mesmo tempo.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/sai-azul\nUWI – Guia dos animais de Trinidad e Tobago: https://sta.uwi.edu/fst/lifesciences/sites/default/files/lifesciences/documents/ogatt/Dacnis_cayana%20-%20Blue%20Dacnis%20or%20Turquoise%20Honeycreeper.pdf\n📷 Lucas Lopes (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "sai-azul-11",
+      "categoria": "papel-ecologico",
+      "curto": "Numa área de Cerrado alterada, comeu 16% dos frutos de uma árvore nativa, a Pera glabrata, espalhando suas sementes.",
+      "longo": "Vinte espécies de aves comeram os frutos, e o saí-azul ficou em 2º lugar, logo atrás de um sabiá (Turdus leucomelas). Como engole inteiras as sementes pequenas, pode deixá-las longe da planta-mãe.",
+      "fontes": [
+        {
+          "titulo": "Brazilian Journal of Biology (Francisco et al., 2007)",
+          "url": "https://scielo.br/j/bjb/a/NCF4Yfv5wRfytShmtccVBWD/?lang=en"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "SciELO: 'disturbed cerrado area'; D. cayana com 16,2% dos diásporos consumidos, atrás de T. leucomelas (16,6%); 20 espécies de 7 famílias comeram os frutos; engole as sementes pequenas inteiras"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/20748985/large.jpeg",
+          "alt": "Um saí-azul macho pousado na borda de um comedouro suspenso por fios, com pedaços de fruta. Ao fundo há folhas de bananeira e vegetação desfocada.\n\nFoto: Douglas (CC BY), via iNaturalist: https://www.inaturalist.org/observations/14024125"
+        },
+        "bluesky": {
+          "principal": "🐦 Saí-azul\n🔬 Dacnis cayana\n🌳 Amazônia · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Numa área de Cerrado alterada, comeu 16% dos frutos de uma árvore nativa, a Pera glabrata, espalhando suas sementes.",
+          "resposta": "📚 Fonte: Brazilian Journal of Biology (Francisco et al., 2007)\nhttps://scielo.br/j/bjb/a/NCF4Yfv5wRfytShmtccVBWD/?lang=en\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/10506\n📷 Douglas (CC BY)"
+        },
+        "x": "🐦 Saí-azul (Dacnis cayana)\n\n💡 Numa área de Cerrado alterada, comeu 16% dos frutos de uma árvore nativa, a Pera glabrata, espalhando suas sementes.",
+        "threads": "🐦 Saí-azul\n🔬 Dacnis cayana\n🌳 Amazônia · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Vinte espécies de aves comeram os frutos, e o saí-azul ficou em 2º lugar, logo atrás de um sabiá (Turdus leucomelas). Como engole inteiras as sementes pequenas, pode deixá-las longe da planta-mãe.",
+        "mastodon": "🐦 Saí-azul\n🔬 Dacnis cayana\n🌳 Amazônia · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Vinte espécies de aves comeram os frutos, e o saí-azul ficou em 2º lugar, logo atrás de um sabiá (Turdus leucomelas). Como engole inteiras as sementes pequenas, pode deixá-las longe da planta-mãe.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Saí-azul\n🔬 Dacnis cayana\n🌳 Amazônia · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Vinte espécies de aves comeram os frutos, e o saí-azul ficou em 2º lugar, logo atrás de um sabiá (Turdus leucomelas). Como engole inteiras as sementes pequenas, pode deixá-las longe da planta-mãe.\n\n📚 Fontes:\nBrazilian Journal of Biology (Francisco et al., 2007): https://scielo.br/j/bjb/a/NCF4Yfv5wRfytShmtccVBWD/?lang=en\n📷 Douglas (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "sai-azul-12",
+      "categoria": "comportamento",
+      "curto": "Perto do ninho, o macho pode repetir suas notas baixinhas sem parar por cerca de um minuto.",
+      "longo": "Observações reunidas por um guia universitário mostram que o macho fica mais vocal quando está com a parceira do que sozinho. O chamado mais comum da espécie é um tsip fino.",
+      "fontes": [
+        {
+          "titulo": "UWI – Guia dos animais de Trinidad e Tobago",
+          "url": "https://sta.uwi.edu/fst/lifesciences/sites/default/files/lifesciences/documents/ogatt/Dacnis_cayana%20-%20Blue%20Dacnis%20or%20Turquoise%20Honeycreeper.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "guia UWI, Communication: macho mais vocal com a parceira; pousa ao lado do ninho e repete notas 'lisping' por cerca de um minuto; chamado 'a thin tsip' | validador: conferido na fonte"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/768481030/large.jpg",
+          "alt": "Um saí-azul macho num galho inclinado de casca clara, olhando para a direita. A plumagem é azul-turquesa com máscara, garganta, asas e cauda pretas, e o fundo tem manchas de luz entre as folhas.\n\nFoto: Donald Davesne (CC BY), via iNaturalist: https://www.inaturalist.org/observations/417210117"
+        },
+        "bluesky": {
+          "principal": "🐦 Saí-azul\n🔬 Dacnis cayana\n🌳 Amazônia · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Perto do ninho, o macho pode repetir suas notas baixinhas sem parar por cerca de um minuto.",
+          "resposta": "📚 Fonte: UWI – Guia dos animais de Trinidad e Tobago\nhttps://sta.uwi.edu/fst/lifesciences/sites/default/files/lifesciences/documents/ogatt/Dacnis_cayana%20-%20Blue%20Dacnis%20or%20Turquoise%20Honeycreeper.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/10506\n📷 Donald Davesne (CC BY)"
+        },
+        "x": "🐦 Saí-azul (Dacnis cayana)\n\n💡 Perto do ninho, o macho pode repetir suas notas baixinhas sem parar por cerca de um minuto.",
+        "threads": "🐦 Saí-azul\n🔬 Dacnis cayana\n🌳 Amazônia · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Observações reunidas por um guia universitário mostram que o macho fica mais vocal quando está com a parceira do que sozinho. O chamado mais comum da espécie é um tsip fino.",
+        "mastodon": "🐦 Saí-azul\n🔬 Dacnis cayana\n🌳 Amazônia · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Observações reunidas por um guia universitário mostram que o macho fica mais vocal quando está com a parceira do que sozinho. O chamado mais comum da espécie é um tsip fino.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Saí-azul\n🔬 Dacnis cayana\n🌳 Amazônia · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Observações reunidas por um guia universitário mostram que o macho fica mais vocal quando está com a parceira do que sozinho. O chamado mais comum da espécie é um tsip fino.\n\n📚 Fontes:\nUWI – Guia dos animais de Trinidad e Tobago: https://sta.uwi.edu/fst/lifesciences/sites/default/files/lifesciences/documents/ogatt/Dacnis_cayana%20-%20Blue%20Dacnis%20or%20Turquoise%20Honeycreeper.pdf\n📷 Donald Davesne (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "sai-azul-13",
+      "categoria": "habitat",
+      "curto": "Vive em todas as regiões do Brasil e vai de Honduras a quase toda a América do Sul, menos Chile e Uruguai.",
+      "longo": "Prefere bordas de mata, capoeiras, campos com árvores espalhadas e matas de galeria, em várias altitudes. No Brasil há duas subespécies: uma na Amazônia e no Centro-Oeste e outra do Nordeste ao Sul.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/sai-azul"
+        },
+        {
+          "titulo": "((o))eco",
+          "url": "https://oeco.org.br/blogs/fauna-e-flora/28071-fiquem-com-o-sai-azul/"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves: todas as regiões do Brasil, de Honduras ao Panamá e quase toda a América do Sul exceto Chile e Uruguai; habitats; ((o))eco: D. c. cayana na Amazônia e Centro-Oeste, D. c. paraguayensis no Nordeste, Sudeste e Sul"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/693679771/large.jpg",
+          "alt": "Um saí-azul macho pousado num galho com musgo, de perfil para a direita. O corpo é azul-turquesa, com garganta, costas e cauda pretas, olho escuro de borda avermelhada e pernas rosadas; o fundo é de folhas verdes desfocadas.\n\nFoto: Rodrigo Paiva Lázaro (CC BY), via iNaturalist: https://www.inaturalist.org/observations/379236978"
+        },
+        "bluesky": {
+          "principal": "🐦 Saí-azul\n🔬 Dacnis cayana\n🌳 Amazônia · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Vive em todas as regiões do Brasil e vai de Honduras a quase toda a América do Sul, menos Chile e Uruguai.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/sai-azul\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/10506\n📷 Rodrigo Paiva Lázaro (CC BY)"
+        },
+        "x": "🐦 Saí-azul (Dacnis cayana)\n\n💡 Vive em todas as regiões do Brasil e vai de Honduras a quase toda a América do Sul, menos Chile e Uruguai.",
+        "threads": "🐦 Saí-azul\n🔬 Dacnis cayana\n🌳 Amazônia · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Prefere bordas de mata, capoeiras, campos com árvores espalhadas e matas de galeria, em várias altitudes. No Brasil há duas subespécies: uma na Amazônia e no Centro-Oeste e outra do Nordeste ao Sul.",
+        "mastodon": "🐦 Saí-azul\n🔬 Dacnis cayana\n🌳 Amazônia · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Prefere bordas de mata, capoeiras, campos com árvores espalhadas e matas de galeria, em várias altitudes. No Brasil há duas subespécies: uma na Amazônia e no Centro-Oeste e outra do Nordeste ao Sul.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Saí-azul\n🔬 Dacnis cayana\n🌳 Amazônia · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Prefere bordas de mata, capoeiras, campos com árvores espalhadas e matas de galeria, em várias altitudes. No Brasil há duas subespécies: uma na Amazônia e no Centro-Oeste e outra do Nordeste ao Sul.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/sai-azul\n((o))eco: https://oeco.org.br/blogs/fauna-e-flora/28071-fiquem-com-o-sai-azul/\n📷 Rodrigo Paiva Lázaro (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "sai-azul-14",
+      "categoria": "alimentacao",
+      "curto": "Come frutos, insetos e néctar, e aparece muito em árvores floridas, as mesmas que os beija-flores visitam.",
+      "longo": "Nessas árvores ele toma néctar ou caça os insetos atraídos pelas flores. Entre os frutos, prefere os pequenos e suculentos de árvores, arbustos e trepadeiras.",
+      "fontes": [
+        {
+          "titulo": "Prefeitura de São Paulo – SVMA",
+          "url": "https://prefeitura.sp.gov.br/web/meio_ambiente/w/servicos/fauna/especies_da_cidade/11291"
+        },
+        {
+          "titulo": "UWI – Guia dos animais de Trinidad e Tobago",
+          "url": "https://sta.uwi.edu/fst/lifesciences/sites/default/files/lifesciences/documents/ogatt/Dacnis_cayana%20-%20Blue%20Dacnis%20or%20Turquoise%20Honeycreeper.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "SVMA: frutos, insetos, néctar; frequenta árvores floridas visitadas por beija-flores, onde toma néctar ou caça insetos; guia UWI: explora os frutos menores e mais suculentos de árvores, arbustos e trepadeiras"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/410338205/large.jpeg",
+          "alt": "Um casal de saís-azuis pousado em folhas largas contra o céu azul. À esquerda, a fêmea é verde-limão com a cabeça azulada; à direita, o macho é azul-turquesa com garganta e asas pretas.\n\nFoto: Lucas Lopes (CC BY), via iNaturalist: https://www.inaturalist.org/observations/230857366"
+        },
+        "bluesky": {
+          "principal": "🐦 Saí-azul\n🔬 Dacnis cayana\n🌳 Amazônia · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Come frutos, insetos e néctar, e aparece muito em árvores floridas, as mesmas que os beija-flores visitam.",
+          "resposta": "📚 Fonte: Prefeitura de São Paulo – SVMA\nhttps://prefeitura.sp.gov.br/web/meio_ambiente/w/servicos/fauna/especies_da_cidade/11291\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/10506\n📷 Lucas Lopes (CC BY)"
+        },
+        "x": "🐦 Saí-azul (Dacnis cayana)\n\n💡 Come frutos, insetos e néctar, e aparece muito em árvores floridas, as mesmas que os beija-flores visitam.",
+        "threads": "🐦 Saí-azul\n🔬 Dacnis cayana\n🌳 Amazônia · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Nessas árvores ele toma néctar ou caça os insetos atraídos pelas flores. Entre os frutos, prefere os pequenos e suculentos de árvores, arbustos e trepadeiras.",
+        "mastodon": "🐦 Saí-azul\n🔬 Dacnis cayana\n🌳 Amazônia · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Nessas árvores ele toma néctar ou caça os insetos atraídos pelas flores. Entre os frutos, prefere os pequenos e suculentos de árvores, arbustos e trepadeiras.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Saí-azul\n🔬 Dacnis cayana\n🌳 Amazônia · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Nessas árvores ele toma néctar ou caça os insetos atraídos pelas flores. Entre os frutos, prefere os pequenos e suculentos de árvores, arbustos e trepadeiras.\n\n📚 Fontes:\nPrefeitura de São Paulo – SVMA: https://prefeitura.sp.gov.br/web/meio_ambiente/w/servicos/fauna/especies_da_cidade/11291\nUWI – Guia dos animais de Trinidad e Tobago: https://sta.uwi.edu/fst/lifesciences/sites/default/files/lifesciences/documents/ogatt/Dacnis_cayana%20-%20Blue%20Dacnis%20or%20Turquoise%20Honeycreeper.pdf\n📷 Lucas Lopes (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "sai-azul-15",
+      "categoria": "reproducao",
+      "curto": "Os filhotes passam cerca de 13 dias no ninho, alimentados pelo pai e pela mãe.",
+      "longo": "A reprodução vai da primavera ao verão, e o casal pode criar mais de uma ninhada na mesma temporada. A espécie atinge a maturidade sexual por volta dos 12 meses.",
+      "fontes": [
+        {
+          "titulo": "Prefeitura de São Paulo – SVMA",
+          "url": "https://prefeitura.sp.gov.br/web/meio_ambiente/w/servicos/fauna/especies_da_cidade/11291"
+        },
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/sai-azul"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "SVMA: filhotes alimentados pelos pais, cerca de 13 dias no ninho; WikiAves: reprodução na primavera e verão, 2 a 4 posturas por temporada (o ((o))eco diz 2 a 3, por isso 'mais de uma'), maturidade aos 12 meses"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/20748985/large.jpeg",
+          "alt": "Um saí-azul macho pousado na borda de um comedouro suspenso por fios, com pedaços de fruta. Ao fundo há folhas de bananeira e vegetação desfocada.\n\nFoto: Douglas (CC BY), via iNaturalist: https://www.inaturalist.org/observations/14024125"
+        },
+        "bluesky": {
+          "principal": "🐦 Saí-azul\n🔬 Dacnis cayana\n🌳 Amazônia · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Os filhotes passam cerca de 13 dias no ninho, alimentados pelo pai e pela mãe.",
+          "resposta": "📚 Fonte: Prefeitura de São Paulo – SVMA\nhttps://prefeitura.sp.gov.br/web/meio_ambiente/w/servicos/fauna/especies_da_cidade/11291\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/10506\n📷 Douglas (CC BY)"
+        },
+        "x": "🐦 Saí-azul (Dacnis cayana)\n\n💡 Os filhotes passam cerca de 13 dias no ninho, alimentados pelo pai e pela mãe.",
+        "threads": "🐦 Saí-azul\n🔬 Dacnis cayana\n🌳 Amazônia · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 A reprodução vai da primavera ao verão, e o casal pode criar mais de uma ninhada na mesma temporada. A espécie atinge a maturidade sexual por volta dos 12 meses.",
+        "mastodon": "🐦 Saí-azul\n🔬 Dacnis cayana\n🌳 Amazônia · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 A reprodução vai da primavera ao verão, e o casal pode criar mais de uma ninhada na mesma temporada. A espécie atinge a maturidade sexual por volta dos 12 meses.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Saí-azul\n🔬 Dacnis cayana\n🌳 Amazônia · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 A reprodução vai da primavera ao verão, e o casal pode criar mais de uma ninhada na mesma temporada. A espécie atinge a maturidade sexual por volta dos 12 meses.\n\n📚 Fontes:\nPrefeitura de São Paulo – SVMA: https://prefeitura.sp.gov.br/web/meio_ambiente/w/servicos/fauna/especies_da_cidade/11291\nWikiAves: https://www.wikiaves.com.br/wiki/sai-azul\n📷 Douglas (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "sai-azul-16",
+      "categoria": "alimentacao",
+      "curto": "Logo depois de sair do ninho, os jovens preferem frutos vermelhos, uma pista rápida para achar comida.",
+      "longo": "Estudos em Trinidad indicaram que a cor vermelha ajuda as aves jovens a reconhecer frutos maduros em lugares e plantas que ainda não conhecem. Os adultos também preferem frutos laranja, roxos, vermelhos e pretos.",
+      "fontes": [
+        {
+          "titulo": "UWI – Guia dos animais de Trinidad e Tobago",
+          "url": "https://sta.uwi.edu/fst/lifesciences/sites/default/files/lifesciences/documents/ogatt/Dacnis_cayana%20-%20Blue%20Dacnis%20or%20Turquoise%20Honeycreeper.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "guia UWI, Juvenile behaviour (Snow & Snow 1970): jovens preferem frutos vermelhos e usam o vermelho como pista em áreas desconhecidas; Foraging: preferência por frutos laranja, roxos, vermelhos e pretos | validador: conferido na fonte"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/768481030/large.jpg",
+          "alt": "Um saí-azul macho num galho inclinado de casca clara, olhando para a direita. A plumagem é azul-turquesa com máscara, garganta, asas e cauda pretas, e o fundo tem manchas de luz entre as folhas.\n\nFoto: Donald Davesne (CC BY), via iNaturalist: https://www.inaturalist.org/observations/417210117"
+        },
+        "bluesky": {
+          "principal": "🐦 Saí-azul\n🔬 Dacnis cayana\n🌳 Amazônia · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Logo depois de sair do ninho, os jovens preferem frutos vermelhos, uma pista rápida para achar comida.",
+          "resposta": "📚 Fonte: UWI – Guia dos animais de Trinidad e Tobago\nhttps://sta.uwi.edu/fst/lifesciences/sites/default/files/lifesciences/documents/ogatt/Dacnis_cayana%20-%20Blue%20Dacnis%20or%20Turquoise%20Honeycreeper.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/10506\n📷 Donald Davesne (CC BY)"
+        },
+        "x": "🐦 Saí-azul (Dacnis cayana)\n\n💡 Logo depois de sair do ninho, os jovens preferem frutos vermelhos, uma pista rápida para achar comida.",
+        "threads": "🐦 Saí-azul\n🔬 Dacnis cayana\n🌳 Amazônia · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Estudos em Trinidad indicaram que a cor vermelha ajuda as aves jovens a reconhecer frutos maduros em lugares e plantas que ainda não conhecem. Os adultos também preferem frutos laranja, roxos, vermelhos e pretos.",
+        "mastodon": "🐦 Saí-azul\n🔬 Dacnis cayana\n🌳 Amazônia · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Estudos em Trinidad indicaram que a cor vermelha ajuda as aves jovens a reconhecer frutos maduros em lugares e plantas que ainda não conhecem. Os adultos também preferem frutos laranja, roxos, vermelhos e pretos.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Saí-azul\n🔬 Dacnis cayana\n🌳 Amazônia · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Estudos em Trinidad indicaram que a cor vermelha ajuda as aves jovens a reconhecer frutos maduros em lugares e plantas que ainda não conhecem. Os adultos também preferem frutos laranja, roxos, vermelhos e pretos.\n\n📚 Fontes:\nUWI – Guia dos animais de Trinidad e Tobago: https://sta.uwi.edu/fst/lifesciences/sites/default/files/lifesciences/documents/ogatt/Dacnis_cayana%20-%20Blue%20Dacnis%20or%20Turquoise%20Honeycreeper.pdf\n📷 Donald Davesne (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "sai-azul-17",
+      "categoria": "habitat",
+      "curto": "Na cidade de São Paulo, aparece em parques como o Ibirapuera, o Burle Marx e o Alfredo Volpi.",
+      "longo": "A prefeitura lista registros da espécie em cinco parques da capital paulista: Anhanguera, Burle Marx, Alfredo Volpi, Carmo e Ibirapuera. Áreas verdes com árvores floridas e frutíferas atraem a ave.",
+      "fontes": [
+        {
+          "titulo": "Prefeitura de São Paulo – SVMA",
+          "url": "https://prefeitura.sp.gov.br/web/meio_ambiente/w/servicos/fauna/especies_da_cidade/11291"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "SVMA, espécies da cidade: 'Parques: Anhanguera, Burle Marx, Alfredo Volpi, Carmo e Ibirapuera'; árvores floridas na mesma página"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/693679771/large.jpg",
+          "alt": "Um saí-azul macho pousado num galho com musgo, de perfil para a direita. O corpo é azul-turquesa, com garganta, costas e cauda pretas, olho escuro de borda avermelhada e pernas rosadas; o fundo é de folhas verdes desfocadas.\n\nFoto: Rodrigo Paiva Lázaro (CC BY), via iNaturalist: https://www.inaturalist.org/observations/379236978"
+        },
+        "bluesky": {
+          "principal": "🐦 Saí-azul\n🔬 Dacnis cayana\n🌳 Amazônia · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Na cidade de São Paulo, aparece em parques como o Ibirapuera, o Burle Marx e o Alfredo Volpi.",
+          "resposta": "📚 Fonte: Prefeitura de São Paulo – SVMA\nhttps://prefeitura.sp.gov.br/web/meio_ambiente/w/servicos/fauna/especies_da_cidade/11291\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/10506\n📷 Rodrigo Paiva Lázaro (CC BY)"
+        },
+        "x": "🐦 Saí-azul (Dacnis cayana)\n\n💡 Na cidade de São Paulo, aparece em parques como o Ibirapuera, o Burle Marx e o Alfredo Volpi.",
+        "threads": "🐦 Saí-azul\n🔬 Dacnis cayana\n🌳 Amazônia · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 A prefeitura lista registros da espécie em cinco parques da capital paulista: Anhanguera, Burle Marx, Alfredo Volpi, Carmo e Ibirapuera. Áreas verdes com árvores floridas e frutíferas atraem a ave.",
+        "mastodon": "🐦 Saí-azul\n🔬 Dacnis cayana\n🌳 Amazônia · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 A prefeitura lista registros da espécie em cinco parques da capital paulista: Anhanguera, Burle Marx, Alfredo Volpi, Carmo e Ibirapuera. Áreas verdes com árvores floridas e frutíferas atraem a ave.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Saí-azul\n🔬 Dacnis cayana\n🌳 Amazônia · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 A prefeitura lista registros da espécie em cinco parques da capital paulista: Anhanguera, Burle Marx, Alfredo Volpi, Carmo e Ibirapuera. Áreas verdes com árvores floridas e frutíferas atraem a ave.\n\n📚 Fontes:\nPrefeitura de São Paulo – SVMA: https://prefeitura.sp.gov.br/web/meio_ambiente/w/servicos/fauna/especies_da_cidade/11291\n📷 Rodrigo Paiva Lázaro (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "sai-azul-18",
+      "categoria": "comportamento",
+      "curto": "O chamado é um assobio curto, agudo e descendente, e o casal troca notas mais rápidas entre si.",
+      "longo": "O canto é um gorjeio fraco, fácil de passar despercebido. Gravações da espécie podem ser ouvidas em acervos abertos como o WikiAves e o xeno-canto.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/sai-azul"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves: canto 'gorjear fraco'; chamado assobio curto, agudo e descendente; notas mais rápidas na comunicação do casal. A base local (fontes/base/sons.jsonl) registra 116 gravações, 94 no xeno-canto"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/410338205/large.jpeg",
+          "alt": "Um casal de saís-azuis pousado em folhas largas contra o céu azul. À esquerda, a fêmea é verde-limão com a cabeça azulada; à direita, o macho é azul-turquesa com garganta e asas pretas.\n\nFoto: Lucas Lopes (CC BY), via iNaturalist: https://www.inaturalist.org/observations/230857366"
+        },
+        "bluesky": {
+          "principal": "🐦 Saí-azul\n🔬 Dacnis cayana\n🌳 Amazônia · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 O chamado é um assobio curto, agudo e descendente, e o casal troca notas mais rápidas entre si.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/sai-azul\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/10506\n📷 Lucas Lopes (CC BY)"
+        },
+        "x": "🐦 Saí-azul (Dacnis cayana)\n\n💡 O chamado é um assobio curto, agudo e descendente, e o casal troca notas mais rápidas entre si.",
+        "threads": "🐦 Saí-azul\n🔬 Dacnis cayana\n🌳 Amazônia · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 O canto é um gorjeio fraco, fácil de passar despercebido. Gravações da espécie podem ser ouvidas em acervos abertos como o WikiAves e o xeno-canto.",
+        "mastodon": "🐦 Saí-azul\n🔬 Dacnis cayana\n🌳 Amazônia · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 O canto é um gorjeio fraco, fácil de passar despercebido. Gravações da espécie podem ser ouvidas em acervos abertos como o WikiAves e o xeno-canto.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Saí-azul\n🔬 Dacnis cayana\n🌳 Amazônia · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 O canto é um gorjeio fraco, fácil de passar despercebido. Gravações da espécie podem ser ouvidas em acervos abertos como o WikiAves e o xeno-canto.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/sai-azul\n📷 Lucas Lopes (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "sai-azul-19",
+      "categoria": "alimentacao",
+      "curto": "Frequenta comedouros com frutas, mas um estudo de 15 anos viu que as visitas iam e vinham conforme a época do ano.",
+      "longo": "Na Costa Rica, os saís-azuis vinham às bandejas com banana quase sempre em trios ou quartetos, em algumas estações, e sumiam por semanas em outras.",
+      "fontes": [
+        {
+          "titulo": "UWI – Guia dos animais de Trinidad e Tobago",
+          "url": "https://sta.uwi.edu/fst/lifesciences/sites/default/files/lifesciences/documents/ogatt/Dacnis_cayana%20-%20Blue%20Dacnis%20or%20Turquoise%20Honeycreeper.pdf"
+        },
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/sai-azul"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "guia UWI cita Skutch 1964 (Life Histories of Honeycreepers, Costa Rica): estudo de 15 anos, presença irregular nas bandejas, em trios e quartetos, ausente por semanas; banana; WikiAves: frequenta comedouros de frutas | validador: conferido na fonte"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/20748985/large.jpeg",
+          "alt": "Um saí-azul macho pousado na borda de um comedouro suspenso por fios, com pedaços de fruta. Ao fundo há folhas de bananeira e vegetação desfocada.\n\nFoto: Douglas (CC BY), via iNaturalist: https://www.inaturalist.org/observations/14024125"
+        },
+        "bluesky": {
+          "principal": "🐦 Saí-azul\n🔬 Dacnis cayana\n🌳 Amazônia · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Frequenta comedouros com frutas, mas um estudo de 15 anos viu que as visitas iam e vinham conforme a época do ano.",
+          "resposta": "📚 Fonte: UWI – Guia dos animais de Trinidad e Tobago\nhttps://sta.uwi.edu/fst/lifesciences/sites/default/files/lifesciences/documents/ogatt/Dacnis_cayana%20-%20Blue%20Dacnis%20or%20Turquoise%20Honeycreeper.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/10506\n📷 Douglas (CC BY)"
+        },
+        "x": "🐦 Saí-azul (Dacnis cayana)\n\n💡 Frequenta comedouros com frutas, mas um estudo de 15 anos viu que as visitas iam e vinham conforme a época do ano.",
+        "threads": "🐦 Saí-azul\n🔬 Dacnis cayana\n🌳 Amazônia · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Na Costa Rica, os saís-azuis vinham às bandejas com banana quase sempre em trios ou quartetos, em algumas estações, e sumiam por semanas em outras.",
+        "mastodon": "🐦 Saí-azul\n🔬 Dacnis cayana\n🌳 Amazônia · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Na Costa Rica, os saís-azuis vinham às bandejas com banana quase sempre em trios ou quartetos, em algumas estações, e sumiam por semanas em outras.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Saí-azul\n🔬 Dacnis cayana\n🌳 Amazônia · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Na Costa Rica, os saís-azuis vinham às bandejas com banana quase sempre em trios ou quartetos, em algumas estações, e sumiam por semanas em outras.\n\n📚 Fontes:\nUWI – Guia dos animais de Trinidad e Tobago: https://sta.uwi.edu/fst/lifesciences/sites/default/files/lifesciences/documents/ogatt/Dacnis_cayana%20-%20Blue%20Dacnis%20or%20Turquoise%20Honeycreeper.pdf\nWikiAves: https://www.wikiaves.com.br/wiki/sai-azul\n📷 Douglas (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "sai-azul-20",
+      "categoria": "como-ajudar",
+      "curto": "Plantar árvores nativas como o tapiá ajuda: os frutos dele estão entre os preferidos do saí-azul.",
+      "longo": "O WikiAves, com base no livro Aves brasileiras e plantas que as atraem, cita o tapiá ou iricurana (Alchornea glandulosa) entre os frutos que a espécie mais procura. É uma árvore nativa da Amazônia, do Cerrado e da Mata Atlântica.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/sai-azul"
+        },
+        {
+          "titulo": "Flora e Funga do Brasil",
+          "url": "https://floradobrasil.jbrj.gov.br/FB17456"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves, Alimentação: aprecia frutos do tapiá ou iricurana (Alchornea glandulosa) e da magnólia-amarela (Magnolia champaca, exótica, por isso não citada); referência Frisch 2005. Flora e Funga do Brasil (API do JBRJ, FB17456): nome aceito, nativa, Amazônia, Cerrado e Mata Atlântica, nomes tapiá e iricurana"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/768481030/large.jpg",
+          "alt": "Um saí-azul macho num galho inclinado de casca clara, olhando para a direita. A plumagem é azul-turquesa com máscara, garganta, asas e cauda pretas, e o fundo tem manchas de luz entre as folhas.\n\nFoto: Donald Davesne (CC BY), via iNaturalist: https://www.inaturalist.org/observations/417210117"
+        },
+        "bluesky": {
+          "principal": "🐦 Saí-azul\n🔬 Dacnis cayana\n🌳 Amazônia · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Plantar árvores nativas como o tapiá ajuda: os frutos dele estão entre os preferidos do saí-azul.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/sai-azul\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/10506\n📷 Donald Davesne (CC BY)"
+        },
+        "x": "🐦 Saí-azul (Dacnis cayana)\n\n💡 Plantar árvores nativas como o tapiá ajuda: os frutos dele estão entre os preferidos do saí-azul.",
+        "threads": "🐦 Saí-azul\n🔬 Dacnis cayana\n🌳 Amazônia · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 O WikiAves, com base no livro Aves brasileiras e plantas que as atraem, cita o tapiá ou iricurana (Alchornea glandulosa) entre os frutos que a espécie mais procura. É uma árvore nativa da Amazônia, do Cerrado e da Mata Atlântica.",
+        "mastodon": "🐦 Saí-azul\n🔬 Dacnis cayana\n🌳 Amazônia · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 O WikiAves, com base no livro Aves brasileiras e plantas que as atraem, cita o tapiá ou iricurana (Alchornea glandulosa) entre os frutos que a espécie mais procura. É uma árvore nativa da Amazônia, do Cerrado e da Mata Atlântica.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Saí-azul\n🔬 Dacnis cayana\n🌳 Amazônia · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 O WikiAves, com base no livro Aves brasileiras e plantas que as atraem, cita o tapiá ou iricurana (Alchornea glandulosa) entre os frutos que a espécie mais procura. É uma árvore nativa da Amazônia, do Cerrado e da Mata Atlântica.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/sai-azul\nFlora e Funga do Brasil: https://floradobrasil.jbrj.gov.br/FB17456\n📷 Donald Davesne (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    }
+  ],
+  "atualizado_em": "2026-12-10",
+  "inaturalist_taxon_id": 10506,
+  "ids": {
+    "jbrj": "228564",
+    "inaturalist": 10506,
+    "wikidata": "Q779743"
+  },
+  "ficha": {
+    "medidas": [
+      {
+        "atributo": "peso",
+        "valor": 13,
+        "unidade": "g",
+        "nota": "casado pelo cientifico (BirdLife v5 2020) (nome na fonte: Dacnis cayana)",
+        "fontes": [
+          {
+            "titulo": "AVONET",
+            "url": "https://doi.org/10.6084/m9.figshare.16586228.v7",
+            "licenca": "CC BY 4.0 (declarada pelos autores; o registro do figshare não preenche o campo de licença)",
+            "versao": "figshare v7 (05/12/2022)"
+          }
+        ],
+        "origem": "base"
+      }
+    ],
+    "dieta": {
+      "valor": "onívoro",
+      "fontes": [
+        {
+          "titulo": "EltonTraits 1.0",
+          "url": "https://doi.org/10.6084/m9.figshare.c.3306933.v1",
+          "licenca": "CC0 1.0 (registro do figshare)",
+          "versao": "1.0 (2014; figshare 2016)"
+        }
+      ],
+      "origem": "base"
+    },
+    "habitat": {
+      "valor": "floresta",
+      "fontes": [
+        {
+          "titulo": "AVONET",
+          "url": "https://doi.org/10.6084/m9.figshare.16586228.v7",
+          "licenca": "CC BY 4.0 (declarada pelos autores; o registro do figshare não preenche o campo de licença)",
+          "versao": "figshare v7 (05/12/2022)"
+        }
+      ],
+      "nota": "casado pelo cientifico (BirdLife v5 2020) (nome na fonte: Dacnis cayana)",
+      "origem": "base"
+    },
+    "verificacao": {
+      "status": "pendente",
+      "nota": "Preenchida por script (lotes/enriquecer.mjs) a partir de fontes/base/atributos.jsonl; valores das bases citadas, ainda não conferidos.",
+      "origem": "base"
+    }
+  }
+}

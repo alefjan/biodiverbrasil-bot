@@ -1,0 +1,743 @@
+{
+  "id": "carnauba",
+  "nome": "carnaúba",
+  "artigo": "a",
+  "cientifico": "Copernicia prunifera",
+  "grupo": "arvore",
+  "emoji": "🌴",
+  "tipo": "conhecida",
+  "outros_nomes": [
+    "carnaubeira",
+    "carnaíba",
+    "carnaíva",
+    "carnaúva",
+    "carandaúba",
+    "árvore da vida"
+  ],
+  "biomas": [
+    "Caatinga",
+    "Cerrado"
+  ],
+  "endemica_brasil": true,
+  "status_brasil": {
+    "sigla": "NE",
+    "fonte": {
+      "titulo": "Portaria GM/MMA 1.783/2026",
+      "url": "https://dados.mma.gov.br/dataset/41a79b71-445f-4a6a-8c70-d46af991292a/resource/c724ad59-cf6d-4cf8-a513-997e927260e2/download/portaria_gm_mma_1783_2026_dou.pdf"
+    },
+    "nota": "Não consta da lista nacional de ameaçadas (Portaria GM/MMA 1.783/2026, lista nacional da flora ameaçada vigente, de 26/10/2026, que revogou a 148/2022); conferido no texto do PDF em 09/12/2026: a família Arecaceae aparece com Acrocomia, Astrocaryum, Attalea, Bactris, Butia, Euterpe e Syagrus, sem Copernicia. Sem avaliação nacional LC aberta (o CNCFlora exige JavaScript), por isso NE. Costa et al. (PLoS ONE, 2022) também dizem que a espécie não está listada como ameaçada, mas pedem medidas de conservação. Endemismo e biomas (Caatinga e Cerrado) pela Flora e Funga do Brasil (FB15706, via fontes/base/jbrj.jsonl); a Associação Caatinga confirma Caatinga e Cerrado. O artigo da PLoS ONE cita também populações em restinga (RN, CE), não incluídas em Marinho-costeiro."
+  },
+  "fotos": [
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/469901439/large.jpg",
+      "autor": "Whaldener Endo",
+      "licenca": "cc0",
+      "link": "https://www.inaturalist.org/observations/261546837",
+      "largura": 2048,
+      "altura": 1365,
+      "descricao": "A copa de uma carnaúba contra o céu azul, com folhas em leque verdes no alto e folhas secas e pendentes embaixo. À direita, galhos sem folhas de outra árvore cruzam a imagem."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/284339143/large.jpg",
+      "autor": "Emma Walker",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/164342641",
+      "largura": 1536,
+      "altura": 2048,
+      "descricao": "Duas carnaúbas altas em meio à vegetação baixa e seca da Caatinga, sob céu com nuvens. A copa tem folhas em leque verdes e acinzentadas, e o tronco de uma delas está coberto por bases de folhas antigas, com aspecto espinhoso."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/302379406/large.jpeg",
+      "autor": "Breno Figueiredo",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/174075255",
+      "largura": 2048,
+      "altura": 1542,
+      "descricao": "Três carnaúbas com copas arredondadas de folhas em leque se erguem acima de um mato verde e denso. O céu é azul com nuvens finas."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/741891449/large.jpg",
+      "autor": "jbugoni",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/404024755",
+      "largura": 1542,
+      "altura": 2048,
+      "descricao": "Um carnaubal com várias palmeiras altas e finas, de troncos marcados por anéis e copas em leque. Algumas copas têm folhas secas penduradas, e o chão é de capim e arbustos."
+    }
+  ],
+  "fatos": [
+    {
+      "id": "carnauba-01",
+      "categoria": "recorde",
+      "curto": "O Brasil é o único país do mundo que produz cera de carnaúba, e nenhuma outra Copernicia produz cera como ela.",
+      "longo": "O gênero tem parentes na Venezuela, na Bolívia, no Paraguai e até no Pantanal, como o carandá, mas nenhum produz cera como a carnaúba. Em 2019, o país produziu 19.465 toneladas de pó cerífero.",
+      "fontes": [
+        {
+          "titulo": "Associação Caatinga",
+          "url": "https://www.acaatinga.org.br/wp-content/uploads/manual_cadeia_produtiva_da_carnauba.pdf"
+        },
+        {
+          "titulo": "Rev. Bras. Geografia Física (2024)",
+          "url": "https://repositorio.usp.br/item/003188103"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Manual da Associação Caatinga: Brasil único produtor; outras Copernicia não produzem cera; Barroso et al. 2024: Brasil único país que produz e exporta, 19.465 t de pó em 2019; MAPA 2012 também diz que só C. prunifera produz cera | validador: o manual da Associação Caatinga diz \"nenhuma dessas espécies produz cera como a Copernicia prunifera\", não que só ela faz cera | validador 09/12: conferido na fonte"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/469901439/large.jpg",
+          "alt": "A copa de uma carnaúba contra o céu azul, com folhas em leque verdes no alto e folhas secas e pendentes embaixo. À direita, galhos sem folhas de outra árvore cruzam a imagem.\n\nFoto: Whaldener Endo (CC0), via iNaturalist: https://www.inaturalist.org/observations/261546837"
+        },
+        "bluesky": {
+          "principal": "🌴 Carnaúba\n🔬 Copernicia prunifera\n🌳 Caatinga · Cerrado\n\n💡 O Brasil é o único país do mundo que produz cera de carnaúba, e nenhuma outra Copernicia produz cera como ela.",
+          "resposta": "📚 Fonte: Associação Caatinga\nhttps://www.acaatinga.org.br/wp-content/uploads/manual_cadeia_produtiva_da_carnauba.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/155170\n📷 Whaldener Endo (CC0)"
+        },
+        "x": "🌴 Carnaúba (Copernicia prunifera)\n\n💡 O Brasil é o único país do mundo que produz cera de carnaúba, e nenhuma outra Copernicia produz cera como ela.",
+        "threads": "🌴 Carnaúba\n🔬 Copernicia prunifera\n🌳 Caatinga · Cerrado\n\n💡 O gênero tem parentes na Venezuela, na Bolívia, no Paraguai e até no Pantanal, como o carandá, mas nenhum produz cera como a carnaúba. Em 2019, o país produziu 19.465 toneladas de pó cerífero.",
+        "mastodon": "🌴 Carnaúba\n🔬 Copernicia prunifera\n🌳 Caatinga · Cerrado\n\n💡 O gênero tem parentes na Venezuela, na Bolívia, no Paraguai e até no Pantanal, como o carandá, mas nenhum produz cera como a carnaúba. Em 2019, o país produziu 19.465 toneladas de pó cerífero.\n\n#BiodiversidadeBrasileira #Árvores #Caatinga",
+        "instagram": "🌴 Carnaúba\n🔬 Copernicia prunifera\n🌳 Caatinga · Cerrado\n\n💡 O gênero tem parentes na Venezuela, na Bolívia, no Paraguai e até no Pantanal, como o carandá, mas nenhum produz cera como a carnaúba. Em 2019, o país produziu 19.465 toneladas de pó cerífero.\n\n📚 Fontes:\nAssociação Caatinga: https://www.acaatinga.org.br/wp-content/uploads/manual_cadeia_produtiva_da_carnauba.pdf\nRev. Bras. Geografia Física (2024): https://repositorio.usp.br/item/003188103\n📷 Whaldener Endo (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Caatinga"
+      }
+    },
+    {
+      "id": "carnauba-02",
+      "categoria": "ciencia",
+      "curto": "A cera que cobre as folhas é um protetor solar natural: reflete a luz e evita que a folha esquente e perca água.",
+      "longo": "Essa camada é uma adaptação ao clima seco do Nordeste. Além de reduzir a transpiração e o aquecimento, ela protege a planta contra fungos. É por causa dela que a copa tem um tom verde-azulado.",
+      "fontes": [
+        {
+          "titulo": "MAPA (2012)",
+          "url": "https://www.gov.br/agricultura/pt-br/assuntos/sustentabilidade/organicos/arquivos-publicacoes-organicos/boas_praticas_de_manejo_para_o_extrativismo__organico_da_carnauba.pdf/@@download/file"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "MAPA, Boas práticas de manejo da carnaúba (2012), Características da espécie: cera reflete a luz, reduz aquecimento, dificulta transpiração, protege contra fungos; copa verde levemente azulada pela cera | validador 09/12: conferido na fonte"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/284339143/large.jpg",
+          "alt": "Duas carnaúbas altas em meio à vegetação baixa e seca da Caatinga, sob céu com nuvens. A copa tem folhas em leque verdes e acinzentadas, e o tronco de uma delas está coberto por bases de folhas antigas, com aspecto espinhoso.\n\nFoto: Emma Walker (CC BY), via iNaturalist: https://www.inaturalist.org/observations/164342641"
+        },
+        "bluesky": {
+          "principal": "🌴 Carnaúba\n🔬 Copernicia prunifera\n🌳 Caatinga · Cerrado\n\n💡 A cera que cobre as folhas é um protetor solar natural: reflete a luz e evita que a folha esquente e perca água.",
+          "resposta": "📚 Fonte: MAPA (2012)\nhttps://www.gov.br/agricultura/pt-br/assuntos/sustentabilidade/organicos/arquivos-publicacoes-organicos/boas_praticas_de_manejo_para_o_extrativismo__organico_da_carnauba.pdf/@@download/file\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/155170\n📷 Emma Walker (CC BY)"
+        },
+        "x": "🌴 Carnaúba (Copernicia prunifera)\n\n💡 A cera que cobre as folhas é um protetor solar natural: reflete a luz e evita que a folha esquente e perca água.",
+        "threads": "🌴 Carnaúba\n🔬 Copernicia prunifera\n🌳 Caatinga · Cerrado\n\n💡 Essa camada é uma adaptação ao clima seco do Nordeste. Além de reduzir a transpiração e o aquecimento, ela protege a planta contra fungos. É por causa dela que a copa tem um tom verde-azulado.",
+        "mastodon": "🌴 Carnaúba\n🔬 Copernicia prunifera\n🌳 Caatinga · Cerrado\n\n💡 Essa camada é uma adaptação ao clima seco do Nordeste. Além de reduzir a transpiração e o aquecimento, ela protege a planta contra fungos. É por causa dela que a copa tem um tom verde-azulado.\n\n#BiodiversidadeBrasileira #Árvores #Caatinga",
+        "instagram": "🌴 Carnaúba\n🔬 Copernicia prunifera\n🌳 Caatinga · Cerrado\n\n💡 Essa camada é uma adaptação ao clima seco do Nordeste. Além de reduzir a transpiração e o aquecimento, ela protege a planta contra fungos. É por causa dela que a copa tem um tom verde-azulado.\n\n📚 Fontes:\nMAPA (2012): https://www.gov.br/agricultura/pt-br/assuntos/sustentabilidade/organicos/arquivos-publicacoes-organicos/boas_praticas_de_manejo_para_o_extrativismo__organico_da_carnauba.pdf/@@download/file\n📷 Emma Walker (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Caatinga"
+      }
+    },
+    {
+      "id": "carnauba-03",
+      "categoria": "curiosidade",
+      "curto": "O nome carnaúba vem do tupi e quer dizer “árvore que arranha”, por causa dos espinhos nos talos das folhas.",
+      "longo": "Os pecíolos, que prendem a folha ao tronco, podem ter até 2 m e são cobertos de espinhos rígidos em forma de unha-de-gato, sobretudo nas bordas.",
+      "fontes": [
+        {
+          "titulo": "Associação Caatinga",
+          "url": "https://www.acaatinga.org.br/wp-content/uploads/manual_cadeia_produtiva_da_carnauba.pdf"
+        },
+        {
+          "titulo": "MAPA (2012)",
+          "url": "https://www.gov.br/agricultura/pt-br/assuntos/sustentabilidade/organicos/arquivos-publicacoes-organicos/boas_praticas_de_manejo_para_o_extrativismo__organico_da_carnauba.pdf/@@download/file"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Associação Caatinga: 'a palavra carnaúba vem do tupi e significa árvore que arranha'; MAPA: pecíolos de até 2 m com espinhos em forma de unha-de-gato | validador 09/12: conferido na fonte"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/302379406/large.jpeg",
+          "alt": "Três carnaúbas com copas arredondadas de folhas em leque se erguem acima de um mato verde e denso. O céu é azul com nuvens finas.\n\nFoto: Breno Figueiredo (CC BY), via iNaturalist: https://www.inaturalist.org/observations/174075255"
+        },
+        "bluesky": {
+          "principal": "🌴 Carnaúba\n🔬 Copernicia prunifera\n🌳 Caatinga · Cerrado\n\n💡 O nome carnaúba vem do tupi e quer dizer “árvore que arranha”, por causa dos espinhos nos talos das folhas.",
+          "resposta": "📚 Fonte: Associação Caatinga\nhttps://www.acaatinga.org.br/wp-content/uploads/manual_cadeia_produtiva_da_carnauba.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/155170\n📷 Breno Figueiredo (CC BY)"
+        },
+        "x": "🌴 Carnaúba (Copernicia prunifera)\n\n💡 O nome carnaúba vem do tupi e quer dizer “árvore que arranha”, por causa dos espinhos nos talos das folhas.",
+        "threads": "🌴 Carnaúba\n🔬 Copernicia prunifera\n🌳 Caatinga · Cerrado\n\n💡 Os pecíolos, que prendem a folha ao tronco, podem ter até 2 m e são cobertos de espinhos rígidos em forma de unha-de-gato, sobretudo nas bordas.",
+        "mastodon": "🌴 Carnaúba\n🔬 Copernicia prunifera\n🌳 Caatinga · Cerrado\n\n💡 Os pecíolos, que prendem a folha ao tronco, podem ter até 2 m e são cobertos de espinhos rígidos em forma de unha-de-gato, sobretudo nas bordas.\n\n#BiodiversidadeBrasileira #Árvores #Caatinga",
+        "instagram": "🌴 Carnaúba\n🔬 Copernicia prunifera\n🌳 Caatinga · Cerrado\n\n💡 Os pecíolos, que prendem a folha ao tronco, podem ter até 2 m e são cobertos de espinhos rígidos em forma de unha-de-gato, sobretudo nas bordas.\n\n📚 Fontes:\nAssociação Caatinga: https://www.acaatinga.org.br/wp-content/uploads/manual_cadeia_produtiva_da_carnauba.pdf\nMAPA (2012): https://www.gov.br/agricultura/pt-br/assuntos/sustentabilidade/organicos/arquivos-publicacoes-organicos/boas_praticas_de_manejo_para_o_extrativismo__organico_da_carnauba.pdf/@@download/file\n📷 Breno Figueiredo (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Caatinga"
+      }
+    },
+    {
+      "id": "carnauba-04",
+      "categoria": "conservacao",
+      "curto": "Uma trepadeira de Madagascar, a unha-do-diabo, cobre e sufoca as carnaúbas até matá-las.",
+      "longo": "Trazida ao Brasil como planta ornamental, ela se espalha ao longo de rios e forma massas densas sobre as palmeiras. Num estudo no Ceará, estava em todas as propriedades visitadas, cobrindo até 75% da área.",
+      "fontes": [
+        {
+          "titulo": "Associação Caatinga",
+          "url": "https://www.acaatinga.org.br/wp-content/uploads/manual_cadeia_produtiva_da_carnauba.pdf"
+        },
+        {
+          "titulo": "Rev. Bras. Geografia Física (2024)",
+          "url": "https://repositorio.usp.br/item/003188103"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Associação Caatinga: Cryptostegia madagascariensis, introduzida como ornamental, sufoca e mata carnaubais; Barroso et al. 2024 (Granja e Jaguaruana, CE): presente em todas as propriedades, invasão de até 75%, corte e queima ineficazes"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/741891449/large.jpg",
+          "alt": "Um carnaubal com várias palmeiras altas e finas, de troncos marcados por anéis e copas em leque. Algumas copas têm folhas secas penduradas, e o chão é de capim e arbustos.\n\nFoto: jbugoni (CC BY), via iNaturalist: https://www.inaturalist.org/observations/404024755"
+        },
+        "bluesky": {
+          "principal": "🌴 Carnaúba\n🔬 Copernicia prunifera\n🌳 Caatinga · Cerrado\n\n💡 Uma trepadeira de Madagascar, a unha-do-diabo, cobre e sufoca as carnaúbas até matá-las.",
+          "resposta": "📚 Fonte: Associação Caatinga\nhttps://www.acaatinga.org.br/wp-content/uploads/manual_cadeia_produtiva_da_carnauba.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/155170\n📷 jbugoni (CC BY)"
+        },
+        "x": "🌴 Carnaúba (Copernicia prunifera)\n\n💡 Uma trepadeira de Madagascar, a unha-do-diabo, cobre e sufoca as carnaúbas até matá-las.",
+        "threads": "🌴 Carnaúba\n🔬 Copernicia prunifera\n🌳 Caatinga · Cerrado\n\n💡 Trazida ao Brasil como planta ornamental, ela se espalha ao longo de rios e forma massas densas sobre as palmeiras. Num estudo no Ceará, estava em todas as propriedades visitadas, cobrindo até 75% da área.",
+        "mastodon": "🌴 Carnaúba\n🔬 Copernicia prunifera\n🌳 Caatinga · Cerrado\n\n💡 Trazida ao Brasil como planta ornamental, ela se espalha ao longo de rios e forma massas densas sobre as palmeiras. Num estudo no Ceará, estava em todas as propriedades visitadas, cobrindo até 75% da área.\n\n#BiodiversidadeBrasileira #Árvores #Caatinga",
+        "instagram": "🌴 Carnaúba\n🔬 Copernicia prunifera\n🌳 Caatinga · Cerrado\n\n💡 Trazida ao Brasil como planta ornamental, ela se espalha ao longo de rios e forma massas densas sobre as palmeiras. Num estudo no Ceará, estava em todas as propriedades visitadas, cobrindo até 75% da área.\n\n📚 Fontes:\nAssociação Caatinga: https://www.acaatinga.org.br/wp-content/uploads/manual_cadeia_produtiva_da_carnauba.pdf\nRev. Bras. Geografia Física (2024): https://repositorio.usp.br/item/003188103\n📷 jbugoni (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Caatinga"
+      }
+    },
+    {
+      "id": "carnauba-05",
+      "categoria": "cultura",
+      "curto": "Conhecida como “árvore da vida”, a carnaúba é símbolo do Ceará e do Piauí.",
+      "longo": "No Ceará, um decreto de 2004 a tornou árvore-símbolo do estado e passou a exigir autorização para derrubá-la. No Piauí, a constituição estadual de 1989 trata os carnaubais como áreas de preservação permanente.",
+      "fontes": [
+        {
+          "titulo": "Associação Caatinga",
+          "url": "https://www.acaatinga.org.br/wp-content/uploads/manual_cadeia_produtiva_da_carnauba.pdf"
+        },
+        {
+          "titulo": "MAPA (2012)",
+          "url": "https://www.gov.br/agricultura/pt-br/assuntos/sustentabilidade/organicos/arquivos-publicacoes-organicos/boas_praticas_de_manejo_para_o_extrativismo__organico_da_carnauba.pdf/@@download/file"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Associação Caatinga: 'Árvore da Vida', símbolo do Ceará e do Piauí; MAPA: Decreto CE 27.413/2004 (árvore-símbolo, corte condicionado a autorização) e Constituição do Piauí (1989), art. 237, carnaubais como APP"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/469901439/large.jpg",
+          "alt": "A copa de uma carnaúba contra o céu azul, com folhas em leque verdes no alto e folhas secas e pendentes embaixo. À direita, galhos sem folhas de outra árvore cruzam a imagem.\n\nFoto: Whaldener Endo (CC0), via iNaturalist: https://www.inaturalist.org/observations/261546837"
+        },
+        "bluesky": {
+          "principal": "🌴 Carnaúba\n🔬 Copernicia prunifera\n🌳 Caatinga · Cerrado\n\n💡 Conhecida como “árvore da vida”, a carnaúba é símbolo do Ceará e do Piauí.",
+          "resposta": "📚 Fonte: Associação Caatinga\nhttps://www.acaatinga.org.br/wp-content/uploads/manual_cadeia_produtiva_da_carnauba.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/155170\n📷 Whaldener Endo (CC0)"
+        },
+        "x": "🌴 Carnaúba (Copernicia prunifera)\n\n💡 Conhecida como “árvore da vida”, a carnaúba é símbolo do Ceará e do Piauí.",
+        "threads": "🌴 Carnaúba\n🔬 Copernicia prunifera\n🌳 Caatinga · Cerrado\n\n💡 No Ceará, um decreto de 2004 a tornou árvore-símbolo do estado e passou a exigir autorização para derrubá-la. No Piauí, a constituição estadual de 1989 trata os carnaubais como áreas de preservação permanente.",
+        "mastodon": "🌴 Carnaúba\n🔬 Copernicia prunifera\n🌳 Caatinga · Cerrado\n\n💡 No Ceará, um decreto de 2004 a tornou árvore-símbolo do estado e passou a exigir autorização para derrubá-la. No Piauí, a constituição estadual de 1989 trata os carnaubais como áreas de preservação permanente.\n\n#BiodiversidadeBrasileira #Árvores #Caatinga",
+        "instagram": "🌴 Carnaúba\n🔬 Copernicia prunifera\n🌳 Caatinga · Cerrado\n\n💡 No Ceará, um decreto de 2004 a tornou árvore-símbolo do estado e passou a exigir autorização para derrubá-la. No Piauí, a constituição estadual de 1989 trata os carnaubais como áreas de preservação permanente.\n\n📚 Fontes:\nAssociação Caatinga: https://www.acaatinga.org.br/wp-content/uploads/manual_cadeia_produtiva_da_carnauba.pdf\nMAPA (2012): https://www.gov.br/agricultura/pt-br/assuntos/sustentabilidade/organicos/arquivos-publicacoes-organicos/boas_praticas_de_manejo_para_o_extrativismo__organico_da_carnauba.pdf/@@download/file\n📷 Whaldener Endo (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Caatinga"
+      }
+    },
+    {
+      "id": "carnauba-06",
+      "categoria": "papel-ecologico",
+      "curto": "Os frutos alimentam morcegos, catitus, papagaios e periquitos, que ajudam a espalhar as sementes.",
+      "longo": "Abelhas visitam as flores atrás de néctar e pólen e ajudam na polinização. Aves também usam a palmeira para fazer ninho e descansar entre um voo e outro.",
+      "fontes": [
+        {
+          "titulo": "Associação Caatinga",
+          "url": "https://www.acaatinga.org.br/wp-content/uploads/manual_cadeia_produtiva_da_carnauba.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Associação Caatinga, cap. 2: frutos comidos por morcegos, porcos, catitus e psitacídeos, que dispersam sementes; abelhas consomem néctar e pólen; pássaros fazem ninhos e descansam na palmeira"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/284339143/large.jpg",
+          "alt": "Duas carnaúbas altas em meio à vegetação baixa e seca da Caatinga, sob céu com nuvens. A copa tem folhas em leque verdes e acinzentadas, e o tronco de uma delas está coberto por bases de folhas antigas, com aspecto espinhoso.\n\nFoto: Emma Walker (CC BY), via iNaturalist: https://www.inaturalist.org/observations/164342641"
+        },
+        "bluesky": {
+          "principal": "🌴 Carnaúba\n🔬 Copernicia prunifera\n🌳 Caatinga · Cerrado\n\n💡 Os frutos alimentam morcegos, catitus, papagaios e periquitos, que ajudam a espalhar as sementes.",
+          "resposta": "📚 Fonte: Associação Caatinga\nhttps://www.acaatinga.org.br/wp-content/uploads/manual_cadeia_produtiva_da_carnauba.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/155170\n📷 Emma Walker (CC BY)"
+        },
+        "x": "🌴 Carnaúba (Copernicia prunifera)\n\n💡 Os frutos alimentam morcegos, catitus, papagaios e periquitos, que ajudam a espalhar as sementes.",
+        "threads": "🌴 Carnaúba\n🔬 Copernicia prunifera\n🌳 Caatinga · Cerrado\n\n💡 Abelhas visitam as flores atrás de néctar e pólen e ajudam na polinização. Aves também usam a palmeira para fazer ninho e descansar entre um voo e outro.",
+        "mastodon": "🌴 Carnaúba\n🔬 Copernicia prunifera\n🌳 Caatinga · Cerrado\n\n💡 Abelhas visitam as flores atrás de néctar e pólen e ajudam na polinização. Aves também usam a palmeira para fazer ninho e descansar entre um voo e outro.\n\n#BiodiversidadeBrasileira #Árvores #Caatinga",
+        "instagram": "🌴 Carnaúba\n🔬 Copernicia prunifera\n🌳 Caatinga · Cerrado\n\n💡 Abelhas visitam as flores atrás de néctar e pólen e ajudam na polinização. Aves também usam a palmeira para fazer ninho e descansar entre um voo e outro.\n\n📚 Fontes:\nAssociação Caatinga: https://www.acaatinga.org.br/wp-content/uploads/manual_cadeia_produtiva_da_carnauba.pdf\n📷 Emma Walker (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Caatinga"
+      }
+    },
+    {
+      "id": "carnauba-07",
+      "categoria": "recorde",
+      "curto": "Estima-se que uma carnaúba possa viver até cerca de 200 anos.",
+      "longo": "O crescimento é lento: a palmeira leva por volta de 10 anos para chegar à maturidade produtiva, quando as folhas começam a soltar o pó que vira cera, e de 10 a 15 anos para os primeiros frutos.",
+      "fontes": [
+        {
+          "titulo": "Associação Caatinga",
+          "url": "https://www.acaatinga.org.br/wp-content/uploads/manual_cadeia_produtiva_da_carnauba.pdf"
+        },
+        {
+          "titulo": "MAPA (2012)",
+          "url": "https://www.gov.br/agricultura/pt-br/assuntos/sustentabilidade/organicos/arquivos-publicacoes-organicos/boas_praticas_de_manejo_para_o_extrativismo__organico_da_carnauba.pdf/@@download/file"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Associação Caatinga: tempo de vida estimado até 200 anos, maturidade produtiva por volta dos 10 anos; MAPA: 10 a 15 anos para os primeiros frutos | validador 09/12: conferido na fonte"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/302379406/large.jpeg",
+          "alt": "Três carnaúbas com copas arredondadas de folhas em leque se erguem acima de um mato verde e denso. O céu é azul com nuvens finas.\n\nFoto: Breno Figueiredo (CC BY), via iNaturalist: https://www.inaturalist.org/observations/174075255"
+        },
+        "bluesky": {
+          "principal": "🌴 Carnaúba\n🔬 Copernicia prunifera\n🌳 Caatinga · Cerrado\n\n💡 Estima-se que uma carnaúba possa viver até cerca de 200 anos.",
+          "resposta": "📚 Fonte: Associação Caatinga\nhttps://www.acaatinga.org.br/wp-content/uploads/manual_cadeia_produtiva_da_carnauba.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/155170\n📷 Breno Figueiredo (CC BY)"
+        },
+        "x": "🌴 Carnaúba (Copernicia prunifera)\n\n💡 Estima-se que uma carnaúba possa viver até cerca de 200 anos.",
+        "threads": "🌴 Carnaúba\n🔬 Copernicia prunifera\n🌳 Caatinga · Cerrado\n\n💡 O crescimento é lento: a palmeira leva por volta de 10 anos para chegar à maturidade produtiva, quando as folhas começam a soltar o pó que vira cera, e de 10 a 15 anos para os primeiros frutos.",
+        "mastodon": "🌴 Carnaúba\n🔬 Copernicia prunifera\n🌳 Caatinga · Cerrado\n\n💡 O crescimento é lento: a palmeira leva por volta de 10 anos para chegar à maturidade produtiva, quando as folhas começam a soltar o pó que vira cera, e de 10 a 15 anos para os primeiros frutos.\n\n#BiodiversidadeBrasileira #Árvores #Caatinga",
+        "instagram": "🌴 Carnaúba\n🔬 Copernicia prunifera\n🌳 Caatinga · Cerrado\n\n💡 O crescimento é lento: a palmeira leva por volta de 10 anos para chegar à maturidade produtiva, quando as folhas começam a soltar o pó que vira cera, e de 10 a 15 anos para os primeiros frutos.\n\n📚 Fontes:\nAssociação Caatinga: https://www.acaatinga.org.br/wp-content/uploads/manual_cadeia_produtiva_da_carnauba.pdf\nMAPA (2012): https://www.gov.br/agricultura/pt-br/assuntos/sustentabilidade/organicos/arquivos-publicacoes-organicos/boas_praticas_de_manejo_para_o_extrativismo__organico_da_carnauba.pdf/@@download/file\n📷 Breno Figueiredo (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Caatinga"
+      }
+    },
+    {
+      "id": "carnauba-08",
+      "categoria": "papel-ecologico",
+      "curto": "Por crescer na beira de rios, a carnaúba ajuda a segurar o solo e a evitar o assoreamento.",
+      "longo": "As raízes em feixe, abundantes e profundas, protegem as margens da erosão. O tronco serve de abrigo e os frutos, de alimento para a fauna nativa.",
+      "fontes": [
+        {
+          "titulo": "Associação Caatinga",
+          "url": "https://www.acaatinga.org.br/wp-content/uploads/manual_cadeia_produtiva_da_carnauba.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Associação Caatinga: cresce ao longo de rios, evita assoreamento e controla erosão; raiz fibrosa, abundante e profunda; tronco abrigo e frutos alimento"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/741891449/large.jpg",
+          "alt": "Um carnaubal com várias palmeiras altas e finas, de troncos marcados por anéis e copas em leque. Algumas copas têm folhas secas penduradas, e o chão é de capim e arbustos.\n\nFoto: jbugoni (CC BY), via iNaturalist: https://www.inaturalist.org/observations/404024755"
+        },
+        "bluesky": {
+          "principal": "🌴 Carnaúba\n🔬 Copernicia prunifera\n🌳 Caatinga · Cerrado\n\n💡 Por crescer na beira de rios, a carnaúba ajuda a segurar o solo e a evitar o assoreamento.",
+          "resposta": "📚 Fonte: Associação Caatinga\nhttps://www.acaatinga.org.br/wp-content/uploads/manual_cadeia_produtiva_da_carnauba.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/155170\n📷 jbugoni (CC BY)"
+        },
+        "x": "🌴 Carnaúba (Copernicia prunifera)\n\n💡 Por crescer na beira de rios, a carnaúba ajuda a segurar o solo e a evitar o assoreamento.",
+        "threads": "🌴 Carnaúba\n🔬 Copernicia prunifera\n🌳 Caatinga · Cerrado\n\n💡 As raízes em feixe, abundantes e profundas, protegem as margens da erosão. O tronco serve de abrigo e os frutos, de alimento para a fauna nativa.",
+        "mastodon": "🌴 Carnaúba\n🔬 Copernicia prunifera\n🌳 Caatinga · Cerrado\n\n💡 As raízes em feixe, abundantes e profundas, protegem as margens da erosão. O tronco serve de abrigo e os frutos, de alimento para a fauna nativa.\n\n#BiodiversidadeBrasileira #Árvores #Caatinga",
+        "instagram": "🌴 Carnaúba\n🔬 Copernicia prunifera\n🌳 Caatinga · Cerrado\n\n💡 As raízes em feixe, abundantes e profundas, protegem as margens da erosão. O tronco serve de abrigo e os frutos, de alimento para a fauna nativa.\n\n📚 Fontes:\nAssociação Caatinga: https://www.acaatinga.org.br/wp-content/uploads/manual_cadeia_produtiva_da_carnauba.pdf\n📷 jbugoni (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Caatinga"
+      }
+    },
+    {
+      "id": "carnauba-09",
+      "categoria": "habitat",
+      "curto": "Aguenta terrenos alagados e solos salgados, e costuma formar carnaubais, matas quase só de carnaúba.",
+      "longo": "Ela predomina em solos argilosos e aluviões, nas várzeas e margens de rios do semiárido, que inundam em parte do ano. As maiores populações ficam no Piauí, no Ceará e no Rio Grande do Norte.",
+      "fontes": [
+        {
+          "titulo": "MAPA (2012)",
+          "url": "https://www.gov.br/agricultura/pt-br/assuntos/sustentabilidade/organicos/arquivos-publicacoes-organicos/boas_praticas_de_manejo_para_o_extrativismo__organico_da_carnauba.pdf/@@download/file"
+        },
+        {
+          "titulo": "PLoS ONE (Costa et al., 2022)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9632875/"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "MAPA: solos argilosos, aluviões, margens de rios, suporta alagamento e salinidade; PLoS ONE: carnaubais monodominantes em áreas sazonalmente alagadas; Associação Caatinga: maiores populações em PI, CE e RN"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/469901439/large.jpg",
+          "alt": "A copa de uma carnaúba contra o céu azul, com folhas em leque verdes no alto e folhas secas e pendentes embaixo. À direita, galhos sem folhas de outra árvore cruzam a imagem.\n\nFoto: Whaldener Endo (CC0), via iNaturalist: https://www.inaturalist.org/observations/261546837"
+        },
+        "bluesky": {
+          "principal": "🌴 Carnaúba\n🔬 Copernicia prunifera\n🌳 Caatinga · Cerrado\n\n💡 Aguenta terrenos alagados e solos salgados, e costuma formar carnaubais, matas quase só de carnaúba.",
+          "resposta": "📚 Fonte: MAPA (2012)\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/155170\n📷 Whaldener Endo (CC0)"
+        },
+        "x": "🌴 Carnaúba (Copernicia prunifera)\n\n💡 Aguenta terrenos alagados e solos salgados, e costuma formar carnaubais, matas quase só de carnaúba.",
+        "threads": "🌴 Carnaúba\n🔬 Copernicia prunifera\n🌳 Caatinga · Cerrado\n\n💡 Ela predomina em solos argilosos e aluviões, nas várzeas e margens de rios do semiárido, que inundam em parte do ano. As maiores populações ficam no Piauí, no Ceará e no Rio Grande do Norte.",
+        "mastodon": "🌴 Carnaúba\n🔬 Copernicia prunifera\n🌳 Caatinga · Cerrado\n\n💡 Ela predomina em solos argilosos e aluviões, nas várzeas e margens de rios do semiárido, que inundam em parte do ano. As maiores populações ficam no Piauí, no Ceará e no Rio Grande do Norte.\n\n#BiodiversidadeBrasileira #Árvores #Caatinga",
+        "instagram": "🌴 Carnaúba\n🔬 Copernicia prunifera\n🌳 Caatinga · Cerrado\n\n💡 Ela predomina em solos argilosos e aluviões, nas várzeas e margens de rios do semiárido, que inundam em parte do ano. As maiores populações ficam no Piauí, no Ceará e no Rio Grande do Norte.\n\n📚 Fontes:\nMAPA (2012): https://www.gov.br/agricultura/pt-br/assuntos/sustentabilidade/organicos/arquivos-publicacoes-organicos/boas_praticas_de_manejo_para_o_extrativismo__organico_da_carnauba.pdf/@@download/file\nPLoS ONE (Costa et al., 2022): https://pmc.ncbi.nlm.nih.gov/articles/PMC9632875/\n📷 Whaldener Endo (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Caatinga"
+      }
+    },
+    {
+      "id": "carnauba-10",
+      "categoria": "cultura",
+      "curto": "A colheita das folhas acontece na seca, de julho a dezembro, quando quase não há outro trabalho no campo.",
+      "longo": "Segundo o sindicato do setor, a safra no Ceará rende cerca de 20 mil toneladas de cera e emprega pelo menos 100 mil pessoas nesse período, em que a agricultura de sequeiro para.",
+      "fontes": [
+        {
+          "titulo": "MAPA (2012)",
+          "url": "https://www.gov.br/agricultura/pt-br/assuntos/sustentabilidade/organicos/arquivos-publicacoes-organicos/boas_praticas_de_manejo_para_o_extrativismo__organico_da_carnauba.pdf/@@download/file"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "MAPA (2012): corte das folhas no período seco, julho a dezembro; SINDICARNAÚBA: ~20 mil t de cera no Ceará e pelo menos 100 mil pessoas empregadas na estiagem"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/284339143/large.jpg",
+          "alt": "Duas carnaúbas altas em meio à vegetação baixa e seca da Caatinga, sob céu com nuvens. A copa tem folhas em leque verdes e acinzentadas, e o tronco de uma delas está coberto por bases de folhas antigas, com aspecto espinhoso.\n\nFoto: Emma Walker (CC BY), via iNaturalist: https://www.inaturalist.org/observations/164342641"
+        },
+        "bluesky": {
+          "principal": "🌴 Carnaúba\n🔬 Copernicia prunifera\n🌳 Caatinga · Cerrado\n\n💡 A colheita das folhas acontece na seca, de julho a dezembro, quando quase não há outro trabalho no campo.",
+          "resposta": "📚 Fonte: MAPA (2012)\nhttps://www.gov.br/agricultura/pt-br/assuntos/sustentabilidade/organicos/arquivos-publicacoes-organicos/boas_praticas_de_manejo_para_o_extrativismo__organico_da_carnauba.pdf/@@download/file\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/155170\n📷 Emma Walker (CC BY)"
+        },
+        "x": "🌴 Carnaúba (Copernicia prunifera)\n\n💡 A colheita das folhas acontece na seca, de julho a dezembro, quando quase não há outro trabalho no campo.",
+        "threads": "🌴 Carnaúba\n🔬 Copernicia prunifera\n🌳 Caatinga · Cerrado\n\n💡 Segundo o sindicato do setor, a safra no Ceará rende cerca de 20 mil toneladas de cera e emprega pelo menos 100 mil pessoas nesse período, em que a agricultura de sequeiro para.",
+        "mastodon": "🌴 Carnaúba\n🔬 Copernicia prunifera\n🌳 Caatinga · Cerrado\n\n💡 Segundo o sindicato do setor, a safra no Ceará rende cerca de 20 mil toneladas de cera e emprega pelo menos 100 mil pessoas nesse período, em que a agricultura de sequeiro para.\n\n#BiodiversidadeBrasileira #Árvores #Caatinga",
+        "instagram": "🌴 Carnaúba\n🔬 Copernicia prunifera\n🌳 Caatinga · Cerrado\n\n💡 Segundo o sindicato do setor, a safra no Ceará rende cerca de 20 mil toneladas de cera e emprega pelo menos 100 mil pessoas nesse período, em que a agricultura de sequeiro para.\n\n📚 Fontes:\nMAPA (2012): https://www.gov.br/agricultura/pt-br/assuntos/sustentabilidade/organicos/arquivos-publicacoes-organicos/boas_praticas_de_manejo_para_o_extrativismo__organico_da_carnauba.pdf/@@download/file\n📷 Emma Walker (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Caatinga"
+      }
+    },
+    {
+      "id": "carnauba-11",
+      "categoria": "ciencia",
+      "curto": "As sementes não aguentam ser secas e guardadas em bancos de sementes, então a carnaúba precisa ser conservada na natureza.",
+      "longo": "Sementes desse tipo são chamadas de recalcitrantes. Por isso, pesquisadores recomendam proteger áreas grandes, favorecer a regeneração natural e ligar os fragmentos de carnaubal por corredores.",
+      "fontes": [
+        {
+          "titulo": "PLoS ONE (Costa et al., 2022)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9632875/"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Costa et al. 2022, Discussão: sementes recalcitrantes, inadequadas para conservação ex situ; recomendam conservação in situ, regeneração natural e corredores ecológicos"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/302379406/large.jpeg",
+          "alt": "Três carnaúbas com copas arredondadas de folhas em leque se erguem acima de um mato verde e denso. O céu é azul com nuvens finas.\n\nFoto: Breno Figueiredo (CC BY), via iNaturalist: https://www.inaturalist.org/observations/174075255"
+        },
+        "bluesky": {
+          "principal": "🌴 Carnaúba\n🔬 Copernicia prunifera\n🌳 Caatinga · Cerrado\n\n💡 As sementes não aguentam ser secas e guardadas em bancos de sementes, então a carnaúba precisa ser conservada na natureza.",
+          "resposta": "📚 Fonte: PLoS ONE (Costa et al., 2022)\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC9632875/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/155170\n📷 Breno Figueiredo (CC BY)"
+        },
+        "x": "🌴 Carnaúba (Copernicia prunifera)\n\n💡 As sementes não aguentam ser secas e guardadas em bancos de sementes, então a carnaúba precisa ser conservada na natureza.",
+        "threads": "🌴 Carnaúba\n🔬 Copernicia prunifera\n🌳 Caatinga · Cerrado\n\n💡 Sementes desse tipo são chamadas de recalcitrantes. Por isso, pesquisadores recomendam proteger áreas grandes, favorecer a regeneração natural e ligar os fragmentos de carnaubal por corredores.",
+        "mastodon": "🌴 Carnaúba\n🔬 Copernicia prunifera\n🌳 Caatinga · Cerrado\n\n💡 Sementes desse tipo são chamadas de recalcitrantes. Por isso, pesquisadores recomendam proteger áreas grandes, favorecer a regeneração natural e ligar os fragmentos de carnaubal por corredores.\n\n#BiodiversidadeBrasileira #Árvores #Caatinga",
+        "instagram": "🌴 Carnaúba\n🔬 Copernicia prunifera\n🌳 Caatinga · Cerrado\n\n💡 Sementes desse tipo são chamadas de recalcitrantes. Por isso, pesquisadores recomendam proteger áreas grandes, favorecer a regeneração natural e ligar os fragmentos de carnaubal por corredores.\n\n📚 Fontes:\nPLoS ONE (Costa et al., 2022): https://pmc.ncbi.nlm.nih.gov/articles/PMC9632875/\n📷 Breno Figueiredo (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Caatinga"
+      }
+    },
+    {
+      "id": "carnauba-12",
+      "categoria": "curiosidade",
+      "curto": "Antes de virar polidor de carro e remédio, a cera de carnaúba era exportada para fazer velas na Europa.",
+      "longo": "A exportação começou no século XIX, depois do fim do ciclo do algodão no Nordeste. Hoje o pó cerífero vai para as indústrias automobilística, de cosméticos, de remédios e de alimentos.",
+      "fontes": [
+        {
+          "titulo": "Associação Caatinga",
+          "url": "https://www.acaatinga.org.br/wp-content/uploads/manual_cadeia_produtiva_da_carnauba.pdf"
+        },
+        {
+          "titulo": "MAPA (2012)",
+          "url": "https://www.gov.br/agricultura/pt-br/assuntos/sustentabilidade/organicos/arquivos-publicacoes-organicos/boas_praticas_de_manejo_para_o_extrativismo__organico_da_carnauba.pdf/@@download/file"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Associação Caatinga, Histórico: no século XIX a cera passou a ser exportada para velas na Europa; MAPA: usos industriais (automobilística, cosmética, fármacos, aeronáutica, alimentos)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/741891449/large.jpg",
+          "alt": "Um carnaubal com várias palmeiras altas e finas, de troncos marcados por anéis e copas em leque. Algumas copas têm folhas secas penduradas, e o chão é de capim e arbustos.\n\nFoto: jbugoni (CC BY), via iNaturalist: https://www.inaturalist.org/observations/404024755"
+        },
+        "bluesky": {
+          "principal": "🌴 Carnaúba\n🔬 Copernicia prunifera\n🌳 Caatinga · Cerrado\n\n💡 Antes de virar polidor de carro e remédio, a cera de carnaúba era exportada para fazer velas na Europa.",
+          "resposta": "📚 Fonte: Associação Caatinga\nhttps://www.acaatinga.org.br/wp-content/uploads/manual_cadeia_produtiva_da_carnauba.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/155170\n📷 jbugoni (CC BY)"
+        },
+        "x": "🌴 Carnaúba (Copernicia prunifera)\n\n💡 Antes de virar polidor de carro e remédio, a cera de carnaúba era exportada para fazer velas na Europa.",
+        "threads": "🌴 Carnaúba\n🔬 Copernicia prunifera\n🌳 Caatinga · Cerrado\n\n💡 A exportação começou no século XIX, depois do fim do ciclo do algodão no Nordeste. Hoje o pó cerífero vai para as indústrias automobilística, de cosméticos, de remédios e de alimentos.",
+        "mastodon": "🌴 Carnaúba\n🔬 Copernicia prunifera\n🌳 Caatinga · Cerrado\n\n💡 A exportação começou no século XIX, depois do fim do ciclo do algodão no Nordeste. Hoje o pó cerífero vai para as indústrias automobilística, de cosméticos, de remédios e de alimentos.\n\n#BiodiversidadeBrasileira #Árvores #Caatinga",
+        "instagram": "🌴 Carnaúba\n🔬 Copernicia prunifera\n🌳 Caatinga · Cerrado\n\n💡 A exportação começou no século XIX, depois do fim do ciclo do algodão no Nordeste. Hoje o pó cerífero vai para as indústrias automobilística, de cosméticos, de remédios e de alimentos.\n\n📚 Fontes:\nAssociação Caatinga: https://www.acaatinga.org.br/wp-content/uploads/manual_cadeia_produtiva_da_carnauba.pdf\nMAPA (2012): https://www.gov.br/agricultura/pt-br/assuntos/sustentabilidade/organicos/arquivos-publicacoes-organicos/boas_praticas_de_manejo_para_o_extrativismo__organico_da_carnauba.pdf/@@download/file\n📷 jbugoni (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Caatinga"
+      }
+    },
+    {
+      "id": "carnauba-13",
+      "categoria": "reproducao",
+      "curto": "Precisa de pólen de outra carnaúba para dar frutos, e marimbondos e abelhas irapuá são vistos visitando as flores.",
+      "longo": "As flores são amareladas e têm os dois sexos, mas o cruzamento entre palmeiras predomina. A floração tem pico de novembro a fevereiro, e os frutos, que ficam roxos quando maduros, aparecem em cachos com centenas de unidades.",
+      "fontes": [
+        {
+          "titulo": "Associação Caatinga",
+          "url": "https://www.acaatinga.org.br/wp-content/uploads/manual_cadeia_produtiva_da_carnauba.pdf"
+        },
+        {
+          "titulo": "PLoS ONE (Costa et al., 2022)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9632875/"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Associação Caatinga: predominantemente alógama; marimbondo-caboclo e irapuá visitam as flores; frutos em cachos com centenas, roxos maduros; PLoS ONE: flores amareladas hermafroditas, pico de floração nov-fev, sistema misto predominantemente de cruzamento"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/469901439/large.jpg",
+          "alt": "A copa de uma carnaúba contra o céu azul, com folhas em leque verdes no alto e folhas secas e pendentes embaixo. À direita, galhos sem folhas de outra árvore cruzam a imagem.\n\nFoto: Whaldener Endo (CC0), via iNaturalist: https://www.inaturalist.org/observations/261546837"
+        },
+        "bluesky": {
+          "principal": "🌴 Carnaúba\n🔬 Copernicia prunifera\n🌳 Caatinga · Cerrado\n\n💡 Precisa de pólen de outra carnaúba para dar frutos, e marimbondos e abelhas irapuá são vistos visitando as flores.",
+          "resposta": "📚 Fonte: Associação Caatinga\nhttps://www.acaatinga.org.br/wp-content/uploads/manual_cadeia_produtiva_da_carnauba.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/155170\n📷 Whaldener Endo (CC0)"
+        },
+        "x": "🌴 Carnaúba (Copernicia prunifera)\n\n💡 Precisa de pólen de outra carnaúba para dar frutos, e marimbondos e abelhas irapuá são vistos visitando as flores.",
+        "threads": "🌴 Carnaúba\n🔬 Copernicia prunifera\n🌳 Caatinga · Cerrado\n\n💡 As flores são amareladas e têm os dois sexos, mas o cruzamento entre palmeiras predomina. A floração tem pico de novembro a fevereiro, e os frutos, que ficam roxos quando maduros, aparecem em cachos com centenas de unidades.",
+        "mastodon": "🌴 Carnaúba\n🔬 Copernicia prunifera\n🌳 Caatinga · Cerrado\n\n💡 As flores são amareladas e têm os dois sexos, mas o cruzamento entre palmeiras predomina. A floração tem pico de novembro a fevereiro, e os frutos, que ficam roxos quando maduros, aparecem em cachos com centenas de unidades.\n\n#BiodiversidadeBrasileira #Árvores #Caatinga",
+        "instagram": "🌴 Carnaúba\n🔬 Copernicia prunifera\n🌳 Caatinga · Cerrado\n\n💡 As flores são amareladas e têm os dois sexos, mas o cruzamento entre palmeiras predomina. A floração tem pico de novembro a fevereiro, e os frutos, que ficam roxos quando maduros, aparecem em cachos com centenas de unidades.\n\n📚 Fontes:\nAssociação Caatinga: https://www.acaatinga.org.br/wp-content/uploads/manual_cadeia_produtiva_da_carnauba.pdf\nPLoS ONE (Costa et al., 2022): https://pmc.ncbi.nlm.nih.gov/articles/PMC9632875/\n📷 Whaldener Endo (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Caatinga"
+      }
+    },
+    {
+      "id": "carnauba-14",
+      "categoria": "aparencia",
+      "curto": "Pode passar de 10 m de altura, mas o tronco tem só 15 a 25 cm de diâmetro, e as folhas em leque chegam a 1,5 m.",
+      "longo": "A altura vai em geral de 7 a 10 m e pode chegar a 15 m. As folhas formam uma copa arredondada, com a ponta dividida em longos filamentos rígidos.",
+      "fontes": [
+        {
+          "titulo": "MAPA (2012)",
+          "url": "https://www.gov.br/agricultura/pt-br/assuntos/sustentabilidade/organicos/arquivos-publicacoes-organicos/boas_praticas_de_manejo_para_o_extrativismo__organico_da_carnauba.pdf/@@download/file"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "MAPA: altura de 7 a 10 m, até 15 m; tronco de 15 a 25 cm; folhas em leque de até 1,5 m, copa esferoidal, filamentos rígidos"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/284339143/large.jpg",
+          "alt": "Duas carnaúbas altas em meio à vegetação baixa e seca da Caatinga, sob céu com nuvens. A copa tem folhas em leque verdes e acinzentadas, e o tronco de uma delas está coberto por bases de folhas antigas, com aspecto espinhoso.\n\nFoto: Emma Walker (CC BY), via iNaturalist: https://www.inaturalist.org/observations/164342641"
+        },
+        "bluesky": {
+          "principal": "🌴 Carnaúba\n🔬 Copernicia prunifera\n🌳 Caatinga · Cerrado\n\n💡 Pode passar de 10 m de altura, mas o tronco tem só 15 a 25 cm de diâmetro, e as folhas em leque chegam a 1,5 m.",
+          "resposta": "📚 Fonte: MAPA (2012)\nhttps://www.gov.br/agricultura/pt-br/assuntos/sustentabilidade/organicos/arquivos-publicacoes-organicos/boas_praticas_de_manejo_para_o_extrativismo__organico_da_carnauba.pdf/@@download/file\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/155170\n📷 Emma Walker (CC BY)"
+        },
+        "x": "🌴 Carnaúba (Copernicia prunifera)\n\n💡 Pode passar de 10 m de altura, mas o tronco tem só 15 a 25 cm de diâmetro, e as folhas em leque chegam a 1,5 m.",
+        "threads": "🌴 Carnaúba\n🔬 Copernicia prunifera\n🌳 Caatinga · Cerrado\n\n💡 A altura vai em geral de 7 a 10 m e pode chegar a 15 m. As folhas formam uma copa arredondada, com a ponta dividida em longos filamentos rígidos.",
+        "mastodon": "🌴 Carnaúba\n🔬 Copernicia prunifera\n🌳 Caatinga · Cerrado\n\n💡 A altura vai em geral de 7 a 10 m e pode chegar a 15 m. As folhas formam uma copa arredondada, com a ponta dividida em longos filamentos rígidos.\n\n#BiodiversidadeBrasileira #Árvores #Caatinga",
+        "instagram": "🌴 Carnaúba\n🔬 Copernicia prunifera\n🌳 Caatinga · Cerrado\n\n💡 A altura vai em geral de 7 a 10 m e pode chegar a 15 m. As folhas formam uma copa arredondada, com a ponta dividida em longos filamentos rígidos.\n\n📚 Fontes:\nMAPA (2012): https://www.gov.br/agricultura/pt-br/assuntos/sustentabilidade/organicos/arquivos-publicacoes-organicos/boas_praticas_de_manejo_para_o_extrativismo__organico_da_carnauba.pdf/@@download/file\n📷 Emma Walker (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Caatinga"
+      }
+    },
+    {
+      "id": "carnauba-15",
+      "categoria": "aparencia",
+      "curto": "Quando jovem, guarda no tronco a base espinhosa das folhas caídas, e por isso é chamada de cuandu, como um porco-espinho.",
+      "longo": "Até uns 4 m de altura, a carnaúba mantém essas bases de pecíolo ao longo do caule. Ao amadurecer, a parte de cima do tronco se livra delas e fica lisa.",
+      "fontes": [
+        {
+          "titulo": "Associação Caatinga",
+          "url": "https://www.acaatinga.org.br/wp-content/uploads/manual_cadeia_produtiva_da_carnauba.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Associação Caatinga, cap. 1: jovem até ~4 m conserva pecíolos das folhas caídas, aspecto espinhoso, chamada de cuandu; na maturidade a parte superior se livra deles"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/302379406/large.jpeg",
+          "alt": "Três carnaúbas com copas arredondadas de folhas em leque se erguem acima de um mato verde e denso. O céu é azul com nuvens finas.\n\nFoto: Breno Figueiredo (CC BY), via iNaturalist: https://www.inaturalist.org/observations/174075255"
+        },
+        "bluesky": {
+          "principal": "🌴 Carnaúba\n🔬 Copernicia prunifera\n🌳 Caatinga · Cerrado\n\n💡 Quando jovem, guarda no tronco a base espinhosa das folhas caídas, e por isso é chamada de cuandu, como um porco-espinho.",
+          "resposta": "📚 Fonte: Associação Caatinga\nhttps://www.acaatinga.org.br/wp-content/uploads/manual_cadeia_produtiva_da_carnauba.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/155170\n📷 Breno Figueiredo (CC BY)"
+        },
+        "x": "🌴 Carnaúba (Copernicia prunifera)\n\n💡 Quando jovem, guarda no tronco a base espinhosa das folhas caídas, e por isso é chamada de cuandu, como um porco-espinho.",
+        "threads": "🌴 Carnaúba\n🔬 Copernicia prunifera\n🌳 Caatinga · Cerrado\n\n💡 Até uns 4 m de altura, a carnaúba mantém essas bases de pecíolo ao longo do caule. Ao amadurecer, a parte de cima do tronco se livra delas e fica lisa.",
+        "mastodon": "🌴 Carnaúba\n🔬 Copernicia prunifera\n🌳 Caatinga · Cerrado\n\n💡 Até uns 4 m de altura, a carnaúba mantém essas bases de pecíolo ao longo do caule. Ao amadurecer, a parte de cima do tronco se livra delas e fica lisa.\n\n#BiodiversidadeBrasileira #Árvores #Caatinga",
+        "instagram": "🌴 Carnaúba\n🔬 Copernicia prunifera\n🌳 Caatinga · Cerrado\n\n💡 Até uns 4 m de altura, a carnaúba mantém essas bases de pecíolo ao longo do caule. Ao amadurecer, a parte de cima do tronco se livra delas e fica lisa.\n\n📚 Fontes:\nAssociação Caatinga: https://www.acaatinga.org.br/wp-content/uploads/manual_cadeia_produtiva_da_carnauba.pdf\n📷 Breno Figueiredo (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Caatinga"
+      }
+    },
+    {
+      "id": "carnauba-16",
+      "categoria": "ciencia",
+      "curto": "Um estudo com 14 populações achou que 77% da variação genética da carnaúba está dentro de cada carnaubal.",
+      "longo": "Por isso, os autores defendem proteger a espécie em toda a sua área de ocorrência, e não só em poucos lugares, para manter a diversidade genética e a capacidade de se adaptar.",
+      "fontes": [
+        {
+          "titulo": "PLoS ONE (Costa et al., 2022)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9632875/"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Costa et al. 2022: 14 populações (CE e RN), 1.013 SNPs, 77,26% da variação dentro das populações; conservação em toda a distribuição"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/741891449/large.jpg",
+          "alt": "Um carnaubal com várias palmeiras altas e finas, de troncos marcados por anéis e copas em leque. Algumas copas têm folhas secas penduradas, e o chão é de capim e arbustos.\n\nFoto: jbugoni (CC BY), via iNaturalist: https://www.inaturalist.org/observations/404024755"
+        },
+        "bluesky": {
+          "principal": "🌴 Carnaúba\n🔬 Copernicia prunifera\n🌳 Caatinga · Cerrado\n\n💡 Um estudo com 14 populações achou que 77% da variação genética da carnaúba está dentro de cada carnaubal.",
+          "resposta": "📚 Fonte: PLoS ONE (Costa et al., 2022)\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC9632875/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/155170\n📷 jbugoni (CC BY)"
+        },
+        "x": "🌴 Carnaúba (Copernicia prunifera)\n\n💡 Um estudo com 14 populações achou que 77% da variação genética da carnaúba está dentro de cada carnaubal.",
+        "threads": "🌴 Carnaúba\n🔬 Copernicia prunifera\n🌳 Caatinga · Cerrado\n\n💡 Por isso, os autores defendem proteger a espécie em toda a sua área de ocorrência, e não só em poucos lugares, para manter a diversidade genética e a capacidade de se adaptar.",
+        "mastodon": "🌴 Carnaúba\n🔬 Copernicia prunifera\n🌳 Caatinga · Cerrado\n\n💡 Por isso, os autores defendem proteger a espécie em toda a sua área de ocorrência, e não só em poucos lugares, para manter a diversidade genética e a capacidade de se adaptar.\n\n#BiodiversidadeBrasileira #Árvores #Caatinga",
+        "instagram": "🌴 Carnaúba\n🔬 Copernicia prunifera\n🌳 Caatinga · Cerrado\n\n💡 Por isso, os autores defendem proteger a espécie em toda a sua área de ocorrência, e não só em poucos lugares, para manter a diversidade genética e a capacidade de se adaptar.\n\n📚 Fontes:\nPLoS ONE (Costa et al., 2022): https://pmc.ncbi.nlm.nih.gov/articles/PMC9632875/\n📷 jbugoni (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Caatinga"
+      }
+    },
+    {
+      "id": "carnauba-17",
+      "categoria": "cultura",
+      "curto": "Da carnaúba se aproveita quase tudo: tronco para casas, palha para chapéus e redes, raízes como remédio.",
+      "longo": "No Rio Grande do Norte, artesãos fazem até mantas de palha para revestir oleodutos de vapor da exploração de petróleo. Muitos desses usos foram, possivelmente, aprendidos com os povos indígenas.",
+      "fontes": [
+        {
+          "titulo": "Associação Caatinga",
+          "url": "https://www.acaatinga.org.br/wp-content/uploads/manual_cadeia_produtiva_da_carnauba.pdf"
+        },
+        {
+          "titulo": "MAPA (2012)",
+          "url": "https://www.gov.br/agricultura/pt-br/assuntos/sustentabilidade/organicos/arquivos-publicacoes-organicos/boas_praticas_de_manejo_para_o_extrativismo__organico_da_carnauba.pdf/@@download/file"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "MAPA: troncos em casas, fibras para chapéus, redes, cestos; raízes fitoterápicas; Associação Caatinga: mantas de palha para oleodutos no RN (ONG Carnaúba Viva); usos possivelmente aprendidos com indígenas"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/469901439/large.jpg",
+          "alt": "A copa de uma carnaúba contra o céu azul, com folhas em leque verdes no alto e folhas secas e pendentes embaixo. À direita, galhos sem folhas de outra árvore cruzam a imagem.\n\nFoto: Whaldener Endo (CC0), via iNaturalist: https://www.inaturalist.org/observations/261546837"
+        },
+        "bluesky": {
+          "principal": "🌴 Carnaúba\n🔬 Copernicia prunifera\n🌳 Caatinga · Cerrado\n\n💡 Da carnaúba se aproveita quase tudo: tronco para casas, palha para chapéus e redes, raízes como remédio.",
+          "resposta": "📚 Fonte: Associação Caatinga\nhttps://www.acaatinga.org.br/wp-content/uploads/manual_cadeia_produtiva_da_carnauba.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/155170\n📷 Whaldener Endo (CC0)"
+        },
+        "x": "🌴 Carnaúba (Copernicia prunifera)\n\n💡 Da carnaúba se aproveita quase tudo: tronco para casas, palha para chapéus e redes, raízes como remédio.",
+        "threads": "🌴 Carnaúba\n🔬 Copernicia prunifera\n🌳 Caatinga · Cerrado\n\n💡 No Rio Grande do Norte, artesãos fazem até mantas de palha para revestir oleodutos de vapor da exploração de petróleo. Muitos desses usos foram, possivelmente, aprendidos com os povos indígenas.",
+        "mastodon": "🌴 Carnaúba\n🔬 Copernicia prunifera\n🌳 Caatinga · Cerrado\n\n💡 No Rio Grande do Norte, artesãos fazem até mantas de palha para revestir oleodutos de vapor da exploração de petróleo. Muitos desses usos foram, possivelmente, aprendidos com os povos indígenas.\n\n#BiodiversidadeBrasileira #Árvores #Caatinga",
+        "instagram": "🌴 Carnaúba\n🔬 Copernicia prunifera\n🌳 Caatinga · Cerrado\n\n💡 No Rio Grande do Norte, artesãos fazem até mantas de palha para revestir oleodutos de vapor da exploração de petróleo. Muitos desses usos foram, possivelmente, aprendidos com os povos indígenas.\n\n📚 Fontes:\nAssociação Caatinga: https://www.acaatinga.org.br/wp-content/uploads/manual_cadeia_produtiva_da_carnauba.pdf\nMAPA (2012): https://www.gov.br/agricultura/pt-br/assuntos/sustentabilidade/organicos/arquivos-publicacoes-organicos/boas_praticas_de_manejo_para_o_extrativismo__organico_da_carnauba.pdf/@@download/file\n📷 Whaldener Endo (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Caatinga"
+      }
+    },
+    {
+      "id": "carnauba-18",
+      "categoria": "curiosidade",
+      "curto": "A cera de carnaúba é resistente ao calor: em testes, só derreteu entre cerca de 79 °C e 84 °C.",
+      "longo": "Em análises com amostras do Ceará, o ponto de fusão das ceras variou entre 79,2 °C e 84,2 °C, e a de Copernicia prunifera de Acaraú teve o pico mais alto.",
+      "fontes": [
+        {
+          "titulo": "Embrapa (Batista et al.)",
+          "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/882299/1/RE10137.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo Embrapa Agroindústria Tropical/UFC: pontos de fusão entre 79,2 e 84,2 °C; C. prunifera de Acaraú com pico em 84,2 °C"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/284339143/large.jpg",
+          "alt": "Duas carnaúbas altas em meio à vegetação baixa e seca da Caatinga, sob céu com nuvens. A copa tem folhas em leque verdes e acinzentadas, e o tronco de uma delas está coberto por bases de folhas antigas, com aspecto espinhoso.\n\nFoto: Emma Walker (CC BY), via iNaturalist: https://www.inaturalist.org/observations/164342641"
+        },
+        "bluesky": {
+          "principal": "🌴 Carnaúba\n🔬 Copernicia prunifera\n🌳 Caatinga · Cerrado\n\n💡 A cera de carnaúba é resistente ao calor: em testes, só derreteu entre cerca de 79 °C e 84 °C.",
+          "resposta": "📚 Fonte: Embrapa (Batista et al.)\nhttps://www.alice.cnptia.embrapa.br/alice/bitstream/doc/882299/1/RE10137.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/155170\n📷 Emma Walker (CC BY)"
+        },
+        "x": "🌴 Carnaúba (Copernicia prunifera)\n\n💡 A cera de carnaúba é resistente ao calor: em testes, só derreteu entre cerca de 79 °C e 84 °C.",
+        "threads": "🌴 Carnaúba\n🔬 Copernicia prunifera\n🌳 Caatinga · Cerrado\n\n💡 Em análises com amostras do Ceará, o ponto de fusão das ceras variou entre 79,2 °C e 84,2 °C, e a de Copernicia prunifera de Acaraú teve o pico mais alto.",
+        "mastodon": "🌴 Carnaúba\n🔬 Copernicia prunifera\n🌳 Caatinga · Cerrado\n\n💡 Em análises com amostras do Ceará, o ponto de fusão das ceras variou entre 79,2 °C e 84,2 °C, e a de Copernicia prunifera de Acaraú teve o pico mais alto.\n\n#BiodiversidadeBrasileira #Árvores #Caatinga",
+        "instagram": "🌴 Carnaúba\n🔬 Copernicia prunifera\n🌳 Caatinga · Cerrado\n\n💡 Em análises com amostras do Ceará, o ponto de fusão das ceras variou entre 79,2 °C e 84,2 °C, e a de Copernicia prunifera de Acaraú teve o pico mais alto.\n\n📚 Fontes:\nEmbrapa (Batista et al.): https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/882299/1/RE10137.pdf\n📷 Emma Walker (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Caatinga"
+      }
+    },
+    {
+      "id": "carnauba-19",
+      "categoria": "conservacao",
+      "curto": "Desmatamento, expansão agrícola, fogo e colheita sem manejo vêm reduzindo rápido os carnaubais.",
+      "longo": "A extração de cera retira quase todas as folhas, muitas vezes sem plano de manejo. O gado compacta o solo e quase não há regeneração em muitas áreas. A espécie não está na lista de ameaçadas, mas cientistas pedem cuidado.",
+      "fontes": [
+        {
+          "titulo": "PLoS ONE (Costa et al., 2022)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9632875/"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Costa et al. 2022, Introdução: desmatamento, expansão e modernização agrícola, fogo, corte de folhas, efeito do gado no solo, pouca ou nenhuma regeneração; não listada como ameaçada"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/302379406/large.jpeg",
+          "alt": "Três carnaúbas com copas arredondadas de folhas em leque se erguem acima de um mato verde e denso. O céu é azul com nuvens finas.\n\nFoto: Breno Figueiredo (CC BY), via iNaturalist: https://www.inaturalist.org/observations/174075255"
+        },
+        "bluesky": {
+          "principal": "🌴 Carnaúba\n🔬 Copernicia prunifera\n🌳 Caatinga · Cerrado\n\n💡 Desmatamento, expansão agrícola, fogo e colheita sem manejo vêm reduzindo rápido os carnaubais.",
+          "resposta": "📚 Fonte: PLoS ONE (Costa et al., 2022)\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC9632875/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/155170\n📷 Breno Figueiredo (CC BY)"
+        },
+        "x": "🌴 Carnaúba (Copernicia prunifera)\n\n💡 Desmatamento, expansão agrícola, fogo e colheita sem manejo vêm reduzindo rápido os carnaubais.",
+        "threads": "🌴 Carnaúba\n🔬 Copernicia prunifera\n🌳 Caatinga · Cerrado\n\n💡 A extração de cera retira quase todas as folhas, muitas vezes sem plano de manejo. O gado compacta o solo e quase não há regeneração em muitas áreas. A espécie não está na lista de ameaçadas, mas cientistas pedem cuidado.",
+        "mastodon": "🌴 Carnaúba\n🔬 Copernicia prunifera\n🌳 Caatinga · Cerrado\n\n💡 A extração de cera retira quase todas as folhas, muitas vezes sem plano de manejo. O gado compacta o solo e quase não há regeneração em muitas áreas. A espécie não está na lista de ameaçadas, mas cientistas pedem cuidado.\n\n#BiodiversidadeBrasileira #Árvores #Caatinga",
+        "instagram": "🌴 Carnaúba\n🔬 Copernicia prunifera\n🌳 Caatinga · Cerrado\n\n💡 A extração de cera retira quase todas as folhas, muitas vezes sem plano de manejo. O gado compacta o solo e quase não há regeneração em muitas áreas. A espécie não está na lista de ameaçadas, mas cientistas pedem cuidado.\n\n📚 Fontes:\nPLoS ONE (Costa et al., 2022): https://pmc.ncbi.nlm.nih.gov/articles/PMC9632875/\n📷 Breno Figueiredo (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Caatinga"
+      }
+    },
+    {
+      "id": "carnauba-20",
+      "categoria": "habitat",
+      "curto": "Só existe no Brasil: ocorre na Caatinga e no Cerrado, do Maranhão à Bahia e até Tocantins e Mato Grosso.",
+      "longo": "A palmeira aparece em nove estados do Nordeste, além de Tocantins e Mato Grosso, mas as maiores populações estão nos vales de rios e terrenos arenosos e mal drenados do Piauí, do Ceará e do Rio Grande do Norte.",
+      "fontes": [
+        {
+          "titulo": "Associação Caatinga",
+          "url": "https://www.acaatinga.org.br/wp-content/uploads/manual_cadeia_produtiva_da_carnauba.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Associação Caatinga: espécie exclusiva do Brasil, Caatinga e Cerrado; AL, BA, CE, MA, PB, PE, PI, RN, SE, TO, MT; maiores populações em PI, CE, RN; Flora e Funga (FB15706): endêmica, Caatinga e Cerrado"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/741891449/large.jpg",
+          "alt": "Um carnaubal com várias palmeiras altas e finas, de troncos marcados por anéis e copas em leque. Algumas copas têm folhas secas penduradas, e o chão é de capim e arbustos.\n\nFoto: jbugoni (CC BY), via iNaturalist: https://www.inaturalist.org/observations/404024755"
+        },
+        "bluesky": {
+          "principal": "🌴 Carnaúba\n🔬 Copernicia prunifera\n🌳 Caatinga · Cerrado\n\n💡 Só existe no Brasil: ocorre na Caatinga e no Cerrado, do Maranhão à Bahia e até Tocantins e Mato Grosso.",
+          "resposta": "📚 Fonte: Associação Caatinga\nhttps://www.acaatinga.org.br/wp-content/uploads/manual_cadeia_produtiva_da_carnauba.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/155170\n📷 jbugoni (CC BY)"
+        },
+        "x": "🌴 Carnaúba (Copernicia prunifera)\n\n💡 Só existe no Brasil: ocorre na Caatinga e no Cerrado, do Maranhão à Bahia e até Tocantins e Mato Grosso.",
+        "threads": "🌴 Carnaúba\n🔬 Copernicia prunifera\n🌳 Caatinga · Cerrado\n\n💡 A palmeira aparece em nove estados do Nordeste, além de Tocantins e Mato Grosso, mas as maiores populações estão nos vales de rios e terrenos arenosos e mal drenados do Piauí, do Ceará e do Rio Grande do Norte.",
+        "mastodon": "🌴 Carnaúba\n🔬 Copernicia prunifera\n🌳 Caatinga · Cerrado\n\n💡 A palmeira aparece em nove estados do Nordeste, além de Tocantins e Mato Grosso, mas as maiores populações estão nos vales de rios e terrenos arenosos e mal drenados do Piauí, do Ceará e do Rio Grande do Norte.\n\n#BiodiversidadeBrasileira #Árvores #Caatinga",
+        "instagram": "🌴 Carnaúba\n🔬 Copernicia prunifera\n🌳 Caatinga · Cerrado\n\n💡 A palmeira aparece em nove estados do Nordeste, além de Tocantins e Mato Grosso, mas as maiores populações estão nos vales de rios e terrenos arenosos e mal drenados do Piauí, do Ceará e do Rio Grande do Norte.\n\n📚 Fontes:\nAssociação Caatinga: https://www.acaatinga.org.br/wp-content/uploads/manual_cadeia_produtiva_da_carnauba.pdf\n📷 jbugoni (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Caatinga"
+      }
+    },
+    {
+      "id": "carnauba-21",
+      "categoria": "como-ajudar",
+      "curto": "No Nordeste, evite plantar a unha-do-diabo como enfeite: foi assim que ela chegou e virou ameaça aos carnaubais.",
+      "longo": "A trepadeira produz muitas sementes, espalhadas pelo vento, pela água e por animais, que germinam com facilidade. Se ela aparecer num terreno, mapear e controlar os focos pequenos primeiro ajuda a frear a invasão.",
+      "fontes": [
+        {
+          "titulo": "Associação Caatinga",
+          "url": "https://www.acaatinga.org.br/wp-content/uploads/manual_cadeia_produtiva_da_carnauba.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Associação Caatinga, cap. 5: introduzida como ornamental; sementes dispersas por vento, água e animais, germinação de 90 a 95%; passo a passo: mapear e atacar primeiro focos periféricos ou pequenos"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/469901439/large.jpg",
+          "alt": "A copa de uma carnaúba contra o céu azul, com folhas em leque verdes no alto e folhas secas e pendentes embaixo. À direita, galhos sem folhas de outra árvore cruzam a imagem.\n\nFoto: Whaldener Endo (CC0), via iNaturalist: https://www.inaturalist.org/observations/261546837"
+        },
+        "bluesky": {
+          "principal": "🌴 Carnaúba\n🔬 Copernicia prunifera\n🌳 Caatinga · Cerrado\n\n💡 No Nordeste, evite plantar a unha-do-diabo como enfeite: foi assim que ela chegou e virou ameaça aos carnaubais.",
+          "resposta": "📚 Fonte: Associação Caatinga\nhttps://www.acaatinga.org.br/wp-content/uploads/manual_cadeia_produtiva_da_carnauba.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/155170\n📷 Whaldener Endo (CC0)"
+        },
+        "x": "🌴 Carnaúba (Copernicia prunifera)\n\n💡 No Nordeste, evite plantar a unha-do-diabo como enfeite: foi assim que ela chegou e virou ameaça aos carnaubais.",
+        "threads": "🌴 Carnaúba\n🔬 Copernicia prunifera\n🌳 Caatinga · Cerrado\n\n💡 A trepadeira produz muitas sementes, espalhadas pelo vento, pela água e por animais, que germinam com facilidade. Se ela aparecer num terreno, mapear e controlar os focos pequenos primeiro ajuda a frear a invasão.",
+        "mastodon": "🌴 Carnaúba\n🔬 Copernicia prunifera\n🌳 Caatinga · Cerrado\n\n💡 A trepadeira produz muitas sementes, espalhadas pelo vento, pela água e por animais, que germinam com facilidade. Se ela aparecer num terreno, mapear e controlar os focos pequenos primeiro ajuda a frear a invasão.\n\n#BiodiversidadeBrasileira #Árvores #Caatinga",
+        "instagram": "🌴 Carnaúba\n🔬 Copernicia prunifera\n🌳 Caatinga · Cerrado\n\n💡 A trepadeira produz muitas sementes, espalhadas pelo vento, pela água e por animais, que germinam com facilidade. Se ela aparecer num terreno, mapear e controlar os focos pequenos primeiro ajuda a frear a invasão.\n\n📚 Fontes:\nAssociação Caatinga: https://www.acaatinga.org.br/wp-content/uploads/manual_cadeia_produtiva_da_carnauba.pdf\n📷 Whaldener Endo (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Caatinga"
+      }
+    }
+  ],
+  "atualizado_em": "2026-12-09",
+  "inaturalist_taxon_id": 155170,
+  "ids": {
+    "jbrj": "15706",
+    "inaturalist": 155170,
+    "wikidata": "Q1043918"
+  }
+}

@@ -1,0 +1,814 @@
+{
+  "id": "jiboia",
+  "nome": "jiboia",
+  "artigo": "a",
+  "cientifico": "Boa constrictor",
+  "grupo": "reptil",
+  "emoji": "🐍",
+  "tipo": "conhecida",
+  "outros_nomes": [
+    "jiboia-constritora",
+    "jiboia-do-cerrado",
+    "jiboia-cinzenta",
+    "boiuçu"
+  ],
+  "biomas": [
+    "Amazônia",
+    "Caatinga",
+    "Cerrado",
+    "Mata Atlântica",
+    "Pantanal"
+  ],
+  "endemica_brasil": false,
+  "status_brasil": {
+    "sigla": "LC",
+    "fonte": {
+      "titulo": "ICMBio – Livro Vermelho (via SiBBr)",
+      "url": "https://specieslist.sibbr.gov.br/speciesListItem/list/drt1572557301581"
+    },
+    "nota": "Pouco Preocupante (LC) na avaliação nacional do ICMBio de 2013, conferida no cache local da lista do SiBBr (fontes/sibbr-cache/drt1572557301581.json: 'Boa constrictor Linnaeus, 1758', LC, 2013) em 10/12/2026. Não consta do Anexo I da Portaria MMA 1.704/2026 (busca no texto extraído da portaria). Taxonomia: mantido Boa constrictor (Reptile Database, que segue Reynolds 2025 e trata B. c. atlantica como subespécie/sinônimo); Gonzalez et al. 2024 (PLOS ONE) propuseram Boa atlantica para a Mata Atlântica do leste (Ilha Grande-RJ a Caicó-RN), o que, se aceito, separaria essas populações. Biomas e ausência nas matas de araucária e no Pampa: National Geographic Brasil citando o Instituto Butantan. Outros nomes: 'jiboia-constritora' vem da base; 'jiboia-do-cerrado', 'jiboia-cinzenta' e 'boiuçu' estão na lista de nomes em português do Reptile Database."
+  },
+  "fotos": [
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/361699183/large.jpg",
+      "autor": "Mario Barroso",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/204620949",
+      "largura": 1536,
+      "altura": 2048,
+      "descricao": "Uma jiboia enrolada num galho alto de árvore, vista de baixo contra o céu, aperta uma ave de penas vermelhas, amarelas e verdes. O corpo cinza-acastanhado tem manchas escuras, entre folhas verdes."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/611903753/large.jpg",
+      "autor": "Reuber Brandão",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/336694663",
+      "largura": 2048,
+      "altura": 1849,
+      "descricao": "Close da cabeça de uma jiboia acinzentada engolindo uma ave pela cabeça, com as patas da ave saindo da boca aberta. Ao redor há galhos secos e folhas caídas; ao fundo, parte do corpo com manchas avermelhadas."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/562435848/large.jpg",
+      "autor": "Patrick Delhalt",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/311559357",
+      "largura": 2048,
+      "altura": 1536,
+      "descricao": "Uma jiboia enrolada sobre folhas secas no chão da mata, com a cabeça em primeiro plano. O corpo tem manchas claras em forma de sela sobre fundo marrom-escuro, e há plantas novas verdes ao redor."
+    }
+  ],
+  "fatos": [
+    {
+      "categoria": "comportamento",
+      "curto": "Ao apertar a presa, ela sente o coração da vítima bater e só afrouxa quando os batimentos param.",
+      "longo": "Em laboratório, jiboias apertaram por cerca do dobro do tempo e com o dobro da pressão ratos mortos com um coração artificial batendo. Quando o coração parava, elas soltavam minutos depois. Até jiboias criadas só com presas mortas reagiram assim.",
+      "fontes": [
+        {
+          "titulo": "National Geographic",
+          "url": "https://www.nationalgeographic.com/science/article/snakes-know-when-to-stop-squeezing-because-they-sense-the-heartbeats-of-their-prey"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "National Geographic sobre Boback et al. (Biology Letters): ratos mortos com coração artificial, constrição ~2x mais longa e ~2x mais pressão com batimento; soltavam minutos depois de o coração parar; jiboias de cativeiro que só comeram presas mortas também responderam | validador: conferido na fonte"
+      },
+      "id": "jiboia-01",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/361699183/large.jpg",
+          "alt": "Uma jiboia enrolada num galho alto de árvore, vista de baixo contra o céu, aperta uma ave de penas vermelhas, amarelas e verdes. O corpo cinza-acastanhado tem manchas escuras, entre folhas verdes.\n\nFoto: Mario Barroso (CC BY), via iNaturalist: https://www.inaturalist.org/observations/204620949"
+        },
+        "bluesky": {
+          "principal": "🐍 Jiboia\n🔬 Boa constrictor\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Ao apertar a presa, ela sente o coração da vítima bater e só afrouxa quando os batimentos param.",
+          "resposta": "📚 Fonte: National Geographic\nhttps://www.nationalgeographic.com/science/article/snakes-know-when-to-stop-squeezing-because-they-sense-the-heartbeats-of-their-prey\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/32093\n📷 Mario Barroso (CC BY)"
+        },
+        "x": "🐍 Jiboia (Boa constrictor)\n\n💡 Ao apertar a presa, ela sente o coração da vítima bater e só afrouxa quando os batimentos param.",
+        "threads": "🐍 Jiboia\n🔬 Boa constrictor\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Em laboratório, jiboias apertaram por cerca do dobro do tempo e com o dobro da pressão ratos mortos com um coração artificial batendo. Quando o coração parava, elas soltavam minutos depois. Até jiboias criadas só com presas mortas reagiram assim.",
+        "mastodon": "🐍 Jiboia\n🔬 Boa constrictor\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Em laboratório, jiboias apertaram por cerca do dobro do tempo e com o dobro da pressão ratos mortos com um coração artificial batendo. Quando o coração parava, elas soltavam minutos depois. Até jiboias criadas só com presas mortas reagiram assim.\n\n#BiodiversidadeBrasileira #Répteis #Amazônia",
+        "instagram": "🐍 Jiboia\n🔬 Boa constrictor\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Em laboratório, jiboias apertaram por cerca do dobro do tempo e com o dobro da pressão ratos mortos com um coração artificial batendo. Quando o coração parava, elas soltavam minutos depois. Até jiboias criadas só com presas mortas reagiram assim.\n\n📚 Fontes:\nNational Geographic: https://www.nationalgeographic.com/science/article/snakes-know-when-to-stop-squeezing-because-they-sense-the-heartbeats-of-their-prey\n📷 Mario Barroso (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Répteis #Amazônia"
+      }
+    },
+    {
+      "categoria": "ciencia",
+      "curto": "O abraço da jiboia não mata por sufocar, como se pensava: ele corta o fluxo de sangue da presa.",
+      "longo": "Um estudo com ratos anestesiados mostrou que a constrição interrompe rapidamente a circulação para o coração, o cérebro e outros órgãos. Segundo os autores, a presa perde a consciência em questão de segundos, e a morte vem por parada circulatória, não por asfixia.",
+      "fontes": [
+        {
+          "titulo": "EurekAlert (J. Exp. Biol., Boback et al.)",
+          "url": "https://www.eurekalert.org/news-releases/859705"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "release da EurekAlert sobre Boback et al., J. Exp. Biol. 218: 2279-2288: Boa constrictor e ratos; parada circulatória, não sufocação; perda de consciência em 'questão de segundos'"
+      },
+      "id": "jiboia-02",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/611903753/large.jpg",
+          "alt": "Close da cabeça de uma jiboia acinzentada engolindo uma ave pela cabeça, com as patas da ave saindo da boca aberta. Ao redor há galhos secos e folhas caídas; ao fundo, parte do corpo com manchas avermelhadas.\n\nFoto: Reuber Brandão (CC BY), via iNaturalist: https://www.inaturalist.org/observations/336694663"
+        },
+        "bluesky": {
+          "principal": "🐍 Jiboia\n🔬 Boa constrictor\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O abraço da jiboia não mata por sufocar, como se pensava: ele corta o fluxo de sangue da presa.",
+          "resposta": "📚 Fonte: EurekAlert (J. Exp. Biol., Boback et al.)\nhttps://www.eurekalert.org/news-releases/859705\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/32093\n📷 Reuber Brandão (CC BY)"
+        },
+        "x": "🐍 Jiboia (Boa constrictor)\n\n💡 O abraço da jiboia não mata por sufocar, como se pensava: ele corta o fluxo de sangue da presa.",
+        "threads": "🐍 Jiboia\n🔬 Boa constrictor\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Um estudo com ratos anestesiados mostrou que a constrição interrompe rapidamente a circulação para o coração, o cérebro e outros órgãos. Segundo os autores, a presa perde a consciência em questão de segundos, e a morte vem por parada circulatória, não por asfixia.",
+        "mastodon": "🐍 Jiboia\n🔬 Boa constrictor\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Um estudo com ratos anestesiados mostrou que a constrição interrompe rapidamente a circulação para o coração, o cérebro e outros órgãos. Segundo os autores, a presa perde a consciência em questão de segundos, e a morte vem por parada circulatória, não por asfixia.\n\n#BiodiversidadeBrasileira #Répteis #Amazônia",
+        "instagram": "🐍 Jiboia\n🔬 Boa constrictor\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Um estudo com ratos anestesiados mostrou que a constrição interrompe rapidamente a circulação para o coração, o cérebro e outros órgãos. Segundo os autores, a presa perde a consciência em questão de segundos, e a morte vem por parada circulatória, não por asfixia.\n\n📚 Fontes:\nEurekAlert (J. Exp. Biol., Boback et al.): https://www.eurekalert.org/news-releases/859705\n📷 Reuber Brandão (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Répteis #Amazônia"
+      }
+    },
+    {
+      "categoria": "curiosidade",
+      "curto": "Enquanto aperta ou digere uma presa grande, ela muda a parte do corpo que usa para respirar.",
+      "longo": "Com raio X, pesquisadores da Universidade Brown viram que a jiboia respira movendo só as costelas de um trecho do corpo. Se esse trecho está apertado ou cheio de comida, ela passa a usar costelas de outra região e segue respirando.",
+      "fontes": [
+        {
+          "titulo": "Universidade Brown",
+          "url": "https://www.brown.edu/news/2022-04-01/snakes"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "notícia da Brown (01/04/2022) sobre Capano et al. 2022, J. Exp. Biol.: XROMM, manguito de pressão restringindo costelas; troca de região de ventilação ao constringir e durante a digestão"
+      },
+      "id": "jiboia-03",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/562435848/large.jpg",
+          "alt": "Uma jiboia enrolada sobre folhas secas no chão da mata, com a cabeça em primeiro plano. O corpo tem manchas claras em forma de sela sobre fundo marrom-escuro, e há plantas novas verdes ao redor.\n\nFoto: Patrick Delhalt (CC BY), via iNaturalist: https://www.inaturalist.org/observations/311559357"
+        },
+        "bluesky": {
+          "principal": "🐍 Jiboia\n🔬 Boa constrictor\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Enquanto aperta ou digere uma presa grande, ela muda a parte do corpo que usa para respirar.",
+          "resposta": "📚 Fonte: Universidade Brown\nhttps://www.brown.edu/news/2022-04-01/snakes\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/32093\n📷 Patrick Delhalt (CC BY)"
+        },
+        "x": "🐍 Jiboia (Boa constrictor)\n\n💡 Enquanto aperta ou digere uma presa grande, ela muda a parte do corpo que usa para respirar.",
+        "threads": "🐍 Jiboia\n🔬 Boa constrictor\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Com raio X, pesquisadores da Universidade Brown viram que a jiboia respira movendo só as costelas de um trecho do corpo. Se esse trecho está apertado ou cheio de comida, ela passa a usar costelas de outra região e segue respirando.",
+        "mastodon": "🐍 Jiboia\n🔬 Boa constrictor\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Com raio X, pesquisadores da Universidade Brown viram que a jiboia respira movendo só as costelas de um trecho do corpo. Se esse trecho está apertado ou cheio de comida, ela passa a usar costelas de outra região e segue respirando.\n\n#BiodiversidadeBrasileira #Répteis #Amazônia",
+        "instagram": "🐍 Jiboia\n🔬 Boa constrictor\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Com raio X, pesquisadores da Universidade Brown viram que a jiboia respira movendo só as costelas de um trecho do corpo. Se esse trecho está apertado ou cheio de comida, ela passa a usar costelas de outra região e segue respirando.\n\n📚 Fontes:\nUniversidade Brown: https://www.brown.edu/news/2022-04-01/snakes\n📷 Patrick Delhalt (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Répteis #Amazônia"
+      }
+    },
+    {
+      "categoria": "papel-ecologico",
+      "curto": "Pode ajudar a espalhar sementes: no Rio Grande do Norte, jiboias tinham sementes de carnaúba no estômago.",
+      "longo": "Ao examinar sete jiboias encontradas no semiárido potiguar, pesquisadores acharam duas sementes de carnaúba junto com restos de presas. Os autores sugerem que a jiboia pode dispersar sementes, um papel ecológico até então não registrado para a espécie.",
+      "fontes": [
+        {
+          "titulo": "Biota Neotropica (Cabral et al., 2019)",
+          "url": "https://www.scielo.br/j/bn/a/sjsnxd7rsP8jSHyymq95njy/abstract/?lang=en"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo e tabela 1 de Cabral et al. 2019 (Biota Neotropica 19(4)): 7 jiboias atropeladas no RN; sementes de Copernicia prunifera na fêmea B1; 'papel ecológico não registrado'"
+      },
+      "id": "jiboia-04",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/361699183/large.jpg",
+          "alt": "Uma jiboia enrolada num galho alto de árvore, vista de baixo contra o céu, aperta uma ave de penas vermelhas, amarelas e verdes. O corpo cinza-acastanhado tem manchas escuras, entre folhas verdes.\n\nFoto: Mario Barroso (CC BY), via iNaturalist: https://www.inaturalist.org/observations/204620949"
+        },
+        "bluesky": {
+          "principal": "🐍 Jiboia\n🔬 Boa constrictor\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Pode ajudar a espalhar sementes: no Rio Grande do Norte, jiboias tinham sementes de carnaúba no estômago.",
+          "resposta": "📚 Fonte: Biota Neotropica (Cabral et al., 2019)\nhttps://www.scielo.br/j/bn/a/sjsnxd7rsP8jSHyymq95njy/abstract/?lang=en\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/32093\n📷 Mario Barroso (CC BY)"
+        },
+        "x": "🐍 Jiboia (Boa constrictor)\n\n💡 Pode ajudar a espalhar sementes: no Rio Grande do Norte, jiboias tinham sementes de carnaúba no estômago.",
+        "threads": "🐍 Jiboia\n🔬 Boa constrictor\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Ao examinar sete jiboias encontradas no semiárido potiguar, pesquisadores acharam duas sementes de carnaúba junto com restos de presas. Os autores sugerem que a jiboia pode dispersar sementes, um papel ecológico até então não registrado para a espécie.",
+        "mastodon": "🐍 Jiboia\n🔬 Boa constrictor\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Ao examinar sete jiboias encontradas no semiárido potiguar, pesquisadores acharam duas sementes de carnaúba junto com restos de presas. Os autores sugerem que a jiboia pode dispersar sementes, um papel ecológico até então não registrado para a espécie.\n\n#BiodiversidadeBrasileira #Répteis #Amazônia",
+        "instagram": "🐍 Jiboia\n🔬 Boa constrictor\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Ao examinar sete jiboias encontradas no semiárido potiguar, pesquisadores acharam duas sementes de carnaúba junto com restos de presas. Os autores sugerem que a jiboia pode dispersar sementes, um papel ecológico até então não registrado para a espécie.\n\n📚 Fontes:\nBiota Neotropica (Cabral et al., 2019): https://www.scielo.br/j/bn/a/sjsnxd7rsP8jSHyymq95njy/abstract/?lang=en\n📷 Mario Barroso (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Répteis #Amazônia"
+      }
+    },
+    {
+      "categoria": "ciencia",
+      "curto": "Em 2024, cientistas propuseram que as jiboias da Mata Atlântica do leste do Brasil são uma espécie à parte.",
+      "longo": "Pesquisadores do Museu Nacional e do Instituto Butantan descreveram a Boa atlantica, de Ilha Grande (RJ) até o Rio Grande do Norte, com diferenças no DNA e nas cores. A separação ainda é debatida: o Reptile Database trata essas jiboias como parte de Boa constrictor.",
+      "fontes": [
+        {
+          "titulo": "PLOS ONE (Gonzalez et al., 2024)",
+          "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0298159"
+        },
+        {
+          "titulo": "Reptile Database",
+          "url": "https://reptile-database.reptarium.cz/species?genus=Boa&species=constrictor"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "PLOS ONE 19(4): e0298159: Boa atlantica sp. nov., Ilha Grande (RJ) a Caicó (RN), distância genética de 3-4%, autores do Museu Nacional/UFRJ, UECE e Butantan; Reptile Database lista atlantica como subespécie, seguindo Reynolds (2025)"
+      },
+      "id": "jiboia-05",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/611903753/large.jpg",
+          "alt": "Close da cabeça de uma jiboia acinzentada engolindo uma ave pela cabeça, com as patas da ave saindo da boca aberta. Ao redor há galhos secos e folhas caídas; ao fundo, parte do corpo com manchas avermelhadas.\n\nFoto: Reuber Brandão (CC BY), via iNaturalist: https://www.inaturalist.org/observations/336694663"
+        },
+        "bluesky": {
+          "principal": "🐍 Jiboia\n🔬 Boa constrictor\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Em 2024, cientistas propuseram que as jiboias da Mata Atlântica do leste do Brasil são uma espécie à parte.",
+          "resposta": "📚 Fonte: PLOS ONE (Gonzalez et al., 2024)\nhttps://journals.plos.org/plosone/article?id=10.1371/journal.pone.0298159\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/32093\n📷 Reuber Brandão (CC BY)"
+        },
+        "x": "🐍 Jiboia (Boa constrictor)\n\n💡 Em 2024, cientistas propuseram que as jiboias da Mata Atlântica do leste do Brasil são uma espécie à parte.",
+        "threads": "🐍 Jiboia\n🔬 Boa constrictor\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Pesquisadores do Museu Nacional e do Instituto Butantan descreveram a Boa atlantica, de Ilha Grande (RJ) até o Rio Grande do Norte, com diferenças no DNA e nas cores. A separação ainda é debatida: o Reptile Database trata essas jiboias como parte de Boa constrictor.",
+        "mastodon": "🐍 Jiboia\n🔬 Boa constrictor\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Pesquisadores do Museu Nacional e do Instituto Butantan descreveram a Boa atlantica, de Ilha Grande (RJ) até o Rio Grande do Norte, com diferenças no DNA e nas cores. A separação ainda é debatida: o Reptile Database trata essas jiboias como parte de Boa constrictor.\n\n#BiodiversidadeBrasileira #Répteis #Amazônia",
+        "instagram": "🐍 Jiboia\n🔬 Boa constrictor\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Pesquisadores do Museu Nacional e do Instituto Butantan descreveram a Boa atlantica, de Ilha Grande (RJ) até o Rio Grande do Norte, com diferenças no DNA e nas cores. A separação ainda é debatida: o Reptile Database trata essas jiboias como parte de Boa constrictor.\n\n📚 Fontes:\nPLOS ONE (Gonzalez et al., 2024): https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0298159\nReptile Database: https://reptile-database.reptarium.cz/species?genus=Boa&species=constrictor\n📷 Reuber Brandão (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Répteis #Amazônia"
+      }
+    },
+    {
+      "categoria": "alimentacao",
+      "curto": "Numa restinga do Nordeste, uma jiboia engoliu um sagui enquanto o bando gritava alarmes em volta.",
+      "longo": "O registro, publicado pelo Museu Goeldi em 2022, foi o primeiro de jiboia comendo sagui-de-tufo-branco. A cobra pegou o macaquinho no chão; o resto do bando, de sete saguis, subiu nas árvores e ficou ao redor, vocalizando, até o fim da ingestão.",
+      "fontes": [
+        {
+          "titulo": "Boletim do Museu Goeldi (2022)",
+          "url": "https://boletimcn.museu-goeldi.br/bcnaturais/en/article/view/751"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo de Barbosa et al. 2022 (Bol. Mus. Para. Emílio Goeldi Ciênc. Nat. 17(1)): primeiro registro de Boa constrictor predando Callithrix jacchus, restinga da Mata Atlântica do NE, à tarde, grupo de 7 saguis com chamados de alarme a 1,5-4 m"
+      },
+      "id": "jiboia-06",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/562435848/large.jpg",
+          "alt": "Uma jiboia enrolada sobre folhas secas no chão da mata, com a cabeça em primeiro plano. O corpo tem manchas claras em forma de sela sobre fundo marrom-escuro, e há plantas novas verdes ao redor.\n\nFoto: Patrick Delhalt (CC BY), via iNaturalist: https://www.inaturalist.org/observations/311559357"
+        },
+        "bluesky": {
+          "principal": "🐍 Jiboia\n🔬 Boa constrictor\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Numa restinga do Nordeste, uma jiboia engoliu um sagui enquanto o bando gritava alarmes em volta.",
+          "resposta": "📚 Fonte: Boletim do Museu Goeldi (2022)\nhttps://boletimcn.museu-goeldi.br/bcnaturais/en/article/view/751\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/32093\n📷 Patrick Delhalt (CC BY)"
+        },
+        "x": "🐍 Jiboia (Boa constrictor)\n\n💡 Numa restinga do Nordeste, uma jiboia engoliu um sagui enquanto o bando gritava alarmes em volta.",
+        "threads": "🐍 Jiboia\n🔬 Boa constrictor\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O registro, publicado pelo Museu Goeldi em 2022, foi o primeiro de jiboia comendo sagui-de-tufo-branco. A cobra pegou o macaquinho no chão; o resto do bando, de sete saguis, subiu nas árvores e ficou ao redor, vocalizando, até o fim da ingestão.",
+        "mastodon": "🐍 Jiboia\n🔬 Boa constrictor\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O registro, publicado pelo Museu Goeldi em 2022, foi o primeiro de jiboia comendo sagui-de-tufo-branco. A cobra pegou o macaquinho no chão; o resto do bando, de sete saguis, subiu nas árvores e ficou ao redor, vocalizando, até o fim da ingestão.\n\n#BiodiversidadeBrasileira #Répteis #Amazônia",
+        "instagram": "🐍 Jiboia\n🔬 Boa constrictor\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O registro, publicado pelo Museu Goeldi em 2022, foi o primeiro de jiboia comendo sagui-de-tufo-branco. A cobra pegou o macaquinho no chão; o resto do bando, de sete saguis, subiu nas árvores e ficou ao redor, vocalizando, até o fim da ingestão.\n\n📚 Fontes:\nBoletim do Museu Goeldi (2022): https://boletimcn.museu-goeldi.br/bcnaturais/en/article/view/751\n📷 Patrick Delhalt (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Répteis #Amazônia"
+      }
+    },
+    {
+      "categoria": "curiosidade",
+      "curto": "Não tem as fossetas que outras cobras usam para sentir calor, mas percebe vibrações do chão pela mandíbula.",
+      "longo": "A jiboia não tem orelhas externas nem fossetas sensíveis ao calor. Ela se orienta pela língua, que capta cheiros, por uma boa visão, que inclui o ultravioleta, e pelas vibrações que chegam pelo chão e pelo ar.",
+      "fontes": [
+        {
+          "titulo": "Animal Diversity Web (Univ. de Michigan)",
+          "url": "https://animaldiversity.org/accounts/Boa_constrictor/"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "ADW, seção de percepção: sem ouvido externo e sem fossetas de calor; quimiorrecepção pela língua; visão com UV; vibrações do solo e do ar pela mandíbula"
+      },
+      "id": "jiboia-07",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/361699183/large.jpg",
+          "alt": "Uma jiboia enrolada num galho alto de árvore, vista de baixo contra o céu, aperta uma ave de penas vermelhas, amarelas e verdes. O corpo cinza-acastanhado tem manchas escuras, entre folhas verdes.\n\nFoto: Mario Barroso (CC BY), via iNaturalist: https://www.inaturalist.org/observations/204620949"
+        },
+        "bluesky": {
+          "principal": "🐍 Jiboia\n🔬 Boa constrictor\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Não tem as fossetas que outras cobras usam para sentir calor, mas percebe vibrações do chão pela mandíbula.",
+          "resposta": "📚 Fonte: Animal Diversity Web (Univ. de Michigan)\nhttps://animaldiversity.org/accounts/Boa_constrictor/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/32093\n📷 Mario Barroso (CC BY)"
+        },
+        "x": "🐍 Jiboia (Boa constrictor)\n\n💡 Não tem as fossetas que outras cobras usam para sentir calor, mas percebe vibrações do chão pela mandíbula.",
+        "threads": "🐍 Jiboia\n🔬 Boa constrictor\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A jiboia não tem orelhas externas nem fossetas sensíveis ao calor. Ela se orienta pela língua, que capta cheiros, por uma boa visão, que inclui o ultravioleta, e pelas vibrações que chegam pelo chão e pelo ar.",
+        "mastodon": "🐍 Jiboia\n🔬 Boa constrictor\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A jiboia não tem orelhas externas nem fossetas sensíveis ao calor. Ela se orienta pela língua, que capta cheiros, por uma boa visão, que inclui o ultravioleta, e pelas vibrações que chegam pelo chão e pelo ar.\n\n#BiodiversidadeBrasileira #Répteis #Amazônia",
+        "instagram": "🐍 Jiboia\n🔬 Boa constrictor\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A jiboia não tem orelhas externas nem fossetas sensíveis ao calor. Ela se orienta pela língua, que capta cheiros, por uma boa visão, que inclui o ultravioleta, e pelas vibrações que chegam pelo chão e pelo ar.\n\n📚 Fontes:\nAnimal Diversity Web (Univ. de Michigan): https://animaldiversity.org/accounts/Boa_constrictor/\n📷 Mario Barroso (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Répteis #Amazônia"
+      }
+    },
+    {
+      "categoria": "reproducao",
+      "curto": "Não bota ovos: os filhotes nascem vivos, e uma ninhada pode ter de 10 a mais de 60 cobrinhas.",
+      "longo": "Depois de uma gestação de 5 a 8 meses, a fêmea dá à luz filhotes já formados, em média cerca de 25 por ninhada. Em geral, ela se reproduz a cada dois anos ou com intervalo ainda maior.",
+      "fontes": [
+        {
+          "titulo": "Animal Diversity Web (Univ. de Michigan)",
+          "url": "https://animaldiversity.org/accounts/Boa_constrictor/"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "ADW, Reprodução: vivípara/ovovivípara, gestação de 5 a 8 meses, ninhada de 10 a 64 (média ~25), intervalo de cerca de dois anos ou mais"
+      },
+      "id": "jiboia-08",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/611903753/large.jpg",
+          "alt": "Close da cabeça de uma jiboia acinzentada engolindo uma ave pela cabeça, com as patas da ave saindo da boca aberta. Ao redor há galhos secos e folhas caídas; ao fundo, parte do corpo com manchas avermelhadas.\n\nFoto: Reuber Brandão (CC BY), via iNaturalist: https://www.inaturalist.org/observations/336694663"
+        },
+        "bluesky": {
+          "principal": "🐍 Jiboia\n🔬 Boa constrictor\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Não bota ovos: os filhotes nascem vivos, e uma ninhada pode ter de 10 a mais de 60 cobrinhas.",
+          "resposta": "📚 Fonte: Animal Diversity Web (Univ. de Michigan)\nhttps://animaldiversity.org/accounts/Boa_constrictor/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/32093\n📷 Reuber Brandão (CC BY)"
+        },
+        "x": "🐍 Jiboia (Boa constrictor)\n\n💡 Não bota ovos: os filhotes nascem vivos, e uma ninhada pode ter de 10 a mais de 60 cobrinhas.",
+        "threads": "🐍 Jiboia\n🔬 Boa constrictor\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Depois de uma gestação de 5 a 8 meses, a fêmea dá à luz filhotes já formados, em média cerca de 25 por ninhada. Em geral, ela se reproduz a cada dois anos ou com intervalo ainda maior.",
+        "mastodon": "🐍 Jiboia\n🔬 Boa constrictor\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Depois de uma gestação de 5 a 8 meses, a fêmea dá à luz filhotes já formados, em média cerca de 25 por ninhada. Em geral, ela se reproduz a cada dois anos ou com intervalo ainda maior.\n\n#BiodiversidadeBrasileira #Répteis #Amazônia",
+        "instagram": "🐍 Jiboia\n🔬 Boa constrictor\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Depois de uma gestação de 5 a 8 meses, a fêmea dá à luz filhotes já formados, em média cerca de 25 por ninhada. Em geral, ela se reproduz a cada dois anos ou com intervalo ainda maior.\n\n📚 Fontes:\nAnimal Diversity Web (Univ. de Michigan): https://animaldiversity.org/accounts/Boa_constrictor/\n📷 Reuber Brandão (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Répteis #Amazônia"
+      }
+    },
+    {
+      "categoria": "cultura",
+      "curto": "A banha de jiboia é usada na medicina popular do Nordeste para males que vão de reumatismo a dor de ouvido.",
+      "longo": "Produtos da jiboia são vendidos em mercados públicos nordestinos, embora a lei proíba o comércio de animais silvestres. Testada em laboratório, a banha sozinha não matou bactérias, mas aumentou o efeito de alguns antibióticos.",
+      "fontes": [
+        {
+          "titulo": "Revista Brasileira de Farmacognosia (2011)",
+          "url": "https://www.scielo.br/scielo.php?script=sci_arttext&pid=S0102-695X2011000300024&lng=en&nrm=iso&tlng=en"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Ferreira et al. 2011 (Rev. Bras. Farmacogn. 21(3)): usos populares (reumatismo, asma, dor de ouvido, erisipela etc.), venda em mercados públicos do Nordeste apesar da proibição; sem ação bactericida clinicamente relevante, sinergia com aminoglicosídeos"
+      },
+      "id": "jiboia-09",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/562435848/large.jpg",
+          "alt": "Uma jiboia enrolada sobre folhas secas no chão da mata, com a cabeça em primeiro plano. O corpo tem manchas claras em forma de sela sobre fundo marrom-escuro, e há plantas novas verdes ao redor.\n\nFoto: Patrick Delhalt (CC BY), via iNaturalist: https://www.inaturalist.org/observations/311559357"
+        },
+        "bluesky": {
+          "principal": "🐍 Jiboia\n🔬 Boa constrictor\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A banha de jiboia é usada na medicina popular do Nordeste para males que vão de reumatismo a dor de ouvido.",
+          "resposta": "📚 Fonte: Revista Brasileira de Farmacognosia (2011)\nhttps://www.scielo.br/scielo.php?script=sci_arttext&pid=S0102-695X2011000300024&lng=en&nrm=iso&tlng=en\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/32093\n📷 Patrick Delhalt (CC BY)"
+        },
+        "x": "🐍 Jiboia (Boa constrictor)\n\n💡 A banha de jiboia é usada na medicina popular do Nordeste para males que vão de reumatismo a dor de ouvido.",
+        "threads": "🐍 Jiboia\n🔬 Boa constrictor\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Produtos da jiboia são vendidos em mercados públicos nordestinos, embora a lei proíba o comércio de animais silvestres. Testada em laboratório, a banha sozinha não matou bactérias, mas aumentou o efeito de alguns antibióticos.",
+        "mastodon": "🐍 Jiboia\n🔬 Boa constrictor\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Produtos da jiboia são vendidos em mercados públicos nordestinos, embora a lei proíba o comércio de animais silvestres. Testada em laboratório, a banha sozinha não matou bactérias, mas aumentou o efeito de alguns antibióticos.\n\n#BiodiversidadeBrasileira #Répteis #Amazônia",
+        "instagram": "🐍 Jiboia\n🔬 Boa constrictor\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Produtos da jiboia são vendidos em mercados públicos nordestinos, embora a lei proíba o comércio de animais silvestres. Testada em laboratório, a banha sozinha não matou bactérias, mas aumentou o efeito de alguns antibióticos.\n\n📚 Fontes:\nRevista Brasileira de Farmacognosia (2011): https://www.scielo.br/scielo.php?script=sci_arttext&pid=S0102-695X2011000300024&lng=en&nrm=iso&tlng=en\n📷 Patrick Delhalt (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Répteis #Amazônia"
+      }
+    },
+    {
+      "categoria": "alimentacao",
+      "curto": "O cardápio é variado: no Brasil já foram registrados bugios, maracanãs, morcegos, iguanas e teiús entre as presas.",
+      "longo": "Uma compilação de registros em cinco biomas brasileiros lista aves, mamíferos e lagartos entre as presas da jiboia. Ela é uma predadora de topo e come, em boa parte, o que está disponível no ambiente onde vive.",
+      "fontes": [
+        {
+          "titulo": "Biota Neotropica (Cabral et al., 2019)",
+          "url": "https://www.scielo.br/j/bn/a/sjsnxd7rsP8jSHyymq95njy/abstract/?lang=en"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "tabela 2 de Cabral et al. 2019: registros na Amazônia, Caatinga, Cerrado, Mata Atlântica e Pantanal, com Alouatta puruensis, Ara severus, Noctilio albiventris, Iguana iguana, Tupinambis teguixin; resumo: predadora de topo, dieta reflete a disponibilidade"
+      },
+      "id": "jiboia-10",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/361699183/large.jpg",
+          "alt": "Uma jiboia enrolada num galho alto de árvore, vista de baixo contra o céu, aperta uma ave de penas vermelhas, amarelas e verdes. O corpo cinza-acastanhado tem manchas escuras, entre folhas verdes.\n\nFoto: Mario Barroso (CC BY), via iNaturalist: https://www.inaturalist.org/observations/204620949"
+        },
+        "bluesky": {
+          "principal": "🐍 Jiboia\n🔬 Boa constrictor\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O cardápio é variado: no Brasil já foram registrados bugios, maracanãs, morcegos, iguanas e teiús entre as presas.",
+          "resposta": "📚 Fonte: Biota Neotropica (Cabral et al., 2019)\nhttps://www.scielo.br/j/bn/a/sjsnxd7rsP8jSHyymq95njy/abstract/?lang=en\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/32093\n📷 Mario Barroso (CC BY)"
+        },
+        "x": "🐍 Jiboia (Boa constrictor)\n\n💡 O cardápio é variado: no Brasil já foram registrados bugios, maracanãs, morcegos, iguanas e teiús entre as presas.",
+        "threads": "🐍 Jiboia\n🔬 Boa constrictor\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Uma compilação de registros em cinco biomas brasileiros lista aves, mamíferos e lagartos entre as presas da jiboia. Ela é uma predadora de topo e come, em boa parte, o que está disponível no ambiente onde vive.",
+        "mastodon": "🐍 Jiboia\n🔬 Boa constrictor\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Uma compilação de registros em cinco biomas brasileiros lista aves, mamíferos e lagartos entre as presas da jiboia. Ela é uma predadora de topo e come, em boa parte, o que está disponível no ambiente onde vive.\n\n#BiodiversidadeBrasileira #Répteis #Amazônia",
+        "instagram": "🐍 Jiboia\n🔬 Boa constrictor\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Uma compilação de registros em cinco biomas brasileiros lista aves, mamíferos e lagartos entre as presas da jiboia. Ela é uma predadora de topo e come, em boa parte, o que está disponível no ambiente onde vive.\n\n📚 Fontes:\nBiota Neotropica (Cabral et al., 2019): https://www.scielo.br/j/bn/a/sjsnxd7rsP8jSHyymq95njy/abstract/?lang=en\n📷 Mario Barroso (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Répteis #Amazônia"
+      }
+    },
+    {
+      "categoria": "aparencia",
+      "curto": "Os machos têm esporões perto da cauda maiores que os das fêmeas e os usam durante a corte.",
+      "longo": "Nas jiboias, as fêmeas costumam ser maiores que os machos. Já os machos têm a cauda proporcionalmente mais longa e esporões pélvicos maiores, que entram em ação na corte.",
+      "fontes": [
+        {
+          "titulo": "Animal Diversity Web (Univ. de Michigan)",
+          "url": "https://animaldiversity.org/accounts/Boa_constrictor/"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "ADW, Descrição física: fêmeas geralmente maiores; cauda dos machos proporcionalmente mais longa (hemipênis); esporões pélvicos maiores nos machos, usados na corte"
+      },
+      "id": "jiboia-11",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/611903753/large.jpg",
+          "alt": "Close da cabeça de uma jiboia acinzentada engolindo uma ave pela cabeça, com as patas da ave saindo da boca aberta. Ao redor há galhos secos e folhas caídas; ao fundo, parte do corpo com manchas avermelhadas.\n\nFoto: Reuber Brandão (CC BY), via iNaturalist: https://www.inaturalist.org/observations/336694663"
+        },
+        "bluesky": {
+          "principal": "🐍 Jiboia\n🔬 Boa constrictor\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Os machos têm esporões perto da cauda maiores que os das fêmeas e os usam durante a corte.",
+          "resposta": "📚 Fonte: Animal Diversity Web (Univ. de Michigan)\nhttps://animaldiversity.org/accounts/Boa_constrictor/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/32093\n📷 Reuber Brandão (CC BY)"
+        },
+        "x": "🐍 Jiboia (Boa constrictor)\n\n💡 Os machos têm esporões perto da cauda maiores que os das fêmeas e os usam durante a corte.",
+        "threads": "🐍 Jiboia\n🔬 Boa constrictor\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Nas jiboias, as fêmeas costumam ser maiores que os machos. Já os machos têm a cauda proporcionalmente mais longa e esporões pélvicos maiores, que entram em ação na corte.",
+        "mastodon": "🐍 Jiboia\n🔬 Boa constrictor\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Nas jiboias, as fêmeas costumam ser maiores que os machos. Já os machos têm a cauda proporcionalmente mais longa e esporões pélvicos maiores, que entram em ação na corte.\n\n#BiodiversidadeBrasileira #Répteis #Amazônia",
+        "instagram": "🐍 Jiboia\n🔬 Boa constrictor\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Nas jiboias, as fêmeas costumam ser maiores que os machos. Já os machos têm a cauda proporcionalmente mais longa e esporões pélvicos maiores, que entram em ação na corte.\n\n📚 Fontes:\nAnimal Diversity Web (Univ. de Michigan): https://animaldiversity.org/accounts/Boa_constrictor/\n📷 Reuber Brandão (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Répteis #Amazônia"
+      }
+    },
+    {
+      "categoria": "habitat",
+      "curto": "Vive em quase todos os biomas do Brasil, mas não aparece nas matas de araucária nem nos Pampas.",
+      "longo": "Segundo o Instituto Butantan, a jiboia ocorre na Amazônia, no Pantanal, no Cerrado, na Caatinga e na Mata Atlântica, em matas primárias e secundárias. Fora do Brasil, vai do México ao norte da Argentina.",
+      "fontes": [
+        {
+          "titulo": "National Geographic Brasil",
+          "url": "https://www.nationalgeographicbrasil.com/animais/2024/07/dia-mundial-das-cobras-conheca-4-fatos-sobre-as-jiboias"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "NatGeo Brasil (07/2024), citando o Butantan: cinco biomas, matas primárias e secundárias, ausente em matas de araucária e Pampas; distribuição do norte do México ao norte da Argentina"
+      },
+      "id": "jiboia-12",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/562435848/large.jpg",
+          "alt": "Uma jiboia enrolada sobre folhas secas no chão da mata, com a cabeça em primeiro plano. O corpo tem manchas claras em forma de sela sobre fundo marrom-escuro, e há plantas novas verdes ao redor.\n\nFoto: Patrick Delhalt (CC BY), via iNaturalist: https://www.inaturalist.org/observations/311559357"
+        },
+        "bluesky": {
+          "principal": "🐍 Jiboia\n🔬 Boa constrictor\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Vive em quase todos os biomas do Brasil, mas não aparece nas matas de araucária nem nos Pampas.",
+          "resposta": "📚 Fonte: National Geographic Brasil\nhttps://www.nationalgeographicbrasil.com/animais/2024/07/dia-mundial-das-cobras-conheca-4-fatos-sobre-as-jiboias\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/32093\n📷 Patrick Delhalt (CC BY)"
+        },
+        "x": "🐍 Jiboia (Boa constrictor)\n\n💡 Vive em quase todos os biomas do Brasil, mas não aparece nas matas de araucária nem nos Pampas.",
+        "threads": "🐍 Jiboia\n🔬 Boa constrictor\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Segundo o Instituto Butantan, a jiboia ocorre na Amazônia, no Pantanal, no Cerrado, na Caatinga e na Mata Atlântica, em matas primárias e secundárias. Fora do Brasil, vai do México ao norte da Argentina.",
+        "mastodon": "🐍 Jiboia\n🔬 Boa constrictor\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Segundo o Instituto Butantan, a jiboia ocorre na Amazônia, no Pantanal, no Cerrado, na Caatinga e na Mata Atlântica, em matas primárias e secundárias. Fora do Brasil, vai do México ao norte da Argentina.\n\n#BiodiversidadeBrasileira #Répteis #Amazônia",
+        "instagram": "🐍 Jiboia\n🔬 Boa constrictor\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Segundo o Instituto Butantan, a jiboia ocorre na Amazônia, no Pantanal, no Cerrado, na Caatinga e na Mata Atlântica, em matas primárias e secundárias. Fora do Brasil, vai do México ao norte da Argentina.\n\n📚 Fontes:\nNational Geographic Brasil: https://www.nationalgeographicbrasil.com/animais/2024/07/dia-mundial-das-cobras-conheca-4-fatos-sobre-as-jiboias\n📷 Patrick Delhalt (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Répteis #Amazônia"
+      }
+    },
+    {
+      "categoria": "conservacao",
+      "curto": "Atropelamentos matam jiboias: um estudo analisou sete delas mortas em rodovias perto de áreas protegidas no RN.",
+      "longo": "As cobras do estudo foram recolhidas em estradas vizinhas a unidades de conservação do semiárido potiguar. Mortes nas estradas, perda de habitat, perseguição e captura para o comércio de animais de estimação estão entre as ameaças à espécie.",
+      "fontes": [
+        {
+          "titulo": "Biota Neotropica (Cabral et al., 2019)",
+          "url": "https://www.scielo.br/j/bn/a/sjsnxd7rsP8jSHyymq95njy/abstract/?lang=en"
+        },
+        {
+          "titulo": "Animal Diversity Web (Univ. de Michigan)",
+          "url": "https://animaldiversity.org/accounts/Boa_constrictor/"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Cabral et al. 2019: 7 jiboias atropeladas em rodovias ao lado de UCs no RN; ADW, Conservação: comércio de pets, perseguição, perda de habitat e atropelamentos"
+      },
+      "id": "jiboia-13",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/361699183/large.jpg",
+          "alt": "Uma jiboia enrolada num galho alto de árvore, vista de baixo contra o céu, aperta uma ave de penas vermelhas, amarelas e verdes. O corpo cinza-acastanhado tem manchas escuras, entre folhas verdes.\n\nFoto: Mario Barroso (CC BY), via iNaturalist: https://www.inaturalist.org/observations/204620949"
+        },
+        "bluesky": {
+          "principal": "🐍 Jiboia\n🔬 Boa constrictor\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Atropelamentos matam jiboias: um estudo analisou sete delas mortas em rodovias perto de áreas protegidas no RN.",
+          "resposta": "📚 Fonte: Biota Neotropica (Cabral et al., 2019)\nhttps://www.scielo.br/j/bn/a/sjsnxd7rsP8jSHyymq95njy/abstract/?lang=en\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/32093\n📷 Mario Barroso (CC BY)"
+        },
+        "x": "🐍 Jiboia (Boa constrictor)\n\n💡 Atropelamentos matam jiboias: um estudo analisou sete delas mortas em rodovias perto de áreas protegidas no RN.",
+        "threads": "🐍 Jiboia\n🔬 Boa constrictor\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 As cobras do estudo foram recolhidas em estradas vizinhas a unidades de conservação do semiárido potiguar. Mortes nas estradas, perda de habitat, perseguição e captura para o comércio de animais de estimação estão entre as ameaças à espécie.",
+        "mastodon": "🐍 Jiboia\n🔬 Boa constrictor\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 As cobras do estudo foram recolhidas em estradas vizinhas a unidades de conservação do semiárido potiguar. Mortes nas estradas, perda de habitat, perseguição e captura para o comércio de animais de estimação estão entre as ameaças à espécie.\n\n#BiodiversidadeBrasileira #Répteis #Amazônia",
+        "instagram": "🐍 Jiboia\n🔬 Boa constrictor\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 As cobras do estudo foram recolhidas em estradas vizinhas a unidades de conservação do semiárido potiguar. Mortes nas estradas, perda de habitat, perseguição e captura para o comércio de animais de estimação estão entre as ameaças à espécie.\n\n📚 Fontes:\nBiota Neotropica (Cabral et al., 2019): https://www.scielo.br/j/bn/a/sjsnxd7rsP8jSHyymq95njy/abstract/?lang=en\nAnimal Diversity Web (Univ. de Michigan): https://animaldiversity.org/accounts/Boa_constrictor/\n📷 Mario Barroso (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Répteis #Amazônia"
+      }
+    },
+    {
+      "categoria": "comportamento",
+      "curto": "Costuma caçar de tocaia, parada às vezes em galhos, esperando a presa chegar perto.",
+      "longo": "A jiboia caça sobretudo por emboscada e só de vez em quando sai procurando presas. Mata por constrição, engole a presa inteira e leva de 4 a 6 dias para digerir uma refeição.",
+      "fontes": [
+        {
+          "titulo": "Animal Diversity Web (Univ. de Michigan)",
+          "url": "https://animaldiversity.org/accounts/Boa_constrictor/"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "ADW, Hábitos alimentares: caça de emboscada, inclusive de galhos, às vezes ativa; constrição; engole inteira; digestão de 4 a 6 dias"
+      },
+      "id": "jiboia-14",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/611903753/large.jpg",
+          "alt": "Close da cabeça de uma jiboia acinzentada engolindo uma ave pela cabeça, com as patas da ave saindo da boca aberta. Ao redor há galhos secos e folhas caídas; ao fundo, parte do corpo com manchas avermelhadas.\n\nFoto: Reuber Brandão (CC BY), via iNaturalist: https://www.inaturalist.org/observations/336694663"
+        },
+        "bluesky": {
+          "principal": "🐍 Jiboia\n🔬 Boa constrictor\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Costuma caçar de tocaia, parada às vezes em galhos, esperando a presa chegar perto.",
+          "resposta": "📚 Fonte: Animal Diversity Web (Univ. de Michigan)\nhttps://animaldiversity.org/accounts/Boa_constrictor/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/32093\n📷 Reuber Brandão (CC BY)"
+        },
+        "x": "🐍 Jiboia (Boa constrictor)\n\n💡 Costuma caçar de tocaia, parada às vezes em galhos, esperando a presa chegar perto.",
+        "threads": "🐍 Jiboia\n🔬 Boa constrictor\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A jiboia caça sobretudo por emboscada e só de vez em quando sai procurando presas. Mata por constrição, engole a presa inteira e leva de 4 a 6 dias para digerir uma refeição.",
+        "mastodon": "🐍 Jiboia\n🔬 Boa constrictor\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A jiboia caça sobretudo por emboscada e só de vez em quando sai procurando presas. Mata por constrição, engole a presa inteira e leva de 4 a 6 dias para digerir uma refeição.\n\n#BiodiversidadeBrasileira #Répteis #Amazônia",
+        "instagram": "🐍 Jiboia\n🔬 Boa constrictor\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A jiboia caça sobretudo por emboscada e só de vez em quando sai procurando presas. Mata por constrição, engole a presa inteira e leva de 4 a 6 dias para digerir uma refeição.\n\n📚 Fontes:\nAnimal Diversity Web (Univ. de Michigan): https://animaldiversity.org/accounts/Boa_constrictor/\n📷 Reuber Brandão (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Répteis #Amazônia"
+      }
+    },
+    {
+      "categoria": "reproducao",
+      "curto": "Nas boas brasileiras, entre elas a jiboia, os filhotes costumam nascer na primavera e no verão.",
+      "longo": "Um estudo com exemplares de museu das boas brasileiras, entre elas a jiboia, mostrou ciclos reprodutivos sazonais. As fêmeas têm ciclos que não são anuais, e os nascimentos se concentram na primavera e no verão.",
+      "fontes": [
+        {
+          "titulo": "South Am. J. Herpetology (Pizzatto & Marques, 2007)",
+          "url": "https://agris.fao.org/search/en/records/65de729e63b8185d9ca89145"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo de Pizzatto & Marques 2007 (SAJH 2(2): 107-122) no AGRIS: 11 táxons de boídeos brasileiros, ciclos das fêmeas não anuais e sazonais, nascimentos em geral na primavera-verão; o resumo trata do grupo, não só da jiboia | validador: curto reescrito para não repetir o jiboia-08 (reprodução a cada dois anos) e deixar claro que o dado é do grupo"
+      },
+      "id": "jiboia-15",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/562435848/large.jpg",
+          "alt": "Uma jiboia enrolada sobre folhas secas no chão da mata, com a cabeça em primeiro plano. O corpo tem manchas claras em forma de sela sobre fundo marrom-escuro, e há plantas novas verdes ao redor.\n\nFoto: Patrick Delhalt (CC BY), via iNaturalist: https://www.inaturalist.org/observations/311559357"
+        },
+        "bluesky": {
+          "principal": "🐍 Jiboia\n🔬 Boa constrictor\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Nas boas brasileiras, entre elas a jiboia, os filhotes costumam nascer na primavera e no verão.",
+          "resposta": "📚 Fonte: South Am. J. Herpetology (Pizzatto & Marques, 2007)\nhttps://agris.fao.org/search/en/records/65de729e63b8185d9ca89145\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/32093\n📷 Patrick Delhalt (CC BY)"
+        },
+        "x": "🐍 Jiboia (Boa constrictor)\n\n💡 Nas boas brasileiras, entre elas a jiboia, os filhotes costumam nascer na primavera e no verão.",
+        "threads": "🐍 Jiboia\n🔬 Boa constrictor\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Um estudo com exemplares de museu das boas brasileiras, entre elas a jiboia, mostrou ciclos reprodutivos sazonais. As fêmeas têm ciclos que não são anuais, e os nascimentos se concentram na primavera e no verão.",
+        "mastodon": "🐍 Jiboia\n🔬 Boa constrictor\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Um estudo com exemplares de museu das boas brasileiras, entre elas a jiboia, mostrou ciclos reprodutivos sazonais. As fêmeas têm ciclos que não são anuais, e os nascimentos se concentram na primavera e no verão.\n\n#BiodiversidadeBrasileira #Répteis #Amazônia",
+        "instagram": "🐍 Jiboia\n🔬 Boa constrictor\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Um estudo com exemplares de museu das boas brasileiras, entre elas a jiboia, mostrou ciclos reprodutivos sazonais. As fêmeas têm ciclos que não são anuais, e os nascimentos se concentram na primavera e no verão.\n\n📚 Fontes:\nSouth Am. J. Herpetology (Pizzatto & Marques, 2007): https://agris.fao.org/search/en/records/65de729e63b8185d9ca89145\n📷 Patrick Delhalt (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Répteis #Amazônia"
+      }
+    },
+    {
+      "categoria": "curiosidade",
+      "curto": "Não tem veneno nem presas para injetá-lo: a jiboia é uma serpente não peçonhenta.",
+      "longo": "Ela prende a presa com uma mordida e a mata pela pressão do corpo, antes de engoli-la inteira. Come principalmente pequenos mamíferos, inclusive morcegos, além de lagartos e aves.",
+      "fontes": [
+        {
+          "titulo": "National Geographic Brasil",
+          "url": "https://www.nationalgeographicbrasil.com/animais/2024/07/dia-mundial-das-cobras-conheca-4-fatos-sobre-as-jiboias"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "NatGeo Brasil citando o Butantan: não é venenosa, mata por constrição e engole a presa inteira; dieta de pequenos mamíferos (incluindo morcegos), lagartos e aves"
+      },
+      "id": "jiboia-16",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/361699183/large.jpg",
+          "alt": "Uma jiboia enrolada num galho alto de árvore, vista de baixo contra o céu, aperta uma ave de penas vermelhas, amarelas e verdes. O corpo cinza-acastanhado tem manchas escuras, entre folhas verdes.\n\nFoto: Mario Barroso (CC BY), via iNaturalist: https://www.inaturalist.org/observations/204620949"
+        },
+        "bluesky": {
+          "principal": "🐍 Jiboia\n🔬 Boa constrictor\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Não tem veneno nem presas para injetá-lo: a jiboia é uma serpente não peçonhenta.",
+          "resposta": "📚 Fonte: National Geographic Brasil\nhttps://www.nationalgeographicbrasil.com/animais/2024/07/dia-mundial-das-cobras-conheca-4-fatos-sobre-as-jiboias\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/32093\n📷 Mario Barroso (CC BY)"
+        },
+        "x": "🐍 Jiboia (Boa constrictor)\n\n💡 Não tem veneno nem presas para injetá-lo: a jiboia é uma serpente não peçonhenta.",
+        "threads": "🐍 Jiboia\n🔬 Boa constrictor\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Ela prende a presa com uma mordida e a mata pela pressão do corpo, antes de engoli-la inteira. Come principalmente pequenos mamíferos, inclusive morcegos, além de lagartos e aves.",
+        "mastodon": "🐍 Jiboia\n🔬 Boa constrictor\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Ela prende a presa com uma mordida e a mata pela pressão do corpo, antes de engoli-la inteira. Come principalmente pequenos mamíferos, inclusive morcegos, além de lagartos e aves.\n\n#BiodiversidadeBrasileira #Répteis #Amazônia",
+        "instagram": "🐍 Jiboia\n🔬 Boa constrictor\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Ela prende a presa com uma mordida e a mata pela pressão do corpo, antes de engoli-la inteira. Come principalmente pequenos mamíferos, inclusive morcegos, além de lagartos e aves.\n\n📚 Fontes:\nNational Geographic Brasil: https://www.nationalgeographicbrasil.com/animais/2024/07/dia-mundial-das-cobras-conheca-4-fatos-sobre-as-jiboias\n📷 Mario Barroso (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Répteis #Amazônia"
+      }
+    },
+    {
+      "categoria": "recorde",
+      "curto": "Na natureza, uma jiboia vive em média uns 20 anos, e há relatos de até 30.",
+      "longo": "Em cativeiro, costuma viver de 25 a 35 anos, com registro de até 40. Os adultos em geral medem de 2 a 3 metros, e o maior tamanho registrado passa um pouco dos 4 metros.",
+      "fontes": [
+        {
+          "titulo": "Animal Diversity Web (Univ. de Michigan)",
+          "url": "https://animaldiversity.org/accounts/Boa_constrictor/"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "ADW: longevidade média ~20 anos na natureza (até 30), 25-35 em cativeiro (até 40); adultos de 2-3 m, máximo pouco acima de 4 m"
+      },
+      "id": "jiboia-17",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/611903753/large.jpg",
+          "alt": "Close da cabeça de uma jiboia acinzentada engolindo uma ave pela cabeça, com as patas da ave saindo da boca aberta. Ao redor há galhos secos e folhas caídas; ao fundo, parte do corpo com manchas avermelhadas.\n\nFoto: Reuber Brandão (CC BY), via iNaturalist: https://www.inaturalist.org/observations/336694663"
+        },
+        "bluesky": {
+          "principal": "🐍 Jiboia\n🔬 Boa constrictor\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Na natureza, uma jiboia vive em média uns 20 anos, e há relatos de até 30.",
+          "resposta": "📚 Fonte: Animal Diversity Web (Univ. de Michigan)\nhttps://animaldiversity.org/accounts/Boa_constrictor/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/32093\n📷 Reuber Brandão (CC BY)"
+        },
+        "x": "🐍 Jiboia (Boa constrictor)\n\n💡 Na natureza, uma jiboia vive em média uns 20 anos, e há relatos de até 30.",
+        "threads": "🐍 Jiboia\n🔬 Boa constrictor\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Em cativeiro, costuma viver de 25 a 35 anos, com registro de até 40. Os adultos em geral medem de 2 a 3 metros, e o maior tamanho registrado passa um pouco dos 4 metros.",
+        "mastodon": "🐍 Jiboia\n🔬 Boa constrictor\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Em cativeiro, costuma viver de 25 a 35 anos, com registro de até 40. Os adultos em geral medem de 2 a 3 metros, e o maior tamanho registrado passa um pouco dos 4 metros.\n\n#BiodiversidadeBrasileira #Répteis #Amazônia",
+        "instagram": "🐍 Jiboia\n🔬 Boa constrictor\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Em cativeiro, costuma viver de 25 a 35 anos, com registro de até 40. Os adultos em geral medem de 2 a 3 metros, e o maior tamanho registrado passa um pouco dos 4 metros.\n\n📚 Fontes:\nAnimal Diversity Web (Univ. de Michigan): https://animaldiversity.org/accounts/Boa_constrictor/\n📷 Reuber Brandão (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Répteis #Amazônia"
+      }
+    },
+    {
+      "categoria": "conservacao",
+      "curto": "No Brasil ela não está ameaçada, mas o comércio internacional da espécie é controlado pela convenção CITES.",
+      "longo": "Na avaliação nacional do ICMBio, a jiboia é Pouco Preocupante. Ainda assim, a maioria das populações está no Apêndice II da CITES, a convenção que regula o comércio internacional de animais e plantas silvestres, por causa da procura como animal de estimação.",
+      "fontes": [
+        {
+          "titulo": "ICMBio – Livro Vermelho (via SiBBr)",
+          "url": "https://specieslist.sibbr.gov.br/speciesListItem/list/drt1572557301581"
+        },
+        {
+          "titulo": "Animal Diversity Web (Univ. de Michigan)",
+          "url": "https://animaldiversity.org/accounts/Boa_constrictor/"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "LC (2013) no cache local da lista do SiBBr (drt1572557301581); ADW, Conservação: maioria das populações no Apêndice II da CITES (occidentalis no I), ameaça da coleta para o comércio de pets"
+      },
+      "id": "jiboia-18",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/562435848/large.jpg",
+          "alt": "Uma jiboia enrolada sobre folhas secas no chão da mata, com a cabeça em primeiro plano. O corpo tem manchas claras em forma de sela sobre fundo marrom-escuro, e há plantas novas verdes ao redor.\n\nFoto: Patrick Delhalt (CC BY), via iNaturalist: https://www.inaturalist.org/observations/311559357"
+        },
+        "bluesky": {
+          "principal": "🐍 Jiboia\n🔬 Boa constrictor\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 No Brasil ela não está ameaçada, mas o comércio internacional da espécie é controlado pela convenção CITES.",
+          "resposta": "📚 Fonte: ICMBio – Livro Vermelho (via SiBBr)\nhttps://specieslist.sibbr.gov.br/speciesListItem/list/drt1572557301581\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/32093\n📷 Patrick Delhalt (CC BY)"
+        },
+        "x": "🐍 Jiboia (Boa constrictor)\n\n💡 No Brasil ela não está ameaçada, mas o comércio internacional da espécie é controlado pela convenção CITES.",
+        "threads": "🐍 Jiboia\n🔬 Boa constrictor\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Na avaliação nacional do ICMBio, a jiboia é Pouco Preocupante. Ainda assim, a maioria das populações está no Apêndice II da CITES, a convenção que regula o comércio internacional de animais e plantas silvestres, por causa da procura como animal de estimação.",
+        "mastodon": "🐍 Jiboia\n🔬 Boa constrictor\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Na avaliação nacional do ICMBio, a jiboia é Pouco Preocupante. Ainda assim, a maioria das populações está no Apêndice II da CITES, a convenção que regula o comércio internacional de animais e plantas silvestres, por causa da procura como animal de estimação.\n\n#BiodiversidadeBrasileira #Répteis #Amazônia",
+        "instagram": "🐍 Jiboia\n🔬 Boa constrictor\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Na avaliação nacional do ICMBio, a jiboia é Pouco Preocupante. Ainda assim, a maioria das populações está no Apêndice II da CITES, a convenção que regula o comércio internacional de animais e plantas silvestres, por causa da procura como animal de estimação.\n\n📚 Fontes:\nICMBio – Livro Vermelho (via SiBBr): https://specieslist.sibbr.gov.br/speciesListItem/list/drt1572557301581\nAnimal Diversity Web (Univ. de Michigan): https://animaldiversity.org/accounts/Boa_constrictor/\n📷 Patrick Delhalt (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Répteis #Amazônia"
+      }
+    },
+    {
+      "categoria": "comportamento",
+      "curto": "Perto de trocar de pele, a visão fica turva e ela pode passar vários dias quase sem se mexer.",
+      "longo": "A jiboia troca de pele de tempos em tempos e, nesse período, fica inativa por alguns dias, com a visão embaçada. É um animal solitário e mais ativo à noite e ao entardecer; em dias frios, costuma tomar sol.",
+      "fontes": [
+        {
+          "titulo": "Animal Diversity Web (Univ. de Michigan)",
+          "url": "https://animaldiversity.org/accounts/Boa_constrictor/"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "ADW, Comportamento: solitária, noturna/crepuscular, toma sol no frio, muda periódica com inatividade de vários dias e visão turva"
+      },
+      "id": "jiboia-19",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/361699183/large.jpg",
+          "alt": "Uma jiboia enrolada num galho alto de árvore, vista de baixo contra o céu, aperta uma ave de penas vermelhas, amarelas e verdes. O corpo cinza-acastanhado tem manchas escuras, entre folhas verdes.\n\nFoto: Mario Barroso (CC BY), via iNaturalist: https://www.inaturalist.org/observations/204620949"
+        },
+        "bluesky": {
+          "principal": "🐍 Jiboia\n🔬 Boa constrictor\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Perto de trocar de pele, a visão fica turva e ela pode passar vários dias quase sem se mexer.",
+          "resposta": "📚 Fonte: Animal Diversity Web (Univ. de Michigan)\nhttps://animaldiversity.org/accounts/Boa_constrictor/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/32093\n📷 Mario Barroso (CC BY)"
+        },
+        "x": "🐍 Jiboia (Boa constrictor)\n\n💡 Perto de trocar de pele, a visão fica turva e ela pode passar vários dias quase sem se mexer.",
+        "threads": "🐍 Jiboia\n🔬 Boa constrictor\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A jiboia troca de pele de tempos em tempos e, nesse período, fica inativa por alguns dias, com a visão embaçada. É um animal solitário e mais ativo à noite e ao entardecer; em dias frios, costuma tomar sol.",
+        "mastodon": "🐍 Jiboia\n🔬 Boa constrictor\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A jiboia troca de pele de tempos em tempos e, nesse período, fica inativa por alguns dias, com a visão embaçada. É um animal solitário e mais ativo à noite e ao entardecer; em dias frios, costuma tomar sol.\n\n#BiodiversidadeBrasileira #Répteis #Amazônia",
+        "instagram": "🐍 Jiboia\n🔬 Boa constrictor\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A jiboia troca de pele de tempos em tempos e, nesse período, fica inativa por alguns dias, com a visão embaçada. É um animal solitário e mais ativo à noite e ao entardecer; em dias frios, costuma tomar sol.\n\n📚 Fontes:\nAnimal Diversity Web (Univ. de Michigan): https://animaldiversity.org/accounts/Boa_constrictor/\n📷 Mario Barroso (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Répteis #Amazônia"
+      }
+    },
+    {
+      "categoria": "como-ajudar",
+      "curto": "Viu um bicho atropelado na estrada? Registre no app gratuito Urubu e ajude a mapear onde a fauna mais morre.",
+      "longo": "O Sistema Urubu, do Centro Brasileiro de Estudos em Ecologia de Estradas (UFLA), reúne fotos de animais mortos em rodovias enviadas por qualquer pessoa. Os dados já são usados para estimar o risco de colisão com animais em cada quilômetro de estrada.",
+      "fontes": [
+        {
+          "titulo": "Revista Pesquisa FAPESP",
+          "url": "https://revistapesquisa.fapesp.br/animais-na-pista/"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Pesquisa FAPESP, 'Animais na pista': app gratuito do CBEE/UFLA, usuário fotografa e envia o animal atropelado; Urubu Safe estima a probabilidade de colisão por km. A ligação com a jiboia vem do fato de atropelamentos (Cabral et al. 2019)"
+      },
+      "id": "jiboia-20",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/611903753/large.jpg",
+          "alt": "Close da cabeça de uma jiboia acinzentada engolindo uma ave pela cabeça, com as patas da ave saindo da boca aberta. Ao redor há galhos secos e folhas caídas; ao fundo, parte do corpo com manchas avermelhadas.\n\nFoto: Reuber Brandão (CC BY), via iNaturalist: https://www.inaturalist.org/observations/336694663"
+        },
+        "bluesky": {
+          "principal": "🐍 Jiboia\n🔬 Boa constrictor\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Viu um bicho atropelado na estrada? Registre no app gratuito Urubu e ajude a mapear onde a fauna mais morre.",
+          "resposta": "📚 Fonte: Revista Pesquisa FAPESP\nhttps://revistapesquisa.fapesp.br/animais-na-pista/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/32093\n📷 Reuber Brandão (CC BY)"
+        },
+        "x": "🐍 Jiboia (Boa constrictor)\n\n💡 Viu um bicho atropelado na estrada? Registre no app gratuito Urubu e ajude a mapear onde a fauna mais morre.",
+        "threads": "🐍 Jiboia\n🔬 Boa constrictor\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O Sistema Urubu, do Centro Brasileiro de Estudos em Ecologia de Estradas (UFLA), reúne fotos de animais mortos em rodovias enviadas por qualquer pessoa. Os dados já são usados para estimar o risco de colisão com animais em cada quilômetro de estrada.",
+        "mastodon": "🐍 Jiboia\n🔬 Boa constrictor\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O Sistema Urubu, do Centro Brasileiro de Estudos em Ecologia de Estradas (UFLA), reúne fotos de animais mortos em rodovias enviadas por qualquer pessoa. Os dados já são usados para estimar o risco de colisão com animais em cada quilômetro de estrada.\n\n#BiodiversidadeBrasileira #Répteis #Amazônia",
+        "instagram": "🐍 Jiboia\n🔬 Boa constrictor\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O Sistema Urubu, do Centro Brasileiro de Estudos em Ecologia de Estradas (UFLA), reúne fotos de animais mortos em rodovias enviadas por qualquer pessoa. Os dados já são usados para estimar o risco de colisão com animais em cada quilômetro de estrada.\n\n📚 Fontes:\nRevista Pesquisa FAPESP: https://revistapesquisa.fapesp.br/animais-na-pista/\n📷 Reuber Brandão (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Répteis #Amazônia"
+      }
+    }
+  ],
+  "atualizado_em": "2026-12-10",
+  "inaturalist_taxon_id": 32093,
+  "ids": {
+    "jbrj": "66664",
+    "inaturalist": 32093,
+    "wikidata": "Q215388"
+  },
+  "ficha": {
+    "medidas": [
+      {
+        "atributo": "peso",
+        "valor": 3.53,
+        "unidade": "kg",
+        "fontes": [
+          {
+            "titulo": "AnAge",
+            "url": "https://genomics.senescence.info/species/dataset.zip",
+            "licenca": "CC BY 3.0 (termos do HAGR: livre para qualquer fim, citando o HAGR)",
+            "versao": "Build 15 (03/07/2023)"
+          }
+        ],
+        "origem": "base"
+      },
+      {
+        "atributo": "peso_maximo",
+        "valor": 19.25,
+        "unidade": "kg",
+        "nota": "estimada por equação alométrica comprimento→massa (Feldman et al. 2016, equação de Boidae); não é pesagem",
+        "fontes": [
+          {
+            "titulo": "SquamBase",
+            "url": "https://doi.org/10.5061/dryad.76hdr7t3b",
+            "licenca": "CC0 1.0 (Dryad/Zenodo)",
+            "versao": "1.0 (Dryad, 31/01/2024; cópia no Zenodo 10602503)"
+          }
+        ],
+        "origem": "base"
+      },
+      {
+        "atributo": "comprimento",
+        "valor": 364,
+        "unidade": "cm",
+        "nota": "convertido de mm",
+        "fontes": [
+          {
+            "titulo": "SquamBase",
+            "url": "https://doi.org/10.5061/dryad.76hdr7t3b",
+            "licenca": "CC0 1.0 (Dryad/Zenodo)",
+            "versao": "1.0 (Dryad, 31/01/2024; cópia no Zenodo 10602503)"
+          }
+        ],
+        "origem": "base"
+      },
+      {
+        "atributo": "longevidade",
+        "valor": 40.4,
+        "unidade": "anos",
+        "nota": "origem do registro: cativeiro; qualidade dos dados aceitável; amostra grande",
+        "fontes": [
+          {
+            "titulo": "AnAge",
+            "url": "https://genomics.senescence.info/species/dataset.zip",
+            "licenca": "CC BY 3.0 (termos do HAGR: livre para qualquer fim, citando o HAGR)",
+            "versao": "Build 15 (03/07/2023)"
+          }
+        ],
+        "origem": "base"
+      },
+      {
+        "atributo": "incubacao",
+        "valor": 125,
+        "unidade": "dias",
+        "fontes": [
+          {
+            "titulo": "AnAge",
+            "url": "https://genomics.senescence.info/species/dataset.zip",
+            "licenca": "CC BY 3.0 (termos do HAGR: livre para qualquer fim, citando o HAGR)",
+            "versao": "Build 15 (03/07/2023)"
+          }
+        ],
+        "origem": "base"
+      },
+      {
+        "atributo": "filhotes_por_ninhada",
+        "valor": 35,
+        "unidade": "filhotes ou ovos por ninhada",
+        "fontes": [
+          {
+            "titulo": "AnAge",
+            "url": "https://genomics.senescence.info/species/dataset.zip",
+            "licenca": "CC BY 3.0 (termos do HAGR: livre para qualquer fim, citando o HAGR)",
+            "versao": "Build 15 (03/07/2023)"
+          }
+        ],
+        "origem": "base"
+      }
+    ],
+    "dieta": {
+      "valor": "carnívoro",
+      "fontes": [
+        {
+          "titulo": "SquamBase",
+          "url": "https://doi.org/10.5061/dryad.76hdr7t3b",
+          "licenca": "CC0 1.0 (Dryad/Zenodo)",
+          "versao": "1.0 (Dryad, 31/01/2024; cópia no Zenodo 10602503)"
+        }
+      ],
+      "origem": "base"
+    },
+    "habitat": {
+      "valor": "outro",
+      "fontes": [
+        {
+          "titulo": "SeaLifeBase",
+          "url": "https://huggingface.co/datasets/cboettig/fishbase",
+          "licenca": "CC BY-NC 4.0 (uso não comercial; FishBase.org Team / SeaLifeBase)",
+          "versao": "v24.07 (instantâneo de jul/2024, CSV do rfishbase no Hugging Face; a v25.04 só existe em parquet)"
+        }
+      ],
+      "origem": "base"
+    },
+    "atividade": {
+      "valor": "catemeral",
+      "fontes": [
+        {
+          "titulo": "SquamBase",
+          "url": "https://doi.org/10.5061/dryad.76hdr7t3b",
+          "licenca": "CC0 1.0 (Dryad/Zenodo)",
+          "versao": "1.0 (Dryad, 31/01/2024; cópia no Zenodo 10602503)"
+        }
+      ],
+      "nota": "catemeral na fonte: ativo de dia e de noite",
+      "origem": "base"
+    },
+    "verificacao": {
+      "status": "pendente",
+      "nota": "Preenchida por script (lotes/enriquecer.mjs) a partir de fontes/base/atributos.jsonl; valores das bases citadas, ainda não conferidos.",
+      "origem": "base"
+    }
+  }
+}

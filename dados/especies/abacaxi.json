@@ -1,0 +1,624 @@
+{
+  "id": "abacaxi",
+  "nome": "abacaxi",
+  "artigo": "o",
+  "cientifico": "Ananas comosus",
+  "grupo": "planta",
+  "emoji": "🍍",
+  "tipo": "conhecida",
+  "outros_nomes": [
+    "ananás",
+    "abacaxizeiro",
+    "curauá (variedade erectifolius)"
+  ],
+  "biomas": [
+    "Amazônia",
+    "Caatinga",
+    "Cerrado",
+    "Mata Atlântica",
+    "Pampa",
+    "Pantanal"
+  ],
+  "endemica_brasil": false,
+  "status_brasil": {
+    "sigla": "NE",
+    "fonte": {
+      "titulo": "Portaria GM/MMA 1.783/2026",
+      "url": "https://dados.mma.gov.br/dataset/41a79b71-445f-4a6a-8c70-d46af991292a/resource/c724ad59-cf6d-4cf8-a513-997e927260e2/download/portaria_gm_mma_1783_2026_dou.pdf"
+    },
+    "nota": "Não consta da lista nacional da flora ameaçada (Portaria GM/MMA 1.783/2026, de 26/10/2026, que revogou a 148/2022; conferido no texto do PDF, sem Ananas). Não achei avaliação do CNCFlora, por isso NE. Nome aceito Ananas comosus (L.) Merril, nativa, não endêmica, e domínios (Amazônia, Caatinga, Cerrado, Mata Atlântica, Pampa, Pantanal) pelo recorte local da Flora e Funga do Brasil (FB16574, fontes/base/jbrj.jsonl); a ficha on-line ficou bloqueada (Anubis). Os domínios incluem plantas cultivadas e \"área antrópica\"; a Embrapa (Documentos 146) confirma populações em habitats naturais no Brasil."
+  },
+  "inaturalist_taxon_id": 122965,
+  "fotos": [
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/271955302/large.jpeg",
+      "autor": "Daniel Dias",
+      "licenca": "cc-by-sa",
+      "link": "https://www.inaturalist.org/observations/157277265",
+      "largura": 1746,
+      "altura": 1746,
+      "descricao": "Um abacaxi pequeno e rosado, ainda verde no centro dos gomos, cresce no meio de folhas longas e arroxeadas com espinhos nas bordas. Em volta há mato e galhos secos."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/609321312/large.jpg",
+      "autor": "Júlio Castellain",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/335414495",
+      "largura": 1536,
+      "altura": 2048,
+      "descricao": "Um abacaxi pequeno e escuro, quase preto, com uma coroa de folhas cinza-esverdeadas no alto, cercado por folhagem verde."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/385356550/large.jpeg",
+      "autor": "Thomaz Ricardo Favreto Sinani",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/217806653",
+      "largura": 2048,
+      "altura": 2048,
+      "descricao": "Um abacaxi silvestre em formação, cor-de-rosa e com pequenas flores lilases saindo entre os gomos espinhosos. O fundo tem folhas compridas desfocadas."
+    }
+  ],
+  "fatos": [
+    {
+      "id": "abacaxi-01",
+      "categoria": "aparencia",
+      "curto": "Um abacaxi não é um fruto só: é a união de muitos frutinhos com as brácteas e o eixo da inflorescência.",
+      "longo": "Esse tipo de fruto se chama sincarpo. É o que separa o gênero Ananas das outras bromélias, que têm frutos soltos uns dos outros.",
+      "fontes": [
+        {
+          "titulo": "Embrapa Mandioca e Fruticultura",
+          "url": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/653901/1/documento146.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "humano",
+        "nota": "Conferido pelo usuário em 10/12/2026 (revisão por sessões).",
+        "nota_agente": "Embrapa Documentos 146 (2004), Classificação botânica: fruto sincarpo formado pela coalescência dos frutos individuais, brácteas e eixo (Coppens d’Eeckenbrugge & Leal 2002)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/271955302/large.jpeg",
+          "alt": "Um abacaxi pequeno e rosado, ainda verde no centro dos gomos, cresce no meio de folhas longas e arroxeadas com espinhos nas bordas. Em volta há mato e galhos secos.\n\nFoto: Daniel Dias (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/157277265"
+        },
+        "bluesky": {
+          "principal": "🍍 Abacaxi\n🔬 Ananas comosus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Um abacaxi não é um fruto só: é a união de muitos frutinhos com as brácteas e o eixo da inflorescência.",
+          "resposta": "📚 Fonte: Embrapa Mandioca e Fruticultura\nhttps://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/653901/1/documento146.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/122965\n📷 Daniel Dias (CC BY-SA)"
+        },
+        "x": "🍍 Abacaxi (Ananas comosus)\n\n💡 Um abacaxi não é um fruto só: é a união de muitos frutinhos com as brácteas e o eixo da inflorescência.",
+        "threads": "🍍 Abacaxi\n🔬 Ananas comosus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Esse tipo de fruto se chama sincarpo. É o que separa o gênero Ananas das outras bromélias, que têm frutos soltos uns dos outros.",
+        "mastodon": "🍍 Abacaxi\n🔬 Ananas comosus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Esse tipo de fruto se chama sincarpo. É o que separa o gênero Ananas das outras bromélias, que têm frutos soltos uns dos outros.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🍍 Abacaxi\n🔬 Ananas comosus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Esse tipo de fruto se chama sincarpo. É o que separa o gênero Ananas das outras bromélias, que têm frutos soltos uns dos outros.\n\n📚 Fontes:\nEmbrapa Mandioca e Fruticultura: https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/653901/1/documento146.pdf\n📷 Daniel Dias (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "abacaxi-02",
+      "categoria": "recorde",
+      "curto": "É a lavoura mais valiosa entre as plantas com fotossíntese CAM, um jeito de fazer fotossíntese que gasta pouca água.",
+      "longo": "O abacaxi também é a segunda fruta tropical mais importante do mundo, segundo o estudo que sequenciou o genoma dele em 2015.",
+      "fontes": [
+        {
+          "titulo": "Nature Genetics (Ming et al., 2015)",
+          "url": "https://europepmc.org/article/MED/26523774"
+        }
+      ],
+      "verificacao": {
+        "status": "pendente",
+        "nota": "Correção pedida pelo usuário em 10/12/2026: sobre ela ser a segunda fruta tropical mais importante do mundo, achei citações de compararem com banana e manga, ser \"a mais importante do mundo\" eh muito subjetivo, podemos averigurar outras listagem e como fazem esses ranks, mas podemos deixar o fato como vindo desse artigo, mesmo tendo outras medidas.",
+        "nota_agente": "Ming et al. 2015, Nature Genetics, resumo (Europe PMC): \"most economically valuable crop possessing CAM\", alta eficiência no uso da água, \"second most important tropical fruit\""
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/609321312/large.jpg",
+          "alt": "Um abacaxi pequeno e escuro, quase preto, com uma coroa de folhas cinza-esverdeadas no alto, cercado por folhagem verde.\n\nFoto: Júlio Castellain (CC BY), via iNaturalist: https://www.inaturalist.org/observations/335414495"
+        },
+        "bluesky": {
+          "principal": "🍍 Abacaxi\n🔬 Ananas comosus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 É a lavoura mais valiosa entre as plantas com fotossíntese CAM, um jeito de fazer fotossíntese que gasta pouca água.",
+          "resposta": "📚 Fonte: Nature Genetics (Ming et al., 2015)\nhttps://europepmc.org/article/MED/26523774\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/122965\n📷 Júlio Castellain (CC BY)"
+        },
+        "x": "🍍 Abacaxi (Ananas comosus)\n\n💡 É a lavoura mais valiosa entre as plantas com fotossíntese CAM, um jeito de fazer fotossíntese que gasta pouca água.",
+        "threads": "🍍 Abacaxi\n🔬 Ananas comosus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 O abacaxi também é a segunda fruta tropical mais importante do mundo, segundo o estudo que sequenciou o genoma dele em 2015.",
+        "mastodon": "🍍 Abacaxi\n🔬 Ananas comosus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 O abacaxi também é a segunda fruta tropical mais importante do mundo, segundo o estudo que sequenciou o genoma dele em 2015.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🍍 Abacaxi\n🔬 Ananas comosus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 O abacaxi também é a segunda fruta tropical mais importante do mundo, segundo o estudo que sequenciou o genoma dele em 2015.\n\n📚 Fontes:\nNature Genetics (Ming et al., 2015): https://europepmc.org/article/MED/26523774\n📷 Júlio Castellain (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "abacaxi-03",
+      "categoria": "cultura",
+      "curto": "\"Ananá\" era o nome tupi-guarani dado ao abacaxi pelos indígenas do Brasil na época da chegada dos europeus.",
+      "longo": "O nome também servia para outras espécies de Ananas e para algumas bromélias do gênero Bromelia. Do mesmo nome vem a palavra ananás.",
+      "fontes": [
+        {
+          "titulo": "ESALQ/USP – Dicionário de plantas",
+          "url": "https://www.esalq.usp.br/d-plant/node/1256"
+        }
+      ],
+      "verificacao": {
+        "status": "pendente",
+        "nota": "Correção pedida pelo usuário em 10/12/2026: abri o site da esalq e vi q a definição nao traz fontes, dei uma pesquisada e achei outros links q trazem mais info sobre isso:\nhttps://historiadaplanta.com/abacaxi-ananas-comosus/\nhttps://www.dicionarioetimologico.com.br/abacaxi/\nhttps://www.instagram.com/reel/C3A-WsuR_jn/\nhttps://abrafrutas.org/abacaxi/\nhttps://www.blogs.unicamp.br/linguistica/2018/02/23/anhanguera-abacaxi-tiete-contribuicao-das-linguas-indigenas-para-o-portugues-que-falamos-hoje/\nentao o fato de falaram de ser do descobrimento eh mt dificil de validar sem fontes validadas da epoca, entao prefiro ver o q tem de registro de indigenas e outros locais.\no curioso eh q estou achando outras fontes de dados para plantas e origem de palavras que poderão ser usados para outras especies tambem.",
+        "nota_agente": "ESALQ/USP, dicionário de plantas, verbete ANANÁ 1: designação tupi-guarani dada pelos índios do Brasil ao tempo do Descobrimento; também outras Ananas e Bromelia"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/385356550/large.jpeg",
+          "alt": "Um abacaxi silvestre em formação, cor-de-rosa e com pequenas flores lilases saindo entre os gomos espinhosos. O fundo tem folhas compridas desfocadas.\n\nFoto: Thomaz Ricardo Favreto Sinani (CC BY), via iNaturalist: https://www.inaturalist.org/observations/217806653"
+        },
+        "bluesky": {
+          "principal": "🍍 Abacaxi\n🔬 Ananas comosus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 \"Ananá\" era o nome tupi-guarani dado ao abacaxi pelos indígenas do Brasil na época da chegada dos europeus.",
+          "resposta": "📚 Fonte: ESALQ/USP – Dicionário de plantas\nhttps://www.esalq.usp.br/d-plant/node/1256\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/122965\n📷 Thomaz Ricardo Favreto Sinani (CC BY)"
+        },
+        "x": "🍍 Abacaxi (Ananas comosus)\n\n💡 \"Ananá\" era o nome tupi-guarani dado ao abacaxi pelos indígenas do Brasil na época da chegada dos europeus.",
+        "threads": "🍍 Abacaxi\n🔬 Ananas comosus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 O nome também servia para outras espécies de Ananas e para algumas bromélias do gênero Bromelia. Do mesmo nome vem a palavra ananás.",
+        "mastodon": "🍍 Abacaxi\n🔬 Ananas comosus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 O nome também servia para outras espécies de Ananas e para algumas bromélias do gênero Bromelia. Do mesmo nome vem a palavra ananás.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🍍 Abacaxi\n🔬 Ananas comosus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 O nome também servia para outras espécies de Ananas e para algumas bromélias do gênero Bromelia. Do mesmo nome vem a palavra ananás.\n\n📚 Fontes:\nESALQ/USP – Dicionário de plantas: https://www.esalq.usp.br/d-plant/node/1256\n📷 Thomaz Ricardo Favreto Sinani (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "abacaxi-04",
+      "categoria": "curiosidade",
+      "curto": "O curauá, uma bromélia amazônica da mesma espécie do abacaxi, dá uma fibra leve usada em peças de carro.",
+      "longo": "A fibra já foi usada em partes internas de portas e tampas de porta-malas, e testada em maçanetas e botões de painel. É mais leve que a fibra de vidro e pode ser reciclada.",
+      "fontes": [
+        {
+          "titulo": "Revista Pesquisa FAPESP",
+          "url": "https://revistapesquisa.fapesp.br/leve-e-resistente/"
+        },
+        {
+          "titulo": "Embrapa Mandioca e Fruticultura",
+          "url": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/653901/1/documento146.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Pesquisa FAPESP ed. 141 (nov/2007): curauá (Ananas erectifolius), fibra leve e resistente, usos em automóveis, reciclagem térmica; Embrapa Documentos 146: Ananas comosus var. erectifolius é uma das cinco variedades botânicas da espécie"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/271955302/large.jpeg",
+          "alt": "Um abacaxi pequeno e rosado, ainda verde no centro dos gomos, cresce no meio de folhas longas e arroxeadas com espinhos nas bordas. Em volta há mato e galhos secos.\n\nFoto: Daniel Dias (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/157277265"
+        },
+        "bluesky": {
+          "principal": "🍍 Abacaxi\n🔬 Ananas comosus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 O curauá, uma bromélia amazônica da mesma espécie do abacaxi, dá uma fibra leve usada em peças de carro.",
+          "resposta": "📚 Fonte: Revista Pesquisa FAPESP\nhttps://revistapesquisa.fapesp.br/leve-e-resistente/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/122965\n📷 Daniel Dias (CC BY-SA)"
+        },
+        "x": "🍍 Abacaxi (Ananas comosus)\n\n💡 O curauá, uma bromélia amazônica da mesma espécie do abacaxi, dá uma fibra leve usada em peças de carro.",
+        "threads": "🍍 Abacaxi\n🔬 Ananas comosus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 A fibra já foi usada em partes internas de portas e tampas de porta-malas, e testada em maçanetas e botões de painel. É mais leve que a fibra de vidro e pode ser reciclada.",
+        "mastodon": "🍍 Abacaxi\n🔬 Ananas comosus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 A fibra já foi usada em partes internas de portas e tampas de porta-malas, e testada em maçanetas e botões de painel. É mais leve que a fibra de vidro e pode ser reciclada.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🍍 Abacaxi\n🔬 Ananas comosus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 A fibra já foi usada em partes internas de portas e tampas de porta-malas, e testada em maçanetas e botões de painel. É mais leve que a fibra de vidro e pode ser reciclada.\n\n📚 Fontes:\nRevista Pesquisa FAPESP: https://revistapesquisa.fapesp.br/leve-e-resistente/\nEmbrapa Mandioca e Fruticultura: https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/653901/1/documento146.pdf\n📷 Daniel Dias (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "abacaxi-05",
+      "categoria": "ciencia",
+      "curto": "O genoma mostrou que a fotossíntese econômica do abacaxi surgiu reaproveitando genes antigos, ligados ao relógio biológico.",
+      "longo": "Os genes da via CAM variam ao longo do dia e da noite e têm trechos de controle parecidos com os de genes do relógio circadiano. A via não veio de genes novos duplicados, e sim de genes que já existiam com nova regulação.",
+      "fontes": [
+        {
+          "titulo": "Nature Genetics (Ming et al., 2015)",
+          "url": "https://europepmc.org/article/MED/26523774"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Ming et al. 2015, resumo: transição de C3 para CAM, expressão diária dos genes CAM, elementos cis ligados ao relógio circadiano, neofuncionalização regulatória de genes preexistentes"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/609321312/large.jpg",
+          "alt": "Um abacaxi pequeno e escuro, quase preto, com uma coroa de folhas cinza-esverdeadas no alto, cercado por folhagem verde.\n\nFoto: Júlio Castellain (CC BY), via iNaturalist: https://www.inaturalist.org/observations/335414495"
+        },
+        "bluesky": {
+          "principal": "🍍 Abacaxi\n🔬 Ananas comosus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 O genoma mostrou que a fotossíntese econômica do abacaxi surgiu reaproveitando genes antigos, ligados ao relógio biológico.",
+          "resposta": "📚 Fonte: Nature Genetics (Ming et al., 2015)\nhttps://europepmc.org/article/MED/26523774\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/122965\n📷 Júlio Castellain (CC BY)"
+        },
+        "x": "🍍 Abacaxi (Ananas comosus)\n\n💡 O genoma mostrou que a fotossíntese econômica do abacaxi surgiu reaproveitando genes antigos, ligados ao relógio biológico.",
+        "threads": "🍍 Abacaxi\n🔬 Ananas comosus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Os genes da via CAM variam ao longo do dia e da noite e têm trechos de controle parecidos com os de genes do relógio circadiano. A via não veio de genes novos duplicados, e sim de genes que já existiam com nova regulação.",
+        "mastodon": "🍍 Abacaxi\n🔬 Ananas comosus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Os genes da via CAM variam ao longo do dia e da noite e têm trechos de controle parecidos com os de genes do relógio circadiano. A via não veio de genes novos duplicados, e sim de genes que já existiam com nova regulação.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🍍 Abacaxi\n🔬 Ananas comosus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Os genes da via CAM variam ao longo do dia e da noite e têm trechos de controle parecidos com os de genes do relógio circadiano. A via não veio de genes novos duplicados, e sim de genes que já existiam com nova regulação.\n\n📚 Fontes:\nNature Genetics (Ming et al., 2015): https://europepmc.org/article/MED/26523774\n📷 Júlio Castellain (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "abacaxi-06",
+      "categoria": "conservacao",
+      "curto": "A Embrapa guarda na Bahia um banco com mais de 700 acessos de abacaxi e parentes, um dos maiores do mundo.",
+      "longo": "O Banco Ativo de Germoplasma de Cruz das Almas reunia 741 acessos em 2004, vindos de coletas no Brasil e em outros países. Uma cópia de segurança passou a ser mantida em laboratório (in vitro) a partir de 2003.",
+      "fontes": [
+        {
+          "titulo": "Embrapa Mandioca e Fruticultura",
+          "url": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/653901/1/documento146.pdf"
+        },
+        {
+          "titulo": "Embrapa – Abacaxi em Foco 37",
+          "url": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/655608/1/abacaxi37.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Embrapa Documentos 146 (2004): 741 acessos, coletas em vários estados e países, conservação in vitro iniciada em 2003; Abacaxi em Foco 37 (2007): quase 700 acessos no campo, uma das maiores coleções do gênero no mundo"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/385356550/large.jpeg",
+          "alt": "Um abacaxi silvestre em formação, cor-de-rosa e com pequenas flores lilases saindo entre os gomos espinhosos. O fundo tem folhas compridas desfocadas.\n\nFoto: Thomaz Ricardo Favreto Sinani (CC BY), via iNaturalist: https://www.inaturalist.org/observations/217806653"
+        },
+        "bluesky": {
+          "principal": "🍍 Abacaxi\n🔬 Ananas comosus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 A Embrapa guarda na Bahia um banco com mais de 700 acessos de abacaxi e parentes, um dos maiores do mundo.",
+          "resposta": "📚 Fonte: Embrapa Mandioca e Fruticultura\nhttps://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/653901/1/documento146.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/122965\n📷 Thomaz Ricardo Favreto Sinani (CC BY)"
+        },
+        "x": "🍍 Abacaxi (Ananas comosus)\n\n💡 A Embrapa guarda na Bahia um banco com mais de 700 acessos de abacaxi e parentes, um dos maiores do mundo.",
+        "threads": "🍍 Abacaxi\n🔬 Ananas comosus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 O Banco Ativo de Germoplasma de Cruz das Almas reunia 741 acessos em 2004, vindos de coletas no Brasil e em outros países. Uma cópia de segurança passou a ser mantida em laboratório (in vitro) a partir de 2003.",
+        "mastodon": "🍍 Abacaxi\n🔬 Ananas comosus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 O Banco Ativo de Germoplasma de Cruz das Almas reunia 741 acessos em 2004, vindos de coletas no Brasil e em outros países. Uma cópia de segurança passou a ser mantida em laboratório (in vitro) a partir de 2003.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🍍 Abacaxi\n🔬 Ananas comosus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 O Banco Ativo de Germoplasma de Cruz das Almas reunia 741 acessos em 2004, vindos de coletas no Brasil e em outros países. Uma cópia de segurança passou a ser mantida em laboratório (in vitro) a partir de 2003.\n\n📚 Fontes:\nEmbrapa Mandioca e Fruticultura: https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/653901/1/documento146.pdf\nEmbrapa – Abacaxi em Foco 37: https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/655608/1/abacaxi37.pdf\n📷 Thomaz Ricardo Favreto Sinani (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "abacaxi-07",
+      "categoria": "cultura",
+      "curto": "A domesticação do abacaxi de mesa parece ter acontecido nas Guianas, com a seleção de frutos grandes e de acidez moderada.",
+      "longo": "Os povos que cultivavam a planta escolhiam clones com as melhores frutas. Hoje, a variedade comosus reúne todas as cultivares plantadas nos trópicos e subtrópicos do mundo.",
+      "fontes": [
+        {
+          "titulo": "Embrapa Mandioca e Fruticultura",
+          "url": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/653901/1/documento146.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Embrapa Documentos 146, Centro de origem e Classificação: domesticação nas Guianas com seleção de clones de fruto grande e acidez moderada (Coppens d’Eeckenbrugge et al. 1993); var. comosus abrange todas as cultivares"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/271955302/large.jpeg",
+          "alt": "Um abacaxi pequeno e rosado, ainda verde no centro dos gomos, cresce no meio de folhas longas e arroxeadas com espinhos nas bordas. Em volta há mato e galhos secos.\n\nFoto: Daniel Dias (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/157277265"
+        },
+        "bluesky": {
+          "principal": "🍍 Abacaxi\n🔬 Ananas comosus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 A domesticação do abacaxi de mesa parece ter acontecido nas Guianas, com a seleção de frutos grandes e de acidez moderada.",
+          "resposta": "📚 Fonte: Embrapa Mandioca e Fruticultura\nhttps://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/653901/1/documento146.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/122965\n📷 Daniel Dias (CC BY-SA)"
+        },
+        "x": "🍍 Abacaxi (Ananas comosus)\n\n💡 A domesticação do abacaxi de mesa parece ter acontecido nas Guianas, com a seleção de frutos grandes e de acidez moderada.",
+        "threads": "🍍 Abacaxi\n🔬 Ananas comosus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Os povos que cultivavam a planta escolhiam clones com as melhores frutas. Hoje, a variedade comosus reúne todas as cultivares plantadas nos trópicos e subtrópicos do mundo.",
+        "mastodon": "🍍 Abacaxi\n🔬 Ananas comosus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Os povos que cultivavam a planta escolhiam clones com as melhores frutas. Hoje, a variedade comosus reúne todas as cultivares plantadas nos trópicos e subtrópicos do mundo.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🍍 Abacaxi\n🔬 Ananas comosus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Os povos que cultivavam a planta escolhiam clones com as melhores frutas. Hoje, a variedade comosus reúne todas as cultivares plantadas nos trópicos e subtrópicos do mundo.\n\n📚 Fontes:\nEmbrapa Mandioca e Fruticultura: https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/653901/1/documento146.pdf\n📷 Daniel Dias (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "abacaxi-08",
+      "categoria": "curiosidade",
+      "curto": "Abacaxis ornamentais, de frutos rosa a vermelho, já foram o 2º produto mais exportado da floricultura do Ceará.",
+      "longo": "As exportações se apoiavam em só duas variedades, a erectifolius e a bracteatus. A Embrapa busca no seu banco genético plantas sem espinhos e de cores incomuns para criar novos híbridos.",
+      "fontes": [
+        {
+          "titulo": "Embrapa – Abacaxi em Foco 37",
+          "url": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/655608/1/abacaxi37.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Embrapa, Abacaxi em Foco 37 (dez/2007): segundo produto mais exportado da floricultura do Ceará, baseado em var. erectifolius e var. bracteatus; busca por ausência de espinhos"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/609321312/large.jpg",
+          "alt": "Um abacaxi pequeno e escuro, quase preto, com uma coroa de folhas cinza-esverdeadas no alto, cercado por folhagem verde.\n\nFoto: Júlio Castellain (CC BY), via iNaturalist: https://www.inaturalist.org/observations/335414495"
+        },
+        "bluesky": {
+          "principal": "🍍 Abacaxi\n🔬 Ananas comosus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Abacaxis ornamentais, de frutos rosa a vermelho, já foram o 2º produto mais exportado da floricultura do Ceará.",
+          "resposta": "📚 Fonte: Embrapa – Abacaxi em Foco 37\nhttps://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/655608/1/abacaxi37.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/122965\n📷 Júlio Castellain (CC BY)"
+        },
+        "x": "🍍 Abacaxi (Ananas comosus)\n\n💡 Abacaxis ornamentais, de frutos rosa a vermelho, já foram o 2º produto mais exportado da floricultura do Ceará.",
+        "threads": "🍍 Abacaxi\n🔬 Ananas comosus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 As exportações se apoiavam em só duas variedades, a erectifolius e a bracteatus. A Embrapa busca no seu banco genético plantas sem espinhos e de cores incomuns para criar novos híbridos.",
+        "mastodon": "🍍 Abacaxi\n🔬 Ananas comosus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 As exportações se apoiavam em só duas variedades, a erectifolius e a bracteatus. A Embrapa busca no seu banco genético plantas sem espinhos e de cores incomuns para criar novos híbridos.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🍍 Abacaxi\n🔬 Ananas comosus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 As exportações se apoiavam em só duas variedades, a erectifolius e a bracteatus. A Embrapa busca no seu banco genético plantas sem espinhos e de cores incomuns para criar novos híbridos.\n\n📚 Fontes:\nEmbrapa – Abacaxi em Foco 37: https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/655608/1/abacaxi37.pdf\n📷 Júlio Castellain (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "abacaxi-09",
+      "categoria": "ciencia",
+      "curto": "A origem do abacaxi ainda é debatida: o centro-sul do Brasil ou a região dos rios Negro e Orinoco, no norte.",
+      "longo": "Os primeiros estudos apontavam a área entre o centro-sul do Brasil, o nordeste da Argentina e o Paraguai. Coletas e análises genéticas posteriores reforçaram um centro de origem ao norte do rio Amazonas.",
+      "fontes": [
+        {
+          "titulo": "Embrapa Mandioca e Fruticultura",
+          "url": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/653901/1/documento146.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Embrapa Documentos 146, Centro de origem: Collins 1960 (15–30° S, 40–60° O) vs. Leal & Coppens d’Eeckenbrugge 1996 e Duval et al. 2001 (bacias do Negro e Orinoco)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/385356550/large.jpeg",
+          "alt": "Um abacaxi silvestre em formação, cor-de-rosa e com pequenas flores lilases saindo entre os gomos espinhosos. O fundo tem folhas compridas desfocadas.\n\nFoto: Thomaz Ricardo Favreto Sinani (CC BY), via iNaturalist: https://www.inaturalist.org/observations/217806653"
+        },
+        "bluesky": {
+          "principal": "🍍 Abacaxi\n🔬 Ananas comosus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 A origem do abacaxi ainda é debatida: o centro-sul do Brasil ou a região dos rios Negro e Orinoco, no norte.",
+          "resposta": "📚 Fonte: Embrapa Mandioca e Fruticultura\nhttps://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/653901/1/documento146.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/122965\n📷 Thomaz Ricardo Favreto Sinani (CC BY)"
+        },
+        "x": "🍍 Abacaxi (Ananas comosus)\n\n💡 A origem do abacaxi ainda é debatida: o centro-sul do Brasil ou a região dos rios Negro e Orinoco, no norte.",
+        "threads": "🍍 Abacaxi\n🔬 Ananas comosus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Os primeiros estudos apontavam a área entre o centro-sul do Brasil, o nordeste da Argentina e o Paraguai. Coletas e análises genéticas posteriores reforçaram um centro de origem ao norte do rio Amazonas.",
+        "mastodon": "🍍 Abacaxi\n🔬 Ananas comosus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Os primeiros estudos apontavam a área entre o centro-sul do Brasil, o nordeste da Argentina e o Paraguai. Coletas e análises genéticas posteriores reforçaram um centro de origem ao norte do rio Amazonas.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🍍 Abacaxi\n🔬 Ananas comosus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Os primeiros estudos apontavam a área entre o centro-sul do Brasil, o nordeste da Argentina e o Paraguai. Coletas e análises genéticas posteriores reforçaram um centro de origem ao norte do rio Amazonas.\n\n📚 Fontes:\nEmbrapa Mandioca e Fruticultura: https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/653901/1/documento146.pdf\n📷 Thomaz Ricardo Favreto Sinani (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "abacaxi-10",
+      "categoria": "aparencia",
+      "curto": "Existem abacaxis silvestres de frutos pequenos, do amarelo-creme ao rosa intenso, presos em hastes longas.",
+      "longo": "Eles são da variedade ananassoides. Já a variedade bracteatus tem frutos maiores, que vão do rosa-claro ao vermelho intenso.",
+      "fontes": [
+        {
+          "titulo": "Embrapa – Abacaxi em Foco 37",
+          "url": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/655608/1/abacaxi37.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Embrapa, Abacaxi em Foco 37: var. ananassoides com frutos pequenos do amarelo creme ao rosa intenso e hastes longas; var. bracteatus do rosa pálido ao vermelho"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/271955302/large.jpeg",
+          "alt": "Um abacaxi pequeno e rosado, ainda verde no centro dos gomos, cresce no meio de folhas longas e arroxeadas com espinhos nas bordas. Em volta há mato e galhos secos.\n\nFoto: Daniel Dias (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/157277265"
+        },
+        "bluesky": {
+          "principal": "🍍 Abacaxi\n🔬 Ananas comosus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Existem abacaxis silvestres de frutos pequenos, do amarelo-creme ao rosa intenso, presos em hastes longas.",
+          "resposta": "📚 Fonte: Embrapa – Abacaxi em Foco 37\nhttps://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/655608/1/abacaxi37.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/122965\n📷 Daniel Dias (CC BY-SA)"
+        },
+        "x": "🍍 Abacaxi (Ananas comosus)\n\n💡 Existem abacaxis silvestres de frutos pequenos, do amarelo-creme ao rosa intenso, presos em hastes longas.",
+        "threads": "🍍 Abacaxi\n🔬 Ananas comosus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Eles são da variedade ananassoides. Já a variedade bracteatus tem frutos maiores, que vão do rosa-claro ao vermelho intenso.",
+        "mastodon": "🍍 Abacaxi\n🔬 Ananas comosus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Eles são da variedade ananassoides. Já a variedade bracteatus tem frutos maiores, que vão do rosa-claro ao vermelho intenso.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🍍 Abacaxi\n🔬 Ananas comosus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Eles são da variedade ananassoides. Já a variedade bracteatus tem frutos maiores, que vão do rosa-claro ao vermelho intenso.\n\n📚 Fontes:\nEmbrapa – Abacaxi em Foco 37: https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/655608/1/abacaxi37.pdf\n📷 Daniel Dias (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "abacaxi-11",
+      "categoria": "reproducao",
+      "curto": "Um abacaxizeiro novo pode nascer da coroa do fruto, de filhotes ou de rebentões que brotam da planta.",
+      "longo": "É assim que as lavouras são multiplicadas. A coroa, o tufo de folhas no alto do fruto, é uma das marcas que separam o abacaxi do seu parente gravatá-de-rede, que não tem coroa.",
+      "fontes": [
+        {
+          "titulo": "Embrapa Mandioca e Fruticultura",
+          "url": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/653901/1/documento146.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Embrapa Documentos 146: A. comosus se diferencia pela presença da coroa e propagação por filhotes, rebentões ou coroa; A. macrodontes (gravatá de rede) sem coroa"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/609321312/large.jpg",
+          "alt": "Um abacaxi pequeno e escuro, quase preto, com uma coroa de folhas cinza-esverdeadas no alto, cercado por folhagem verde.\n\nFoto: Júlio Castellain (CC BY), via iNaturalist: https://www.inaturalist.org/observations/335414495"
+        },
+        "bluesky": {
+          "principal": "🍍 Abacaxi\n🔬 Ananas comosus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Um abacaxizeiro novo pode nascer da coroa do fruto, de filhotes ou de rebentões que brotam da planta.",
+          "resposta": "📚 Fonte: Embrapa Mandioca e Fruticultura\nhttps://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/653901/1/documento146.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/122965\n📷 Júlio Castellain (CC BY)"
+        },
+        "x": "🍍 Abacaxi (Ananas comosus)\n\n💡 Um abacaxizeiro novo pode nascer da coroa do fruto, de filhotes ou de rebentões que brotam da planta.",
+        "threads": "🍍 Abacaxi\n🔬 Ananas comosus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 É assim que as lavouras são multiplicadas. A coroa, o tufo de folhas no alto do fruto, é uma das marcas que separam o abacaxi do seu parente gravatá-de-rede, que não tem coroa.",
+        "mastodon": "🍍 Abacaxi\n🔬 Ananas comosus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 É assim que as lavouras são multiplicadas. A coroa, o tufo de folhas no alto do fruto, é uma das marcas que separam o abacaxi do seu parente gravatá-de-rede, que não tem coroa.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🍍 Abacaxi\n🔬 Ananas comosus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 É assim que as lavouras são multiplicadas. A coroa, o tufo de folhas no alto do fruto, é uma das marcas que separam o abacaxi do seu parente gravatá-de-rede, que não tem coroa.\n\n📚 Fontes:\nEmbrapa Mandioca e Fruticultura: https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/653901/1/documento146.pdf\n📷 Júlio Castellain (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "abacaxi-12",
+      "categoria": "reproducao",
+      "curto": "Tem autoincompatibilidade: um sistema que dificulta a fecundação das flores pelo pólen da própria planta.",
+      "longo": "A força desse bloqueio varia entre as plantas e é diferente nos clones cultivados e nas formas silvestres. A maioria dos abacaxis tem 50 cromossomos, mas existem formas triploides espontâneas.",
+      "fontes": [
+        {
+          "titulo": "Embrapa Mandioca e Fruticultura",
+          "url": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/653901/1/documento146.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Embrapa Documentos 146: sistema gametofítico de autoincompatibilidade com expressão variável, diferente entre clones cultivados e formas silvestres; diploide com 50 cromossomos, triploides espontâneos"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/385356550/large.jpeg",
+          "alt": "Um abacaxi silvestre em formação, cor-de-rosa e com pequenas flores lilases saindo entre os gomos espinhosos. O fundo tem folhas compridas desfocadas.\n\nFoto: Thomaz Ricardo Favreto Sinani (CC BY), via iNaturalist: https://www.inaturalist.org/observations/217806653"
+        },
+        "bluesky": {
+          "principal": "🍍 Abacaxi\n🔬 Ananas comosus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Tem autoincompatibilidade: um sistema que dificulta a fecundação das flores pelo pólen da própria planta.",
+          "resposta": "📚 Fonte: Embrapa Mandioca e Fruticultura\nhttps://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/653901/1/documento146.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/122965\n📷 Thomaz Ricardo Favreto Sinani (CC BY)"
+        },
+        "x": "🍍 Abacaxi (Ananas comosus)\n\n💡 Tem autoincompatibilidade: um sistema que dificulta a fecundação das flores pelo pólen da própria planta.",
+        "threads": "🍍 Abacaxi\n🔬 Ananas comosus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 A força desse bloqueio varia entre as plantas e é diferente nos clones cultivados e nas formas silvestres. A maioria dos abacaxis tem 50 cromossomos, mas existem formas triploides espontâneas.",
+        "mastodon": "🍍 Abacaxi\n🔬 Ananas comosus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 A força desse bloqueio varia entre as plantas e é diferente nos clones cultivados e nas formas silvestres. A maioria dos abacaxis tem 50 cromossomos, mas existem formas triploides espontâneas.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🍍 Abacaxi\n🔬 Ananas comosus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 A força desse bloqueio varia entre as plantas e é diferente nos clones cultivados e nas formas silvestres. A maioria dos abacaxis tem 50 cromossomos, mas existem formas triploides espontâneas.\n\n📚 Fontes:\nEmbrapa Mandioca e Fruticultura: https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/653901/1/documento146.pdf\n📷 Thomaz Ricardo Favreto Sinani (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "abacaxi-13",
+      "categoria": "conservacao",
+      "curto": "O plantio de poucas variedades e o desmatamento estão levando à perda de diversidade genética do abacaxi.",
+      "longo": "A produção comercial se apoia em poucas cultivares, como Pérola e Smooth Cayenne, que substituem as variedades locais. Por isso, coletar e guardar o germoplasma é visto como essencial para o futuro da cultura.",
+      "fontes": [
+        {
+          "titulo": "Embrapa Mandioca e Fruticultura",
+          "url": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/653901/1/documento146.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Embrapa Documentos 146, Introdução: erosão genética por predomínio de poucas cultivares, substituição de cultivares locais e desmatamento nos centros de diversidade; base genética estreita"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/271955302/large.jpeg",
+          "alt": "Um abacaxi pequeno e rosado, ainda verde no centro dos gomos, cresce no meio de folhas longas e arroxeadas com espinhos nas bordas. Em volta há mato e galhos secos.\n\nFoto: Daniel Dias (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/157277265"
+        },
+        "bluesky": {
+          "principal": "🍍 Abacaxi\n🔬 Ananas comosus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 O plantio de poucas variedades e o desmatamento estão levando à perda de diversidade genética do abacaxi.",
+          "resposta": "📚 Fonte: Embrapa Mandioca e Fruticultura\nhttps://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/653901/1/documento146.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/122965\n📷 Daniel Dias (CC BY-SA)"
+        },
+        "x": "🍍 Abacaxi (Ananas comosus)\n\n💡 O plantio de poucas variedades e o desmatamento estão levando à perda de diversidade genética do abacaxi.",
+        "threads": "🍍 Abacaxi\n🔬 Ananas comosus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 A produção comercial se apoia em poucas cultivares, como Pérola e Smooth Cayenne, que substituem as variedades locais. Por isso, coletar e guardar o germoplasma é visto como essencial para o futuro da cultura.",
+        "mastodon": "🍍 Abacaxi\n🔬 Ananas comosus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 A produção comercial se apoia em poucas cultivares, como Pérola e Smooth Cayenne, que substituem as variedades locais. Por isso, coletar e guardar o germoplasma é visto como essencial para o futuro da cultura.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🍍 Abacaxi\n🔬 Ananas comosus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 A produção comercial se apoia em poucas cultivares, como Pérola e Smooth Cayenne, que substituem as variedades locais. Por isso, coletar e guardar o germoplasma é visto como essencial para o futuro da cultura.\n\n📚 Fontes:\nEmbrapa Mandioca e Fruticultura: https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/653901/1/documento146.pdf\n📷 Daniel Dias (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "abacaxi-14",
+      "categoria": "ciencia",
+      "curto": "Num teste com 260 abacaxis do banco da Embrapa, 122 resistiram à fusariose, a principal doença da cultura no Brasil.",
+      "longo": "As plantas foram inoculadas com o fungo Fusarium subglutinans. A alta proporção de resistentes, cerca de 47%, é promissora para controlar a doença com variedades resistentes.",
+      "fontes": [
+        {
+          "titulo": "Embrapa Mandioca e Fruticultura",
+          "url": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/653901/1/documento146.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Embrapa Documentos 146, Avaliação: 260 acessos, 122 resistentes, 138 suscetíveis, 46,92% resistentes"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/609321312/large.jpg",
+          "alt": "Um abacaxi pequeno e escuro, quase preto, com uma coroa de folhas cinza-esverdeadas no alto, cercado por folhagem verde.\n\nFoto: Júlio Castellain (CC BY), via iNaturalist: https://www.inaturalist.org/observations/335414495"
+        },
+        "bluesky": {
+          "principal": "🍍 Abacaxi\n🔬 Ananas comosus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Num teste com 260 abacaxis do banco da Embrapa, 122 resistiram à fusariose, a principal doença da cultura no Brasil.",
+          "resposta": "📚 Fonte: Embrapa Mandioca e Fruticultura\nhttps://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/653901/1/documento146.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/122965\n📷 Júlio Castellain (CC BY)"
+        },
+        "x": "🍍 Abacaxi (Ananas comosus)\n\n💡 Num teste com 260 abacaxis do banco da Embrapa, 122 resistiram à fusariose, a principal doença da cultura no Brasil.",
+        "threads": "🍍 Abacaxi\n🔬 Ananas comosus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 As plantas foram inoculadas com o fungo Fusarium subglutinans. A alta proporção de resistentes, cerca de 47%, é promissora para controlar a doença com variedades resistentes.",
+        "mastodon": "🍍 Abacaxi\n🔬 Ananas comosus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 As plantas foram inoculadas com o fungo Fusarium subglutinans. A alta proporção de resistentes, cerca de 47%, é promissora para controlar a doença com variedades resistentes.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🍍 Abacaxi\n🔬 Ananas comosus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 As plantas foram inoculadas com o fungo Fusarium subglutinans. A alta proporção de resistentes, cerca de 47%, é promissora para controlar a doença com variedades resistentes.\n\n📚 Fontes:\nEmbrapa Mandioca e Fruticultura: https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/653901/1/documento146.pdf\n📷 Júlio Castellain (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "abacaxi-15",
+      "categoria": "recorde",
+      "curto": "Em 2002, o Brasil colheu cerca de 1,4 bilhão de abacaxis e era o 3º maior produtor do mundo.",
+      "longo": "Segundo o IBGE, foram 1.433.234 mil frutos em 61 mil hectares. O abacaxi é plantado em quase todos os estados, e a cultivar mais comum no país é a Pérola.",
+      "fontes": [
+        {
+          "titulo": "Embrapa Mandioca e Fruticultura",
+          "url": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/653901/1/documento146.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Embrapa Documentos 146: 1.433.234 mil frutos em 61.127 ha em 2002 (IBGE 2004), terceiro produtor mundial; cultivado em quase todos os estados; Pérola predominante. Dado antigo (2002)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/385356550/large.jpeg",
+          "alt": "Um abacaxi silvestre em formação, cor-de-rosa e com pequenas flores lilases saindo entre os gomos espinhosos. O fundo tem folhas compridas desfocadas.\n\nFoto: Thomaz Ricardo Favreto Sinani (CC BY), via iNaturalist: https://www.inaturalist.org/observations/217806653"
+        },
+        "bluesky": {
+          "principal": "🍍 Abacaxi\n🔬 Ananas comosus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Em 2002, o Brasil colheu cerca de 1,4 bilhão de abacaxis e era o 3º maior produtor do mundo.",
+          "resposta": "📚 Fonte: Embrapa Mandioca e Fruticultura\nhttps://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/653901/1/documento146.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/122965\n📷 Thomaz Ricardo Favreto Sinani (CC BY)"
+        },
+        "x": "🍍 Abacaxi (Ananas comosus)\n\n💡 Em 2002, o Brasil colheu cerca de 1,4 bilhão de abacaxis e era o 3º maior produtor do mundo.",
+        "threads": "🍍 Abacaxi\n🔬 Ananas comosus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Segundo o IBGE, foram 1.433.234 mil frutos em 61 mil hectares. O abacaxi é plantado em quase todos os estados, e a cultivar mais comum no país é a Pérola.",
+        "mastodon": "🍍 Abacaxi\n🔬 Ananas comosus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Segundo o IBGE, foram 1.433.234 mil frutos em 61 mil hectares. O abacaxi é plantado em quase todos os estados, e a cultivar mais comum no país é a Pérola.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🍍 Abacaxi\n🔬 Ananas comosus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Segundo o IBGE, foram 1.433.234 mil frutos em 61 mil hectares. O abacaxi é plantado em quase todos os estados, e a cultivar mais comum no país é a Pérola.\n\n📚 Fontes:\nEmbrapa Mandioca e Fruticultura: https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/653901/1/documento146.pdf\n📷 Thomaz Ricardo Favreto Sinani (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "abacaxi-16",
+      "categoria": "curiosidade",
+      "curto": "A bromelina, mistura de enzimas que quebram proteínas, é mais concentrada no talo do abacaxizeiro do que no fruto.",
+      "longo": "Por isso o talo é a parte mais usada para extrair a enzima. Estudos de laboratório e em animais investigam efeitos anti-inflamatórios dela.",
+      "fontes": [
+        {
+          "titulo": "Biotechnology Research International",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3529416/"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Pavan et al. 2012, Biotechnology Research International (PMC3529416): bromelina = enzimas proteolíticas do fruto ou talo, concentração alta no talo; atividades anti-inflamatórias em estudos in vitro e in vivo"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/271955302/large.jpeg",
+          "alt": "Um abacaxi pequeno e rosado, ainda verde no centro dos gomos, cresce no meio de folhas longas e arroxeadas com espinhos nas bordas. Em volta há mato e galhos secos.\n\nFoto: Daniel Dias (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/157277265"
+        },
+        "bluesky": {
+          "principal": "🍍 Abacaxi\n🔬 Ananas comosus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 A bromelina, mistura de enzimas que quebram proteínas, é mais concentrada no talo do abacaxizeiro do que no fruto.",
+          "resposta": "📚 Fonte: Biotechnology Research International\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC3529416/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/122965\n📷 Daniel Dias (CC BY-SA)"
+        },
+        "x": "🍍 Abacaxi (Ananas comosus)\n\n💡 A bromelina, mistura de enzimas que quebram proteínas, é mais concentrada no talo do abacaxizeiro do que no fruto.",
+        "threads": "🍍 Abacaxi\n🔬 Ananas comosus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Por isso o talo é a parte mais usada para extrair a enzima. Estudos de laboratório e em animais investigam efeitos anti-inflamatórios dela.",
+        "mastodon": "🍍 Abacaxi\n🔬 Ananas comosus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Por isso o talo é a parte mais usada para extrair a enzima. Estudos de laboratório e em animais investigam efeitos anti-inflamatórios dela.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🍍 Abacaxi\n🔬 Ananas comosus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Por isso o talo é a parte mais usada para extrair a enzima. Estudos de laboratório e em animais investigam efeitos anti-inflamatórios dela.\n\n📚 Fontes:\nBiotechnology Research International: https://pmc.ncbi.nlm.nih.gov/articles/PMC3529416/\n📷 Daniel Dias (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "abacaxi-17",
+      "categoria": "habitat",
+      "curto": "Ainda há populações de abacaxi em ambientes naturais no Brasil, e na Amazônia agricultores mantêm variedades locais.",
+      "longo": "Pequenos produtores plantam diversas cultivares regionais para consumo próprio e venda nas feiras. Coletores da Embrapa buscam essas plantas em roças, quintais, capoeiras e feiras de pequenas cidades.",
+      "fontes": [
+        {
+          "titulo": "Embrapa Mandioca e Fruticultura",
+          "url": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/653901/1/documento146.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Embrapa Documentos 146: populações em habitats naturais, cultivares locais principalmente na Amazônia; coletas em roças de caboclos ou indígenas, quintais, capoeiras e feiras"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/609321312/large.jpg",
+          "alt": "Um abacaxi pequeno e escuro, quase preto, com uma coroa de folhas cinza-esverdeadas no alto, cercado por folhagem verde.\n\nFoto: Júlio Castellain (CC BY), via iNaturalist: https://www.inaturalist.org/observations/335414495"
+        },
+        "bluesky": {
+          "principal": "🍍 Abacaxi\n🔬 Ananas comosus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Ainda há populações de abacaxi em ambientes naturais no Brasil, e na Amazônia agricultores mantêm variedades locais.",
+          "resposta": "📚 Fonte: Embrapa Mandioca e Fruticultura\nhttps://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/653901/1/documento146.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/122965\n📷 Júlio Castellain (CC BY)"
+        },
+        "x": "🍍 Abacaxi (Ananas comosus)\n\n💡 Ainda há populações de abacaxi em ambientes naturais no Brasil, e na Amazônia agricultores mantêm variedades locais.",
+        "threads": "🍍 Abacaxi\n🔬 Ananas comosus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Pequenos produtores plantam diversas cultivares regionais para consumo próprio e venda nas feiras. Coletores da Embrapa buscam essas plantas em roças, quintais, capoeiras e feiras de pequenas cidades.",
+        "mastodon": "🍍 Abacaxi\n🔬 Ananas comosus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Pequenos produtores plantam diversas cultivares regionais para consumo próprio e venda nas feiras. Coletores da Embrapa buscam essas plantas em roças, quintais, capoeiras e feiras de pequenas cidades.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🍍 Abacaxi\n🔬 Ananas comosus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Pequenos produtores plantam diversas cultivares regionais para consumo próprio e venda nas feiras. Coletores da Embrapa buscam essas plantas em roças, quintais, capoeiras e feiras de pequenas cidades.\n\n📚 Fontes:\nEmbrapa Mandioca e Fruticultura: https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/653901/1/documento146.pdf\n📷 Júlio Castellain (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "abacaxi-18",
+      "categoria": "aparencia",
+      "curto": "Entre 190 tipos de abacaxi avaliados pela Embrapa, só 11 tinham folhas lisas, sem espinhos na borda.",
+      "longo": "Folhas espinhosas são a regra na espécie. A falta de espinhos interessa ao melhoramento: segundo a Embrapa, é crucial para vender a planta em vaso ou como flor de corte.",
+      "fontes": [
+        {
+          "titulo": "Embrapa Mandioca e Fruticultura",
+          "url": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/653901/1/documento146.pdf"
+        },
+        {
+          "titulo": "Embrapa – Abacaxi em Foco 37",
+          "url": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/655608/1/abacaxi37.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Embrapa Documentos 146, Caracterização: 190 acessos avaliados, predominância de folhas espinhosas, só 11 com folhas lisas (Piping); Abacaxi em Foco 37: ausência de espinhos crucial para vaso e flor de corte"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/385356550/large.jpeg",
+          "alt": "Um abacaxi silvestre em formação, cor-de-rosa e com pequenas flores lilases saindo entre os gomos espinhosos. O fundo tem folhas compridas desfocadas.\n\nFoto: Thomaz Ricardo Favreto Sinani (CC BY), via iNaturalist: https://www.inaturalist.org/observations/217806653"
+        },
+        "bluesky": {
+          "principal": "🍍 Abacaxi\n🔬 Ananas comosus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Entre 190 tipos de abacaxi avaliados pela Embrapa, só 11 tinham folhas lisas, sem espinhos na borda.",
+          "resposta": "📚 Fonte: Embrapa Mandioca e Fruticultura\nhttps://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/653901/1/documento146.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/122965\n📷 Thomaz Ricardo Favreto Sinani (CC BY)"
+        },
+        "x": "🍍 Abacaxi (Ananas comosus)\n\n💡 Entre 190 tipos de abacaxi avaliados pela Embrapa, só 11 tinham folhas lisas, sem espinhos na borda.",
+        "threads": "🍍 Abacaxi\n🔬 Ananas comosus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Folhas espinhosas são a regra na espécie. A falta de espinhos interessa ao melhoramento: segundo a Embrapa, é crucial para vender a planta em vaso ou como flor de corte.",
+        "mastodon": "🍍 Abacaxi\n🔬 Ananas comosus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Folhas espinhosas são a regra na espécie. A falta de espinhos interessa ao melhoramento: segundo a Embrapa, é crucial para vender a planta em vaso ou como flor de corte.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🍍 Abacaxi\n🔬 Ananas comosus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Folhas espinhosas são a regra na espécie. A falta de espinhos interessa ao melhoramento: segundo a Embrapa, é crucial para vender a planta em vaso ou como flor de corte.\n\n📚 Fontes:\nEmbrapa Mandioca e Fruticultura: https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/653901/1/documento146.pdf\nEmbrapa – Abacaxi em Foco 37: https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/655608/1/abacaxi37.pdf\n📷 Thomaz Ricardo Favreto Sinani (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    }
+  ],
+  "atualizado_em": "2026-12-10",
+  "ids": {
+    "jbrj": "16574",
+    "inaturalist": 122965,
+    "wikidata": "Q1493"
+  }
+}

@@ -1,0 +1,521 @@
+{
+  "id": "emplastro-bonapartii",
+  "nome": "emplastro",
+  "artigo": "o",
+  "cientifico": "Sympterygia bonapartii",
+  "grupo": "peixe",
+  "emoji": "🐟",
+  "tipo": "surpresa",
+  "outros_nomes": [],
+  "biomas": [
+    "Marinho-costeiro"
+  ],
+  "endemica_brasil": false,
+  "status_brasil": {
+    "sigla": "EN",
+    "fonte": {
+      "titulo": "Portaria GM/MMA 1.667/2026",
+      "url": "https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/saiba-mais/documentos-e-downloads/9-portaria-gm_mma-no-1-667-de-27-de-abril-de-2026.pdf"
+    },
+    "nota": "Em Perigo (EN) no Anexo I da Portaria GM/MMA 1.667/2026 (peixes e invertebrados aquáticos ameaçados), item 369, conferido no texto extraído do PDF (lotes/fotos-tmp/_p1667.txt). A ficha do SALVE/ICMBio (DOI 10.37002/salve.ficha.16780.2; resumo lido pelo OpenAlex, o PDF do SALVE dá 403) também dá EN pelo critério A4bd. Na IUCN (global) é Quase Ameaçada (NT, A2bd, 2019), segundo o FishBase. Não é endêmica do Brasil: vai do sul/sudeste do Brasil à Argentina (o FishBase cita também o Chile). Nome: a base só traz 'emplastro', que é uma categoria de pesca que junta várias raias (Arquivos de Ciências do Mar, 2023); não achei nome popular em português próprio desta espécie em fonte aberta, por isso o id leva o epíteto (já existe emplastro-bicudo, Sympterygia acuta). 'Emplastro-amarelo' (da base) ficou de fora: no artigo de 2023 a frase sobre 'emplastro amarelo' é ambígua (o texto em inglês liga o nome a S. acuta). Em inglês é 'smallnose fanskate'; na Argentina, 'raya marmolada'."
+  },
+  "fotos": [],
+  "fatos": [
+    {
+      "id": "emplastro-bonapartii-01",
+      "categoria": "cultura",
+      "curto": "O nome científico desta raia homenageia Charles Lucien Bonaparte, sobrinho de Napoleão e zoólogo renomado.",
+      "longo": "Charles Lucien Bonaparte viveu de 1803 a 1857. Já o nome do gênero, Sympterygia, junta duas palavras gregas e quer dizer algo como 'nadadeira unida'.",
+      "fontes": [
+        {
+          "titulo": "FishBase",
+          "url": "https://www.fishbase.se/summary/Sympterygia-bonapartii.html",
+          "trecho": "Prince Charles Lucien Bonaparte (originally Jules Laurent Lucien) (1803–1857) was a nephew of Napoleon Bonaparte and a renowned biologist and zoologist.",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "FishBase, campos Eponymy e Etymology ('Greek, syn, symphysis = grown together + Greek, pteryx = fin')"
+      },
+      "posts": {
+        "foto": null,
+        "bluesky": {
+          "principal": "🐟 Emplastro\n🔬 Sympterygia bonapartii\n🌊 Marinho-costeiro\n🛡️ Em perigo no Brasil\n\n💡 O nome científico desta raia homenageia Charles Lucien Bonaparte, sobrinho de Napoleão e zoólogo renomado.",
+          "resposta": "📚 Fonte: FishBase\nhttps://www.fishbase.se/summary/Sympterygia-bonapartii.html\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/113560"
+        },
+        "x": "🐟 Emplastro (Sympterygia bonapartii)\n\n💡 O nome científico desta raia homenageia Charles Lucien Bonaparte, sobrinho de Napoleão e zoólogo renomado.",
+        "threads": "🐟 Emplastro\n🔬 Sympterygia bonapartii\n🌊 Marinho-costeiro\n🛡️ Em perigo no Brasil\n\n💡 Charles Lucien Bonaparte viveu de 1803 a 1857. Já o nome do gênero, Sympterygia, junta duas palavras gregas e quer dizer algo como 'nadadeira unida'.",
+        "mastodon": "🐟 Emplastro\n🔬 Sympterygia bonapartii\n🌊 Marinho-costeiro\n🛡️ Em perigo no Brasil\n\n💡 Charles Lucien Bonaparte viveu de 1803 a 1857. Já o nome do gênero, Sympterygia, junta duas palavras gregas e quer dizer algo como 'nadadeira unida'.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Emplastro\n🔬 Sympterygia bonapartii\n🌊 Marinho-costeiro\n🛡️ Em perigo no Brasil\n\n💡 Charles Lucien Bonaparte viveu de 1803 a 1857. Já o nome do gênero, Sympterygia, junta duas palavras gregas e quer dizer algo como 'nadadeira unida'.\n\n📚 Fontes:\nFishBase: https://www.fishbase.se/summary/Sympterygia-bonapartii.html\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "emplastro-bonapartii-02",
+      "categoria": "conservacao",
+      "curto": "Na plataforma do sul do Brasil, a abundância desta raia caiu 94% entre 1974 e 2005.",
+      "longo": "O dado vem de cruzeiros de pesquisa. Como a pesca de arrasto de fundo e de emalhe continua sem restrições, o ICMBio estima uma queda de 50% a 80% da população em três gerações (48 anos) e classifica a espécie como Em Perigo.",
+      "fontes": [
+        {
+          "titulo": "ICMBio – SALVE",
+          "url": "https://doi.org/10.37002/salve.ficha.16780.2",
+          "trecho": "A abundância relativa (kg/h) de S. bonapartii sofreu um declínio de 94% entre 1974 e 2005, na Plataforma Sul do Brasil",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo da ficha do SALVE (Gadig, Vooren et al., 2024) lido pelo OpenAlex (W4411392558): principais ameaças arrasto de fundo e emalhe; declínio de 94%; redução inferida de 50-80% em 3 gerações (48 anos); EN A4bd"
+      },
+      "posts": {
+        "foto": null,
+        "bluesky": {
+          "principal": "🐟 Emplastro\n🔬 Sympterygia bonapartii\n🌊 Marinho-costeiro\n🛡️ Em perigo no Brasil\n\n💡 Na plataforma do sul do Brasil, a abundância desta raia caiu 94% entre 1974 e 2005.",
+          "resposta": "📚 Fonte: ICMBio – SALVE\nhttps://doi.org/10.37002/salve.ficha.16780.2\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/113560"
+        },
+        "x": "🐟 Emplastro (Sympterygia bonapartii)\n\n💡 Na plataforma do sul do Brasil, a abundância desta raia caiu 94% entre 1974 e 2005.",
+        "threads": "🐟 Emplastro\n🔬 Sympterygia bonapartii\n🌊 Marinho-costeiro\n🛡️ Em perigo no Brasil\n\n💡 O dado vem de cruzeiros de pesquisa. Como a pesca de arrasto de fundo e de emalhe continua sem restrições, o ICMBio estima uma queda de 50% a 80% da população em três gerações (48 anos) e classifica a espécie como Em Perigo.",
+        "mastodon": "🐟 Emplastro\n🔬 Sympterygia bonapartii\n🌊 Marinho-costeiro\n🛡️ Em perigo no Brasil\n\n💡 O dado vem de cruzeiros de pesquisa. Como a pesca de arrasto de fundo e de emalhe continua sem restrições, o ICMBio estima uma queda de 50% a 80% da população em três gerações (48 anos) e classifica a espécie como Em Perigo.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Emplastro\n🔬 Sympterygia bonapartii\n🌊 Marinho-costeiro\n🛡️ Em perigo no Brasil\n\n💡 O dado vem de cruzeiros de pesquisa. Como a pesca de arrasto de fundo e de emalhe continua sem restrições, o ICMBio estima uma queda de 50% a 80% da população em três gerações (48 anos) e classifica a espécie como Em Perigo.\n\n📚 Fontes:\nICMBio – SALVE: https://doi.org/10.37002/salve.ficha.16780.2\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "emplastro-bonapartii-03",
+      "categoria": "reproducao",
+      "curto": "Num aquário da Argentina, os filhotes saíram dos ovos depois de cerca de 135 dias, já com 14 cm.",
+      "longo": "Duas fêmeas mantidas no Aquário Temaikèn puseram 136 cápsulas de ovos. Das 33 incubadas a 16,5 °C, todas eclodiram, e os filhotes tinham em média 8,6 cm de largura de disco e 15 g.",
+      "fontes": [
+        {
+          "titulo": "Journal of Fish Biology (Jañez & Sueiro, 2007)",
+          "url": "https://doi.org/10.1111/j.1095-8649.2007.01332.x",
+          "trecho": "The hatching rate was 100%. Juvenile fish hatched after 135 ± 10 days (mean ±s.d.) and the mean total length, disc width and mass at hatching were 140 mm, 86 mm and 15·1 g",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo de Jañez & Sueiro 2007 lido pelo OpenAlex (W2051271898): 136 cápsulas, 33 incubadas a 16,5 °C, salinidade 36, eclosão 100%"
+      },
+      "posts": {
+        "foto": null,
+        "bluesky": {
+          "principal": "🐟 Emplastro\n🔬 Sympterygia bonapartii\n🌊 Marinho-costeiro\n🛡️ Em perigo no Brasil\n\n💡 Num aquário da Argentina, os filhotes saíram dos ovos depois de cerca de 135 dias, já com 14 cm.",
+          "resposta": "📚 Fonte: Journal of Fish Biology (Jañez & Sueiro, 2007)\nhttps://doi.org/10.1111/j.1095-8649.2007.01332.x\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/113560"
+        },
+        "x": "🐟 Emplastro (Sympterygia bonapartii)\n\n💡 Num aquário da Argentina, os filhotes saíram dos ovos depois de cerca de 135 dias, já com 14 cm.",
+        "threads": "🐟 Emplastro\n🔬 Sympterygia bonapartii\n🌊 Marinho-costeiro\n🛡️ Em perigo no Brasil\n\n💡 Duas fêmeas mantidas no Aquário Temaikèn puseram 136 cápsulas de ovos. Das 33 incubadas a 16,5 °C, todas eclodiram, e os filhotes tinham em média 8,6 cm de largura de disco e 15 g.",
+        "mastodon": "🐟 Emplastro\n🔬 Sympterygia bonapartii\n🌊 Marinho-costeiro\n🛡️ Em perigo no Brasil\n\n💡 Duas fêmeas mantidas no Aquário Temaikèn puseram 136 cápsulas de ovos. Das 33 incubadas a 16,5 °C, todas eclodiram, e os filhotes tinham em média 8,6 cm de largura de disco e 15 g.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Emplastro\n🔬 Sympterygia bonapartii\n🌊 Marinho-costeiro\n🛡️ Em perigo no Brasil\n\n💡 Duas fêmeas mantidas no Aquário Temaikèn puseram 136 cápsulas de ovos. Das 33 incubadas a 16,5 °C, todas eclodiram, e os filhotes tinham em média 8,6 cm de largura de disco e 15 g.\n\n📚 Fontes:\nJournal of Fish Biology (Jañez & Sueiro, 2007): https://doi.org/10.1111/j.1095-8649.2007.01332.x\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "emplastro-bonapartii-04",
+      "categoria": "ciencia",
+      "curto": "Criadas em aquário, fêmeas desta raia amadureceram antes dos dois anos, bem mais cedo que as da natureza.",
+      "longo": "Na primeira postura, elas mediam cerca de 62 cm, tamanho parecido com o das selvagens: chegaram ao mesmo porte, só que mais rápido. As raias nascidas no Aquário Temaikèn (Argentina) se reproduziram e tiveram filhotes viáveis.",
+      "fontes": [
+        {
+          "titulo": "Neotropical Ichthyology (Jañez et al., 2018)",
+          "url": "https://doi.org/10.1590/1982-0224-20180013",
+          "trecho": "captive-reared females reached maturity before two years of age, i.e. much earlier than wild skates, implying a significant phenotypic plasticity in this species",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo de Jañez et al. 2018 lido pelo OpenAlex (W2904066196): tamanho na primeira postura 61,7 ± 3,5 cm de comprimento total, semelhante ao selvagem; descendência viável"
+      },
+      "posts": {
+        "foto": null,
+        "bluesky": {
+          "principal": "🐟 Emplastro\n🔬 Sympterygia bonapartii\n🌊 Marinho-costeiro\n🛡️ Em perigo no Brasil\n\n💡 Criadas em aquário, fêmeas desta raia amadureceram antes dos dois anos, bem mais cedo que as da natureza.",
+          "resposta": "📚 Fonte: Neotropical Ichthyology (Jañez et al., 2018)\nhttps://doi.org/10.1590/1982-0224-20180013\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/113560"
+        },
+        "x": "🐟 Emplastro (Sympterygia bonapartii)\n\n💡 Criadas em aquário, fêmeas desta raia amadureceram antes dos dois anos, bem mais cedo que as da natureza.",
+        "threads": "🐟 Emplastro\n🔬 Sympterygia bonapartii\n🌊 Marinho-costeiro\n🛡️ Em perigo no Brasil\n\n💡 Na primeira postura, elas mediam cerca de 62 cm, tamanho parecido com o das selvagens: chegaram ao mesmo porte, só que mais rápido. As raias nascidas no Aquário Temaikèn (Argentina) se reproduziram e tiveram filhotes viáveis.",
+        "mastodon": "🐟 Emplastro\n🔬 Sympterygia bonapartii\n🌊 Marinho-costeiro\n🛡️ Em perigo no Brasil\n\n💡 Na primeira postura, elas mediam cerca de 62 cm, tamanho parecido com o das selvagens: chegaram ao mesmo porte, só que mais rápido. As raias nascidas no Aquário Temaikèn (Argentina) se reproduziram e tiveram filhotes viáveis.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Emplastro\n🔬 Sympterygia bonapartii\n🌊 Marinho-costeiro\n🛡️ Em perigo no Brasil\n\n💡 Na primeira postura, elas mediam cerca de 62 cm, tamanho parecido com o das selvagens: chegaram ao mesmo porte, só que mais rápido. As raias nascidas no Aquário Temaikèn (Argentina) se reproduziram e tiveram filhotes viáveis.\n\n📚 Fontes:\nNeotropical Ichthyology (Jañez et al., 2018): https://doi.org/10.1590/1982-0224-20180013\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "emplastro-bonapartii-05",
+      "categoria": "aparencia",
+      "curto": "Machos adultos têm dentes pontudos em fileiras; fêmeas e jovens têm dentes chatos, encaixados como mosaico.",
+      "longo": "Um estudo de 2026 com 138 mandíbulas ligou essa diferença ao acasalamento, em que o macho segura a fêmea. A arcada de cima pode ter de 31 a 41 fileiras de dentes, e a de baixo, de 28 a 41.",
+      "fontes": [
+        {
+          "titulo": "Journal of Fish Biology (Fischer et al., 2026)",
+          "url": "https://doi.org/10.1111/jfb.70665",
+          "trecho": "Mature males had teeth with semi-circular crown bases and sharp cusps arranged in well-defined rows, whereas females had flat, blunt teeth forming a mosaic pattern.",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo de Fischer et al. 2026 lido pelo OpenAlex (W7214151979): imaturos de ambos os sexos com dentes chatos como os das fêmeas maduras; 'males grasp females during copulation'; fórmula dentária 31-41 (superior) e 28-41 (inferior)"
+      },
+      "posts": {
+        "foto": null,
+        "bluesky": {
+          "principal": "🐟 Emplastro\n🔬 Sympterygia bonapartii\n🌊 Marinho-costeiro\n🛡️ Em perigo no Brasil\n\n💡 Machos adultos têm dentes pontudos em fileiras; fêmeas e jovens têm dentes chatos, encaixados como mosaico.",
+          "resposta": "📚 Fonte: Journal of Fish Biology (Fischer et al., 2026)\nhttps://doi.org/10.1111/jfb.70665\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/113560"
+        },
+        "x": "🐟 Emplastro (Sympterygia bonapartii)\n\n💡 Machos adultos têm dentes pontudos em fileiras; fêmeas e jovens têm dentes chatos, encaixados como mosaico.",
+        "threads": "🐟 Emplastro\n🔬 Sympterygia bonapartii\n🌊 Marinho-costeiro\n🛡️ Em perigo no Brasil\n\n💡 Um estudo de 2026 com 138 mandíbulas ligou essa diferença ao acasalamento, em que o macho segura a fêmea. A arcada de cima pode ter de 31 a 41 fileiras de dentes, e a de baixo, de 28 a 41.",
+        "mastodon": "🐟 Emplastro\n🔬 Sympterygia bonapartii\n🌊 Marinho-costeiro\n🛡️ Em perigo no Brasil\n\n💡 Um estudo de 2026 com 138 mandíbulas ligou essa diferença ao acasalamento, em que o macho segura a fêmea. A arcada de cima pode ter de 31 a 41 fileiras de dentes, e a de baixo, de 28 a 41.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Emplastro\n🔬 Sympterygia bonapartii\n🌊 Marinho-costeiro\n🛡️ Em perigo no Brasil\n\n💡 Um estudo de 2026 com 138 mandíbulas ligou essa diferença ao acasalamento, em que o macho segura a fêmea. A arcada de cima pode ter de 31 a 41 fileiras de dentes, e a de baixo, de 28 a 41.\n\n📚 Fontes:\nJournal of Fish Biology (Fischer et al., 2026): https://doi.org/10.1111/jfb.70665\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "emplastro-bonapartii-06",
+      "categoria": "reproducao",
+      "curto": "Os ovos ficam em cápsulas de cerca de 8 cm, com chifres compridos que lembram gavinhas.",
+      "longo": "As cápsulas medem cerca de 8,1 por 4,6 cm, têm pontas rígidas nos cantos e são postas em fundos de areia ou lama. Os chifres de trás longos e as margens laterais planas separam as cápsulas do gênero Sympterygia das de outras raias da região.",
+      "fontes": [
+        {
+          "titulo": "FishBase",
+          "url": "https://www.fishbase.se/summary/Sympterygia-bonapartii.html",
+          "trecho": "Eggs are oblong capsules with stiff pointed horns at the corners deposited in sandy or muddy flats ... Egg capsules are 8.1 cm long and 4.6 cm wide",
+          "acessado_em": "2026-12-10"
+        },
+        {
+          "titulo": "Arquivos de Ciências do Mar (Oddone & Vooren, 2008)",
+          "url": "https://doi.org/10.32360/acmar.v41i2.6056",
+          "trecho": "Egg capsules of Sympterygia acuta and S. bonapartii differ from those of genera Atlantoraja and Rioraja by their elongated, tendril-like posterior horns and their flat lateral margins.",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "FishBase (Biology) e resumo de Oddone & Vooren 2008 lido pelo OpenAlex"
+      },
+      "posts": {
+        "foto": null,
+        "bluesky": {
+          "principal": "🐟 Emplastro\n🔬 Sympterygia bonapartii\n🌊 Marinho-costeiro\n🛡️ Em perigo no Brasil\n\n💡 Os ovos ficam em cápsulas de cerca de 8 cm, com chifres compridos que lembram gavinhas.",
+          "resposta": "📚 Fonte: FishBase\nhttps://www.fishbase.se/summary/Sympterygia-bonapartii.html\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/113560"
+        },
+        "x": "🐟 Emplastro (Sympterygia bonapartii)\n\n💡 Os ovos ficam em cápsulas de cerca de 8 cm, com chifres compridos que lembram gavinhas.",
+        "threads": "🐟 Emplastro\n🔬 Sympterygia bonapartii\n🌊 Marinho-costeiro\n🛡️ Em perigo no Brasil\n\n💡 As cápsulas medem cerca de 8,1 por 4,6 cm, têm pontas rígidas nos cantos e são postas em fundos de areia ou lama. Os chifres de trás longos e as margens laterais planas separam as cápsulas do gênero Sympterygia das de outras raias da região.",
+        "mastodon": "🐟 Emplastro\n🔬 Sympterygia bonapartii\n🌊 Marinho-costeiro\n🛡️ Em perigo no Brasil\n\n💡 As cápsulas medem cerca de 8,1 por 4,6 cm, têm pontas rígidas nos cantos e são postas em fundos de areia ou lama. Os chifres de trás longos e as margens laterais planas separam as cápsulas do gênero Sympterygia das de outras raias da região.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Emplastro\n🔬 Sympterygia bonapartii\n🌊 Marinho-costeiro\n🛡️ Em perigo no Brasil\n\n💡 As cápsulas medem cerca de 8,1 por 4,6 cm, têm pontas rígidas nos cantos e são postas em fundos de areia ou lama. Os chifres de trás longos e as margens laterais planas separam as cápsulas do gênero Sympterygia das de outras raias da região.\n\n📚 Fontes:\nFishBase: https://www.fishbase.se/summary/Sympterygia-bonapartii.html\nArquivos de Ciências do Mar (Oddone & Vooren, 2008): https://doi.org/10.32360/acmar.v41i2.6056\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "emplastro-bonapartii-07",
+      "categoria": "habitat",
+      "curto": "É uma raia que só existe no Atlântico Sul ocidental, do Brasil até a Argentina.",
+      "longo": "Ela vive junto ao fundo, em águas costeiras e da plataforma continental, até cerca de 150 m de profundidade. No sul do Brasil, foi coletada entre 15 e 142 m.",
+      "fontes": [
+        {
+          "titulo": "ICMBio – SALVE",
+          "url": "https://doi.org/10.37002/salve.ficha.16780.2",
+          "trecho": "Sympterygia bonapartii é endêmica do Atlântico Sul ocidental, e ocorre do sudeste do Brasil até a Argentina.",
+          "acessado_em": "2026-12-10"
+        },
+        {
+          "titulo": "FishBase",
+          "url": "https://www.fishbase.se/summary/Sympterygia-bonapartii.html",
+          "trecho": "Marine; demersal; depth range ? - 150 m",
+          "acessado_em": "2026-12-10"
+        },
+        {
+          "titulo": "Neotropical Ichthyology (Basallo & Oddone, 2014)",
+          "url": "https://doi.org/10.1590/1982-0224-20130097",
+          "trecho": "along the southern Brazilian coast, in latitudes ranging from 34°28'S to 31°29'S and at depths between 15 and 142 m",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "SALVE (resumo via OpenAlex): endêmica do Atlântico Sul ocidental; FishBase: demersal até 150 m (o FishBase cita também o Chile, por isso o texto segue o ICMBio); Oddone & Velasco 2004: 'coastal and shelf waters'; Basallo & Oddone 2014: amostras de 15 a 142 m"
+      },
+      "posts": {
+        "foto": null,
+        "bluesky": {
+          "principal": "🐟 Emplastro\n🔬 Sympterygia bonapartii\n🌊 Marinho-costeiro\n🛡️ Em perigo no Brasil\n\n💡 É uma raia que só existe no Atlântico Sul ocidental, do Brasil até a Argentina.",
+          "resposta": "📚 Fonte: ICMBio – SALVE\nhttps://doi.org/10.37002/salve.ficha.16780.2\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/113560"
+        },
+        "x": "🐟 Emplastro (Sympterygia bonapartii)\n\n💡 É uma raia que só existe no Atlântico Sul ocidental, do Brasil até a Argentina.",
+        "threads": "🐟 Emplastro\n🔬 Sympterygia bonapartii\n🌊 Marinho-costeiro\n🛡️ Em perigo no Brasil\n\n💡 Ela vive junto ao fundo, em águas costeiras e da plataforma continental, até cerca de 150 m de profundidade. No sul do Brasil, foi coletada entre 15 e 142 m.",
+        "mastodon": "🐟 Emplastro\n🔬 Sympterygia bonapartii\n🌊 Marinho-costeiro\n🛡️ Em perigo no Brasil\n\n💡 Ela vive junto ao fundo, em águas costeiras e da plataforma continental, até cerca de 150 m de profundidade. No sul do Brasil, foi coletada entre 15 e 142 m.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Emplastro\n🔬 Sympterygia bonapartii\n🌊 Marinho-costeiro\n🛡️ Em perigo no Brasil\n\n💡 Ela vive junto ao fundo, em águas costeiras e da plataforma continental, até cerca de 150 m de profundidade. No sul do Brasil, foi coletada entre 15 e 142 m.\n\n📚 Fontes:\nICMBio – SALVE: https://doi.org/10.37002/salve.ficha.16780.2\nFishBase: https://www.fishbase.se/summary/Sympterygia-bonapartii.html\nNeotropical Ichthyology (Basallo & Oddone, 2014): https://doi.org/10.1590/1982-0224-20130097\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "emplastro-bonapartii-08",
+      "categoria": "comportamento",
+      "curto": "No sul do Brasil, parece haver uma população residente e outra que chega de águas argentinas e uruguaias no inverno.",
+      "longo": "A ideia é de estudos de 1986 e 1998. Nos desembarques da pesca de arrasto de Rio Grande (RS), de 2001 a 2015, a espécie apareceu o ano todo, com picos bruscos em dezembro, sobretudo de fêmeas.",
+      "fontes": [
+        {
+          "titulo": "Arquivos de Ciências do Mar (2023)",
+          "url": "https://doi.org/10.32360/acmar.v56i1.92920",
+          "trecho": "S. bonapartii appears to exhibit winter migrant patterns, with a resident population and another migrating from Argentinean and Uruguayan waters during winter.",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "artigo de 2023 dos Arquivos de Ciências do Mar (texto lido localmente em lotes/fotos-tmp/_agente_onda02_choca/ufc.txt, baixado por outro agente), Discussão, citando Queiroz (1986) e Vooren (1998); ocorrência o ano todo com picos em dezembro, principalmente fêmeas"
+      },
+      "posts": {
+        "foto": null,
+        "bluesky": {
+          "principal": "🐟 Emplastro\n🔬 Sympterygia bonapartii\n🌊 Marinho-costeiro\n🛡️ Em perigo no Brasil\n\n💡 No sul do Brasil, parece haver uma população residente e outra que chega de águas argentinas e uruguaias no inverno.",
+          "resposta": "📚 Fonte: Arquivos de Ciências do Mar (2023)\nhttps://doi.org/10.32360/acmar.v56i1.92920\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/113560"
+        },
+        "x": "🐟 Emplastro (Sympterygia bonapartii)\n\n💡 No sul do Brasil, parece haver uma população residente e outra que chega de águas argentinas e uruguaias no inverno.",
+        "threads": "🐟 Emplastro\n🔬 Sympterygia bonapartii\n🌊 Marinho-costeiro\n🛡️ Em perigo no Brasil\n\n💡 A ideia é de estudos de 1986 e 1998. Nos desembarques da pesca de arrasto de Rio Grande (RS), de 2001 a 2015, a espécie apareceu o ano todo, com picos bruscos em dezembro, sobretudo de fêmeas.",
+        "mastodon": "🐟 Emplastro\n🔬 Sympterygia bonapartii\n🌊 Marinho-costeiro\n🛡️ Em perigo no Brasil\n\n💡 A ideia é de estudos de 1986 e 1998. Nos desembarques da pesca de arrasto de Rio Grande (RS), de 2001 a 2015, a espécie apareceu o ano todo, com picos bruscos em dezembro, sobretudo de fêmeas.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Emplastro\n🔬 Sympterygia bonapartii\n🌊 Marinho-costeiro\n🛡️ Em perigo no Brasil\n\n💡 A ideia é de estudos de 1986 e 1998. Nos desembarques da pesca de arrasto de Rio Grande (RS), de 2001 a 2015, a espécie apareceu o ano todo, com picos bruscos em dezembro, sobretudo de fêmeas.\n\n📚 Fontes:\nArquivos de Ciências do Mar (2023): https://doi.org/10.32360/acmar.v56i1.92920\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "emplastro-bonapartii-09",
+      "categoria": "conservacao",
+      "curto": "Nos desembarques de arrasto de Rio Grande (RS), foi a segunda raia mais comum: cerca de 1 em cada 5 exemplares.",
+      "longo": "Das 2.360 raias e parentes amostradas entre 2001 e 2015, 481 eram desta espécie (20,4%). Os autores pedem atenção ao monitoramento, porque houve mais fêmeas que machos e muitos indivíduos imaturos nas capturas.",
+      "fontes": [
+        {
+          "titulo": "Arquivos de Ciências do Mar (2023)",
+          "url": "https://doi.org/10.32360/acmar.v56i1.92920",
+          "trecho": "As espécies mais comuns foram Rioraja agassizii (n = 617; 26,1%), Sympterygia bonapartii (n= 481; 20,4%)",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo em português e Discussão do artigo de 2023 (texto local ufc.txt): 2.360 exemplares de raias (batoides) de 2001 a 2015; 'predominance of females over males and a significant occurrence of immature individuals, warranting attention for species monitoring'"
+      },
+      "posts": {
+        "foto": null,
+        "bluesky": {
+          "principal": "🐟 Emplastro\n🔬 Sympterygia bonapartii\n🌊 Marinho-costeiro\n🛡️ Em perigo no Brasil\n\n💡 Nos desembarques de arrasto de Rio Grande (RS), foi a segunda raia mais comum: cerca de 1 em cada 5 exemplares.",
+          "resposta": "📚 Fonte: Arquivos de Ciências do Mar (2023)\nhttps://doi.org/10.32360/acmar.v56i1.92920\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/113560"
+        },
+        "x": "🐟 Emplastro (Sympterygia bonapartii)\n\n💡 Nos desembarques de arrasto de Rio Grande (RS), foi a segunda raia mais comum: cerca de 1 em cada 5 exemplares.",
+        "threads": "🐟 Emplastro\n🔬 Sympterygia bonapartii\n🌊 Marinho-costeiro\n🛡️ Em perigo no Brasil\n\n💡 Das 2.360 raias e parentes amostradas entre 2001 e 2015, 481 eram desta espécie (20,4%). Os autores pedem atenção ao monitoramento, porque houve mais fêmeas que machos e muitos indivíduos imaturos nas capturas.",
+        "mastodon": "🐟 Emplastro\n🔬 Sympterygia bonapartii\n🌊 Marinho-costeiro\n🛡️ Em perigo no Brasil\n\n💡 Das 2.360 raias e parentes amostradas entre 2001 e 2015, 481 eram desta espécie (20,4%). Os autores pedem atenção ao monitoramento, porque houve mais fêmeas que machos e muitos indivíduos imaturos nas capturas.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Emplastro\n🔬 Sympterygia bonapartii\n🌊 Marinho-costeiro\n🛡️ Em perigo no Brasil\n\n💡 Das 2.360 raias e parentes amostradas entre 2001 e 2015, 481 eram desta espécie (20,4%). Os autores pedem atenção ao monitoramento, porque houve mais fêmeas que machos e muitos indivíduos imaturos nas capturas.\n\n📚 Fontes:\nArquivos de Ciências do Mar (2023): https://doi.org/10.32360/acmar.v56i1.92920\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "emplastro-bonapartii-10",
+      "categoria": "ciencia",
+      "curto": "No sul do Brasil, as fêmeas passaram a amadurecer menores do que mostravam estudos de 30 anos antes.",
+      "longo": "Com raias coletadas em 2011 e 2012, o tamanho de maturidade foi estimado em 58,4 cm para machos e 59,9 cm para fêmeas. A redução apareceu na comparação com estudos feitos nas três décadas anteriores.",
+      "fontes": [
+        {
+          "titulo": "Neotropical Ichthyology (Basallo & Oddone, 2014)",
+          "url": "https://doi.org/10.1590/1982-0224-20130097",
+          "trecho": "A decrease in size at maturity for both sexes was observed in S. acuta and females of S. bonapartii of the southern coast of Brazil",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo de Basallo & Oddone 2014 lido pelo OpenAlex (W2016884074): 58,4 cm (machos) e 59,9 cm (fêmeas) para S. bonapartii; comparação com estudos dos últimos 30 anos"
+      },
+      "posts": {
+        "foto": null,
+        "bluesky": {
+          "principal": "🐟 Emplastro\n🔬 Sympterygia bonapartii\n🌊 Marinho-costeiro\n🛡️ Em perigo no Brasil\n\n💡 No sul do Brasil, as fêmeas passaram a amadurecer menores do que mostravam estudos de 30 anos antes.",
+          "resposta": "📚 Fonte: Neotropical Ichthyology (Basallo & Oddone, 2014)\nhttps://doi.org/10.1590/1982-0224-20130097\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/113560"
+        },
+        "x": "🐟 Emplastro (Sympterygia bonapartii)\n\n💡 No sul do Brasil, as fêmeas passaram a amadurecer menores do que mostravam estudos de 30 anos antes.",
+        "threads": "🐟 Emplastro\n🔬 Sympterygia bonapartii\n🌊 Marinho-costeiro\n🛡️ Em perigo no Brasil\n\n💡 Com raias coletadas em 2011 e 2012, o tamanho de maturidade foi estimado em 58,4 cm para machos e 59,9 cm para fêmeas. A redução apareceu na comparação com estudos feitos nas três décadas anteriores.",
+        "mastodon": "🐟 Emplastro\n🔬 Sympterygia bonapartii\n🌊 Marinho-costeiro\n🛡️ Em perigo no Brasil\n\n💡 Com raias coletadas em 2011 e 2012, o tamanho de maturidade foi estimado em 58,4 cm para machos e 59,9 cm para fêmeas. A redução apareceu na comparação com estudos feitos nas três décadas anteriores.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Emplastro\n🔬 Sympterygia bonapartii\n🌊 Marinho-costeiro\n🛡️ Em perigo no Brasil\n\n💡 Com raias coletadas em 2011 e 2012, o tamanho de maturidade foi estimado em 58,4 cm para machos e 59,9 cm para fêmeas. A redução apareceu na comparação com estudos feitos nas três décadas anteriores.\n\n📚 Fontes:\nNeotropical Ichthyology (Basallo & Oddone, 2014): https://doi.org/10.1590/1982-0224-20130097\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "emplastro-bonapartii-11",
+      "categoria": "reproducao",
+      "curto": "Na Argentina, as fêmeas deixam os ovos em águas rasas, no fim da primavera e no verão.",
+      "longo": "Fêmeas com cápsulas foram achadas perto da praia, e as cápsulas só apareceram em amostras de águas rasas. Os jovens ficam mais perto dos estuários no inverno, o que sugere berçários na parte externa dos estuários.",
+      "fontes": [
+        {
+          "titulo": "Journal of Fish Biology (Mabragaña et al., 2002)",
+          "url": "https://doi.org/10.1111/j.1095-8649.2002.tb02420.x",
+          "trecho": "S. bonapartii deposits egg‐cases in shallow waters during late spring‐summer and that nursery areas are in outer estuarine zones",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo de Mabragaña, Lucifora & Massa 2002 lido pelo OpenAlex (W2071087348), estudo na Argentina"
+      },
+      "posts": {
+        "foto": null,
+        "bluesky": {
+          "principal": "🐟 Emplastro\n🔬 Sympterygia bonapartii\n🌊 Marinho-costeiro\n🛡️ Em perigo no Brasil\n\n💡 Na Argentina, as fêmeas deixam os ovos em águas rasas, no fim da primavera e no verão.",
+          "resposta": "📚 Fonte: Journal of Fish Biology (Mabragaña et al., 2002)\nhttps://doi.org/10.1111/j.1095-8649.2002.tb02420.x\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/113560"
+        },
+        "x": "🐟 Emplastro (Sympterygia bonapartii)\n\n💡 Na Argentina, as fêmeas deixam os ovos em águas rasas, no fim da primavera e no verão.",
+        "threads": "🐟 Emplastro\n🔬 Sympterygia bonapartii\n🌊 Marinho-costeiro\n🛡️ Em perigo no Brasil\n\n💡 Fêmeas com cápsulas foram achadas perto da praia, e as cápsulas só apareceram em amostras de águas rasas. Os jovens ficam mais perto dos estuários no inverno, o que sugere berçários na parte externa dos estuários.",
+        "mastodon": "🐟 Emplastro\n🔬 Sympterygia bonapartii\n🌊 Marinho-costeiro\n🛡️ Em perigo no Brasil\n\n💡 Fêmeas com cápsulas foram achadas perto da praia, e as cápsulas só apareceram em amostras de águas rasas. Os jovens ficam mais perto dos estuários no inverno, o que sugere berçários na parte externa dos estuários.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Emplastro\n🔬 Sympterygia bonapartii\n🌊 Marinho-costeiro\n🛡️ Em perigo no Brasil\n\n💡 Fêmeas com cápsulas foram achadas perto da praia, e as cápsulas só apareceram em amostras de águas rasas. Os jovens ficam mais perto dos estuários no inverno, o que sugere berçários na parte externa dos estuários.\n\n📚 Fontes:\nJournal of Fish Biology (Mabragaña et al., 2002): https://doi.org/10.1111/j.1095-8649.2002.tb02420.x\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "emplastro-bonapartii-12",
+      "categoria": "aparencia",
+      "curto": "As fêmeas são maiores que os machos: num golfo da Patagônia, chegaram a 74 cm, contra 69 cm deles.",
+      "longo": "No golfo San Matías (Argentina), as fêmeas também eram mais pesadas, tinham o fígado mais pesado e o disco mais largo, e amadureciam com tamanho maior que os machos.",
+      "fontes": [
+        {
+          "titulo": "Neotropical Ichthyology (Estalles et al., 2017)",
+          "url": "https://doi.org/10.1590/1982-0224-20160022",
+          "trecho": "Males ranged from 185 to 687 mm of total length (TL) and females from 180 to 742 mm TL. Sexual dimorphism was detected",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo de Estalles et al. 2017 lido pelo OpenAlex (W2605185169): 827 machos e 1.299 fêmeas; 'females were larger, heavier, exhibited heavier livers, wider discs and matured at lager sizes than males'"
+      },
+      "posts": {
+        "foto": null,
+        "bluesky": {
+          "principal": "🐟 Emplastro\n🔬 Sympterygia bonapartii\n🌊 Marinho-costeiro\n🛡️ Em perigo no Brasil\n\n💡 As fêmeas são maiores que os machos: num golfo da Patagônia, chegaram a 74 cm, contra 69 cm deles.",
+          "resposta": "📚 Fonte: Neotropical Ichthyology (Estalles et al., 2017)\nhttps://doi.org/10.1590/1982-0224-20160022\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/113560"
+        },
+        "x": "🐟 Emplastro (Sympterygia bonapartii)\n\n💡 As fêmeas são maiores que os machos: num golfo da Patagônia, chegaram a 74 cm, contra 69 cm deles.",
+        "threads": "🐟 Emplastro\n🔬 Sympterygia bonapartii\n🌊 Marinho-costeiro\n🛡️ Em perigo no Brasil\n\n💡 No golfo San Matías (Argentina), as fêmeas também eram mais pesadas, tinham o fígado mais pesado e o disco mais largo, e amadureciam com tamanho maior que os machos.",
+        "mastodon": "🐟 Emplastro\n🔬 Sympterygia bonapartii\n🌊 Marinho-costeiro\n🛡️ Em perigo no Brasil\n\n💡 No golfo San Matías (Argentina), as fêmeas também eram mais pesadas, tinham o fígado mais pesado e o disco mais largo, e amadureciam com tamanho maior que os machos.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Emplastro\n🔬 Sympterygia bonapartii\n🌊 Marinho-costeiro\n🛡️ Em perigo no Brasil\n\n💡 No golfo San Matías (Argentina), as fêmeas também eram mais pesadas, tinham o fígado mais pesado e o disco mais largo, e amadureciam com tamanho maior que os machos.\n\n📚 Fontes:\nNeotropical Ichthyology (Estalles et al., 2017): https://doi.org/10.1590/1982-0224-20160022\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "emplastro-bonapartii-13",
+      "categoria": "ciencia",
+      "curto": "Num experimento de um ano, o sangue desta raia levou cerca de 290 dias para refletir o nitrogênio da nova comida.",
+      "longo": "Seis adultos em cativeiro comeram a mesma dieta por 365 dias. Como a renovação é lenta, os autores concluíram que medir isótopos no sangue não acompanharia bem os movimentos da raia ao longo das estações.",
+      "fontes": [
+        {
+          "titulo": "Journal of Fish Biology (Galván et al., 2016)",
+          "url": "https://doi.org/10.1111/jfb.13024",
+          "trecho": "estimated time to reach 95% of turnover: C t95%blood = 150 days, N t95%blood = 290 days",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo de Galván, Jañez & Irigoyen 2016 lido pelo OpenAlex (W2417526723): 95% da renovação do carbono no sangue em 150 dias e do nitrogênio em 290 dias; 'isotopic measurements would not track seasonal movements adequately'"
+      },
+      "posts": {
+        "foto": null,
+        "bluesky": {
+          "principal": "🐟 Emplastro\n🔬 Sympterygia bonapartii\n🌊 Marinho-costeiro\n🛡️ Em perigo no Brasil\n\n💡 Num experimento de um ano, o sangue desta raia levou cerca de 290 dias para refletir o nitrogênio da nova comida.",
+          "resposta": "📚 Fonte: Journal of Fish Biology (Galván et al., 2016)\nhttps://doi.org/10.1111/jfb.13024\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/113560"
+        },
+        "x": "🐟 Emplastro (Sympterygia bonapartii)\n\n💡 Num experimento de um ano, o sangue desta raia levou cerca de 290 dias para refletir o nitrogênio da nova comida.",
+        "threads": "🐟 Emplastro\n🔬 Sympterygia bonapartii\n🌊 Marinho-costeiro\n🛡️ Em perigo no Brasil\n\n💡 Seis adultos em cativeiro comeram a mesma dieta por 365 dias. Como a renovação é lenta, os autores concluíram que medir isótopos no sangue não acompanharia bem os movimentos da raia ao longo das estações.",
+        "mastodon": "🐟 Emplastro\n🔬 Sympterygia bonapartii\n🌊 Marinho-costeiro\n🛡️ Em perigo no Brasil\n\n💡 Seis adultos em cativeiro comeram a mesma dieta por 365 dias. Como a renovação é lenta, os autores concluíram que medir isótopos no sangue não acompanharia bem os movimentos da raia ao longo das estações.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Emplastro\n🔬 Sympterygia bonapartii\n🌊 Marinho-costeiro\n🛡️ Em perigo no Brasil\n\n💡 Seis adultos em cativeiro comeram a mesma dieta por 365 dias. Como a renovação é lenta, os autores concluíram que medir isótopos no sangue não acompanharia bem os movimentos da raia ao longo das estações.\n\n📚 Fontes:\nJournal of Fish Biology (Galván et al., 2016): https://doi.org/10.1111/jfb.13024\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "emplastro-bonapartii-14",
+      "categoria": "aparencia",
+      "curto": "Comparada à parente Sympterygia acuta, tem disco mais largo, olhos maiores, boca mais larga e focinho menor.",
+      "longo": "Os espinhos da cauda também ajudam a separar as duas: nesta espécie são grandes, ovais e de bordas lisas; na S. acuta, ovais e de bordas lobadas.",
+      "fontes": [
+        {
+          "titulo": "Journal of Applied Ichthyology (Orlando et al., 2015)",
+          "url": "https://doi.org/10.1111/jai.12674",
+          "trecho": "S. bonapartii is characterized by a wider disc, larger pelvic fins, larger eyes ... and a wider mouth. On the other hand, S. acuta has a larger disc due to the snout size.",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo de Orlando, González-Castro & Mabragaña 2015 lido pelo OpenAlex (W1969546897): espinhos caudais 'large and oval with smooth edges in S. bonapartii, and oval with lobed edges in S. acuta'"
+      },
+      "posts": {
+        "foto": null,
+        "bluesky": {
+          "principal": "🐟 Emplastro\n🔬 Sympterygia bonapartii\n🌊 Marinho-costeiro\n🛡️ Em perigo no Brasil\n\n💡 Comparada à parente Sympterygia acuta, tem disco mais largo, olhos maiores, boca mais larga e focinho menor.",
+          "resposta": "📚 Fonte: Journal of Applied Ichthyology (Orlando et al., 2015)\nhttps://doi.org/10.1111/jai.12674\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/113560"
+        },
+        "x": "🐟 Emplastro (Sympterygia bonapartii)\n\n💡 Comparada à parente Sympterygia acuta, tem disco mais largo, olhos maiores, boca mais larga e focinho menor.",
+        "threads": "🐟 Emplastro\n🔬 Sympterygia bonapartii\n🌊 Marinho-costeiro\n🛡️ Em perigo no Brasil\n\n💡 Os espinhos da cauda também ajudam a separar as duas: nesta espécie são grandes, ovais e de bordas lisas; na S. acuta, ovais e de bordas lobadas.",
+        "mastodon": "🐟 Emplastro\n🔬 Sympterygia bonapartii\n🌊 Marinho-costeiro\n🛡️ Em perigo no Brasil\n\n💡 Os espinhos da cauda também ajudam a separar as duas: nesta espécie são grandes, ovais e de bordas lisas; na S. acuta, ovais e de bordas lobadas.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Emplastro\n🔬 Sympterygia bonapartii\n🌊 Marinho-costeiro\n🛡️ Em perigo no Brasil\n\n💡 Os espinhos da cauda também ajudam a separar as duas: nesta espécie são grandes, ovais e de bordas lisas; na S. acuta, ovais e de bordas lobadas.\n\n📚 Fontes:\nJournal of Applied Ichthyology (Orlando et al., 2015): https://doi.org/10.1111/jai.12674\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "emplastro-bonapartii-15",
+      "categoria": "cultura",
+      "curto": "Nos portos, ela costuma ser registrada junto com outras raias, como 'raia' ou 'emplastro'.",
+      "longo": "Em Rio Grande (RS), 'emplastro' é uma categoria de pesca que junta várias raias na hora de separar o pescado para a indústria, como Atlantoraja cyclophora, A. platana, Rioraja agassizii e jovens de A. castelnaui.",
+      "fontes": [
+        {
+          "titulo": "ICMBio – SALVE",
+          "url": "https://doi.org/10.37002/salve.ficha.16780.2",
+          "trecho": "Esta espécie, junto com outros rajoídeos são usualmente reportados como raias e ou emplastro nos desembarques pesqueiros.",
+          "acessado_em": "2026-12-10"
+        },
+        {
+          "titulo": "Arquivos de Ciências do Mar (2023)",
+          "url": "https://doi.org/10.32360/acmar.v56i1.92920",
+          "trecho": "Os Rajiformes são conhecidos como parte de uma categoria generalizada chamada \"emplastro\" pelos pescadores para comercialização.",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "SALVE (resumo via OpenAlex) e resumo em português do artigo de 2023 (texto local ufc.txt): categoria inclui A. cyclophora, A. platana, R. agassizii e juvenis de A. castelnaui"
+      },
+      "posts": {
+        "foto": null,
+        "bluesky": {
+          "principal": "🐟 Emplastro\n🔬 Sympterygia bonapartii\n🌊 Marinho-costeiro\n🛡️ Em perigo no Brasil\n\n💡 Nos portos, ela costuma ser registrada junto com outras raias, como 'raia' ou 'emplastro'.",
+          "resposta": "📚 Fonte: ICMBio – SALVE\nhttps://doi.org/10.37002/salve.ficha.16780.2\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/113560"
+        },
+        "x": "🐟 Emplastro (Sympterygia bonapartii)\n\n💡 Nos portos, ela costuma ser registrada junto com outras raias, como 'raia' ou 'emplastro'.",
+        "threads": "🐟 Emplastro\n🔬 Sympterygia bonapartii\n🌊 Marinho-costeiro\n🛡️ Em perigo no Brasil\n\n💡 Em Rio Grande (RS), 'emplastro' é uma categoria de pesca que junta várias raias na hora de separar o pescado para a indústria, como Atlantoraja cyclophora, A. platana, Rioraja agassizii e jovens de A. castelnaui.",
+        "mastodon": "🐟 Emplastro\n🔬 Sympterygia bonapartii\n🌊 Marinho-costeiro\n🛡️ Em perigo no Brasil\n\n💡 Em Rio Grande (RS), 'emplastro' é uma categoria de pesca que junta várias raias na hora de separar o pescado para a indústria, como Atlantoraja cyclophora, A. platana, Rioraja agassizii e jovens de A. castelnaui.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Emplastro\n🔬 Sympterygia bonapartii\n🌊 Marinho-costeiro\n🛡️ Em perigo no Brasil\n\n💡 Em Rio Grande (RS), 'emplastro' é uma categoria de pesca que junta várias raias na hora de separar o pescado para a indústria, como Atlantoraja cyclophora, A. platana, Rioraja agassizii e jovens de A. castelnaui.\n\n📚 Fontes:\nICMBio – SALVE: https://doi.org/10.37002/salve.ficha.16780.2\nArquivos de Ciências do Mar (2023): https://doi.org/10.32360/acmar.v56i1.92920\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "emplastro-bonapartii-16",
+      "categoria": "conservacao",
+      "curto": "No mundo, a IUCN a considera quase ameaçada; no Brasil, a lista oficial a classifica como Em Perigo.",
+      "longo": "Segundo o FishBase, a espécie tem baixa resiliência: a população leva de 4,5 a 14 anos para dobrar. A vulnerabilidade à pesca é estimada como alta a muito alta.",
+      "fontes": [
+        {
+          "titulo": "FishBase",
+          "url": "https://www.fishbase.se/summary/Sympterygia-bonapartii.html",
+          "trecho": "Near Threatened (NT) (A2bd); Date assessed: 01 July 2019 ... Low, minimum population doubling time 4.5 - 14 years",
+          "acessado_em": "2026-12-10"
+        },
+        {
+          "titulo": "Portaria GM/MMA 1.667/2026",
+          "url": "https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/saiba-mais/documentos-e-downloads/9-portaria-gm_mma-no-1-667-de-27-de-abril-de-2026.pdf",
+          "trecho": "369 Tubarões e Raias Elasmobranchii Rajiformes Arhynchobatidae Sympterygia bonapartii EN",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "FishBase (IUCN Red List Status, Resilience, Fishing Vulnerability 67/100); Portaria 1.667/2026, Anexo I, item 369 (texto extraído local _p1667.txt)"
+      },
+      "posts": {
+        "foto": null,
+        "bluesky": {
+          "principal": "🐟 Emplastro\n🔬 Sympterygia bonapartii\n🌊 Marinho-costeiro\n🛡️ Em perigo no Brasil\n\n💡 No mundo, a IUCN a considera quase ameaçada; no Brasil, a lista oficial a classifica como Em Perigo.",
+          "resposta": "📚 Fonte: FishBase\nhttps://www.fishbase.se/summary/Sympterygia-bonapartii.html\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/113560"
+        },
+        "x": "🐟 Emplastro (Sympterygia bonapartii)\n\n💡 No mundo, a IUCN a considera quase ameaçada; no Brasil, a lista oficial a classifica como Em Perigo.",
+        "threads": "🐟 Emplastro\n🔬 Sympterygia bonapartii\n🌊 Marinho-costeiro\n🛡️ Em perigo no Brasil\n\n💡 Segundo o FishBase, a espécie tem baixa resiliência: a população leva de 4,5 a 14 anos para dobrar. A vulnerabilidade à pesca é estimada como alta a muito alta.",
+        "mastodon": "🐟 Emplastro\n🔬 Sympterygia bonapartii\n🌊 Marinho-costeiro\n🛡️ Em perigo no Brasil\n\n💡 Segundo o FishBase, a espécie tem baixa resiliência: a população leva de 4,5 a 14 anos para dobrar. A vulnerabilidade à pesca é estimada como alta a muito alta.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Emplastro\n🔬 Sympterygia bonapartii\n🌊 Marinho-costeiro\n🛡️ Em perigo no Brasil\n\n💡 Segundo o FishBase, a espécie tem baixa resiliência: a população leva de 4,5 a 14 anos para dobrar. A vulnerabilidade à pesca é estimada como alta a muito alta.\n\n📚 Fontes:\nFishBase: https://www.fishbase.se/summary/Sympterygia-bonapartii.html\nPortaria GM/MMA 1.667/2026: https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/saiba-mais/documentos-e-downloads/9-portaria-gm_mma-no-1-667-de-27-de-abril-de-2026.pdf\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    }
+  ],
+  "atualizado_em": "2026-12-10",
+  "inaturalist_taxon_id": 113560
+}

@@ -77,8 +77,9 @@
         }
       ],
       "verificacao": {
-        "status": "agente",
-        "nota": "Portal Amazônia sobre Bezerra et al. 2021 (Neotropical Entomology; Embrapa Amazônia Oriental, UFPA, UFRA): >90% da polinização por abelhas nativas (sem ferrão 60%, solitárias 35%); 8 vezes mais pólen. Fonte de imprensa regional citando o estudo; conferir no artigo original se possível."
+        "status": "humano",
+        "nota": "Conferido pelo usuário em 10/12/2026 (revisão por sessões).",
+        "nota_agente": "Portal Amazônia sobre Bezerra et al. 2021 (Neotropical Entomology; Embrapa Amazônia Oriental, UFPA, UFRA): >90% da polinização por abelhas nativas (sem ferrão 60%, solitárias 35%); 8 vezes mais pólen. Fonte de imprensa regional citando o estudo; conferir no artigo original se possível."
       },
       "posts": {
         "foto": {
@@ -614,5 +615,10 @@
       }
     }
   ],
-  "atualizado_em": "2026-11-27"
+  "atualizado_em": "2026-11-27",
+  "ids": {
+    "jbrj": "15713",
+    "inaturalist": 365244,
+    "wikidata": "Q33943"
+  }
 }

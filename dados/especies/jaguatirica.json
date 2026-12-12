@@ -1,0 +1,809 @@
+{
+  "id": "jaguatirica",
+  "nome": "jaguatirica",
+  "artigo": "a",
+  "cientifico": "Leopardus pardalis",
+  "grupo": "mamifero",
+  "emoji": "🐆",
+  "tipo": "conhecida",
+  "outros_nomes": [
+    "maracajá-açu",
+    "oncinha",
+    "meia-malha"
+  ],
+  "biomas": [
+    "Amazônia",
+    "Caatinga",
+    "Cerrado",
+    "Mata Atlântica",
+    "Pampa",
+    "Pantanal"
+  ],
+  "endemica_brasil": false,
+  "status_brasil": {
+    "sigla": "LC",
+    "fonte": {
+      "titulo": "ICMBio – Livro Vermelho (via SiBBr)",
+      "url": "https://specieslist.sibbr.gov.br/speciesListItem/list/drt1572557301581"
+    },
+    "nota": "Pouco Preocupante (LC) na avaliação nacional do ICMBio (ano 2012 na lista do Livro Vermelho da Fauna Brasileira Ameaçada de Extinção 2018, via SiBBr, cache conferido em 09/12/2026). Não consta do Anexo I da Portaria MMA 1.704/2026 (lista nacional da fauna ameaçada vigente) nem das listas NT e DD 2026 do ICMBio (planilhas especies-nt-2026.xlsx e especies-dd-2026.xlsx conferidas em 09/12/2026). O guia de felinos da Panthera (2022) também traz 'Lista Brasileira: LC'. É ameaçada em listas estaduais (ex.: VU no RS). Biomas pela Lista de Mamíferos do Brasil (SBMz v2025-1, https://doi.org/10.5281/zenodo.18378485)."
+  },
+  "fotos": [
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/624962198/large.jpg",
+      "autor": "Emily Turteltaub Nelson",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/343122720",
+      "largura": 2048,
+      "altura": 1363,
+      "descricao": "Uma jaguatirica desce por um galho claro e inclinado, à noite, com o corpo esticado entre dois galhos e o olhar voltado para a câmera. A pelagem amarelada tem pintas e rosetas pretas, e a cauda tem anéis escuros."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/393454571/large.jpg",
+      "autor": "Lindolfo Souto",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/222135165",
+      "largura": 2048,
+      "altura": 1360,
+      "descricao": "Uma jaguatirica de pé sobre um galho diagonal, à noite, com as patas dianteiras apoiadas mais acima e o rosto voltado para a câmera. As rosetas pretas se alinham em faixas no corpo amarelado, e o peito e a barriga são brancos."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/551946198/large.jpg",
+      "autor": "desertnaturalist",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/306086653",
+      "largura": 2048,
+      "altura": 1756,
+      "descricao": "Uma jaguatirica caminha sobre um tronco grosso, à noite, de perfil, com a boca entreaberta mostrando a língua rosada. A pelagem tem rosetas escuras alongadas sobre fundo amarelado e a cauda tem anéis pretos."
+    }
+  ],
+  "fatos": [
+    {
+      "id": "jaguatirica-01",
+      "categoria": "papel-ecologico",
+      "curto": "Onde há muitas jaguatiricas, gatos-do-mato menores tendem a ser raros: é o chamado \"efeito jaguatirica\".",
+      "longo": "A ideia, proposta por pesquisadores em 2010, é que a presença da jaguatirica reduz a densidade do gato-maracajá e de outros gatos pequenos. No Parque Estadual do Turvo (RS), onde há muitas jaguatiricas, um estudo de 2020 detectou poucos maracajás e suspeita desse efeito.",
+      "fontes": [
+        {
+          "titulo": "PLOS ONE (Horn et al., 2020)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7202647"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Horn et al. 2020 (PLOS ONE): a introdução cita Oliveira et al. 2010 ('ocelot effect', jaguatirica reduz densidades do maracajá e de outros gatos pequenos); a discussão fala em efeito 'suspeito' no PE do Turvo, com altas densidades de jaguatirica e baixa detecção de maracajá | validador 09/12: conferido na fonte"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/624962198/large.jpg",
+          "alt": "Uma jaguatirica desce por um galho claro e inclinado, à noite, com o corpo esticado entre dois galhos e o olhar voltado para a câmera. A pelagem amarelada tem pintas e rosetas pretas, e a cauda tem anéis escuros.\n\nFoto: Emily Turteltaub Nelson (CC BY), via iNaturalist: https://www.inaturalist.org/observations/343122720"
+        },
+        "bluesky": {
+          "principal": "🐆 Jaguatirica\n🔬 Leopardus pardalis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Onde há muitas jaguatiricas, gatos-do-mato menores tendem a ser raros: é o chamado \"efeito jaguatirica\".",
+          "resposta": "📚 Fonte: PLOS ONE (Horn et al., 2020)\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC7202647\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/41997\n📷 Emily Turteltaub Nelson (CC BY)"
+        },
+        "x": "🐆 Jaguatirica (Leopardus pardalis)\n\n💡 Onde há muitas jaguatiricas, gatos-do-mato menores tendem a ser raros: é o chamado \"efeito jaguatirica\".",
+        "threads": "🐆 Jaguatirica\n🔬 Leopardus pardalis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A ideia, proposta por pesquisadores em 2010, é que a presença da jaguatirica reduz a densidade do gato-maracajá e de outros gatos pequenos. No Parque Estadual do Turvo (RS), onde há muitas jaguatiricas, um estudo de 2020 detectou poucos maracajás e suspeita desse efeito.",
+        "mastodon": "🐆 Jaguatirica\n🔬 Leopardus pardalis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A ideia, proposta por pesquisadores em 2010, é que a presença da jaguatirica reduz a densidade do gato-maracajá e de outros gatos pequenos. No Parque Estadual do Turvo (RS), onde há muitas jaguatiricas, um estudo de 2020 detectou poucos maracajás e suspeita desse efeito.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🐆 Jaguatirica\n🔬 Leopardus pardalis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A ideia, proposta por pesquisadores em 2010, é que a presença da jaguatirica reduz a densidade do gato-maracajá e de outros gatos pequenos. No Parque Estadual do Turvo (RS), onde há muitas jaguatiricas, um estudo de 2020 detectou poucos maracajás e suspeita desse efeito.\n\n📚 Fontes:\nPLOS ONE (Horn et al., 2020): https://pmc.ncbi.nlm.nih.gov/articles/PMC7202647\n📷 Emily Turteltaub Nelson (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "jaguatirica-02",
+      "categoria": "curiosidade",
+      "curto": "Entre os anos 1960 e 1980, a pele dela era tão cobiçada que um único casaco chegou a ser vendido por US$ 40 mil.",
+      "longo": "A jaguatirica e outros felinos pintados sofreram forte caça para o mercado internacional de peles. A espécie entrou no Apêndice I da CITES, que torna o comércio internacional praticamente ilegal, e as vendas de peles despencaram nos anos 1980.",
+      "fontes": [
+        {
+          "titulo": "Animal Diversity Web (Univ. Michigan)",
+          "url": "https://animaldiversity.org/accounts/Leopardus_pardalis/"
+        },
+        {
+          "titulo": "Panthera – guia de felinos do Brasil (2022)",
+          "url": "https://panthera.org/sites/default/files/cwc/FieldGuides_GuiadeIdentificacion_Brasil.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "ADW: alta demanda de peles do início dos anos 1960 a meados dos 1980, um casaco vendido por US$ 40.000 na Alemanha Ocidental, CITES (1975) e queda das vendas nos anos 1980; guia Panthera: felinos pintados (jaguatirica, maracajá, gatos-do-mato) sofreram grande pressão de caça para o mercado de peles; jaguatirica no Apêndice I | validador 09/12: conferido na fonte"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/393454571/large.jpg",
+          "alt": "Uma jaguatirica de pé sobre um galho diagonal, à noite, com as patas dianteiras apoiadas mais acima e o rosto voltado para a câmera. As rosetas pretas se alinham em faixas no corpo amarelado, e o peito e a barriga são brancos.\n\nFoto: Lindolfo Souto (CC BY), via iNaturalist: https://www.inaturalist.org/observations/222135165"
+        },
+        "bluesky": {
+          "principal": "🐆 Jaguatirica\n🔬 Leopardus pardalis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Entre os anos 1960 e 1980, a pele dela era tão cobiçada que um único casaco chegou a ser vendido por US$ 40 mil.",
+          "resposta": "📚 Fonte: Animal Diversity Web (Univ. Michigan)\nhttps://animaldiversity.org/accounts/Leopardus_pardalis/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/41997\n📷 Lindolfo Souto (CC BY)"
+        },
+        "x": "🐆 Jaguatirica (Leopardus pardalis)\n\n💡 Entre os anos 1960 e 1980, a pele dela era tão cobiçada que um único casaco chegou a ser vendido por US$ 40 mil.",
+        "threads": "🐆 Jaguatirica\n🔬 Leopardus pardalis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A jaguatirica e outros felinos pintados sofreram forte caça para o mercado internacional de peles. A espécie entrou no Apêndice I da CITES, que torna o comércio internacional praticamente ilegal, e as vendas de peles despencaram nos anos 1980.",
+        "mastodon": "🐆 Jaguatirica\n🔬 Leopardus pardalis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A jaguatirica e outros felinos pintados sofreram forte caça para o mercado internacional de peles. A espécie entrou no Apêndice I da CITES, que torna o comércio internacional praticamente ilegal, e as vendas de peles despencaram nos anos 1980.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🐆 Jaguatirica\n🔬 Leopardus pardalis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A jaguatirica e outros felinos pintados sofreram forte caça para o mercado internacional de peles. A espécie entrou no Apêndice I da CITES, que torna o comércio internacional praticamente ilegal, e as vendas de peles despencaram nos anos 1980.\n\n📚 Fontes:\nAnimal Diversity Web (Univ. Michigan): https://animaldiversity.org/accounts/Leopardus_pardalis/\nPanthera – guia de felinos do Brasil (2022): https://panthera.org/sites/default/files/cwc/FieldGuides_GuiadeIdentificacion_Brasil.pdf\n📷 Lindolfo Souto (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "jaguatirica-03",
+      "categoria": "ciencia",
+      "curto": "Cada jaguatirica tem um desenho próprio de pintas e rosetas, e é assim que cientistas reconhecem cada uma em fotos.",
+      "longo": "No Parque Estadual do Turvo (RS), câmeras automáticas fotografaram jaguatiricas em 2005 e 2006. Pelo padrão das manchas, os pesquisadores identificaram pelo menos 26 indivíduos diferentes e estimaram a população do parque.",
+      "fontes": [
+        {
+          "titulo": "Iheringia (Kasper et al., 2015)",
+          "url": "https://new.scielo.br/j/isz/a/KbxpfmSy3gQpbHBWx4Tcmjs/?lang=en"
+        },
+        {
+          "titulo": "Animal Diversity Web (Univ. Michigan)",
+          "url": "https://animaldiversity.org/accounts/Leopardus_pardalis/"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Kasper et al. 2015: indivíduos identificados pelo padrão de pintas e rosetas, pelo menos 26 indivíduos em dois anos; ADW: padrões faciais distintos permitem reconhecer cada indivíduo | validador 09/12: conferido na fonte"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/551946198/large.jpg",
+          "alt": "Uma jaguatirica caminha sobre um tronco grosso, à noite, de perfil, com a boca entreaberta mostrando a língua rosada. A pelagem tem rosetas escuras alongadas sobre fundo amarelado e a cauda tem anéis pretos.\n\nFoto: desertnaturalist (CC BY), via iNaturalist: https://www.inaturalist.org/observations/306086653"
+        },
+        "bluesky": {
+          "principal": "🐆 Jaguatirica\n🔬 Leopardus pardalis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Cada jaguatirica tem um desenho próprio de pintas e rosetas, e é assim que cientistas reconhecem cada uma em fotos.",
+          "resposta": "📚 Fonte: Iheringia (Kasper et al., 2015)\nhttps://new.scielo.br/j/isz/a/KbxpfmSy3gQpbHBWx4Tcmjs/?lang=en\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/41997\n📷 desertnaturalist (CC BY)"
+        },
+        "x": "🐆 Jaguatirica (Leopardus pardalis)\n\n💡 Cada jaguatirica tem um desenho próprio de pintas e rosetas, e é assim que cientistas reconhecem cada uma em fotos.",
+        "threads": "🐆 Jaguatirica\n🔬 Leopardus pardalis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 No Parque Estadual do Turvo (RS), câmeras automáticas fotografaram jaguatiricas em 2005 e 2006. Pelo padrão das manchas, os pesquisadores identificaram pelo menos 26 indivíduos diferentes e estimaram a população do parque.",
+        "mastodon": "🐆 Jaguatirica\n🔬 Leopardus pardalis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 No Parque Estadual do Turvo (RS), câmeras automáticas fotografaram jaguatiricas em 2005 e 2006. Pelo padrão das manchas, os pesquisadores identificaram pelo menos 26 indivíduos diferentes e estimaram a população do parque.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🐆 Jaguatirica\n🔬 Leopardus pardalis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 No Parque Estadual do Turvo (RS), câmeras automáticas fotografaram jaguatiricas em 2005 e 2006. Pelo padrão das manchas, os pesquisadores identificaram pelo menos 26 indivíduos diferentes e estimaram a população do parque.\n\n📚 Fontes:\nIheringia (Kasper et al., 2015): https://new.scielo.br/j/isz/a/KbxpfmSy3gQpbHBWx4Tcmjs/?lang=en\nAnimal Diversity Web (Univ. Michigan): https://animaldiversity.org/accounts/Leopardus_pardalis/\n📷 desertnaturalist (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "jaguatirica-04",
+      "categoria": "recorde",
+      "curto": "É o terceiro maior felino das Américas, e os machos são mais robustos que as fêmeas.",
+      "longo": "Um adulto mede de 50 cm a cerca de 1 m de cabeça e corpo, tem cauda de 30 a 50 cm e pesa de 8 a 15,5 kg, segundo um guia de identificação de felinos do Brasil.",
+      "fontes": [
+        {
+          "titulo": "Panthera – guia de felinos do Brasil (2022)",
+          "url": "https://panthera.org/sites/default/files/cwc/FieldGuides_GuiadeIdentificacion_Brasil.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "guia Panthera 2022, ficha da jaguatirica: 'terceiro maior felino das Américas', machos mais robustos; medidas: cabeça+corpo 50–101,5 cm, cauda 30–50 cm, peso 8–15,5 kg"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/624962198/large.jpg",
+          "alt": "Uma jaguatirica desce por um galho claro e inclinado, à noite, com o corpo esticado entre dois galhos e o olhar voltado para a câmera. A pelagem amarelada tem pintas e rosetas pretas, e a cauda tem anéis escuros.\n\nFoto: Emily Turteltaub Nelson (CC BY), via iNaturalist: https://www.inaturalist.org/observations/343122720"
+        },
+        "bluesky": {
+          "principal": "🐆 Jaguatirica\n🔬 Leopardus pardalis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 É o terceiro maior felino das Américas, e os machos são mais robustos que as fêmeas.",
+          "resposta": "📚 Fonte: Panthera – guia de felinos do Brasil (2022)\nhttps://panthera.org/sites/default/files/cwc/FieldGuides_GuiadeIdentificacion_Brasil.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/41997\n📷 Emily Turteltaub Nelson (CC BY)"
+        },
+        "x": "🐆 Jaguatirica (Leopardus pardalis)\n\n💡 É o terceiro maior felino das Américas, e os machos são mais robustos que as fêmeas.",
+        "threads": "🐆 Jaguatirica\n🔬 Leopardus pardalis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Um adulto mede de 50 cm a cerca de 1 m de cabeça e corpo, tem cauda de 30 a 50 cm e pesa de 8 a 15,5 kg, segundo um guia de identificação de felinos do Brasil.",
+        "mastodon": "🐆 Jaguatirica\n🔬 Leopardus pardalis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Um adulto mede de 50 cm a cerca de 1 m de cabeça e corpo, tem cauda de 30 a 50 cm e pesa de 8 a 15,5 kg, segundo um guia de identificação de felinos do Brasil.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🐆 Jaguatirica\n🔬 Leopardus pardalis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Um adulto mede de 50 cm a cerca de 1 m de cabeça e corpo, tem cauda de 30 a 50 cm e pesa de 8 a 15,5 kg, segundo um guia de identificação de felinos do Brasil.\n\n📚 Fontes:\nPanthera – guia de felinos do Brasil (2022): https://panthera.org/sites/default/files/cwc/FieldGuides_GuiadeIdentificacion_Brasil.pdf\n📷 Emily Turteltaub Nelson (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "jaguatirica-05",
+      "categoria": "alimentacao",
+      "curto": "Na Amazônia, o cardápio da jaguatirica inclui preguiças e tatus, além de aves, peixes e cobras.",
+      "longo": "A dieta é formada sobretudo por mamíferos de pequeno e médio porte. Por isso, a oferta de presas parece ser o fator que mais explica onde a jaguatirica vive, mais até que a cobertura de floresta ou a água.",
+      "fontes": [
+        {
+          "titulo": "ICMBio – Programa Monitora",
+          "url": "https://www.gov.br/icmbio/pt-br/assuntos/monitoramento/conteudo/artigos-Monitora/Release11_UsodohabitatpelajaguatiricaLeoparduspardalisnaAmazniabrasileira.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "release do Monitora sobre Wang et al. 2019 (Ecology and Evolution): dieta de mamíferos pequenos e médios, como preguiças (Bradypus variegatus) e tatus (Dasypus novemcinctus), além de aves, peixes e cobras; disponibilidade de presas como fator-chave"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/393454571/large.jpg",
+          "alt": "Uma jaguatirica de pé sobre um galho diagonal, à noite, com as patas dianteiras apoiadas mais acima e o rosto voltado para a câmera. As rosetas pretas se alinham em faixas no corpo amarelado, e o peito e a barriga são brancos.\n\nFoto: Lindolfo Souto (CC BY), via iNaturalist: https://www.inaturalist.org/observations/222135165"
+        },
+        "bluesky": {
+          "principal": "🐆 Jaguatirica\n🔬 Leopardus pardalis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Na Amazônia, o cardápio da jaguatirica inclui preguiças e tatus, além de aves, peixes e cobras.",
+          "resposta": "📚 Fonte: ICMBio – Programa Monitora\nhttps://www.gov.br/icmbio/pt-br/assuntos/monitoramento/conteudo/artigos-Monitora/Release11_UsodohabitatpelajaguatiricaLeoparduspardalisnaAmazniabrasileira.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/41997\n📷 Lindolfo Souto (CC BY)"
+        },
+        "x": "🐆 Jaguatirica (Leopardus pardalis)\n\n💡 Na Amazônia, o cardápio da jaguatirica inclui preguiças e tatus, além de aves, peixes e cobras.",
+        "threads": "🐆 Jaguatirica\n🔬 Leopardus pardalis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A dieta é formada sobretudo por mamíferos de pequeno e médio porte. Por isso, a oferta de presas parece ser o fator que mais explica onde a jaguatirica vive, mais até que a cobertura de floresta ou a água.",
+        "mastodon": "🐆 Jaguatirica\n🔬 Leopardus pardalis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A dieta é formada sobretudo por mamíferos de pequeno e médio porte. Por isso, a oferta de presas parece ser o fator que mais explica onde a jaguatirica vive, mais até que a cobertura de floresta ou a água.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🐆 Jaguatirica\n🔬 Leopardus pardalis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A dieta é formada sobretudo por mamíferos de pequeno e médio porte. Por isso, a oferta de presas parece ser o fator que mais explica onde a jaguatirica vive, mais até que a cobertura de floresta ou a água.\n\n📚 Fontes:\nICMBio – Programa Monitora: https://www.gov.br/icmbio/pt-br/assuntos/monitoramento/conteudo/artigos-Monitora/Release11_UsodohabitatpelajaguatiricaLeoparduspardalisnaAmazniabrasileira.pdf\n📷 Lindolfo Souto (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "jaguatirica-06",
+      "categoria": "aparencia",
+      "curto": "Os pelos da nuca dela crescem virados para a frente, e há dois redemoinhos de pelo nos ombros.",
+      "longo": "Esse detalhe ajuda a separar a jaguatirica do gato-maracajá, muito parecido: no maracajá os pelos da nuca também apontam para a frente, mas há um único redemoinho entre o pescoço e os ombros.",
+      "fontes": [
+        {
+          "titulo": "Panthera – guia de felinos do Brasil (2022)",
+          "url": "https://panthera.org/sites/default/files/cwc/FieldGuides_GuiadeIdentificacion_Brasil.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "guia Panthera 2022, fichas da jaguatirica (pelos da nuca voltados para a frente, dois redemoinhos nos ombros) e do gato-maracajá (uma única espiral entre o pescoço e os ombros)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/551946198/large.jpg",
+          "alt": "Uma jaguatirica caminha sobre um tronco grosso, à noite, de perfil, com a boca entreaberta mostrando a língua rosada. A pelagem tem rosetas escuras alongadas sobre fundo amarelado e a cauda tem anéis pretos.\n\nFoto: desertnaturalist (CC BY), via iNaturalist: https://www.inaturalist.org/observations/306086653"
+        },
+        "bluesky": {
+          "principal": "🐆 Jaguatirica\n🔬 Leopardus pardalis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Os pelos da nuca dela crescem virados para a frente, e há dois redemoinhos de pelo nos ombros.",
+          "resposta": "📚 Fonte: Panthera – guia de felinos do Brasil (2022)\nhttps://panthera.org/sites/default/files/cwc/FieldGuides_GuiadeIdentificacion_Brasil.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/41997\n📷 desertnaturalist (CC BY)"
+        },
+        "x": "🐆 Jaguatirica (Leopardus pardalis)\n\n💡 Os pelos da nuca dela crescem virados para a frente, e há dois redemoinhos de pelo nos ombros.",
+        "threads": "🐆 Jaguatirica\n🔬 Leopardus pardalis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Esse detalhe ajuda a separar a jaguatirica do gato-maracajá, muito parecido: no maracajá os pelos da nuca também apontam para a frente, mas há um único redemoinho entre o pescoço e os ombros.",
+        "mastodon": "🐆 Jaguatirica\n🔬 Leopardus pardalis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Esse detalhe ajuda a separar a jaguatirica do gato-maracajá, muito parecido: no maracajá os pelos da nuca também apontam para a frente, mas há um único redemoinho entre o pescoço e os ombros.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🐆 Jaguatirica\n🔬 Leopardus pardalis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Esse detalhe ajuda a separar a jaguatirica do gato-maracajá, muito parecido: no maracajá os pelos da nuca também apontam para a frente, mas há um único redemoinho entre o pescoço e os ombros.\n\n📚 Fontes:\nPanthera – guia de felinos do Brasil (2022): https://panthera.org/sites/default/files/cwc/FieldGuides_GuiadeIdentificacion_Brasil.pdf\n📷 desertnaturalist (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "jaguatirica-07",
+      "categoria": "conservacao",
+      "curto": "Câmeras em 12 áreas da Amazônia mostraram jaguatiricas mais presentes em áreas protegidas e menos perto de estradas.",
+      "longo": "O estudo usou 899 estações de armadilhas fotográficas entre 2010 e 2017 e obteve 334 registros. Quanto mais floresta, maior o uso pela jaguatirica; estradas e assentamentos tiveram efeito negativo, talvez por caça e perseguição.",
+      "fontes": [
+        {
+          "titulo": "ICMBio – Programa Monitora",
+          "url": "https://www.gov.br/icmbio/pt-br/assuntos/monitoramento/conteudo/artigos-Monitora/Release11_UsodohabitatpelajaguatiricaLeoparduspardalisnaAmazniabrasileira.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "release do Monitora (Wang et al. 2019): 12 localidades, 2010–2017, 899 estações, 40.347 armadilhas-dia, 334 registros; cobertura florestal positiva; status melhor em áreas protegidas; estradas e assentamentos com efeito negativo (perseguição ou caça de presas) | validador 09/12: conferido na fonte"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/624962198/large.jpg",
+          "alt": "Uma jaguatirica desce por um galho claro e inclinado, à noite, com o corpo esticado entre dois galhos e o olhar voltado para a câmera. A pelagem amarelada tem pintas e rosetas pretas, e a cauda tem anéis escuros.\n\nFoto: Emily Turteltaub Nelson (CC BY), via iNaturalist: https://www.inaturalist.org/observations/343122720"
+        },
+        "bluesky": {
+          "principal": "🐆 Jaguatirica\n🔬 Leopardus pardalis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Câmeras em 12 áreas da Amazônia mostraram jaguatiricas mais presentes em áreas protegidas e menos perto de estradas.",
+          "resposta": "📚 Fonte: ICMBio – Programa Monitora\nhttps://www.gov.br/icmbio/pt-br/assuntos/monitoramento/conteudo/artigos-Monitora/Release11_UsodohabitatpelajaguatiricaLeoparduspardalisnaAmazniabrasileira.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/41997\n📷 Emily Turteltaub Nelson (CC BY)"
+        },
+        "x": "🐆 Jaguatirica (Leopardus pardalis)\n\n💡 Câmeras em 12 áreas da Amazônia mostraram jaguatiricas mais presentes em áreas protegidas e menos perto de estradas.",
+        "threads": "🐆 Jaguatirica\n🔬 Leopardus pardalis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O estudo usou 899 estações de armadilhas fotográficas entre 2010 e 2017 e obteve 334 registros. Quanto mais floresta, maior o uso pela jaguatirica; estradas e assentamentos tiveram efeito negativo, talvez por caça e perseguição.",
+        "mastodon": "🐆 Jaguatirica\n🔬 Leopardus pardalis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O estudo usou 899 estações de armadilhas fotográficas entre 2010 e 2017 e obteve 334 registros. Quanto mais floresta, maior o uso pela jaguatirica; estradas e assentamentos tiveram efeito negativo, talvez por caça e perseguição.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🐆 Jaguatirica\n🔬 Leopardus pardalis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O estudo usou 899 estações de armadilhas fotográficas entre 2010 e 2017 e obteve 334 registros. Quanto mais floresta, maior o uso pela jaguatirica; estradas e assentamentos tiveram efeito negativo, talvez por caça e perseguição.\n\n📚 Fontes:\nICMBio – Programa Monitora: https://www.gov.br/icmbio/pt-br/assuntos/monitoramento/conteudo/artigos-Monitora/Release11_UsodohabitatpelajaguatiricaLeoparduspardalisnaAmazniabrasileira.pdf\n📷 Emily Turteltaub Nelson (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "jaguatirica-08",
+      "categoria": "alimentacao",
+      "curto": "Ela segue o rastro de cheiro das presas, come no local da caça e cobre as sobras para depois.",
+      "longo": "Caçadora de chão, a jaguatirica captura em média cerca de 0,9 presa por quilômetro percorrido. Roedores pequenos formam a maior parte da dieta, mas ela também pega répteis, aves, peixes e crustáceos.",
+      "fontes": [
+        {
+          "titulo": "Animal Diversity Web (Univ. Michigan)",
+          "url": "https://animaldiversity.org/accounts/Leopardus_pardalis/"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "ADW, Food Habits: segue trilhas de odor, come no local e cobre as sobras; cerca de 0,9 captura por km; 65–66% roedores pequenos, 12–18% répteis, 4–11% aves, 2–7% crustáceos e peixes"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/393454571/large.jpg",
+          "alt": "Uma jaguatirica de pé sobre um galho diagonal, à noite, com as patas dianteiras apoiadas mais acima e o rosto voltado para a câmera. As rosetas pretas se alinham em faixas no corpo amarelado, e o peito e a barriga são brancos.\n\nFoto: Lindolfo Souto (CC BY), via iNaturalist: https://www.inaturalist.org/observations/222135165"
+        },
+        "bluesky": {
+          "principal": "🐆 Jaguatirica\n🔬 Leopardus pardalis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Ela segue o rastro de cheiro das presas, come no local da caça e cobre as sobras para depois.",
+          "resposta": "📚 Fonte: Animal Diversity Web (Univ. Michigan)\nhttps://animaldiversity.org/accounts/Leopardus_pardalis/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/41997\n📷 Lindolfo Souto (CC BY)"
+        },
+        "x": "🐆 Jaguatirica (Leopardus pardalis)\n\n💡 Ela segue o rastro de cheiro das presas, come no local da caça e cobre as sobras para depois.",
+        "threads": "🐆 Jaguatirica\n🔬 Leopardus pardalis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Caçadora de chão, a jaguatirica captura em média cerca de 0,9 presa por quilômetro percorrido. Roedores pequenos formam a maior parte da dieta, mas ela também pega répteis, aves, peixes e crustáceos.",
+        "mastodon": "🐆 Jaguatirica\n🔬 Leopardus pardalis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Caçadora de chão, a jaguatirica captura em média cerca de 0,9 presa por quilômetro percorrido. Roedores pequenos formam a maior parte da dieta, mas ela também pega répteis, aves, peixes e crustáceos.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🐆 Jaguatirica\n🔬 Leopardus pardalis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Caçadora de chão, a jaguatirica captura em média cerca de 0,9 presa por quilômetro percorrido. Roedores pequenos formam a maior parte da dieta, mas ela também pega répteis, aves, peixes e crustáceos.\n\n📚 Fontes:\nAnimal Diversity Web (Univ. Michigan): https://animaldiversity.org/accounts/Leopardus_pardalis/\n📷 Lindolfo Souto (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "jaguatirica-09",
+      "categoria": "habitat",
+      "curto": "No Parque Estadual do Turvo (RS), quase 9 em cada 10 fotos de felinos nas câmeras eram de jaguatiricas.",
+      "longo": "Das 211 fotos de gatos silvestres no parque, 87,7% eram de jaguatiricas. Os autores estimaram de 24 a 45 jaguatiricas na área, as maiores densidades já relatadas para a espécie no sul da Mata Atlântica.",
+      "fontes": [
+        {
+          "titulo": "Iheringia (Kasper et al., 2015)",
+          "url": "https://new.scielo.br/j/isz/a/KbxpfmSy3gQpbHBWx4Tcmjs/?lang=en"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Kasper et al. 2015: jaguatirica = 87,7% (n=211) dos registros de felinos; 24 a 45 jaguatiricas no parque; densidade de 0,14 a 0,26/km², as maiores relatadas para o sul da Mata Atlântica"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/551946198/large.jpg",
+          "alt": "Uma jaguatirica caminha sobre um tronco grosso, à noite, de perfil, com a boca entreaberta mostrando a língua rosada. A pelagem tem rosetas escuras alongadas sobre fundo amarelado e a cauda tem anéis pretos.\n\nFoto: desertnaturalist (CC BY), via iNaturalist: https://www.inaturalist.org/observations/306086653"
+        },
+        "bluesky": {
+          "principal": "🐆 Jaguatirica\n🔬 Leopardus pardalis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 No Parque Estadual do Turvo (RS), quase 9 em cada 10 fotos de felinos nas câmeras eram de jaguatiricas.",
+          "resposta": "📚 Fonte: Iheringia (Kasper et al., 2015)\nhttps://new.scielo.br/j/isz/a/KbxpfmSy3gQpbHBWx4Tcmjs/?lang=en\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/41997\n📷 desertnaturalist (CC BY)"
+        },
+        "x": "🐆 Jaguatirica (Leopardus pardalis)\n\n💡 No Parque Estadual do Turvo (RS), quase 9 em cada 10 fotos de felinos nas câmeras eram de jaguatiricas.",
+        "threads": "🐆 Jaguatirica\n🔬 Leopardus pardalis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Das 211 fotos de gatos silvestres no parque, 87,7% eram de jaguatiricas. Os autores estimaram de 24 a 45 jaguatiricas na área, as maiores densidades já relatadas para a espécie no sul da Mata Atlântica.",
+        "mastodon": "🐆 Jaguatirica\n🔬 Leopardus pardalis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Das 211 fotos de gatos silvestres no parque, 87,7% eram de jaguatiricas. Os autores estimaram de 24 a 45 jaguatiricas na área, as maiores densidades já relatadas para a espécie no sul da Mata Atlântica.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🐆 Jaguatirica\n🔬 Leopardus pardalis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Das 211 fotos de gatos silvestres no parque, 87,7% eram de jaguatiricas. Os autores estimaram de 24 a 45 jaguatiricas na área, as maiores densidades já relatadas para a espécie no sul da Mata Atlântica.\n\n📚 Fontes:\nIheringia (Kasper et al., 2015): https://new.scielo.br/j/isz/a/KbxpfmSy3gQpbHBWx4Tcmjs/?lang=en\n📷 desertnaturalist (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "jaguatirica-10",
+      "categoria": "reproducao",
+      "curto": "Na época de acasalar, as fêmeas chamam os machos com miados altos, parecidos com os de gatos domésticos.",
+      "longo": "Fora desse período, a jaguatirica vive sozinha. A comunicação é feita também por cheiro: ela usa marcas de odor para delimitar o território.",
+      "fontes": [
+        {
+          "titulo": "Animal Diversity Web (Univ. Michigan)",
+          "url": "https://animaldiversity.org/accounts/Leopardus_pardalis/"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "ADW: fêmeas atraem parceiros com 'loud yowls', semelhantes aos de gatos domésticos; espécie solitária; marcas de cheiro no território"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/624962198/large.jpg",
+          "alt": "Uma jaguatirica desce por um galho claro e inclinado, à noite, com o corpo esticado entre dois galhos e o olhar voltado para a câmera. A pelagem amarelada tem pintas e rosetas pretas, e a cauda tem anéis escuros.\n\nFoto: Emily Turteltaub Nelson (CC BY), via iNaturalist: https://www.inaturalist.org/observations/343122720"
+        },
+        "bluesky": {
+          "principal": "🐆 Jaguatirica\n🔬 Leopardus pardalis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Na época de acasalar, as fêmeas chamam os machos com miados altos, parecidos com os de gatos domésticos.",
+          "resposta": "📚 Fonte: Animal Diversity Web (Univ. Michigan)\nhttps://animaldiversity.org/accounts/Leopardus_pardalis/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/41997\n📷 Emily Turteltaub Nelson (CC BY)"
+        },
+        "x": "🐆 Jaguatirica (Leopardus pardalis)\n\n💡 Na época de acasalar, as fêmeas chamam os machos com miados altos, parecidos com os de gatos domésticos.",
+        "threads": "🐆 Jaguatirica\n🔬 Leopardus pardalis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Fora desse período, a jaguatirica vive sozinha. A comunicação é feita também por cheiro: ela usa marcas de odor para delimitar o território.",
+        "mastodon": "🐆 Jaguatirica\n🔬 Leopardus pardalis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Fora desse período, a jaguatirica vive sozinha. A comunicação é feita também por cheiro: ela usa marcas de odor para delimitar o território.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🐆 Jaguatirica\n🔬 Leopardus pardalis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Fora desse período, a jaguatirica vive sozinha. A comunicação é feita também por cheiro: ela usa marcas de odor para delimitar o território.\n\n📚 Fontes:\nAnimal Diversity Web (Univ. Michigan): https://animaldiversity.org/accounts/Leopardus_pardalis/\n📷 Emily Turteltaub Nelson (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "jaguatirica-11",
+      "categoria": "curiosidade",
+      "curto": "A pegada da jaguatirica tem o mesmo formato da pegada da onça-pintada, só que menor.",
+      "longo": "Por isso, quem acha uma pegada pequena de \"onça\" sozinha costuma estar diante de uma jaguatirica: um filhote de onça com pata desse tamanho ainda anda junto da mãe, e os rastros dela apareceriam ao lado.",
+      "fontes": [
+        {
+          "titulo": "ICMBio/CENAP – guia de convivência",
+          "url": "https://www.imasul.ms.gov.br/wp-content/uploads/2020/06/GUIA-PR%C3%81TICO-DE-CONVIVENCIA-PREDADORES-CENAP.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Marchini, Cavalcanti & Paula 2011, 'Predadores Silvestres e Animais Domésticos – Guia Prático de Convivência' (ICMBio/CENAP), seção Jaguatirica e gatos-do-mato: pegadas de formato muito similar às da onça-pintada, porém menores; filhote de onça desse tamanho ainda acompanha a mãe"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/393454571/large.jpg",
+          "alt": "Uma jaguatirica de pé sobre um galho diagonal, à noite, com as patas dianteiras apoiadas mais acima e o rosto voltado para a câmera. As rosetas pretas se alinham em faixas no corpo amarelado, e o peito e a barriga são brancos.\n\nFoto: Lindolfo Souto (CC BY), via iNaturalist: https://www.inaturalist.org/observations/222135165"
+        },
+        "bluesky": {
+          "principal": "🐆 Jaguatirica\n🔬 Leopardus pardalis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A pegada da jaguatirica tem o mesmo formato da pegada da onça-pintada, só que menor.",
+          "resposta": "📚 Fonte: ICMBio/CENAP – guia de convivência\nhttps://www.imasul.ms.gov.br/wp-content/uploads/2020/06/GUIA-PR%C3%81TICO-DE-CONVIVENCIA-PREDADORES-CENAP.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/41997\n📷 Lindolfo Souto (CC BY)"
+        },
+        "x": "🐆 Jaguatirica (Leopardus pardalis)\n\n💡 A pegada da jaguatirica tem o mesmo formato da pegada da onça-pintada, só que menor.",
+        "threads": "🐆 Jaguatirica\n🔬 Leopardus pardalis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Por isso, quem acha uma pegada pequena de \"onça\" sozinha costuma estar diante de uma jaguatirica: um filhote de onça com pata desse tamanho ainda anda junto da mãe, e os rastros dela apareceriam ao lado.",
+        "mastodon": "🐆 Jaguatirica\n🔬 Leopardus pardalis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Por isso, quem acha uma pegada pequena de \"onça\" sozinha costuma estar diante de uma jaguatirica: um filhote de onça com pata desse tamanho ainda anda junto da mãe, e os rastros dela apareceriam ao lado.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🐆 Jaguatirica\n🔬 Leopardus pardalis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Por isso, quem acha uma pegada pequena de \"onça\" sozinha costuma estar diante de uma jaguatirica: um filhote de onça com pata desse tamanho ainda anda junto da mãe, e os rastros dela apareceriam ao lado.\n\n📚 Fontes:\nICMBio/CENAP – guia de convivência: https://www.imasul.ms.gov.br/wp-content/uploads/2020/06/GUIA-PR%C3%81TICO-DE-CONVIVENCIA-PREDADORES-CENAP.pdf\n📷 Lindolfo Souto (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "jaguatirica-12",
+      "categoria": "comportamento",
+      "curto": "É ativa à noite e no crepúsculo, por mais de 12 horas por dia, e passa o dia dormindo em ocos de árvore ou galhos.",
+      "longo": "Ela evita áreas abertas, que costuma usar só em dias nublados ou em noites de lua nova. Para caçar no escuro, conta com olfato apurado e visão binocular aguçada.",
+      "fontes": [
+        {
+          "titulo": "Animal Diversity Web (Univ. Michigan)",
+          "url": "https://animaldiversity.org/accounts/Leopardus_pardalis/"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "ADW: noturna e crepuscular, ativa por mais de 12 h por dia; dorme em árvores ocas, vegetação densa ou galhos; áreas abertas só em dias nublados ou noites de lua nova; olfato e visão binocular"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/551946198/large.jpg",
+          "alt": "Uma jaguatirica caminha sobre um tronco grosso, à noite, de perfil, com a boca entreaberta mostrando a língua rosada. A pelagem tem rosetas escuras alongadas sobre fundo amarelado e a cauda tem anéis pretos.\n\nFoto: desertnaturalist (CC BY), via iNaturalist: https://www.inaturalist.org/observations/306086653"
+        },
+        "bluesky": {
+          "principal": "🐆 Jaguatirica\n🔬 Leopardus pardalis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 É ativa à noite e no crepúsculo, por mais de 12 horas por dia, e passa o dia dormindo em ocos de árvore ou galhos.",
+          "resposta": "📚 Fonte: Animal Diversity Web (Univ. Michigan)\nhttps://animaldiversity.org/accounts/Leopardus_pardalis/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/41997\n📷 desertnaturalist (CC BY)"
+        },
+        "x": "🐆 Jaguatirica (Leopardus pardalis)\n\n💡 É ativa à noite e no crepúsculo, por mais de 12 horas por dia, e passa o dia dormindo em ocos de árvore ou galhos.",
+        "threads": "🐆 Jaguatirica\n🔬 Leopardus pardalis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Ela evita áreas abertas, que costuma usar só em dias nublados ou em noites de lua nova. Para caçar no escuro, conta com olfato apurado e visão binocular aguçada.",
+        "mastodon": "🐆 Jaguatirica\n🔬 Leopardus pardalis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Ela evita áreas abertas, que costuma usar só em dias nublados ou em noites de lua nova. Para caçar no escuro, conta com olfato apurado e visão binocular aguçada.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🐆 Jaguatirica\n🔬 Leopardus pardalis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Ela evita áreas abertas, que costuma usar só em dias nublados ou em noites de lua nova. Para caçar no escuro, conta com olfato apurado e visão binocular aguçada.\n\n📚 Fontes:\nAnimal Diversity Web (Univ. Michigan): https://animaldiversity.org/accounts/Leopardus_pardalis/\n📷 desertnaturalist (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "jaguatirica-13",
+      "categoria": "conservacao",
+      "curto": "Das dez espécies de felinos do Brasil, a jaguatirica é uma das poucas fora da lista nacional de ameaçadas.",
+      "longo": "No país ela é avaliada como Pouco Preocupante, mas aparece como ameaçada em listas estaduais, como a do Rio Grande do Sul, onde é Vulnerável.",
+      "fontes": [
+        {
+          "titulo": "Panthera – guia de felinos do Brasil (2022)",
+          "url": "https://panthera.org/sites/default/files/cwc/FieldGuides_GuiadeIdentificacion_Brasil.pdf"
+        },
+        {
+          "titulo": "Iheringia (Kasper et al., 2015)",
+          "url": "https://new.scielo.br/j/isz/a/KbxpfmSy3gQpbHBWx4Tcmjs/?lang=en"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "guia Panthera 2022: Brasil tem dez espécies de felinos, todas ameaçadas exceto jaguatirica, gato-mourisco e onça-parda; 'Lista Brasileira: LC'; Kasper et al. 2015: Vulnerável no Rio Grande do Sul. Conferido também que não está na Portaria MMA 1.704/2026"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/624962198/large.jpg",
+          "alt": "Uma jaguatirica desce por um galho claro e inclinado, à noite, com o corpo esticado entre dois galhos e o olhar voltado para a câmera. A pelagem amarelada tem pintas e rosetas pretas, e a cauda tem anéis escuros.\n\nFoto: Emily Turteltaub Nelson (CC BY), via iNaturalist: https://www.inaturalist.org/observations/343122720"
+        },
+        "bluesky": {
+          "principal": "🐆 Jaguatirica\n🔬 Leopardus pardalis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Das dez espécies de felinos do Brasil, a jaguatirica é uma das poucas fora da lista nacional de ameaçadas.",
+          "resposta": "📚 Fonte: Panthera – guia de felinos do Brasil (2022)\nhttps://panthera.org/sites/default/files/cwc/FieldGuides_GuiadeIdentificacion_Brasil.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/41997\n📷 Emily Turteltaub Nelson (CC BY)"
+        },
+        "x": "🐆 Jaguatirica (Leopardus pardalis)\n\n💡 Das dez espécies de felinos do Brasil, a jaguatirica é uma das poucas fora da lista nacional de ameaçadas.",
+        "threads": "🐆 Jaguatirica\n🔬 Leopardus pardalis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 No país ela é avaliada como Pouco Preocupante, mas aparece como ameaçada em listas estaduais, como a do Rio Grande do Sul, onde é Vulnerável.",
+        "mastodon": "🐆 Jaguatirica\n🔬 Leopardus pardalis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 No país ela é avaliada como Pouco Preocupante, mas aparece como ameaçada em listas estaduais, como a do Rio Grande do Sul, onde é Vulnerável.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🐆 Jaguatirica\n🔬 Leopardus pardalis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 No país ela é avaliada como Pouco Preocupante, mas aparece como ameaçada em listas estaduais, como a do Rio Grande do Sul, onde é Vulnerável.\n\n📚 Fontes:\nPanthera – guia de felinos do Brasil (2022): https://panthera.org/sites/default/files/cwc/FieldGuides_GuiadeIdentificacion_Brasil.pdf\nIheringia (Kasper et al., 2015): https://new.scielo.br/j/isz/a/KbxpfmSy3gQpbHBWx4Tcmjs/?lang=en\n📷 Emily Turteltaub Nelson (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "jaguatirica-14",
+      "categoria": "aparencia",
+      "curto": "A cauda é curta para um gato pintado: mede cerca de metade do corpo e não chega a tocar o chão.",
+      "longo": "No gato-maracajá, parente parecido que vive nas árvores, a cauda é bem mais longa, cerca de 70% do comprimento de cabeça e corpo, e alcança o solo. A cauda da jaguatirica tem anéis incompletos e irregulares.",
+      "fontes": [
+        {
+          "titulo": "Panthera – guia de felinos do Brasil (2022)",
+          "url": "https://panthera.org/sites/default/files/cwc/FieldGuides_GuiadeIdentificacion_Brasil.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "guia Panthera 2022: jaguatirica com cauda relativamente curta (50% da cabeça e corpo), que não atinge o solo, com anéis incompletos e irregulares; maracajá com cauda de 70% que atinge o solo"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/393454571/large.jpg",
+          "alt": "Uma jaguatirica de pé sobre um galho diagonal, à noite, com as patas dianteiras apoiadas mais acima e o rosto voltado para a câmera. As rosetas pretas se alinham em faixas no corpo amarelado, e o peito e a barriga são brancos.\n\nFoto: Lindolfo Souto (CC BY), via iNaturalist: https://www.inaturalist.org/observations/222135165"
+        },
+        "bluesky": {
+          "principal": "🐆 Jaguatirica\n🔬 Leopardus pardalis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A cauda é curta para um gato pintado: mede cerca de metade do corpo e não chega a tocar o chão.",
+          "resposta": "📚 Fonte: Panthera – guia de felinos do Brasil (2022)\nhttps://panthera.org/sites/default/files/cwc/FieldGuides_GuiadeIdentificacion_Brasil.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/41997\n📷 Lindolfo Souto (CC BY)"
+        },
+        "x": "🐆 Jaguatirica (Leopardus pardalis)\n\n💡 A cauda é curta para um gato pintado: mede cerca de metade do corpo e não chega a tocar o chão.",
+        "threads": "🐆 Jaguatirica\n🔬 Leopardus pardalis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 No gato-maracajá, parente parecido que vive nas árvores, a cauda é bem mais longa, cerca de 70% do comprimento de cabeça e corpo, e alcança o solo. A cauda da jaguatirica tem anéis incompletos e irregulares.",
+        "mastodon": "🐆 Jaguatirica\n🔬 Leopardus pardalis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 No gato-maracajá, parente parecido que vive nas árvores, a cauda é bem mais longa, cerca de 70% do comprimento de cabeça e corpo, e alcança o solo. A cauda da jaguatirica tem anéis incompletos e irregulares.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🐆 Jaguatirica\n🔬 Leopardus pardalis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 No gato-maracajá, parente parecido que vive nas árvores, a cauda é bem mais longa, cerca de 70% do comprimento de cabeça e corpo, e alcança o solo. A cauda da jaguatirica tem anéis incompletos e irregulares.\n\n📚 Fontes:\nPanthera – guia de felinos do Brasil (2022): https://panthera.org/sites/default/files/cwc/FieldGuides_GuiadeIdentificacion_Brasil.pdf\n📷 Lindolfo Souto (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "jaguatirica-15",
+      "categoria": "reproducao",
+      "curto": "A gestação dura de 79 a 85 dias e nascem de 1 a 3 filhotes, em geral uma ninhada a cada dois anos.",
+      "longo": "Os recém-nascidos pesam de 200 a 340 gramas. Com esse ritmo lento de reprodução, populações que perdem muitos indivíduos demoram a se recuperar.",
+      "fontes": [
+        {
+          "titulo": "Animal Diversity Web (Univ. Michigan)",
+          "url": "https://animaldiversity.org/accounts/Leopardus_pardalis/"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "ADW, Reproduction: gestação 79–85 dias, 1–3 filhotes (média 1,63), recém-nascidos de 200–340 g, intervalo entre ninhadas de cerca de 2 anos. A frase sobre recuperação lenta é inferência a partir desses números"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/551946198/large.jpg",
+          "alt": "Uma jaguatirica caminha sobre um tronco grosso, à noite, de perfil, com a boca entreaberta mostrando a língua rosada. A pelagem tem rosetas escuras alongadas sobre fundo amarelado e a cauda tem anéis pretos.\n\nFoto: desertnaturalist (CC BY), via iNaturalist: https://www.inaturalist.org/observations/306086653"
+        },
+        "bluesky": {
+          "principal": "🐆 Jaguatirica\n🔬 Leopardus pardalis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A gestação dura de 79 a 85 dias e nascem de 1 a 3 filhotes, em geral uma ninhada a cada dois anos.",
+          "resposta": "📚 Fonte: Animal Diversity Web (Univ. Michigan)\nhttps://animaldiversity.org/accounts/Leopardus_pardalis/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/41997\n📷 desertnaturalist (CC BY)"
+        },
+        "x": "🐆 Jaguatirica (Leopardus pardalis)\n\n💡 A gestação dura de 79 a 85 dias e nascem de 1 a 3 filhotes, em geral uma ninhada a cada dois anos.",
+        "threads": "🐆 Jaguatirica\n🔬 Leopardus pardalis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Os recém-nascidos pesam de 200 a 340 gramas. Com esse ritmo lento de reprodução, populações que perdem muitos indivíduos demoram a se recuperar.",
+        "mastodon": "🐆 Jaguatirica\n🔬 Leopardus pardalis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Os recém-nascidos pesam de 200 a 340 gramas. Com esse ritmo lento de reprodução, populações que perdem muitos indivíduos demoram a se recuperar.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🐆 Jaguatirica\n🔬 Leopardus pardalis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Os recém-nascidos pesam de 200 a 340 gramas. Com esse ritmo lento de reprodução, populações que perdem muitos indivíduos demoram a se recuperar.\n\n📚 Fontes:\nAnimal Diversity Web (Univ. Michigan): https://animaldiversity.org/accounts/Leopardus_pardalis/\n📷 desertnaturalist (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "jaguatirica-16",
+      "categoria": "comportamento",
+      "curto": "Vive mais no chão, mas sobe em árvores, salta e nada bem, e anda de 1,8 a 6,7 km por dia.",
+      "longo": "Os machos percorrem quase o dobro da distância das fêmeas. As áreas deles não se sobrepõem às de outros machos, mas costumam abranger as de várias fêmeas.",
+      "fontes": [
+        {
+          "titulo": "Animal Diversity Web (Univ. Michigan)",
+          "url": "https://animaldiversity.org/accounts/Leopardus_pardalis/"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "ADW: terrestre, mas escala, salta e nada; percorre 1,8–6,7 km por dia, machos quase o dobro; áreas de machos não se sobrepõem entre si e cobrem as de várias fêmeas"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/624962198/large.jpg",
+          "alt": "Uma jaguatirica desce por um galho claro e inclinado, à noite, com o corpo esticado entre dois galhos e o olhar voltado para a câmera. A pelagem amarelada tem pintas e rosetas pretas, e a cauda tem anéis escuros.\n\nFoto: Emily Turteltaub Nelson (CC BY), via iNaturalist: https://www.inaturalist.org/observations/343122720"
+        },
+        "bluesky": {
+          "principal": "🐆 Jaguatirica\n🔬 Leopardus pardalis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Vive mais no chão, mas sobe em árvores, salta e nada bem, e anda de 1,8 a 6,7 km por dia.",
+          "resposta": "📚 Fonte: Animal Diversity Web (Univ. Michigan)\nhttps://animaldiversity.org/accounts/Leopardus_pardalis/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/41997\n📷 Emily Turteltaub Nelson (CC BY)"
+        },
+        "x": "🐆 Jaguatirica (Leopardus pardalis)\n\n💡 Vive mais no chão, mas sobe em árvores, salta e nada bem, e anda de 1,8 a 6,7 km por dia.",
+        "threads": "🐆 Jaguatirica\n🔬 Leopardus pardalis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Os machos percorrem quase o dobro da distância das fêmeas. As áreas deles não se sobrepõem às de outros machos, mas costumam abranger as de várias fêmeas.",
+        "mastodon": "🐆 Jaguatirica\n🔬 Leopardus pardalis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Os machos percorrem quase o dobro da distância das fêmeas. As áreas deles não se sobrepõem às de outros machos, mas costumam abranger as de várias fêmeas.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🐆 Jaguatirica\n🔬 Leopardus pardalis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Os machos percorrem quase o dobro da distância das fêmeas. As áreas deles não se sobrepõem às de outros machos, mas costumam abranger as de várias fêmeas.\n\n📚 Fontes:\nAnimal Diversity Web (Univ. Michigan): https://animaldiversity.org/accounts/Leopardus_pardalis/\n📷 Emily Turteltaub Nelson (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "jaguatirica-17",
+      "categoria": "papel-ecologico",
+      "curto": "Predadora no seu ambiente, ela também pode virar presa de harpias, onças-pintadas, onças-pardas e sucuris.",
+      "longo": "Ao comer muitos roedores, a jaguatirica ajuda a controlar populações desses animais, inclusive em áreas agrícolas. Ao mesmo tempo, é caçada por predadores maiores da floresta.",
+      "fontes": [
+        {
+          "titulo": "Animal Diversity Web (Univ. Michigan)",
+          "url": "https://animaldiversity.org/accounts/Leopardus_pardalis/"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "ADW, Predation e Economic Importance: predadores conhecidos harpias, pumas, onças-pintadas e sucuris; controla populações de roedores que podem ser pragas agrícolas"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/393454571/large.jpg",
+          "alt": "Uma jaguatirica de pé sobre um galho diagonal, à noite, com as patas dianteiras apoiadas mais acima e o rosto voltado para a câmera. As rosetas pretas se alinham em faixas no corpo amarelado, e o peito e a barriga são brancos.\n\nFoto: Lindolfo Souto (CC BY), via iNaturalist: https://www.inaturalist.org/observations/222135165"
+        },
+        "bluesky": {
+          "principal": "🐆 Jaguatirica\n🔬 Leopardus pardalis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Predadora no seu ambiente, ela também pode virar presa de harpias, onças-pintadas, onças-pardas e sucuris.",
+          "resposta": "📚 Fonte: Animal Diversity Web (Univ. Michigan)\nhttps://animaldiversity.org/accounts/Leopardus_pardalis/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/41997\n📷 Lindolfo Souto (CC BY)"
+        },
+        "x": "🐆 Jaguatirica (Leopardus pardalis)\n\n💡 Predadora no seu ambiente, ela também pode virar presa de harpias, onças-pintadas, onças-pardas e sucuris.",
+        "threads": "🐆 Jaguatirica\n🔬 Leopardus pardalis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Ao comer muitos roedores, a jaguatirica ajuda a controlar populações desses animais, inclusive em áreas agrícolas. Ao mesmo tempo, é caçada por predadores maiores da floresta.",
+        "mastodon": "🐆 Jaguatirica\n🔬 Leopardus pardalis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Ao comer muitos roedores, a jaguatirica ajuda a controlar populações desses animais, inclusive em áreas agrícolas. Ao mesmo tempo, é caçada por predadores maiores da floresta.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🐆 Jaguatirica\n🔬 Leopardus pardalis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Ao comer muitos roedores, a jaguatirica ajuda a controlar populações desses animais, inclusive em áreas agrícolas. Ao mesmo tempo, é caçada por predadores maiores da floresta.\n\n📚 Fontes:\nAnimal Diversity Web (Univ. Michigan): https://animaldiversity.org/accounts/Leopardus_pardalis/\n📷 Lindolfo Souto (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "jaguatirica-18",
+      "categoria": "conservacao",
+      "curto": "O Parque do Turvo sozinho é pequeno demais para as jaguatiricas: a ligação com matas da Argentina é essencial.",
+      "longo": "Isolado, o parque gaúcho provavelmente não mantém a espécie a longo prazo. Junto do Corredor Verde de Misiones, a estimativa sobe para cerca de 1.680 jaguatiricas. Usinas planejadas no rio Uruguai poderiam cortar essa ligação.",
+      "fontes": [
+        {
+          "titulo": "Iheringia (Kasper et al., 2015)",
+          "url": "https://new.scielo.br/j/isz/a/KbxpfmSy3gQpbHBWx4Tcmjs/?lang=en"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Kasper et al. 2015: parque provavelmente pequeno demais se isolado; cerca de 1.680 jaguatiricas no Corredor Verde (0,14/km²), acima do mínimo viável de 1.250 citado; hidrelétricas planejadas poderiam reduzir o fluxo gênico entre Turvo e Misiones"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/551946198/large.jpg",
+          "alt": "Uma jaguatirica caminha sobre um tronco grosso, à noite, de perfil, com a boca entreaberta mostrando a língua rosada. A pelagem tem rosetas escuras alongadas sobre fundo amarelado e a cauda tem anéis pretos.\n\nFoto: desertnaturalist (CC BY), via iNaturalist: https://www.inaturalist.org/observations/306086653"
+        },
+        "bluesky": {
+          "principal": "🐆 Jaguatirica\n🔬 Leopardus pardalis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O Parque do Turvo sozinho é pequeno demais para as jaguatiricas: a ligação com matas da Argentina é essencial.",
+          "resposta": "📚 Fonte: Iheringia (Kasper et al., 2015)\nhttps://new.scielo.br/j/isz/a/KbxpfmSy3gQpbHBWx4Tcmjs/?lang=en\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/41997\n📷 desertnaturalist (CC BY)"
+        },
+        "x": "🐆 Jaguatirica (Leopardus pardalis)\n\n💡 O Parque do Turvo sozinho é pequeno demais para as jaguatiricas: a ligação com matas da Argentina é essencial.",
+        "threads": "🐆 Jaguatirica\n🔬 Leopardus pardalis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Isolado, o parque gaúcho provavelmente não mantém a espécie a longo prazo. Junto do Corredor Verde de Misiones, a estimativa sobe para cerca de 1.680 jaguatiricas. Usinas planejadas no rio Uruguai poderiam cortar essa ligação.",
+        "mastodon": "🐆 Jaguatirica\n🔬 Leopardus pardalis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Isolado, o parque gaúcho provavelmente não mantém a espécie a longo prazo. Junto do Corredor Verde de Misiones, a estimativa sobe para cerca de 1.680 jaguatiricas. Usinas planejadas no rio Uruguai poderiam cortar essa ligação.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🐆 Jaguatirica\n🔬 Leopardus pardalis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Isolado, o parque gaúcho provavelmente não mantém a espécie a longo prazo. Junto do Corredor Verde de Misiones, a estimativa sobe para cerca de 1.680 jaguatiricas. Usinas planejadas no rio Uruguai poderiam cortar essa ligação.\n\n📚 Fontes:\nIheringia (Kasper et al., 2015): https://new.scielo.br/j/isz/a/KbxpfmSy3gQpbHBWx4Tcmjs/?lang=en\n📷 desertnaturalist (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "jaguatirica-19",
+      "categoria": "habitat",
+      "curto": "Vai do sul do Texas, nos EUA, ao norte da Argentina e ocorre em toda a América Latina, menos no Chile.",
+      "longo": "Vive em florestas tropicais, áreas alagáveis e matas de coníferas. Na Amazônia, a área de vida de uma jaguatirica é de cerca de 10 km², mas pode variar de 2 a 31 km² conforme o ambiente.",
+      "fontes": [
+        {
+          "titulo": "ICMBio – Programa Monitora",
+          "url": "https://www.gov.br/icmbio/pt-br/assuntos/monitoramento/conteudo/artigos-Monitora/Release11_UsodohabitatpelajaguatiricaLeoparduspardalisnaAmazniabrasileira.pdf"
+        },
+        {
+          "titulo": "Panthera – guia de felinos do Brasil (2022)",
+          "url": "https://panthera.org/sites/default/files/cwc/FieldGuides_GuiadeIdentificacion_Brasil.pdf"
+        },
+        {
+          "titulo": "Animal Diversity Web (Univ. Michigan)",
+          "url": "https://animaldiversity.org/accounts/Leopardus_pardalis/"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Monitora: do extremo sul do Texas ao norte da Argentina, em planícies de inundação, florestas de coníferas e tropicais, área de vida de aproximadamente 10 km²; Panthera: toda a América Latina exceto o Chile; ADW: área de vida de 2–31 km²"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/624962198/large.jpg",
+          "alt": "Uma jaguatirica desce por um galho claro e inclinado, à noite, com o corpo esticado entre dois galhos e o olhar voltado para a câmera. A pelagem amarelada tem pintas e rosetas pretas, e a cauda tem anéis escuros.\n\nFoto: Emily Turteltaub Nelson (CC BY), via iNaturalist: https://www.inaturalist.org/observations/343122720"
+        },
+        "bluesky": {
+          "principal": "🐆 Jaguatirica\n🔬 Leopardus pardalis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Vai do sul do Texas, nos EUA, ao norte da Argentina e ocorre em toda a América Latina, menos no Chile.",
+          "resposta": "📚 Fonte: ICMBio – Programa Monitora\nhttps://www.gov.br/icmbio/pt-br/assuntos/monitoramento/conteudo/artigos-Monitora/Release11_UsodohabitatpelajaguatiricaLeoparduspardalisnaAmazniabrasileira.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/41997\n📷 Emily Turteltaub Nelson (CC BY)"
+        },
+        "x": "🐆 Jaguatirica (Leopardus pardalis)\n\n💡 Vai do sul do Texas, nos EUA, ao norte da Argentina e ocorre em toda a América Latina, menos no Chile.",
+        "threads": "🐆 Jaguatirica\n🔬 Leopardus pardalis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Vive em florestas tropicais, áreas alagáveis e matas de coníferas. Na Amazônia, a área de vida de uma jaguatirica é de cerca de 10 km², mas pode variar de 2 a 31 km² conforme o ambiente.",
+        "mastodon": "🐆 Jaguatirica\n🔬 Leopardus pardalis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Vive em florestas tropicais, áreas alagáveis e matas de coníferas. Na Amazônia, a área de vida de uma jaguatirica é de cerca de 10 km², mas pode variar de 2 a 31 km² conforme o ambiente.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🐆 Jaguatirica\n🔬 Leopardus pardalis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Vive em florestas tropicais, áreas alagáveis e matas de coníferas. Na Amazônia, a área de vida de uma jaguatirica é de cerca de 10 km², mas pode variar de 2 a 31 km² conforme o ambiente.\n\n📚 Fontes:\nICMBio – Programa Monitora: https://www.gov.br/icmbio/pt-br/assuntos/monitoramento/conteudo/artigos-Monitora/Release11_UsodohabitatpelajaguatiricaLeoparduspardalisnaAmazniabrasileira.pdf\nPanthera – guia de felinos do Brasil (2022): https://panthera.org/sites/default/files/cwc/FieldGuides_GuiadeIdentificacion_Brasil.pdf\nAnimal Diversity Web (Univ. Michigan): https://animaldiversity.org/accounts/Leopardus_pardalis/\n📷 Emily Turteltaub Nelson (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "jaguatirica-20",
+      "categoria": "reproducao",
+      "curto": "Os filhotes ficam independentes por volta de 1 ano, mas podem seguir no território da mãe até os 2 anos.",
+      "longo": "Só a mãe cuida da ninhada. Os filhotes deixam de mamar por volta de 6 semanas e, alguns meses depois do nascimento, já acompanham a mãe nas caçadas.",
+      "fontes": [
+        {
+          "titulo": "Animal Diversity Web (Univ. Michigan)",
+          "url": "https://animaldiversity.org/accounts/Leopardus_pardalis/"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "ADW: independência por volta de 12 meses, podendo ficar na área da mãe até cerca de 2 anos; desmame por 6 semanas; acompanham a mãe nas caçadas alguns meses após o nascimento; só a fêmea cuida"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/393454571/large.jpg",
+          "alt": "Uma jaguatirica de pé sobre um galho diagonal, à noite, com as patas dianteiras apoiadas mais acima e o rosto voltado para a câmera. As rosetas pretas se alinham em faixas no corpo amarelado, e o peito e a barriga são brancos.\n\nFoto: Lindolfo Souto (CC BY), via iNaturalist: https://www.inaturalist.org/observations/222135165"
+        },
+        "bluesky": {
+          "principal": "🐆 Jaguatirica\n🔬 Leopardus pardalis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Os filhotes ficam independentes por volta de 1 ano, mas podem seguir no território da mãe até os 2 anos.",
+          "resposta": "📚 Fonte: Animal Diversity Web (Univ. Michigan)\nhttps://animaldiversity.org/accounts/Leopardus_pardalis/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/41997\n📷 Lindolfo Souto (CC BY)"
+        },
+        "x": "🐆 Jaguatirica (Leopardus pardalis)\n\n💡 Os filhotes ficam independentes por volta de 1 ano, mas podem seguir no território da mãe até os 2 anos.",
+        "threads": "🐆 Jaguatirica\n🔬 Leopardus pardalis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Só a mãe cuida da ninhada. Os filhotes deixam de mamar por volta de 6 semanas e, alguns meses depois do nascimento, já acompanham a mãe nas caçadas.",
+        "mastodon": "🐆 Jaguatirica\n🔬 Leopardus pardalis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Só a mãe cuida da ninhada. Os filhotes deixam de mamar por volta de 6 semanas e, alguns meses depois do nascimento, já acompanham a mãe nas caçadas.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🐆 Jaguatirica\n🔬 Leopardus pardalis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Só a mãe cuida da ninhada. Os filhotes deixam de mamar por volta de 6 semanas e, alguns meses depois do nascimento, já acompanham a mãe nas caçadas.\n\n📚 Fontes:\nAnimal Diversity Web (Univ. Michigan): https://animaldiversity.org/accounts/Leopardus_pardalis/\n📷 Lindolfo Souto (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "jaguatirica-21",
+      "categoria": "como-ajudar",
+      "curto": "Mora perto de mata? Galinheiro bem fechado, com tela presa ao chão e sem frestas, evita conflitos com a jaguatirica.",
+      "longo": "Jaguatiricas podem cavar por baixo da tela, e felinos usam árvores e objetos próximos para pular para dentro. O guia do ICMBio recomenda galinheiros cobertos com tela reforçada e revisada, em vez de deixar as aves soltas.",
+      "fontes": [
+        {
+          "titulo": "ICMBio/CENAP – guia de convivência",
+          "url": "https://www.imasul.ms.gov.br/wp-content/uploads/2020/06/GUIA-PR%C3%81TICO-DE-CONVIVENCIA-PREDADORES-CENAP.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Guia Prático de Convivência (ICMBio/CENAP, 2011), Recomendações para a convivência com predadores de aves domésticas: galinheiros com tela reforçada bem presa ao chão; jaguatiricas podem cavar; felinos saltam usando árvores e objetos próximos; fechar sem frestas; galinhas soltas facilitam ataques"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/551946198/large.jpg",
+          "alt": "Uma jaguatirica caminha sobre um tronco grosso, à noite, de perfil, com a boca entreaberta mostrando a língua rosada. A pelagem tem rosetas escuras alongadas sobre fundo amarelado e a cauda tem anéis pretos.\n\nFoto: desertnaturalist (CC BY), via iNaturalist: https://www.inaturalist.org/observations/306086653"
+        },
+        "bluesky": {
+          "principal": "🐆 Jaguatirica\n🔬 Leopardus pardalis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Mora perto de mata? Galinheiro bem fechado, com tela presa ao chão e sem frestas, evita conflitos com a jaguatirica.",
+          "resposta": "📚 Fonte: ICMBio/CENAP – guia de convivência\nhttps://www.imasul.ms.gov.br/wp-content/uploads/2020/06/GUIA-PR%C3%81TICO-DE-CONVIVENCIA-PREDADORES-CENAP.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/41997\n📷 desertnaturalist (CC BY)"
+        },
+        "x": "🐆 Jaguatirica (Leopardus pardalis)\n\n💡 Mora perto de mata? Galinheiro bem fechado, com tela presa ao chão e sem frestas, evita conflitos com a jaguatirica.",
+        "threads": "🐆 Jaguatirica\n🔬 Leopardus pardalis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Jaguatiricas podem cavar por baixo da tela, e felinos usam árvores e objetos próximos para pular para dentro. O guia do ICMBio recomenda galinheiros cobertos com tela reforçada e revisada, em vez de deixar as aves soltas.",
+        "mastodon": "🐆 Jaguatirica\n🔬 Leopardus pardalis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Jaguatiricas podem cavar por baixo da tela, e felinos usam árvores e objetos próximos para pular para dentro. O guia do ICMBio recomenda galinheiros cobertos com tela reforçada e revisada, em vez de deixar as aves soltas.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🐆 Jaguatirica\n🔬 Leopardus pardalis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Jaguatiricas podem cavar por baixo da tela, e felinos usam árvores e objetos próximos para pular para dentro. O guia do ICMBio recomenda galinheiros cobertos com tela reforçada e revisada, em vez de deixar as aves soltas.\n\n📚 Fontes:\nICMBio/CENAP – guia de convivência: https://www.imasul.ms.gov.br/wp-content/uploads/2020/06/GUIA-PR%C3%81TICO-DE-CONVIVENCIA-PREDADORES-CENAP.pdf\n📷 desertnaturalist (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    }
+  ],
+  "atualizado_em": "2026-12-09",
+  "inaturalist_taxon_id": 41997,
+  "ids": {
+    "jbrj": "34033",
+    "inaturalist": 41997,
+    "wikidata": "Q33261"
+  },
+  "ficha": {
+    "medidas": [
+      {
+        "atributo": "peso",
+        "valor": 8.8,
+        "unidade": "kg",
+        "fontes": [
+          {
+            "titulo": "AnAge",
+            "url": "https://genomics.senescence.info/species/dataset.zip",
+            "licenca": "CC BY 3.0 (termos do HAGR: livre para qualquer fim, citando o HAGR)",
+            "versao": "Build 15 (03/07/2023)"
+          }
+        ],
+        "origem": "base"
+      },
+      {
+        "atributo": "longevidade",
+        "valor": 28.2,
+        "unidade": "anos",
+        "nota": "origem do registro: cativeiro; qualidade dos dados aceitável; amostra média",
+        "fontes": [
+          {
+            "titulo": "AnAge",
+            "url": "https://genomics.senescence.info/species/dataset.zip",
+            "licenca": "CC BY 3.0 (termos do HAGR: livre para qualquer fim, citando o HAGR)",
+            "versao": "Build 15 (03/07/2023)"
+          }
+        ],
+        "origem": "base"
+      },
+      {
+        "atributo": "gestacao",
+        "valor": 77,
+        "unidade": "dias",
+        "fontes": [
+          {
+            "titulo": "AnAge",
+            "url": "https://genomics.senescence.info/species/dataset.zip",
+            "licenca": "CC BY 3.0 (termos do HAGR: livre para qualquer fim, citando o HAGR)",
+            "versao": "Build 15 (03/07/2023)"
+          }
+        ],
+        "origem": "base"
+      },
+      {
+        "atributo": "filhotes_por_ninhada",
+        "valor": 2,
+        "unidade": "filhotes ou ovos por ninhada",
+        "fontes": [
+          {
+            "titulo": "AnAge",
+            "url": "https://genomics.senescence.info/species/dataset.zip",
+            "licenca": "CC BY 3.0 (termos do HAGR: livre para qualquer fim, citando o HAGR)",
+            "versao": "Build 15 (03/07/2023)"
+          }
+        ],
+        "origem": "base"
+      }
+    ],
+    "dieta": {
+      "valor": "carnívoro",
+      "fontes": [
+        {
+          "titulo": "Lista de Mamíferos do Brasil (SBMz)",
+          "url": "https://doi.org/10.5281/zenodo.18378485",
+          "licenca": "CC BY 4.0",
+          "versao": "v2025-1 (31/12/2025, publicada em jan/2026)"
+        }
+      ],
+      "origem": "base"
+    },
+    "atividade": {
+      "valor": "noturna",
+      "fontes": [
+        {
+          "titulo": "EltonTraits 1.0",
+          "url": "https://doi.org/10.6084/m9.figshare.c.3306933.v1",
+          "licenca": "CC0 1.0 (registro do figshare)",
+          "versao": "1.0 (2014; figshare 2016)"
+        }
+      ],
+      "origem": "base"
+    },
+    "verificacao": {
+      "status": "pendente",
+      "nota": "Preenchida por script (lotes/enriquecer.mjs) a partir de fontes/base/atributos.jsonl; valores das bases citadas, ainda não conferidos.",
+      "origem": "base"
+    }
+  }
+}
