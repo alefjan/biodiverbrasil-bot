@@ -11,6 +11,8 @@ name: Vigia (avisos automáticos)
 #     públicos depois de 60 dias sem commits; se o último commit tiver mais de 40 dias, faz um
 #     commit vazio.
 # Cada issue só é aberta uma vez (enquanto estiver aberta, não repete).
+# Toda issue aberta (e as que fecham sozinhas) também vira uma mensagem curta no Telegram particular do
+# usuário, com o link (decisão T7 de 11/12/2026: a issue é o registro; o Telegram é onde ele olha primeiro).
 
 on:
   schedule:
@@ -32,6 +34,9 @@ jobs:
     env:
       GH_TOKEN: ${{ github.token }}
       GH_REPO: ${{ github.repository }}
+      # para o aviso no Telegram particular (avisar_telegram); sem eles, só a issue
+      TG_AVISO_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+      TG_AVISO_CHAT: ${{ secrets.TELEGRAM_PESSOAL }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -40,12 +45,26 @@ jobs:
       - name: Função de issue
         run: |
           cat > "$RUNNER_TEMP/issue.sh" <<'SH'
+          # uso: avisar_telegram "texto"  (manda ao Telegram particular do usuário; se falhar, segue sem erro)
+          avisar_telegram() {
+            if [ -z "$TG_AVISO_TOKEN" ] || [ -z "$TG_AVISO_CHAT" ]; then return 0; fi
+            curl -s -o /dev/null --max-time 15 --data-urlencode "chat_id=$TG_AVISO_CHAT" --data-urlencode "text=$1" \
+              --data "disable_web_page_preview=true" "https://api.telegram.org/bot$TG_AVISO_TOKEN/sendMessage" || true
+          }
           # uso: abrir_issue "título" "corpo"  (não repete se já houver uma aberta com o mesmo título)
           abrir_issue() {
             if [ "$(gh issue list --state open --search "in:title \"$1\"" --json title --jq "map(select(.title == \"$1\")) | length")" != "0" ]; then
               echo "Issue já aberta: $1"; return 0
             fi
-            gh issue create --title "$1" --body "$2" && echo "Issue aberta: $1"
+            url=$(gh issue create --title "$1" --body "$2") && echo "Issue aberta: $1 ($url)"
+            avisar_telegram "⚠️ Vigia do @biodiverbrasil: $1
+          $url"
+          }
+          # uso: fechar_issue número "comentário" "aviso curto"  (fecha e avisa no Telegram)
+          fechar_issue() {
+            gh issue comment "$1" --body "$2"
+            gh issue close "$1" && echo "Issue fechada: #$1"
+            avisar_telegram "✅ Vigia do @biodiverbrasil: $3"
           }
           SH
 
@@ -145,8 +164,7 @@ jobs:
                 ;;
               ✅*)
                 if [ -n "$aberta" ]; then
-                  gh issue comment "$aberta" --body "✅ O login do **$rede** voltou a funcionar ($(date -u +%d/%m/%Y)): \`$linha\`. Fechando."
-                  gh issue close "$aberta" && echo "Issue fechada: $titulo"
+                  fechar_issue "$aberta" "✅ O login do **$rede** voltou a funcionar ($(date -u +%d/%m/%Y)): \`$linha\`. Fechando." "o login do $rede voltou a funcionar."
                 fi
                 ;;
             esac
@@ -167,8 +185,7 @@ jobs:
           if erro=$(GH_TOKEN="$GH_PAT_SEGREDOS" gh api "repos/$GH_REPO/actions/secrets/public-key" --jq .key_id 2>&1); then
             echo "GH_PAT_SEGREDOS ok (lê os segredos do repo)."
             if [ -n "$aberta" ]; then
-              gh issue comment "$aberta" --body "✅ O \`GH_PAT_SEGREDOS\` voltou a funcionar ($(date -u +%d/%m/%Y)). Fechando."
-              gh issue close "$aberta" && echo "Issue fechada: $titulo"
+              fechar_issue "$aberta" "✅ O \`GH_PAT_SEGREDOS\` voltou a funcionar ($(date -u +%d/%m/%Y)). Fechando." "o GH_PAT_SEGREDOS voltou a funcionar."
             fi
           else
             echo "GH_PAT_SEGREDOS falhou: $erro"
