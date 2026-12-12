@@ -4,7 +4,9 @@
     "chip: o chip pré-pago do WhatsApp do projeto. Linha pré-paga sem recarga é cancelada uns 90 dias depois da última (regra da operadora/Anatel), e o número pode ir para outra pessoa.",
     "Depois de cada recarga, troque ultimaRecarga para a data (AAAA-MM-DD). Dá para editar pelo site do GitHub (ícone de lápis neste arquivo) ou pedir ao Claude.",
     "Com ultimaRecarga null, o lembrete fica desligado. A issue abre quando passar de avisarAposDias.",
-    "dominio: vencimento do biodiverbrasil.com.br no Registro.br (não há renovação automática). Depois de renovar, troque vence para a nova data (AAAA-MM-DD). A issue abre quando faltar avisarAntesDias ou menos."
+    "dominio: vencimento do biodiverbrasil.com.br no Registro.br (não há renovação automática). Depois de renovar, troque vence para a nova data (AAAA-MM-DD). A issue abre quando faltar avisarAntesDias ou menos.",
+    "fontes: lembrete OPCIONAL para atualizar a base de espécies (manual/ROTINAS.md, seção 11, no repo privado). Abre uma issue a cada avisarACadaDias. Fechar sem atualizar = pular até o próximo ciclo. Depois de atualizar, troque ultimaAtualizacao. Para desligar, ligado: false.",
+    "tokens: vencimento dos tokens da Cloudflare. Só o NOME e a data, nunca o valor. Depois de renovar, troque vence. A issue abre quando faltar avisarAntesDias ou menos."
   ],
   "chip": {
     "operadora": null,
@@ -15,5 +17,18 @@
     "nome": "biodiverbrasil.com.br",
     "vence": "2029-12-07",
     "avisarAntesDias": 60
-  }
+  },
+  "fontes": {
+    "ligado": true,
+    "ultimaAtualizacao": "2026-12-09",
+    "avisarACadaDias": 182
+  },
+  "tokens": [
+    {
+      "nome": "biodiverbrasil-pages-deploy",
+      "para": "publicar o site e os protótipos dos jogos",
+      "vence": "2027-12-08",
+      "avisarAntesDias": 60
+    }
+  ]
 }

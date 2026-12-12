@@ -7,6 +7,8 @@ name: Vigia (avisos automáticos)
 #  5. o login de alguma rede falha (testar-login); fecha a issue sozinho quando volta;
 #  6. o GH_PAT_SEGREDOS não consegue ler os segredos (venceu, apagado, sem permissão); idem;
 #  7. o domínio biodiverbrasil.com.br está perto de vencer no Registro.br (dados/lembretes.json);
+#  8. (opcional) faz 6 meses que as fontes da base de espécies não são atualizadas (dados/lembretes.json);
+#  9. um token da Cloudflare está perto de vencer (dados/lembretes.json; só o nome e a data, nunca o valor);
 # e 3. mantém os agendamentos vivos: o GitHub desliga os workflows agendados de repositórios
 #     públicos depois de 60 dias sem commits; se o último commit tiver mais de 40 dias, faz um
 #     commit vazio.
@@ -217,6 +219,46 @@ jobs:
           2. Cuidado com golpe: a cobrança verdadeira é emitida no site; beneficiário **NIC.br, CNPJ 05.506.560/0001-36**; nunca chega por correio.
           3. Atualize \`vence\` em \`dados/lembretes.json\` com a nova data (lápis no site do GitHub) e feche esta issue."
           fi
+
+      - name: 8. Atualizar as fontes da base (opcional, a cada 6 meses)
+        run: |
+          . "$RUNNER_TEMP/issue.sh"
+          read -r ultima cada < <(node -e 'const f=require("./dados/lembretes.json").fontes||{}; console.log(f.ligado && f.ultimaAtualizacao || "-", f.avisarACadaDias||182)')
+          if [ "$ultima" = "-" ]; then echo "Lembrete das fontes desligado."; exit 0; fi
+          dias=$(( ( $(date -u +%s) - $(date -u -d "$ultima" +%s) ) / 86400 ))
+          ciclo=$(( dias / cada ))
+          echo "Fontes atualizadas em $ultima (há $dias dias; lembrete a cada $cada)."
+          if [ "$ciclo" -lt 1 ]; then exit 0; fi
+          titulo="Opcional: atualizar as fontes da base (última: $ultima, lembrete $ciclo)"
+          # vê também as fechadas: fechar sem atualizar = pular este ciclo
+          if [ "$(gh issue list --state all --search "in:title \"$titulo\"" --json title --jq "map(select(.title == \"$titulo\")) | length")" != "0" ]; then
+            echo "Este lembrete já foi dado."; exit 0
+          fi
+          abrir_issue "$titulo" "As fontes da base de espécies (nomes aceitos, status, registros) foram atualizadas pela última vez em **$ultima**. **É opcional:** nada para de funcionar.
+
+          - **Atualizar:** siga a seção 11 do \`biodiverbrasil/manual/ROTINAS.md\` (leva horas, quase tudo sozinho) e troque \`fontes.ultimaAtualizacao\` em \`dados/lembretes.json\`.
+          - **Deixar para depois:** feche esta issue. O próximo lembrete vem em $cada dias.
+          - **Não lembrar mais:** \`fontes.ligado: false\` em \`dados/lembretes.json\`."
+
+      - name: 9. Tokens da Cloudflare perto de vencer
+        run: |
+          . "$RUNNER_TEMP/issue.sh"
+          # um token por linha em dados/lembretes.json (só nome e data; nunca o valor)
+          node -e 'for (const t of require("./dados/lembretes.json").tokens||[]) if (t.vence) console.log([t.nome, t.vence, t.avisarAntesDias||60, t.para||"-"].join("|"))' > "$RUNNER_TEMP/tokens.txt"
+          while IFS='|' read -r nome vence avisar para; do
+            faltam=$(( ( $(date -u -d "$vence" +%s) - $(date -u +%s) ) / 86400 ))
+            echo "Token $nome vence em $vence (faltam $faltam dias; aviso com $avisar)."
+            if [ "$faltam" -le "$avisar" ]; then
+              abrir_issue "Renovar o token $nome (vence em $vence)" "O token da Cloudflare **$nome** vence em **$vence** (faltam **$faltam dias**). Ele serve para: $para.
+
+          Se vencer, **os sites continuam no ar**, mas não dá para publicar mudanças até criar outro.
+
+          O que fazer:
+          1. Crie o token novo e guarde no KeePass: passo a passo na seção 10 do \`jogos-agroecologia/manual/ROTINAS.md\` (repo privado).
+          2. Troque o valor nos \`.env\` deste computador e apague o token antigo na Cloudflare.
+          3. Atualize \`vence\` em \`dados/lembretes.json\` e feche esta issue."
+            fi
+          done < "$RUNNER_TEMP/tokens.txt"
 
       - name: 3. Manter os agendamentos vivos
         run: |
