@@ -1,6 +1,6 @@
-name: Renovar tokens (Threads e Instagram)
+name: Renovar tokens (Threads, Instagram e Pinterest)
 
-# Os tokens da Meta valem 60 dias. Este workflow renova os dois no dia 1 e no dia 15 de cada mês
+# Os tokens da Meta valem 60 dias; os do Pinterest, 30 (acesso) e 60 (renovação). Este workflow renova todos no dia 1 e no dia 15 de cada mês
 # e grava os novos nos segredos do repositório. Precisa do segredo GH_PAT_SEGREDOS: um token
 # "fine-grained" do GitHub com acesso só a este repositório e a permissão "Secrets: Read and write".
 on:
@@ -17,6 +17,17 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
+      # O token de renovação do Pinterest pode mudar a cada uso: só renova se der para gravar o novo.
+      - name: Conferir o GH_PAT_SEGREDOS
+        id: pat
+        env:
+          GH_TOKEN: ${{ secrets.GH_PAT_SEGREDOS }}
+        run: |
+          if [ -n "$GH_TOKEN" ] && gh api "repos/$GITHUB_REPOSITORY/actions/secrets/public-key" --silent; then
+            echo "ok=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "::warning::GH_PAT_SEGREDOS sem acesso: o Pinterest não será renovado agora."
+          fi
       - name: Renovar
         run: |
           mkdir -p "$RUNNER_TEMP/tokens"
@@ -24,8 +35,12 @@ jobs:
         env:
           THREADS_TOKEN: ${{ secrets.THREADS_TOKEN }}
           INSTAGRAM_TOKEN: ${{ secrets.INSTAGRAM_TOKEN }}
+          PINTEREST_APP_ID: ${{ secrets.PINTEREST_APP_ID }}
+          PINTEREST_APP_SECRET: ${{ secrets.PINTEREST_APP_SECRET }}
+          PINTEREST_REFRESH_TOKEN: ${{ steps.pat.outputs.ok == 'true' && secrets.PINTEREST_REFRESH_TOKEN || '' }}
           SAIDA_TOKENS: ${{ runner.temp }}/tokens
       - name: Gravar nos segredos
+        if: ${{ !cancelled() }} # se uma rede falhar, ainda grava os tokens das outras
         env:
           GH_TOKEN: ${{ secrets.GH_PAT_SEGREDOS }}
         run: |

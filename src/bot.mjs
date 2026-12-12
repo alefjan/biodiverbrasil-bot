@@ -11,7 +11,7 @@
 //   node src/bot.mjs                                    publica, se já chegou a hora do próximo horário
 //   node src/bot.mjs --agora                            publica já, sem esperar o horário (teste manual)
 //   node src/bot.mjs --fato=capivara-03 --redes=mastodon   teste: publica só nessas redes e NÃO grava o histórico
-//   node src/bot.mjs --renovar-tokens                   renova os tokens de 60 dias do Threads e do Instagram
+//   node src/bot.mjs --renovar-tokens                   renova os tokens do Threads, do Instagram e do Pinterest
 //   node src/bot.mjs --cotas                            mostra quais redes recebem cada post num dia simulado (dados/redes.json)
 //
 // Quanto cada rede recebe (posts por dia, séries, janela de horário): dados/redes.json.
@@ -20,7 +20,7 @@
 // Variáveis de ambiente: ver .env.exemplo. DRY_RUN=1 simula.
 import { readFile, writeFile } from 'node:fs/promises';
 import { baixarImagem, carregarEspecies, montarPosts, tamanho, UA, LIMITES } from './lib.mjs';
-import { REDES_EXTRAS } from './redes.mjs';
+import { REDES_EXTRAS, pinterest } from './redes.mjs';
 import { carregarRedes, decidir } from './cotas.mjs';
 import { acrescentar, lerTudo, linhasPublicacao } from './historico.mjs';
 import { local } from './tempo.mjs';
@@ -210,9 +210,9 @@ async function principal() {
   if (args.includes('--testar-login')) {
     let falhou = 0;
     const testes = [['bluesky', blueskyConfigurado, async () => { const s = await entrar(); return `@${s.handle} (${s.did})`; }, 'BSKY_HANDLE e BSKY_APP_PASSWORD']];
-    for (const r of Object.values(REDES_EXTRAS)) testes.push([r.nome, r.configurado, () => r.testar(), r.faltam]);
+    for (const r of [...Object.values(REDES_EXTRAS), pinterest]) testes.push([r.nome, r.configurado, () => r.testar(), r.faltam]);
     for (const [nome, configurado, testar, faltam] of testes) {
-      if (!ligada(nome)) { console.log(`➖ ${nome}: desligada em redes.json`); continue; }
+      if (nome !== pinterest.nome && !ligada(nome)) { console.log(`➖ ${nome}: desligada em redes.json`); continue; }
       if (!configurado()) { console.log(`➖ ${nome}: sem credenciais (${faltam})`); continue; }
       try { console.log(`✅ ${nome}: ${await testar()}`); } catch (err) { falhou = 1; console.log(`❌ ${nome}: ${err.message}`); }
     }
@@ -238,6 +238,17 @@ async function principal() {
 ${novo}`);
         }
       } catch (err) { falhou = 1; console.log(`❌ ${r.nome}: ${err.message}`); }
+    }
+    // Pinterest: só no Actions. Renovar aqui trocaria o token sem atualizar o segredo do GitHub.
+    if (!process.env.SAIDA_TOKENS) console.log('➖ pinterest: à mão, use organizacao-e-planejamento/scripts/pinterest-login.mjs --renovar');
+    else if (!pinterest.podeRenovar()) console.log('➖ pinterest: sem credenciais para renovar');
+    else {
+      try {
+        const t = await pinterest.renovar();
+        await writeFile(`${process.env.SAIDA_TOKENS}/PINTEREST_ACCESS_TOKEN`, t.access_token);
+        if (t.refresh_token) await writeFile(`${process.env.SAIDA_TOKENS}/PINTEREST_REFRESH_TOKEN`, t.refresh_token);
+        console.log(`✅ pinterest: tokens renovados, o de acesso vale mais ${Math.round(t.expires_in / 86400)} dias (gravados em SAIDA_TOKENS)`);
+      } catch (err) { falhou = 1; console.log(`❌ pinterest: ${err.message}`); }
     }
     return falhou;
   }

@@ -244,4 +244,37 @@ const telegram = {
   },
 };
 
+// ---------- Pinterest (só login e renovação) ----------
+// Fica FORA de REDES_EXTRAS de propósito: as regras do Pinterest exigem que uma pessoa aprove cada Pin,
+// então o bot nunca publica sozinho aqui.
+// PINTEREST_ACCESS_TOKEN vale 30 dias (uso e teste diário); PINTEREST_REFRESH_TOKEN vale 60 dias e só é
+// usado na renovação, porque o Pinterest pode trocá-lo a cada uso.
+const PINTEREST = 'https://api.pinterest.com/v5';
+export const pinterest = {
+  nome: 'pinterest',
+  configurado: () => Boolean(process.env.PINTEREST_ACCESS_TOKEN),
+  faltam: 'PINTEREST_ACCESS_TOKEN',
+  podeRenovar: () => ['PINTEREST_APP_ID', 'PINTEREST_APP_SECRET', 'PINTEREST_REFRESH_TOKEN'].every((n) => process.env[n]),
+
+  async testar() {
+    const r = await fetch(`${PINTEREST}/user_account`, {
+      headers: { Authorization: `Bearer ${process.env.PINTEREST_ACCESS_TOKEN}`, 'User-Agent': UA },
+    });
+    const u = await jsonOuErro(r, 'api.pinterest.com/user_account');
+    return `@${u.username} (${u.account_type || 'conta'})`;
+  },
+
+  async renovar() {
+    const { PINTEREST_APP_ID: id, PINTEREST_APP_SECRET: segredo, PINTEREST_REFRESH_TOKEN: refresh } = process.env;
+    const r = await fetch(`${PINTEREST}/oauth/token`, {
+      method: 'POST',
+      headers: { Authorization: `Basic ${Buffer.from(`${id}:${segredo}`).toString('base64')}`, 'User-Agent': UA },
+      body: new URLSearchParams({ grant_type: 'refresh_token', refresh_token: refresh }),
+    });
+    const t = await jsonOuErro(r, 'api.pinterest.com/oauth/token');
+    if (!t.access_token) throw new Error('a renovação não devolveu access_token');
+    return t;
+  },
+};
+
 export const REDES_EXTRAS = { mastodon, threads, instagram, telegram };
